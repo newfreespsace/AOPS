@@ -1,3 +1,4 @@
+
 name: Build and release PDFs
 
 on:
@@ -5,6 +6,7 @@ on:
     branches: [main]
     tags:
       - 'v[0-9]+.[0-9]+.[0-9]+'
+
   workflow_dispatch:
     inputs:
       bump:
@@ -26,30 +28,106 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-24.04
+
     steps:
       - uses: actions/checkout@v7
         with:
           persist-credentials: false
 
+      # 安装 LaTeX 编译环境
       - name: Install TeX Live
         run: |
           sudo apt-get update
-          sudo apt-get install -y latexmk texlive-xetex texlive-lang-chinese \
-            texlive-latex-extra texlive-fonts-recommended fonts-texgyre fonts-texgyre-math
+          sudo apt-get install -y \
+            latexmk \
+            texlive-xetex \
+            texlive-lang-chinese \
+            texlive-latex-extra \
+            texlive-fonts-recommended \
+            texlive-science \
+            texlive-pictures \
+            fonts-texgyre \
+            fonts-texgyre-math \
+            fonts-noto-cjk
 
+      # 检查编译环境
+      - name: Check TeX Live environment
+        run: |
+          xelatex --version
+          latexmk -v
+          fc-list :lang=zh family | sort -u
+
+      # 编译所有书籍
       - name: Compile PDFs
+        shell: bash
         run: |
           mkdir -p dist
-          for entry in books/*/main.tex; do
+
+          shopt -s nullglob
+          entries=(books/*/main.tex)
+
+          if (( ${#entries[@]} == 0 )); then
+            echo "::error::No LaTeX entry files found"
+            exit 1
+          fi
+
+          for entry in "${entries[@]}"; do
             book_dir="${entry%/main.tex}"
             book_name="${book_dir##*/}"
 
-            latexmk -cd -xelatex -interaction=nonstopmode -halt-on-error \
-              -outdir=build "$entry"
+            echo "::group::Compiling $book_name"
+            echo "Entry file: $entry"
+            echo "Book directory: $book_dir"
+
+            if ! latexmk -cd -xelatex \
+              -interaction=nonstopmode \
+              -file-line-error \
+              -halt-on-error \
+              -outdir=build "$entry"; then
+
+              echo "::error::Compilation failed: $book_name"
+
+              if [ -f "$book_dir/build/main.log" ]; then
+                echo "========== LaTeX error log =========="
+                tail -n 150 "$book_dir/build/main.log"
+                echo "====================================="
+              fi
+
+              echo "::endgroup::"
+              exit 1
+            fi
+
+            if [ ! -f "$book_dir/build/main.pdf" ]; then
+              echo "::error::PDF not generated: $book_name"
+              echo "::endgroup::"
+              exit 1
+            fi
+
             cp "$book_dir/build/main.pdf" "dist/$book_name.pdf"
+
+            echo "Successfully compiled: $book_name.pdf"
+            echo "::endgroup::"
           done
 
-      - uses: actions/upload-artifact@v7
+          echo "========== Generated PDFs =========="
+          ls -lh dist/
+
+      # 编译失败时上传完整日志
+      - name: Upload LaTeX error logs
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: latex-error-logs
+          path: |
+            books/*/build/*.log
+            books/*/build/*.fls
+            books/*/build/*.fdb_latexmk
+          if-no-files-found: ignore
+          retention-days: 7
+
+      # 上传编译成功的 PDF
+      - name: Upload PDF artifacts
+        uses: actions/upload-artifact@v7
         with:
           name: aops-pdfs
           path: dist/*.pdf
@@ -60,12 +138,16 @@ jobs:
     if: >-
       github.ref == 'refs/heads/main' ||
       (github.event_name == 'push' && github.ref_type == 'tag')
+
     needs: build
     runs-on: ubuntu-24.04
+
     outputs:
       tag: ${{ steps.publish.outputs.tag }}
+
     permissions:
       contents: write
+
     steps:
       - uses: actions/checkout@v7
         if: github.ref == 'refs/heads/main'
@@ -77,79 +159,133 @@ jobs:
           name: aops-pdfs
           path: dist
 
+      # 自动管理版本号并发布 Release
       - name: Publish GitHub Release
         id: publish
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
           BUMP: ${{ inputs.bump }}
+
         run: |
           tag="$GITHUB_REF_NAME"
+
           if [[ "$GITHUB_REF" == refs/heads/main ]]; then
-            version_tags=$(git for-each-ref --sort=-version:refname \
-              --format='%(refname:strip=2) %(objecttype) %(subject)' refs/tags \
+
+            version_tags=$(git for-each-ref \
+              --sort=-version:refname \
+              --format='%(refname:strip=2) %(objecttype) %(subject)' \
+              refs/tags \
               | awk '$1 ~ /^v(0|[1-9][0-9]*)[.](0|[1-9][0-9]*)[.](0|[1-9][0-9]*)$/')
 
-            # Reruns use the version reserved by this workflow run.
+            # 重复运行时使用已经分配的版本号
             tag_message="AOPS release run $GITHUB_RUN_ID"
+
             tag=$(awk -v annotation="tag $tag_message" \
-              '$0 == $1 " " annotation { print $1; exit }' <<< "$version_tags")
+              '$0 == $1 " " annotation { print $1; exit }' \
+              <<< "$version_tags")
 
             if [[ -z "$tag" ]]; then
+
               read -r latest_tag _ <<< "$version_tags"
               latest_tag="${latest_tag:-v0.0.0}"
-              IFS=. read -r major minor patch <<< "${latest_tag#v}"
+
+              IFS=. read -r major minor patch \
+                <<< "${latest_tag#v}"
 
               bump="$BUMP"
+
               if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+
                 bump=patch
+
                 commit_message=$(git log -1 --format=%B "$GITHUB_SHA")
+
                 if grep -Fxq 'Release: minor' <<< "$commit_message"; then
                   bump=minor
                 fi
+
               fi
 
               case "$bump" in
-                patch) patch=$((patch + 1)) ;;
-                minor) minor=$((minor + 1)); patch=0 ;;
-                *) printf 'Unknown version increment: %s\n' "$bump" >&2; exit 1 ;;
+                patch)
+                  patch=$((patch + 1))
+                  ;;
+                minor)
+                  minor=$((minor + 1))
+                  patch=0
+                  ;;
+                *)
+                  printf 'Unknown version increment: %s\n' "$bump" >&2
+                  exit 1
+                  ;;
               esac
 
               tag="v$major.$minor.$patch"
-              git -c user.name='github-actions[bot]' \
+
+              git \
+                -c user.name='github-actions[bot]' \
                 -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
                 tag -a "$tag" "$GITHUB_SHA" -m "$tag_message"
+
               git push origin "refs/tags/$tag"
+
             fi
+
           fi
 
           printf 'tag=%s\n' "$tag" >> "$GITHUB_OUTPUT"
-          if release=$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" \
-            --json isDraft,url --jq '[.isDraft, .url] | @tsv' 2>/dev/null); then
+
+          echo "Release version: $tag"
+
+          if release=$(gh release view "$tag" \
+            --repo "$GITHUB_REPOSITORY" \
+            --json isDraft,url \
+            --jq '[.isDraft, .url] | @tsv' \
+            2>/dev/null); then
+
             read -r is_draft release_url <<< "$release"
+
             if [[ "$is_draft" == true ]]; then
-              gh release upload "$tag" dist/*.pdf --repo "$GITHUB_REPOSITORY" --clobber
-              gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false
+
+              gh release upload "$tag" dist/*.pdf \
+                --repo "$GITHUB_REPOSITORY" \
+                --clobber
+
+              gh release edit "$tag" \
+                --repo "$GITHUB_REPOSITORY" \
+                --draft=false
+
             else
+
               printf 'Release already published: %s\n' "$release_url"
+
             fi
+
             exit 0
+
           fi
 
           gh release create "$tag" dist/*.pdf \
-            --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
+            --repo "$GITHUB_REPOSITORY" \
+            --verify-tag \
+            --generate-notes
 
   pages:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+
     needs: release
     runs-on: ubuntu-24.04
+
     permissions:
       contents: read
       pages: write
       id-token: write
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
       - uses: actions/checkout@v7
         with:
@@ -160,12 +296,17 @@ jobs:
           name: aops-pdfs
           path: dist
 
+      # 生成 PDF 在线阅读页面
       - name: Generate PDF catalog
         env:
           RELEASE_TAG: ${{ needs.release.outputs.tag }}
+
         run: |
-          python3 scripts/build_pdf_site.py dist "$RUNNER_TEMP/aops-pdf-site" \
-            "$RELEASE_TAG" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$RELEASE_TAG"
+          python3 scripts/build_pdf_site.py \
+            dist \
+            "$RUNNER_TEMP/aops-pdf-site" \
+            "$RELEASE_TAG" \
+            "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$RELEASE_TAG"
 
       - uses: actions/upload-pages-artifact@v5
         with:
