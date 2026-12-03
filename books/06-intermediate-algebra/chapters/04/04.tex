@@ -1,0 +1,123 @@
+% 4.4 判别式。原书第 96–99 页（PDF 第 115–118 页）。
+\Problems
+
+\begin{problem}{quadratic-classify-roots}
+\emph{不求出各根}，判断下列各二次方程的根是非实数、无理数，还是有理数，并确定每个方程有几个不同的根。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2-4x+20=0$
+  \item $2x^2-3x-7=0$
+  \columnbreak
+  \item $r^2-r-462=0$
+  \item $-\dfrac{t^2}{2}+4t-8=0$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+求根公式让我们可以快速判断实系数二次式的根的性质，\emph{甚至不用求出根}。这是因为 $ax^2+bx+c$ 的根是
+\[
+  x=-\frac{b}{2a}\pm\frac{\sqrt{b^2-4ac}}{2a}.
+\]
+因此，如果 $a$、$b$、$c$ 为实数，那么这两个根是非实数当且仅当 $b^2-4ac<0$。此外，$\pm$ 表明两根互为共轭，因为它们的实部同为 $-b/(2a)$，而 $\pm$ 表明它们的虚部互为相反数。
+
+若系数都是实数且 $b^2-4ac=0$，则两根都等于 $-\frac{b}{2a}$。我们说这样的二次式在 $x=-\frac{b}{2a}$ 处有一个\textbf{二重根}，它只有一个不同的根。最后，若 $b^2-4ac>0$，则这个二次式有两个不同的实根。
+
+若系数都是有理数，还可以进一步判断。如果 $b^2-4ac$ 是有理数的平方，则两根都是有理数，因为每个根都可以表示为两个有理数的和或差除以另一个有理数。否则，两根都是无理数。
+
+{\small\textbf{译者注：}末句以 $b^2-4ac\ge0$ 为前提。若 $b^2-4ac<0$，两根为非实数。\par}
+
+\begin{important}
+二次式 $ax^2+bx+c$ 的\textbf{判别式}是 $b^2-4ac$。当 $a$、$b$、$c$ 为实数时，可以用判别式判断二次式的根的性质。
+
+\AlgebraCalloutItem{若 $b^2-4ac\ge0$，则二次式的根都是实数。}
+\AlgebraCalloutItem{若 $b^2-4ac<0$，则二次式有一对互为共轭的非实根。}
+
+此外，若 $b^2-4ac=0$，则二次式有一个二重根。
+
+若二次式的系数都是有理数，则它的根都是有理数当且仅当 $b^2-4ac$ 是有理数的平方。
+\end{important}
+
+\begin{solution}{quadratic-classify-roots}
+\leavevmode
+\begin{problemparts}
+  \item 判别式为 $(-4)^2-4(1)(20)=-64$，所以有两个不同的非实根。
+  \item 判别式为 $(-3)^2-4(2)(-7)=65$。它为正数，却不是有理数的平方。因此，两根是两个不同的无理数。
+  \item 判别式为 $(-1)^2-4(1)(-462)=1849=43^2$，是有理数的平方。二次式的系数都是有理数，所以两根是两个不同的有理数。
+  \item 判别式为 $4^2-4\left(-\frac12\right)(-8)=0$，所以这个二次式只有一个不同的根。它的系数都是有理数，所以二重根是有理数。\qedhere
+\end{problemparts}
+\end{solution}
+
+\Problems
+
+\begin{problem}{quadratic-conjugate-construction}
+\begin{problemparts}
+  \item 求一个实系数二次式，其二次项为 $x^2$，且 $3+2i$ 是它的一个根。
+  \item 求一个有理系数二次式，其二次项为 $x^2$，且 $-3+2\sqrt7$ 是它的一个根。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-real-parameter}
+这道题要找出所有这样的实数对 $(x,y)$：至少存在一个实数 $t$，使 $y=2tx-t^2$ 成立。
+\begin{problemparts}
+  \item 把 $x$ 和 $y$ 看作常数，将原方程写成关于 $t$ 的一元二次方程。用 $x$ 和 $y$ 表示它的判别式。
+  \item 用 (a) 求出的判别式描述使这个二次方程有实根的所有实数对 $(x,y)$。对于每一对这样的 $(x,y)$，方程 $y=2tx-t^2$ 都至少有一个实数解 $t$ 吗？
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{quadratic-conjugate-construction}
+\leavevmode
+\begin{problemparts}
+  \item 根是非实数，系数却都是实数，所以两根互为共轭。因此另一个根是 $\overline{3+2i}=3-2i$。要求这个二次式，先求出两根之和 $3+2i+3-2i=6$，以及两根之积 $(3+2i)(3-2i)=13$。由韦达定理可知，所求二次式为 $x^2-6x+13$。
+
+  \item 二次式 $ax^2+bx+c$ 的根为
+  \[
+    x=-\frac{b}{2a}\pm\frac{\sqrt{b^2-4ac}}{2a}.
+  \]
+  若 $a$、$b$、$c$ 都是有理数，那么根式只能来自第二项。这一项前的 $\pm$ 表明，若 $-3+2\sqrt7$ 是一个有理系数二次式的一根，则 $-3-2\sqrt7$ 是它的另一根。再用韦达定理构造这个二次式。两根之和为 $-6$，两根之积为 $(-3+2\sqrt7)(-3-2\sqrt7)=-19$，所以所求二次式为 $x^2+6x-19$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{quadratic-real-parameter}[求所有满足下述条件的实数对 $(x,y)$：至少存在一个实数 $t$，使 $y=2tx-t^2$ 成立。]
+我们想知道何时存在满足方程的实数 $t$，于是把所给方程看成关于 $t$ 的一元二次方程。
+\[
+  t^2-2xt+y=0.
+\]
+$t$ 的系数是 $-2x$，这个二次式的「常数项」（即不含 $t$ 的项）是 $y$。要使 $t$ 为实数，判别式必须非负，所以必须有
+\[
+  (-2x)^2-4(1)(y)\ge0.
+\]
+化简这个不等式得 $x^2\ge y$。因此，若有序数对 $(x,y)$ 满足 $x^2\ge y$，则方程 $y=2tx-t^2$ 至少有一个实数解 $t$。\qedhere
+\end{solution}
+
+问题~\ref{prob:quadratic-real-parameter} 最难的是找到切入点，随后的代数运算相当直接。帮助我们找到切入点的是只盯住所给方程的三个变量中的一个。我们要弄清实数 $t$ 在什么条件下存在，因此把方程改写成关于 $t$ 的一元二次方程。这样就能用判别式回答问题。
+
+\begin{concept}
+如果一个多元方程对其中一个变量是二次的，把它看成关于这个变量的一元二次方程，就能运用解一元二次方程的各种方法来处理这道题。
+\end{concept}
+
+\par\Needspace{8\baselineskip}
+\Exercises
+
+\begin{exercise}
+一个实系数二次式的一根是 $6+i\sqrt5$。求另一根。
+\end{exercise}
+
+\begin{exercise}
+求使方程 $ax^2-5x+9=0$ 恰有一个不同的根的所有 $a$ 值。
+\end{exercise}
+
+\begin{exercise}
+实系数二次式可能有非实数的二重根吗？为什么？
+\end{exercise}
+
+\begin{exercise}
+在问题~\ref{prob:quadratic-formula-examples} 的 (c) 问中，我们求出二次式的两根是 $3-i$ 和 $8-i$。为什么这个二次式的两根可以不互为共轭？
+\end{exercise}
+
+\begin{exercise}
+已知 $r$、$s$ 是实数，且 $3+2i$ 是 $2x^2+rx+s=0$ 的一个根。求 $s$。\ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+求使方程 $x=K^2(x-1)(x-2)$ 有实根的所有实数 $K$。
+\end{exercise}

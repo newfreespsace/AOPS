@@ -1,0 +1,24 @@
+% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
+\begingroup
+\AlgebraChineseLabels
+\setlength{\multicolsep}{3pt}
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch05/plots}
+\input{figures/ch05/banner}
+\makeatletter
+\let\algebra@chaptergrid\ChapterFiveBanner
+\makeatother
+\AlgebraChapter[][人生如火箭，沿抛物线飞驰。\\
+大半在黑暗中，偶尔掠过彩虹。\enspace\textup{——安德烈·沃兹涅先斯基}]{圆锥曲线}
+\input{chapters/05/00-introduction}
+
+\AlgebraSection{抛物线}{chapters/05/01}
+\AlgebraSection{抛物线的应用}{chapters/05/02}
+\AlgebraSection{二次函数的最大值和最小值}{chapters/05/03}
+\AlgebraSection{圆}{chapters/05/04}
+\AlgebraSection{椭圆}{chapters/05/05}
+\AlgebraSection{双曲线}{chapters/05/06}
+\AlgebraSection{小结}{chapters/05/07}
+
+\input{chapters/05/chapter-end}
+\endgroup

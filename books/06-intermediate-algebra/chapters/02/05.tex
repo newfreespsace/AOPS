@@ -1,0 +1,76 @@
+% 2.5 小结。
+\label{sec:functions-summary}
+\begingroup
+\AlgebraChineseLabels
+\setlength{\parindent}{2em}
+\tcbset{algebra box/.append style={unbreakable}}
+
+一个\textbf{函数}对每个输入给出唯一一个输出。函数的\textbf{定义域}由所有可以输入函数并得到输出的值组成。函数的\textbf{值域}则由所有可能的输出值组成。
+
+绘制函数 $f$ 的图像，就是在直角坐标平面上绘制方程 $y=f(x)$ 的图像。因此，如果点 $(a,b)$ 在 $y=f(x)$ 的图像上，那么 $f(a)=b$。反过来，如果 $f(a)=b$，那么点 $(a,b)$ 就在 $y=f(x)$ 的图像上。
+
+\begin{important}
+直角坐标平面上的一条曲线是某个函数的图像，当且仅当每一条竖直直线至多经过曲线上的一个点。我们把这个判别方法称为\textbf{竖线检验法}。
+\end{important}
+
+
+\begin{important}
+当 $k>0$ 时，$y=f(x)+k$ 的图像由 $y=f(x)$ 的图像沿竖直方向向上平移 $k$ 个单位得到，$y=f(x+k)$ 的图像由 $y=f(x)$ 的图像沿水平方向向左平移 $k$ 个单位得到。同样，$y=f(x)-k$ 的图像是将 $y=f(x)$ 的图像向下平移 $k$ 个单位得到的，$y=f(x-k)$ 的图像是向右平移 $k$ 个单位得到的。
+\end{important}
+
+
+\begin{important}
+$y=-f(x)$ 的图像由 $y=f(x)$ 的图像关于 $x$ 轴对称得到。$y=f(-x)$ 的图像由 $y=f(x)$ 的图像关于 $y$ 轴对称得到。
+\end{important}
+
+
+\begin{important}
+当 $k>0$ 时，$y=kf(x)$ 的图像由 $y=f(x)$ 的图像沿竖直方向按比例 $k$ 缩放得到，$y=f(kx)$ 的图像由 $y=f(x)$ 的图像沿水平方向按比例 $1/k$ 缩放得到。
+\end{important}
+
+
+对两个函数进行\textbf{复合}时，我们把第一个函数的输出作为第二个函数的输入。例如，$f(g(x))$ 和 $(f\circ g)(x)$ 都表示取出 $g(x)$，再将其输入 $f$。我们用专门的记号表示把函数的输出送回它本身。本书中，$f^2(x)$ 表示 $f(f(x))$。同样，$f^n(x)$ 表示将函数 $f$ 恰好作用 $n$ 次。例如，$f^5(x)=f(f(f(f(f(x)))))$。
+
+最后，如果一对函数中的每一个都能“撤销”另一个所做的运算，我们也给这类函数起了一个专门的名字。
+
+\begin{definitions}
+函数 $f$ 和 $g$ \textbf{互为反函数}，当且仅当以下两个条件都成立。
+\[
+\begin{aligned}
+g(f(x))&=x &&\text{对 } f \text{ 的定义域中的每一个 } x,\\
+f(g(x))&=x &&\text{对 } g \text{ 的定义域中的每一个 } x.
+\end{aligned}
+\]
+如果 $f$ 是 $g$ 的反函数，那么 $g$ 也是 $f$ 的反函数。
+\end{definitions}
+
+
+并非所有函数都有反函数。如果函数对两个不同的输入给出相同的输出，那么它没有反函数。如果函数的任意两个不同输入都不会得到相同的输出，那么它有反函数。如果 $f$ 有反函数 $g$，通常可以通过解方程 $f(g(x))=x$ 求出 $g(x)$，从而得到反函数。
+
+我们通常把 $f$ 的反函数记作 $f^{-1}$。如果 $f$ 有反函数，那么 $f^{-1}$ 的图像就是 $f$ 的图像关于直线 $y=x$ 的对称图形。
+
+\begin{important}
+一个函数有反函数，当且仅当不存在一条水平直线经过这个函数图像上的两个或更多个点。
+\end{important}
+
+\SummaryTopic{易错点}
+\begin{itemize}[itemsep=5pt plus 1pt]
+\item 计算有多个输入的函数时，一定要按正确的顺序把各个输入值赋给相应的占位变量。
+\item 求函数的值域时，必须考虑定义域上的所有限制。
+\item 函数的定义域有时要同时满足多个限制条件。
+\item 一个常见错误是认为当 $k$ 为正数时，$y=f(x+k)$ 的图像是将 $y=f(x)$ 的图像向右平移得到的。这个判断是错的，请弄清原因。
+\item 从 $y=f(x)$ 的图像得到 $y=f(kx)$ 的图像时，横向缩放的比例是 $1/k$，不是 $k$。所以，$y=f(3x)$ 的图像由 $y=f(x)$ 的图像朝 $y$ 轴压缩得到，而不是沿远离 $y$ 轴的方向拉伸。
+\item 有些资料用 $f^2(x)$ 表示 $f(x)\cdot f(x)$，而不是 $f(f(x))$。同样，$f^n(x)$ 有时表示 $[f(x)]^n$。常常需要根据上下文判断，$f^n(x)$ 指的是函数作用 $n$ 次，还是函数值的 $n$ 次幂。
+\item 别被记号吓住。记号常常只是用较复杂的写法来表示很简单的想法。
+\item 在讨论函数时，$f^{-1}$ 并不表示 $\frac{1}{f}$！$f^{-1}$ 是表示函数 $f$ 的反函数的专用记号。
+\end{itemize}
+
+\SummaryTopic{解题策略}
+\begin{concept}
+\setlength{\parskip}{5pt plus 1pt}%
+\AlgebraCalloutItem{解代数题时，往往可以把求得的解代回原题来检验。}
+\AlgebraCalloutItem{盯住要求的量。有时，无需求出题中的每个变量也能解题。}
+\AlgebraCalloutItem{要求函数的值域，常可以把定义式的右边令为一个新变量，再用这个新变量表示原来的占位变量。}
+\end{concept}
+
+\endgroup

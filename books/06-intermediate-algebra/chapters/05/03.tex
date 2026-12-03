@@ -1,0 +1,163 @@
+% 5.3 二次函数的最大值和最小值。原书第 121–126 页（PDF 第 140–145 页）。
+\Problems
+
+\begin{problem}{conics-quadratic-minimum-graph}
+设 $f(x)=x^2+6x+5$。
+\begin{problemparts}
+  \item 画出 $f$ 的图像。
+  \item 当 $x$ 为实数时，求 $f(x)$ 的最小值。
+  \item 使 $f(x)$ 取得最小值的 $x$ 与 $f(x)$ 的根有什么关系？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-quadratic-extremum-general}
+设 $f(x)=ax^2+bx+c$，其中 $a$、$b$、$c$ 都是实数，且 $a>0$。用 $a$、$b$、$c$ 中的一个或几个表示使 $f(x)$ 取得最小值的实数 $x$。若 $a$ 为负数，情况又如何？
+\end{problem}
+
+\begin{problem}{conics-complex-minimum-distance}
+设 $k$ 是实数。求复平面上 $k(1+3i)$ 与 $2i$ 之间距离的最小值。
+\end{problem}
+
+\begin{problem}{conics-track-max-area}
+格雷格骑自行车在铺装路面上每小时能骑 $20$ 英里，在碎石路面上每小时能骑 $10$ 英里。他要修建一条矩形赛道，其中一边为铺装路面，其余三边为碎石路面。他希望骑完一圈正好需要 $3$ 小时。这道题要找出使赛道围成的面积尽可能大时，铺装路段应有多长。（假定赛道本身的宽度可以忽略。）
+\begin{problemparts}
+  \item 设赛道的长和宽为 $x$ 和 $y$，其中铺装的一边长为 $x$。利用格雷格在两种路面上的速度，列出 $x$ 和 $y$ 的关系式，再用 $x$ 表示要求最大值的量。
+  \item 要使赛道围成的面积尽可能大，铺装路段应有多长？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-equal-domain-range}
+设 $f(x)=\sqrt{ax^2+bx}$。有多少个实数 $a$，使得至少存在一个正数 $b$ 令 $f$ 的定义域和值域相同？\ProblemSource{AMC 12}
+\end{problem}
+
+\begin{solution}{conics-quadratic-minimum-graph}
+\leavevmode
+\begin{problemparts}
+  \item \ConicBeside[.18\linewidth]{\ConicParabolaPlot{-8}{6}{-6}{7}{-6.2}{.2}{(\x,{(\x+3)^2-4})}}{%
+  因为 $f(x)$ 是二次函数，所以它的图像是一条抛物线。配方得 $f(x)=(x+3)^2-4$，可见 $f$ 的图像是一条开口向上、顶点为 $(-3,-4)$ 的抛物线，如右图所示。}
+  \item 从图上立刻就能读出答案。$f(x)$ 的最小值对应于 $f$ 的图像上最低点的纵坐标。最低点就是顶点 $(-3,-4)$，所以 $f(x)$ 在 $x=-3$ 时取得最小值 $-4$。
+
+  从代数上看，把 $f(x)$ 配成 $(x+3)^2-4$ 后，也能看出最小值是 $-4$。因为对任意实数 $x$，$(x+3)^2\ge0$，所以 $(x+3)^2-4\ge-4$，即 $f(x)\ge-4$。又有 $f(-3)=-4$，所以 $-4$ 的确是 $f(x)$ 的最小值。
+  \item 分解因式得 $f(x)=(x+1)(x+5)$，所以 $f(x)$ 的两根为 $-1$ 和 $-5$。使 $f(x)$ 取得最小值的 $x$ 等于这两根的平均值。从图像上可以看出原因。抛物线的顶点在对称轴上。抛物线和 $x$ 轴的两个交点的横坐标是 $f(x)$ 的根，而这两个交点关于对称轴对称。所以，顶点的横坐标就是 $f(x)$ 两根的平均值。\qedhere
+\end{problemparts}
+\end{solution}
+
+通过观察抛物线的图像，我们学会了怎样求二次式的最小值或最大值。
+
+\begin{concept}
+要求二次式的最小值或最大值，可以先对这个二次式配方。
+\end{concept}
+
+这个方法也能把问题~\ref{prob:conics-quadratic-minimum-graph} 的解法推广到一般情形。
+
+\begin{solution}{conics-quadratic-extremum-general}
+把结论推广到一般情形时，我们经常以具体例题的解法为指引。问题~\ref{prob:conics-quadratic-minimum-graph} 中用了配方，这里也一样。无须再走一遍所有步骤，回想原书第 92 页推导求根公式时对 $ax^2+bx+c$ 做过的配方，可以得到
+\[
+  f(x)=a\left(x+\frac{b}{2a}\right)^2+c-\frac{b^2}{4a}.
+\]
+$f$ 的图像是一条开口向上的抛物线，顶点为 $\left(-\frac{b}{2a},c-\frac{b^2}{4a}\right)$。所以最低点的纵坐标为 $c-\frac{b^2}{4a}$，在 $x=-\frac{b}{2a}$ 时取到，故 $f(x)$ 的最小值为 $f\left(-\frac{b}{2a}\right)=c-\frac{b^2}{4a}$。
+
+若 $a$ 为负数，抛物线开口向下，所以 $\left(-\frac{b}{2a},c-\frac{b^2}{4a}\right)$ 是抛物线的最高点。因此 $f\left(-\frac{b}{2a}\right)=c-\frac{b^2}{4a}$ 是 $f(x)$ 的\emph{最大值}。\qedhere
+\end{solution}
+
+\begin{important}
+设 $f(x)=ax^2+bx+c$，其中 $a$、$b$、$c$ 都是常数。
+
+\AlgebraCalloutItem{若 $a>0$，则 $f(x)$ 的\emph{最小值}为 $c-\frac{b^2}{4a}$，在 $x=-\frac{b}{2a}$ 时取到。}
+\AlgebraCalloutItem{若 $a<0$，则 $f(x)$ 的\emph{最大值}为 $c-\frac{b^2}{4a}$，在 $x=-\frac{b}{2a}$ 时取到。}
+\end{important}
+
+你不必记住这些公式。正如刚才看到的，给二次式配方就能求出它的最小值或最大值。
+
+注意，这个结果也验证了我们在问题~\ref{prob:conics-quadratic-minimum-graph} 中的观察：使 $f(x)=ax^2+bx+c$ 取得最小值的 $x$ 是 $f(x)$ 两根的平均值。由韦达定理，两根之和为 $-\frac ba$，所以平均值为 $-\frac{b}{2a}$。即使两根都是非实数，这个关系仍成立。
+
+\begin{solution}{conics-complex-minimum-distance}
+如第 3.2 节所述，在复平面上，$2i$ 与 $k(1+3i)$ 之间的距离为
+\[
+  |k(1+3i)-2i|=|k+(3k-2)i|=\sqrt{k^2+(3k-2)^2}.
+\]
+要求 $\sqrt{k^2+(3k-2)^2}$ 的最小值，先求 $k^2+(3k-2)^2$ 的最小值。这只是一个二次式，我们已经会求它的最小值。展开平方项并合并同类项，得
+\[
+  k^2+(3k-2)^2=k^2+9k^2-12k+4=10k^2-12k+4.
+\]
+可以配方，也可以直接用问题~\ref{prob:conics-quadratic-extremum-general} 的结果。这个二次式在 $k=-(-12)/(2\cdot10)=3/5$ 时取得最小值。因此二次式的最小值为 $10(\frac35)^2-12(\frac35)+4=\frac25$，所以 $k(1+3i)$ 到 $2i$ 的最小距离为 $\sqrt{2/5}=\sqrt{10}/5$。\qedhere
+\end{solution}
+
+\begin{solution}{conics-track-max-area}[格雷格骑自行车在铺装路面上每小时能骑 $20$ 英里，在碎石路面上每小时能骑 $10$ 英里。他要修建一条矩形赛道，其中一边为铺装路面，其余三边为碎石路面。他希望骑完一圈正好需要 $3$ 小时。要使赛道围成的面积尽可能大，铺装的一边应有多长？（可假定赛道本身的宽度可以忽略。）]
+按解应用题的惯例，先把文字转化为数学关系。设矩形赛道的边长为 $x$ 英里和 $y$ 英里，其中一条长 $x$ 英里的边为铺装路面。那么我们要使 $xy$ 尽可能大。为此还需要知道 $x$ 和 $y$ 之间的关系。
+
+题目还告诉我们，格雷格绕赛道一圈应花 $3$ 小时。格雷格在铺装路面上的速度是每小时 $20$ 英里，所以骑完这一边需 $\frac{x}{20}$ 小时。同理，骑完另三边需 $\frac{x+2y}{10}$ 小时。故 $\frac{x}{20}+\frac{x+2y}{10}=3$。两边同乘 $20$ 消去分母，再整理，得 $3x+4y=60$。
+
+现在要在 $3x+4y=60$ 的条件下求 $xy$ 的最大值，具体还要找出取得最大值时 $x$ 的值。由 $3x+4y=60$ 得 $y=15-\frac34x$。将它代入面积表达式，得到
+\[
+  xy=x\left(15-\frac34x\right)=-\frac34x^2+15x.
+\]
+配方得
+\begin{align*}
+  -\frac34x^2+15x
+  &=-\frac34(x^2-20x)\\
+  &=-\frac34(x^2-20x+100)+\frac34(100)
+   =-\frac34(x-10)^2+75.
+\end{align*}
+$-\frac34(x-10)^2+75$ 在 $x=10$ 时取得最大值。（也可以直接算出 $-\frac34x^2+15x$ 在 $x=-\frac{b}{2a}=-15/(2(-3/4))=10$ 时取得最大值。）
+
+因此，格雷格应把铺装路段修成 $10$ 英里长。\qedhere
+\end{solution}
+
+\begin{solution}{conics-equal-domain-range}
+先花一点时间读清楚，题目究竟在问什么。
+
+\begin{concept}
+如果题目不容易理解，那就多读几遍，直到确定自己弄清了题意。别花了很多时间，最后却解错了题！
+\end{concept}
+
+这道题要求统计有多少个 $a$ 值，使得能找到一个 $b$，让 $f$ 的定义域和值域相同。要找到这样的 $a$ 和 $b$，先用 $a$ 和 $b$ 表示 $f$ 的定义域和值域。
+
+$f$ 的值域不含负数，因为 $\sqrt{ax^2+bx}$ 不可能为负。要使 $f$ 有定义，必须有 $ax^2+bx\ge0$。第 4.5 节中，我们用分解因式并判断因式符号的方法解过一元二次不等式。这里也试用同样的方法，得到 $x(ax+b)\ge0$。这个不等式的解构成 $f$ 的定义域。题目已知 $b$ 为正数，但 $a$ 可能为正、为负或为 $0$，所以要分三种情况讨论。
+
+\begin{itemize}
+  \item \textit{情形一：$a>0$。}已经知道 $f$ 的值域中没有负数，因此检查 $a>0$ 时 $f$ 的定义域中是否含负数。若 $a$ 和 $b$ 都是正数，则不等式 $x(ax+b)\ge0$ 的解集是 $x\in(-\infty,-\frac ba]\cup[0,+\infty)$。如果一时看不出，可注意到 $a>0$ 时，$g(x)=x(ax+b)$ 的图像是一条开口向上的抛物线。由于 $g(x)$ 的两根是 $x=0$ 和 $x=-\frac ba$，所以在 $0<x<-\frac ba$ 时，$g$ 的图像位于 $y$ 轴下方，其他地方在 $y$ 轴上或其上方。因此 $f$ 的定义域含有负数。
+
+  {\small\textbf{译者注：}此处应为 $-\frac ba<x<0$，并以 $x$ 轴为上下位置的参照。\par}
+
+  $f$ 的值域中没有负数，而 $a>0$ 时定义域含有负数，所以没有正数 $a$ 满足题意。
+
+  \item \textit{情形二：$a=0$。}此时不等式变为 $bx\ge0$，对所有 $x\ge0$ 成立。所以，若 $a=0$，$f$ 的定义域为所有非负实数。因为 $a=0$ 时 $f(x)=\sqrt{bx}$，所以 $b>0$ 时 $f$ 的值域也是所有非负实数。因为对任意非负实数 $y$，取 $x=y^2/b$，就有 $\sqrt{bx}=y$，因此 $y$ 在 $f$ 的值域内。所以 $a=0$ 满足题意。
+
+  \item \textit{情形三：$a<0$。}当 $a<0$、$b>0$ 时，不等式 $x(ax+b)\ge0$ 的解集为 $x\in[0,-\frac ba]$。（注意，因 $a<0$、$b>0$，所以 $-\frac ba$ 为正。）可以通过画图来直观地理解这个解集。若 $a<0$，则 $g(x)=x(ax+b)$ 的图像为开口向下的抛物线。由于 $g(x)$ 的两根为 $x=0$ 和 $x=-\frac ba$，所以当 $0\le x\le-\frac ba$ 时，$g$ 的图像在 $y$ 轴上或其上方，其他地方在 $y$ 轴下方。
+
+  {\small\textbf{译者注：}此处的上下位置也应以 $x$ 轴为参照。\par}
+
+  所以，$a<0$ 时，$f$ 的定义域为 $[0,-\frac ba]$。现在看 $f$ 的值域。最小值为 $0$，在 $x=0$ 和 $x=-b/a$ 时都能取到。那么 $f$ 的最大值是什么？要使 $f$ 最大，先要使 $ax^2+bx$ 最大。这就回到熟悉的问题了。这个式子在 $x=-\frac{b}{2a}$ 时取得最大值。因此，若 $a<0$，$f(x)$ 的最大值是
+  \[
+    f\left(-\frac b{2a}\right)
+    =\sqrt{a\left(-\frac b{2a}\right)^2+b\left(-\frac b{2a}\right)}
+    =\sqrt{-\frac{b^2}{4a}}=\frac{b}{2\sqrt{-a}}.
+  \]
+  这必须等于定义域的最大值 $-\frac ba$，所以 $\frac{b}{2\sqrt{-a}}=-\frac ba$。整理得 $a=-2\sqrt{-a}$。两边平方得到 $a^2=-4a$，解得 $a=0$ 或 $a=-4$。于是又找到一个 $a$ 值，即 $a=-4$，使某个正数 $b$ 能令 $f$ 的定义域和值域相同。
+\end{itemize}
+
+综合以上三种情形，共有 $2$ 个 $a$ 值，使得存在正数 $b$ 令 $f(x)=\sqrt{ax^2+bx}$ 的定义域和值域相同。\qedhere
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+求 $f(x)=-2x^2+6x+9$ 的最大值。
+\end{exercise}
+
+\begin{exercise}
+一个农场主要给田地围上篱笆。他先用篱笆围出一个矩形，再加两道互相平行的篱笆，将这个矩形分成三个全等的矩形。他有 $80$ 码篱笆，按这种方式最多能围出多少平方码的田地？
+\end{exercise}
+
+\begin{exercise}
+设 $p$ 和 $q$ 是常数，且 $x^2+px+q$ 的最小值为 $0$。用 $p$ 表示 $q$。
+\end{exercise}
+
+\begin{exercise}
+平面上每个点 $(x,y)$ 的温度由函数 $x^2+y^2-4x+6y$ 给出。求平面上最冷的点及该点的温度。
+\end{exercise}
+
+\begin{exercise}*
+用 $68$ 个 $1\times1\times1$ 的木质小正方体粘成一张桌子。四条桌腿和矩形桌面都用这些小正方体制作。四条桌腿必须等长，粗细均为一个小正方体的边长，桌面也只有一层小正方体。扣除桌腿占据的空间后，桌面下方与地面之间的空间体积最大是多少？\mbox{\textbf{提示：}3}
+\end{exercise}

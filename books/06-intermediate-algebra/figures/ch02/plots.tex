@@ -1,0 +1,174 @@
+% Chapter 2 diagrams. The broken line in Section 2.2 is shared by six transformations.
+\newcommand{\ChapterTwoPlot}[1]{\csname ChapterTwoPlot-#1\endcsname}
+\newcommand{\ChapterTwoAxes}[4]{%
+  \AlgebraFunctionGrid{#1}{#2}{#3}{#4}
+  \draw[<->,algebra axis] (#1,0)--(#2,0) node[right] {$x$};
+  \draw[<->,algebra axis] (0,#3)--(0,#4) node[above] {$y$};
+}
+\newcommand{\ChapterTwoBasePath}{(-5,.6)--(-3,-3)--(.8,-2)--(3,4)}
+\newcommand{\ChapterTwoTransformedPlot}[5]{%
+  \begin{tikzpicture}[algebra plot,x=.25cm,y=.25cm]
+    \ChapterTwoAxes{#1}{#2}{#3}{#4}
+    \draw[dashed] \ChapterTwoBasePath;
+    \begin{scope}[#5]
+      \draw \ChapterTwoBasePath;
+    \end{scope}
+  \end{tikzpicture}%
+}
+
+\expandafter\def\csname ChapterTwoPlot-parabola\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.54cm,y=.48cm]
+    \ChapterTwoAxes{-2.15}{2.15}{-1.05}{2.65}
+    \draw[<->] plot[domain=-1.5:1.5,samples=51] (\x,{\x*\x});
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-segment-values\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.54cm,y=.54cm]
+    \AlgebraFunctionGrid{-.55}{4.65}{-.42}{3.85}
+    \draw[->,algebra axis] (-.55,0)--(4.65,0) node[right] {$x$};
+    \draw[->,algebra axis] (0,-.42)--(0,3.85) node[above] {$y$};
+    \node[below left,inner sep=1.5pt] at (0,0) {$0$};
+    \foreach \x in {1,2,3,4}{
+      \draw[thin] (\x,0)--++(0,-.09) node[below,inner sep=1pt] {$\x$};
+    }
+    \foreach \y in {1,2,3}{
+      \draw[thin] (0,\y)--++(-.09,0) node[left,inner sep=1pt] {$\y$};
+    }
+    \draw (-.5,1.75)--(2,3)--(3,0)--(4.3,1.3);
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-base-shape\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.26cm,y=.27cm]
+    \ChapterTwoAxes{-8}{7}{-6}{6}
+    \draw \ChapterTwoBasePath;
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-shift-up\endcsname{%
+  \ChapterTwoTransformedPlot{-8}{7}{-6}{8}{shift={(0,2)}}%
+}
+\expandafter\def\csname ChapterTwoPlot-shift-left\endcsname{%
+  \ChapterTwoTransformedPlot{-9}{7}{-6}{6}{shift={(-2,0)}}%
+}
+\expandafter\def\csname ChapterTwoPlot-reflect-x\endcsname{%
+  \ChapterTwoTransformedPlot{-8}{7}{-7}{7}{yscale=-1}%
+}
+\expandafter\def\csname ChapterTwoPlot-reflect-y\endcsname{%
+  \ChapterTwoTransformedPlot{-8}{8}{-6}{6}{xscale=-1}%
+}
+\expandafter\def\csname ChapterTwoPlot-scale-y\endcsname{%
+  \ChapterTwoTransformedPlot{-8}{7}{-8}{9}{yscale=2}%
+}
+\expandafter\def\csname ChapterTwoPlot-scale-x\endcsname{%
+  \ChapterTwoTransformedPlot{-8}{7}{-6}{6}{xscale=.5}%
+}
+\expandafter\def\csname ChapterTwoPlot-quadratic\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.31cm,y=.18cm]
+    \ChapterTwoAxes{-3.5}{11}{-6}{11}
+    \draw[<->] plot[domain=2.55:9.45,samples=66] (\x,{(\x-6)^2-4});
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-constant\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.38cm,y=.30cm]
+    \ChapterTwoAxes{-4.6}{4.6}{-2.5}{7}
+    \draw[<->] (-4.6,4)--(4.6,4);
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-radical\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.19cm,y=.36cm]
+    \ChapterTwoAxes{-9}{15}{-5.3}{5.3}
+    \draw[->] plot[variable=\t,domain=0:4.32,samples=60] ({\t*\t-5},{\t-3});
+    \fill (-5,-3) circle[radius=1pt];
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-absolute\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.37cm,y=.34cm]
+    \ChapterTwoAxes{-7.4}{6.4}{-2.1}{6.7}
+    \draw[<->] (-6.7,5.7)--(-2,1)--(3.2,6.2);
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-exercise-a\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.38cm,y=.42cm]
+    \ChapterTwoAxes{-3.3}{3.3}{-2.6}{3.4}
+    \draw plot[domain=-2.82:2.87,samples=65]
+      (\x,{.19*(\x+2.3)*(\x+.65)*(\x-.61)*(\x-2.35)});
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-exercise-b\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.38cm,y=.42cm]
+    \ChapterTwoAxes{-3.3}{3.3}{-2.6}{3.4}
+    \draw (-2.65,1.8)--(-.5,-.58) (.55,-2.2)--(1.65,-1.05);
+    \foreach \x/\y in {-2.65/1.8,-.5/-.58,.55/-2.2,1.65/-1.05}{
+      \fill (\x,\y) circle[radius=1.15pt];
+    }
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-exercise-c\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.39cm,y=.39cm]
+    \ChapterTwoAxes{-3.3}{3.3}{-2.6}{3.4}
+    \draw (.55,1.05) circle[radius=1.64];
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-inverse-reflection\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.22cm,y=.22cm]
+    \ChapterTwoAxes{-8.5}{8.5}{-8.5}{8.5}
+    \draw[dashed] (-8.5,-8.5)--(8.5,8.5);
+    \foreach \x/\y/\placement in {5/6/above left,6/-3/below right,-7/1/above right,
+        6/5/right,-3/6/above left,1/-7/below right}{%
+      \fill (\x,\y) circle[radius=1.15pt];
+      \node[\placement,font=\small,inner sep=2pt] at (\x,\y) {$(\x,\y)$};
+    }%
+  \end{tikzpicture}%
+}
+
+\expandafter\def\csname ChapterTwoPlot-review-transform\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.24cm,y=.24cm]
+    \ChapterTwoAxes{-8}{8}{-8.7}{8.7}
+    \draw (-4,-2)--(-2,1)--(1,-3.3)--(3.1,2.2);
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-review-inverse-a\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.2cm,y=.2cm]
+    \ChapterTwoAxes{-8.2}{8.2}{-8.2}{8.2}
+    \draw (-5,-5) .. controls (-4.65,-3.8) and (-4.55,-2.8) .. (-3.75,-2)
+      .. controls (-3.2,-1.3) and (-2.5,-.55) .. (-2,0)
+      .. controls (-1.48,.55) and (-1.2,1.3) .. (-1,2);
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-review-inverse-b\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.2cm,y=.2cm]
+    \ChapterTwoAxes{-8.2}{8.2}{-8.2}{8.2}
+    \draw (3,-1) ellipse [x radius=3,y radius=2];
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-review-inverse-c\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.2cm,y=.2cm]
+    \ChapterTwoAxes{-8.2}{8.2}{-8.2}{8.2}
+    \draw (-4,6)--(-2,-5) (1.35,-3)--(5.35,1);
+    \fill (-1,.5) circle[radius=1.35pt] (1,3.5) circle[radius=1.35pt];
+  \end{tikzpicture}%
+}
+\expandafter\def\csname ChapterTwoPlot-challenge-transform\endcsname{%
+  \begin{tikzpicture}[algebra plot,x=.38cm,y=.38cm]
+    \ChapterTwoAxes{-5.2}{5.2}{-5.2}{5.2}
+    \draw (-5,3) .. controls (-3.4,-2.5) and (-1.7,-3.35) .. (0,-1)
+      --(1,1)--(3,-1)--(5,4);
+    \node[below=4pt] at (0,-5.2) {$y=f(x)$};
+  \end{tikzpicture}%
+}
+
+% The starred form starts on the same line as a list label.
+\NewDocumentCommand\ChapterTwoGraphBeside{s O{.25\linewidth} m +m}{%
+  \IfBooleanF{#1}{\par}\noindent
+  \begin{minipage}[t]{\dimexpr.96\linewidth-#2\relax}
+    \IfBooleanF{#1}{\vspace{0pt}}%
+    \setlength{\parskip}{\AlgebraParagraphSkip}#4%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{#2}
+    \vspace{0pt}\centering\AlgebraFitPlot{\linewidth}{\ChapterTwoPlot{#3}}%
+  \end{minipage}\par
+}
+% The starred form uses more of the column and places the label near the top.
+\NewDocumentCommand\ChapterTwoInlineGraph{s m}{%
+  \raisebox{\IfBooleanTF{#1}{\dimexpr\baselineskip-\height\relax}{-.48\height}}{%
+    \AlgebraFitPlot{\IfBooleanTF{#1}{.94}{.78}\linewidth}{\ChapterTwoPlot{#2}}}%
+}

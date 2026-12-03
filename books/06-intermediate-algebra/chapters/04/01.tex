@@ -1,0 +1,232 @@
+% 4.1 一元二次式的因式分解。原书第 79–84 页（PDF 第 98–103 页）。
+把两个一次式的乘积展开，例如
+\[
+  (x-2)(x-3)=x^2-5x+6,
+\]
+所得结果是一个一元二次式。反过来，把一个一元二次式写成两个一次式的乘积，就叫做对这个二次式进行\textbf{因式分解}。
+
+\Problems
+
+\begin{problem}{quadratic-monic-equations}
+解下列各方程。
+\begin{problemparts}
+  \item $x^2-5x+6=0$
+  \item $x^2+x-20=0$
+  \item $r^4-13r^2+36=0$
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-divisible-roots}
+二次式 $x^2-12x-540$ 有两个整数根。这道题要找出这两个根。
+\begin{problemparts}
+  \item 怎样从这个二次式的系数看出两个根都能被 $6$ 整除？
+  \item 求这个二次式的根。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-nonmonic-equations}
+解下列各方程。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $3t^2+11t+10=0$
+  \item $2x^2-7x=15$
+  \columnbreak
+  \item $36y^2-25=0$
+  \item $9t^2-2t+5=25-90t$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{quadratic-factor-ratio}
+\begin{problemparts}
+  \item 将 $6x^2+x-15$ 分解因式。
+  \item 已知 $x$ 和 $y$ 都不为零，且满足方程 $6x^2+xy=15y^2$，求 $x$ 与 $y$ 的比的所有可能值。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-integer-powers}
+有多少个整数 $x$ 满足方程 $(x^2-x-1)^{x+2}=1$？\ProblemSource{AHSME}
+\end{problem}
+
+我们先来分解二次项系数为 $1$ 的二次式。
+
+\begin{solution}{quadratic-monic-equations}[解下列各方程。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2-5x+6=0$
+  \item $x^2+x-20=0$
+  \columnbreak
+  \item $r^4-13r^2+36=0$
+\end{problemparts}
+\end{multicols}]
+乘积 $(x+p)(x+q)$ 展开后会出现 $x^2$ 项，因此我们猜想 (a) 和 (b) 中的二次式可以分解为这种形式。展开得
+\[
+  (x+p)(x+q)=x^2+px+qx+pq=x^2+(p+q)x+pq.
+\]
+要分解每个二次式，就得找出合适的 $p$ 和 $q$。
+
+\begin{problemparts}
+  \item 由 $x$ 的系数可知 $p+q=-5$。由常数项可知 $pq=6$。由于 $pq$ 为正，$p$ 和 $q$ 同号。又由于 $p+q$ 为负，它们都是负数。现在只需试几对乘积为 $6$ 的数，找出和为 $-5$ 的一对。取 $p$ 和 $q$ 为 $-2$ 和 $-3$，则 $p+q=-5$，$pq=6$，因此
+  \[
+    x^2-5x+6=(x-2)(x-3).
+  \]
+  所以原方程可写成 $(x-2)(x-3)=0$，解为 $x=2$ 或 $x=3$。
+
+  \item 这里 $p+q=1$，$pq=-20$。因为 $pq$ 为负，$p$ 和 $q$ 异号。试过不同的乘积为 $-20$ 的数对后，发现 $5$ 和 $-4$ 同时满足两个等式。（由 $p+q=1$ 可知 $p$ 和 $q$ 的绝对值相差不大，因此可以优先试这一对。）于是 $(x+5)(x-4)=0$，解为 $x=-5$ 或 $x=4$。
+
+  \item 这个方程虽然不是二次方程，却仍可用分解二次式的方法求解。如果一时看不出怎样分解，可以令 $z=r^2$，于是方程变为 $z^2-13z+36=0$。
+
+  \begin{concept}
+  有些方程可以通过换元化为一元二次方程。
+  \end{concept}
+
+  将左边分解因式得 $(z-4)(z-9)=0$，所以 $z=4$ 或 $z=9$。由于 $z=r^2$，可知 $r^2=4$ 或 $r^2=9$。由 $r^2=4$ 得 $r=2$ 或 $r=-2$，由 $r^2=9$ 得 $r=3$ 或 $r=-3$。\qedhere
+\end{problemparts}
+\end{solution}
+
+再来看一个稍难一点的二次式。
+
+\begin{solution}{quadratic-divisible-roots}[求 $f(x)=x^2-12x-540$ 的根。]
+设 $f(x)=(x+p)(x+q)$。和前面一样，有 $pq=-540$，$p+q=-12$。可以把乘积为 $-540$ 的数对逐一试过去，不过那恐怕要花不少时间。
+
+先注意到 $12$ 和 $540$ 都是偶数。若 $x$ 是奇数，$x^2$ 就是奇数，而 $-12x$ 和 $-540$ 都是偶数，所以 $x^2-12x-540$ 是奇数。这说明 $x$ 为奇数时，二次式不可能等于 $0$。因此，若这个二次式有整数根，它们必为偶数。
+
+接着注意到 $12$ 和 $540$ 都能被 $3$ 整除。因此，当 $x$ 是整数时，$x^2-12x-540$ 的后两项总能被 $3$ 整除。所以要使 $f(x)$ 在整数 $x$ 处等于 $0$，$x$ 必须能被 $3$ 整除，否则 $x^2-12x-540$ 就不能被 $3$ 整除。这说明两个根都能被 $3$ 整除。
+
+同时能被 $2$ 和 $3$ 整除的整数一定能被 $6$ 整除，所以两个根若为整数，就都能被 $6$ 整除。若 $f(x)=(x+p)(x+q)$，则两根为 $-p$ 和 $-q$。因此，若两根是整数，$p$ 和 $q$ 都必须能被 $6$ 整除。于是令 $p=6p_1$，$q=6q_1$，得到 $(6p_1)(6q_1)=-540$ 和 $6p_1+6q_1=-12$。化简得 $p_1q_1=-15$，$p_1+q_1=-2$。这比原来的等式容易处理多了！很快就能找到 $p_1$ 和 $q_1$ 为 $-5$ 和 $3$，所以 $p$ 和 $q$ 分别为 $6\cdot(-5)=-30$ 和 $6\cdot3=18$。于是
+\[
+  x^2-12x-540=(x-30)(x+18),
+\]
+所以 $f(x)$ 的根是 $x=30$ 和 $x=-18$。\qedhere
+\end{solution}
+
+\begin{concept}
+用一点数论知识，可以帮助我们分解二次式。
+\end{concept}
+
+现在来试几个二次项系数不为 $1$ 的二次式。
+
+\begin{solution}{quadratic-nonmonic-equations}
+\leavevmode
+\begin{problemparts}
+  \item 二次项系数是 $3$，因此 $(t+p)(t+q)$ 这种形式行不通，因为它展开后得到的是 $t^2$ 项。试试 $(3t+p)(t+q)$，这样就会得到 $3t^2$ 项。展开得
+  \[
+    (3t+p)(t+q)=3t^2+(p+3q)t+pq.
+  \]
+  因此，要找出满足 $p+3q=11$ 和 $pq=10$ 的 $p$ 和 $q$。由此可知 $p$ 和 $q$ 都是正数。试过几对乘积为 $10$ 的数后，得到 $p=5$，$q=2$。（注意，此时 $p$ 和 $q$ 的次序有影响。）于是 $(3t+5)(t+2)=0$，必有 $3t+5=0$ 或 $t+2=0$。解这两个方程，得 $t=-5/3$ 或 $t=-2$。
+
+  \item 先把所有项移到左边，得 $2x^2-7x-15=0$。猜想二次式可分解为 $(2x+p)(x+q)$，展开得 $2x^2+(p+2q)x+pq$。因此，要找出满足 $p+2q=-7$ 和 $pq=-15$ 的 $p$ 和 $q$。由此可知 $p$ 和 $q$ 异号。找出 $p=3$ 和 $q=-5$ 同时满足两个等式，所以 $2x^2-7x-15=(2x+3)(x-5)$。原方程的解为 $x=-3/2$ 或 $x=5$。
+
+  \item 这个方程也可以直接求解。两边都加上 $25$，得 $36y^2=25$。开平方得 $6y=\pm5$，因此 $y=\pm5/6$。
+
+  也可以利用\textbf{平方差公式} $a^2-b^2=(a-b)(a+b)$，得到 $36y^2-25=(6y-5)(6y+5)$。
+
+  \begin{important}
+  \makebox[\linewidth][c]{$\displaystyle a^2-b^2=(a-b)(a+b).$}
+  \end{important}
+
+  全书会经常用到平方差公式来分解因式。
+
+  \item 把所有项移到同一边，得 $9t^2+88t-20=0$。我们想把左边分解为 $(At+B)(Ct+D)$。展开后比较系数，得到
+  \begin{align*}
+    AC&=9,\\
+    AD+BC&=88,\\
+    BD&=-20.
+  \end{align*}
+  由 $AC=9$ 可知 $A$ 和 $C$ 是 $9$ 的因数，由 $BD=-20$ 可知 $B$ 和 $D$ 是 $20$ 的因数。再看中间的等式。因为 $88$ 比 $9$ 和 $20$ 都大得多，在给 $A$、$B$、$C$、$D$ 取值时，就要把 $9$ 的较大因数和 $20$ 的较大因数配在一起。换句话说，$AD+BC$ 相当大，所以 $A$ 和 $D$（或 $B$ 和 $C$）都得比较大。
+
+  例如，取 $A=3$，$C=3$，$B=-4$，$D=5$，就有 $AD+BC=3$，远远不够大。若改取 $A=9$，$D=10$，则 $C=1$，$B=-2$，于是 $AD+BC=88$。这样得到
+  \[
+    9t^2+88t-20=(9t-2)(t+10),
+  \]
+  所以方程的解是 $t=2/9$ 或 $t=-10$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{concept}
+分解二次式就像玩数字游戏。利用系数的符号、因数和大小，就能找出这个二次式的因式。
+\end{concept}
+
+\begin{solution}{quadratic-factor-ratio}[已知 $x$ 和 $y$ 都不为零，且 $6x^2+xy=15y^2$，求 $x$ 与 $y$ 的比的所有可能值。]
+下面的解法错在哪里？
+
+\begin{bogussolution}
+方程两边都减去 $10xy$，得 $6x^2-9xy=-10xy+15y^2$。然后把两边分解因式。
+\[
+  3x(2x-3y)=-5y(2x-3y).
+\]
+两边同除以 $2x-3y$，得 $3x=-5y$，所以 $x/y=-5/3$。
+\end{bogussolution}
+
+这个解法开头很巧妙，创造了分解因式的条件，可约去该因式时可能除以 $0$，从而漏掉一个可能的解。下面是两种正确的解法。
+
+\textit{解法一：盯住要求的量。}要求 $x$ 与 $y$ 的比，就令 $r=x/y$，于是 $x=ry$。所给方程化为
+\[
+  6(ry)^2+(ry)y=15y^2.
+\]
+由于 $y$ 不为零，可以两边同除以 $y^2$，得 $6r^2+r=15$。移项并分解因式后得到 $(3r+5)(2r-3)=0$，所以 $r=-5/3$ 或 $r=3/2$。
+
+\textit{解法二：把二次式分解因式。}两边都减去 $15y^2$，得 $6x^2+xy-15y^2=0$。尽管 $6x^2+xy-15y^2$ 含有两个变量，仍可以把它看作二次式，其中 $x$ 是变量，$y$ 是常数。如果一时看不出怎样分解，可以先看一个相关的简单问题。
+
+\begin{concept}
+遇到不会解的问题，试着把它和已经会解的问题联系起来。
+\end{concept}
+
+令 $y=1$，得到 $6x^2+x-15$，可将它分解为 $(2x-3)(3x+5)$。
+
+回到 $6x^2+xy-15y^2$，可以看出 $6x^2+x-15$ 相当于去掉了其中的 $y$。也许在 $6x^2+x-15$ 的因式中把 $y$「添回去」，就能得到原式的因式分解。来试一试。
+\[
+  (2x-3y)(3x+5y)=2x(3x+5y)-3y(3x+5y)=6x^2+xy-15y^2.
+\]
+成功了！$6x^2+xy-15y^2=(2x-3y)(3x+5y)$。由 $(2x-3y)(3x+5y)=0$ 得 $x/y=3/2$ 或 $x/y=-5/3$，与前面的结果相同。\qedhere
+\end{solution}
+
+下面这个例子说明，因式分解也能帮助我们解更复杂的方程。
+
+\begin{solution}{quadratic-integer-powers}
+若整数 $a$ 和 $b$ 满足 $a^b=1$，则下列情形至少有一种成立。
+\begin{itemize}
+  \item \emph{$b=0$ 且 $a\ne0$。}任何非零数的 $0$ 次幂都等于 $1$。所以，若 $x+2=0$ 且 $x^2-x-1$ 不为零，则 $x$ 是原方程的解。解 $x+2=0$ 得 $x=-2$，此时 $x^2-x-1=5$。所以 $x=-2$ 是一个解。
+  \item \emph{$a=1$。}$1$ 的任何次幂都等于 $1$。若 $x^2-x-1=1$，移项后分解因式，得 $(x-2)(x+1)=0$。所以 $x=2$ 和 $x=-1$ 都是解。
+  \item \emph{$a=-1$ 且 $b$ 是偶数。}若 $x^2-x-1=-1$，移项后分解因式，得 $x(x-1)=0$，所以要考察 $x=0$ 和 $x=1$。当 $x=0$ 时，$(x^2-x-1)^{x+2}=(-1)^2=1$，所以 $x=0$ 是一个解。当 $x=1$ 时，$(x^2-x-1)^{x+2}=(-1)^3=-1$，所以 $x=1$ 不是解。
+\end{itemize}
+一共有 $4$ 个整数解，分别是 $-2$、$-1$、$0$ 和 $2$。\qedhere
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+将下列各二次式分解因式，并求出它们的根。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2+19x+90$
+  \item $2y^2-15y+18$
+  \columnbreak
+  \item $6a^2+13a-8$
+  \item $7x^2+296x-215$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+解下列各方程。
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $3x^4+26=19x^2$
+  \item $x+\dfrac{679}{x}=104$
+  \item $\sqrt{x^2+x-7}=\sqrt{x-3}$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+已知 $a^2+4b^2=4ab$，求 $a/b$ 的所有可能值。
+\end{exercise}
+
+\begin{exercise}
+改正问题~\ref{prob:quadratic-factor-ratio} 中的错误解法，把方程 $3x(2x-3y)=-5y(2x-3y)$ 化成容易分解因式的形式。
+\end{exercise}
+
+\begin{exercise}
+解方程 $(x^4-11x^3+24x^2)-(4x^2-44x+96)=0$。
+\end{exercise}

@@ -1,0 +1,107 @@
+% 第一章前的拓展。原书第 xvii–xviii 页（PDF 第 18–19 页）。
+\clearpage
+\markboth{}{}
+\pdfbookmark[0]{章首图案的来历}{algebra-chapter-banners}
+\begingroup
+\AlgebraChineseLabels
+\tikzset{rule 110 outline/.style={draw=AlgebraDark,line width=.35pt}}
+
+% 分别指定网格行数、已填色的行数和格内标记。
+\newcommand{\RuleOneTenGrid}[3]{%
+  \par\smallskip
+  {\centering
+  \begin{tikzpicture}[x=.035\linewidth,y=.035\linewidth,step=.035\linewidth]
+    \foreach \row/\columns in {
+      0/{13},1/{12,13},2/{11,12,13},3/{10,11,13},4/{9,10,11,12,13},
+      5/{8,9,13},6/{7,8,9,12,13},7/{6,7,9,11,12,13},
+      8/{5,6,7,8,9,10,11,13},9/{4,5,11,12,13}}{%
+      \ifnum\row<#2\relax
+        \foreach \column in \columns
+          \fill[AlgebraDark] (\column,{-\row}) rectangle ++(1,-1);
+      \fi
+    }
+    \draw[rule 110 outline] (0,{-#1}) grid (25,0);
+    #3%
+  \end{tikzpicture}\par}%
+  \smallskip
+}
+
+% 八个三元胞组合。参数为 1 时，补画下一代对应的元胞。
+\newcommand{\RuleOneTenCases}[1]{%
+  \par\smallskip
+  {\centering
+  \begin{tikzpicture}[x=.035\linewidth,y=.035\linewidth,step=.035\linewidth]
+    \foreach \letter/\panel/\leftbit/\middlebit/\rightbit/\result in {
+      A/0/1/1/1/0,B/1/1/1/0/1,C/2/1/0/1/1,D/3/1/0/0/0,
+      E/4/0/1/1/1,F/5/0/1/0/1,G/6/0/0/1/1,H/7/0/0/0/0}{%
+      \begin{scope}[shift={({3.45*\panel},0)}]
+        \draw[rule 110 outline] (0,0) rectangle (3.25,3.3);
+        \node[font=\small] at (1.625,2.86) {\letter};
+        \foreach \bit [count=\column from 0] in {\leftbit,\middlebit,\rightbit}{%
+          \ifnum\bit=1\relax
+            \fill[AlgebraDark] ({.125+\column},1.35) rectangle ++(1,1);
+          \fi
+        }
+        \draw[rule 110 outline,shift={(.125,1.35)}] (0,0) grid (3,1);
+        \ifnum#1=1\relax
+          \ifnum\result=1\relax
+            \fill[AlgebraDark] (1.125,.35) rectangle ++(1,1);
+          \fi
+          \draw[rule 110 outline] (1.125,.35) rectangle ++(1,1);
+        \fi
+      \end{scope}
+    }
+  \end{tikzpicture}\par}%
+  \smallskip
+}
+
+\begin{algebraextra}
+\setlength{\parindent}{2em}
+原书各章的章首图案由一种通常称为\textbf{\mbox{规则 110}}的\textbf{元胞自动机}生成。元胞自动机由排成网格的元胞组成，其中一些元胞在初始时被赋予数值。元胞自动机还有一组规则，用来确定后续元胞的取值。我们以规则~110 为例，来详细说明。
+
+在规则~110 中，每一\textbf{代}元胞都排成一行，每个元胞的取值只能是 $1$ 或 $0$。取值为 $0$ 的元胞涂成白色，取值为 $1$ 的元胞涂成黑色。假设初始一代是一行向两端无限延伸的元胞，只有一个元胞是黑色的，其余都是白色的。下面截取其中包含黑色元胞的一小段。
+
+\RuleOneTenGrid{1}{1}{}
+
+元胞自动机的下一代排在下一行。这一行中每个元胞的取值，由上一行中位于它正上方及其左右两侧的三个元胞的取值决定。三个连续元胞共有 $2^3=8$ 种取值组合，我们将它们依次记为 A 至 H。
+
+\RuleOneTenCases{0}
+
+要给元胞自动机制定规则，只需规定每种三元胞组合会生成怎样的元胞。下图给出了规则~110 的定义。
+
+\RuleOneTenCases{1}
+
+例如，组合 A 表明，如果某一代有三个连续的黑色元胞，那么下一代中位于中间那个黑色元胞正下方的元胞就是白色的（也就是取值为 $0$）。黑色元胞取值为 $1$，白色元胞取值为 $0$，所以把上面八种组合的结果按顺序读出来，就得到 $01101110$。将它作为二进制数计算，可得 $(01101110)_2=110$。这就是规则~110 得名的由来。
+
+现在把规则~110 用到初始一代，看看会发生什么。
+
+\RuleOneTenGrid{2}{1}{%
+  \foreach \celllabel in {1,2,3}
+    \node[font=\small,inner sep=0pt] at ({11.5+\celllabel},-1.5) {(\celllabel)};
+}
+
+第二代的大多数元胞都位于第一代三个白色元胞的下方。按组合 H 的规则，这些元胞一定是白色的。第二代里只有三个元胞的上方并非全是白色元胞，图中已标出 (1)、(2) 和 (3)。从左往右看，(1) 上方的元胞是白、白、黑，所以按组合 G 的规则，(1) 是黑色的。同样，(2) 上方是白、黑、白，所以按组合 F 的规则，把 (2) 涂成黑色。最后，(3) 上方是黑、白、白，所以按组合 D 的规则，(3) 是白色的。
+\end{algebraextra}
+
+\clearpage
+\begin{algebraextra}
+\emph{……接上页}
+
+\setlength{\parindent}{2em}
+第二代里其余的元胞都是白色的，因此前两代如下图所示。
+
+\RuleOneTenGrid{2}{2}{}
+
+（同样，每一代都向左右无限延伸。不过图外的元胞都是白色的，也就没什么看头了。）
+
+照此继续推演，就得到了接下来的 $10$ 代。
+
+\RuleOneTenGrid{10}{10}{}
+
+{\small\textbf{译者注：}图中的 $10$ 行从初始一代画起，前两行与上图相同。\par}
+
+原书各章的章首图案取自规则~110 后续各代的不同片段。数学家和计算机科学家对规则~110 做过深入研究。\textbf{斯蒂芬·沃尔夫勒姆}猜想规则~110 具有\textbf{图灵完备性}。粗略地说，这意味着可以借助规则~110 模拟任何可能的计算机的运算逻辑。与沃尔夫勒姆合作期间，\textbf{马修·库克}证明了这个猜想。该证明发表于 $2004$ 年的 \mbox{\emph{Complex Systems}}。
+
+在原书第 vi 页所列的网站上，你可以找到通往更多网页的链接，既有元胞自动机的一般介绍，也有专门讨论规则~110 的资料，其中许多图像展示了规则~110 的复杂结构。
+\end{algebraextra}
+\endgroup

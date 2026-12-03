@@ -1,0 +1,67 @@
+% 3.5 小结。原书第 74–75 页（PDF 第 93–94 页）。
+\label{sec:complex-summary}
+\begingroup
+\setlength{\parindent}{2em}
+\tcbset{algebra box/.append style={unbreakable}}
+
+形如 $a+bi$ 的数称为\textbf{复数}，其中 $a$ 和 $b$ 都是实数，且 $i^2=-1$。
+
+\begin{definitions}
+设复数为 $a+bi$，其中 $a$ 和 $b$ 都是实数。有关定义如下。
+\par\setlength{\parskip}{5pt plus 1pt}%
+\AlgebraCalloutItem{$a$ 称为 $a+bi$ 的\textbf{实部}，$b$ 称为它的\textbf{虚部}。我们用 $\operatorname{Re}(z)$ 和 $\operatorname{Im}(z)$ 分别表示复数 $z$ 的实部和虚部。所以，若 $z=a+bi$，则 $\operatorname{Re}(z)=a$，$\operatorname{Im}(z)=b$。}
+\AlgebraCalloutItem{$a+bi$ 的\textbf{共轭复数}是 $a-bi$，记作 $\overline{a+bi}$。}
+\AlgebraCalloutItem{$a+bi$ 的\textbf{模}定义为 $\sqrt{a^2+b^2}$，记作 $\lvert a+bi\rvert$。}
+\end{definitions}
+
+两个复数相加时，实部与实部相加，虚部与虚部相加。
+\[
+  (a+bi)+(c+di)=a+c+bi+di=(a+c)+(b+d)i.
+\]
+
+两个复数相乘时，可以利用分配律和 $i^2=-1$ 进行计算。
+\[
+  (a+bi)(c+di)=(ac-bd)+(ad+bc)i.
+\]
+
+对每个复数 $z=a+bi$，$z\overline z=a^2+b^2$ 都是实数。利用这一点，可以把两个复数的商写成一个复数。
+\[
+  \frac{w}{z}=\frac{w\overline z}{z\overline z}=\frac{w\overline z}{\lvert z\rvert^2}.
+\]
+
+{\small\textbf{译者注：}上式要求 $z\ne0$。\par}
+
+若 $a+bi=c+di$，其中 $a$、$b$、$c$ 和 $d$ 都是实数，则 $a=c$，$b=d$。换句话说，两个复数相等，当且仅当它们的实部相等且虚部相等。
+
+\begin{concept}
+一般来说，遇到涉及复数 $z$ 的问题，可以试着把 $z$ 写成 $a+bi$，再用 $a$ 和 $b$ 来表述问题。
+\end{concept}
+
+对任意复数 $w$ 和 $z$，都有以下关系。
+\begin{enumerate}[label=(\roman*),leftmargin=2.7em,itemsep=5pt plus 1pt]
+  \item $\overline{z+w}=\overline z+\overline w$。
+  \item $\overline{zw}=\overline z\cdot\overline w$。
+  \item $\overline{\overline z}=z$。
+  \item $z\overline z=\lvert z\rvert^2$。
+  \item $\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$。
+  \item $\operatorname{Re}(z)=\dfrac{z+\overline z}{2}$，且 $\operatorname{Im}(z)=\dfrac{z-\overline z}{2i}$。
+\end{enumerate}
+
+\ChapterThreeGraphBeside[.36\linewidth]{\ChapterThreeCoordinates}{%
+一个复数可以用\textbf{复平面}上的一个点来表示。和直角坐标平面一样，复平面有两条坐标轴，分别是表示实部的\textbf{实轴}和表示虚部的\textbf{虚轴}。因此，复数 $x+yi$ 对应于直角坐标平面上的点 $(x,y)$。右图在复平面上标出了 $1+2i$、$-5-3i$ 和 $2-4i$。正如我们可以在直角坐标平面上画出关于两个实变量的方程的图形，也可以在复平面上画出关于一个复变量的方程的图形。
+}
+
+复数的模也有几何意义。对任意复数 $w$ 和 $z$，$\lvert z\rvert$ 等于复平面上 $z$ 到原点的距离，$\lvert w-z\rvert$ 等于复平面上 $w$ 与 $z$ 之间的距离。
+
+\par\Needspace{7\baselineskip}
+\SummaryTopic{解题策略}
+\begin{concept}
+\setlength{\parskip}{5pt plus 1pt}%
+\AlgebraCalloutItem{因式分解等代数变形可以简化一些计算。}
+\AlgebraCalloutItem{从具体例子入手，常常能发现一般规律。}
+\AlgebraCalloutItem{研究 $\lvert z\rvert^2$ 往往比直接研究 $\lvert z\rvert$ 更方便，因为平方可以去掉 $\lvert z\rvert$ 定义中的根号。}
+\AlgebraCalloutItem{许多复数概念既有代数意义，也有鲜明的几何意义。}
+\end{concept}
+
+\endgroup
+

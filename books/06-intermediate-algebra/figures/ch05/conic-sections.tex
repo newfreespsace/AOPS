@@ -1,0 +1,88 @@
+% 原书第 106 页的四幅截面图，从左到右为抛物线、圆、椭圆、双曲线。
+% 双圆锥满足 x^2+y^2=z^2，图中截取 |z|<=1 的部分。
+\begingroup
+\pgfmathsetmacro{\conicDepth}{.32}
+\pgfmathsetmacro{\conicHeight}{sqrt(1-\conicDepth^2)}
+\pgfmathsetmacro{\conicTangent}{asin(\conicDepth/\conicHeight)}
+
+\newcommand\DrawDoubleCone{%
+  \shade[left color=AlgebraTeal!80!AlgebraDark,right color=AlgebraTeal!27]
+    (0,0) -- plot[variable=\rimAngle,domain={180-\conicTangent}:{360+\conicTangent},samples=45]
+      ({cos(\rimAngle)},{-\conicHeight+\conicDepth*sin(\rimAngle)}) -- cycle;
+  \shade[left color=AlgebraTeal!80!AlgebraDark,right color=AlgebraTeal!27]
+    (0,0) -- ({-cos(\conicTangent)},{\conicHeight-\conicDepth*sin(\conicTangent)})
+          -- ({cos(\conicTangent)},{\conicHeight-\conicDepth*sin(\conicTangent)}) -- cycle;
+  \shade[left color=AlgebraTeal!40,right color=AlgebraTeal!14]
+    (0,\conicHeight) ellipse[x radius=1cm,y radius=\conicDepth cm];
+}
+
+% u,v 为旋转后的水平坐标。图上横坐标取 x，纵坐标为深度 y 和高度 z 的线性组合。
+\newcommand\ConicX[2]{cos(\planeAngle)*(#1)-sin(\planeAngle)*(#2)}
+\newcommand\ConicY[3]{\conicDepth*(sin(\planeAngle)*(#1)+cos(\planeAngle)*(#2))+\conicHeight*(#3)}
+\newcommand\ConicPoint[3]{%
+  ({\ConicX{#1}{#2}},{\ConicY{#1}{#2}{#3}})%
+}
+\newcommand\TiltedPlaneHeight[1]{\planeOffset+\planeSlope*(#1)}
+\newcommand\TiltedPlanePoint[2]{\ConicPoint{#1}{#2}{\TiltedPlaneHeight{#1}}}
+\newcommand\DrawTiltedPlane[4]{%
+  \path[cutting plane] \TiltedPlanePoint{#1}{#3} -- \TiltedPlanePoint{#2}{#3}
+    -- \TiltedPlanePoint{#2}{#4} -- \TiltedPlanePoint{#1}{#4} -- cycle;
+}
+\newcommand\DrawConicPlot[5]{%
+  \draw[conic section] plot[variable=\curveParameter,domain=#1,samples=#2]
+    ({\ConicX{#3}{#4}},{\ConicY{#3}{#4}{#5}});
+}
+\newcommand\DrawTiltedConic[4]{\DrawConicPlot{#1}{#2}{#3}{#4}{\TiltedPlaneHeight{#3}}}
+
+\begin{tikzpicture}[
+  cutting plane/.style={fill=AlgebraTeal!34,fill opacity=.62,draw=AlgebraTeal!45,line width=.3pt},
+  conic section/.style={draw=AlgebraDark,line width=.72pt,line cap=round,line join=round}]
+  \begin{scope}
+    \DrawDoubleCone
+    \def\planeAngle{82}
+    \def\planeOffset{.5}
+    \def\planeSlope{1}
+    % z=h+u gives u=(v^2-h^2)/(2h). Stop at the rim z=1.
+    \pgfmathsetmacro{\rimV}{sqrt(2*\planeOffset-\planeOffset^2)}
+    \DrawTiltedPlane{-.59}{.62}{-1}{1}
+    \DrawTiltedConic{-\rimV:\rimV}{49}
+      {((\curveParameter)^2-\planeOffset^2)/(2*\planeOffset)}{\curveParameter}
+  \end{scope}
+
+  \begin{scope}[xshift=2.6cm]
+    \DrawDoubleCone
+    \def\planeAngle{25}
+    \def\planeOffset{.65}
+    \def\planeSlope{0}
+    \DrawTiltedPlane{-.82}{.82}{-.82}{.82}
+    \DrawTiltedConic{0:360}{65}{\planeOffset*cos(\curveParameter)}{\planeOffset*sin(\curveParameter)}
+  \end{scope}
+
+  \begin{scope}[xshift=5.2cm]
+    \DrawDoubleCone
+    \def\planeAngle{25}
+    \def\planeOffset{.46}
+    \def\planeSlope{.48}
+    % Completing the square in u^2+v^2=(h+ku)^2 gives the center and semiaxes.
+    \pgfmathsetmacro{\ellipseU}{\planeOffset/(1-\planeSlope^2)}
+    \pgfmathsetmacro{\ellipseV}{\planeOffset/sqrt(1-\planeSlope^2)}
+    \DrawTiltedPlane{-.62}{.98}{-.82}{.82}
+    \DrawTiltedConic{0:360}{65}{\ellipseU*(\planeSlope+cos(\curveParameter))}{\ellipseV*sin(\curveParameter)}
+  \end{scope}
+
+  \begin{scope}[xshift=7.8cm]
+    \DrawDoubleCone
+    \def\planeAngle{35}
+    \def\planeOffset{.43}
+    % u=h gives the two branches z=+-sqrt(h^2+v^2).
+    \pgfmathsetmacro{\rimV}{sqrt(1-\planeOffset^2)}
+    \path[cutting plane] \ConicPoint{\planeOffset}{-1.03}{-1.1} -- \ConicPoint{\planeOffset}{1.03}{-1.1}
+      -- \ConicPoint{\planeOffset}{1.03}{1.1} -- \ConicPoint{\planeOffset}{-1.03}{1.1} -- cycle;
+    \foreach \branch in {-1,1}{%
+      \DrawConicPlot{-\rimV:\rimV}{49}{\planeOffset}{\curveParameter}
+        {\branch*sqrt(\planeOffset^2+(\curveParameter)^2)}
+    }
+  \end{scope}
+\end{tikzpicture}%
+\endgroup
+\endinput

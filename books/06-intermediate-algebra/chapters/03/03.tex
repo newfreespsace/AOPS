@@ -1,0 +1,270 @@
+% 3.3 实部和虚部。原书第 65–70 页（PDF 第 84–89 页）。
+\label{sec:complex-real-imaginary}
+\begingroup
+\setlength{\parindent}{2em}
+\setlength{\multicolsep}{3pt}
+\tcbset{algebra box/.append style={unbreakable}}
+
+\Problems
+
+\begin{problem}{complex-conjugate-operations}
+设 $z$ 和 $w$ 都是复数。
+\begin{problemparts}
+  \item 设 $z=a+bi$，$w=c+di$，其中 $a$、$b$、$c$、$d$ 都是实数。证明 $\overline{z+w}=\overline z+\overline w$。
+  \item 证明 $\overline{zw}=\overline z\cdot\overline w$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-conjugate-identities}
+\begin{problemparts}
+  \item 证明对任意复数 $z$，都有 $\overline{\overline z}=z$。
+  \item 证明 $\overline z=z$ 当且仅当 $z$ 是实数。
+  \item 证明 $\overline z=-z$ 当且仅当 $z$ 是虚数。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-modulus-identities}
+\begin{problemparts}
+  \item 证明对任意复数 $z$，都有 $z\overline z=\lvert z\rvert^2$。
+  \item 证明对任意复数 $z$ 和 $w$，都有 $\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-conjugate-equation}
+求解关于 $z$ 的方程 $z+2\overline z=6-4i$。
+\end{problem}
+
+\begin{problem}{complex-square-roots}
+本题要求出满足 $z^2=21-20i$ 的所有复数 $z$。
+\begin{problemparts}
+  \item 将 $z=a+bi$ 代入所给的方程，写出关于 $a$ 和 $b$ 的方程组。
+  \item 从其中一个方程解出 $b$，用 $a$ 表示，再把所得表达式代入另一个方程。
+  \item 求解 (b) 中得到的方程，找出 $a$ 的所有可能取值。\mbox{\textbf{提示：}90}
+  \item 求满足 $z^2=21-20i$ 的所有复数 $z$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-modulus-equation}
+本题要求出满足 $z+\lvert z\rvert=2+8i$ 的复数 $z$ 的模。
+\begin{problemparts}
+  \item 令 $r=\lvert z\rvert$。用 $r$ 表示 $z$。
+  \item $z$ 的实部是多少？虚部是多少？求 $\lvert z\rvert$。
+  \item 令 $z=a+bi$，再解一次这道题。
+\end{problemparts}
+\ProblemSource{AHSME}
+\end{problem}
+
+\par\Needspace{10\baselineskip}
+\addvspace{4pt}
+{\color{AlgebraDark}\hrule height .65pt \vskip 1.3pt \hrule height .35pt}
+\nobreak\vspace{4pt}
+
+\begin{solution}{complex-conjugate-operations}[
+设 $z$ 和 $w$ 都是复数。
+\begin{problemparts}
+  \item 证明 $\overline{z+w}=\overline z+\overline w$。
+  \item 证明 $\overline{zw}=\overline z\cdot\overline w$。
+\end{problemparts}
+]
+设 $z=a+bi$，$w=c+di$，其中 $a$、$b$、$c$、$d$ 都是实数。
+\begin{problemparts}
+  \item 由于 $z+w=a+bi+c+di=(a+c)+(b+d)i$，所以 $z+w$ 的共轭复数为
+  \[
+    \overline{z+w}=\overline{(a+c)+(b+d)i}=(a+c)-(b+d)i.
+  \]
+  同样，$z$ 的共轭复数为 $\overline z=a-bi$，$w$ 的共轭复数为 $\overline w=c-di$。两者相加得
+  $a-bi+c-di=(a+c)-(b+d)i$。因此 $\overline{z+w}=\overline z+\overline w$。
+
+  \item 我们有
+  \[
+    zw=(a+bi)(c+di)=ac+adi+bci+bdi^2=(ac-bd)+(ad+bc)i,
+  \]
+  所以 $zw$ 的共轭复数为 $\overline{zw}=(ac-bd)-(ad+bc)i$。另外，
+  \[
+    \overline z\cdot\overline w=(a-bi)(c-di)=ac-adi-bci+bdi^2=(ac-bd)-(ad+bc)i,
+  \]
+  因此 $\overline{zw}=\overline z\cdot\overline w$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+对任意复数 $w$ 和 $z$，都有 $\overline{w+z}=\overline w+\overline z$ 和 $\overline{wz}=\overline w\cdot\overline z$。
+\end{important}
+
+在第 8.2 节讨论多项式的非实根时，我们还会用到这两个重要关系。
+
+\par\Needspace{10\baselineskip}
+\begin{solution}{complex-conjugate-identities}
+设 $z=a+bi$，其中 $a$ 和 $b$ 都是实数。
+\begin{problemparts}
+  \item 因为 $\overline z=a-bi$，所以 $\overline{\overline z}=\overline{a-bi}=a+bi=z$。
+
+  \item 因为 $\overline z=a-bi$，方程 $\overline z=z$ 可以写成 $a-bi=a+bi$。两边减去 $a$，得到 $-bi=bi$。因此 $2bi=0$，从而 $b=0$。于是 $z=a+bi=a+0i=a$，所以 $z$ 是实数。这就证明了「只有当 $z$ 是实数时，才有 $\overline z=z$」。
+
+  证明还没有结束！我们刚刚只证明了从 $\overline z=z$ 可以推出 $z$ 是实数（也就是说，$z$ 是实数是 $\overline z=z$ 的必要条件）。还需要证明每个实数都满足 $\overline z=z$（也就是说，$z$ 是实数是 $\overline z=z$ 的充分条件）。
+
+  为了证明只要 $z$ 是实数就有 $\overline z=z$，设 $z=a$，其中 $a$ 是实数。于是 $\overline z=\overline a=a$，所以当 $z$ 是实数时，$\overline z=z$。
+
+  \begin{important}
+  设 $A$ 和 $B$ 是两个数学命题。「$A$ 当且仅当 $B$」表示以下两个命题都成立。
+  \par
+  \AlgebraCalloutItem{若 $A$ 成立，则 $B$ 也成立。}
+  \AlgebraCalloutItem{若 $B$ 成立，则 $A$ 也成立。}
+  \end{important}
+
+  可见，证明「当且仅当」命题需要把两个方向都证明。
+
+  \item 因为 $\overline z=a-bi$，方程 $\overline z=-z$ 可以写成 $a-bi=-a-bi$。两边加上 $bi$，得到 $a=-a$，所以 $a=0$。因此 $z=a+bi=bi$，即 $z$ 是虚数。这就证明了「只有当 $z$ 是虚数时，才有 $\overline z=-z$」。
+
+  和 (b) 一样，这也是一个「当且仅当」命题。我们还要证明只要 $z$ 是虚数，就有 $\overline z=-z$。设 $z=bi$，则 $\overline z=\overline{bi}=-bi=-z$，得证。\qedhere
+\end{problemparts}
+\end{solution}
+
+{\small\textbf{译者注：}第 (c) 问沿用原书导言的约定，其中「虚数」指实部为零的复数，包含 $z=0$。按中文高中教材的常用术语，结论可表述为「$\overline z=-z$ 当且仅当 $z$ 为纯虚数或 $0$」。\par}
+
+\par\Needspace{10\baselineskip}
+\begin{solution}{complex-modulus-identities}
+设 $z=a+bi$，$w=c+di$，其中 $a$、$b$、$c$、$d$ 都是实数。
+\begin{problemparts}
+  \item 因为 $\overline z=a-bi$，所以
+  \[
+    z\overline z=(a+bi)(a-bi)=a^2+b^2=\bigl(\sqrt{a^2+b^2}\bigr)^2=\lvert a+bi\rvert^2=\lvert z\rvert^2.
+  \]
+
+  \begin{algebraextra}
+  1806 年，会计员让-罗贝尔·阿尔冈发表了他对复数的几何解释。由于他并非职业数学家，他借助自己对图书销售行业的了解，将这项成果公之于众。他的著作有一份传到了数学家勒让德手中。勒让德转寄了一份给弗朗索瓦·弗朗赛，但两人都查不出作者是谁。阿尔冈似乎漏署了自己的姓名！
+
+  弗朗索瓦·弗朗赛去世后，他的弟弟雅克·弗朗赛在兄长的遗稿中发现了阿尔冈的书。随后，雅克·弗朗赛在 1813 年发表了一篇关于复数几何表示的文章。他在文中说明这一想法来自一位不知名的数学家。阿尔冈于是公开了自己的身份，他的成果也得到了承认。因此，现在有人把复平面称为\textbf{阿尔冈平面}，把在这个平面上表示复数关系的图称为\textbf{阿尔冈图}。
+  \end{algebraextra}
+
+  \item 首先，$zw=(a+bi)(c+di)=ac-bd+(ad+bc)i$，所以
+  \[
+    \lvert zw\rvert=\lvert ac-bd+(ad+bc)i\rvert.
+  \]
+  接下来利用 $\lvert r+si\rvert=\sqrt{r^2+s^2}$ 对任意实数 $r$、$s$ 都成立这一事实。这里取 $r=ac-bd$，$s=ad+bc$，得
+  \begin{align*}
+    \lvert zw\rvert
+      &=\lvert ac-bd+(ad+bc)i\rvert=\sqrt{(ac-bd)^2+(ad+bc)^2}\\
+      &=\sqrt{a^2c^2-2abcd+b^2d^2+a^2d^2+2abcd+b^2c^2}\\
+      &=\sqrt{a^2c^2+a^2d^2+b^2c^2+b^2d^2}\\
+      &=\sqrt{a^2(c^2+d^2)+b^2(c^2+d^2)}\\
+      &=\sqrt{(a^2+b^2)(c^2+d^2)}\\
+      &=\sqrt{a^2+b^2}\sqrt{c^2+d^2}\\
+      &=\lvert a+bi\rvert\lvert c+di\rvert=\lvert z\rvert\lvert w\rvert.
+  \end{align*}
+  稍作变形，也可以用 (a) 的结论来证明这一问。
+  \[
+    \lvert zw\rvert^2=(zw)(\overline{zw})
+    =zw\overline z\cdot\overline w=(z\overline z)(w\overline w)
+    =\lvert z\rvert^2\lvert w\rvert^2.
+  \]
+  由于模都是非负数，所以 $\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+对任意复数 $z$ 和 $w$，都有 $z\overline z=\lvert z\rvert^2$ 和 $\lvert zw\rvert=\lvert z\rvert\lvert w\rvert$。
+\end{important}
+
+\begin{solution}{complex-conjugate-equation}
+令 $z=a+bi$，其中 $a$ 和 $b$ 为实数，所给方程可写成 $(a+bi)+2(a-bi)=6-4i$。化简左边，得到 $3a-bi=6-4i$。两个复数相等，当且仅当它们的实部相等、虚部也相等，所以 $3a=6$，$-b=-4$。解得 $a=2$、$b=4$，所以 $z=a+bi=2+4i$。\qedhere
+\end{solution}
+
+\par\Needspace{8\baselineskip}
+\begin{solution}{complex-square-roots}[求满足 $z^2=21-20i$ 的所有复数 $z$。]
+我们也许会先对方程两边开平方，写出 $z=\pm\sqrt{21-20i}$。可是，$\sqrt{21-20i}$ 到底表示什么呢？实值函数 $f(x)=\sqrt{x}$ 只在 $x\ge0$ 时有定义。当 $x\ge0$ 时，$\sqrt{x}$ 表示平方等于 $x$ 的那个非负数。这个定义没法直接给出非实数的平方根。我们可以先找出平方等于 $21-20i$ 的复数。
+
+令 $z=a+bi$，则 $(a+bi)^2=21-20i$。展开左边得
+\[
+  a^2-b^2+2abi=21-20i.
+\]
+由于 $a$ 和 $b$ 都是实数，比较两边的实部得 $a^2-b^2=21$，比较虚部得 $2ab=-20$。由 $2ab=-20$ 解得 $b=-10/a$。将它代入 $a^2-b^2=21$，得到
+\[
+  a^2-\frac{100}{a^2}=21.
+\]
+两边同乘 $a^2$，可得 $a^4-21a^2-100=0$。令 $c=a^2$，就得到一元二次方程 $c^2-21c-100=0$，其根为 $25$ 和 $-4$。由于 $a$ 为实数且 $c=a^2$，所以 $c$ 不能取 $-4$。
+
+因此 $c=a^2=25$，即 $a=\pm5$。由 $b=-10/a$ 可知，$a=5$ 时 $b=-2$，$a=-5$ 时 $b=2$。所以 $z$ 的两个可能取值为 $\pm(5-2i)$。\qedhere
+\end{solution}
+
+找到平方等于 $21-20i$ 的两个复数后，就能体会定义 $\sqrt{21-20i}$ 的困难了。$5-2i$ 和 $-5+2i$，究竟该取哪一个作为这个平方根呢？我们不能简单地把一个叫作「正的」，另一个叫作「负的」。
+
+正因为有这些困难，我们尽量少用 $\sqrt{21-20i}$ 这样的写法，通常只说「平方等于 $21-20i$ 的数」。有时把这两个数合称为 $21-20i$ 的「两个平方根」，也可以称其中任意一个为 $21-20i$ 的「一个平方根」。但一般不会从中挑出一个记作 $\sqrt{21-20i}$，就像我们规定 $\sqrt{25}=5$ 那样。
+
+试着定义 $\sqrt{-81}$ 也会遇到同样的困难。例如，$9i$ 和 $-9i$，哪一个才是这个平方根呢？不过，正如问题 \ref{prob:complex-square-equation} 所示，解 $z^2=-81$ 这类方程时，偶尔会遇到 $\sqrt{-81}$ 这样的写法。这时根式前面应加上 $\pm$，写成 $z=\pm\sqrt{-81}$。这里指的是 $-81$ 的两个平方根，也就是平方等于 $-81$ 的两个数。
+
+\par\Needspace{8\baselineskip}
+\begin{solution}{complex-modulus-equation}[复数 $z$ 满足 $z+\lvert z\rvert=2+8i$。求 $\lvert z\rvert$。\ProblemSource{AHSME}]
+\emph{解法一：盯住要求的量。}所求的是 $\lvert z\rvert$，而方程里也有 $\lvert z\rvert$，于是令 $\lvert z\rvert=r$。这样就有 $z=2+8i-\lvert z\rvert=(2-r)+8i$。从这种写法可以看出，$z$ 的实部是 $2-r$，虚部是 $8$，所以
+\[
+  \lvert z\rvert^2=(2-r)^2+8^2=r^2-4r+68.
+\]
+
+\begin{concept}
+研究 $\lvert z\rvert^2$ 往往比直接研究 $\lvert z\rvert$ 更方便，因为平方可以去掉 $\lvert z\rvert$ 定义中的根号。
+\end{concept}
+
+又有 $\lvert z\rvert^2=r^2$，与上式合起来得到 $r^2=r^2-4r+68$。解得 $r=17$，所以 $\lvert z\rvert=17$。
+
+\emph{解法二：令 $z=a+bi$。}于是所给方程变为
+\[
+  a+bi+\sqrt{a^2+b^2}=2+8i.
+\]
+左边只有 $bi$ 这一项含有 $i$，所以 $b=8$。比较两边的实数项得 $a+\sqrt{a^2+64}=2$。将根式单独留在一边，得 $\sqrt{a^2+64}=2-a$。两边平方后得 $a^2+64=4-4a+a^2$，解得 $a=-15$。由于对方程 $\sqrt{a^2+64}=2-a$ 的两边做了平方，必须检验所得解是否为增根。代入可知它满足原方程，所以 $\lvert z\rvert=\lvert-15+8i\rvert=17$。\qedhere
+\end{solution}
+
+\par\Needspace{6\baselineskip}
+\Exercises
+
+\begin{exercise}
+求 $\lvert(10+24i)(8-6i)\rvert$，并避免直接算出乘积 $(10+24i)(8-6i)$。
+\end{exercise}
+
+\begin{exercise}
+证明 $\lvert z\rvert=\lvert\overline z\rvert$。
+\end{exercise}
+
+\begin{exercise}
+求解关于 $z$ 的方程 $3z+4\overline z=12-5i$。
+\end{exercise}
+
+\begin{exercise}
+解下列各方程。
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $z^2=2i$
+  \item $z^2=-5+12i$
+  \item $z^2=24-10i$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+设 $z=3+4i$，$w=5-12i$。计算下列各式。
+\begin{multicols}{4}
+\begin{problemparts}
+  \item $\left\lvert\dfrac{1}{z}\right\rvert$
+  \item $\dfrac{1}{\lvert z\rvert}$
+  \item $\left\lvert\dfrac{z}{w}\right\rvert$
+  \item $\dfrac{\lvert z\rvert}{\lvert w\rvert}$
+\end{problemparts}
+\end{multicols}
+比较 (a) 与 (b) 的结果，再比较 (c) 与 (d) 的结果。你发现了什么？（这里确实有规律可找！）证明你的发现对任意非零复数都成立。
+\end{exercise}
+
+\begin{exercise}
+求使 $z/\overline z$ 为下列各类数的所有复数 $z$。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item 实数。
+  \item 虚数。
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}*
+方程 $x^4-3x^3+5x^2-27x-36=0$ 有两个纯虚数解。求这两个解。\ProblemSource{ARML}\quad\mbox{\textbf{提示：}213}
+\end{exercise}
+
+\endgroup
+

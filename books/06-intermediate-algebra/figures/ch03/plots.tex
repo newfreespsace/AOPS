@@ -1,0 +1,142 @@
+% 复平面的图例。坐标使用复数的实部与虚部，纵横等距。
+\tikzset{chapter three plot/.style={x=.35cm,y=.35cm,algebra plot}}
+
+\newcommand{\ChapterThreeAxes}[4]{%
+  \draw[<->,algebra axis] (#1,0)--(#2,0) node[below right,inner sep=1pt] {$\mathrm{Re}$};
+  \draw[<->,algebra axis] (0,#3)--(0,#4) node[above left,inner sep=1pt] {$\mathrm{Im}$};
+}
+
+\NewDocumentCommand{\ChapterThreeGraphBeside}{s O{.32\linewidth} m +m}{%
+  \IfBooleanF{#1}{\par}\noindent
+  \begin{minipage}[t]{\dimexpr.96\linewidth-#2\relax}
+    \IfBooleanF{#1}{\vspace{0pt}}%
+    \setlength{\parskip}{\AlgebraParagraphSkip}%
+    \setlength{\parindent}{2em}%
+    #4%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{#2}
+    \vspace{0pt}\centering\AlgebraFitPlot{\linewidth}{#3}%
+  \end{minipage}\par
+}
+
+\newcommand{\ChapterThreeCoordinates}{%
+  \begin{tikzpicture}[chapter three plot]
+    \ChapterThreeAxes{-6}{6}{-5}{5}
+    \foreach \u in {-5,-4,-3,-2,-1,1,2,3,4,5}
+      \draw (\u,-.17)--(\u,.17);
+    \foreach \v in {-4,-3,-2,-1,1,2,3,4}
+      \draw (-.17,\v)--(.17,\v);
+    \foreach \u/\v/\placement/\labeltext in {
+      1/2/above right/{1+2i},-5/-3/below left/{-5-3i},2/-4/below right/{2-4i}}{%
+      \draw[dashed] (\u,0)--(\u,\v)--(0,\v);
+      \fill (\u,\v) circle[radius=1.25pt] node[\placement,inner sep=2pt] {$\labeltext$};
+    }
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreeReflections}{%
+  \begin{tikzpicture}[chapter three plot]
+    \AlgebraFunctionGrid{-5}{5}{-5}{5}
+    \ChapterThreeAxes{-5}{5}{-5}{5}
+    \foreach \u/\v/\placement/\offset/\labeltext in {
+      2/3/above/0/{z=2+3i},2/-3/below/1.15/{\overline z=2-3i},
+      -2/-3/below/-1.15/{-z=-2-3i}}{%
+      \fill (\u,\v) circle[radius=1.25pt];
+      \node[\placement,inner sep=2pt,fill=white]
+        at ({\u+\offset},{\v+.3*sign(\v)}) {$\labeltext$};
+    }
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreeAddition}{%
+  \begin{tikzpicture}[chapter three plot]
+    \ChapterThreeAxes{-2}{7}{-6}{6}
+    \draw (0,0)--(2,4)--(5,2)--(3,-2)--cycle;
+    \fill (2,4) circle[radius=1.25pt] node[above,xshift=6pt,inner sep=2pt] {$w=2+4i$};
+    \fill (5,2) circle[radius=1.25pt] node[above right,inner sep=2pt] {$w+z=(2+3)+(4-2)i$};
+    \fill (3,-2) circle[radius=1.25pt] node[below,inner sep=2pt] {$z=3-2i$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreeOriginDistance}{%
+  \begin{tikzpicture}[chapter three plot]
+    \ChapterThreeAxes{-2}{6}{-2}{6}
+    \draw (0,0)--(3,4)--(0,4);
+    \fill (3,4) circle[radius=1.25pt] node[above,inner sep=2pt] {$3+4i$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreePointDistance}{%
+  \begin{tikzpicture}[chapter three plot]
+    \ChapterThreeAxes{-8}{8}{-8}{8}
+    \draw (-2,7)--(-2,-5)--(3,-5)--cycle;
+    \fill (-2,7) circle[radius=1.25pt] node[left,inner sep=2pt] {$z=-2+7i$};
+    \fill (3,-5) circle[radius=1.25pt] node[below,inner sep=2pt] {$w=3-5i$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreeVerticalLine}{%
+  \begin{tikzpicture}[chapter three plot,baseline={(0,0)}]
+    \ChapterThreeAxes{-8}{8}{-8}{8}
+    \draw (6,-8)--(6,8);
+    \node[below,inner sep=2pt] at (0,-8) {$\operatorname{Re}(z)=6$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreeHorizontalLine}{%
+  \begin{tikzpicture}[chapter three plot,baseline={(0,0)}]
+    \ChapterThreeAxes{-8}{8}{-8}{8}
+    \draw (-8,{-sqrt(7)})--(8,{-sqrt(7)});
+    \node[below,inner sep=2pt] at (0,-8) {$\operatorname{Im}(z)=-\sqrt7$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreeSlopedLine}{%
+  \begin{tikzpicture}[chapter three plot]
+    \ChapterThreeAxes{-8}{8}{-8.4}{8.4}
+    \draw[<->] (.4,-8.4)--(8.15,{1.5*8.15-9});
+    \node[below,inner sep=2pt] at (0,-8.4)
+      {$3\operatorname{Re}(z)-2\operatorname{Im}(z)=18$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreeCircle}{%
+  \begin{tikzpicture}[chapter three plot,x=.25cm,y=.25cm]
+    \ChapterThreeAxes{-9}{9}{-9}{9}
+    \draw (2,1) circle[radius=6];
+    \draw[dashed] (2,1)--++(-70:6) node[midway,left,inner sep=2pt] {$c$};
+    \fill (2,1) circle[radius=1.25pt] node[above,inner sep=2pt] {$w$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ChapterThreeBisector}{%
+  \begin{tikzpicture}[chapter three plot]
+    \ChapterThreeAxes{-8}{8}{-8}{8}
+    \draw (-4.5,8)--({37/6},-8);
+  \end{tikzpicture}%
+}
+
+% 第 3.27 题。保留标记 z 和原书中两条穿过原点的线段。
+\newcommand{\ChapterThreeReviewReflections}{%
+  \begin{tikzpicture}[chapter three plot,x=.94cm,y=.94cm]
+    \ChapterThreeAxes{-2.5}{2.5}{-1.75}{1.75}
+    \draw (-1.7,-1.35)--(1.7,1.35) (-1.7,1.35)--(1.7,-1.35);
+    \foreach \u/\v in {-1.7/-1.35,-1.7/1.35,1.7/-1.35,1.7/1.35}
+      \fill (\u,\v) circle[radius=1.35pt];
+    \node[above right,inner sep=1pt] at (1.7,1.35) {$z$};
+  \end{tikzpicture}%
+}
+
+% 第 3.32 题。圆的半径为 1，点的位置按原图的比例重绘。
+\newcommand{\ChapterThreeReviewReciprocal}{%
+  \begin{tikzpicture}[chapter three plot,x=1.32cm,y=1.32cm]
+    \ChapterThreeAxes{-1.5}{1.5}{-1.53}{1.53}
+    \draw (0,0) circle[radius=1];
+    \foreach \u/\v/\placement/\labeltext in {
+      1.5/-.75/below right/A,-1.5/-.75/below left/B,
+      {8/15}/{-4/15}/below left/C,{8/15}/{4/15}/above left/D,
+      {-8/15}/{4/15}/above right/E,1.5/.75/above right/F}{%
+      \fill (\u,\v) circle[radius=1.35pt] node[\placement,inner sep=1pt] {$\labeltext$};
+    }
+  \end{tikzpicture}%
+}

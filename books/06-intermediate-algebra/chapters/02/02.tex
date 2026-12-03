@@ -1,0 +1,373 @@
+% 2.2 函数图像。
+\label{sec:graphing-functions}
+\begingroup
+\AlgebraChineseLabels
+\setlength{\parindent}{2em}
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch02/plots}
+
+\ChapterTwoGraphBeside{parabola}{%
+当一个方程中的变量只有 $x$、$y$ 或其中之一时，绘制这个方程的图像，就是在直角坐标平面上描出所有满足该方程的点 $(x,y)$。绘制函数 $f$ 的图像，就是绘制方程 $y=f(x)$ 的图像。例如，右图是函数 $f(x)=x^2$ 的图像。
+
+图像与 $x$ 轴的交点称为 \textbf{$x$ 轴交点}，图像与 $y$ 轴的交点称为 \textbf{$y$ 轴交点}。例如，$(0,0)$ 既是 $f(x)=x^2$ 的图像的 $x$ 轴交点，也是它的 $y$ 轴交点。（有些资料用“$x$ 轴截距”指图像与 $x$ 轴交点的横坐标，“$y$ 轴截距”也有类似的用法。在这些资料中，$f(x)=x^2$ 的图像在两条轴上的截距都会写成 $0$。）
+}
+
+本节复习怎样绘制函数图像、怎样从图像中获取函数的信息，以及怎样变换函数图像。
+
+\Problems
+
+\begin{problem}{chapter02-problem-8}
+画出下列各函数的图像，并找出各图像与 $x$ 轴和 $y$ 轴的交点。
+
+{\setlength{\multicolsep}{3pt}%
+\begin{multicols}{2}
+\begin{problemparts}
+\item $f(x)=(x-6)^2-4$
+
+\item $f(x)=4$
+
+\columnbreak
+\item $f(x)=\sqrt{x+5}-3$
+
+\item $f(x)=|x+2|+1$
+\end{problemparts}
+\end{multicols}}
+\end{problem}
+
+\begin{problem}{chapter02-problem-9}
+右图是 $y=f(x)$ 的图像。
+
+\ChapterTwoGraphBeside{segment-values}{%
+\begin{problemparts}
+\item 根据图像，$f(2)$ 等于多少？
+
+\item 根据图像，$a$ 取哪些值时 $f(a)=2$？
+
+\end{problemparts}
+}
+\end{problem}
+
+\begin{problem}{chapter02-problem-10}
+\begin{problemparts}
+\item 一条竖直直线能与一个函数的图像交于两个不同的点吗？为什么？
+
+\item 如果不存在一条竖直直线经过直角坐标平面上一条曲线上的两个或更多个点，那么这条曲线是某个函数的图像吗？
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-11}
+右图是 $y=f(x)$ 的图像。
+
+\ChapterTwoGraphBeside{base-shape}{%
+\begin{problemparts}
+\item 列出 $y=f(x)+2$ 的图像上的三个点。
+
+\item 说明为什么 $y=f(x)+2$ 的图像是将 $y=f(x)$ 的图像竖直向上平移 $2$ 个单位得到的。
+
+\item 列出 $y=f(x+2)$ 的图像上的三个点。
+
+\item 说明为什么 $y=f(x+2)$ 的图像是将 $y=f(x)$ 的图像向左平移 $2$ 个单位得到的。
+
+\item 若 $h(x)=f(x+3)-4$，求 $h$ 的定义域和值域。
+
+\end{problemparts}
+}
+\end{problem}
+
+\begin{problem}{chapter02-problem-12}
+设 $f(x)$ 是上一题中给出图像的函数。
+
+\begin{problemparts}
+\item 画出 $y=-f(x)$ 的图像。
+
+\item 画出 $y=f(-x)$ 的图像。
+
+\item 画出 $y=2f(x)$ 的图像。
+
+\item 画出 $y=f(2x)$ 的图像。
+
+\end{problemparts}
+\end{problem}
+
+\par\Needspace{5\baselineskip}
+\addvspace{4pt}
+{\color{AlgebraDark}\hrule height .65pt \vskip 1.3pt \hrule height .35pt}
+\nobreak\vspace{4pt}
+
+\begin{solution}{chapter02-problem-8}
+\leavevmode
+\begin{problemparts}
+\item $y=(x-6)^2-4$ 的图像是一条开口向上的抛物线，顶点为 $(6,-4)$。（第 5 章会更详细地讨论抛物线。）选取不同的 $x$ 值并求出相应的 $y$ 值，就能找到图像上的一些点。下方左边的表列出了这些点，右边是函数图像。
+
+\ChapterTwoGraphBeside{quadratic}{%
+{\centering
+\begin{tabular}{r|r}
+$x$ & $y=f(x)$ \\
+\hline
+$3$ & $5$ \\
+$4$ & $0$ \\
+$5$ & $-3$ \\
+$6$ & $-4$ \\
+$7$ & $-3$ \\
+$8$ & $0$ \\
+$9$ & $5$ \\
+\end{tabular}\par}
+}
+
+图像的 $y$ 轴交点，就是图像与 $y$ 轴相交的点。$y$ 轴上所有点的横坐标都是 $0$，因此计算 $f(0)$ 就能得到 $y=f(x)$ 的图像与 $y$ 轴交点的纵坐标。因为 $f(0)=(0-6)^2-4=32$，所以图像与 $y$ 轴的交点是 $(0,32)$。
+
+图像的 $x$ 轴交点，就是图像与 $x$ 轴相交的点。这样的点纵坐标为 $0$，所以这些交点的横坐标是方程 $f(x)=0$ 的解。因此，我们要找使 $(x-6)^2-4=0$ 成立的 $x$。展开并整理，得到 $x^2-12x+32=0$。因式分解得 $(x-4)(x-8)=0$，所以 $x=4$ 或 $x=8$。因此图像与 $x$ 轴的交点是 $(4,0)$ 和 $(8,0)$。（也可以从图像上直接读出这两个交点。）
+
+\item
+\ChapterTwoGraphBeside*{constant}{%
+因为 $f(x)=4$，所以 $y=f(x)$ 的图像就是 $y=4$ 的图像，如右图所示，是一条水平直线。它与 $y$ 轴交于 $(0,4)$，所以这就是它的 $y$ 轴交点。图像始终不与 $x$ 轴相交，因此没有 $x$ 轴交点。
+}
+
+\item 和 (a) 一样，选取一些 $x$ 值，再求出相应的 $y=f(x)$。注意，由于 $f$ 的定义域是 $[-5,+\infty)$，我们从 $x=-5$ 开始，再代入更大的 $x$ 值。
+
+\ChapterTwoGraphBeside{radical}{%
+{\centering
+\begin{tabular}{r|r}
+$x$ & $y=f(x)$ \\
+\hline
+$-5$ & $-3$ \\
+$-4$ & $-2$ \\
+$-1$ & $-1$ \\
+$4$ & $0$ \\
+$11$ & $1$ \\
+\end{tabular}\par}
+}
+
+当 $x=0$ 时，$y=f(0)=-3+\sqrt5$，所以 $y$ 轴交点是 $(0,-3+\sqrt5)$。当 $y=0$ 时，$0=\sqrt{x+5}-3$。两边加上 $3$ 得到 $3=\sqrt{x+5}$，再平方得到 $9=x+5$。解得 $x=4$，所以 $x$ 轴交点是 $(4,0)$。
+
+\item
+\ChapterTwoGraphBeside*{absolute}{%
+当 $x\ge-2$ 时，$|x+2|=x+2$，于是 $f(x)=x+2+1=x+3$。所以绘制 $y=f(x)$ 的图像时，在 $x\ge-2$ 的部分画 $y=x+3$。同样，当 $x<-2$ 时，$|x+2|=-x-2$，所以 $y=f(x)$ 在这部分的图像与 $y=-x-2+1=-x-1$ 相同。结果见右图。
+
+当 $x=0$ 时，$y=f(0)=3$，所以 $y$ 轴交点是 $(0,3)$。当 $y=0$ 时，$0=|x+2|+1$。两边减去 $1$，得到 $|x+2|=-1$。绝对值总是非负，因此这个方程无解，图像没有 $x$ 轴交点。（从图上也能看出这一点。）
+}
+
+\end{problemparts}
+\end{solution}
+
+我们已经用函数的定义求出了图像的信息。现在反过来试一试，从图像中获取函数的信息。
+
+\begin{solution}{chapter02-problem-9}
+\leavevmode
+\begin{problemparts}
+\item $y=f(x)$ 的图像经过 $(2,3)$，所以 $f(2)=3$。
+
+\begin{important}
+如果点 $(a,b)$ 在 $y=f(x)$ 的图像上，那么 $f(a)=b$。反过来，如果 $f(a)=b$，那么点 $(a,b)$ 在 $y=f(x)$ 的图像上。
+\end{important}
+
+
+\item 为了找出使 $f(a)=2$ 的 $a$，我们要在 $y=f(x)$ 的图像上找出纵坐标为 $2$ 的点。这些点的横坐标就是所求的 $a$。因为 $(0,2)$ 在图像上，所以 $f(0)=2$。
+
+图像上还有一个点的纵坐标为 $2$，但它的横坐标不能直接读出。这个点在线段 $(2,3)$ 到 $(3,0)$ 上，因此可以用经过这两点的直线方程来求它的横坐标。这条直线的斜率为 $(3-0)/(2-3)=-3$，所以它的点斜式方程为 $y-0=-3(x-3)$，即 $y=-3x+9$。将 $y=2$ 代入，得到 $x=7/3$，所以这条直线经过 $(7/3,2)$。因此 $f(7/3)=2$，满足 $f(a)=2$ 的两个值是 $a=0$ 和 $a=7/3$。
+
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{chapter02-problem-10}
+\leavevmode
+\begin{problemparts}
+\item 对于 $f$ 的定义域中的每个 $x$，恰好只有一个 $f(x)$ 值。因此，对于每个这样的 $x$，$y=f(x)$ 的图像上恰好有一个点 $(x,y)$。所以，函数图像不可能经过两个横坐标相同的点。任意竖直直线的方程都形如 $x=a$，其中 $a$ 为常数，因此一条竖直直线不可能经过函数图像上的两个或更多个点。
+
+\item 如果不存在一条竖直直线经过一条曲线上的两个或更多个点，那么对每个 $x$，至多有一个 $y$ 使得 $(x,y)$ 在曲线上。换句话说，对于每个能让 $(x,y)$ 落在曲线上的 $x$，都恰好有一个与之对应的 $y$，所以这条曲线确实表示一个函数。
+
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+直角坐标平面上的一条曲线是某个函数的图像，当且仅当每一条竖直直线至多经过曲线上的一个点。我们把这个判别方法称为\textbf{竖线检验法}。
+\end{important}
+
+\begin{solution}{chapter02-problem-11}[{%
+右图是 $y=f(x)$ 的图像。
+
+\ChapterTwoGraphBeside{base-shape}{%
+\begin{problemparts}
+\item 说明为什么 $y=f(x)+2$ 的图像是将 $y=f(x)$ 的图像竖直向上平移 $2$ 个单位得到的。
+
+\item 说明为什么 $y=f(x+2)$ 的图像是将 $y=f(x)$ 的图像向左平移 $2$ 个单位得到的。
+
+\item 若 $h(x)=f(x+3)-4$，求 $h$ 的定义域和值域。
+
+\end{problemparts}
+}
+}]
+\leavevmode
+\begin{quote}
+\small\textbf{译者注：}原书在解答前重述本题时，省略了节前题面中的 (a) 和 (c)，并将其余三问重新编号为 (a)、(b)、(c)。
+\end{quote}
+\begin{problemparts}
+\item
+\ChapterTwoGraphBeside*{shift-up}{%
+设 $x=a$，其中 $a$ 在 $f$ 的定义域内。点 $(a,f(a))$ 在 $y=f(x)$ 的图像上，点 $(a,f(a)+2)$ 在 $y=f(x)+2$ 的图像上。因此，$y=f(x)+2$ 的图像上的每一点都在原图像对应点的上方 $2$ 个单位处。所以 $y=f(x)+2$ 的图像是将 $y=f(x)$ 的图像向上平移 $2$ 个单位得到的。右图中，$y=f(x)+2$ 的图像用实线画出，$y=f(x)$ 的图像用虚线画出。
+
+同样，如果 $k>0$，$y=f(x)+k$ 的图像是将 $y=f(x)$ 的图像向上平移 $k$ 个单位得到的，$y=f(x)-k$ 的图像则是向下平移 $k$ 个单位得到的。
+}
+
+\item
+\ChapterTwoGraphBeside*{shift-left}{%
+设 $x=a$，其中 $a$ 在 $f$ 的定义域内。点 $(a,f(a))$ 在 $y=f(x)$ 的图像上，点 $(a,f(a+2))$ 在 $y=f(x+2)$ 的图像上。但 $f(a)$ 与 $f(a+2)$ 之间的关系没有那么明显。要在 $y=f(x+2)$ 的图像上找一个纵坐标等于 $f(a)$ 的点，应令 $x=a-2$。将 $x=a-2$ 代入 $y=f(x+2)$，就有 $y=f(a)$，所以 $(a-2,f(a))$ 在 $y=f(x+2)$ 的图像上。
+
+我们已经证明，对 $f$ 的定义域中的任意 $a$，点 $(a,f(a))$ 在 $y=f(x)$ 的图像上，而 $(a-2,f(a))$ 在 $y=f(x+2)$ 的图像上。因此，$y=f(x+2)$ 的图像上的每个点都在 $y=f(x)$ 的图像上对应点左边 $2$ 个单位处。所以，$y=f(x+2)$ 的图像是将 $y=f(x)$ 的图像向左平移 $2$ 个单位得到的。右图中，$y=f(x+2)$ 的图像用实线画出，$y=f(x)$ 的图像用虚线画出。
+}
+
+
+\begin{quote}
+\small\textbf{译者注：}原书由 $a$ 在 $f$ 的定义域内直接引出点 $(a,f(a+2))$。写出这个点还要求 $a+2$ 在 $f$ 的定义域内。后面取 $x=a-2$ 的论证只需要 $f(a)$ 有定义。
+\end{quote}
+
+
+同样，如果 $k>0$，$y=f(x+k)$ 的图像是将 $y=f(x)$ 的图像向左平移 $k$ 个单位得到的，而 $y=f(x-k)$ 的图像是向右平移 $k$ 个单位得到的。
+
+\begin{warning}
+一个常见错误是认为当 $k$ 为正数时，$y=f(x+k)$ 的图像是将 $y=f(x)$ 的图像向右平移得到的。这个判断是错的，请弄清原因。
+\end{warning}
+
+
+\item $y=f(x+3)-4$ 的图像是将 $y=f(x)$ 的图像向下平移 $4$ 个单位，再向左平移 $3$ 个单位得到的。向左平移意味着 $h$ 的定义域相对于 $f$ 的定义域整体向左移了 $3$ 个单位。$f$ 的定义域是 $[-5,3]$，所以 $h$ 的定义域是 $[-8,0]$。向下平移意味着 $h$ 的值域比 $f$ 的值域整体低 $4$ 个单位。$f$ 的值域是 $[-3,4]$，所以 $h$ 的值域是 $[-7,0]$。
+
+\end{problemparts}
+\end{solution}
+
+在问题~\ref{prob:chapter02-problem-11} 中，我们了解了给函数的输入或输出加上常数会有什么影响。
+
+\begin{important}
+当 $k>0$ 时，$y=f(x)+k$ 的图像由 $y=f(x)$ 的图像沿竖直方向向上平移 $k$ 个单位得到，$y=f(x+k)$ 的图像则由 $y=f(x)$ 的图像沿水平方向向左平移 $k$ 个单位得到。同样，$y=f(x)-k$ 的图像是将 $y=f(x)$ 的图像向下平移 $k$ 个单位得到的，$y=f(x-k)$ 的图像是向右平移 $k$ 个单位得到的。
+\end{important}
+
+\begin{solution}{chapter02-problem-12}[{%
+右图是 $y=f(x)$ 的图像。
+
+\ChapterTwoGraphBeside{base-shape}{%
+\begin{problemparts}
+\item 求 $y=-f(x)$ 的图像。
+
+\item 求 $y=f(-x)$ 的图像。
+
+\item 求 $y=2f(x)$ 的图像。
+
+\item 求 $y=f(2x)$ 的图像。
+
+\end{problemparts}
+}
+}]
+\leavevmode
+\begin{problemparts}
+\item
+\ChapterTwoGraphBeside*{reflect-x}{%
+与前面一样，令 $x=a$，其中 $a$ 在 $f$ 的定义域内。那么 $(a,f(a))$ 在 $y=f(x)$ 的图像上，$(a,-f(a))$ 在 $y=-f(x)$ 的图像上。因此，$y=-f(x)$ 的图像上每个点的纵坐标，都是 $y=f(x)$ 的图像上对应点纵坐标的相反数。所以，将 $y=f(x)$ 的图像关于 $x$ 轴对称，就得到 $y=-f(x)$ 的图像。右图中，$y=-f(x)$ 的图像为实线，$y=f(x)$ 的图像为虚线。
+}
+
+\begin{algebraextra}
+“algebra”一词源自 9 世纪阿拉伯数学家阿布·贾法尔·穆罕默德·伊本·穆萨·花拉子米的著作。他的《还原与对消计算概要》（\emph{al-Kitāb al-mukhtaṣar fī ḥisāb al-jabr wa'l-muqābala}）对二次方程进行了分类，并讨论了求解方法。不过，和许多早期数学家一样，花拉子米的“代数”完全是用文字和几何来表达的，没有使用符号。例如，他把方程 $x^2+10x=39$ 表述为“一个平方与十个根之和等于 39 个单位”。想象一下，整本书里的数学都用文字来写，该是什么样子！
+\end{algebraextra}
+
+
+\item
+\ChapterTwoGraphBeside*{reflect-y}{%
+令 $x=a$，其中 $a$ 在 $f$ 的定义域内。那么 $(a,f(a))$ 在 $y=f(x)$ 的图像上，$(a,f(-a))$ 在 $y=f(-x)$ 的图像上。要在 $y=f(-x)$ 的图像上找到纵坐标为 $f(a)$ 的点，可令 $x=-a$，于是 $(-a,f(a))$ 在 $y=f(-x)$ 的图像上。因此，将 $y=f(x)$ 的图像关于 $y$ 轴对称，就得到 $y=f(-x)$ 的图像。右图中，$y=f(-x)$ 的图像为实线，$y=f(x)$ 的图像为虚线。
+}
+
+
+\begin{quote}
+\small\textbf{译者注：}原书由 $a$ 在 $f$ 的定义域内直接引出点 $(a,f(-a))$。写出这个点还要求 $-a$ 在 $f$ 的定义域内。后面取 $x=-a$ 得到点 $(-a,f(a))$ 时，只需要 $f(a)$ 有定义。
+\end{quote}
+
+
+\begin{important}
+$y=-f(x)$ 的图像由 $y=f(x)$ 的图像关于 $x$ 轴对称得到。
+
+$y=f(-x)$ 的图像由 $y=f(x)$ 的图像关于 $y$ 轴对称得到。
+\end{important}
+
+
+\item
+\ChapterTwoGraphBeside*{scale-y}{%
+对于 $y=f(x)$ 的图像上的每个点 $(a,f(a))$，点 $(a,2f(a))$ 在 $y=2f(x)$ 的图像上。后一点到 $x$ 轴的距离是前一点的两倍。同样，$y=2f(x)$ 的图像上的每个点，都可通过把 $y=f(x)$ 的图像上对应的点到 $x$ 轴的距离变为原来的两倍得到。因此，$y=2f(x)$ 的图像由 $y=f(x)$ 的图像沿竖直方向、以 $x$ 轴为基准拉伸为原来的两倍得到。右图中，$y=2f(x)$ 的图像为实线，$y=f(x)$ 的图像为虚线。
+}
+
+\item
+\ChapterTwoGraphBeside*{scale-x}{%
+对于 $y=f(x)$ 的图像上的每个点 $(2a,f(2a))$，点 $(a,f(2a))$ 在 $y=f(2x)$ 的图像上。后一点到 $y$ 轴的距离是前一点的一半。同样，$y=f(2x)$ 的图像上的每个点，都可通过把 $y=f(x)$ 的图像上对应的点到 $y$ 轴的距离减半得到。因此，$y=f(2x)$ 的图像由 $y=f(x)$ 的图像沿水平方向、以 $y$ 轴为基准缩放为原来的一半得到。右图中，$y=f(2x)$ 的图像为实线，$y=f(x)$ 的图像为虚线。
+}
+
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+当 $k>0$ 时，$y=kf(x)$ 的图像由 $y=f(x)$ 的图像沿竖直方向、以 $x$ 轴为基准按比例 $k$ 缩放得到，$y=f(kx)$ 的图像由 $y=f(x)$ 的图像沿水平方向、以 $y$ 轴为基准按比例 $1/k$ 缩放得到。
+\end{important}
+
+
+\begin{warning}
+从 $y=f(x)$ 的图像得到 $y=f(kx)$ 的图像时，横向缩放的比例是 $1/k$，不是 $k$。所以，$y=f(3x)$ 的图像由 $y=f(x)$ 的图像朝 $y$ 轴压缩得到，而不是沿远离 $y$ 轴的方向拉伸。
+\end{warning}
+
+\par\Needspace{7\baselineskip}
+\Exercises
+
+\par\Needspace{5\baselineskip}
+\begin{exercise}[chapter02-ex-2.2.1]
+画出下列各函数的图像，并找出各图像与 $x$ 轴和 $y$ 轴的交点。
+
+{\setlength{\multicolsep}{3pt}%
+\begin{multicols}{3}
+\begin{problemparts}
+\item $f(x)=3x-7$
+
+\columnbreak
+\item $f(x)=2-|x|$
+
+\columnbreak
+\item $f(x)=x^2-5x+6$
+\end{problemparts}
+\end{multicols}}
+\end{exercise}
+
+\par\Needspace{10\baselineskip}
+\begin{exercise}[chapter02-ex-2.2.2]
+判断下列各图像是否表示一个函数。
+
+{\setlength{\multicolsep}{3pt}%
+\begin{multicols}{3}
+\begin{problemparts}
+\item \ChapterTwoInlineGraph{exercise-a}
+
+\columnbreak
+\item \ChapterTwoInlineGraph{exercise-b}
+
+\columnbreak
+\item \ChapterTwoInlineGraph{exercise-c}
+\end{problemparts}
+\end{multicols}}
+\end{exercise}
+
+\par\Needspace{5\baselineskip}
+\begin{exercise}[chapter02-ex-2.2.3]
+设 $f(9)=2$。对以下每个小问，找出一个必在所给方程的图像上的点。
+
+{\setlength{\multicolsep}{3pt}%
+\begin{multicols}{3}
+\begin{problemparts}
+\item $y=f(x-3)+5$
+
+\columnbreak
+\item $y=2f(x/4)$
+
+\columnbreak
+\item $y=2f(3x-1)+7$
+\end{problemparts}
+\end{multicols}}
+\end{exercise}
+
+\begin{exercise}*[chapter02-ex-2.2.4]
+设 $f(4)=8$。注意，点 $(2,8)$ 在 $y=f(2x)$ 的图像上，点 $(5,8)$ 在 $y=f(2x-6)$ 的图像上。因此，我们在 $y=f(2x-6)$ 的图像上找到的点，位于我们在 $y=f(2x)$ 的图像上找到的点右边 $3$ 个单位处。下面哪项正确？(a) 我们弄错了。(b) 这只是巧合，$y=f(2x-6)$ 的图像上的点并不都位于 $y=f(2x)$ 的图像上某个点右边 $3$ 个单位处。(c) $y=f(2x-6)$ 的图像是将 $y=f(2x)$ 的图像向右平移 $3$ 个单位得到的。说明理由。\textbf{提示：} 285
+\end{exercise}
+
+\endgroup

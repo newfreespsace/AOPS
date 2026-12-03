@@ -1,0 +1,203 @@
+% 3.4 在复平面上作图。原书第 70–74 页（PDF 第 89–93 页）。
+\label{sec:complex-plane-graphs}
+\begingroup
+\setlength{\parindent}{2em}
+\setlength{\multicolsep}{3pt}
+\tcbset{algebra box/.append style={unbreakable}}
+
+在直角坐标平面上画一个关于 $x$ 和 $y$ 的方程的图形，就是在平面上标出满足这个方程的所有点 $(x,y)$。同样，在复平面上画一个关于复数 $z$ 的方程的图形，就是在复平面上标出满足这个方程的所有 $z$。
+
+\Problems
+
+\begin{problem}{complex-components-formulas}
+证明 $\operatorname{Re}(z)=\dfrac{z+\overline z}{2}$，且 $\operatorname{Im}(z)=\dfrac{z-\overline z}{2i}$。
+\end{problem}
+
+\begin{problem}{complex-graph-linear}
+对下列各方程，在复平面上画出满足方程的所有复数 $z$ 所成的图形。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\dfrac{z+\overline z}{2}=6$
+  \item $z-\overline z=-2\sqrt7\,i$
+  \columnbreak
+  \item $(3+2i)z+(3-2i)\overline z=36$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{complex-graph-circles}
+设 $w$ 为复常数，$c$ 为非负实常数。描述下列各方程的图形。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\lvert z\rvert=3$
+  \item $\lvert z-4\rvert=3$
+  \columnbreak
+  \item $\lvert z+5-4i\rvert=2\sqrt2$
+  \item $\lvert z-w\rvert=c$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{complex-graph-bisector}
+求满足 $\lvert z-3\rvert=\lvert z+2i\rvert$ 的所有 $z$，并画出它们所成的图形。
+\end{problem}
+
+\par\Needspace{8\baselineskip}
+\addvspace{4pt}
+{\color{AlgebraDark}\hrule height .65pt \vskip 1.3pt \hrule height .35pt}
+\nobreak\vspace{4pt}
+
+\begin{solution}{complex-components-formulas}
+设 $z=a+bi$，于是 $\overline z=a-bi$。有
+\begin{align*}
+  \frac{z+\overline z}{2}
+    &=\frac{(a+bi)+(a-bi)}{2}=\frac{2a}{2}=a,\\
+  \frac{z-\overline z}{2i}
+    &=\frac{(a+bi)-(a-bi)}{2i}=\frac{2bi}{2i}=b.
+\end{align*}
+所以 $\operatorname{Re}(z)=a=\dfrac{z+\overline z}{2}$，且 $\operatorname{Im}(z)=b=\dfrac{z-\overline z}{2i}$。\qedhere
+\end{solution}
+
+\begin{important}
+对任意复数 $z$，都有
+\[
+  \operatorname{Re}(z)=\frac{z+\overline z}{2}
+  \qquad\text{和}\qquad
+  \operatorname{Im}(z)=\frac{z-\overline z}{2i}.
+\]
+\end{important}
+
+\par\Needspace{9\baselineskip}
+\begin{solution}{complex-graph-linear}[
+对下列各方程，在复平面上画出满足方程的所有复数 $z$ 所成的图形。
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $\dfrac{z+\overline z}{2}=6$
+  \item $z-\overline z=-2\sqrt7\,i$
+  \item $(3+2i)z+(3-2i)\overline z=36$
+\end{problemparts}
+\end{multicols}
+]
+\leavevmode
+\begin{problemparts}
+  \item 在问题 \ref{prob:complex-components-formulas} 中，我们求得 $\operatorname{Re}(z)=\dfrac{z+\overline z}{2}$。
+  因此，我们要找满足 $\operatorname{Re}(z)=6$ 的所有复数 $z$。它们在复平面上构成一条竖直直线，如下方左图所示。
+
+  {\centering
+  \AlgebraFitPlot{.34\linewidth}{\ChapterThreeVerticalLine}\hspace{.12\linewidth}%
+  \AlgebraFitPlot{.34\linewidth}{\ChapterThreeHorizontalLine}\par}
+
+  \item 方程的左边和问题 \ref{prob:complex-components-formulas} 中的 $\operatorname{Im}(z)$ 的表达式很相似。只要把方程两边都除以 $2i$，左边就具有同样的形式。这样得到
+  \[
+    \frac{z-\overline z}{2i}=-\sqrt7,
+  \]
+  所以 $\operatorname{Im}(z)=-\sqrt7$。虚部为 $-\sqrt7$ 的所有 $z$ 都满足该方程，所以它的图形是实轴下方相距 $\sqrt7$ 个单位的水平直线，如上方右图所示。
+
+  \item \ChapterThreeGraphBeside*[.30\linewidth]{\ChapterThreeSlopedLine}{%
+  所给方程很难直接化为问题 \ref{prob:complex-components-formulas} 中的任一种形式。于是，先把 $z$ 写成 $a+bi$，其中 $a$ 和 $b$ 都是实数。方程变为
+  \[
+    (3+2i)(a+bi)+(3-2i)(a-bi)=36.
+  \]
+  展开并整理，得 $3a-2b=18$。这是一个一次方程。注意 $a=\operatorname{Re}(z)$，$b=\operatorname{Im}(z)$，所以在复平面上作图时，可以把方程写成
+  \[
+    3\operatorname{Re}(z)-2\operatorname{Im}(z)=18.
+  \]
+  }
+  这条直线如右图所示。（如果还看不出为什么是这条直线，可以试着在直角坐标平面上画出 $3x-2y=18$。在复平面上，$\operatorname{Re}(z)$ 对应 $x$，$\operatorname{Im}(z)$ 对应 $y$。）\qedhere
+\end{problemparts}
+\end{solution}
+
+下一题将说明距离如何帮助我们在复平面上作图。
+
+\par\Needspace{11\baselineskip}
+\begin{solution}{complex-graph-circles}
+\leavevmode
+\begin{problemparts}
+  \item 若 $\lvert z\rvert=3$，则 $z$ 到复平面原点的距离为 $3$，所以 $z$ 必在以原点为圆心、半径为 $3$ 的圆上。这个圆上的每一点到原点的距离也都等于 $3$，因而每一点 $z$ 都满足 $\lvert z\rvert=3$。所以 $\lvert z\rvert=3$ 的图形是以原点为圆心、半径为 $3$ 的圆。
+
+  \item 方程 $\lvert z-4\rvert=3$ 表明，$z$ 到复平面上的点 $4$ 的距离为 $3$。所以图形是以表示 $4$ 的点为圆心、半径为 $3$ 的圆。由于 $4=4+0i$，圆心在实轴上、原点右侧 $4$ 个单位处。
+
+  \item 把 $z+5-4i$ 写成 $z-(-5+4i)$，就能看出方程 $\lvert z-(-5+4i)\rvert=2\sqrt2$ 的图形由到点 $-5+4i$ 距离为 $2\sqrt2$ 的所有点组成。因此，图形是以 $-5+4i$ 为圆心、半径为 $2\sqrt2$ 的圆。
+
+  \item \ChapterThreeGraphBeside*[.26\linewidth]{\ChapterThreeCircle}{%
+  推广 (a)–(c) 的结论可知，$\lvert z-w\rvert=c$ 的图形由到复数 $w$ 距离为 $c$ 的所有点组成。换句话说，图形是以 $w$ 为圆心、半径为 $c$ 的圆。右图给出 $w=2+i$、$c=6$ 时的情形。\qedhere
+  }
+\end{problemparts}
+\end{solution}
+
+{\small\textbf{译者注：}第 (d) 问允许 $c=0$。此时方程只有解 $z=w$，图形仅由点 $w$ 组成。\par}
+
+\par\Needspace{12\baselineskip}
+\begin{solution}{complex-graph-bisector}
+\emph{解法一：代数法。}
+
+\ChapterThreeGraphBeside[.28\linewidth]{\ChapterThreeBisector}{%
+令 $z=a+bi$，其中 $a$ 和 $b$ 为实数，方程变为 $\lvert a+bi-3\rvert=\lvert a+bi+2i\rvert$，也就是
+\[
+  \lvert(a-3)+bi\rvert=\lvert a+(b+2)i\rvert.
+\]
+对方程两边应用复数模的定义，得
+\[
+  \sqrt{(a-3)^2+b^2}=\sqrt{a^2+(b+2)^2}.
+\]
+将两边平方，再把平方项展开，得到
+\[
+  a^2-6a+9+b^2=a^2+b^2+4b+4.
+\]
+}
+化简得 $6a+4b=5$，于是方程为 $6\operatorname{Re}(z)+4\operatorname{Im}(z)=5$。它的图形是一条直线，如右上图所示。利用 $\operatorname{Re}(z)=(z+\overline z)/2$ 和 $\operatorname{Im}(z)=(z-\overline z)/(2i)$，也可以用 $z$ 和 $\overline z$ 来写这个方程。将它们代入 $6\operatorname{Re}(z)+4\operatorname{Im}(z)=5$，得到 $(3-2i)z+(3+2i)\overline z=5$。
+
+\emph{解法二：几何直观。}把方程写成两个复数之差的模相等的形式，即 $\lvert z-3\rvert=\lvert z-(-2i)\rvert$。左边表示复平面上 $z$ 到 $3$ 的距离。同样，右边表示 $z$ 到 $-2i$ 的距离。方程表明，在复平面上，$z$ 到 $3$ 与到 $-2i$ 的距离相等。因此，$z$ 一定位于连接 $3$ 和 $-2i$ 的线段的垂直平分线上。
+
+过 $3$ 和 $-2i$ 的直线斜率为 $2/3$，所以垂直平分线的斜率为 $-\dfrac32$。垂直平分线经过这两点的中点，即 $\dfrac{3-2i}{2}=\dfrac32-i$。利用这个点和斜率，可写出直线的点斜式方程
+\[
+  \operatorname{Im}(z)-(-1)=-\frac32\left(\operatorname{Re}(z)-\frac32\right).
+\]
+整理得 $6\operatorname{Re}(z)+4\operatorname{Im}(z)=5$，与前面相同。\qedhere
+\end{solution}
+
+第二种解法利用了 $\lvert z-3\rvert$ 和 $\lvert z+2i\rvert$ 的几何意义。
+
+\begin{concept}
+许多复数概念既有代数意义，也有鲜明的几何意义。遇到难以理解的复数代数关系时，可以试着到复平面上考察它。
+\end{concept}
+
+\par\Needspace{8\baselineskip}
+\Exercises
+
+\begin{exercise}
+在复平面上画出下列各方程的图形。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $z+\overline z=4$
+  \item $(1-2i)z+(-1-2i)\overline z=-6i$
+  \columnbreak
+  \item $\lvert z-2+i\rvert=6$
+  \item $\lvert z-i\rvert=\lvert z+i\rvert$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+对下列各题，写出一个方程，使它在复平面上的图形为所给图形。
+\begin{problemparts}
+  \item 以 $-2+5i$ 为圆心、半径为 $3\sqrt2$ 的圆。
+  \item 连接 $4+i$ 和 $7-2i$ 的线段的垂直平分线。
+  \item 经过 $3+i$、斜率为 $2$ 的直线。
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+设 $S$ 为复平面上使 $(3+4i)z$ 为实数的所有点 $z$ 的集合。描述 $S$ 的图形。\mbox{\ProblemSource{AMC 12}}
+\end{exercise}
+
+\begin{exercise}*
+设 $O$ 为复平面的原点，$w$ 和 $z$ 为两个非零复数。作过 $O$ 和 $w$ 的直线，以及过 $O$ 和 $z$ 的直线。证明这两条直线互相垂直，当且仅当 $w/z$ 为虚数。
+\end{exercise}
+
+\begin{exercise}*
+设 $u$ 为复数，$v$ 是 $u$ 关于直线 $\operatorname{Re}(z)=\operatorname{Im}(z)$ 的对称点。用 $u$ 和 $\overline u$ 表示 $v$。\mbox{\textbf{提示：}301}
+\end{exercise}
+
+\endgroup
+

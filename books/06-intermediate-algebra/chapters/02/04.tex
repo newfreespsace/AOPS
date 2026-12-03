@@ -1,0 +1,334 @@
+% 2.4 反函数。
+\label{sec:inverse-functions}
+\begingroup
+\AlgebraChineseLabels
+\setlength{\parindent}{2em}
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch02/plots}
+
+在电脑上打字时，你大概很熟悉用 Ctrl+Z 撤销操作。这是许多应用程序的“撤销”命令。如果也能“撤销”一个函数所做的运算，那会非常有用。把函数 $f$ 的运算“撤销”的那台机器，称为 $f$ 的\textbf{反函数}。
+
+\begin{definitions}
+函数 $g$ 是函数 $f$ 的反函数，当且仅当以下两个条件都成立。
+\[
+\begin{aligned}
+g(f(x))&=x &&\text{对 } f \text{ 的定义域中的每一个 } x,\\
+f(g(x))&=x &&\text{对 } g \text{ 的定义域中的每一个 } x.
+\end{aligned}
+\]
+\end{definitions}
+
+
+由定义可知，如果 $g$ 是 $f$ 的反函数，那么 $f$ 也是 $g$ 的反函数。
+
+我们通常把 $f$ 的反函数记作 $f^{-1}$。
+
+\begin{warning}
+在讨论函数时，$f^{-1}$ 并不表示 $\frac{1}{f}$！$f^{-1}$ 是表示函数 $f$ 的反函数的专用记号。
+\end{warning}
+
+\par\Needspace{7\baselineskip}
+\Problems
+
+\begin{problem}{chapter02-problem-18}
+本题要求函数 $f(x)=3x-5$ 的反函数。
+
+\begin{problemparts}
+\item 设 $g$ 是 $f$ 的反函数，则 $f(g(x))=x$ 且 $g(f(x))=x$。用哪个等式求 $g(x)$ 比较容易？
+
+\item 利用 $f$ 的定义式，解方程 $f(y)=x$，用 $x$ 表示 $y$。
+
+\item $g(x)$ 等于什么？
+
+\item 验证 $g(f(x))=x$，以检验你的答案。
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-19}
+设 $f(x)=\dfrac{-5-x}{3-2x}$。
+
+\begin{problemparts}
+\item 不求出 $f^{-1}(x)$，直接求 $f^{-1}(7)$。
+
+\item 求 $f^{-1}(x)$。
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-20}
+\begin{problemparts}
+\item 函数 $g(x)=2x^2-9$ 有反函数吗？如果有，求出它的反函数。如果没有，说明理由。
+
+\item 函数 $h(x)=3\sqrt{2x+1}$ 有反函数吗？如果有，求出它的反函数。如果没有，说明理由。（这一问要小心！）
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-21}
+\begin{problemparts}
+\item 说明怎样根据函数的图像判断它是否有反函数。
+
+\item 一个函数的图像与其反函数的图像有什么关系？
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-22}
+设函数 $f$ 和 $g$ 都有反函数。证明若 $h=f\circ g$，则 $h$ 的反函数是 $g^{-1}\circ f^{-1}$。
+\end{problem}
+
+\par\Needspace{5\baselineskip}
+\addvspace{4pt}
+{\color{AlgebraDark}\hrule height .65pt \vskip 1.3pt \hrule height .35pt}
+\nobreak\vspace{4pt}
+
+\begin{solution}{chapter02-problem-18}[{%
+求函数 $f(x)=3x-5$ 的反函数。
+}]
+设 $g$ 是 $f$ 的反函数。那么必有
+
+\[
+g(f(x))=f(g(x))=x.
+\]
+
+由于我们知道 $f(x)$ 的表达式，等式 $f(g(x))=x$ 更有用。把 $g(x)$ 代入 $f$，得到 $f(g(x))=3g(x)-5$，因此必有 $3g(x)-5=x$。
+
+\begin{important}
+有时可以把未知量单独留在等式的一边来求解方程。同样，有时也可以把待求的函数单独留在等式的一边来求出它。
+\end{important}
+
+
+两边加上 $5$，再除以 $3$，即可把 $g(x)$ 单独留在等式的一边，得到 $g(x)=\frac{x+5}{3}$。可以验证 $f(g(x))=g(f(x))=x$ 来检验结果。因此，$f^{-1}(x)=\frac{x+5}{3}$。
+\end{solution}
+
+注意，我们是通过解方程 $f(g(x))=x$ 求出 $g(x)$，从而求得 $f$ 的反函数的。请确认你理解为什么这样得到的 $g$ 是 $f$ 的反函数。
+
+\begin{important}
+如果 $f$ 有反函数 $g$，通常可以通过解方程 $f(g(x))=x$ 求出 $g(x)$，从而得到反函数。
+\end{important}
+
+
+如果你觉得“求函数”的说法不好理解，可以改为令 $y=g(x)$，再求 $y$。例如，当 $f(x)=3x-5$ 时，可以通过解方程 $f(y)=x$ 求出 $y$，从而得到 $f$ 的反函数。由 $f(y)=x$ 得 $3y-5=x$，解得 $y=\frac{x+5}{3}$，所以 $f^{-1}(x)=\frac{x+5}{3}$。
+
+\begin{solution}{chapter02-problem-19}
+\leavevmode
+\begin{problemparts}
+\item 设 $y=f^{-1}(7)$。由于 $f^{-1}$ 是 $f$ 的反函数，对所有 $x$ 都有 $f(f^{-1}(x))=x$。特别地，$f(f^{-1}(7))=7$。又因为 $y=f^{-1}(7)$，所以 $f(y)=7$。也可以直接从 $y=f^{-1}(7)$ 理解为什么 $f(y)=7$，因为它表示把 $y$ 输入 $f$ 后得到 $7$。
+
+\begin{quote}
+\small\textbf{译者注：}原文的“对所有 $x$”应限定在 $f^{-1}$ 的定义域内。本题的 $f^{-1}$ 在 $x=\frac12$ 处无定义。
+\end{quote}
+
+
+\begin{important}
+如果函数 $f$ 有反函数，那么 $f(a)=b$ 意味着 $f^{-1}(b)=a$，反之亦然。
+\end{important}
+
+
+因为 $f(y)=7$，所以
+
+\[
+\frac{-5-y}{3-2y}=7.
+\]
+
+两边同乘 $3-2y$，得到 $-5-y=7(3-2y)$。解得 $y=2$，所以 $f^{-1}(7)=2$。
+
+\item 正如刚才所学，我们可以解方程 $f(y)=x$，用 $x$ 表示 $y$，从而求得 $f$ 的反函数。代入 $f$ 的定义式，方程变为
+
+\[
+\frac{-5-y}{3-2y}=x.
+\]
+
+两边同乘 $3-2y$，得到 $-5-y=x(3-2y)$。把含 $y$ 的项移到左边，得 $2xy-y=3x+5$，即 $y(2x-1)=3x+5$。两边除以 $2x-1$，得到
+
+\[
+f^{-1}(x)=y=\frac{3x+5}{2x-1}.
+\]
+
+用这个表达式直接算出 $f^{-1}(7)=2$，就能检验第一问的答案。
+
+\end{problemparts}
+\end{solution}
+
+如果一个函数有反函数，我们就说它\textbf{可逆}。你或许已经猜到，函数并不都是可逆的。
+
+\begin{solution}{chapter02-problem-20}[{%
+\begin{problemparts}
+\item 函数 $g(x)=2x^2-9$ 有反函数吗？如果有，求出它的反函数。如果没有，说明理由。
+
+\item 函数 $h(x)=3\sqrt{2x+1}$ 有反函数吗？如果有，求出它的反函数。如果没有，说明理由。
+
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+\item $g(1)$ 和 $g(-1)$ 都等于 $-7$。如果 $g$ 有反函数，给这个反函数输入 $-7$ 时，它应该返回 $1$ 还是 $-1$？我们无法确定！因此 $g$ 不可逆，也就没有反函数。
+
+\begin{important}
+如果函数对两个不同的输入给出相同的输出，那么这个函数没有反函数。
+\end{important}
+
+
+另一方面，如果一个函数从不对两个不同的输入给出相同的输出，那么它就是可逆的，因为我们能从函数的输出判断产生它的是哪个输入。
+
+\begin{important}
+如果函数的任意两个不同输入都不会得到相同的输出，那么这个函数有反函数。
+\end{important}
+
+
+\item 我们先尝试找出两个不同的输入，使 $h$ 给出相同的输出。代入几个值后会发现，输入的 $x$ 越大，得到的 $h(x)$ 值也越大。看来不可能找到两个输出相同的不同输入，这让我们觉得 $h$ 或许确实有反函数。于是尝试解方程 $h(y)=x$ 来求反函数。代入后得到
+
+\[
+3\sqrt{2y+1}=x.
+\]
+
+两边平方得 $9(2y+1)=x^2$，解得
+
+\[
+y=\frac{x^2}{18}-\frac12.
+\]
+
+但事情还没结束。回想反函数的定义，函数 $f$ 和 $h$ 互为反函数，当且仅当以下两个条件都成立。
+
+\[
+\begin{aligned}
+h(f(x))&=x \qquad \text{对 } f \text{ 的定义域中的所有 } x,\\
+f(h(x))&=x \qquad \text{对 } h \text{ 的定义域中的所有 } x.
+\end{aligned}
+\]
+
+设 $f(x)=\frac{x^2}{18}-\frac12$。上面的计算似乎表明它是 $h$ 的反函数。然而，如果 $f$ 是 $h$ 的反函数，那么 $h$ 就是 $f$ 的反函数。因此，对 $f$ 的定义域中的所有 $x$，应当都有 $h(f(x))=x$。可是 $f(-3)=0$，而 $h(f(-3))=h(0)=3$，所以 $x=-3$ 时并没有 $h(f(x))=x$。问题在于，函数 $f(x)=\frac{x^2}{18}-\frac12$ \emph{没有反函数}。看到 $f(3)=f(-3)=0$，我们就能马上明白这一点。那么我们错在了哪里？
+
+来算一算 $h(f(x))$，看看它是不是真的等于 $x$。也许这能帮助我们找出错误。我们有
+
+\[
+h(f(x))=3\sqrt{2f(x)+1}
+=3\sqrt{\frac{x^2}{9}-1+1}
+=3\sqrt{\frac{x^2}{9}}
+=\sqrt{x^2}.
+\]
+
+这里要小心。
+
+\begin{warning}
+只有在 $x$ 非负时，才有 $\sqrt{x^2}=x$。
+\end{warning}
+
+
+现在找到原因了。只有当 $\sqrt{x^2}=x$ 时，才有 $h(f(x))=x$，而这只在 $x$ 非负时成立。因此，如果把 $f$ 的定义域限制为非负数，就可以保证对这个定义域中的每个 $x$ 都有 $h(f(x))=x$。也能很快验证，对 $h$ 的定义域中的每个 $x$，都有 $f(h(x))=x$。所以 $h$ 的反函数为 $h^{-1}(x)=\frac{x^2}{18}-\frac12$，其中 $h^{-1}$ 只对非负的 $x$ 有定义。\qedhere
+
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{chapter02-problem-21}
+\leavevmode
+\begin{problemparts}
+\item 一个函数有反函数，当且仅当它可逆。也就是说，如果能根据函数的输出确定输入，函数就有反函数。如果 $f$ 有反函数，那么 $y=f(x)$ 的图像上不能有两个点的纵坐标相同。否则，两个不同的输入（图像上两点的横坐标）会产生同一个输出（它们共同的纵坐标），函数就不可能有反函数。“图像上没有两个点的纵坐标相同”，等价于“不存在一条水平直线与图像交于两个或更多个点”。因此，可以使用\textbf{水平线检验法}判断函数有没有反函数。
+
+\begin{important}
+一个函数有反函数，当且仅当不存在一条水平直线经过这个函数图像上的两个或更多个点。
+\end{important}
+
+
+\item 设点 $(a,b)$ 在 $y=f(x)$ 的图像上，则 $f(a)=b$，所以 $f^{-1}(b)=a$。因为 $f^{-1}(b)=a$，所以点 $(b,a)$ 在 $y=f^{-1}(x)$ 的图像上。因此，如果 $(a,b)$ 在一个函数的图像上，那么 $(b,a)$ 就在其反函数的图像上。
+
+\begin{algebraextra}
+\emph{我的职业生涯里投丢过 9000 多球，输过将近 300 场比赛。有 26 次，人们把决胜的一投交给我，我却没有投进。我一生中失败了一次又一次。正因为如此，我才取得了成功。}
+\par\hfill ——迈克尔·乔丹\par
+\end{algebraextra}
+
+
+\ChapterTwoGraphBeside[.31\linewidth]{inverse-reflection}{%
+只要把 $y=f(x)$ 的图像上各点的横、纵坐标互换，就能得到 $y=f^{-1}(x)$ 的图像上的点。这一事实有一个几何解释。我们刚刚知道，如果 $(a,b)$ 在 $y=f(x)$ 的图像上，那么 $(b,a)$ 在 $y=f^{-1}(x)$ 的图像上。右图画出了 $(5,6)$、$(6,-3)$ 和 $(-7,1)$，以及这三个点交换横、纵坐标后得到的点。可以看出，新点是原来的点关于直线 $y=x$ 的对称点。右图的虚线就是 $y=x$ 的图像。
+}
+
+一般来说，交换一个点的横、纵坐标，效果等同于将这个点关于直线 $y=x$ 对称。要证明这一点，设 $P=(a,b)$，$Q=(b,a)$。$\overline{PQ}$ 的斜率为 $-1$，所以 $\overline{PQ}$ 与 $y=x$ 的图像垂直。此外，$\overline{PQ}$ 的中点是 $\left(\frac{a+b}{2},\frac{a+b}{2}\right)$，在 $y=x$ 的图像上。因此，$y=x$ 的图像是 $\overline{PQ}$ 的垂直平分线，这意味着 $P$ 和 $Q$ 关于 $y=x$ 的图像互为对称点。于是，$y=f^{-1}(x)$ 的图像上的每一点，都是 $y=f(x)$ 的图像上某个点关于直线 $y=x$ 的对称点，反之亦然。因此，整个 $y=f^{-1}(x)$ 的图像就是 $y=f(x)$ 的图像关于直线 $x=y$ 的对称图形。
+
+\begin{quote}
+\small\textbf{译者注：}上述斜率计算默认 $a\ne b$。若 $a=b$，则 $P=Q$，该点就在对称轴上。
+\end{quote}
+
+
+\begin{important}
+如果函数 $f$ 有反函数 $f^{-1}$，那么 $y=f^{-1}(x)$ 的图像就是 $y=f(x)$ 的图像关于直线 $x=y$ 的对称图形。
+\end{important}
+
+
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{chapter02-problem-22}
+设 $t=g^{-1}\circ f^{-1}$。要证明 $t$ 是 $h$ 的反函数，必须证明 $h(t(x))=x$ 且 $t(h(x))=x$。先看 $h(t(x))$。由 $h$ 和 $t$ 的定义，
+
+\[
+h(t(x))=f(g(g^{-1}(f^{-1}(x)))).
+\]
+
+这看上去有点吓人！不过，看到 $g$ 和 $g^{-1}$ 紧挨着，就会想起对所有 $x$ 都有 $g(g^{-1}(x))=x$。换句话说，$g\circ g^{-1}$ 的输出总等于输入。因此，把 $f^{-1}(x)$ 输入 $g\circ g^{-1}$，得到的还是 $f^{-1}(x)$，即
+
+\[
+g(g^{-1}(f^{-1}(x)))=f^{-1}(x).
+\]
+
+代入上面的 $h(t(x))$ 表达式，得到
+
+\[
+h(t(x))=f(g(g^{-1}(f^{-1}(x))))=f(f^{-1}(x)).
+\]
+
+因为 $f^{-1}$ 是 $f$ 的反函数，所以 $f(f^{-1}(x))=x$，从而 $h(t(x))=x$。
+
+对 $t(h(x))$ 也可以作同样的处理。先写出
+
+\[
+t(h(x))=g^{-1}(f^{-1}(f(g(x)))).
+\]
+
+因为 $f$ 是 $f^{-1}$ 的反函数，所以 $f^{-1}(f(g(x)))=g(x)$。于是 $t(h(x))=g^{-1}(f^{-1}(f(g(x))))=g^{-1}(g(x))=x$，正是我们想要的结果。当 $h=f\circ g$、$t=g^{-1}\circ f^{-1}$ 时，有 $h(t(x))=t(h(x))=x$，因此 $g^{-1}\circ f^{-1}$ 是 $f\circ g$ 的反函数。
+\end{solution}
+
+\begin{quote}
+\small\textbf{译者注：}原文在 $g(g^{-1}(x))=x$ 处写“对所有 $x$”。这里应理解为对 $g^{-1}$ 的定义域中的所有 $x$。证明中的 $h(t(x))=x$ 与 $t(h(x))=x$ 也分别在 $t$ 和 $h$ 的定义域内理解。
+\end{quote}
+
+\par\Needspace{6\baselineskip}
+\Exercises
+
+\begin{exercise}[chapter02-ex-2.4.1]
+若 $f(x)=\frac{x-1}{x-2}$，则 $f^{-1}(3)$ 的值是多少？
+\end{exercise}
+
+\par\Needspace{6\baselineskip}
+\begin{exercise}[chapter02-ex-2.4.2]
+判断下列各函数是否有反函数。若有，求出其反函数。
+
+{\setlength{\multicolsep}{3pt}%
+\begin{multicols}{3}
+\begin{problemparts}
+\item $f(x)=2x-7$
+
+\item $f(x)=\dfrac{1}{2x+3}$
+
+\columnbreak
+\item $f(x)=\sqrt{2-x}$
+
+\item $f(x)=|5-x|$
+
+\columnbreak
+\item $f(x)=\sqrt{4-x}+\sqrt{x-2}$
+
+\item \AlgebraDifficultyStar\ $f(x)=x^2-6x+3$，其中 $x\ge4$
+\end{problemparts}
+\end{multicols}}
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.4.3]
+求出所有有序数对 $(a,b)$，使得函数 $f(x)=ax+b$ 的反函数对所有 $x$ 都满足 $f(x)=f^{-1}(x)$。
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.4.4]
+设 $g(x)=\frac{ax+b}{cx+d}$，其中 $a$、$b$、$c$、$d$ 都为正数，且 $ad\ne bc$。$\frac ab$、$\frac ac$ 和 $\frac ad$ 中，哪一个不可能属于 $g^{-1}$ 的定义域？\textbf{提示：} 336
+\end{exercise}
+
+\endgroup

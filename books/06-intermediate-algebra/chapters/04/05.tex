@@ -1,0 +1,139 @@
+% 4.5 一元二次不等式。原书第 99–102 页（PDF 第 118–121 页）。
+\Problems
+
+\begin{problem}{quadratic-inequality-signs}
+\begin{problemparts}
+  \item 求满足 $(x-2)(x-3)\ge0$ 的所有 $x$。
+  \item 求满足 $2t^2+9t+4<0$ 的所有 $t$。
+  \item 求满足 $r^2-4r+2>0$ 的所有 $r$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-positive-by-squares}
+设 $p(x)=2x^2+8x+27$。
+\begin{problemparts}
+  \item 对 $p(x)$ 配方，将它写成 $a(x-h)^2+k$ 的形式，其中 $a$、$h$、$k$ 都是常数。
+  \item 用 (a) 的结果求出所有使 $p(x)>0$ 的 $x$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-rational-range}
+设 $f(x)=\dfrac{5x^2-4x+8}{x^2+1}$，$f$ 的定义域为全体实数。这道题要找出 $f$ 的值域。
+\begin{problemparts}
+  \item 对于哪些实数 $k$，存在实数 $x$ 使 $f(x)=k$？
+  \item 求 $f$ 的值域。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{quadratic-inequality-signs}
+\leavevmode
+\begin{problemparts}
+  \item 当 $x\ge3$ 时，$x-2$ 和 $x-3$ 都非负，所以 $(x-2)(x-3)\ge0$。同样，当 $x\le2$ 时，$x-2$ 和 $x-3$ 都非正，所以 $(x-2)(x-3)\ge0$。因此，满足 $x\le2$ 或 $x\ge3$ 的所有 $x$ 都满足这个不等式。用区间表示，解集为 $x\in(-\infty,2]\cup[3,+\infty)$。回想原书第 28 页的内容，这里的「$\cup$」表示「或」，所以「$x\in(-\infty,2]\cup[3,+\infty)$」的意思是
+  \[
+    \text{$x$ 在区间 $(-\infty,2]$ 内，或者在区间 $[3,+\infty)$ 内。}
+  \]
+  注意，我们在 $2$ 后用「$]$」，在 $3$ 前用「$[$」，表示 $2$ 和 $3$ 都是这个不等式的解。
+
+  \item
+  \begin{minipage}[t]{.49\linewidth}
+    将二次式分解因式，得 $(2t+1)(t+4)<0$。积 $(2t+1)(t+4)$ 只有在 $2t+1$ 和 $t+4$ 异号时才为负。当 $t>-1/2$ 时，$2t+1>0$，当 $t<-1/2$ 时，$2t+1<0$。同样，当 $t>-4$ 时，$t+4>0$，当 $t<-4$ 时，$t+4<0$。可以把这些信息列成表，如右所示。
+  \end{minipage}\hfill
+  \begin{minipage}[t]{.48\linewidth}
+    \centering
+    \small
+    \setlength{\arraycolsep}{3pt}
+    \renewcommand{\arraystretch}{1.26}
+    \(\displaystyle
+    \begin{array}[t]{r|cc|c}
+      & t+4 & 2t+1 & (t+4)(2t+1)\\ \hline
+      t>-\frac12   & + & + & +\\
+      -4<t<-\frac12 & + & - & -\\
+      t<-4         & - & - & +
+    \end{array}
+    \)
+  \end{minipage}
+
+  从表中很快就能看出，当 $-4<t<-1/2$ 时，$(2t+1)(t+4)<0$。注意，因为这是严格不等式，所以 $t=-1/2$ 和 $t=-4$ 都不满足它。用区间表示，解集为 $t\in(-4,-\frac12)$。
+
+  \item 这个二次式不容易分解因式。不过，用求根公式可求出 $r^2-4r+2$ 的根为 $2\pm\sqrt2$。因此可以把不等式写成
+  \[
+    \bigl(r-(2+\sqrt2)\bigr)\bigl(r-(2-\sqrt2)\bigr)>0.
+  \]
+  若 $r>2+\sqrt2$，左边的两个因式都为正，若 $r<2-\sqrt2$，它们都为负。所以当 $r\in(-\infty,2-\sqrt2)\cup(2+\sqrt2,+\infty)$ 时，不等式成立。注意，区间的端点用「$)$」和「$($」表示，因为 $2-\sqrt2$ 和 $2+\sqrt2$ 都不满足这个严格不等式。
+
+  也可以用配方法解这道题。要给 $r^2-4r$ 配方，必须加上 $(-4/2)^2=4$。在原不等式的两边都加上 $4$，得到 $r^2-4r+4+2>4$，于是 $(r-2)^2>2$。由这个不等式可知，必有 $r-2>\sqrt2$ 或 $r-2<-\sqrt2$，得到的解与前面相同。
+
+  \begin{concept}
+  用两种不同的方法解同一道题，是检验答案的好办法。
+  \end{concept}
+\end{problemparts}
+\end{solution}
+
+\par\Needspace{8\baselineskip}
+\begin{solution}{quadratic-positive-by-squares}[设 $p(x)=2x^2+8x+27$。求使 $p(x)>0$ 的所有实数 $x$。]
+先试着找 $p(x)$ 的根。直接分解因式行不通，求根时又发现判别式为 $8^2-4(2)(27)=8(8)-8(27)=8(-19)$，是负数。所以，$p(x)$ 没有实根。接下来怎么办？
+
+根是无理数时，配方法派上了用场。也在这个二次式上试试吧。
+
+\begin{concept}
+配方法的用途不限于求二次式的根。
+\end{concept}
+
+我们有 $p(x)=2(x^2+4x)+27$。配方得
+\[
+  p(x)=2(x^2+4x)+2(4)-2(4)+27=2(x+2)^2+19.
+\]
+若 $x$ 为实数，则 $2(x+2)^2$ 非负。因此，$p(x)$ 等于 $19$ 加上某个非负数。也就是说，对所有实数 $x$，$p(x)$ 都为正。\qedhere
+\end{solution}
+
+在练习中，你将推广问题~\ref{prob:quadratic-positive-by-squares} 的结论，证明下面的结论。
+
+\begin{important}
+设二次式 $f(x)$ 的根是非实数。若 $x^2$ 项的系数为正，则对所有 $x$，都有 $f(x)>0$。若 $x^2$ 项的系数为负，则对所有 $x$，都有 $f(x)<0$。
+\end{important}
+
+\begin{solution}{quadratic-rational-range}[设 $f(x)=\dfrac{5x^2-4x+8}{x^2+1}$，$f$ 的定义域为全体实数。求 $f$ 的值域。]
+若 $k$ 在 $f$ 的值域内，就一定存在实数 $x$，使得 $f(x)=k$。所以方程
+\[
+  \frac{5x^2-4x+8}{x^2+1}=k
+\]
+必有实数解 $x$。两边同乘 $x^2+1$，再移项整理，得
+\[
+  (k-5)x^2+4x+(k-8)=0.
+\]
+判别式非负时，至少有一个实数解 $x$。因此，必有 $4^2-4(k-5)(k-8)\ge0$。两边除以 $4$，得 $4-(k-5)(k-8)\ge0$。展开并整理得 $-k^2+13k-36\ge0$。两边同乘 $-1$，并将不等号方向反转，得 $k^2-13k+36\le0$。分解因式得 $(k-4)(k-9)\le0$，解这个不等式得到 $k\in[4,9]$。所以，仅当 $k$ 在这个区间内时，才有 $x$ 使得 $f(x)=k$。因此，$f$ 的值域是 $[4,9]$。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}当 $k=5$ 时，整理所得的是一次方程 $4x-3=0$，有实数解 $x=3/4$。这个取值仍在上述值域内。\par}
+
+\Exercises
+
+\begin{exercise}
+求满足 $t^2-13t\le-40$ 的所有 $t$。
+\end{exercise}
+
+\begin{exercise}
+求满足 $-x^2+7x-13>0$ 的所有实数 $x$。
+\end{exercise}
+
+\begin{exercise}
+设 $f(x)=\dfrac{7x^2-4x+4}{x^2+1}$，$f$ 的定义域为全体实数。求 $f$ 的值域。
+\end{exercise}
+
+\par\Needspace{5\baselineskip}
+\begin{exercise}
+\begin{problemparts}
+  \item 设二次式 $f(x)$ 的根是非实数。证明若 $f(x)$ 的 $x^2$ 项系数为正，则对所有 $x$，都有 $f(x)>0$。
+  \item 设二次式 $f(x)$ 的根是非实数。证明若 $f(x)$ 的 $x^2$ 项系数为负，则对所有 $x$，都有 $f(x)<0$。
+  \item 如果二次式 $f(x)$ 有一个实数二重根，又能怎样描述 $f(x)$ 的可能取值？
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+已知 $x$ 为实数，且 $4y^2+4xy+x+6=0$。求出使 $y$ 为实数的所有 $x$ 的取值。\newline
+\ProblemSource{AHSME}\enspace\mbox{\textbf{提示：}269}
+\end{exercise}
+
+\begin{exercise}
+求满足 $x^3-6x^2+9x>0$ 的所有实数 $x$。
+\end{exercise}

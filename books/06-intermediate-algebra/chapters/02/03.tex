@@ -1,0 +1,216 @@
+% 2.3 函数的复合。
+\label{sec:composition}
+\begingroup
+\AlgebraChineseLabels
+\setlength{\parindent}{2em}
+\tcbset{algebra box/.append style={unbreakable}}
+
+有时我们想把两台（或更多台）机器接起来，把一台机器的输出送入另一台机器。把函数这样接起来，就是对函数进行\textbf{复合}。例如，表达式 $f(g(x))$ 表示先把输入 $x$ 送入函数 $g$，再把输出 $g(x)$ 送入函数 $f$。函数的复合有时也用符号 $\circ$ 表示。例如，写下 $h=f\circ g$，就是定义了一个函数 $h$，使 $h(x)=f(g(x))$。
+
+\Problems
+
+\begin{problem}{chapter02-problem-13}
+设 $f(x)=3x+7$，$g(x)=2\sqrt{x-3}$。
+
+\begin{problemparts}
+\item 求 $f(g(3))$ 和 $g(f(3))$。
+
+\item 若 $f(g(a))=25$，求 $a$。
+
+\item $g(f(-7))$ 有定义吗？为什么？
+
+\item 设 $h=g\circ f$。$h$ 的定义域是什么？
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-14}
+\begin{problemparts}
+\item 设 $h(x)=f(g(x))$，其中 $f$ 和 $g$ 都是函数，并且对于 $g$ 的定义域中的所有 $x$，$h(x)$ 都有定义。说明为什么 $g$ 的值域一定是 $f$ 的定义域的子集。
+
+\item 仍设 $h(x)=f(g(x))$，其中 $f$ 和 $g$ 都是函数。假设 $g$ 的值域中的每个值都在 $f$ 的定义域内。$h$ 的定义域一定与 $g$ 的定义域相同吗？
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-15}
+设 $f(a)=a-2$，$F(a,b)=b^2+a$。
+
+\begin{problemparts}
+\item 计算 $f(4)$。
+
+\item 求 $F(3,f(4))$。\ProblemSource{AHSME}
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-16}
+\begin{problemparts}
+\item 设 $f(x)=3x-1$。求 $f(f(x))$ 和 $f(f(f(x)))$。
+
+\item 设 $g(x)=ax+b$，其中 $a$ 和 $b$ 是实常数。求使 $g(g(x))=9x+28$ 的所有可能的数对 $(a,b)$。
+
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-17}
+设 $f(x)=\sqrt x$，$g(x)=x^2$。$f(g(x))$ 和 $g(f(x))$ 是同一个函数吗？为什么？
+\end{problem}
+
+\par\Needspace{5\baselineskip}
+\addvspace{4pt}
+{\color{AlgebraDark}\hrule height .65pt \vskip 1.3pt \hrule height .35pt}
+\nobreak\vspace{4pt}
+
+\begin{solution}{chapter02-problem-13}
+\leavevmode
+\begin{problemparts}
+\item 因为 $g(3)=2\sqrt{3-3}=0$，所以 $f(g(3))=f(0)=3(0)+7=7$。同样，$f(3)=3(3)+7=16$，所以 $g(f(3))=g(16)=2\sqrt{16-3}=2\sqrt{13}$。注意，$f(g(3))\ne g(f(3))$。
+
+\begin{warning}
+如果 $f(x)$ 和 $g(x)$ 是函数，那么 $f(g(x))$ 和 $g(f(x))$ 不一定是同一个函数。
+\end{warning}
+
+
+\item 我们有
+
+\[
+f(g(a))=f(2\sqrt{a-3})=3(2\sqrt{a-3})+7=6\sqrt{a-3}+7,
+\]
+
+所以 $f(g(a))=25$ 意味着
+
+\[
+6\sqrt{a-3}+7=25.
+\]
+
+两边减去 $7$，再除以 $6$，得到 $\sqrt{a-3}=3$。两边平方，得 $a-3=9$，所以 $a=12$。代回检验，得到 $f(g(12))=f(6)=25$，符合要求。
+
+\item $f(-7)=3(-7)+7=-14$，所以 $g(f(-7))=g(-14)$。但是，$-14$ 不在 $g$ 的定义域内。因为 $g(-14)$ 无定义，所以 $g(f(-7))$ 无定义。
+
+\item 因为 $h(x)=g(f(x))$，所以 $x$ 在 $h$ 的定义域内，需要 $f(x)$ 和 $g(f(x))$ 都有定义。$f$ 的定义域是全体实数，不过，正如上一小问所示，$g(f(x))$ 并非对所有实数 $x$ 都有定义。
+
+要使 $g(f(x))$ 有定义，$f(x)$ 的值必须在 $g$ 的定义域内。$g$ 的定义域为 $[3,+\infty)$。因此，要使 $g(f(x))$ 有定义，必须有 $f(x)\ge3$。所以必须有 $3x+7\ge3$，解得 $x\ge-4/3$。当 $x\ge-4/3$ 时，$g(f(x))$ 都有定义。对于任何小于 $-4/3$ 的 $x$，$g(f(x))$ 都无定义。因此 $h$ 的定义域为 $[-4/3,+\infty)$。
+
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{chapter02-problem-14}
+\leavevmode
+\begin{problemparts}
+\item 因为 $h(x)=f(g(x))$，而且对 $g$ 的定义域中的所有 $x$，$h(x)$ 都有定义，所以对这些 $x$，$f(g(x))$ 都必须有定义。既然 $f(g(x))$ 有定义，$g(x)$ 的值就必须在 $f$ 的定义域内。因此，$g$ 的值域中的每个数都必须在 $f$ 的定义域内。
+
+\item 若 $g(x)$ 无定义，$f(g(x))$ 就无定义。因此，$h$ 的定义域中的每个值都必须在 $g$ 的定义域内。反过来，如果 $x$ 在 $g$ 的定义域内，那么 $g(x)$ 有定义。题目还告诉我们，$g$ 的值域中的每个值都在 $f$ 的定义域内，所以对 $g$ 的定义域中的所有 $x$，$f(g(x))$ 都有定义。因此，$g$ 的定义域中的每个值都在 $h$ 的定义域内。两者的定义域互相包含，所以 $h$ 的定义域与 $g$ 的定义域相同。
+
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{chapter02-problem-15}[{%
+若 $f(a)=a-2$，$F(a,b)=b^2+a$，求 $F(3,f(4))$ 的值。\ProblemSource{AHSME}
+}]
+注意到 $f(4)=4-2=2$，所以
+
+\[
+F(3,f(4))=F(3,2)=2^2+3=7.
+\]
+\end{solution}
+
+表达式 $F(3,f(4))$ 看上去有点吓人，但计算它只需要简单的代入和运算。
+
+\begin{warning}
+别被记号吓住。记号常常只是用较复杂的写法来表示很简单的想法。
+\end{warning}
+
+
+随着本书中的问题越来越复杂，我们会看到这些记号的用处。不过，我们通常会用像问题~\ref{prob:chapter02-problem-15} 这样的简单题目来引入记号，让你在处理更难的题目之前先熟悉它们。
+
+\begin{solution}{chapter02-problem-16}
+\leavevmode
+\begin{problemparts}
+\item 我们有
+
+\[
+f(f(x))=f(3x-1)=3(3x-1)-1=9x-4.
+\]
+
+现在可以利用这个结果求 $f(f(f(x)))$：
+
+\[
+f(f(f(x)))=f([f(f(x))])=f(9x-4)=3(9x-4)-1=27x-13.
+\]
+
+\item 为了求 $a$ 和 $b$，先写出 $g(g(x))$ 的表达式。我们有
+
+\[
+g(g(x))=g(ax+b)=a(ax+b)+b=a^2x+ab+b.
+\]
+
+因此，方程 $g(g(x))=9x+28$ 变成 $a^2x+ab+b=9x+28$。要使这个等式对所有 $x$ 都成立，两边 $x$ 的系数必须相同，常数项也必须相同。因此得到方程组
+
+\[
+\begin{aligned}
+a^2&=9,\\
+ab+b&=28.
+\end{aligned}
+\]
+
+由 $a^2=9$ 得 $a=\pm3$。把 $a=3$ 代入第二个方程，得到 $b=7$。把 $a=-3$ 代入第二个方程，得到 $b=-14$。所以两组可能的数对是 $(a,b)=(3,7)$ 和 $(a,b)=(-3,-14)$。
+
+\end{problemparts}
+\end{solution}
+
+把函数的输出反复送回函数本身时，我们使用专门的记号。本书用 $f^2(x)$ 表示 $f(f(x))$。同样，$f^n(x)$ 表示将函数 $f$ 恰好作用 $n$ 次。例如，$f^5(x)=f(f(f(f(f(x)))))$。
+
+\begin{warning}
+有些资料用 $f^2(x)$ 表示 $f(x)\cdot f(x)$，而不是 $f(f(x))$。同样，$f^n(x)$ 有时表示 $[f(x)]^n$。常常需要根据上下文判断，$f^n(x)$ 指的是函数作用 $n$ 次，还是函数值的 $n$ 次幂。
+\end{warning}
+
+\begin{solution}{chapter02-problem-17}
+乍一看，我们可能会这样想：
+
+\begin{bogussolution}
+$f(g(x))=\sqrt{x^2}=x$，$g(f(x))=(\sqrt x)^2=x$，所以 $f(g(x))$ 和 $g(f(x))$ 相同。
+\end{bogussolution}
+
+
+这个错误解法有两个关键错误。首先，$f$ 的定义域是全体非负实数，所以 $g(f(x))$ 的定义域是全体非负实数。不过，因为 $g$ 的定义域是全体实数，而 $g$ 的值域是全体非负实数，表达式 $f(g(x))$ 对所有实数 $x$ 都有定义。因此，$f(g(x))$ 的定义域是全体实数。于是，$g(f(x))$ 和 $f(g(x))$ 的定义域不同，所以它们不是同一个函数。例如，$g(f(-1))$ 无定义，因为 $f(-1)$ 无定义，但 $f(g(-1))=f(1)=1$。
+
+另一个错误是写下了 $\sqrt{x^2}=x$。这只有在 $x\ge0$ 时才成立。如果 $x<0$，那么 $\sqrt{x^2}=-x$。所以，对于所有 $x$ 都有 $f(g(x))=x$ 的说法并不成立。当 $x\ge0$ 时，$f(g(x))=x$；当 $x<0$ 时，$f(g(x))=-x$。把这两种情况合在一起，可以写成 $f(g(x))=|x|$。
+\end{solution}
+
+\Exercises
+
+\begin{exercise}[chapter02-ex-2.3.1]
+分别将 $g(x)=3x+7$ 和 $g(x)=-3x-14$ 代入计算 $g(g(x))$，检验问题~\ref{prob:chapter02-problem-16} 的 (b) 问的答案。
+\end{exercise}
+
+\par\Needspace{5\baselineskip}
+\begin{exercise}[chapter02-ex-2.3.2]
+设 $f(x)=x^2-2x$，$g(x)=\sqrt{1-x}$。
+
+{\setlength{\multicolsep}{3pt}%
+\begin{multicols}{2}
+\begin{problemparts}
+\item 求 $f(g(x))$。
+
+\item 求 $f(g(x))$ 的定义域。
+
+\columnbreak
+\item $g(f(-2))$ 有定义吗？为什么？
+\end{problemparts}
+\end{multicols}}
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.3.3]
+$f(f^2(x))$ 和 $f^2(f(x))$ 都与 $f^3(x)$ 相同吗？
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.3.4]
+设 $a$ 为常数，$f(x)=ax$。用 $a$ 和 $n$ 表示 $f^n(x)$，其中 $n$ 为正整数。
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.3.5]
+设 $h$、$f$、$g$ 都是函数，且 $h(x)=f(g(x))$。如果 $(3,0)$ 是 $g$ 的图像唯一的 $x$ 轴交点，能否确定 $h$ 的图像与 $x$ 轴或 $y$ 轴的交点？
+\end{exercise}
+
+\endgroup

@@ -1,0 +1,393 @@
+% 2.1 函数基础。原书第 24–32 页（PDF 第 43–51 页）。
+\label{sec:function-basics}
+\begingroup
+\AlgebraChineseLabels
+\setlength{\parindent}{2em}
+\tcbset{algebra box/.append style={unbreakable}}
+
+% 本节题目的短分题沿用原书的并排布局。
+\newenvironment{functionbasicscolumns}[1]{%
+  \setlength{\multicolsep}{3pt}%
+  \begin{multicols}{#1}\begin{problemparts}%
+}{\end{problemparts}\end{multicols}}
+
+设想有一台机器，可以接收任意一个数，把它乘以 $2$，再加上 $3$，最后输出结果。从数学上说，这台机器就是一个\textbf{函数}，因为每个输入都只有一个可能的输出。我们可以用 $f$ 来表示这个函数，并写成
+\[
+  f(x)=2x+3.
+\]
+
+这个简单的等式描述了机器的运作方式。左边 $f$ 后面的「$(x)$」表示我们把 $x$ 输入函数 $f$。读到 $f(x)$ 时，可以说「$f$ 在 $x$ 处的值」。等式 $f(x)=2x+3$ 中的 $x$ 是一个\textbf{占位变量}，它的作用就是给输入值留出位置。把某个具体的数输入机器时，只要用这个数替换等式 $f(x)=2x+3$ 中的 $x$，就能算出机器的输出。例如，
+\[
+  f(5)=2\cdot 5+3=13,
+\]
+所以输入 $5$ 时，机器输出 $13$。
+
+函数就是这么简单。先给出函数的定义。每次输入一个数，就按定义求出相应的输出。我们通常用 $f(x)=2x+3$ 这样的等式来定义函数。取 function 的首字母 $f$，自然也就成了表示函数最常用的字母。
+
+本章只讨论以实数为输入、以实数为输出的函数。函数的\textbf{定义域}由所有可以输入并得到输出的值组成，函数的\textbf{值域}由所有可能的输出值组成。
+
+例如，考虑函数
+\[
+  f(x)=\frac{1}{x-3}.
+\]
+$x=3$ 不在这个函数的定义域内，因为 $x=3$ 时 $\frac{1}{x-3}$ 无定义。其他实数都可以作为输入，所以 $f$ 的定义域是「除 $3$ 以外的所有实数」。同样，没有任何 $x$ 能让函数输出 $0$，而其他实数都可以成为输出。因此，$f$ 的值域是「除 $0$ 以外的所有实数」。
+
+一个函数如果只能输出实数，就称为\textbf{实值函数}，也可简称为\textbf{实函数}。除非题目另有说明，本章中的函数都可以视为实函数，并且只有实数才可能成为它们的输入。本书后面还会讨论各种可以接收非实数输入、给出非实数输出的函数。
+
+\par\Needspace{92pt}
+\Problems
+
+\begin{problem}{function-basics-evaluate}
+设 $f(x)=2x^2-3$。
+\begin{problemparts}
+  \item 求 $f(2)$。
+  \item 求使 $f(t)=47$ 的所有 $t$ 值。
+  \item 求 $f(3x+1)$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{function-basics-multiple-inputs}
+函数也可以定义成接收多个输入。例如，设
+\[
+  g(a,b,c)=3a-2b+7c^2.
+\]
+\begin{functionbasicscolumns}{2}
+  \item 计算 $g(3,-5,-1)$。
+  \item 若 $g(b,2,-1)=21$，求 $b$。
+\end{functionbasicscolumns}
+\end{problem}
+
+\begin{problem}{function-basics-fourth-power}
+设 $t(x)=ax^4+bx^2+x+5$，其中 $a$、$b$ 为常数。本题已知 $t(-4)=3$，要求 $t(4)$。
+\begin{problemparts}
+  \item 根据 $t(-4)=3$，写出一个关于 $a$ 和 $b$ 的方程。
+  \item 用 $a$ 和 $b$ 表示 $t(4)$。
+  \item 求 $t(4)$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{function-basics-domain-range}
+求下列各函数的定义域和值域。
+\begin{functionbasicscolumns}{2}
+  \item $f(x)=2x-3$
+  \item $f(x)=\sqrt{-2x+7}$
+  \columnbreak
+  \item $g(t)=\dfrac{2t}{t-1}$
+  \item $h(x)=9x^2+4$
+\end{functionbasicscolumns}
+\end{problem}
+
+\begin{problem}{function-basics-restricted-domain}
+设 $p(x)=2\sqrt{x}+3$，且 $p$ 仅在 $4\le x\le 9$ 时有定义。
+\begin{problemparts}
+  \item 是否存在 $x$ 使得 $p(x)=5$？
+  \item $p$ 的值域是什么？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{function-basics-domain-constraints}
+求下列各函数的定义域。
+\begin{functionbasicscolumns}{2}
+  \item $f(x)=\dfrac{\sqrt{2x-5}}{x-3}$
+  \item $g(t)=\dfrac{2t-4}{\frac1t-\frac1{3t-4}}$
+\end{functionbasicscolumns}
+\end{problem}
+
+\begin{problem}{function-basics-same-function}
+注意到 $\dfrac{x^2-x}{x-1}=\dfrac{(x-1)x}{x-1}=x$。$f(x)=\dfrac{x^2-x}{x-1}$ 和 $g(x)=x$ 是同一个函数吗？
+\end{problem}
+
+\par\Needspace{5\baselineskip}
+\addvspace{4pt}
+{\color{AlgebraDark}\hrule height .65pt \vskip 1.3pt \hrule height .35pt}
+\nobreak\vspace{4pt}
+
+\begin{solution}{function-basics-evaluate}
+\leavevmode
+\begin{problemparts}
+  \item 在函数的定义中用 $2$ 替换 $x$，得到
+  $f(2)=2(2)^2-3=8-3=5$。
+
+  \item 若 $f(t)=47$，则 $2t^2-3=47$。两边加上 $3$，得到
+  $2t^2=50$，再两边除以 $2$，得到 $t^2=25$。
+  满足 $t^2=25$ 的两个值是 $t=5$ 和 $t=-5$。代回检验，得到
+  $f(5)=2(5)^2-3=47$，且 $f(-5)=2(-5)^2-3=47$。
+
+  \begin{concept}
+  解代数题时，往往可以把求得的解代回原题来检验。
+  \end{concept}
+
+  \item 可以把整个表达式作为函数的输入，只要用这个表达式替换函数定义中的占位变量即可。我们也可以用含有 $x$ 的表达式替换 $f(x)=2x^2-3$ 中的 $x$。例如，
+  \[
+    f(3x+1)=2(3x+1)^2-3=2(9x^2+6x+1)-3=18x^2+12x-1.
+  \]
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{function-basics-multiple-inputs}
+\leavevmode
+\begin{problemparts}
+  \item 按顺序用 $3$、$-5$、$-1$ 替换函数定义中的占位变量 $a$、$b$、$c$。因此
+  $g(3,-5,-1)=3(3)-2(-5)+7(-1)^2=26$。
+
+  \item 下面的解法错在哪里？
+
+  \begin{bogussolution}
+  我们有
+  \[
+    g(b,2,-1)=3(2)-2b+7(-1)^2=-2b+13,
+  \]
+  因此求解 $-2b+13=21$，得到 $b=-4$。
+  \end{bogussolution}
+
+  一检验就能发现错误：
+  \[
+    g(-4,2,-1)=3(-4)-2(2)+7(-1)^2=-9,
+  \]
+  但我们要求的是 $g(b,2,-1)=21$。回看上面的错误解法，在写出
+  $g(b,2,-1)$ 的表达式时，我们把 $a$ 取为 $2$，把 $c$ 取为 $-1$，并保留了 $b$。但计算 $g(b,2,-1)$ 时，代入顺序错了。
+
+  \begin{warning}
+  计算有多个输入的函数时，一定要按正确的顺序把各个输入值赋给相应的占位变量。
+  \end{warning}
+
+  计算 $g(b,2,-1)$ 时，应把函数定义中的 $a$ 换成 $b$，把原来的 $b$ 换成 $2$，把 $c$ 换成 $-1$。这样得到
+  \[
+    g(b,2,-1)=3b-2(2)+7(-1)^2=3b+3.
+  \]
+  所以求解 $3b+3=21$，得到 $b=6$。代回检验，确有 $g(6,2,-1)=21$。
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{function-basics-fourth-power}[设 $t(x)=ax^4+bx^2+x+5$，其中 $a$、$b$ 为常数。若 $t(-4)=3$，求 $t(4)$。]
+我们有
+\[
+  t(4)=256a+16b+4+5=256a+16b+9.
+\]
+如果能求出 $a$ 和 $b$，就能计算 $t(4)$。于是来看题目给出的另一条信息 $t(-4)=3$。我们有
+\[
+  t(-4)=256a+16b-4+5=256a+16b+1,
+\]
+所以 $t(-4)=3$ 给出 $256a+16b+1=3$，即 $256a+16b=2$。这还不足以求出 $a$ 或 $b$。不过，回看 $t(4)$ 的表达式，其实只需要知道 $256a+16b$，而它已经算出等于 $2$。所以
+$t(4)=256a+16b+9=2+9=11$。
+\end{solution}
+
+\begin{concept}
+盯住要求的量。有时，无需求出题中的每个变量也能解题。
+\end{concept}
+
+做过几道求函数值的题后，我们来试着求一些具体函数的定义域和值域。
+
+\begin{solution}{function-basics-domain-range}
+\leavevmode
+\begin{problemparts}
+  \item 任意实数都可以输入 $f$，所以 $f$ 的定义域是全体实数。看起来，$f$ 也能输出任意实数。为了证明这一点，我们要说明：任给实数 $y$，总能找到一个 $x$，使得 $f(x)=y$。因为 $f(x)=2x-3$，我们要找满足 $2x-3=y$ 的 $x$。解得
+  $x=(y+3)/2$。也就是说，任给实数 $y$，只要取 $x=(y+3)/2$，就有 $f(x)=y$。因此每个实数都在 $f$ 的值域中。用 $\mathbb{R}$ 表示实数集，可以写成「$f$ 的定义域和值域均为 $\mathbb{R}$」。
+
+  \item 负数的平方根不是实数，因此必须有 $-2x+7\ge 0$，即
+  $x\le 7/2$。所以定义域是所有小于或等于 $7/2$ 的实数，用区间表示为
+  $(-\infty,7/2]$。
+
+  直观上，因为 $-2x+7$ 可以取任何非负数，我们可以猜测 $f$ 的值域是全体非负实数。可以用 (a) 中的方法明确证明这一点。令
+  \[
+    y=f(x)=\sqrt{-2x+7}.
+  \]
+  然后用 $y$ 表示 $x$。将 $y=\sqrt{-2x+7}$ 两边平方，得到
+  $y^2=-2x+7$。两边减去 $7$，再除以 $-2$，求得 $x=(7-y^2)/2$。
+  对任意非负的 $y$，取 $x=(7-y^2)/2$，就有
+  \[
+    f(x)=f\left(\frac{7-y^2}{2}\right)
+    =\sqrt{-2\left(\frac{7-y^2}{2}\right)+7}
+    =\sqrt{-7+y^2+7}
+    =\sqrt{y^2}=y.
+  \]
+  最后一步 $\sqrt{y^2}=y$ 成立，是因为\emph{$y$ 非负}。可见任意非负实数
+  $y$ 都在 $f$ 的值域里，因为我们总能找到一个 $x$ 使 $f(x)=y$。又因为
+  $\sqrt{-2x+7}$ 不可能为负，$f$ 的值域中没有负数。因此 $f$ 的值域是全体非负实数，即 $[0,+\infty)$。
+
+  \item 在 $g(t)=2t/(t-1)$ 中，$t$ 不能等于 $1$，否则分母为 $0$。
+  输入 $t$ 没有其他限制，所以定义域是除 $1$ 外的所有实数。
+
+  求 $g$ 的值域稍微复杂一些。令 $y=g(t)$，于是
+  \[
+    y=\frac{2t}{t-1}.
+  \]
+  接着用 $y$ 表示 $t$。两边乘以 $t-1$，得到 $yt-y=2t$。解出 $t$，得到
+  \[
+    t=\frac{y}{y-2}.
+  \]
+  除 $y=2$ 外，任给一个想要的输出 $y$，都能用这个等式求出使 $g(t)$ 等于 $y$ 的输入 $t$。
+  要确认 $2$ 确实不在 $g$ 的值域中，可以尝试求解 $g(t)=2$。由
+  $2t/(t-1)=2$，两边乘以 $t-1$，得到 $2t=2t-2$，显然无解。
+  因此，值域是除 $2$ 外的所有实数，用区间表示为
+  $(-\infty,2)\cup(2,+\infty)$。
+
+  $(-\infty,2)\cup(2,+\infty)$ 中的「$\cup$」表示「或」，所以
+  「$y\in(-\infty,2)\cup(2,+\infty)$」的意思是
+  \begin{center}
+    $y$ 在区间 $(-\infty,2)$ 内，或者在区间 $(2,+\infty)$ 内。
+  \end{center}
+
+  \begin{sidenote}
+  两个区间的\textbf{并集}由属于至少一个区间的所有数构成。正如刚才看到的，我们用符号
+  $\cup$ 表示两个区间的并集。例如，
+  $(-\infty,2)\cup(2,+\infty)$ 表示「属于区间 $(-\infty,2)$ 或区间
+  $(2,+\infty)$ 的所有数」。
+
+  两个区间的\textbf{交集}由同时属于这两个区间的所有数构成。我们用符号
+  $\cap$ 表示两个区间的交集。例如，同时属于 $[3,7]$ 和 $[5,11]$ 的数构成区间
+  $[5,7]$，因此可以写成
+  \[
+    [3,7]\cap[5,11]=[5,7].
+  \]
+  而只要属于 $[3,7]$ 或 $[5,11]$ 中的至少一个区间，这些数就构成区间
+  $[3,11]$。因此
+  \[
+    [3,7]\cup[5,11]=[3,11].
+  \]
+  \end{sidenote}
+
+  对于「除少数几个指定值外的所有实数」，还有一种专门的记法。「除 $2$ 之外的所有实数」可以写成
+  $\mathbb{R}\setminus\{2\}$。如果要排除几个数，只须把它们都列在花括号内。例如，「除 $5$、$6$ 和 $7$ 外的所有实数」写成
+  $\mathbb{R}\setminus\{5,6,7\}$。
+
+  \item 任意实数都可以输入函数 $h(x)=9x^2+4$，所以 $h$ 的定义域为 $\mathbb{R}$。
+  实数的平方总是非负，所以 $9x^2$ 总是非负，从而 $9x^2+4\ge 4$。
+  又因为 $9x^2+4$ 可以等于任意大于或等于 $4$ 的数，$h$ 的值域就是 $[4,+\infty)$。
+\end{problemparts}
+\end{solution}
+
+注意，在 (b) 和 (c) 中，我们是通过找出不能进行的运算来确定定义域的。具体地说，实函数中不能对负数开平方，也不能除以零。若定义域不像 (a) 和 (d) 那样显然是全体实数，通常就可以用这种办法来确定定义域。求值域时，也常常要考虑平方根、完全平方或绝对值等特殊表达式可能取到哪些值。但正如 (c) 所示，值域受到的限制有时更隐蔽。在那里，我们用到了一种常可用来求复杂函数值域的方法：
+
+\begin{concept}
+要求函数的值域，常可以把定义式的右边令为一个新变量，再用这个新变量表示原来的占位变量。
+\end{concept}
+
+有时，函数的定义会明确限制定义域。这样的函数，其值域只包含可以由允许的输入得到的输出。例如：
+
+\begin{solution}{function-basics-restricted-domain}[设 $p(x)=2\sqrt{x}+3$，且 $p$ 仅在 $4\le x\le9$ 时有定义。求 $p$ 的值域。]
+下面的解法错在哪里？
+
+\begin{bogussolution}
+$\sqrt{x}$ 的结果可以是任意非负实数，因此 $2\sqrt{x}+3$ 可以取任意大于或等于 $3$ 的实数。
+\end{bogussolution}
+
+这个错误解法完全忽略了 $p$ 的定义域限制。
+
+\begin{warning}
+求函数的值域时，必须考虑定义域上的所有限制。
+\end{warning}
+
+由于 $p$ 只对满足 $4\le x\le9$ 的输入 $x$ 有定义，$p$ 的值域恰好由这些输入产生的所有输出组成。由 $4\le x\le 9$ 可知 $2\le\sqrt{x}\le3$。
+连不等式各部分同乘 $2$，得到 $4\le2\sqrt{x}\le6$，再各加 $3$，得到
+$7\le2\sqrt{x}+3\le9$。因此，对所有满足 $4\le x\le9$ 的 $x$，都有
+$7\le p(x)\le9$。
+
+还没结束！我们只证明了 $p$ 的值域中的数都在 $7$ 和 $9$ 之间（含端点），还需要证明从 $7$ 到 $9$ 的每个实数都能取到。从 $x=4$ 到 $x=9$ 时，$p(x)$ 从 $7$「平滑地」变到 $9$，因此这一点似乎显而易见。为了明确证明从 $7$ 到 $9$ 的每个值都在值域内，令
+$y=p(x)=2\sqrt{x}+3$，用 $y$ 表示 $x$，得到
+\[
+  x=\left(\frac{y-3}{2}\right)^2.
+\]
+对 $7$ 到 $9$ 之间的任意 $y$，这个等式给出使 $p(x)=y$ 的 $x$。
+（想一想，为什么算出的 $x$ 都在 $p$ 的定义域里？）
+\end{solution}
+
+对更复杂的函数，求定义域和值域可能相当棘手。下面试着求两个这样的函数的定义域。
+
+\begin{solution}{function-basics-domain-constraints}
+\leavevmode
+\begin{problemparts}
+  \item 被开方数必须非负，所以 $2x-5\ge0$，即 $x\ge5/2$。不过，$x$ 不能等于
+  $3$，否则分母为 $0$。
+
+  \begin{warning}
+  函数的定义域有时要同时满足多个限制条件。
+  \end{warning}
+
+  综合以上条件，定义域是所有大于或等于 $5/2$ 且不等于 $3$ 的实数，即
+  $[5/2,3)\cup(3,+\infty)$。
+
+  \item 首先，不能有 $t=0$ 或 $3t-4=0$，因为不能除以零。因此，应从定义域中排除
+  $t=0$ 和 $t=4/3$。但还没结束，因为 $g(t)$ 的整个分母也不能等于 $0$。
+  因此还要排除使下式成立的 $t$：
+  \[
+    \frac1t-\frac1{3t-4}=0.
+  \]
+  两边同乘 $t(3t-4)$ 去掉分母，得到 $3t-4-t=0$，解得 $t=2$。
+  因此 $g$ 的定义域是除 $0$、$4/3$ 和 $2$ 外的所有实数。用区间表示颇为繁琐：
+  \[
+    (-\infty,0)\cup(0,\tfrac43)\cup(\tfrac43,2)\cup(2,+\infty).
+  \]
+  也可写成 $\mathbb{R}\setminus\{0,\tfrac43,2\}$，读作「除 $0$、$\frac43$ 和 $2$ 之外的所有实数」。
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{function-basics-same-function}
+不是！虽然 $f(x)$ 的表达式能化简成 $x$，但 $x=1$ 时 $f$ 无定义。化简
+\[
+  \frac{x^2-x}{x-1}=\frac{x(x-1)}{x-1}=x
+\]
+仅在 $x\ne1$ 时成立。如果 $x=1$，那么 $\frac{x^2-x}{x-1}$ 成了 $\frac00$，而 $\frac00$ 无定义。换句话说，$1$ 不在 $f$ 的定义域内，却在 $g$ 的定义域内，所以 $f$ 和 $g$ 不是同一个函数。
+\end{solution}
+
+最后来看一个比较显然的结论：两个函数的和、积和商本身也都是函数。例如，若 $f$ 和 $g$ 都是函数，可以定义一个新函数 $h=f+g$，即 $h(x)=f(x)+g(x)$。只有在 $f(x)$ 和 $g(x)$ 都有定义时，$h(x)$ 才有定义。因此，一个数必须同时属于 $f$ 和 $g$ 的定义域，才属于 $f+g$ 的定义域。
+
+同样，可以把任意两个函数 $f$、$g$ 的\textbf{线性组合}定义为一个新函数。具体地说，若 $a$ 和 $b$ 是常数，可以定义新函数 $t=a\cdot f+b\cdot g$，即
+$t(x)=a\cdot f(x)+b\cdot g(x)$。
+
+还可以定义函数 $p=f\cdot g$，使 $p(x)=f(x)\cdot g(x)$，并定义函数
+$q=f/g$，使 $q(x)=f(x)/g(x)$。对于 $q=f/g$，必须从定义域中排除使
+$g(x)=0$ 的 $x$。
+
+\par\Needspace{100pt}
+\Exercises
+
+\begin{exercise}[function-basics-quadratic]
+设 $f(x)=x^2-x-6$。
+\begin{functionbasicscolumns}{2}
+  \item 计算 $f(2)$。
+  \item 求使 $f(x)=0$ 的所有 $x$。
+  \item 求 $f(x-1)$。
+  \columnbreak
+  \item 是否存在实数 $x$ 使得 $f(x)=6$？
+  \item \AlgebraDifficultyStar\ 求 $f$ 的值域。\textbf{提示：}134
+\end{functionbasicscolumns}
+\end{exercise}
+
+\par\Needspace{52pt}
+\begin{exercise}[function-basics-four-ranges]
+求下列实值函数各自的定义域和值域。
+\begin{functionbasicscolumns}{4}
+  \item $f(x)=\lvert1-x\rvert$
+  \item $f(t)=\sqrt{2-t}$
+  \item $h(x)=1-x^2$
+  \item $g(u)=\dfrac{1}{1+\frac1u}$
+\end{functionbasicscolumns}
+\end{exercise}
+
+\begin{exercise}[function-basics-product-quotient]
+设 $f(x)=\sqrt{4-x}$，$g(x)=\sqrt{2x-6}$。求 $f\cdot g$ 和 $f/g$ 的定义域，并解释为什么两者不同。
+\end{exercise}
+
+\begin{exercise}[function-basics-quotient-of-roots]
+$f(x)=\sqrt{\dfrac{2x-5}{x-8}}$ 与 $g(x)=\dfrac{\sqrt{2x-5}}{\sqrt{x-8}}$ 的定义域相同吗？为什么？
+\end{exercise}
+
+\begin{exercise}[function-basics-reflected-argument]
+设 $f(x)=\dfrac{x+1}{x-1}$，且 $|x|\ne1$。化简 $f(x)\cdot f(-x)$。
+\end{exercise}
+
+\begin{exercise}[function-basics-restricted-quadratic]
+函数 $g$ 在 $-3\le x\le4$ 上定义为 $g(x)=(2+x)^2$。求 $g$ 的值域。
+\end{exercise}
+
+\par\Needspace{58pt}
+\begin{exercise}[function-basics-three-arguments]
+设 $T(a,b,c)=3a^b-c$。
+\begin{problemparts}
+  \item 求 $T(2,3,-5)$。
+  \item 求使 $T(x,2,6)=21$ 的所有 $x$。
+\end{problemparts}
+\end{exercise}
+
+\endgroup

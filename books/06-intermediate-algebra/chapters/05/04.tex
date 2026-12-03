@@ -1,0 +1,117 @@
+% 5.4 圆。原书第 126–129 页（PDF 第 145–148 页）。
+在平面内，到一个定点的距离等于定长的所有点的轨迹称为\textbf{圆}。这个定长是圆的\textbf{半径}，这个定点是圆的\textbf{圆心}。
+
+你可能已经熟悉在直角坐标平面内用方程表示圆的方法。本章将复习这些内容，并用它来解决几道更有挑战性的题目。
+
+\Problems
+
+\begin{problem}{conics-circle-standard}
+证明以 $(h,k)$ 为圆心、$r$ 为半径（$r>0$）的圆是方程 $(x-h)^2+(y-k)^2=r^2$ 的图像。
+\end{problem}
+
+\begin{problem}{conics-circle-nearest}
+求点 $(5,7)$ 到方程 $2x^2+4x+2y^2-8y=6$ 的图像上最近点的距离。
+\end{problem}
+
+\begin{problem}{conics-circle-extreme-radius}
+设实数 $x$、$y$ 满足方程 $x^2-4x+y^2+3=0$。求 $x^2+y^2$ 的最大值和最小值。\ProblemSource{NYSML}
+\end{problem}
+
+\begin{problem}{conics-storm-circle}
+一辆汽车在一条笔直的长路上，以每分钟 $\frac23$ 英里的速度向正东行驶。与此同时，一个半径为 $51$ 英里的圆形风暴区以每分钟 $\frac{\sqrt2}{2}$ 英里的速度向东南移动。在 $t=0$ 时，风暴中心在汽车正北方 $110$ 英里处。第 $t_1$ 分钟时，汽车进入风暴区，第 $t_2$ 分钟时，汽车驶出风暴区。求 $(t_1+t_2)/2$。\ProblemSource{AIME}\enspace\mbox{\textbf{提示：}346}
+\end{problem}
+
+\begin{solution}{conics-circle-standard}
+设点 $(x,y)$ 在以 $(h,k)$ 为圆心、$r$ 为半径的圆上。那么 $(x,y)$ 与 $(h,k)$ 的距离为 $r$，所以由距离公式得
+\[
+  \sqrt{(x-h)^2+(y-k)^2}=r.
+\]
+反过来，满足这个方程的任一点 $(x,y)$ 到 $(h,k)$ 的距离为 $r$，所以它在以 $(h,k)$ 为圆心、$r$ 为半径的圆上。由于 $(x-h)^2+(y-k)^2$ 非负，上面的方程等价于
+\[
+  (x-h)^2+(y-k)^2=r^2.
+\]
+这个方程的图像是以 $(h,k)$ 为圆心、$r$ 为半径的圆。\qedhere
+\end{solution}
+
+\begin{important}
+圆心为 $(h,k)$、半径为 $r$ 的圆的方程的标准形式为
+\[
+  (x-h)^2+(y-k)^2=r^2.
+\]
+\end{important}
+
+\begin{solution}{conics-circle-nearest}
+\leavevmode
+\ConicBeside[.25\linewidth]{\ConicCircleNearest}{%
+先求所给方程的图像。两边除以 $2$，使 $x^2$ 和 $y^2$ 的系数都等于 $1$，得 $x^2+2x+y^2-4y=3$。两边同时加上 $1$ 和 $4$，分别对 $x$ 和 $y$ 配方，得 $x^2+2x+1+y^2-4y+4=3+1+4$，所以
+\[
+  (x+1)^2+(y-2)^2=8.
+\]}
+
+这个方程的图像是以 $(-1,2)$ 为圆心、$\sqrt8=2\sqrt2$ 为半径的圆，如上面的右图所示。图中用 $C$ 标记圆心，用 $X$ 标记 $(5,7)$。
+
+圆上距 $X$ 最近的点是线段 $CX$ 与圆的交点。为说明这一点，设 $CX$ 与圆交于 $Y$，$Z$ 为圆上另一点。由三角不等式可知 $CZ+XZ>CX$。又有 $CX=XY+CY$，且 $CY=CZ$（它们都是圆的半径），因此 $CZ+XZ>CX$ 可写成 $CY+XZ>XY+CY$，即 $XZ>XY$。所以 $Y$ 比圆上其他任何点都更靠近 $X$。
+
+因为 $CY$ 是圆的半径，所以 $CY=2\sqrt2$。由距离公式得
+\[
+  CX=\sqrt{(5+1)^2+(7-2)^2}=\sqrt{61},
+\]
+所以 $XY=CX-CY=\sqrt{61}-2\sqrt2$。\qedhere
+\end{solution}
+
+\begin{solution}{conics-circle-extreme-radius}
+令 $k=x^2+y^2$。现在要找出一个含 $k$ 的表达式，以求其最大值和最小值。也许会想到把 $k$ 代入已知方程中的 $x^2+y^2$，不过先观察一下 $x^2+y^2=k$ 和 $x^2-4x+y^2+3=0$ 这两个方程的形式。它们的图像都是圆，也许可以用几何方法来解题。
+
+\ConicBeside[.23\linewidth]{\ConicCircleExtremes}{%
+方程 $x^2+y^2=k$ 的图像是以 $(0,0)$ 为圆心、$\sqrt k$ 为半径的圆。对 $x^2-4x+y^2+3=0$ 中含 $x$ 的部分配方并整理，得 $(x-2)^2+y^2=1$。它的图像是以 $(2,0)$ 为圆心、半径为 $1$ 的圆。把这个圆记为 $\mathcal C$，即右图中的实线圆。满足 $x^2-4x+y^2+3=0$ 的每个点 $(x,y)$ 都在这个圆上。如果还有 $x^2+y^2=k$，则这个点也在以 $(0,0)$ 为圆心、$\sqrt k$ 为半径的圆上。}
+
+因此，要求 $k$ 的最大值和最小值，只需找出与圆 $\mathcal C$ 相交、以原点为圆心的最大和最小的圆。最大的圆在图中以虚线表示，半径为 $3$。最小的圆以点线表示，半径为 $1$。两种情况下的半径都等于 $\sqrt k$，所以 $k$ 的最大值为 $9$，最小值为 $1$。\qedhere
+\end{solution}
+
+\begin{concept}
+留意那些容易画出图像的方程。有时代数题可以用几何方法解决。
+\end{concept}
+
+\begin{solution}{conics-storm-circle}[一辆汽车在一条笔直的长路上，以每分钟 $\frac23$ 英里的速度向正东行驶。与此同时，一个半径为 $51$ 英里的圆形风暴区以每分钟 $\frac{\sqrt2}{2}$ 英里的速度向东南移动。在 $t=0$ 时，风暴中心在汽车正北方 $110$ 英里处。第 $t_1$ 分钟时，汽车进入风暴区，第 $t_2$ 分钟时，汽车驶出风暴区。求 $(t_1+t_2)/2$。\ProblemSource{AIME}]
+题面的叙述很长，所以先试着把文字转化成可以运算的方程和表达式。把题目放在直角坐标平面内来处理，这样就可以表示任何时刻 $t$ 汽车与风暴的位置。设汽车从原点出发。汽车每分钟向正东行驶 $\frac23$ 英里，所以经过 $t$ 分钟后，它的位置是 $(\frac23t,0)$。
+
+风暴的位置稍难处理。$t=0$ 时，风暴中心在汽车正北方 $110$ 英里处，即 $(0,110)$。由于风暴以每分钟 $\frac12\sqrt2$ 英里的速度向东南移动，所以风暴中心每分钟向南、向东各移动 $\frac12$ 英里。因此，时刻 $t$ 风暴的中心为 $\left(\frac t2,110-\frac t2\right)$。风暴的半径始终为 $51$，所以表示风暴边界的圆的方程为
+\[
+  \left(x-\frac t2\right)^2+\left(y-\left(110-\frac t2\right)\right)^2=51^2.
+\]
+汽车进入和驶出风暴区的时刻，对应于表示汽车的点落在表示风暴边界的圆上的时刻。因此，要找的是使 $(\frac23t,0)$ 满足风暴边界方程的 $t$ 值。在方程中代入 $x=\frac23t$、$y=0$，得
+\[
+  \left(\frac{2t}{3}-\frac t2\right)^2+\left(0-\left(110-\frac t2\right)\right)^2=51^2.
+\]
+化简左边，得
+\[
+  \left(\frac{2t}{3}-\frac t2\right)^2+\left(-110+\frac t2\right)^2
+  =\frac{t^2}{36}+\frac{t^2}{4}-110t+110^2
+  =\frac{5t^2}{18}-110t+110^2,
+\]
+所以方程是 $\frac{5t^2}{18}-110t+110^2=51^2$。解这个方程似乎有点麻烦。先别忙着用求根公式，重读题目会发现，我们只需求方程两根的平均值。
+
+\begin{concept}
+始终记着题目究竟要求什么。解决一道题，未必需要求出题目里的每个变量。
+\end{concept}
+
+两根的平均值是两根和的一半。用韦达定理很快求得两根之和为 $-(-110)/(5/18)=396$。它的一半 $198$，就是所求的平均值。\qedhere
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+求方程 $4x^2+4y^2+12x+16y+9=0$ 所表示的圆的圆心和半径。
+\end{exercise}
+
+\begin{exercise}
+一个圆的某条直径的两个端点为 $(3,2)$ 和 $(7,-4)$。求这个圆的方程。
+\end{exercise}
+
+\begin{exercise}
+一条线段的两端都在圆上，则该线段称为圆的\textbf{弦}。求方程 $x^2+y^2=4$ 和 $x^2+y^2-6x+2=0$ 所表示的两个圆的公共弦长。\ProblemSource{CEMC}
+\end{exercise}
+
+\begin{exercise}
+正方形 $ABCD$ 的边长为 $4$，$M$ 为 $\overline{CD}$ 的中点。以 $M$ 为圆心、半径为 $2$ 的圆与以 $A$ 为圆心、半径为 $4$ 的圆交于 $P$ 和 $D$。求点 $P$ 到线段 $\overline{AD}$ 的距离。\ProblemSource{AMC}
+\end{exercise}

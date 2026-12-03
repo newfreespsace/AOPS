@@ -1,0 +1,315 @@
+% 第五章插图。曲线按本章对应方程绘制；无刻度的示意图沿用原书标注。
+\tikzset{
+  conic guide/.style={densely dashed,line width=.45pt},
+  conic point/.style={circle,fill,inner sep=1.15pt}
+}
+\newcommand{\ConicAxes}[4]{%
+  \draw[algebra axis,<->] (#1,0)--(#2,0) node[right] {$x$};
+  \draw[algebra axis,<->] (0,#3)--(0,#4) node[above] {$y$};%
+}
+\newcommand{\ConicFigure}[2][.42\linewidth]{%
+  \par{\centering\AlgebraFitPlot{#1}{#2}\par}%
+}
+\NewDocumentCommand{\ConicBeside}{s O{.30\linewidth} m +m}{%
+  \par\noindent
+  \begin{minipage}[t]{\dimexpr\linewidth-#2-1em\relax}
+    \vspace{0pt}\setlength{\parskip}{\AlgebraParagraphSkip}#4%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{#2}
+    \vspace{0pt}\centering\IfBooleanTF{#1}{#3}{\AlgebraFitPlot{\linewidth}{#3}}%
+  \end{minipage}\par
+}
+\newcommand{\ConicParabolaGeometry}[1]{%
+  \begin{tikzpicture}[scale=.84,algebra plot]
+    \draw[conic guide,<->] (-2.55,-.66)--(2.45,-.66) node[above right] {$\ell$};
+    \draw[conic guide,<->] (0,-1.15)--(0,2.20);
+    \ifnum#1>0\relax \node[below right] at (0,-1.15) {$k$};\fi
+    \draw[thin] (0,-.49)--(.17,-.49)--(.17,-.66);
+    \draw[<->,domain=-2.28:2.28,smooth] plot (\x,{\x*\x/2.64});
+    \node[conic point,label=right:$F$] (F) at (0,.66) {};
+    \ifodd#1\relax
+      \def\conicPointList{-1.85/P/Q/left}
+      \ifnum#1=1\relax
+        \def\conicPointList{-1.85/P/Q/left,1.85/{P'}/{Q'}/right}
+      \fi
+      \foreach \x/\pl/\ql/\side in \conicPointList {
+        \coordinate (P) at (\x,{\x*\x/2.64});
+        \coordinate (Q) at (\x,-.66);
+        \draw[thin] (Q)--(P)--(F);
+        \node[conic point,label=\side:{$\pl$}] at (P) {};
+        \node[conic point,label=below:{$\ql$}] at (Q) {};
+        \draw[thin] (\x,-.49)--({\x+ifthenelse(\x<0,.17,-.17)},-.49)
+          --({\x+ifthenelse(\x<0,.17,-.17)},-.66);
+        \ifnum#1=1\relax
+          \path (Q)--(P) coordinate[midway] (QP);
+          \path (P)--(F) coordinate[midway] (PF);
+          \draw[thin] ([xshift=-.09cm]QP)--([xshift=.09cm]QP);
+          \draw[thin] ([xshift=-.03cm,yshift=.09cm]PF)--([xshift=.03cm,yshift=-.09cm]PF);
+        \fi
+      }
+    \fi
+    \ifnum#1=2\relax
+      \node[conic point,label=below left:$Z$] at (0,-.66) {};
+      \node[conic point,label=below left:$V$] at (0,0) {};
+    \fi
+  \end{tikzpicture}%
+}
+\newcommand{\ConicOriginFocus}[1]{%
+  \begin{tikzpicture}[x=.65cm,y=.68cm,algebra plot]
+    \ConicAxes{-3.25}{3.15}{-2.45}{2.45}
+    \draw[conic guide,<->] (-3.15,{-(#1)})--(3.05,{-(#1)})
+      node[below right] {$\ell$} node[above right] {$y=-t$};
+    \draw[domain=-2.85:2.85,smooth] plot (\x,{#1*\x*\x/4});
+    \coordinate (P) at (-2.3,{#1*2.3*2.3/4});
+    \coordinate (Q) at (-2.3,{-(#1)});
+    \coordinate (F) at (0,#1);
+    \draw[thin] (P)--(Q) (P)--(F);
+    \node[conic point,label=left:{$(x,y)$},label=above:$P$] at (P) {};
+    \node[conic point,label=left:$Q$] at (Q) {};
+    \node[below left] at (Q) {$(x,-t)$};
+    \node[conic point,label=right:{$F\ (0,t)$}] at (F) {};
+    \draw[thin] (-2.14,{-(#1)})--(-2.14,{-.84*(#1)})--(-2.3,{-.84*(#1)});
+    \draw[thin] (-2.43,{.16*#1})--(-2.17,{.16*#1});
+    \draw[thin] (-1.13,{1.32*#1})--(-1.17,{1.01*#1});
+  \end{tikzpicture}%
+}
+\newcommand{\ConicParabolaCompare}[3]{%
+  \begin{tikzpicture}[scale=.39,algebra plot]
+    \ConicAxes{-4.65}{4.7}{-4}{4}
+    \draw[domain=-#2:#2,smooth,samples=60] plot (\x,{#1*\x*\x});
+    \node[right] at (.65,{-1+#3}) {$y=\ifdim#1pt=5pt 5x^2\else\ifdim#1pt<0pt -\fi x^2/5\fi$};
+  \end{tikzpicture}%
+}
+\newcommand{\ConicParabolaWidths}{%
+  \begin{tikzpicture}[scale=.46,algebra plot]
+    \ConicAxes{-4.8}{4.9}{-1.1}{4.6}
+    \foreach \a/\extent in {5/.92,1/2.05,.2/4.58}
+      \draw[domain=-\extent:\extent,smooth] plot (\x,{\a*\x*\x});
+    \draw[thin] (-.9,4.2)--(-1.4,4.85) node[above] {$y=5x^2$};
+    \draw[thin] (2.0,4.2)--(2.5,4.85) node[above] {$y=x^2$};
+    \node[right] at (2.45,1.15) {$y=x^2/5$};
+  \end{tikzpicture}%
+}
+\newcommand{\ConicParabolaShift}{%
+  \begin{tikzpicture}[x=.28cm,y=.24cm,algebra plot]
+    \ConicAxes{-14}{10}{-1.5}{13}
+    \draw[<->,domain=-14:2,smooth] plot (\x,{(\x+6)^2/8+3});
+    \draw[conic guide,<->,domain=-9.4:9.4,smooth] plot (\x,{\x*\x/8});
+    \node at (-12.8,5) {$\mathcal P$};
+    \node[right] at (5,2.25) {$y=\frac18x^2$};
+  \end{tikzpicture}%
+}
+\newcommand{\ConicParabolaPlot}[7]{%
+  \begin{tikzpicture}[x=.52cm,y=.52cm,algebra plot]
+    \ConicAxes{#1}{#2}{#3}{#4}
+    \draw[domain=#5:#6,smooth,samples=65] plot #7;
+  \end{tikzpicture}%
+}
+\newcommand{\ConicLatus}{%
+  \begin{tikzpicture}[x=1cm,y=.92cm,algebra plot]
+    \draw[domain=-1.85:1.85,smooth] plot (\x,{.4*\x*\x});
+    \draw[thin] (-1.25,.625)--(1.25,.625) node[midway,above] {通径};
+    \node[conic point,label=below:焦点] at (0,.625) {};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ConicArch}[1]{%
+  \begin{tikzpicture}[x=.138cm,y=.13cm,algebra plot]
+    \draw[domain=-15:15,smooth] plot (\x,{20-4*\x*\x/45});
+    \ifnum#1=1\relax
+      \draw[algebra axis] (-16,0)--(16,0);
+      \draw[algebra axis,densely dashed] (0,-1.6)--(0,22.1);
+    \else
+      \draw[thin] (-16,0)--(16,0);
+      \draw[conic guide] (0,-1.6)--(0,22.1);
+    \fi
+    \draw[thin] (-19,0)--(-19,20) node[midway,left] {$20$};
+    \foreach \y in {0,20}\draw[thin] (-19.75,\y)--(-18.25,\y);
+    \draw[thin] (-15,-5.0)--(15,-5.0) node[midway,below] {$30$};
+    \foreach \x in {-15,15}\draw[thin] (\x,-4.2)--(\x,-5.8);
+    \draw[thin] (6,0)--(6,-.8) node[below] {$6$};
+    \ifnum#1=1\relax
+      \node[above right] at (0,20) {$(0,20)$};
+      \node[above right] at (6,16.8) {$(6,c)$};
+      \node[below] at (-15,0) {$(-15,0)$};
+      \node[below left] at (0,0) {$(0,0)$};
+      \node[below] at (15,0) {$(15,0)$};
+    \fi
+  \end{tikzpicture}%
+}
+\newcommand{\ConicCircleNearest}{%
+  \begin{tikzpicture}[scale=.48,algebra plot]
+    \ConicAxes{-5.8}{8.8}{-2.7}{8.8}
+    \coordinate (C) at (-1,2);
+    \coordinate (X) at (5,7);
+    \coordinate (Y) at ({-1+6*sqrt(8/61)},{2+5*sqrt(8/61)});
+    \coordinate (Z) at ({-1+sqrt(7.75)},2.5);
+    \draw (C) circle[radius={sqrt(8)}];
+    \draw[thin] (C)--(X)--(Z)--cycle;
+    \node[conic point,label=left:$C$] at (C) {};
+    \node[conic point,label=right:$X$] at (X) {};
+    \node[conic point,label=above:$Y$] at (Y) {};
+    \node[conic point,label=below right:$Z$] at (Z) {};
+  \end{tikzpicture}%
+}
+\newcommand{\ConicCircleExtremes}{%
+  \begin{tikzpicture}[scale=.66,algebra plot]
+    \ConicAxes{-4.55}{4.3}{-4.15}{4.15}
+    \draw[dashed] (0,0) circle[radius=3];
+    \draw[dotted] (0,0) circle[radius=1];
+    \draw[thin] (2,0) circle[radius=1];
+  \end{tikzpicture}%
+}
+
+\newcommand{\ConicEllipseGeometry}[1]{%
+  \begin{tikzpicture}[scale=.70,algebra plot]
+    \ifnum#1=1
+      \ConicAxes{-4.3}{4.3}{-2.9}{2.9}
+    \else
+      \draw[conic guide] (-3.25,0)--(3.25,0) (0,-2.1)--(0,2.1);
+    \fi
+    \draw (0,0) ellipse[x radius=3.25,y radius=2.1];
+    \node[conic point,label=right:$A_1$] at (3.25,0) {};
+    \node[conic point,label=left:$A_2$] at (-3.25,0) {};
+    \node[conic point,label=above:$B_1$] at (0,2.1) {};
+    \node[conic point,label=below:$B_2$] at (0,-2.1) {};
+    \node[conic point,label=below:$F_1$] at ({sqrt(3.25^2-2.1^2)},0) {};
+    \node[conic point,label=below:$F_2$] at ({-sqrt(3.25^2-2.1^2)},0) {};
+    \ifnum#1=1\else\node[conic point,label=below right:$C$] at (0,0) {};\fi
+    \ifnum#1=2\relax
+      \draw[thin] (-3.25,0)--(3.25,0) (0,-2.1)--(0,2.1)
+        ({-sqrt(3.25^2-2.1^2)},0)--(0,2.1)--({sqrt(3.25^2-2.1^2)},0);
+      \draw[thin] (-.24,0)--(-.24,.24)--(0,.24);
+    \fi
+  \end{tikzpicture}%
+}
+\newcommand{\ConicEllipsePlot}[8]{%
+  \begin{tikzpicture}[scale=.53,algebra plot]
+    \ConicAxes{#1}{#2}{#3}{#4}
+    \draw (#5,#6) ellipse[x radius=#7,y radius=#8];
+  \end{tikzpicture}%
+}
+\newcommand{\ConicEllipseCompare}{%
+  \ConicEllipsePlot{-3.3}{3.45}{-2.7}{2.7}{0}{0}{1.25}{1.25}\qquad
+  \ConicEllipsePlot{-3.3}{3.45}{-2.7}{2.7}{0}{0}{2.15}{1.25}\qquad
+  \ConicEllipsePlot{-5.4}{5.45}{-2.7}{2.7}{0}{0}{4.45}{1.25}%
+}
+\newcommand{\ConicEllipseShift}{%
+  \begin{tikzpicture}[scale=.68,algebra plot]
+    \ConicAxes{-3.15}{7.8}{-2.8}{4.4}
+    \foreach \h/\k/\suffix/\curve in {0/0/{}/D,5.3/1.65/{'}/E}{%
+      \begin{scope}[shift={(\h,\k)}]
+        \draw (0,0) ellipse[x radius=2,y radius=1.35];
+        \coordinate (P) at ({2*cos(117)},{1.35*sin(117)});
+        \draw[thin] ({-sqrt(4-1.35^2)},0)--(P)--({sqrt(4-1.35^2)},0);
+        \node[conic point,label=below:{$F_2\suffix$}] at ({-sqrt(4-1.35^2)},0) {};
+        \node[conic point,label=below:{$F_1\suffix$}] at ({sqrt(4-1.35^2)},0) {};
+        \node[conic point] at (P) {};
+        \node at (1.8,1.13) {$\mathcal{\curve}$};
+      \end{scope}%
+    }
+    \node[above left] at (-.9,1.2) {$P=(x,y)$};
+    \node[above] at (4.4,2.85) {$P'=(x+h,y+k)$};
+    \node[conic point,label=below:{$(h,k)$}] at (5.3,1.65) {};
+  \end{tikzpicture}%
+}
+
+\newcommand{\ConicHyperBranches}[3][]{%
+  \foreach \side in {-1,1}
+    \draw[#1,domain=-3.35:3.35,samples=100,smooth]
+      plot ({\side*#2*(exp(\x)+exp(-\x))/2},{#3*(exp(\x)-exp(-\x))/2});
+}
+\newcommand{\ConicHyperFoci}{%
+  \begin{tikzpicture}[scale=.85,algebra plot]
+    \clip (-2.5,-1.72) rectangle (2.5,1.72);
+    \ConicHyperBranches{.66}{.92}
+    \node[conic point,label=right:$F_1$] at ({sqrt(.66^2+.92^2)},0) {};
+    \node[conic point,label=left:$F_2$] at ({-sqrt(.66^2+.92^2)},0) {};
+  \end{tikzpicture}%
+}
+% 第五个参数为旋转角（0 或 90 度），第六个参数控制渐近线及辅助矩形。
+\newcommand{\ConicHyperPlot}[7]{%
+  \begin{tikzpicture}[scale=.43,algebra plot]
+    \ConicAxes{-#7}{#7}{-#7}{#7}
+    \begin{scope}
+      \clip (-#7,-#7) rectangle (#7,#7);
+      \begin{scope}[shift={(#1,#2)},rotate=#5]
+        \ifnum#6>0\relax
+          \foreach \slope in {-1,1}
+            \draw[conic guide] ({-2*#7},{-2*#7*\slope*#4/#3})--({2*#7},{2*#7*\slope*#4/#3});
+        \fi
+        \ifnum#6=2\relax
+          \draw[conic guide] (-#3,-#4) rectangle (#3,#4);
+        \fi
+        \ConicHyperBranches{#3}{#4}
+      \end{scope}
+    \end{scope}
+  \end{tikzpicture}%
+}
+\newcommand{\ConicHyperRectangle}[1]{%
+  \begin{tikzpicture}[scale=.80,algebra plot]
+    \begin{scope}
+      \clip (-5,-3.55) rectangle (5,3.55);
+      \draw[gray,line width=.4pt] (-5,-3.4)--(5,3.4) (-5,3.4)--(5,-3.4);
+      \draw[conic guide] (-1.6,-1.088) rectangle (1.6,1.088);
+      \ConicHyperBranches{1.6}{1.088}
+      \ifnum#1=1 \draw (0,0) ellipse[x radius=1.6,y radius=1.088];\fi
+    \end{scope}
+    \node[above] at (0,1.18) {$2a$};
+    \node[right] at (-1.58,0) {$2b$};
+    \node[conic point,label=above:{$(h,k)$}] at (0,0) {};
+    \node[conic point,label=left:{$(h-a,k)$}] at (-1.6,0) {};
+    \node[conic point,label=right:{$(h+a,k)$}] at (1.6,0) {};
+  \end{tikzpicture}%
+}
+\newcommand{\ConicHyperPanel}[2]{%
+  \begin{minipage}[t]{.30\linewidth}
+    \centering
+    \AlgebraFitPlot{.84\linewidth}{\ConicHyperPlot{0}{0}{#1}{#2}{0}{2}{9}}\par
+    \smallskip\refstepcounter{figure}%
+    {\small 图~\thefigure\enspace
+      $\dfrac{x^2}{\the\numexpr#1*#1\relax}-\dfrac{y^2}{\the\numexpr#2*#2\relax}=1$}\par
+  \end{minipage}%
+}
+\newcommand{\ConicHyperDegenerate}[1]{%
+  \begin{tikzpicture}[scale=.52,algebra plot]
+    \ConicAxes{-5.4}{5.4}{-5.4}{8.4}
+    \begin{scope}
+      \clip (-5.4,-5.4) rectangle (5.4,8.4);
+      \foreach \slope in {-1.5,1.5}
+        \draw (-5.4,{2-5.4*\slope})--(5.4,{2+5.4*\slope});
+      \ifnum#1=1\relax
+        \begin{scope}[shift={(0,2)}]
+          \ConicHyperBranches[densely dashed]{2}{3}
+        \end{scope}
+      \fi
+    \end{scope}
+  \end{tikzpicture}%
+}
+\newcommand{\ConicReciprocal}[4]{%
+  \begin{tikzpicture}[scale=.40,algebra plot]
+    \ConicAxes{-6.4}{8.3}{-6.7}{6.7}
+    \begin{scope}
+      \clip (-6.4,-6.7) rectangle (8.3,6.7);
+      \draw[domain=-6.4:{#2-.08},smooth,samples=100] plot (\x,{#1/(\x-#2)+#3});
+      \draw[domain={#2+.08}:8.3,smooth,samples=100] plot (\x,{#1/(\x-#2)+#3});
+      \ifnum#4=1\relax
+        \draw[conic guide] (#2,-6.7)--(#2,6.7) (-6.4,#3)--(8.3,#3);
+        \node[conic point] at (1,1) {};
+        \node[conic point] at (5,-3) {};
+      \fi
+    \end{scope}
+  \end{tikzpicture}%
+}
+\newcommand{\ConicReflectRay}{%
+  \begin{tikzpicture}[scale=.85,algebra plot]
+    \draw[domain=-2.7:2.7,smooth] plot (\x,{\x*\x/4});
+    \coordinate (F) at (0,1);
+    \node[conic point,label=above left:焦点] at (F) {};
+    \foreach \x in {-2.10,-1.2,.85,2.05} {
+      \draw[conic guide,->] (\x,2.9)--(\x,{\x*\x/4});
+      \draw[conic guide,->] (\x,{\x*\x/4})--(F);
+    }
+    \draw[thin] (.65,{2.05^2/4-1.4*2.05/2})--(2.9,{2.05^2/4+.85*2.05/2});
+  \end{tikzpicture}%
+}

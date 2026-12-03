@@ -1,0 +1,479 @@
+% 5.6 双曲线。原书第 142–156 页（PDF 第 161–175 页）。
+\ConicBeside[.21\linewidth]{\ConicHyperFoci}{%
+设平面上有两点 $F_1$ 和 $F_2$。对于任意正常数 $k$，平面上满足 $|PF_1-PF_2|=k$ 的所有点 $P$ 的轨迹叫作\textbf{双曲线}，右图便是一个例子。可以看到，与前面学过的圆锥曲线不同，双曲线分成两部分，每一部分叫作双曲线的一\textbf{支}。}
+
+{\small\textbf{译者注：}要得到非退化的双曲线，还必须满足 $0<k<F_1F_2$。\par}
+
+同椭圆一样，$F_1$ 和 $F_2$ 是双曲线的\textbf{焦点}。过两焦点的直线与双曲线的交点称为双曲线的\textbf{顶点}（和抛物线类似，每一支双曲线的顶点都是这一支的一个「极端」位置）。连接双曲线两个顶点的线段的中点是双曲线的\textbf{中心}。
+
+\Problems
+
+\begin{problem}{conics-hyperbola-derive}
+\begin{problemparts}
+  \item 设双曲线 $\mathcal H$ 的焦点为 $F_1=(c,0)$ 和 $F_2=(-c,0)$，顶点为 $V_1=(a,0)$ 和 $V_2=(-a,0)$，其中 $a$ 和 $c$ 是正常数，且 $c>a$。证明若 $P$ 在双曲线上，则 $|PF_1-PF_2|=2a$。假设 $P$ 到 $F_2$ 比到 $F_1$ 近，那么怎样去掉方程 $|PF_1-PF_2|=2a$ 的绝对值符号？
+  \item 设 $P=(x,y)$。证明若 $P$ 在 $\mathcal H$ 上，则 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$，其中 $b^2=c^2-a^2$。设双曲线 $\mathcal H'$ 的焦点为 $(h\pm c,k)$，顶点为 $(h\pm a,k)$，其中 $a$、$c$、$h$、$k$ 都是正常数，且 $c>a$。求 $\mathcal H'$ 的方程。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-asymptotes}
+\begin{problemparts}
+  \item 找出方程 $\dfrac{x^2}{9}-\dfrac{y^2}{4}=1$ 的图像上的几个点，据此画出图像。
+  \item 在 (a) 所用的同一直角坐标平面内，画出方程 $\frac x3=\frac y2$ 和 $\frac x3=-\frac y2$ 的图像。
+  \item (a) 和 (b) 中画出的图像可能相交吗？
+  \item 当 $x$ 变得很大时，这些图像会怎样？为什么？
+  \item 怎样用 $\dfrac{x-h}{a}=\dfrac{y-k}{b}$ 和 $\dfrac{x-h}{a}=-\dfrac{y-k}{b}$ 的图像来帮助画出双曲线 $\dfrac{(x-h)^2}{a^2}-\dfrac{(y-k)^2}{b^2}=1$？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-shapes}
+\begin{problemparts}
+  \item 分别取不同的 $a$ 和 $b$，画出双曲线 $\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1$。$a$ 和 $b$ 的取值怎样影响图像？
+  \item 如果含 $y$ 的项带正号，含 $x$ 的项带负号，图像会怎样？例如，$\dfrac{y^2}{9}-\dfrac{x^2}{4}=1$ 的图像是什么？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-centers}
+求下列各方程的图像的中心和顶点，再画出图像。
+\begin{problemparts}
+  \item $\dfrac{(y+1)^2}{9}-\dfrac{(x-2)^2}{16}=1$
+  \item $4y^2-x^2+16y+6x=-23$
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-degenerate}
+在问题~\ref{prob:conics-ellipse-degenerate} 中，我们研究了图像为「退化」椭圆的方程。这些方程几乎完全符合椭圆方程的标准形式，只是单独放在一边的常数项为 $0$ 或负数。这道题要研究形式类似的双曲线方程。求下列各方程的图像。
+\begin{problemparts}
+  \item $\dfrac{x^2}{4}-\dfrac{(y-2)^2}{9}=0$
+  \item $\dfrac{x^2}{4}-\dfrac{(y-2)^2}{9}=-1$
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{conics-hyperbola-derive}[
+\begin{problemparts}
+  \item 设双曲线 $\mathcal H$ 的焦点为 $F_1=(c,0)$ 和 $F_2=(-c,0)$，顶点为 $V_1=(a,0)$ 和 $V_2=(-a,0)$，其中 $a$ 和 $c$ 是正常数，且 $c>a$。求 $\mathcal H$ 的方程。
+  \item 设双曲线 $\mathcal H'$ 的焦点为 $(h\pm c,k)$，顶点为 $(h\pm a,k)$，其中 $a$、$c$、$h$、$k$ 都是正常数。求 $\mathcal H'$ 的方程。
+\end{problemparts}]
+\leavevmode
+\begin{problemparts}
+  \item 从双曲线的定义出发。设点 $P=(x,y)$ 在双曲线上，那么无论 $P$ 在哪里，$|PF_1-PF_2|$ 都是同一常数。这个常数是多少呢？
+
+  可以用求椭圆的距离和定值的方法来求这里的距离差定值。
+
+  \begin{concept}
+  遇到和某道已会解的题很相似的新题，可以参考已会的解法来处理新题。
+  \end{concept}
+
+  取双曲线上一个具体的点，例如顶点 $V_1$。由 $V_1F_1=c-a$ 与 $V_1F_2=c+a$，得 $|V_1F_1-V_1F_2|=|(c-a)-(c+a)|=|-2a|=2a$。因为 $V_1$ 在双曲线上且 $|V_1F_1-V_1F_2|=2a$，所以 $|PF_1-PF_2|$ 恒等于 $2a$。
+
+  为了去掉绝对值符号，先研究双曲线上到 $F_2$ 比到 $F_1$ 近的点。若 $P$ 到 $F_2$ 较近，则 $PF_1>PF_2$。所以 $PF_1-PF_2>0$，从而 $|PF_1-PF_2|=PF_1-PF_2$。因此方程 $|PF_1-PF_2|=2a$ 可写成 $PF_1-PF_2=2a$。用距离公式表示 $PF_1$ 和 $PF_2$，可得双曲线的一个方程。
+  \[
+    \sqrt{(x-c)^2+y^2}-\sqrt{(x+c)^2+y^2}=2a.
+  \]
+  这个方程很像原书第 132 页求椭圆方程时的初始方程
+  \[
+    \sqrt{(x-c)^2+y^2}+\sqrt{(x+c)^2+y^2}=2a.
+  \]
+  两个方程唯一的区别是第二个根式前的符号。情况与椭圆方程十分相似，所以可以沿用化简椭圆方程的策略。先把一个根式单独留在一边。
+  \[
+    \sqrt{(x-c)^2+y^2}=2a+\sqrt{(x+c)^2+y^2}.
+  \]
+  然后两边平方，得
+  \[
+    (x-c)^2+y^2=(2a)^2+2(2a)\sqrt{(x+c)^2+y^2}+(x+c)^2+y^2.
+  \]
+  整理得
+  \begin{align*}
+    4a\sqrt{(x+c)^2+y^2}
+      &=(x-c)^2+y^2-(x+c)^2-y^2-(2a)^2\\
+      &=x^2-2xc+c^2+y^2-x^2-2xc-c^2-y^2-4a^2\\
+      &=-4xc-4a^2.
+  \end{align*}
+  两边除以 $4$ 后再次平方，消去根式，得
+  \[
+    a^2\bigl((x+c)^2+y^2\bigr)=x^2c^2+2xca^2+a^4.
+  \]
+  展开左边，得 $a^2x^2+2xca^2+a^2c^2+a^2y^2=x^2c^2+2xca^2+a^4$。把含 $x$、$y$ 的项移到一边，常数项移到另一边，得
+  \[
+    x^2(c^2-a^2)-a^2y^2=a^2(c^2-a^2).
+  \]
+  两边同除以 $a^2(c^2-a^2)$，得到
+  \[
+    \frac{x^2}{a^2}-\frac{y^2}{c^2-a^2}=1.
+  \]
+  最后，令 $b^2=c^2-a^2$，就有 $\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$。
+
+  我们已经证明，若点 $P=(x,y)$ 在双曲线上且 $PF_1>PF_2$，则 $(x,y)$ 满足方程 $\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$。若 $P$ 到 $F_1$ 比到 $F_2$ 近，则 $PF_1<PF_2$，所以 $PF_1-PF_2<0$。在这种情况下，$|PF_1-PF_2|=-(PF_1-PF_2)$，因此 $|PF_1-PF_2|=2a$ 变为 $PF_1-PF_2=-2a$。接下来基本可以沿用上面的步骤，得到这时 $(x,y)$ 也满足 $\frac{x^2}{a^2}-\frac{y^2}{b^2}=1$。
+
+  \item (a) 中双曲线的中心为 $(0,0)$，本问中双曲线的中心为 $(h,k)$。除此之外，两条双曲线相同。也就是说，本问中的双曲线 $\mathcal H'$ 是将 $\mathcal H$ 向右平移 $h$ 个单位、向上平移 $k$ 个单位得到的。所以，对 $\mathcal H$ 上每个点 $(x,y)$，$\mathcal H'$ 上都有一个对应点 $(x',y')=(x+h,y+k)$。故 $x=x'-h$，$y=y'-k$。代入 (a) 的方程，得到
+  \[
+    \frac{(x'-h)^2}{a^2}-\frac{(y'-k)^2}{b^2}=1,
+  \]
+  其中 $b^2=c^2-a^2$。将以上步骤反过来，可以证明下面的结论。
+
+  \begin{important}
+  方程
+  \[
+    \frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1
+  \]
+  的图像是一条双曲线，中心为 $(h,k)$，顶点为 $(h\pm a,k)$，焦点为 $(h\pm c,k)$，其中 $c^2=a^2+b^2$。这是开口水平方向的双曲线的方程的\textbf{标准形式}。
+  \end{important}
+\end{problemparts}
+\end{solution}
+
+不必背下方程
+\[
+  \frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1
+\]
+的图像的顶点为 $(h\pm a,k)$。顶点就是双曲线上离中心最近的点，在方程左边带负号的项等于 $0$ 时出现。此时 $\frac{(x-h)^2}{a^2}=1$，故 $x-h=\pm a$，所以所得两点分别在中心左、右两侧，各相距 $a$ 个单位。如果方程中带负号的项不为 $0$，那么 $y\ne k$，且分式 $\frac{(x-h)^2}{a^2}$ 大于 $1$。这说明 $x$ 与 $h$ 的距离大于 $a$。因此，点 $(x,y)$ 无论在水平还是竖直方向都比令 $y=k$ 时所得的点离中心更远。所以，令带负号的项为 $0$ 所得的点就是双曲线的顶点。
+
+\begin{solution}{conics-hyperbola-asymptotes}[
+\begin{problemparts}
+  \item 找出方程 $\dfrac{x^2}{9}-\dfrac{y^2}{4}=1$ 的图像上的几个点，据此画出图像。
+  \item 画出方程 $\frac x3=\frac y2$ 和 $\frac x3=-\frac y2$ 的图像。
+  \item (a) 和 (b) 中画出的图像可能相交吗？
+  \item 当 $x$ 变得很大时，这些图像会怎样？为什么？
+  \item 怎样用 $\dfrac{x-h}{a}=\dfrac{y-k}{b}$ 和 $\dfrac{x-h}{a}=-\dfrac{y-k}{b}$ 的图像来帮助画出双曲线 $\dfrac{(x-h)^2}{a^2}-\dfrac{(y-k)^2}{b^2}=1$？
+\end{problemparts}]
+\leavevmode
+\begin{problemparts}
+  \item 下方是数值表和图像。注意，方程中只含有 $x^2$ 和 $y^2$，没有其他含变量的式子，所以若点 $(x,y)$ 在图像上，那么 $(x,-y)$、$(-x,y)$ 和 $(-x,-y)$ 也在图像上。因此，除了第一行（双曲线的两个顶点），表中的每一行都给出了双曲线上的四个点。（其中几个纵坐标是近似值。）
+  \ConicFigure[.65\linewidth]{%
+  \begin{tabular}{r|r}
+    $x$ & $y$\\ \hline
+    $\pm3$ & $0$\\
+    $\pm4$ & $\pm1.76$\\
+    $\pm5$ & $\pm2.67$\\
+    $\pm6$ & $\pm3.46$\\
+    $\pm7$ & $\pm4.22$\\
+    $\pm8$ & $\pm4.94$\\
+    $\pm9$ & $\pm5.66$
+  \end{tabular}\qquad
+  \raisebox{-.5\height}{\ConicHyperPlot{0}{0}{3}{2}{0}{0}{9.5}}}
+
+  \item \ConicBeside[.29\linewidth]{\ConicHyperPlot{0}{0}{3}{2}{0}{1}{9.5}}{%
+  把两条直线添加到双曲线的图中，得到右图。
+
+  这两条直线似乎把双曲线「框」在里面。双曲线看起来越来越靠近这两条直线，却不与它们相交。}
+
+  \item 如果双曲线与 $\frac x3=\frac y2$ 的图像相交，那么交点 $(x,y)$ 必须满足方程组
+  \begin{align*}
+    \frac{x^2}{9}-\frac{y^2}{4}&=1,\\
+    \frac x3&=\frac y2.
+  \end{align*}
+  但将第二个方程两边平方，就得到 $\frac{x^2}{9}=\frac{y^2}{4}$，即 $\frac{x^2}{9}-\frac{y^2}{4}=0$。这个方程与方程组中的第一个方程 $\frac{x^2}{9}-\frac{y^2}{4}=1$ 不可能同时成立，所以双曲线不可能与 $\frac x3=\frac y2$ 的图像相交。同理，它也不可能与 $\frac x3=-\frac y2$ 的图像相交。
+
+  \item \ConicBeside*[.36\linewidth]{%
+  \small\setlength{\tabcolsep}{4pt}%
+  \begin{tabular}{r|c|c}
+    $x$ & 双曲线的 $y$ & 直线的 $y$\\ \hline
+    6 & 3.46 & 4\\
+    10 & 6.36 & 6.67\\
+    20 & 13.18 & 13.33\\
+    50 & 33.27 & 33.33\\
+    100 & 66.64 & 66.67
+  \end{tabular}}{%
+  为了了解 $x$ 增大时会发生什么，可以从双曲线右支的上半部分及直线 $\frac x3=\frac y2$ 上选取横坐标越来越大的点。右表给出了不同 $x$ 值对应的双曲线及直线上的点的纵坐标（四舍五入到百分位）。可以看出，两列纵坐标越来越接近。}
+
+  来看看为什么这两列纵坐标会越来越接近。集中讨论 $x$ 很大时，为什么直线 $\frac x3=\frac y2$ 会接近双曲线右支的上半部分。由 $\frac x3=\frac y2$ 解得 $y=\frac{2x}{3}$。由 $\frac{x^2}{9}-\frac{y^2}{4}=1$ 解得 $y^2=4(\frac{x^2}{9}-1)$。因为只考察双曲线右支的上半部分，所以取正平方根，得
+  \[
+    y=2\sqrt{\frac{x^2}{9}-1}.
+  \]
+  直观上看，$x$ 很大时，$\frac{x^2}{9}-1$（相对而言）非常接近 $\frac{x^2}{9}$，因而 $y=2\sqrt{\frac{x^2}{9}-1}$ 很接近 $y=2\sqrt{\frac{x^2}{9}}=\frac{2x}{3}$。还可以说得更明白一些。若 $x>0$，则有
+  \[
+    y=2\sqrt{\frac{x^2}{9}-1}
+     =2\sqrt{\left(\frac{x^2}{9}\right)\left(1-\frac{9}{x^2}\right)}
+     =\frac{2x}{3}\sqrt{1-\frac{9}{x^2}}.
+  \]
+  随着 $x$ 增大，$\frac{9}{x^2}$ 越来越接近 $0$，所以 $1-\frac{9}{x^2}$ 越来越接近 $1$。这说明 $y$ 越来越接近 $2x/3$，与表中的结果一致。
+
+  {\small\textbf{译者注：}根式趋于 $1$ 只直接说明比值趋于 $1$。把两纵坐标之差有理化，可得 $\frac{2x}{3}-2\sqrt{x^2/9-1}=\frac{2}{x/3+\sqrt{x^2/9-1}}$，它在 $x$ 增大时趋于 $0$。\par}
+
+  当 $x$ 或 $y$ 中至少有一个远离 $0$ 时，如果图像越来越接近一条直线，但不与它相交，就把这条直线称为该图像的一条\textbf{渐近线}。如上所见，直线 $\frac x3=\frac y2$ 和 $\frac x3=-\frac y2$ 是双曲线 $\frac{x^2}{9}-\frac{y^2}{4}=1$ 的两条渐近线。
+
+  {\small\textbf{译者注：}这里以双曲线说明渐近线。对一般曲线来说，渐近线可以与曲线相交，其判定取决于曲线在无穷远处是否趋近该直线。\par}
+
+  类似地，可以证明下面的结论。
+
+  \begin{important}
+  直线 $\dfrac{x-h}{a}=\pm\dfrac{y-k}{b}$ 是下面这个方程的图像的渐近线。
+  \[
+    \frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1.
+  \]
+  \end{important}
+
+  \item 设要画出方程 $\frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1$ 的图像。我们知道，图像为双曲线，中心为 $(h,k)$，顶点为 $(h\pm a,k)$。但这样只知道了双曲线上的两个点。要快速勾画图像，可以先画渐近线，再以渐近线为参照勾画双曲线。
+
+  双曲线的渐近线为 $\frac{x-h}{a}=\pm\frac{y-k}{b}$。两边同乘 $b$，得到 $y-k=\pm\frac ba(x-h)$。因此，两条渐近线都过 $(h,k)$，斜率分别为 $b/a$ 和 $-b/a$。
+
+  快速画出这些渐近线的一种方法是画一个以 $(h,k)$ 为中心的矩形，竖直边长为 $2b$，水平边长为 $2a$。这样两条竖直边的中点就是双曲线的两个顶点，矩形的两条对角线所在的直线就是双曲线的渐近线。结果如下图所示，矩形的边画成虚线，两条渐近线画成细线。
+  \ConicFigure[.56\linewidth]{\ConicHyperRectangle{0}}
+\end{problemparts}
+\end{solution}
+
+若把 $\frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1$ 的图像加入刚才画出的 $\frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1$ 的图像（包括用来画渐近线的辅助矩形），就能直观地看出这两个方程之间的关系。
+\ConicFigure[.56\linewidth]{\ConicHyperRectangle{1}}
+
+\begin{solution}{conics-hyperbola-shapes}
+\leavevmode
+\begin{problemparts}
+  \item 下方前三幅双曲线图中，固定 $b$ 而改变 $a$。接着的三幅图中，固定 $a$ 而改变 $b$。使用上题最后一问的方法，以渐近线为参照，可以迅速画出图像。
+
+  \noindent\ConicHyperPanel{1}{2}\hfill\ConicHyperPanel{3}{2}\hfill\ConicHyperPanel{6}{2}\par
+  \noindent\ConicHyperPanel{3}{1}\hfill\ConicHyperPanel{3}{2}\hfill\ConicHyperPanel{3}{6}\par
+
+  首先可以看到，$a$ 越大，两支双曲线相距越远。因为两个顶点相距 $2a$，这很好理解。还可以看到，减小 $a$ 或增大 $b$，双曲线的「开口」会更宽。看看渐近线便知原因。减小 $a$ 或增大 $b$，都会使渐近线的斜率 $b/a$ 和 $-b/a$ 离 $0$ 更远。换句话说，渐近线变得更陡，双曲线的开口就更宽。于是，$b/a$ 越大，双曲线的开口越宽，$b/a$ 越小，开口越窄。
+
+  \begin{sidenote}
+  和椭圆一样，双曲线的\textbf{离心率}定义为两焦点间距与两顶点间距之比。由于 $c^2=a^2+b^2$，所以
+  \[
+    \frac ca=\frac{\sqrt{a^2+b^2}}{a}
+       =\sqrt{1+\frac{b^2}{a^2}}=\sqrt{1+\left(\frac ba\right)^2}.
+  \]
+  因此，双曲线的开口越「宽」（即 $b/a$ 越大），离心率也越大。
+  \end{sidenote}
+
+  \item \ConicBeside[.24\linewidth]{\ConicHyperPlot{0}{0}{3}{2}{90}{0}{8.2}}{%
+  我们已经看到，抛物线方程中，若平方的是 $y$，抛物线就开口水平方向而非竖直方向。同样，在椭圆方程的标准形式中，若含 $y$ 的项的分母较大，焦点就在竖直直线上。因此，方程 $\frac{y^2}{9}-\frac{x^2}{4}=1$ 的图像是一条开口向上和向下的双曲线，并不令人意外。图像见右图。}
+
+  也可以这样画出 $\frac{y^2}{9}-\frac{x^2}{4}=1$ 的图像。它上面的每一个点 $(a,b)$，在 $\frac{x^2}{9}-\frac{y^2}{4}=1$ 的图像上都有对应点 $(b,a)$，反过来也一样。这样的关系以前遇到过！原书第 48 页指出，点 $(a,b)$ 和 $(b,a)$ 关于直线 $y=x$ 对称。因此，$\frac{y^2}{9}-\frac{x^2}{4}=1$ 的图像，就是 $\frac{x^2}{9}-\frac{y^2}{4}=1$ 的图像关于直线 $y=x$ 的对称图形。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+开口竖直方向的双曲线的方程的标准形式为
+\[
+  \frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=1.
+\]
+双曲线的中心为 $(h,k)$，顶点为 $(h,k\pm a)$，焦点为 $(h,k\pm c)$，其中 $c^2=a^2+b^2$。它的渐近线为 $y-k=\pm\frac ab(x-h)$。
+\end{important}
+
+\begin{important}
+不必为记住这些形式和公式而过于费心。更重要的是理解怎样推导这些公式，以及得到公式后怎样应用。通常在需要时查阅即可。
+\end{important}
+
+\begin{solution}{conics-hyperbola-centers}[求下列各方程的图像的中心和顶点，再分别画出图像。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\dfrac{(y+1)^2}{9}-\dfrac{(x-2)^2}{16}=1$
+  \item $4y^2-x^2+16y+6x=-23$
+\end{problemparts}
+\end{multicols}]
+\leavevmode
+\begin{problemparts}
+  \item 下面的开头错在哪里？
+
+  \begin{bogussolution}
+  有 $h=2$、$k=-1$、$a=4$、$b=3$，所以中心是 $(2,-1)$。含 $y$ 的项带正号，因此双曲线沿竖直方向开口。于是顶点为 $(2,-1\pm4)$，即 $(2,3)$ 和 $(2,-5)$。
+  \end{bogussolution}
+
+  问题在于，开口向上和向下的双曲线方程的标准形式是 $\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=1$。所以 $a=3$。验算也可以发现这个错误。
+
+  \begin{important}
+  双曲线的顶点是否求对，可以很容易地验算。顶点必须满足双曲线的方程。
+  \end{important}
+
+  \ConicBeside[.27\linewidth]{\ConicHyperPlot{2}{-1}{3}{4}{90}{1}{9}}{%
+  这又一次说明了为什么不应该只背公式。公式记得不准，又没有理解它，就看不出自己犯了错。
+
+  回到这道题。已经知道双曲线开口向上和向下，中心是 $(2,-1)$。可以从方程入手：当 $x=2$ 时，带负号的项为 $0$，得到 $(y+1)^2/9=1$。可知两个顶点分别在中心正上方和正下方 $3$ 个单位处，即 $(2,2)$ 和 $(2,-4)$。}
+
+  先画渐近线 $y+1=\pm\frac34(x-2)$，再借助渐近线和顶点画出双曲线，如上方右图。
+
+  \item \ConicBeside[.26\linewidth]{\ConicHyperPlot{3}{-2}{4}{2}{0}{1}{10.3}}{%
+  先分别对含 $x$、$y$ 的部分配方。从含 $y$ 的项中提取 $4$，从含 $x$ 的项中提取 $-1$，得 $-1(x^2-6x)+4(y^2+4y)=-23$。配方时，可以为含 $x$ 的部分加上 $(-1)(9)$，为含 $y$ 的部分加上 $4(4)$。}
+  \[
+    -1(x^2-6x+9)+4(y^2+4y+4)=-23+(-1)(9)+(4)(4)=-16.
+  \]
+  最后，两边同除以 $-16$（想一想为什么必须除以 $-16$），得
+  \[
+    \frac{(x-3)^2}{16}-\frac{(y+2)^2}{4}=1.
+  \]
+  双曲线的中心为 $(3,-2)$。当 $y=-2$ 时，带负号的项为 $0$，由此得顶点为 $(7,-2)$ 和 $(-1,-2)$。
+
+  还是先画渐近线 $y+2=\pm\frac24(x-3)$，再借助渐近线和顶点画出上图的双曲线。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{conics-hyperbola-degenerate}[求下列各方程的图像。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\dfrac{x^2}{4}-\dfrac{(y-2)^2}{9}=0$
+  \item $\dfrac{x^2}{4}-\dfrac{(y-2)^2}{9}=-1$
+\end{problemparts}
+\end{multicols}]
+\leavevmode
+\begin{problemparts}
+  \item \ConicBeside[.19\linewidth]{\ConicHyperDegenerate{0}}{%
+  看方程左边，图像似乎是双曲线。不过右边为 $0$。两边都加上 $\frac{(y-2)^2}{9}$，得 $\frac{x^2}{4}=\frac{(y-2)^2}{9}$。两边开平方，得 $\frac x2=\pm\frac{y-2}{3}$。两种可能分别给出方程 $3x=2(y-2)$ 和 $3x=-2(y-2)$。它们的图像是右图的两条直线。}
+
+  \ConicBeside[.19\linewidth]{\ConicHyperDegenerate{1}}{%
+  原方程和一个已知图像为双曲线的方程十分相似，来看看两者有何联系。右图中以虚线画出了双曲线 $\frac{x^2}{4}-\frac{(y-2)^2}{9}=1$。从图上很快看出，组成 $\frac{x^2}{4}-\frac{(y-2)^2}{9}=0$ 的图像的两条直线，正是 $\frac{x^2}{4}-\frac{(y-2)^2}{9}=1$ 的图像的渐近线。
+
+  像 $\frac{x^2}{4}-\frac{(y-2)^2}{9}=0$ 这样的方程的图像称为\textbf{退化双曲线}。}
+
+  \item \ConicBeside[.19\linewidth]{\ConicHyperPlot{0}{2}{3}{2}{90}{0}{7.8}}{%
+  也许一开始会猜这个方程的图像不是双曲线，就像 $\frac{x^2}{4}+\frac{(y-2)^2}{9}=-1$ 的图像不是椭圆一样。但是，本小问中的方程两边同乘 $-1$，就得到双曲线方程的标准形式。
+  \[
+    \frac{(y-2)^2}{9}-\frac{x^2}{4}=1.
+  \]
+  画出这个方程的图像，就得到右图的双曲线。从代数上看，虽然 $\frac{x^2}{4}+\frac{(y-2)^2}{9}=-1$ 没有实数解，但 $\frac{x^2}{4}-\frac{(y-2)^2}{9}=-1$ 有实数解。\qedhere}
+\end{problemparts}
+\end{solution}
+
+下面归纳含 $x^2$ 项或 $y^2$ 项（或两者都含有）的方程可能产生的图像。
+
+\begin{important}
+设 $A$、$B$、$C$、$D$、$E$ 为常数，且 $A$ 和 $B$ 不同时为零。形如 $Ax^2+By^2+Cx+Dy+E=0$ 的方程的图像分为三类。
+
+\AlgebraCalloutItem{$A$、$B$ 中有一个为 $0$。图像是抛物线。}
+\AlgebraCalloutItem{$AB>0$，即 $A$、$B$ 同号。图像是椭圆（若 $A=B$ 则为圆）、一个点或空集。}
+\AlgebraCalloutItem{$AB<0$。图像是双曲线或两条直线。}
+\end{important}
+
+{\small\textbf{译者注：}第一类成为抛物线的前提同第 5.1 节，即未平方的变量的一次项系数必须非零。若该系数为零，图像可能是一条直线、两条平行直线或空集。\par}
+
+产生抛物线、椭圆和双曲线的方程还有其他形式。
+
+\Problems
+
+\begin{problem}{conics-hyperbola-reciprocal}
+这道题研究方程 $xy=1$ 的图像。
+\begin{problemparts}
+  \item 画出这个方程的图像。它看起来像双曲线吗？
+  \item 哪些直线看起来像 (a) 中图像的渐近线？
+  \item 假设图像是双曲线，求它的顶点。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-transform}
+求方程 $(x-3)(y+1)=-4$ 的图像。
+\end{problem}
+
+\par\Needspace{14\baselineskip}
+\begin{solution}{conics-hyperbola-reciprocal}
+\leavevmode
+\begin{problemparts}
+  \item \ConicBeside[.25\linewidth]{\ConicReciprocal{1}{0}{0}{0}}{%
+  解方程，得 $y=\frac1x$。取不同的 $x$ 值，就能画出右图。
+
+  图像确实像一条双曲线，但开口方向既不水平也不竖直。它看起来像是把开口水平方向的双曲线逆时针旋转 $45^\circ$ 所得的图形。在《解题的艺术》系列后续的一册里，我们将学习三角学，并可用它证明这个图像是把 $\frac{x^2}{2}-\frac{y^2}{2}=1$ 的图像绕原点逆时针旋转 $45^\circ$ 所得的。}
+
+  \begin{important}
+  若 $k$ 是非零常数，则方程 $xy=k$ 的图像是双曲线。
+  \end{important}
+
+  \item 图像似乎越来越接近两条坐标轴，却与任何一条都不相交。显然，方程 $xy=1$ 中不能有 $x=0$，也不能有 $y=0$，否则会得出不可能成立的 $0=1$。因此，$xy=1$ 的图像与两条坐标轴都不相交。由于 $y=\frac1x$，当 $x$ 变得很大时，$y$ 非常接近 $0$。当 $x$ 远小于 $0$ 时也一样。所以 $x$ 轴（即 $y=0$ 的图像）是它的一条渐近线。
+
+  同样，当 $y$ 变得很大时，$x$ 接近 $0$。$xy=1$ 的图像与 $y$ 轴从不相交，但当 $y$ 变大时越来越靠近 $y$ 轴。因此 $y$ 轴也是图像的一条渐近线。
+
+  注意，两条渐近线互相垂直。渐近线互相垂直的双曲线叫作\textbf{等轴双曲线}。
+
+  \item 对 $xy=1$ 的图像上任一点 $\left(a,\frac1a\right)$，点 $\left(\frac1a,a\right)$ 也在图像上。换句话说，$xy=1$ 的图像关于直线 $x=y$ 对称。这条直线把双曲线的每一支分成对称的两部分，必经过双曲线的顶点，所以顶点在 $x=y$ 上。将 $x=y$ 代入 $xy=1$，得 $y^2=1$，所以 $y=\pm1$。因此两个顶点为 $(1,1)$ 和 $(-1,-1)$。\qedhere
+\end{problemparts}
+\end{solution}
+
+% 此拓展框在原书中位于重述题面和解答之间。
+\par\Needspace{17\baselineskip}
+\AddToHookNext{env/proof/before}{%
+  \begin{algebraextra}
+  在平面内任取五个点，若其中没有三点共线，则恰有一条圆锥曲线经过这五个点。
+  \end{algebraextra}}
+
+\begin{solution}{conics-hyperbola-transform}
+\leavevmode
+\ConicBeside[.23\linewidth]{\ConicReciprocal{-4}{3}{-1}{0}}{%
+因为这个方程和上一题的很像，而且这道题在「双曲线」一节，所以猜想图像是双曲线。为了画图，先用 $x$ 表示 $y$。不能有 $x=3$，否则得到 $0=-4$。因此可以把两边同除以 $x-3$，再减去 $1$，求得 $y=-\frac4{x-3}-1$。取几个 $x$ 值，求出对应的 $y$，得到右图，看起来确实像一条双曲线。}
+
+知道图像是双曲线后，来看看怎么从方程 $(x-3)(y+1)=-4$ 推断图像。首先，可以看出直线 $x=3$ 和 $y=-1$ 是渐近线。若在 $(x-3)(y+1)=-4$ 中令 $x=3$ 或 $y=-1$，会得到不可能成立的 $0=-4$，所以图像和这两条直线都不相交。不过由 $y=-\frac4{x-3}-1$ 可知，当 $x$ 略大于 $3$ 但非常接近 $3$ 时，$y$ 为绝对值很大的负数。因此 $x=3$ 是图像的一条渐近线。当 $x$ 远离 $0$ 时，$\frac4{x-3}$ 非常接近 $0$，可见此时 $y=-\frac4{x-3}-1$ 接近 $-1$，却不等于 $-1$。所以直线 $y=-1$ 也是一条渐近线。两条渐近线交于 $(3,-1)$，所以这个点是双曲线的中心。
+
+\ConicBeside[.23\linewidth]{\ConicReciprocal{-4}{3}{-1}{1}}{%
+渐近线把坐标平面分成四个区域。双曲线的两支在左上方和右下方的区域，这也可以从 $(x-3)(y+1)=-4$ 推出。若 $x>3$ 且 $y>-1$，则 $(x-3)(y+1)$ 为正，所以满足 $x>3$ 和 $y>-1$ 的点都不在图像上。同样，图像上的点也不能同时满足 $x<3$ 和 $y<-1$。因此，双曲线位于两条渐近线分出的左上、右下两个区域中。}
+
+双曲线的顶点是双曲线与过 $(3,-1)$、斜率为 $-1$ 的直线的交点。这条直线的方程为 $y+1=-(x-3)$。代入 $(x-3)(y+1)=-4$，得 $-(x-3)^2=-4$，所以 $x-3=\pm2$。因此 $x$ 为 $5$ 或 $1$，顶点为 $(5,-3)$ 和 $(1,1)$。找到顶点和渐近线，就可以以它们为参照画出双曲线了。
+
+方程 $(x-3)(y+1)=-4$ 及其图像与方程 $xy=1$ 及其图像很相似，这提示我们也许可以利用第 2.2 节的函数图像变换，从 $xy=1$ 的图像得到 $(x-3)(y+1)=-4$ 的图像。为此，从两个方程分别解出 $y$，得 $y=\frac1x$ 和 $y=-\frac4{x-3}-1$。令 $f(x)=\frac1x$、$g(x)=-\frac4{x-3}-1$，现在要把 $f(x)$ 和 $g(x)$ 联系起来。下表列出了要做的一系列变换。
+
+\begin{algebraextra}
+当一条射线遇到曲线而反射时，反射的效果与在入射点处的切线上反射相同。
+
+\ConicBeside[.31\linewidth]{\ConicReflectRay}{%
+图中，入射线平行于抛物线的对称轴，反射线经过焦点。这并非巧合！如多条虚线所示，凡是平行于对称轴的入射线，反射后都经过焦点。}
+
+这就是卫星天线的反射面做成抛物面的原因。当反射面的轴对准卫星时，来自卫星的射线几乎都平行于这条轴。如果把卫星信号接收器放在反射面的焦点处，所有射线就会聚在接收器上。
+\end{algebraextra}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.6}
+\begin{tabular}{r|l}
+  变换 & 对图像的影响\\ \hline
+  $-f(x)=-\dfrac1x$ & 将 $f(x)$ 的图像关于 $y$ 轴作轴对称\\
+  $-4f(x)=-\dfrac4x$ & 将 $-f(x)$ 的图像沿竖直方向放大到原来的 $4$ 倍\\
+  $-4f(x-3)=-\dfrac4{x-3}$ & 将 $-4f(x)$ 的图像向右平移 $3$ 个单位\\
+  $-4f(x-3)-1=-\dfrac4{x-3}-1$ & 将 $-4f(x-3)$ 的图像向下平移 $1$ 个单位
+\end{tabular}
+\end{center}
+
+最终所得的 $-4f(x-3)-1$ 正是 $g(x)$，所以最后的图像就是 $g$ 的图像。整个变换过程如下图所示。
+\par\noindent
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{1}{0}{0}{0}}\par
+  \small $f(x)=\dfrac1x$
+\end{minipage}\hfill
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{-1}{0}{0}{0}}\par
+  \small $-f(x)=-\dfrac1x$
+\end{minipage}\hfill
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{-4}{0}{0}{0}}\par
+  \small $-4f(x)=-\dfrac4x$
+\end{minipage}\hfill
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{-4}{3}{0}{0}}\par
+  \resizebox{\linewidth}{!}{$-4f(x-3)=-\dfrac4{x-3}$}
+\end{minipage}\hfill
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{-4}{3}{-1}{0}}\par
+  \small $g(x)=-\dfrac4{x-3}-1$
+\end{minipage}\par
+\end{solution}
+
+类似地，可以证明，若 $t$ 为非零常数，则 $(x-h)(y-k)=t$ 的图像是以 $(h,k)$ 为中心的双曲线。
+
+图像为抛物线、椭圆或双曲线的方程还有其他形式。在《解题的艺术》系列后续的一册中，我们将讨论除了 $x^2$ 和 $y^2$ 项之外再加入 $xy$ 项会发生什么。
+
+\Exercises
+
+\begin{exercise}
+一条以原点为中心的双曲线的一个焦点为 $(-13,0)$，一个顶点为 $(5,0)$。求这条双曲线的方程。
+\end{exercise}
+
+\par\Needspace{15\baselineskip}
+\begin{exercise}
+分别求出下列各图所示的双曲线的方程。
+{\centering\includegraphics[width=.84\linewidth]{figures/ch05/exercise-5-6-2.png}\par}
+注意，(a) 中的图像经过 $(6,7)$，(b) 中的图像经过 $(0,6)$。
+
+{\small\textbf{译者注：}保留原书扫描图。图线和坐标标注有缺损，无法据图核定顶点或渐近线的具体位置。\par}
+\end{exercise}
+
+\begin{exercise}
+求出下列各方程的图像的中心、渐近线和顶点，再分别画出图像。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\dfrac{(x-3)^2}{9}-y^2=1$
+  \item $x^2+12x-3y^2+18y+21=0$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+若 $a$ 和 $b$ 为正常数，且 $\dfrac{(x-h)^2}{a^2}-\dfrac{(y-k)^2}{b^2}=1$ 的图像是等轴双曲线，求 $a/b$。
+\end{exercise}
+
+\begin{exercise}
+双曲线 $\mathcal H$ 是方程 $\dfrac{(x-3)^2}{a^2}-\dfrac{y^2}{b^2}=1$ 的图像。$\mathcal H$ 与直线 $y=ax$ 的一个交点的横坐标为 $0$。求直线 $y=bx$ 与 $\mathcal H$ 的交点的横坐标。
+\end{exercise}
+
+\begin{exercise}*
+求方程 $xy=1$ 的图像的焦点。\mbox{\textbf{提示：}315}
+\end{exercise}

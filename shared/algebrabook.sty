@@ -1,0 +1,609 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{algebrabook}[2026/12/03 Intermediate Algebra book layout]
+
+\RequirePackage{geometry}
+\RequirePackage{fontspec}
+\RequirePackage{amsmath,amsthm}
+\RequirePackage{unicode-math}
+\RequirePackage{graphicx}
+\RequirePackage{xcolor}
+\RequirePackage{tikz}
+\RequirePackage{tcolorbox}
+\tcbuselibrary{breakable,skins}
+\RequirePackage{enumitem}
+\RequirePackage{multicol}
+\RequirePackage{fancyhdr}
+\RequirePackage{emptypage,needspace}
+\RequirePackage[noautomatic]{imakeidx}
+\RequirePackage[hidelinks,bookmarksnumbered,pdfencoding=auto]{hyperref}
+
+\geometry{inner=32mm,outer=23mm,top=39mm,bottom=40mm,
+  headheight=14pt,headsep=4mm,footskip=8mm}
+
+\setmainfont{texgyretermes}[
+  Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,
+  BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setsansfont{texgyreheros}[
+  Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,
+  BoldFont=*-bold,BoldItalicFont=*-bolditalic]
+\setmathfont{texgyretermes-math.otf}
+
+\definecolor{AlgebraDark}{HTML}{173B39}
+\definecolor{AlgebraTeal}{HTML}{008C87}
+\definecolor{AlgebraPale}{HTML}{E9F6F4}
+\definecolor{AlgebraProblemPale}{HTML}{F0F8FC}
+\newcommand\algebra@plotscale{1}
+\tikzset{
+  algebra plot/.style={scale=\algebra@plotscale,font=\footnotesize,line width=.65pt},
+  algebra axis/.style={line width=.9pt},
+  algebra function grid/.style={draw=black!24,line width=.24pt}
+}
+
+\ExplSyntaxOn
+\box_new:N \l__algebra_plot_box
+\dim_new:N \l__algebra_plot_target_dim
+\dim_new:N \l__algebra_plot_previous_width_dim
+\fp_new:N \l__algebra_plot_previous_scale_fp
+\fp_new:N \l__algebra_plot_next_scale_fp
+
+% Fit the coordinates to the available width. Labels and strokes are measured
+% at their final sizes, so sizing a figure does not change either of them.
+\newcommand{\AlgebraFitPlot}[2]{%
+  \leavevmode
+  \group_begin:
+  \dim_set:Nn \l__algebra_plot_target_dim {#1 - .1pt}
+  \cs_set:Npn \algebra@plotscale { .5 }
+  \hbox_set:Nn \l__algebra_plot_box {#2}
+  \dim_set:Nn \l__algebra_plot_previous_width_dim {\box_wd:N \l__algebra_plot_box}
+  \fp_set:Nn \l__algebra_plot_previous_scale_fp {.5}
+  \cs_set:Npn \algebra@plotscale { 1 }
+  \hbox_set:Nn \l__algebra_plot_box {#2}
+  \prg_replicate:nn {5} {
+    \dim_compare:nNnT
+      {\dim_abs:n {\l__algebra_plot_target_dim - \box_wd:N \l__algebra_plot_box}} > {.1pt}
+      {
+        \dim_compare:nNnF {\box_wd:N \l__algebra_plot_box} = {\l__algebra_plot_previous_width_dim}
+          {
+            \fp_set:Nn \l__algebra_plot_next_scale_fp {
+              max(.01, \algebra@plotscale + (\algebra@plotscale - \l__algebra_plot_previous_scale_fp)
+                * \dim_to_fp:n {\l__algebra_plot_target_dim - \box_wd:N \l__algebra_plot_box}
+                / \dim_to_fp:n {\box_wd:N \l__algebra_plot_box - \l__algebra_plot_previous_width_dim})
+            }
+            \dim_set:Nn \l__algebra_plot_previous_width_dim {\box_wd:N \l__algebra_plot_box}
+            \fp_set:Nn \l__algebra_plot_previous_scale_fp {\algebra@plotscale}
+            \cs_set:Npx \algebra@plotscale {\fp_to_decimal:N \l__algebra_plot_next_scale_fp}
+            \hbox_set:Nn \l__algebra_plot_box {#2}
+          }
+      }
+  }
+  \dim_compare:nNnT {\box_wd:N \l__algebra_plot_box} > {\l__algebra_plot_target_dim + .2pt}
+    {\PackageWarning{algebrabook}{Plot~is~wider~than~its~assigned~width}}
+  \box_use_drop:N \l__algebra_plot_box
+  \group_end:
+}
+
+% Draw only the interior lines of the unit grid.
+\newcommand{\AlgebraFunctionGrid}[4]{%
+  \begin{scope}
+    \pgfmathtruncatemacro{\algebra@gridleft}{round(#1)}
+    \pgfmathtruncatemacro{\algebra@gridright}{round(#2)}
+    \pgfmathtruncatemacro{\algebra@gridbottom}{round(#3)}
+    \pgfmathtruncatemacro{\algebra@gridtop}{round(#4)}
+    \int_step_inline:nnn {\algebra@gridleft+1} {\algebra@gridright-1}
+      {\draw[algebra~function~grid] (##1,\algebra@gridbottom) -- (##1,\algebra@gridtop);}
+    \int_step_inline:nnn {\algebra@gridbottom+1} {\algebra@gridtop-1}
+      {\draw[algebra~function~grid] (\algebra@gridleft,##1) -- (\algebra@gridright,##1);}
+  \end{scope}%
+}
+\ExplSyntaxOff
+
+\renewcommand\normalsize{%
+  \@setfontsize\normalsize{11pt}{13pt}%
+  \abovedisplayskip 8pt plus 2pt minus 3pt
+  \belowdisplayskip \abovedisplayskip
+  \abovedisplayshortskip 3pt plus 2pt
+  \belowdisplayshortskip 5pt plus 2pt minus 2pt
+  \let\@listi\@listI
+}
+\normalsize
+\setlength\parindent{1.4em}
+\newlength\AlgebraParagraphSkip
+\setlength\AlgebraParagraphSkip{7pt plus 1pt}
+\setlength\parskip{\AlgebraParagraphSkip}
+\DeclareRobustCommand{\qed}{%
+  \ifmmode
+    \mathqed
+  \else
+    \ifvmode
+      \noindent\hbox{\qedsymbol}%
+    \else
+      \unskip\nobreak\hspace{.4em}\hbox{\qedsymbol}%
+    \fi
+  \fi
+}
+\raggedbottom
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\ctexset{chapter/name={,}}
+\ctexset{section={
+  format={\normalfont\bfseries\fontsize{13}{16}\selectfont},
+  aftername=\quad,
+  beforeskip=2.0ex plus .4ex minus .2ex,
+  afterskip=1.0ex plus .2ex,
+  afterindent=false
+}}
+
+% Visible labels, independent of the language of the chapter files.
+\newcommand\AlgebraChapterLabel{Chapter}
+\newcommand\AlgebraChapterNumber[1]{\AlgebraChapterLabel\ #1}
+\newcommand\algebra@chaptertitlesep{.\ }
+\newcommand\AlgebraProblemLabel{Problem}
+\newcommand\AlgebraSolutionFor{Solution for Problem}
+\newcommand\AlgebraProblemsLabel{Problems}
+\newcommand\AlgebraExercisesLabel{Exercises}
+\newcommand\AlgebraReviewLabel{Review Problems}
+\newcommand\AlgebraChallengeLabel{Challenge Problems}
+\newcommand\AlgebraSourceLabel{Source}
+\newcommand\AlgebraHintsLabel{Hints}
+\newcommand\AlgebraConceptLabel{Concept:}
+\newcommand\AlgebraImportantLabel{Important:}
+\newcommand\AlgebraWarningLabel{WARNING!!}
+\newcommand\AlgebraSidenoteLabel{Sidenote:}
+\newcommand\AlgebraBogusLabel{Bogus Solution:}
+\newcommand\AlgebraExtraLabel{Extra!}
+\newcommand\AlgebraDefinitionsLabel{Definition:}
+
+\newcommand\AlgebraChineseChapterNumbers{%
+  \renewcommand\AlgebraChapterLabel{章}%
+  \renewcommand\AlgebraChapterNumber[1]{第\,##1\,章}%
+  \renewcommand\algebra@chaptertitlesep{\enspace}%
+}
+\newcommand\AlgebraChineseLabels{%
+  \AlgebraChineseChapterNumbers
+  \renewcommand\AlgebraProblemLabel{问题}%
+  \renewcommand\AlgebraSolutionFor{解答}%
+  \renewcommand\AlgebraProblemsLabel{引导题}%
+  \renewcommand\AlgebraExercisesLabel{练习}%
+  \renewcommand\AlgebraReviewLabel{复习题}%
+  \renewcommand\AlgebraChallengeLabel{挑战题}%
+  \renewcommand\AlgebraSourceLabel{来源}%
+  \renewcommand\AlgebraHintsLabel{提示}%
+  \renewcommand\AlgebraConceptLabel{概念：}%
+  \renewcommand\AlgebraImportantLabel{重点：}%
+  \renewcommand\AlgebraWarningLabel{警告！！}%
+  \renewcommand\AlgebraSidenoteLabel{旁注：}%
+  \renewcommand\AlgebraBogusLabel{错误解法：}%
+  \renewcommand\AlgebraExtraLabel{拓展：}%
+  \renewcommand\AlgebraDefinitionsLabel{定义：}%
+  \renewcommand\contentsname{目录}%
+  \renewcommand\indexname{索引}%
+  \renewcommand\proofname{证明}%
+}
+
+% Headings and running marks. The first chapter page uses its own mark.
+\renewcommand\chaptermark[1]{%
+  \if@mainmatter
+    \markboth{\AlgebraChapterNumber{\thechapter}\algebra@chaptertitlesep #1}{}%
+  \else
+    \markboth{#1}{#1}%
+  \fi
+}
+\renewcommand\sectionmark[1]{\markright{\thesection.\ #1}}
+\newcommand\algebra@headfont{\normalfont\sffamily\fontsize{8.5}{10}\selectfont}
+\newcommand\algebra@runningstyle{%
+  \fancyhf{}%
+  \fancyhead[LE]{\algebra@headfont\MakeUppercase{\leftmark}}%
+  \fancyhead[RO]{\algebra@headfont\MakeUppercase{\rightmark}}%
+  \fancyfoot[LE,RO]{\algebra@headfont\thepage}%
+  \renewcommand\headrulewidth{.6pt}%
+  \renewcommand\footrulewidth{.55pt}%
+  \renewcommand\headrule{%
+    {\color{AlgebraTeal}\hrule width\headwidth height\headrulewidth}%
+    \vskip-\headrulewidth
+  }%
+  \renewcommand\footrule{%
+    {\color{AlgebraTeal}\hrule width\headwidth height\footrulewidth}%
+  }%
+}
+\fancypagestyle{algebrarunning}{\algebra@runningstyle}
+\fancypagestyle{plain}{%
+  \algebra@runningstyle
+  \fancyhead[RO]{\algebra@headfont\MakeUppercase{\leftmark}}%
+}
+\pagestyle{algebrarunning}
+
+\newcommand\algebra@chapterimage{}
+\newcommand\algebra@chapterquote{}
+\NewDocumentCommand\AlgebraChapter{O{} O{} m}{%
+  \renewcommand\algebra@chapterimage{#1}%
+  \renewcommand\algebra@chapterquote{#2}%
+  \chapter{#3}%
+  \let\algebra@chapterimage\@empty
+  \let\algebra@chapterquote\@empty
+}
+\newcommand\AlgebraUnnumberedChapter[1]{%
+  \chapter*{#1}%
+  \markboth{#1}{#1}%
+  \addcontentsline{toc}{chapter}{#1}%
+}
+\DeclareRobustCommand\AlgebraDifficultyStar{\ensuremath{\star}}
+\pdfstringdefDisableCommands{\def\AlgebraDifficultyStar{*}}
+\NewDocumentCommand\AlgebraSection{s m m}{%
+  \IfBooleanTF{#1}{%
+    \let\algebra@plainsectionnumber\thesection
+    \renewcommand\thesection{\algebra@plainsectionnumber\AlgebraDifficultyStar}%
+    \section{#2}%
+    \let\thesection\algebra@plainsectionnumber
+    \protected@edef\@currentlabel{\p@section\thesection}%
+  }{\section{#2}}%
+  \input{#3}%
+}
+
+% A right-aligned, vector Pascal-triangle pattern for the default banner.
+\newlength\algebra@gridunit
+\newcommand\algebra@chaptergrid{%
+  \setlength\algebra@gridunit{.02175\linewidth}%
+  \begin{tikzpicture}[x=\algebra@gridunit,y=\algebra@gridunit,baseline=(current bounding box.south)]
+    \pgfmathtruncatemacro{\tip}{22+mod(3*\value{chapter},8)}
+    \foreach \row/\columns in {
+      0/{0},1/{0,1},2/{0,2},3/{0,1,2,3},4/{0,4},
+      5/{0,1,4,5},6/{0,2,4,6},7/{0,1,2,3,4,5,6,7},
+      8/{0,8},9/{0,1,8,9}}{%
+      \foreach \column in \columns {%
+        \fill[AlgebraDark] ({\tip-\column},{9-\row}) rectangle ++(1,1);
+      }%
+    }%
+    \draw[AlgebraDark!72,line width=.24pt,step=\algebra@gridunit] (0,0) grid (40,10);
+  \end{tikzpicture}%
+}
+\newcommand\algebra@openerart{%
+  \noindent\hfill
+  \ifx\algebra@chapterimage\@empty
+    \algebra@chaptergrid
+  \else
+    \includegraphics[width=.87\linewidth,height=42mm,keepaspectratio]{\algebra@chapterimage}%
+  \fi
+  \par\nobreak
+  \ifx\algebra@chapterquote\@empty\else
+    \vspace{1pt}%
+    {\small\itshape\color{AlgebraTeal}\noindent\algebra@chapterquote\par}%
+  \fi
+  \nobreak\vspace{2pt}%
+}
+
+\newsavebox\algebra@titlebox
+\newlength\algebra@frameheight
+\newcommand\algebra@titleframe[2]{%
+  \sbox\algebra@titlebox{\normalfont\bfseries\fontsize{17}{20}\selectfont #2}%
+  \ifdim\wd\algebra@titlebox>.85\linewidth
+    \sbox\algebra@titlebox{\parbox[b]{.85\linewidth}{%
+      \raggedleft\normalfont\bfseries\fontsize{17}{20}\selectfont #2\par}}%
+  \fi
+  \setlength\algebra@frameheight{\dimexpr\ht\algebra@titlebox+\dp\algebra@titlebox+7mm\relax}%
+  \noindent
+  \begin{tikzpicture}
+    \node[anchor=south east,inner sep=0pt,text=AlgebraDark] (title)
+      at ({\linewidth-.45pt},0) {\usebox\algebra@titlebox};
+    \coordinate (top-left) at (.45pt,\algebra@frameheight);
+    \coordinate (top-right) at ({\linewidth-.45pt},\algebra@frameheight);
+    \ifx\@empty#1\@empty
+      \coordinate (line-start) at (top-left);
+    \else
+      \node[anchor=south west,inner sep=0pt,text depth=0pt,text=AlgebraDark] (chapter-id)
+        at (top-left)
+        {\sffamily\fontsize{9}{11}\selectfont
+          \MakeUppercase{\AlgebraChapterNumber{{\fontsize{41}{41}\selectfont #1}}}};
+      \coordinate (line-start) at ([xshift=4pt]chapter-id.south east);
+    \fi
+    \fill[AlgebraDark] (.45pt,0) rectangle ([xshift=1.7mm]top-left);
+    \fill[AlgebraDark] (top-right) rectangle ++(-1.7mm,-7mm);
+    \draw[AlgebraDark,line width=.9pt] (line-start) -- (top-right);
+    \draw[AlgebraDark,line width=.9pt]
+      (.45pt,0) -- ([xshift=-4pt]title.south west);
+  \end{tikzpicture}\par
+}
+\renewcommand\@makechapterhead[1]{%
+  \begingroup
+    \parindent\z@
+    \algebra@openerart
+    \algebra@titleframe{\thechapter}{#1}%
+  \endgroup
+  \nobreak\vspace{8mm}%
+}
+\renewcommand\@makeschapterhead[1]{%
+  \vspace*{7mm}%
+  \algebra@titleframe{}{#1}%
+  \nobreak\vspace{10mm}%
+}
+
+% Chapter groups use solid rules and large numbers. Sections use leaders.
+\renewcommand\tableofcontents{%
+  \chapter*{\contentsname}%
+  \markboth{\contentsname}{\contentsname}%
+  \pdfbookmark[0]{\contentsname}{algebra-contents}%
+  \begingroup
+    \setlength\parskip{5pt plus 1pt}%
+    \@starttoc{toc}%
+  \endgroup
+}
+\newcommand\algebra@tocchapterlabel[1]{%
+  \makebox[2.65em][l]{\color{AlgebraDark}\sffamily\fontsize{21}{22}\selectfont #1}%
+}
+\renewcommand*\l@chapter[2]{%
+  \ifnum\c@tocdepth>\m@ne
+    \addpenalty{-\@highpenalty}%
+    \addvspace{1.15em plus 2pt}%
+    {\color{AlgebraDark}\hrule height .5pt}%
+    \nobreak\vskip 3pt
+    \begingroup
+      \parindent\z@ \rightskip\@pnumwidth \parfillskip-\@pnumwidth
+      \interlinepenalty\@M
+      \bfseries\fontsize{13}{15}\selectfont\leavevmode
+      \let\numberline\algebra@tocchapterlabel
+      #1\nobreak\hfil\nobreak\hbox to\@pnumwidth{\hss\normalsize\bfseries #2}\par
+    \endgroup
+    \nobreak\vskip 2pt
+  \fi
+}
+\renewcommand*\l@section{\@dottedtocline{1}{1.65em}{2.95em}}
+
+\newcommand\AlgebraTitlePage{%
+  \thispagestyle{empty}%
+  \null\vfill
+  \begingroup
+    \centering
+    {\color{AlgebraDark}\bfseries\fontsize{29}{33}\selectfont\@title\par}%
+    \vspace{7mm}%
+    {\color{AlgebraTeal}\rule{.42\textwidth}{.8pt}\par}%
+    \ifx\@author\@empty\else\vspace{8mm}{\Large\@author\par}\fi
+    \ifx\@date\@empty\else\vspace{3mm}{\small\@date\par}\fi
+  \endgroup
+  \vfill\vfill\null\clearpage
+}
+\newcommand\AlgebraCover[1]{%
+  \clearpage\hypersetup{pageanchor=false}\thispagestyle{empty}%
+  \null\vfill
+  {\centering\includegraphics[width=\textwidth,height=.92\textheight,keepaspectratio]{#1}\par}%
+  \vfill\null\clearpage\hypersetup{pageanchor=true}%
+}
+\AtBeginDocument{\hypersetup{pdftitle={\@title},pdfauthor={\@author}}}
+
+% Banners deliberately have no counters or TOC entries.
+\newcommand\algebra@banner[3][]{%
+  \par\Needspace{4\baselineskip}\addvspace{9pt}%
+  #1%
+  \noindent
+  \begin{tikzpicture}[baseline=(badge.base)]
+    \node[fill=AlgebraTeal,text=white,anchor=base west,
+      font=\small\bfseries,inner xsep=13pt,inner ysep=3pt] (badge) at (7pt,0) {#3};
+    \draw[AlgebraTeal!55,line width=.45pt]
+      ([xshift=-4pt]badge.north west) -- ([xshift=-4pt]badge.south west);
+    \fill[AlgebraTeal] ([xshift=7pt]badge.east)
+      ++(0,2.3pt) -- ++(5pt,-2.3pt) -- ++(-5pt,-2.3pt) -- cycle;
+    #2%
+  \end{tikzpicture}\par
+  \nobreak\vspace{3pt}%
+}
+\newcommand\algebra@bannertoprule{%
+  \draw[AlgebraTeal,line width=.5pt]
+    ([xshift=-6.75pt,yshift=2pt]badge.north west) -- ++({\linewidth-.5pt},0);
+}
+\newcommand\algebra@bannerrules{%
+  \algebra@bannertoprule
+  \draw[AlgebraTeal,line width=.5pt]
+    ([xshift=-6.75pt,yshift=-2pt]badge.south west) -- ++({\linewidth-.5pt},0);
+}
+\newcommand\Problems{\algebra@banner{}{\AlgebraProblemsLabel}}
+\newcommand\Exercises{\algebra@banner{\algebra@bannertoprule}{\AlgebraExercisesLabel}}
+\newcommand\ReviewProblems{%
+  \algebra@banner[\markright{\AlgebraReviewLabel}]{\algebra@bannerrules}{\AlgebraReviewLabel}%
+}
+\newcommand\ChallengeProblems{%
+  \algebra@banner[\markright{\AlgebraChallengeLabel}]{\algebra@bannerrules}{\AlgebraChallengeLabel}%
+}
+
+\newcounter{algebraproblem}[chapter]
+\newcounter{algebraexercise}[section]
+\newcounter{algebrahint}
+\renewcommand\thealgebraproblem{\thechapter.\arabic{algebraproblem}}
+\renewcommand\thealgebraexercise{\thesection.\arabic{algebraexercise}}
+\providecommand\theHalgebraproblem{\theHchapter.\arabic{algebraproblem}}
+\providecommand\theHalgebraexercise{\theHsection.\arabic{algebraexercise}}
+
+\newif\ifalgebra@inproblembox
+\newlength\algebra@parttopsep
+\setlength\algebra@parttopsep{4pt}
+\newcommand\algebra@startproblembox{%
+  \algebra@inproblemboxtrue
+  \setlength\algebra@parttopsep{8pt plus 1pt}%
+}
+\AddToHook{env/multicols/begin}{%
+  \ifalgebra@inproblembox
+    \setlength\multicolsep{\algebra@parttopsep}%
+  \fi
+}
+\AddToHook{env/multicols/after}{%
+  \ifalgebra@inproblembox
+    \ifvmode
+      % Keep the last row's descenders inside the measured content height.
+      % The surrounding box can discard the trailing column skip.
+      \skip@=\lastskip
+      \unskip
+      \ifdim\lastkern<0pt \unkern\fi
+      \vskip\skip@
+    \fi
+  \fi
+}
+
+\tcbset{algebra box/.style={
+  enhanced,breakable,sharp corners,boxsep=0pt,
+  left=2.2mm,right=2.2mm,top=1.5mm,bottom=1.5mm,
+  fontupper={\setlength\parskip{\AlgebraParagraphSkip}},
+  before skip=5pt plus 1pt,after skip=5pt plus 1pt
+}}
+\newtcolorbox{algebraproblembox}{
+  algebra box,colframe=AlgebraDark!75,colback=AlgebraProblemPale,boxrule=.45pt,
+  before skip=8pt plus 1pt,after skip=8pt plus 1pt,
+  before upper=\algebra@startproblembox
+}
+\newtcolorbox{algebrareplaybox}{
+  algebra box,colframe=AlgebraTeal,colback=AlgebraPale,boxrule=.45pt,
+  rightrule=2pt,bottomrule=2pt,
+  before upper=\algebra@startproblembox
+}
+
+\NewDocumentEnvironment{problem}{s m +b}{%
+  \ifcsname algebra@problem@#2\endcsname
+    \PackageError{algebrabook}{Duplicate problem key '#2'}{Give each problem a unique key.}%
+  \fi
+  \expandafter\gdef\csname algebra@problem@#2\endcsname{#3}%
+  \expandafter\gdef\csname algebra@problemstar@#2\endcsname{\IfBooleanT{#1}{\AlgebraDifficultyStar}}%
+  \begin{algebraproblembox}
+    \noindent\refstepcounter{algebraproblem}\label{prob:#2}%
+    \textbf{\AlgebraProblemLabel~\thealgebraproblem\@nameuse{algebra@problemstar@#2}:}\enspace
+    \ignorespaces#3\par
+  \end{algebraproblembox}%
+}{}
+
+% Some source solutions restate an abbreviated version of the problem.
+\NewDocumentEnvironment{solution}{m +o}{%
+  \ifcsname algebra@problem@#1\endcsname
+    \begin{algebrareplaybox}
+      \noindent\textbf{\AlgebraProblemLabel~\ref{prob:#1}\@nameuse{algebra@problemstar@#1}:}\enspace
+      \ignorespaces\IfNoValueTF{#2}{\@nameuse{algebra@problem@#1}}{#2}\par
+    \end{algebrareplaybox}%
+  \else
+    \PackageError{algebrabook}{Unknown problem key '#1'}{Put the problem with this key before its solution.}%
+  \fi
+  \par\Needspace{5\baselineskip}%
+  \begin{proof}[\AlgebraSolutionFor~\ref{prob:#1}:]%
+}{\end{proof}}
+
+\newcommand\algebra@itemstart[4]{%
+  \par\addvspace{3pt}%
+  \noindent\refstepcounter{#1}%
+  \IfValueT{#4}{\label{#2:#4}}%
+  \textbf{\csname the#1\endcsname\IfBooleanT{#3}{\AlgebraDifficultyStar}}\enspace
+  \ignorespaces
+}
+\NewDocumentEnvironment{exercise}{s o}{%
+  \algebra@itemstart{algebraexercise}{ex}{#1}{#2}%
+}{\par}
+\NewDocumentEnvironment{chapterproblem}{s o}{%
+  \algebra@itemstart{algebraproblem}{prob}{#1}{#2}%
+}{\par}
+\NewDocumentEnvironment{problemhint}{m}{%
+  \par\addvspace{3pt}%
+  \noindent\refstepcounter{algebrahint}\label{hint:#1}%
+  \textbf{\thealgebrahint.}\enspace\ignorespaces
+}{\par}
+\newcommand\HintRef[1]{\mbox{\textbf{\AlgebraHintsLabel:}\ \ref{hint:#1}}}
+\newcommand\ProblemSource[1]{\textit{(\AlgebraSourceLabel: #1)}}
+
+\newlist{problemparts}{enumerate}{1}
+% LaTeX adds the enclosing paragraph skip at the start of a list and parsep between items.
+\setlist[problemparts]{label=(\alph*),leftmargin=2em,labelsep=.65em,
+  before={\ifalgebra@inproblembox\parskip\z@skip\fi},
+  topsep=\algebra@parttopsep,parsep=\AlgebraParagraphSkip,
+  itemsep=\glueexpr8pt plus 1pt-\AlgebraParagraphSkip\relax}
+
+% Icon paths are centered at x=11pt, below the label's lower edge.
+\newcommand\algebra@keyicon{%
+  \draw (4.5,-5) circle[radius=4pt];
+  \draw (8.3,-3.6) -- (21.5,-3.6) -- (21.5,-7.4) -- (19,-7.4)
+    -- (19,-6) -- (16,-6) -- (16,-7.4) -- (13,-7.4)
+    -- (13,-6) -- (8.3,-6);
+  \draw (9,-4.8) -- (20,-4.8);
+}
+\newcommand\algebra@importanticon{%
+  \draw[rounded corners=1.3pt] (3.5,-.5)--(18.5,-.5)--(11,-13)--cycle;
+  \draw[line width=1pt] (11,-2.6)--(11,-7.1);
+  \fill[AlgebraDark] (11,-9.25) circle[radius=.7pt];
+}
+\newcommand\algebra@warningicon{%
+  \begin{scope}[shift={(11,-5.6)}]
+    \fill[AlgebraDark] (0,0) circle[radius=1.3pt];
+    \foreach \angle in {30,150,270}{%
+      \fill[AlgebraDark]
+        ({\angle-26}:2pt) -- ({\angle-26}:5.4pt)
+        arc[start angle=\angle-26,end angle=\angle+26,radius=5.4pt]
+        -- ({\angle+26}:2pt)
+        arc[start angle=\angle+26,end angle=\angle-26,radius=2pt] -- cycle;
+    }%
+  \end{scope}
+}
+\newcommand\algebra@cubeicon{%
+  \draw (4,-3) -- (13,-3) -- (18,0) -- (9,0) -- cycle;
+  \draw (4,-3) -- (4,-14) -- (13,-14) -- (18,-11) -- (18,0);
+  \draw (13,-3) -- (13,-14);
+  \draw (4,-14) -- (9,-10.9) -- (9,-5.5) -- (14,-2.4);
+  \draw (9,-10.9) -- (11.2,-10.9) (14.8,-10.9) -- (18,-10.9);
+}
+\newcommand\algebra@noteicon{%
+  \fill[AlgebraDark,rotate around={18:(8.7,-10.5)}]
+    (8.7,-10.5) ellipse[x radius=2.8pt,y radius=1.8pt];
+  \draw (11.1,-10) -- (11.1,0);
+  \fill[AlgebraDark] (11.1,0)
+    .. controls (12.3,-2.1) and (16.1,-2.3) .. (16.1,-6.2)
+    .. controls (15.1,-3.7) and (12.6,-4.1) .. (11.1,-2.7) -- cycle;
+}
+
+\tcbset{algebra callout icon/.style={height from=33pt to \textheight}}
+\newsavebox\algebra@calloutlabelbox
+\newcommand\algebra@calloutlabelfont{\normalfont\bfseries}
+% Reserve the actual width of the label and icon, including CJK punctuation.
+\newcommand\algebra@preparecalloutlabel[2]{%
+  \sbox\algebra@calloutlabelbox{%
+    \begin{tikzpicture}[baseline=(callout-label.base)]
+      \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=AlgebraDark,
+        font=\algebra@calloutlabelfont] (callout-label) at (0,0) {#1};
+      \begin{scope}[shift={([xshift=-11pt,yshift=-2pt]callout-label.south)},
+        x=1pt,y=1pt,draw=AlgebraDark,line width=.7pt,line cap=round,line join=round]
+        #2
+      \end{scope}
+    \end{tikzpicture}%
+  }%
+}
+\newtcolorbox{algebracallout}[3][]{
+  algebra box,colback=AlgebraPale,colframe=AlgebraTeal!55,boxrule=.4pt,
+  before skip=10pt plus 1pt,after skip=10pt plus 1pt,
+  width=.88\linewidth,center,right=2.2mm,#1,
+  code={\algebra@preparecalloutlabel{#2}{#3}},
+  left={\dimexpr1mm+\wd\algebra@calloutlabelbox+2.5mm\relax},
+  before upper={\noindent\llap{\smash{\usebox\algebra@calloutlabelbox}\kern2.5mm}}
+}
+\newcommand\AlgebraCalloutItem[1]{%
+  % The inline label may have already started the first paragraph.
+  \ifvmode\noindent\else\unskip\fi
+  \hangindent=1.2em\relax
+  \makebox[1.2em][l]{\textbullet}#1\par
+}
+\newenvironment{concept}{%
+  \begin{algebracallout}[algebra callout icon]{\AlgebraConceptLabel}{\algebra@keyicon}%
+}{\end{algebracallout}}
+\newenvironment{important}{%
+  \begin{algebracallout}[algebra callout icon]{\AlgebraImportantLabel}{\algebra@importanticon}%
+}{\end{algebracallout}}
+\newenvironment{warning}{%
+  \begin{algebracallout}[algebra callout icon]{\AlgebraWarningLabel}{\algebra@warningicon}%
+}{\end{algebracallout}}
+\newenvironment{sidenote}{%
+  \begin{algebracallout}[algebra callout icon]{\AlgebraSidenoteLabel}{\algebra@noteicon}%
+}{\end{algebracallout}}
+\newenvironment{bogussolution}{%
+  \begin{algebracallout}[algebra callout icon]{\AlgebraBogusLabel}{\algebra@cubeicon}%
+}{\end{algebracallout}}
+\newenvironment{algebraextra}{%
+  \begin{algebracallout}[width=\linewidth,colback=white,frame hidden,
+    borderline north={.6pt}{0pt}{AlgebraDark}]{\AlgebraExtraLabel}{}%
+}{\end{algebracallout}}
+\newtcolorbox{definitions}{
+  algebra box,colback=AlgebraPale,colframe=AlgebraDark,boxrule=.6pt,
+  borderline={.35pt}{1.65pt}{AlgebraTeal!65!AlgebraDark},
+  left=2.6mm,right=2.6mm,top=1.65mm,bottom=1.65mm,
+  before upper={\noindent\textbf{\AlgebraDefinitionsLabel}\nobreak\enspace}
+}
+\newcommand\SummaryTopic[1]{%
+  \par\addvspace{6pt}\noindent
+  {\large #1\enspace\leaders\hrule height .4pt\hfill\kern0pt}\par\nobreak
+}

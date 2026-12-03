@@ -1,0 +1,174 @@
+% 4.2 根与系数的关系。原书第 84–88 页（PDF 第 103–107 页）。
+在分解二次项系数为 $1$ 的二次式时，你也许已经发现，根和系数之间有个有趣的关系。如果还没发现，试着求出 $x^2-7x+10$ 的根，看看能不能找出这个关系。
+
+本节将进一步探讨这个关系。
+
+\Problems
+
+\begin{problem}{quadratic-vieta}
+设二次式 $ax^2+bx+c$ 的根是 $r$ 和 $s$。
+\begin{problemparts}
+  \item 为什么对任意 $x$，都有 $ax^2+bx+c=a(x-r)(x-s)$？
+  \item 只用 $a$ 和 $b$ 表示 $r+s$。
+  \item 只用 $a$ 和 $c$ 表示 $rs$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-sum-product}
+求下列各二次方程的两根之和与两根之积。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2-13x+36=0$
+  \item $-2006x^2=2007x+1977$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{quadratic-root-squares}
+设 $r$ 和 $s$ 为 $x^2-px+q=0$ 的两根。这道题要用 $p$ 和 $q$ 表示 $r^2+s^2$。
+\begin{problemparts}
+  \item 写出联系 $r$、$s$ 和 $p$、$q$ 的等式。
+  \item 用 $r+s$ 和 $rs$ 表示 $r^2+s^2$。
+  \item 用 $p$ 和 $q$ 表示 $r^2+s^2$。\ProblemSource{AHSME}
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-complex-vieta}
+已知 $a+2i$ 和 $b-5i$ 是 $x^2+(-4+3i)x+(13+i)=0$ 的两根，求实数 $a$ 和 $b$。
+\end{problem}
+
+\begin{problem}{quadratic-equal-sums}
+函数 $f(x)=ax^2+bx+c$ 的两个零点之和、两个零点之积与系数之和相等。证明这三个量都等于 $a$。\ProblemSource{AMC 12}
+\end{problem}
+
+\begin{solution}{quadratic-vieta}[用 $a$、$b$、$c$ 表示二次式 $ax^2+bx+c$ 的两根之和与两根之积。]
+为了寻找一般二次式的根与系数之间的关系，我们用它的根来表示这个二次式。设两根为 $r$ 和 $s$，那么乘积 $(x-r)(x-s)$ 就是一个根为 $r$ 和 $s$ 的二次式。要得到 $ax^2+bx+c$，二次项系数必须为 $a$。因此，将 $(x-r)(x-s)$ 乘以 $a$，得到
+\begin{equation}
+  \label{eq:quadratic-root-factorization}
+  ax^2+bx+c=a(x-r)(x-s).
+\end{equation}
+展开式 \eqref{eq:quadratic-root-factorization} 的右边，得
+\begin{equation}
+  \label{eq:quadratic-root-coefficients}
+  ax^2+bx+c=ax^2-a(r+s)x+ars.
+\end{equation}
+对于 $x$ 的任意取值，这两个二次式都相等，所以它们的对应系数必定相等。比较 $x$ 的各次幂的系数，得到
+\begin{align*}
+  a&=a,\\
+  b&=-a(r+s),\\
+  c&=ars.
+\end{align*}
+第一个等式是特意安排的，因为我们把 $(x-r)(x-s)$ 乘以 $a$ 正是为了让式 \eqref{eq:quadratic-root-coefficients} 两边的 $x^2$ 项系数相同。其余两个等式则给出了有趣的关系。
+
+从这两个等式分别解出 $r$ 与 $s$ 的和及积，得到
+\[
+  r+s=-\frac{b}{a}
+  \qquad\text{且}\qquad
+  rs=\frac{c}{a}.
+\]
+也就是说，$ax^2+bx+c$ 的两根之和为 $-b/a$，两根之积为 $c/a$。\qedhere
+\end{solution}
+
+二次式的根与系数之间的这些关系称为\textbf{韦达定理}。
+
+\begin{important}
+设二次式 $ax^2+bx+c$ 的两根为 $r$ 和 $s$，则
+\[
+  r+s=-\frac{b}{a}
+  \qquad\text{且}\qquad
+  rs=\frac{c}{a}.
+\]
+\end{important}
+
+使用这些公式时，我们常常只写「由韦达定理……」。例如，由韦达定理可知，$x^2-4x+3$ 的两根之和为 $-(-4)/1=4$。
+
+\begin{solution}{quadratic-sum-product}
+\leavevmode
+\begin{problemparts}
+  \item 分解因式可以得到 $(x-4)(x-9)=0$，所以两根为 $4$ 和 $9$。也可以直接用韦达定理得到两根之和为 $-(-13)/1=13$，两根之积为 $36/1=36$。
+  \item 这道题看起来不太好分解，试试韦达定理。下面的解法错在哪里？
+
+  \begin{bogussolution}
+  这里 $a=-2006$，$b=2007$，$c=1977$，所以两根之和为 $-b/a=2007/2006$，两根之积为 $c/a=-1977/2006$。
+  \end{bogussolution}
+
+  问题在于，韦达定理中的系数取自形如 $ax^2+bx+c$ 的二次式。所以必须先把所有项移到方程同一边，再用韦达定理。移项整理得 $2006x^2+2007x+1977=0$。所以两根之和为 $-2007/2006$，两根之积为 $1977/2006$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\par\Needspace{9\baselineskip}
+用韦达定理还能找出二次式的根与系数之间的其他关系。
+
+\begin{solution}{quadratic-root-squares}[设 $r$ 和 $s$ 为 $x^2-px+q=0$ 的两根，用 $p$ 和 $q$ 表示 $r^2+s^2$。\ProblemSource{AHSME}]
+虽然一时看不出怎样用 $p$ 和 $q$ 表示 $r^2+s^2$，但可以用韦达定理把 $r$、$s$ 与 $p$、$q$ 联系起来。
+\begin{align*}
+  r+s&=p,\\
+  rs&=q.
+\end{align*}
+我们要找的是 $r^2+s^2$ 的表达式。韦达定理并未直接给出含有根的平方的式子，不过把 $r+s=p$ 两边平方，就能得到含有 $r^2+s^2$ 的等式。平方后有 $r^2+2rs+s^2=p^2$。再从两边减去 $2rs$，得到
+\[
+  r^2+s^2=p^2-2rs=p^2-2q.\qedhere
+\]
+\end{solution}
+
+如果交换两个变量后，一个二元表达式保持不变，就称它是\textbf{对称的}。例如，$r^2+s^2$ 是对称的，因为交换变量得到 $s^2+r^2$，它与 $r^2+s^2$ 相同。而 $r+2s$ 不是对称的，因为交换变量得到 $s+2r$，它与 $r+2s$ 不同。如问题~\ref{prob:quadratic-root-squares} 所示，可以利用 $r+s$ 和 $rs$ 求出关于 $r$ 和 $s$ 的更复杂的对称式的值。
+
+\begin{concept}
+遇到关于二次式两根的对称式，可以试着用韦达定理。
+\end{concept}
+
+\begin{solution}{quadratic-complex-vieta}
+证明韦达定理时，我们并未要求二次式的根或系数为实数。因此，根或系数为非实数时，也可以使用韦达定理。由韦达定理，所给二次式的两根之和为 $-(-4+3i)/1=4-3i$，所以
+\[
+  4-3i=a+2i+b-5i=(a+b)-3i,
+\]
+两根之积为 $(13+i)/1=13+i$，所以
+\[
+  13+i=(a+2i)(b-5i)=ab-5ai+2bi-10i^2=(ab+10)+(-5a+2b)i.
+\]
+比较 $(a+b)-3i=4-3i$ 两边的实部，得 $a+b=4$。比较 $(ab+10)+(-5a+2b)i=13+i$ 两边的实部，得 $ab+10=13$，比较两边的虚部，得 $-5a+2b=1$。
+
+解由 $a+b=4$ 和 $-5a+2b=1$ 组成的线性方程组，得 $a=1$，$b=3$，它们也满足 $ab+10=13$。因此 $a=1$，$b=3$。\qedhere
+\end{solution}
+
+\begin{solution}{quadratic-equal-sums}
+由韦达定理，两零点之和为 $-b/a$，两零点之积为 $c/a$。于是已知条件可以写成
+\[
+  -\frac{b}{a}=\frac{c}{a}=a+b+c.
+\]
+由这个连等式的前两项可知 $-b=c$。于是 $a+b+c=a+b-b=a$，所以系数之和等于 $a$，两个零点之和与之积也都等于 $a$。\qedhere
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+求下列各二次方程的两根之和与两根之积。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2-5x+7=0$
+  \item $2x^2=7x+120$
+  \columnbreak
+  \item $12x^2+13x+14=15x^2+16x+17$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+求方程 $(x-1)(x-2)+(x-3)(x-4)+(x-5)(x-6)=0$ 的两根之积。
+\end{exercise}
+
+\begin{exercise}
+方程 $a(b-c)x^2+b(c-a)x+c(a-b)=0$ 的一个根为 $x=1$。用 $a$、$b$、$c$ 表示另一个根。\ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+设 $p(x)=2x^2+7x+c$，其中 $c\ne0$。若 $r_1$ 和 $r_2$ 是 $p(x)$ 的两根，用 $c$ 表示 $\dfrac{1}{r_1}+\dfrac{1}{r_2}$ 的值。
+\end{exercise}
+
+\begin{exercise}
+设 $m$ 和 $n$ 为 $ax^2+bx+c=0$ 的两根。证明若 $m^2+n^2=1$，则 $2ac=b^2-a^2$。
+\end{exercise}
+
+\begin{exercise}
+在第~\pageref{eq:quadratic-root-coefficients} 页，我们说过，如果两个二次式对变量的任意取值都相等，那么对应系数也相等。换句话说，若对所有 $x$ 都有 $ax^2+bx+c=dx^2+ex+f$，则必有 $a=d$，$b=e$，$c=f$。不过，我们还没有证明这个结论！现在就请你自己补上这个证明。
+\end{exercise}

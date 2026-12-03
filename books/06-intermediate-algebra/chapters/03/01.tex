@@ -1,0 +1,348 @@
+% 3.1 复数的运算。原书第 55–61 页（PDF 第 74–80 页）。
+\label{sec:complex-arithmetic}
+\begingroup
+\setlength{\parindent}{2em}
+\tcbset{algebra box/.append style={unbreakable}}
+
+\newenvironment{complexarithmeticcolumns}[1]{%
+  \setlength{\multicolsep}{3pt}%
+  \begin{multicols}{#1}\begin{problemparts}%
+}{\end{problemparts}\end{multicols}}
+
+\Problems
+
+\begin{problem}{complex-square-equation}
+求满足 $z^2+81=0$ 的所有 $z$ 值。
+\end{problem}
+
+\begin{problem}{complex-add-multiply}
+设 $w=5-3i$，$x=-1+4i$，$y=2-i$，$z=1+2i$。计算下列各式。
+\begin{complexarithmeticcolumns}{3}
+  \item $x+y+z$
+  \item $xyz$
+  \columnbreak
+  \item $wz-2w-z$
+  \item $w^2+2wz+z^2$
+  \columnbreak
+  \item $2w^2z+3wz^2$
+\end{complexarithmeticcolumns}
+\end{problem}
+
+\begin{problem}{complex-i-powers}
+计算 $i^{2007}$。
+\end{problem}
+
+\begin{problem}{complex-evaluate-function}
+设 $f(x)=(-2+3i)x^2-(7+2i)x+37-13i$，其定义域为全体复数。求下列各值。
+\begin{complexarithmeticcolumns}{3}
+  \item $f(1)$
+  \item $f(i)$
+  \item $f(2+i)$
+\end{complexarithmeticcolumns}
+\end{problem}
+
+\begin{problem}{complex-real-product}
+\begin{problemparts}
+  \item 求使乘积 $(3+2i)(3+ki)$ 为实数的所有实数 $k$。
+  \item 设 $z=a+bi$，其中 $a$ 和 $b$ 为实数，并设 $\overline z=a-bi$。证明 $z\cdot\overline z$ 为实数。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-reciprocal}
+把 $\dfrac{1}{3+2i}$ 写成复数形式。换句话说，求实数 $a$ 和 $b$，使得 $\dfrac{1}{3+2i}=a+bi$。
+\end{problem}
+
+\begin{problem}{complex-quotients}
+设 $w=2-5i$，$z=-3+i$。把下列各式写成 $a+bi$ 的形式，其中 $a$ 和 $b$ 为实数。
+\begin{complexarithmeticcolumns}{3}
+  \item $\dfrac{1}{w}$
+  \item $\dfrac{1}{\overline w}$
+  \columnbreak
+  \item $\dfrac{z}{w}$
+  \item $\dfrac{\overline z}{\overline w}$
+  \columnbreak
+  \item $\dfrac{z}{1+i}+\dfrac{\overline z}{1-i}$
+\end{complexarithmeticcolumns}
+\end{problem}
+
+\begin{problem}{complex-rational-equation}
+求满足 $\dfrac{2z-3i}{z+4}=-5+i$ 的所有复数 $z$。
+\end{problem}
+
+\par\Needspace{5\baselineskip}
+\addvspace{4pt}
+{\color{AlgebraDark}\hrule height .65pt \vskip 1.3pt \hrule height .35pt}
+\nobreak\vspace{4pt}
+
+\begin{solution}{complex-square-equation}
+移项得 $z^2=-81$。由于 $z$ 的平方为负数，$z$ 必为虚数。我们也许马上就能看出，解为 $z=\pm9i$，因为 $i^2=-1$，而 $9^2$ 和 $(-9)^2$ 都等于 $81$。也可以对 $z^2=-81$ 两边「开平方」，写成 $z=\pm\sqrt{-81}$，其中 $\sqrt{-81}$ 是 $i\sqrt{81}$ 的简写。因此 $z=\pm i\sqrt{81}=\pm9i$。\qedhere
+\end{solution}
+
+\begin{warning}
+使用 $\sqrt{-81}$ 这类记号时要小心。实值函数 $f(x)=\sqrt{x}$ 仅在 $x\ge0$ 时有定义。在求解 $z^2=-81$ 这类方程的过程中，写出 $\sqrt{-81}$ 时，要记得它表示 $i\sqrt{81}$。
+\end{warning}
+
+\par\Needspace{120pt}
+\begin{solution}{complex-add-multiply}
+\leavevmode
+\begin{problemparts}
+  \item 复数相加时，实部与实部相加，虚部与虚部相加：
+  \[
+    x+y=(-1+4i)+(2-i)=(-1+2)+(4-1)i=1+3i,
+  \]
+  因此 $x+y+z=(x+y)+z=(1+3i)+(1+2i)=(1+1)+(3+2)i=2+5i$。
+
+  \item 用分配律计算复数的乘积：
+  \begin{align*}
+    xy&=(-1+4i)(2-i)=-1(2-i)+4i(2-i)\\
+      &=-2+i+8i-4i^2\\
+      &=-2+9i-4(-1)\\
+      &=2+9i.
+  \end{align*}
+
+  \begin{warning}
+  做复数运算时要注意符号。一个常见错误是把 $1-4i^2$ 这样的式子化简成 $1-4$，正确结果是 $1+4$。务必弄清为什么 $1-4i^2=1+4$。
+  \end{warning}
+
+  同样，对于任意两个复数 $a+bi$ 和 $c+di$，有
+  \begin{align*}
+    (a+bi)(c+di)&=a(c+di)+bi(c+di)\\
+                &=ac+adi+bci+bdi^2\\
+                &=ac+adi+bci-bd\\
+                &=(ac-bd)+(ad+bc)i.
+  \end{align*}
+  这个式子只是在用分配律展开两个二项式的乘积，无须当作公式背下来。
+
+  由 $xy=2+9i$，得 $xyz=(xy)z=(2+9i)(1+2i)=2(1+2i)+9i(1+2i)=-16+13i$。
+
+  \item 因为 $wz=(5-3i)(1+2i)=5+10i-3i-6i^2=11+7i$，所以
+  \[
+    wz-2w-z=(5-3i)(1+2i)-2(5-3i)-(1+2i)=11+7i-10+6i-1-2i=11i.
+  \]
+
+  \item 注意到 $w^2+2wz+z^2=(w+z)^2$，所以
+  \[
+    w^2+2wz+z^2=(w+z)^2=[(5-3i)+(1+2i)]^2=(6-i)^2=6^2+2(6)(-i)+(-i)^2.
+  \]
+  化简右边最后一个式子时，注意 $(-i)^2=(-1)^2(i)^2=-1$，所以
+  $w^2+2wz+z^2=36-12i-1=35-12i$。
+
+  \begin{concept}
+  因式分解等代数变形可以简化一些计算。
+  \end{concept}
+
+  \Needspace{75pt}
+  \item 将所给的式子分解为 $wz(2w+3z)$，于是
+  \begin{align*}
+    2w^2z+3wz^2&=wz(2w+3z)=(5-3i)(1+2i)[2(5-3i)+3(1+2i)]\\
+               &=(5-3i)(1+2i)(13)=(11+7i)(13)=143+91i.
+  \end{align*}
+  留意因式分解省去了多少计算。直接展开需要做几次二项式乘法，因式分解后做一次就能得到答案。\qedhere
+\end{problemparts}
+\end{solution}
+
+\par\Needspace{85pt}
+\begin{solution}{complex-i-powers}
+一开始看不出怎样算 $i^{2007}$，我们就先试算 $i$ 的几个低次幂，看看能否找出规律。我们有
+$i^1=i$，$i^2=-1$，$i^3=i^2\cdot i=-i$，$i^4=i^2\cdot i^2=(-1)^2=1$。
+接下来，各次幂开始重复：$i^5=i^4\cdot i=i$，$i^6=i^4\cdot i^2=i^2$，
+$i^7=i^4\cdot i^3=i^3$，$i^8=i^4\cdot i^4$。由此可见：
+
+\begin{important}
+$i$ 的各次幂每四项循环一次：
+\[
+  \begin{alignedat}{5}
+    i^1 &{}={}& i^5 &{}={}& i^9    &{}={}& \cdots &{}={}& i,\\
+    i^2 &{}={}& i^6 &{}={}& i^{10} &{}={}& \cdots &{}={}& -1,\\
+    i^3 &{}={}& i^7 &{}={}& i^{11} &{}={}& \cdots &{}={}& -i,\\
+    i^4 &{}={}& i^8 &{}={}& i^{12} &{}={}& \cdots &{}={}& 1.
+  \end{alignedat}
+\]
+\end{important}
+
+因为 $2007$ 除以 $4$ 余 $3$，所以 $i^{2007}=i^3=-i$。\qedhere
+\end{solution}
+
+第二章复习了定义域和值域都由实数组成的函数。现在来看一个可以接收非实数输入、值域中也含有非实数的函数，继续练习复数运算。
+
+\begin{solution}{complex-evaluate-function}
+和求我们学过的实函数的值一样，把各个输入值代入 $x$，便得到函数 $f$ 在相应输入下的值。
+\begin{problemparts}
+  \item $f(1)=(-2+3i)\cdot1^2-(7+2i)\cdot1+37-13i=28-12i$。
+
+  \item $\begin{aligned}[t]
+    f(i)&=(-2+3i)\cdot i^2-(7+2i)\cdot i+37-13i\\
+        &=(-2+3i)(-1)-(7i-2)+37-13i=41-23i.
+  \end{aligned}$
+
+  \item $\begin{aligned}[t]
+    f(2+i)&=(-2+3i)\cdot(2+i)^2-(7+2i)\cdot(2+i)+37-13i\\
+          &=(-2+3i)(3+4i)-(12+11i)+37-13i\\
+          &=(-18+i)-(12+11i)+37-13i=7-23i.\mbox{\qedhere}
+  \end{aligned}$
+\end{problemparts}
+\end{solution}
+
+\par\Needspace{125pt}
+从本章到目前为止的例子可以看出，两个复数的乘积仍是复数。下面来看看，两个非实复数的乘积在什么情况下会是实数。
+
+\begin{solution}{complex-real-product}[
+\begin{problemparts}
+  \item 求使乘积 $(3+2i)(3+ki)$ 为实数的所有 $k$。
+  \item 设 $z=a+bi$，其中 $a$ 和 $b$ 为实数，并设 $\overline z=a-bi$。证明 $z\cdot\overline z$ 为实数。
+\end{problemparts}
+]
+\leavevmode
+\begin{problemparts}
+  \item 展开所给的乘积，得 $(3+2i)(3+ki)=9-2k+(6+3k)i$。当 $6+3k=0$ 时，结果为实数，于是 $k=-2$。
+
+  \item 在 (a) 中，我们看到两个非实数 $3+2i$ 和 $3-2i$ 的乘积是实数。注意，这两个数唯一的区别在于虚部的符号。我们来看看乘积 $(a+bi)(a-bi)$ 是否为实数，从而弄清刚才的观察能否推广。计算得
+  \[
+    (a+bi)(a-bi)=a(a-bi)+bi(a-bi)=a^2-abi+abi-b^2i^2=a^2+b^2.
+  \]
+  因为 $a$ 和 $b$ 都是实数，所以结果是实数。\qedhere
+\end{problemparts}
+\end{solution}
+
+{\small\textbf{译者注：}原书在解答前重述 (a) 时省略了 $k$ 为实数的条件。解答仍沿用节前题设。\par}
+
+\begin{definitions}
+若 $z=a+bi$，则称 $a-bi$ 为 $z$ 的\textbf{共轭复数}。$z$ 的共轭复数记作 $\overline z$，所以 $\overline{a+bi}=a-bi$。一个复数和它的共轭复数合称为\textbf{一对共轭复数}。
+\end{definitions}
+
+\begin{important}
+一个复数与它的共轭复数的乘积是实数。
+\end{important}
+
+注意，在问题 \ref{prob:complex-real-product} 中，为了证明这一点，我们把一般的复数写成 $z=a+bi$，用实部和虚部来表示它。
+
+\begin{concept}
+一般来说，遇到涉及任意复数 $z$ 的问题，可以试着把 $z$ 写成 $a+bi$，再用 $a$ 和 $b$ 来表述问题。
+\end{concept}
+
+我们已经讲过复数的加法、减法和乘法。下面来看看如何利用共轭复数做除法。
+
+\begin{solution}{complex-reciprocal}
+已知 $(3+2i)(3-2i)$ 为实数，我们把所给的分式乘以等于 $1$ 的 $\frac{3-2i}{3-2i}$，就得到一个与原式相等、且分母为实数的分式：
+\[
+  \frac{1}{3+2i}=\frac{1}{3+2i}\cdot\frac{3-2i}{3-2i}
+  =\frac{3-2i}{(3+2i)(3-2i)}=\frac{3-2i}{3^2+2^2}=\frac{3-2i}{13}.
+\]
+所以 $\dfrac{1}{3+2i}=\dfrac{3}{13}-\dfrac{2}{13}i$。\qedhere
+\end{solution}
+
+任意复数 $z$ 与 $\overline z$ 的乘积都是实数。这一性质给出了一种除以复数的方法。
+
+\begin{important}
+设 $w$ 和 $z$ 都是复数，且 $z\ne0$。把商 $w/z$ 的分子、分母同乘分母的共轭复数 $\overline z$，就可以把它写成复数形式：
+\[
+  \frac{w}{z}=\frac{w}{z}\cdot\frac{\overline z}{\overline z}
+  =\frac{w\overline z}{z\overline z}.
+\]
+由于 $z\overline z$ 总是实数，很容易把 $w\overline z/(z\overline z)$ 写成复数形式。
+\end{important}
+
+\par\Needspace{146pt}
+下面来练习这种方法。
+
+\begin{solution}{complex-quotients}
+\leavevmode
+\begin{problemparts}
+  \item $\dfrac{1}{2-5i}\cdot\dfrac{2+5i}{2+5i}
+  =\dfrac{2+5i}{(2-5i)(2+5i)}=\dfrac{2+5i}{2^2+5^2}=\dfrac{2}{29}+\dfrac{5i}{29}$。
+
+  \item $\dfrac{1}{2+5i}\cdot\dfrac{2-5i}{2-5i}
+  =\dfrac{2-5i}{(2+5i)(2-5i)}=\dfrac{2-5i}{2^2+5^2}=\dfrac{2}{29}-\dfrac{5i}{29}$。
+
+  \item $\dfrac{-3+i}{2-5i}\cdot\dfrac{2+5i}{2+5i}
+  =\dfrac{(-3+i)(2+5i)}{(2-5i)(2+5i)}=-\dfrac{11}{29}-\dfrac{13i}{29}$。
+
+  \item $\dfrac{-3-i}{2+5i}\cdot\dfrac{2-5i}{2-5i}
+  =\dfrac{(-3-i)(2-5i)}{(2+5i)(2-5i)}=-\dfrac{11}{29}+\dfrac{13i}{29}$。
+
+  \item 可以先分别化简两个分式，再相加。这里我们发现，题中的两个分母互为共轭，所以它们的乘积是实数。因此，这两个分式可以用一个实数作公分母：
+  \begin{align*}
+    \frac{-3+i}{1+i}+\frac{-3-i}{1-i}
+      &=\frac{(-3+i)(1-i)+(-3-i)(1+i)}{(1+i)(1-i)}\\
+      &=\frac{-2+4i-2-4i}{1^2+1^2}=\frac{-4}{2}=-2.\qedhere
+  \end{align*}
+\end{problemparts}
+\end{solution}
+
+注意，(b) 的答案是 (a) 的答案的共轭复数，(d) 的答案是 (c) 的答案的共轭复数。这并非巧合。我们将在第 3.3 节探究其中的原因。在读到那里之前，不妨先自己想一想。
+
+\begin{solution}{complex-rational-equation}[
+求满足 $\dfrac{2z-3i}{z+4}=-5+i$ 的 $z$。
+]
+先在方程两边同乘左边的分母，得 $2z-3i=(-5+i)(z+4)$。展开右边，得
+$2z-3i=-5z-20+iz+4i$。把所有含 $z$ 的项移到一边，不含 $z$ 的项移到另一边，得到
+\[
+  7z-iz=-20+7i.
+\]
+左边提取公因式 $z$，得 $z(7-i)=-20+7i$。然后两边同除以 $7-i$，得到
+\[
+  z=\frac{-20+7i}{7-i}=\frac{-20+7i}{7-i}\cdot\frac{7+i}{7+i}
+  =\frac{-147+29i}{50}=-\frac{147}{50}+\frac{29}{50}i.\qedhere
+\]
+\end{solution}
+
+{\small\textbf{译者注：}原式要求 $z\ne-4$。上面求得的值满足这个条件。\par}
+
+\begin{sidenote}
+数学家常用 $w$ 和 $z$ 表示复数，用 $x$ 和 $y$ 表示实数。当然，这并不是硬性规定！你会在本书中看到，变量 $x$ 实在太常用了，所以许多以 $x$ 为未知数的方程也会有非实数解。
+\end{sidenote}
+
+\par\Needspace{108pt}
+\Exercises
+
+\begin{exercise}
+求满足 $4z^2+12=0$ 的所有 $z$ 值。
+\end{exercise}
+
+\begin{exercise}
+设 $a=3+4i$，$b=12-5i$。计算下列各式。
+\begin{complexarithmeticcolumns}{2}
+  \item $a-b$
+  \item $ab$
+  \columnbreak
+  \item $a^2+3a+2$
+  \item $\dfrac{a}{\overline b}+\dfrac{\overline a}{b}$
+\end{complexarithmeticcolumns}
+\end{exercise}
+
+\begin{exercise}
+把下列各式写成复数形式。
+\begin{complexarithmeticcolumns}{2}
+  \item $\overline{2i}+\overline{7-2i}$
+  \item $\dfrac{1}{\overline{2+3i}+\overline{1+2i}}$
+\end{complexarithmeticcolumns}
+\end{exercise}
+
+\begin{exercise}
+设 $f(x)=\dfrac{x^6+x^4}{x+1}$。求下列各值。
+\begin{complexarithmeticcolumns}{3}
+  \item $f(i)$
+  \item $f(-i)$
+  \item $f(i-1)$
+\end{complexarithmeticcolumns}
+\end{exercise}
+
+\begin{exercise}
+求 $(i-i^{-1})^{-1}$ 的值。\ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+求解下列各方程中的 $z$。
+\begin{complexarithmeticcolumns}{3}
+  \item $\dfrac{z+3i}{z-3}=2$
+  \item $\dfrac{1+2i}{3z}=4+5i$
+  \item $3z+\dfrac{z}{1+i}=10-4i$
+\end{complexarithmeticcolumns}
+\end{exercise}
+
+\begin{exercise}
+设 $S=i^n+i^{-n}$，其中 $n$ 为整数。求 $S$ 一共有多少个不同的可能取值。\ProblemSource{AHSME}
+\end{exercise}
+
+\endgroup
+

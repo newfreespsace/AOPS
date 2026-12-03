@@ -1,0 +1,199 @@
+% 3.2 复平面。原书第 61–65 页（PDF 第 80–84 页）。
+\label{sec:complex-plane}
+\begingroup
+\setlength{\parindent}{2em}
+\setlength{\multicolsep}{3pt}
+\tcbset{algebra box/.append style={unbreakable}}
+
+\ChapterThreeGraphBeside[.36\linewidth]{\ChapterThreeCoordinates}{%
+一个复数可以用\textbf{复平面}上的一个点来表示。和直角坐标平面一样，复平面有两条坐标轴。横轴是表示实部的\textbf{实轴}，纵轴是表示虚部的\textbf{虚轴}。所以，在复平面上标出复数 $x+yi$，就相当于在平面直角坐标系中标出点 $(x,y)$。右图标出了复平面上的 $1+2i$、$-5-3i$ 和 $2-4i$。
+
+正如直角坐标平面上的点 $(0,0)$ 称为原点，复平面上表示 $0$ 的点也称为复平面的\textbf{原点}。
+}
+
+复平面的实轴标为 $\mathrm{Re}$，虚轴标为 $\mathrm{Im}$。相应地，我们用 $\operatorname{Re}(z)$ 表示复数 $z$ 的实部，用 $\operatorname{Im}(z)$ 表示 $z$ 的虚部。例如，$\operatorname{Re}(2-4i)=2$，$\operatorname{Im}(2-4i)=-4$。有些资料也用 $\Re(z)$ 和 $\Im(z)$ 来表示 $\operatorname{Re}(z)$ 和 $\operatorname{Im}(z)$。
+
+\Problems
+
+\begin{problem}{complex-plane-reflections}
+\begin{problemparts}
+  \item 设 $w=2+3i$。在复平面上标出 $w$、$\overline w$ 和 $-w$。
+  \item 对任意复数 $z$，复平面上的 $z$ 与 $\overline z$ 有什么位置关系？$z$ 与 $-z$ 又有什么位置关系？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-plane-parallelogram}
+\begin{problemparts}
+  \item 设 $w=2+4i$，$z=3-2i$。在复平面上标出 $w$、$z$ 和 $w+z$。从原点依次连接 $w$、$w+z$、$z$，最后连回原点。你发现了什么？
+  \item 设 $w$ 和 $z$ 都是非零复数，且 $w/z$ 不是实数。（换句话说，不存在实数 $a$ 使 $w=az$。）从原点依次连接 $w$、$w+z$、$z$，最后连回原点。所得四边形一定是什么形状？为什么？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-plane-origin-distance}
+\begin{problemparts}
+  \item 在复平面上，$3+4i$ 到原点的距离是多少？
+  \item 在复平面上，$a+bi$ 到原点的距离是多少？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-plane-point-distance}
+设 $\lvert a+bi\rvert=\sqrt{a^2+b^2}$。
+\begin{problemparts}
+  \item 计算 $\lvert 5-12i\rvert$ 和 $\lvert 3-3i\rvert$。
+  \item 设 $w=3-5i$，$z=-2+7i$。求 $\lvert w-z\rvert$，再求复平面上 $w$ 与 $z$ 之间的距离。你发现了什么？
+  \item 对任意复数 $w$ 和 $z$，$\lvert w-z\rvert$ 与复平面上 $w$ 与 $z$ 之间的距离有什么关系？
+\end{problemparts}
+\end{problem}
+
+\par\Needspace{7\baselineskip}
+\addvspace{4pt}
+{\color{AlgebraDark}\hrule height .65pt \vskip 1.3pt \hrule height .35pt}
+\nobreak\vspace{4pt}
+
+\begin{solution}{complex-plane-reflections}[
+对任意复数 $z$，复平面上的 $z$ 与 $\overline z$ 有什么位置关系？$z$ 与 $-z$ 又有什么位置关系？
+]
+先取一个具体的 $z$ 来试一试。
+
+\begin{concept}
+从具体例子入手，常常能发现一般规律。
+\end{concept}
+
+\ChapterThreeGraphBeside[.36\linewidth]{\ChapterThreeReflections}{%
+设 $z=2+3i$，则 $\overline z=2-3i$，$-z=-2-3i$。从图中可以看出，$\overline z$ 是 $z$ 关于实轴的对称点，$-z$ 是 $\overline z$ 关于虚轴的对称点。这是巧合吗？
+
+为了弄清这个关系是否总成立，设 $z=a+bi$。于是 $\overline z=a-bi$，$-z=-a-bi$。$z$ 与 $\overline z$ 的实部相同，虚部互为相反数，所以它们关于实轴对称。同样，$\overline z$ 与 $-z$ 的虚部相同，实部互为相反数，所以它们关于虚轴对称。
+}
+
+$z$ 和 $-z$ 又有什么关系呢？由 $z=a+bi$ 和 $-z=-a-bi$ 可见，从原点看这两点的方向正好相反。它们到原点的距离也相等。因此，在复平面上将点 $z$ 绕原点旋转 $180^\circ$，就得到点 $-z$。（将点 $A$ 绕点 $P$ 旋转 $180^\circ$ 所得的点，有时也称为 $A$ 关于 $P$ 的对称点。）\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}上面对方向的讨论以 $z\ne0$ 为前提。$z=0$ 时，绕原点旋转仍得到原点。\par}
+
+\begin{important}
+对任意复数 $z$，都有以下关系。
+\par
+\AlgebraCalloutItem{将点 $z$ 绕原点旋转 $180^\circ$，得到点 $-z$。}
+\AlgebraCalloutItem{点 $z$ 与点 $\overline z$ 关于实轴对称。}
+\AlgebraCalloutItem{点 $\overline z$ 与点 $-z$ 关于虚轴对称。}
+\end{important}
+
+这些关系无须死记。弄清了它们为什么成立，就能直接看出来。
+
+\par\Needspace{9\baselineskip}
+\begin{solution}{complex-plane-parallelogram}[
+设 $w$ 和 $z$ 都是非零复数，且 $w/z$ 不是实数。（换句话说，不存在实数 $a$ 使 $w=az$。）从原点依次连接 $w$、$w+z$、$z$，最后连回原点。所得四边形一定是什么形状？为什么？
+]
+我们还是从一个例子开始。
+
+\ChapterThreeGraphBeside[.42\linewidth]{\ChapterThreeAddition}{%
+设 $w=2+4i$，$z=3-2i$，则 $w+z=5+2i$。按题意把各点连接起来，如右图所示。所得图形看起来像一个平行四边形。
+
+为了弄清是否总是如此，设 $w=a+bi$，$z=c+di$，则 $w+z=(a+c)+(b+d)i$。若 $a\ne0$，过 $w$ 与原点的直线斜率为 $b/a$，过 $w+z$ 与 $z$ 的直线斜率也是 $b/a$。若 $a=0$，这两条直线都是竖直的。无论哪种情形，这两条边都平行。
+}
+
+同理，另外两条边所在直线的斜率或者都等于 $d/c$，或者都不存在（两条边都竖直）。所以，这两条边也平行。这样，四边形的两组对边分别平行，因此它是平行四边形。\qedhere
+\end{solution}
+
+\par\Needspace{9\baselineskip}
+\begin{solution}{complex-plane-origin-distance}
+\leavevmode
+\begin{problemparts}
+  \item \ChapterThreeGraphBeside*[.25\linewidth]{\ChapterThreeOriginDistance}{%
+  在复平面上求 $3+4i$ 到原点的距离，相当于在直角坐标平面上求 $(3,4)$ 到 $(0,0)$ 的距离。利用距离公式，或按右图构造直角三角形，都可以求得所需的距离为 $\sqrt{(3-0)^2+(4-0)^2}=5$。%
+  }
+  \item 复平面上 $a+bi$ 与 $0$ 之间的距离，等于直角坐标平面上 $(a,b)$ 与 $(0,0)$ 之间的距离。所以，所求距离为 $\sqrt{a^2+b^2}$。\qedhere
+\end{problemparts}
+\end{solution}
+
+我们用 $\lvert x\rvert$ 表示实数 $x$ 在数轴上到 $0$ 的距离。同样，用 $\lvert z\rvert$ 表示复数 $z$ 在复平面上到原点的距离，并称 $\lvert z\rvert$ 为 $z$ 的\textbf{模}。
+
+\begin{important}
+$z$ 的模记作 $\lvert z\rvert$，等于 $z$ 在复平面上到原点的距离。若 $z=a+bi$，则
+\[
+  \lvert z\rvert=\sqrt{a^2+b^2}.
+\]
+\end{important}
+
+\par\Needspace{11\baselineskip}
+\begin{solution}{complex-plane-point-distance}[
+\begin{problemparts}
+  \item 计算 $\lvert 5-12i\rvert$ 和 $\lvert 3-3i\rvert$。
+  \item 设 $w=3-5i$，$z=-2+7i$。求 $\lvert w-z\rvert$，再求复平面上 $w$ 与 $z$ 之间的距离。你发现了什么？
+  \item 对任意复数 $w$ 和 $z$，$\lvert w-z\rvert$ 与复平面上 $w$ 与 $z$ 之间的距离有什么关系？
+\end{problemparts}
+]
+\leavevmode
+\begin{problemparts}
+  \item 由定义，$\lvert 5-12i\rvert=\sqrt{5^2+(-12)^2}=13$，$\lvert 3-3i\rvert=\sqrt{3^2+(-3)^2}=3\sqrt2$。
+
+  \item \ChapterThreeGraphBeside*[.32\linewidth]{\ChapterThreePointDistance}{%
+  我们有 $w-z=5-12i$，而上一问已求出 $\lvert 5-12i\rvert=13$。在右图中标出这两点。可以看到，它们的水平距离为 $5$，竖直距离为 $12$，因此连接这两点的线段是一个直角三角形的斜边，两条直角边分别长 $5$ 和 $12$。由勾股定理，复平面上 $w$ 与 $z$ 之间的距离为 $\sqrt{5^2+12^2}=13$。
+
+  注意，$w$ 与 $z$ 之间的距离恰好等于 $\lvert w-z\rvert$。这是巧合吗？%
+  }
+  \item 这个关系总是成立。设 $w=a+bi$，$z=c+di$。在复平面上求 $w$ 与 $z$ 之间的距离，相当于在直角坐标平面上求 $(a,b)$ 与 $(c,d)$ 之间的距离。因此，$w$ 与 $z$ 之间的距离为 $\sqrt{(a-c)^2+(b-d)^2}$。
+
+  因为 $w-z=(a+bi)-(c+di)=(a-c)+(b-d)i$，所以
+  \[
+    \lvert w-z\rvert=\sqrt{(a-c)^2+(b-d)^2}.
+  \]
+  由此得到下面的结论。
+
+  \begin{important}
+  复平面上两个复数 $w$ 和 $z$ 之间的距离为 $\lvert w-z\rvert$。
+  \end{important}
+\end{problemparts}
+\end{solution}
+
+\par\Needspace{6\baselineskip}
+\Exercises
+
+\begin{exercise}
+在复平面上标出下列各复数。
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $4+7i$
+  \item $-6-2i$
+  \item $(3+i)(-2+5i)$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+求下列各复数的模。
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $24-7i$
+  \item $2+2\sqrt3\,i$
+  \item $(1+2i)(2+i)$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+设 $w=3+5i$，$z=12+2i$。求复平面上以 $w$、$z$、$\overline w$、$\overline z$ 为顶点的凸四边形的面积。
+\end{exercise}
+
+\begin{exercise}
+求复平面上点 $4+7i$ 与点 $-3-17i$ 之间的距离。
+\end{exercise}
+
+\begin{exercise}
+证明在复平面上，连接 $z_1$ 与 $z_2$ 的线段的中点为 $(z_1+z_2)/2$。
+\end{exercise}
+
+\begin{exercise}
+\begin{problemparts}
+  \item 求 $\dfrac{1+2i}{2+i}$ 的模。
+  \item 求 $\dfrac{6+11i}{11+6i}$ 的模。（这一问可以使用计算器。）
+  \item 你发现了什么？能把前两问中的发现推广开来吗？
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}*
+复平面上有四个复数位于一个正方形的四个顶点。其中三个是 $1+2i$、$-2+i$ 和 $-1-2i$。第四个复数是什么？\ProblemSource{AMC 12}
+\end{exercise}
+
+\endgroup
+

@@ -1,0 +1,22 @@
+% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
+\begingroup
+\AlgebraChineseLabels
+\setlength{\multicolsep}{3pt}
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch04/banner}
+\makeatletter
+\let\algebra@chaptergrid\ChapterFourBanner
+\makeatother
+\AlgebraChapter[][数学上的事，我也十分在行，\\
+简单方程和二次方程，我都懂。\enspace\textup{——吉尔伯特与沙利文}]{一元二次式}
+\input{chapters/04/00-introduction}
+
+\AlgebraSection{一元二次式的因式分解}{chapters/04/01}
+\AlgebraSection{根与系数的关系}{chapters/04/02}
+\AlgebraSection{配方法}{chapters/04/03}
+\AlgebraSection{判别式}{chapters/04/04}
+\AlgebraSection{一元二次不等式}{chapters/04/05}
+\AlgebraSection{小结}{chapters/04/06}
+
+\input{chapters/04/chapter-end}
+\endgroup
