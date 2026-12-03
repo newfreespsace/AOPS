@@ -34,83 +34,92 @@ jobs:
         with:
           persist-credentials: false
 
-      # 安装 LaTeX 编译环境
-      - name: Install TeX Live
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y \
-            latexmk \
-            texlive-xetex \
-            texlive-lang-chinese \
-            texlive-latex-extra \
-            texlive-fonts-recommended \
-            texlive-science \
-            texlive-pictures \
-            fonts-texgyre \
-            fonts-texgyre-math \
-            fonts-noto-cjk
+      # 使用完整的 TeX Live 2026 环境
+      - name: Compile PDFs with TeX Live 2026
+        uses: xu-cheng/texlive-action@v3
+        with:
+          texlive_version: '2026'
+          os: debian
+          scheme: full
 
-      # 检查编译环境
-      - name: Check TeX Live environment
-        run: |
-          xelatex --version
-          latexmk -v
-          fc-list :lang=zh family | sort -u
+          run: |
+            set -euo pipefail
 
-      # 编译所有书籍
-      - name: Compile PDFs
-        shell: bash
-        run: |
-          mkdir -p dist
+            # 安装额外的系统字体
+            export DEBIAN_FRONTEND=noninteractive
 
-          shopt -s nullglob
-          entries=(books/*/main.tex)
+            apt-get update
+            apt-get install -y \
+              fontconfig \
+              fonts-noto-cjk \
+              fonts-texgyre \
+              fonts-texgyre-math
 
-          if (( ${#entries[@]} == 0 )); then
-            echo "::error::No LaTeX entry files found"
-            exit 1
-          fi
+            fc-cache -f
 
-          for entry in "${entries[@]}"; do
-            book_dir="${entry%/main.tex}"
-            book_name="${book_dir##*/}"
+            # 检查编译环境
+            echo "========== TeX Live version =========="
+            xelatex --version
+            latexmk -v
 
-            echo "::group::Compiling $book_name"
-            echo "Entry file: $entry"
-            echo "Book directory: $book_dir"
+            # 确保使用的是 TeX Live 2026
+            xelatex --version | grep 'TeX Live 2026'
 
-            if ! latexmk -cd -xelatex \
-              -interaction=nonstopmode \
-              -file-line-error \
-              -halt-on-error \
-              -outdir=build "$entry"; then
+            echo "========== Chinese fonts =========="
+            fc-list :lang=zh family | sort -u
 
-              echo "::error::Compilation failed: $book_name"
+            # 查找所有书籍入口
+            mkdir -p dist
 
-              if [ -f "$book_dir/build/main.log" ]; then
-                echo "========== LaTeX error log =========="
-                tail -n 150 "$book_dir/build/main.log"
-                echo "====================================="
+            shopt -s nullglob
+            entries=(books/*/main.tex)
+
+            if (( ${#entries[@]} == 0 )); then
+              echo "::error::No LaTeX entry files found"
+              exit 1
+            fi
+
+            # 逐本编译书籍
+            for entry in "${entries[@]}"; do
+              book_dir="${entry%/main.tex}"
+              book_name="${book_dir##*/}"
+
+              echo "::group::Compiling $book_name"
+              echo "Entry file: $entry"
+              echo "Book directory: $book_dir"
+
+              if ! latexmk -cd -xelatex \
+                -interaction=nonstopmode \
+                -file-line-error \
+                -halt-on-error \
+                -outdir=build "$entry"; then
+
+                echo "::error::Compilation failed: $book_name"
+
+                if [ -f "$book_dir/build/main.log" ]; then
+                  echo "========== LaTeX error log =========="
+                  tail -n 150 "$book_dir/build/main.log"
+                  echo "====================================="
+                fi
+
+                echo "::endgroup::"
+                exit 1
               fi
 
+              if [ ! -f "$book_dir/build/main.pdf" ]; then
+                echo "::error::PDF not generated: $book_name"
+                echo "::endgroup::"
+                exit 1
+              fi
+
+              cp "$book_dir/build/main.pdf" "dist/$book_name.pdf"
+
+              echo "Successfully compiled: $book_name.pdf"
               echo "::endgroup::"
-              exit 1
-            fi
+            done
 
-            if [ ! -f "$book_dir/build/main.pdf" ]; then
-              echo "::error::PDF not generated: $book_name"
-              echo "::endgroup::"
-              exit 1
-            fi
-
-            cp "$book_dir/build/main.pdf" "dist/$book_name.pdf"
-
-            echo "Successfully compiled: $book_name.pdf"
-            echo "::endgroup::"
-          done
-
-          echo "========== Generated PDFs =========="
-          ls -lh dist/
+            echo "========== Generated PDFs =========="
+            ls -lh dist/
 
       # 编译失败时上传完整日志
       - name: Upload LaTeX error logs
@@ -124,6 +133,7 @@ jobs:
             books/*/build/*.fdb_latexmk
           if-no-files-found: ignore
           retention-days: 7
+          overwrite: true
 
       # 上传编译成功的 PDF
       - name: Upload PDF artifacts
@@ -163,6 +173,7 @@ jobs:
       - name: Publish GitHub Release
         id: publish
         shell: bash
+
         env:
           GH_TOKEN: ${{ github.token }}
           BUMP: ${{ inputs.bump }}
