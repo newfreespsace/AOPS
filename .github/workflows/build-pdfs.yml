@@ -62,6 +62,8 @@ jobs:
       (github.event_name == 'push' && github.ref_type == 'tag')
     needs: build
     runs-on: ubuntu-24.04
+    outputs:
+      tag: ${{ steps.publish.outputs.tag }}
     permissions:
       contents: write
     steps:
@@ -76,6 +78,7 @@ jobs:
           path: dist
 
       - name: Publish GitHub Release
+        id: publish
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
@@ -120,6 +123,7 @@ jobs:
             fi
           fi
 
+          printf 'tag=%s\n' "$tag" >> "$GITHUB_OUTPUT"
           if release=$(gh release view "$tag" --repo "$GITHUB_REPOSITORY" \
             --json isDraft,url --jq '[.isDraft, .url] | @tsv' 2>/dev/null); then
             read -r is_draft release_url <<< "$release"
@@ -134,3 +138,39 @@ jobs:
 
           gh release create "$tag" dist/*.pdf \
             --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
+
+  pages:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: release
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/download-artifact@v7
+        with:
+          name: aops-pdfs
+          path: dist
+
+      - name: Generate PDF catalog
+        env:
+          RELEASE_TAG: ${{ needs.release.outputs.tag }}
+        run: |
+          python3 scripts/build_pdf_site.py dist "$RUNNER_TEMP/aops-pdf-site" \
+            "$RELEASE_TAG" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$RELEASE_TAG"
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/aops-pdf-site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

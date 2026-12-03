@@ -29,6 +29,12 @@ git push origin main
 
 在仓库的 **Actions → Build and release PDFs** 查看编译和发布状态，在 **Releases** 下载正式版 PDF。
 
+## 在线阅读
+
+打开 [AoPS 中文书稿](https://newfreespsace.github.io/AOPS/)，点击书名即可在浏览器中阅读 PDF。首页会显示当前版本号并链接到 GitHub Release。
+
+推送 `main` 并成功发布后，工作流会将书目页和同一批 PDF 部署到 GitHub Pages。新增书册会自动出现在书目页，每册通过固定的 `pdf/<书册目录名>.pdf` 地址访问。仓库的 [Pages 设置](https://github.com/newfreespsace/AOPS/settings/pages) 使用 **GitHub Actions** 作为发布来源。
+
 ## 填写一节
 
 单册内的 `chapters/章号/节序.tex` 对应原书节号。例如，第 9.3 节写在本册的 `chapters/09/03.tex`。节标题、目录和页码会随编译生成。
