@@ -14,6 +14,21 @@ latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 
 第 05 册 *Introduction to Number Theory* 已有[编译入口](books/05-introduction-to-number-theory/main.tex)，可在开始翻译时按原书目录添加章、节。项目使用 TeX Live 中的 CTeX、Fandol 和 TeX Gyre 字体，可直接排版中文、英文和数学公式。
 
+## 在 GitHub 编译和发布
+
+每次推送 `main`，GitHub Actions 都会编译 `books/*/main.tex` 对应的所有书册。编译成功后，工作流会自动创建版本标签和正式 Release，并附上该版本的各册 PDF。新增书册随源码一起提交后会自动纳入编译。
+
+普通推送默认递增补丁版本 `patch`，例如从 `v0.0.3` 升到 `v0.0.4`。仓库还没有版本标签时，首次普通推送会发布 `v0.0.1`。
+
+发布书稿里程碑时，在这次推送的最后一条提交说明里单独写一行 `Release: minor`。例如，暂存改动后执行下面的命令，工作流就会把 `v0.0.3` 这样的版本升到 `v0.1.0`。
+
+```bash
+git commit -m "完成并校对第 6 章" -m "Release: minor"
+git push origin main
+```
+
+在仓库的 **Actions → Build and release PDFs** 查看编译和发布状态，在 **Releases** 下载正式版 PDF。
+
 ## 填写一节
 
 单册内的 `chapters/章号/节序.tex` 对应原书节号。例如，第 9.3 节写在本册的 `chapters/09/03.tex`。节标题、目录和页码会随编译生成。
