@@ -1,3 +1,125 @@
-% 7.4 Bounds
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 7.4 根的界。原书第 212–215 页（PDF 第 231–234 页）。
+在本节中，我们学习怎样用综合除法确定多项式根的界。
 
+\Problems
+\begin{problem}{polyroot-16}
+\begin{problemparts}
+  \item 设 $f(x)=x^3+13x^2+39x+27$。不用求根，怎样看出没有正数 $x$ 使 $f(x)=0$？
+  \item 设 $f(x)=3x^3-28x^2+51x-14$。不用求根，怎样看出没有负数 $x$ 使 $f(x)=0$？
+\end{problemparts}
+\end{problem}
+\begin{problem}{polyroot-17}
+设 $f(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0$。
+\begin{problemparts}
+  \item 证明：若 $f(x)$ 的所有系数同号（全为正或全为负），则 $f(x)$ 没有正根。
+  \item 证明：若对所有奇数 $i$ 都有 $a_i>0$，对所有偶数 $i$ 都有 $a_i<0$，则 $f(x)$ 没有负根。
+  \item 若所有奇数 $i$ 对应的 $a_i$ 都为负，所有偶数 $i$ 对应的 $a_i$ 都为正，$f(x)$ 可能有负根吗？
+\end{problemparts}
+\end{problem}
+\begin{problem}{polyroot-18}
+设 $g(x)=x^4-3x^3-12x^2+52x-48$。
+\begin{problemparts}
+  \item 用综合除法计算 $g(x)$ 除以 $x-6$。
+  \item 你从 (a) 所得商式的系数和余式中发现了什么？
+  \item 怎样利用 (b) 的答案推出 $g(x)$ 没有大于 $6$ 的根？（换句话说，你怎么知道不必再检验 $8,12,16$ 等等？）
+\end{problemparts}
+\end{problem}
+\begin{problem}{polyroot-19}
+设 $f(x)$ 为多项式，$a$ 为正的常数。
+\begin{problemparts}
+  \item 设 $f(x)=(x-a)q_1(x)+r_1$，其中 $q_1(x)$ 和 $r_1$ 分别是 $f(x)$ 除以 $x-a$ 的商式和余式。若 $r_1$ 为正，$q_1(x)$ 的各项系数都非负，为什么 $f(x)$ 没有大于 $a$ 的根？
+  \item 为什么得有 $a>0$，才能得出 (a) 的结论？
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polyroot-16}
+\leavevmode
+\begin{problemparts}
+  \item 当 $x>0$ 时，$f(x)$ 每一项都为正，所以 $f(x)$ 为正。因此 $f(x)$ 没有正根。
+  \item 当 $x<0$ 时，$f(x)$ 的四项都为负，所以 $f(x)$ 为负，这说明 $f(x)$ 没有负根。\qedhere
+\end{problemparts}
+\end{solution}
+
+问题~\ref{prob:polyroot-16} 提示了一种一般方法，有时可以用它迅速判断多项式有没有正根或负根。
+
+\begin{solution}{polyroot-17}
+\leavevmode
+\begin{problemparts}
+  \item 设所有 $a_i$ 都为正。那么当 $x>0$ 时，$f(x)$ 每一项都为正，所以 $f(x)>0$，因此 $f(x)$ 没有正根。同样，如果所有 $a_i$ 都为负，且 $x>0$，那么 $f(x)$ 每一项都为负。所以 $f(x)<0$，这说明 $f(x)$ 没有正根。
+  \item 若 $i$ 为奇数且 $x<0$，则 $a_i>0$、$x^i<0$，所以 $a_ix^i<0$。同样，若 $i$ 为偶数且 $x<0$，则 $a_i<0$、$x^i>0$，这时也有 $a_ix^i<0$。因此当 $x<0$ 时，$f(x)$ 每一项 $a_ix^i$ 都为负，所以对所有负数 $x$，都有 $f(x)<0$。这说明 $f(x)$ 没有负根。
+  \item 沿用上一小问的步骤。若 $i$ 为奇数且 $x<0$，则 $a_i<0$、$x^i<0$，所以 $a_ix^i>0$。若 $i$ 为偶数且 $x<0$，则 $a_i>0$、$x^i>0$，所以 $a_ix^i>0$。因此对所有 $i$，$a_ix^i$ 都为正，即 $f(x)>0$。所以 $f(x)$ 不可能有负根。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+若多项式的所有系数同号，则多项式没有正根。若多项式的系数均非零且正负交替，则多项式没有负根。
+\end{important}
+
+有一道练习会请你探究，如果某些系数为 $0$，还能推断出哪些信息。现在先用前两道题的推理方法，确定多项式根的上界和下界。
+
+\begin{solution}{polyroot-18}[求 $g(x)=x^4-3x^3-12x^2+52x-48$ 除以 $x-6$ 的商式和余式。说明怎样根据商式和余式看出 $g(x)$ 没有大于 $6$ 的根。]
+由下面的综合除法得
+\[
+\PolySynthetic{5}{6&1&-3&-12&52&-48}{&&6&18&36&528}{1&3&6&88&\PolyRemainder{480}}
+\qquad
+g(x)=(x-6)(x^3+3x^2+6x+88)+480.
+\]
+要探究 $g(x)$ 是否有大于 $6$ 的根，假设 $x>6$，考察等式右边的各个式子。$x-6$ 为正，又因为 $x^3+3x^2+6x+88$ 的各项系数都为正，所以它也为正。最后，余式对所有 $x$ 都是正数。因此，若 $x>6$，等式
+\[
+g(x)=(x-6)(x^3+3x^2+6x+88)+480
+\]
+告诉我们，$g(x)$ 等于两个正数的乘积再加上一个正数。于是 $g(x)$ 不可能等于 $0$。我们已经知道 $g(x)$ 没有大于 $6$ 的根，所以说 $6$ 是 $g(x)$ 的根的一个\textbf{上界}。\qedhere
+\end{solution}
+
+把问题~\ref{prob:polyroot-18} 推广一下。
+
+\begin{solution}{polyroot-19}
+\leavevmode
+\begin{problemparts}
+  \item 我们沿用问题~\ref{prob:polyroot-18} 的推理。
+  \begin{concept}
+  要证明一个一般性的数学命题，通常可以先研究这个命题的一个具体例子，再依照这个例子写出一般性的证明。
+  \end{concept}
+  如果 $x>a$，就有 $x-a$ 为正。如果 $q_1(x)$ 的各项系数都非负，那么对所有正数 $x$，$q_1(x)$ 都非负。$r_1$ 的值与 $x$ 无关，且已知 $r_1$ 为正。因此，在
+  \[
+  f(x)=(x-a)q_1(x)+r_1
+  \]
+  中若 $x>a$，则 $f(x)$ 为正。这说明 $f(x)$ 不可能有大于 $a$ 的根。
+  \item (a) 要证明 $x>a$ 时 $f(x)>0$，用到了 $a$ 为正，因此 $x$ 为正。如果 $a$ 为负，则 $x>a$ 时 $x$ 未必为正。若 $x$ 不一定为正，就不能仅由 $q_1(x)$ 的各项系数均非负推出 $q_1(x)$ 非负。这样就不知道 $q_1(x)$ 的符号，也无法确定 $(x-a)q_1(x)+r_1$ 的符号。因此 $f(x)$ 可能有大于 $a$ 的根。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+设 $f(x)=(x-a)q_1(x)+r_1$，其中 $q_1(x)$、$r_1$ 分别是 $f(x)$ 除以 $x-a$ 的商式和余式，且 $a$ 为正的常数。若 $r_1$ 为正，$q_1(x)$ 的各项系数都非负，则 $f(x)$ 没有大于 $a$ 的根。
+\end{important}
+\begin{warning}
+$a$ 为负数时，上面的规则不适用。
+\end{warning}
+
+\Needspace{8\baselineskip}
+\Exercises
+\begin{exercise}
+求下列各方程的解：
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $6r^3+31r^2+34r=15$
+  \item $4r^4-28r^3+61r^2-42r+9=0$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+拉里正在求多项式 $f(x)$ 的根。他注意到 $f(1)=34$，$f(0)=-3$，所以知道 $0$ 和 $1$ 之间有一个根。他发现 $x=\frac13$ 是一个根。由此能否推断，其余的根都大于 $1$ 或小于 $0$？
+\end{exercise}
+\begin{exercise}
+正文指出，如果一个多项式的所有系数同号，那么它没有正根。如果其中有些系数等于 $0$，但其余系数仍同号，又会怎样？这个多项式可能有正根吗？
+\end{exercise}
+\begin{exercise}*
+考察所有形如 $x^3+a_2x^2+a_1x+a_0=0$ 的方程，其中 $a_2,a_1,a_0$ 为实常数，且对 $i=0,1,2$ 均有 $|a_i|\le2$。令 $r$ 为满足这些方程中至少一个的最大正实数。$r$ 满足下列哪一个不等式？
+\[
+\begin{array}{lll}
+\text{(A)}\ 1\le r<\frac32 & \text{(B)}\ \frac32\le r<2 & \text{(C)}\ 2\le r<\frac52\\[4pt]
+\text{(D)}\ \frac52\le r<3 & \text{(E)}\ 3\le r<\frac72
+\end{array}
+\]
+\ProblemSource{AHSME}\enspace\textbf{提示：}197
+\end{exercise}

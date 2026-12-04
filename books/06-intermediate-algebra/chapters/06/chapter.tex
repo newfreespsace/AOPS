@@ -1,11 +1,21 @@
-% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
-\AlgebraChapter{Polynomial Division}
+\begingroup
+\AlgebraChineseLabels
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/synthetic-division}
+\input{figures/ch06/banner}
+\input{figures/ch06/division}
+\makeatletter
+\let\algebra@chaptergrid\PolynomialChapterBanner
+\makeatother
+\AlgebraChapter[][人生苦短，何必做长除法。\enspace\textup{——佚名}]{多项式除法}
 \input{chapters/06/00-introduction}
 
-\AlgebraSection{Polynomial Review}{chapters/06/01}
-\AlgebraSection{Introduction to Polynomial Division}{chapters/06/02}
-\AlgebraSection{Synthetic Division}{chapters/06/03}
-\AlgebraSection{The Remainder Theorem}{chapters/06/04}
-\AlgebraSection{Summary}{chapters/06/05}
+\AlgebraSection{多项式复习}{chapters/06/01}
+\Needspace{12\baselineskip}
+\AlgebraSection{多项式除法入门}{chapters/06/02}
+\AlgebraSection{综合除法}{chapters/06/03}
+\AlgebraSection{余式定理}{chapters/06/04}
+\AlgebraSection{小结}{chapters/06/05}
 
 \input{chapters/06/chapter-end}
+\endgroup

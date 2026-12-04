@@ -1,3 +1,192 @@
-% 6.4 The Remainder Theorem
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 6.4 余式定理。原书第 185–189 页（PDF 第 204–208 页）。
+\Problems
+\begin{problem}{polydiv-13}
+设 $f(x)=x^4-3x^3+7x^2-x+5$。
+\begin{problemparts}
+  \item $f(x)$ 除以 $x-3$ 的余式是什么？
+  \item $f(3)$ 是多少？
+\end{problemparts}
+\end{problem}
+\begin{problem}{polydiv-14}
+本题将证明多项式的\textbf{余式定理}。设多项式 $f(x)$ 除以 $x-a$ 的商式和余式分别是 $q(x)$ 和 $r(x)$，其中 $a$ 是常数。
+\begin{problemparts}
+  \item $r(x)$ 的次数是多少？
+  \item 写出一个等式，用 $q(x)$、$r(x)$ 和 $x-a$ 表示 $f(x)$。
+  \item 利用 (b) 证明 $f(a)=r(a)$。
+  \item 为什么由 (a) 和 (c) 可以推出，多项式 $f(x)$ 除以 $x-a$ 的余式为 $f(a)$？
+\end{problemparts}
+\end{problem}
+\begin{problem}{polydiv-15}
+设 $f(x)=x^4-6x^3-9x^2+20x+7$。用综合除法求 $f(7)$。
+\end{problem}
+\begin{problem}{polydiv-16}
+求 $2x^{10}-3ix^8+(1+i)x^2-(3+2i)x+1$ 除以 $x-i$ 的余式。
+\end{problem}
+\begin{problem}{polydiv-17}
+设 $f(x)=x^{10}-2x^5+3$。
+\begin{problemparts}
+  \item 求 $f(x)$ 除以 $x-2$ 的余式。
+  \item 求 $f(x)$ 除以 $2x-4$ 的余式。
+\end{problemparts}
+\end{problem}
 
+\begin{algebraextra}
+想象是创造的开端。你想象自己所渴望的，立志实现自己所想象的，最后创造出自己立志实现的事物。
+
+\hfill ——乔治·伯纳德·萧
+\end{algebraextra}
+
+\begin{problem}{polydiv-18}
+设 $P(x)$ 是多项式，$P(x)$ 除以 $x-19$ 的余式为 $99$，除以 $x-99$ 的余式为 $19$。本题要找出 $P(x)$ 除以 $(x-19)(x-99)$ 的余式。\ProblemSource{AHSME}
+\begin{problemparts}
+  \item 求 $P(19)$ 和 $P(99)$。
+  \item 设 $r(x)$ 为所求的余式。写一个等式表示 $P(x)$ 除以 $(x-19)(x-99)$。
+  \item $r(x)$ 的次数是多少？
+  \item 选取两个便于计算的 $x$ 值，将它们代入 (b) 中的等式，利用所得结果求 $r(x)$。
+\end{problemparts}
+\end{problem}
+\begin{problem}{polydiv-19}
+求多项式 $x^{81}+x^{49}+x^{25}+x^9+x$ 除以 $x^3-x$ 的余式。\ProblemSource{英国}
+\end{problem}
+
+\Needspace{12\baselineskip}
+\begin{solution}{polydiv-13}
+\leavevmode
+\begin{problemparts}
+  \item 用下列综合除法求余式，得余式为 $65$。
+  \[
+  \PolySynthetic{5}{3&1&-3&7&-1&5}{&&3&0&21&60}{1&0&7&20&\PolyRemainder{65}}
+  \]
+  \item $f(3)=3^4-3\cdot3^3+7\cdot3^2-3+5=65$。\qedhere
+\end{problemparts}
+\end{solution}
+
+嗯……$f(3)$ 等于 $f(x)$ 除以 $x-3$ 的余式。这是巧合吗？
+
+\begin{solution}{polydiv-14}[设 $q(x)$ 和 $r(x)$ 分别是多项式 $f(x)$ 除以 $x-a$ 的商式和余式，其中 $a$ 为常数。余式是否总等于 $f(a)$？]
+由于 $q(x)$ 和 $r(x)$ 分别是多项式 $f(x)$ 除以 $x-a$ 的商式和余式，因此
+\[
+f(x)=(x-a)q(x)+r(x).
+\]
+余式要么为 $0$，要么次数低于除式 $x-a$ 的次数，所以 $r(x)$ 必为常数。设 $r(x)=c$，其中 $c$ 是常数，于是
+\[
+f(x)=(x-a)q(x)+c.
+\]
+这个等式对所有 $x$ 都成立。我们想知道 $f(a)$，于是令等式中的 $x=a$，得到
+\[
+f(a)=(a-a)q(a)+c=0\cdot q(a)+c=c.
+\]
+所以，多项式 $f(x)$ 除以 $x-a$ 的余式是 $f(a)$。\qedhere
+\end{solution}
+
+\begin{important}
+\textbf{余式定理}指出，多项式 $f(x)$ 除以 $x-a$ 的余式为 $f(a)$。
+\end{important}
+
+\begin{solution}{polydiv-15}
+可以将 $x=7$ 代入 $f(x)$ 求 $f(7)$，但用余式定理求 $f(7)$，计算更简单。下面的综合除法告诉我们，$f(x)$ 除以 $x-7$ 的余式是 $49$，所以 $f(7)=49$。
+\[
+\PolySynthetic{5}{7&1&-6&-9&20&7}{&&7&7&-14&42}{1&1&-2&6&\PolyRemainder{49}}
+\qedhere
+\]
+\end{solution}
+
+也可以用余式定理，不做除法就求出余式。
+
+\begin{solution}{polydiv-16}
+虽然有些系数不是实数，仍可以用综合除法。不过，被除式是十次多项式，做起综合除法来要花不少工夫。改用余式定理。令 $f(x)=2x^{10}-3ix^8+(1+i)x^2-(3+2i)x+1$。由余式定理，$f(x)$ 除以 $x-i$ 的余式为
+\begin{align*}
+f(i)&=2\cdot i^{10}-3i\cdot i^8+(1+i)\cdot i^2-(3+2i)\cdot i+1\\
+&=2(-1)-3i(1)+(1+i)(-1)-3i-2i^2+1\\
+&=-7i.\qedhere
+\end{align*}
+\end{solution}
+
+\begin{solution}{polydiv-17}[设 $f(x)=x^{10}-2x^5+3$。求 $f(x)$ 除以 $2x-4$ 的余式。]
+下面的解法错在哪里？
+\begin{bogussolution}
+余式为 $f(4)=4^{10}-2\cdot4^5+3=1046531$。
+\end{bogussolution}
+
+余式定理告诉我们，$f(x)$ 除以 $x-a$ 的余式为 $f(a)$。$f(4)$ 等于 $f(x)$ 除以 $x-4$ 的余式，而不是除以 $2x-4$ 的余式。
+\begin{warning}
+余式定理适用于除式为首项系数等于 $1$ 的一次式的情形。
+\end{warning}
+
+虽然不能直接套用余式定理，但可以借鉴证明余式定理的过程。因为除式是一次式，所以余式一定是常数。于是要找常数 $r$，使得
+\[
+f(x)=(2x-4)q(x)+r
+\]
+对所有 $x$ 都成立。在证明余式定理时，我们令 $x$ 取一个使除式为 $0$ 的值，从而消去 $q(x)$。这里令 $x=2$，得 $f(2)=(2\cdot2-4)q(2)+r=r$。因此余式为 $f(2)=2^{10}-2\cdot2^5+3=963$。\qedhere
+\end{solution}
+
+注意，这个解法沿用了证明余式定理时的一般方法，关键在于重现证明中的步骤。
+
+\begin{concept}
+重要定理除了要记住，还要学会证明。即使有些问题难以直接套用这些定理，也可以使用证明定理的方法来解决它们。
+\end{concept}
+
+这里采用的方法如下：
+\begin{concept}
+设多项式 $f(x)$ 除以多项式 $d(x)$ 的商式和余式分别是 $q(x)$ 和 $r(x)$。要找出更多关于 $r(x)$ 的信息，一个很有效的办法是把除法写成
+\[
+f(x)=q(x)\cdot d(x)+r(x),
+\]
+然后选取使 $d(x)=0$ 的 $x$ 值，消去 $q(x)\cdot d(x)$ 这一项。再结合 $\deg r$ 不大于 $\deg d$，通常就能确定 $r(x)$。
+\end{concept}
+
+即使 $d(x)$ 不是一次式，这个策略也适用。
+
+\begin{solution}{polydiv-18}[设 $P(x)$ 是多项式，$P(x)$ 除以 $x-19$ 的余式为 $99$，除以 $x-99$ 的余式为 $19$。求 $P(x)$ 除以 $(x-19)(x-99)$ 的余式。\ProblemSource{AHSME}]
+除式是二次式，所以余式的次数至多为 $1$。于是余式可以写成 $ax+b$，其中 $a,b$ 为常数。因此
+\[
+P(x)=(x-19)(x-99)Q(x)+ax+b,
+\]
+其中 $Q(x)$ 是 $P(x)$ 除以 $(x-19)(x-99)$ 的商式。令 $x=19$ 或 $x=99$，都可以消去含 $Q(x)$ 的项。依次代入可得方程组
+\begin{align*}
+P(19)&=19a+b=99,\\
+P(99)&=99a+b=19.
+\end{align*}
+解得 $a=-1$，$b=118$。所以余式是 $-x+118$。\qedhere
+\end{solution}
+
+\begin{solution}{polydiv-19}
+设 $P(x)=x^{81}+x^{49}+x^{25}+x^9+x$，$Q(x)$ 为 $P(x)$ 除以 $x^3-x$ 的商式。除式是三次式，所以余式的次数至多为 $2$。于是余式可写成 $ax^2+bx+c$，其中 $a,b,c$ 为常数。因此
+\[
+P(x)=(x^3-x)Q(x)+ax^2+bx+c.
+\]
+因为 $x^3-x=x(x+1)(x-1)$，所以可以令 $x=-1,0,1$，使 $x^3-x$ 等于 $0$。依次代入得到方程组
+\begin{align*}
+P(-1)&=a-b+c,\\
+P(0)&=c,\\
+P(1)&=a+b+c.
+\end{align*}
+因为 $P(0)=0$，所以 $c=0$。将第一个和第三个等式相加，得到 $2a=P(-1)+P(1)=-5+5=0$，所以 $a=0$。最后，由 $P(1)=a+b+c$ 得 $b=P(1)=5$，故所求余式为 $5x$。\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}[polydiv-remainder-even]
+设 $g(x)=2x^6-x^4+4x^2-8$。求 $g(x)$ 分别除以下列各式的余式：
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $x+1$
+  \item $x-1$
+  \item $x+3$
+  \item $x-3$
+  \item $x^2+4x+3$
+  \item $x^2-4x+3$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+$y^2+my+2$ 除以 $y-1$ 的商式是 $f(y)$，余式是 $R_1$。$y^2+my+2$ 除以 $y+1$ 的商式是 $g(y)$，余式是 $R_2$。若 $R_1=R_2$，求 $m$。\ProblemSource{AHSME}
+\end{exercise}
+\begin{exercise}
+求 $x^{100}$ 除以 $(x-1)(x-2)$ 的余式。\ProblemSource{AHSME}（答案中的常数可以保留为 $a^b$ 的形式。）
+\end{exercise}
+\begin{exercise}
+设多项式 $f(x)$ 除以多项式 $d(x)$ 的商式和余式分别是 $q(x)$ 和 $r(x)$。证明：若 $x=a$ 是 $d(x)$ 的一个根，则 $r(a)=f(a)$。
+\end{exercise}
+\begin{exercise}*
+求 $x^{100}-4x^{98}+5x+6$ 除以 $x^3-2x^2-x+2$ 的余式。\enspace\textbf{提示：}91
+\end{exercise}

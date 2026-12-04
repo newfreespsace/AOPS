@@ -1,10 +1,84 @@
-% 可选。填写时取消对应题组标题和题目环境前的注释。
-% \ReviewProblems
-% \begin{chapterproblem}
-% 在此填写复习题。
-% \end{chapterproblem}
+% 第六章复习题与挑战题。原书第 191–192 页（PDF 第 210–211 页）。
+\ReviewProblems
+\begin{chapterproblem}
+设 $f(x)=x^2+3x+3$，$g(x)=2x^2-x+2$。求所有使 $h(x)=f(x)+c\cdot g(x)$ 为二项式的常数 $c$。
+\end{chapterproblem}
+\begin{chapterproblem}
+求下列各式相除所得的商式和余式：
+\begin{problemparts}
+  \item $9x^4+x^3-12x+21$ 除以 $x+4$。
+  \item $x^3-3x^2-9x+27$ 除以 $x-3$。
+  \item $2y^6+3y^4+4y^2+5$ 除以 $y^2-1$。
+  \item $8x^3+16x^2-7x+4$ 除以 $5+2x$。
+  \item $3r^4+16r^3-5r+19$ 除以 $3r-2$。
+  \item $t^4-t^2+3t-7$ 除以 $t^2-3t+8$。
+\end{problemparts}
+\end{chapterproblem}
+\begin{chapterproblem}
+设 $P(x)$ 为关于 $x$ 的多项式，且对所有 $x$ 都有
+\[
+x^{23}+23x^{17}-18x^{16}-24x^{15}+108x^{14}=(x^4-3x^2-2x+9)\cdot P(x).
+\]
+求 $P(x)$ 的各项系数之和。\ProblemSource{ARML}
+\end{chapterproblem}
+\begin{chapterproblem}
+在练习~\ref{ex:polydiv-remainder-even} 中，你应该已经发现 $g(x)=2x^6-x^4+4x^2-8$ 除以 $x+1$ 和除以 $x-1$ 的余式相同，除以 $x+3$ 和除以 $x-3$ 的余式也相同。对于任意多项式 $f(x)$ 和任意常数 $a$，$f(x)$ 除以 $x-a$ 的余式一定与除以 $x+a$ 的余式相同吗？
+\end{chapterproblem}
+\begin{chapterproblem}
+贝丝把 $2x^3-x+5$ 除以 $x+3$，得到商式 $2x+7$ 和余式 $26$。一看答案，她便知道自己算错了。她怎么这么快就发现错了？你能找出她犯了什么错误吗？
+\end{chapterproblem}
+\begin{chapterproblem}
+求 $x^{13}+1$ 除以 $x-1$ 的余式。\ProblemSource{AHSME}
+\end{chapterproblem}
+\begin{chapterproblem}
+设多项式 $f(x)$ 除以多项式 $d(x)$ 的商式为 $q(x)$，余式为 $r(x)$。若 $\deg f=12$，$\deg r=2$，则 $\deg q$ 有哪些可能的值？
+\end{chapterproblem}
+\begin{chapterproblem}
+若 $x^4+4x^3+6px^2+4qx+r$ 能被 $x^3+3x^2+9x+3$ 整除，求 $(p+q)r$。\ProblemSource{AHSME}
+\end{chapterproblem}
+\begin{chapterproblem}
+求 $13x^6+3x^4+9x^3+2x^2+17$ 除以 $x^2-1$ 的余式。
+\end{chapterproblem}
+\begin{chapterproblem}
+$f(x)$ 是次数大于 $3$ 的多项式。若 $f(1)=2$，$f(2)=3$，$f(3)=5$，求 $f(x)$ 除以 $(x-1)(x-2)(x-3)$ 的余式。\ProblemSource{ARML}
+\end{chapterproblem}
+\begin{chapterproblem}
+证明：若 $f(x)$ 除以 $x-a$ 的余式为 $r$，则对于任意非零常数 $c$，$f(x)$ 除以 $c(x-a)$ 的余式也为 $r$。
+\end{chapterproblem}
 
-% \ChallengeProblems
-% \begin{chapterproblem}*
-% 在此填写挑战题。
-% \end{chapterproblem}
+\ChallengeProblems
+\begin{chapterproblem}
+设 $f(x)=x^2-3x+3$，$g(x)=3x^3-5x^2-3x+12$。方程 $f(x)=0$ 的解也是方程 $g(x)=0$ 的解。除了 $f(x)=0$ 的两个解，方程 $g(x)=0$ 还有第三个解。这个解是什么？
+\end{chapterproblem}
+\begin{chapterproblem}
+证明：若多项式 $f(x)$ 除以 $(x-a)(x-b)(x-c)$ 的余式形如 $px+q$，其中 $a,b,c$ 两两不同，则
+\[
+(b-c)f(a)+(c-a)f(b)+(a-b)f(c)=0.
+\]
+\textbf{提示：}20
+\end{chapterproblem}
+\begin{chapterproblem}
+怎样用综合除法计算 $x^4-3x^3+4x^2+11x-9$ 除以 $x^2-3x+2$？\enspace\textbf{提示：}162
+\end{chapterproblem}
+\begin{chapterproblem}*
+$P(x)=x^{81}+Lx^{57}+Gx^{41}+Hx^{19}+2x+1$ 除以 $x-1$ 的余式为 $5$，除以 $x-2$ 的余式为 $-4$。而 $x^{81}+Lx^{57}+Gx^{41}+Hx^{19}+Kx+R$ 能被 $(x-1)(x-2)$ 整除。设 $L,G,H,K,R$ 都是实数，求有序数对 $(K,R)$。\ProblemSource{NYSML}
+\end{chapterproblem}
+\begin{chapterproblem}*
+设 $P(x)=(x-1)(x-2)(x-3)$。有多少个多项式 $Q(x)$，使得存在一个三次多项式 $R(x)$ 满足 $P(Q(x))=P(x)\cdot R(x)$？\ProblemSource{AMC 12}\enspace\textbf{提示：}231，356，224
+\end{chapterproblem}
+\begin{chapterproblem}*
+求多项式 $x^{81}+x^{49}+x^{25}+x^9+x$ 除以 $x^3+x$ 的余式。\emph{注意：这道题和问题~\ref{prob:polydiv-19} 有一处不同！}\enspace\textbf{提示：}317
+\end{chapterproblem}
+\begin{chapterproblem}*
+求一个五次多项式 $f(x)$，使得 $f(x)-1$ 能被 $(x-1)^3$ 整除，且 $f(x)$ 本身能被 $x^3$ 整除。\enspace\textbf{提示：}286，267
+\end{chapterproblem}
+
+\begin{algebraextra}
+古希腊人在几何上有许多发现，在代数上的成就却有限。其中一个主要原因是，他们还没有发展出像今天这样精细的符号体系。事实上，他们许多代数推理都用几何语言表达。例如，欧几里得《几何原本》中有这么一段话：
+
+\begin{quote}\itshape
+以给定直线为基准作一个平行四边形，使其面积等于给定的直线图形，并留下一块与给定平行四边形相似的亏缺部分。为此，给定直线图形的面积不得超过以该直线一半为边、与亏缺部分相似的平行四边形的面积。
+\end{quote}
+
+约翰·德比希尔在讲述代数史的《未知量》（\emph{Unknown Quantity}）中提到这段文字。他写道：「巴什马科娃和斯米尔诺娃说，这相当于解二次方程 $x(a-x)=S$。我愿意相信她们的话。」我也是。
+\end{algebraextra}

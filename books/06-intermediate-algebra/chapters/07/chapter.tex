@@ -1,13 +1,22 @@
-% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
-\AlgebraChapter{Polynomial Roots Part I}
+\begingroup
+\AlgebraChineseLabels
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/synthetic-division}
+\input{figures/ch07/banner}
+\input{figures/ch07/plots}
+\makeatletter
+\let\algebra@chaptergrid\PolynomialChapterBanner
+\makeatother
+\AlgebraChapter[][解决问题时，要向下挖到根部，光砍叶子可不行。\enspace\textup{——安东尼·J. 丹杰洛}]{多项式的根（上）}
 \input{chapters/07/00-introduction}
 
-\AlgebraSection{The Factor Theorem}{chapters/07/01}
-\AlgebraSection{Integer Roots}{chapters/07/02}
-\AlgebraSection{Rational Roots}{chapters/07/03}
-\AlgebraSection{Bounds}{chapters/07/04}
-\AlgebraSection{Graphing and the Fundamental Theorem of Algebra}{chapters/07/05}
-\AlgebraSection{Algebraic Applications of the Fundamental Theorem}{chapters/07/06}
-\AlgebraSection{Summary}{chapters/07/07}
+\AlgebraSection{因式定理}{chapters/07/01}
+\AlgebraSection{整数根}{chapters/07/02}
+\AlgebraSection{有理根}{chapters/07/03}
+\AlgebraSection{根的界}{chapters/07/04}
+\AlgebraSection{函数图像与代数基本定理}{chapters/07/05}
+\AlgebraSection{代数基本定理的代数应用}{chapters/07/06}
+\AlgebraSection{小结}{chapters/07/07}
 
 \input{chapters/07/chapter-end}
+\endgroup

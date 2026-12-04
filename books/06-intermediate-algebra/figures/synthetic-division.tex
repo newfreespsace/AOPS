@@ -1,0 +1,9 @@
+% 综合除法的第三行在余式左侧加竖线。
+\newcommand{\PolySynthetic}[4]{%
+  \begin{array}{r|*{#1}{r}}
+  #2\\
+  #3\\ \cline{2-\number\numexpr#1+1\relax}
+  \multicolumn{1}{r}{}&#4
+  \end{array}%
+}
+\newcommand{\PolyRemainder}[1]{\multicolumn{1}{|r}{#1}}

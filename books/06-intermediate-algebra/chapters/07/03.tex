@@ -1,3 +1,249 @@
-% 7.3 Rational Roots
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 7.3 有理根。原书第 206–212 页（PDF 第 225–231 页）。
+\textbf{有理数}是能写成 $p/q$ 的数，其中 $p,q$ 都是整数。不是有理数的实数叫作\textbf{无理数}。正如可以利用整系数多项式的系数缩小整数根的搜索范围一样，也可以利用这些系数缩小非整数的有理根的搜索范围。
 
+\Problems
+\begin{problem}{polyroot-12}
+本题要找出多项式 $g(x)=12x^3+16x^2-31x+10$ 的根。
+\begin{problemparts}
+  \item 你能找到使 $g(n)=0$ 的整数 $n$ 吗？
+  \item 设 $g(p/q)=0$，其中 $p,q$ 为整数，且 $p/q$ 是最简分数。利用 $g$ 的定义改写 $g(p/q)=0$。
+  \item 将 (b) 中的等式乘以 $q$ 的适当次幂，去掉分母。
+  \item (c) 所得的等式中，哪些项含 $p$？为什么 $p$ 必须整除 $10$？
+  \item (c) 所得的等式中，哪些项含 $q$？为什么 $q$ 必须整除 $12$？
+  \item 求 $g(x)$ 的所有根。
+\end{problemparts}
+\end{problem}
+\begin{problem}{polyroot-13}
+设整系数多项式 $f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0$ 的 $a_n$ 和 $a_0$ 均非零。设 $p,q$ 是整数，$p/q$ 为最简分数，且 $f(p/q)=0$。本题将证明 $p$ 整除 $a_0$，$q$ 整除 $a_n$。
+\begin{problemparts}
+  \item 如果 $f(p/q)=0$，为什么一定有
+  \[
+  a_np^n+a_{n-1}p^{n-1}q+a_{n-2}p^{n-2}q^2+\cdots+a_1pq^{n-1}+a_0q^n=0?
+  \]
+  \item (a) 的等式中，哪些项必能被 $p$ 整除？利用这一点证明 $a_0$ 必能被 $p$ 整除。
+  \item (a) 的等式中，哪些项必能被 $q$ 整除？利用这一点证明 $a_n$ 必能被 $q$ 整除。
+\end{problemparts}
+\end{problem}
+\begin{problem}{polyroot-14}
+求下列每个多项式的所有根：
+\begin{problemparts}
+  \item $f(x)=12x^3-107x^2-15x+54$。
+  \item $g(x)=30x^4-133x^3-121x^2+189x-45$。
+\end{problemparts}
+\end{problem}
+\begin{problem}{polyroot-15}
+求满足 $12r^4-16r^3>41r^2-69r+18$ 的所有 $r$。
+\end{problem}
+
+我们已经找到缩小整数根搜索范围的方法。有理根又该怎么找呢？
+
+\begin{solution}{polyroot-12}[求满足 $12x^3+16x^2-31x+10=0$ 的所有 $x$。]
+令 $f(x)=12x^3+16x^2-31x+10$，先看看能否找到 $f(x)$ 的整数根。$f(x)$ 的整数根必须是它的常数项 $10=2^1\cdot5^1$ 的约数。逐个尝试这些正、负约数：
+\begin{align*}
+f(1)&=12\cdot1^3+16\cdot1^2-31\cdot1+10=7,\\
+f(-1)&=12\cdot(-1)^3+16\cdot(-1)^2-31\cdot(-1)+10=45,\\
+f(2)&=12\cdot2^3+16\cdot2^2-31\cdot2+10=108,\\
+f(-2)&=12\cdot(-2)^3+16\cdot(-2)^2-31\cdot(-2)+10=40,\\
+f(5)&=12\cdot5^3+16\cdot5^2-31\cdot5+10=1755,\\
+f(-5)&=12\cdot(-5)^3+16\cdot(-5)^2-31\cdot(-5)+10=-935,\\
+f(10)&=12\cdot10^3+16\cdot10^2-31\cdot10+10=13300,\\
+f(-10)&=12\cdot(-10)^3+16\cdot(-10)^2-31\cdot(-10)+10=-10080.
+\end{align*}
+（其中一些用综合除法检验可能更快。）不用再检查其他整数，因为整数根一定能整除 $f(x)$ 的常数项。既然这些数都不行，$f(x)$ 就没有整数根。得重新想办法了。
+
+一点数论知识就帮助我们找出了整数根，所以希望类似的方法也能帮助我们寻找有理根。取互质的整数 $p,q$（即它们没有大于 $1$ 的公约数），考察方程 $f(p/q)=0$：
+\[
+12\left(\frac pq\right)^3+16\left(\frac pq\right)^2-31\left(\frac pq\right)+10=0.
+\]
+两边乘以 $q^3$，消去所有分母，得到
+\begin{equation}
+12p^3+16p^2q-31pq^2+10q^3=0.
+\label{eq:polyroot-rational-example}
+\end{equation}
+
+之前把这样的展开式的末项单独移到一边，得到了关于整数根的信息。这里同样处理，得到
+\[
+10q^3=p(-12p^2-16pq+31q^2).
+\]
+两边除以 $p$，得到
+\[
+\frac{10q^3}{p}=-12p^2-16pq+31q^2.
+\]
+右边一定是整数，所以 $10q^3/p$ 也一定是整数。因此 $p$ 整除 $10q^3$。由于 $p$ 与 $q$ 互质，$p$ 必须整除 $10$。
+
+若将式~\eqref{eq:polyroot-rational-example} 左边的首项而非末项单独移出，得到
+\[
+12p^3=q(-16p^2+31pq-10q^2).
+\]
+两边除以 $q$，得
+\[
+\frac{12p^3}{q}=-16p^2+31pq-10q^2.
+\]
+和前面一样，右边是整数，所以左边也必是整数，因此 $q$ 整除 $12p^3$。因为 $p$ 和 $q$ 互质，所以 $q$ 必须整除 $12$。
+
+综合以上关于 $p$、$q$ 的结论，可知若 $p/q$ 是 $f(x)$ 的根，则 $p$ 为 $10$ 的约数，$q$ 为 $12$ 的约数。
+
+现在列出可能的有理根 $p/q$：
+\[
+\pm1,\ \pm2,\ \pm5,\ \pm10,\ \pm\frac12,\ \pm\frac52,\ \pm\frac13,\ \pm\frac23,\
+\pm\frac53,\ \pm\frac{10}3,\ \pm\frac14,\ \pm\frac54,\ \pm\frac16,\ \pm\frac56,\
+\pm\frac1{12},\ \pm\frac5{12}.
+\]
+虽然表并不很短，却\emph{列全了首项系数为 $12$、常数项为 $10$ 的多项式可能具有的有理根}。已经知道 $f(x)$ 没有整数根，所以继续试上表中的分数。从分母较小的分数起手，因为它们最容易检验。
+
+试过几个分数后，用下列综合除法发现 $f(1/2)=0$。（你也许先找到了别的根。）
+\[
+\PolySynthetic{4}{\frac12&12&16&-31&10}{&&6&11&-10}{12&22&-20&\PolyRemainder{0}}
+\]
+因此
+\[
+f(x)=(x-\tfrac12)(12x^2+22x-20).
+\]
+继续寻找 $12x^2+22x-20$ 的根。因为 $12x^2+22x-20=2(6x^2+11x-10)=2(3x-2)(2x+5)$，所以
+\[
+f(x)=2(x-\tfrac12)(3x-2)(2x+5).
+\]
+分解多项式时，我们常从每个一次因式中提取常数，使每个因式中 $x$ 的系数为 $1$。这样就特别容易认出各个根：
+\[
+f(x)=12(x-\tfrac12)(x-\tfrac23)(x+\tfrac52).
+\]
+现在容易看出，$f(x)$ 的根是 $\frac12,\frac23,-\frac52$。\qedhere
+\end{solution}
+
+在这个解答中，我们用与寻找整数根相似的办法，缩小了寻找 $f(x)$ 的有理根的范围。来看看能否将这个方法用于任意整系数多项式。
+
+\begin{solution}{polyroot-13}[设整系数多项式 $f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0$ 的 $a_n$ 和 $a_0$ 均非零。设 $p,q$ 为整数，$p/q$ 为最简分数，且 $f(p/q)=0$。证明 $p$ 整除 $a_0$，$q$ 整除 $a_n$。]
+借鉴问题~\ref{prob:polyroot-12} 的解法。因为 $f(p/q)=0$，所以
+\[
+a_n\left(\frac pq\right)^n+a_{n-1}\left(\frac pq\right)^{n-1}
++a_{n-2}\left(\frac pq\right)^{n-2}+\cdots+a_1\left(\frac pq\right)+a_0=0.
+\]
+两边乘以 $q^n$，去掉分母，得到
+\begin{equation}
+a_np^n+a_{n-1}p^{n-1}q+a_{n-2}p^{n-2}q^2+\cdots+a_1pq^{n-1}+a_0q^n=0.
+\label{eq:polyroot-rational-general}
+\end{equation}
+为看出 $q$ 为什么一定整除 $a_n$，将式~\eqref{eq:polyroot-rational-general} 除以 $q$，第一项中就出现 $a_n/q$：
+\[
+\frac{a_np^n}{q}+a_{n-1}p^{n-1}+a_{n-2}p^{n-2}q+\cdots+a_1pq^{n-2}+a_0q^{n-1}=0.
+\]
+将第一项单独移到一边，得
+\[
+\frac{a_np^n}{q}=-a_{n-1}p^{n-1}-a_{n-2}p^{n-2}q-\cdots-a_1pq^{n-2}-a_0q^{n-1}.
+\]
+右边每一项都是整数，所以整个右边是整数。因此 $a_np^n/q$ 必须是整数。因为 $p/q$ 是最简分数，且 $a_np^n/q$ 为整数，所以 $q$ 整除 $a_n$。
+
+接下来用大致相同的办法证明 $p\mid a_0$。将式~\eqref{eq:polyroot-rational-general} 除以 $p$，再将含 $a_0$ 的项单独移到一边，得到
+\[
+\frac{a_0q^n}{p}=-a_np^{n-1}-a_{n-1}p^{n-2}q-a_{n-2}p^{n-3}q^2-\cdots-a_1q^{n-1}.
+\]
+右边每一项都是整数，因此整个右边是整数。所以 $a_0q^n/p$ 必须等于一个整数，这说明 $p$ 必须整除 $a_0$。\qedhere
+\end{solution}
+
+\begin{algebraextra}
+若 $f(n)=n^2+n+41$，则 $f(1)$、$f(2)$、$f(3)$ 和 $f(4)$ 都是质数。也许对所有整数 $n$，$f(n)$ 都是质数。真是这样吗？（续见原书第 220 页。）
+\end{algebraextra}
+
+在问题~\ref{prob:polyroot-13} 中，我们证明了\textbf{有理根定理}：
+\begin{important}
+设多项式
+\[
+f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0
+\]
+的各个 $a_i$ 都是整数，且 $a_n$、$a_0$ 都不为零。若 $p,q$ 是互质的整数，且 $f(p/q)=0$，则 $p\mid a_0$，$q\mid a_n$。
+\end{important}
+
+\begin{solution}{polyroot-14}
+\leavevmode
+\begin{problemparts}
+  \item 先算 $f(1)$ 和 $f(-1)$，看看有没有容易找到的根。算得 $f(1)=12-107-15+54=-56$，$f(-1)=-12-107+15+54=-50$。又因为 $f(0)=54$，可知 $-1$ 和 $0$ 之间有一个根（因为 $f(-1)<0$ 且 $f(0)>0$），$0$ 和 $1$ 之间也有一个根（因为 $f(0)>0$ 且 $f(1)<0$）。
+  \begin{concept}
+  寻找有理根时，常从计算 $f(-1)$、$f(0)$ 和 $f(1)$ 开始，因为它们容易计算，结果可能告诉我们接下来去哪里找。
+  \end{concept}
+  接着试 $\frac12$。因为 $2$ 整除 $f(x)$ 的首项系数，$\frac12$ 有可能是根。用综合除法算得 $f(\frac12)=21\frac14$，所以 $\frac12$ 与 $1$ 之间有一个根。试 $\frac23$，果然成功，得到
+  \[
+  f(x)=(x-\tfrac23)(12x^2-99x-81)=3(x-\tfrac23)(4x^2-33x-27).
+  \]
+  分解二次式得 $f(x)=3(x-\frac23)(4x+3)(x-9)$，所以 $f(x)$ 的根为 $-\frac34,\frac23,9$。
+  \item 先算得 $g(0)=-45$、$g(1)=-80$、$g(-1)=-192$。可惜这些结果帮不上太多忙，还无法马上判断 $-1$ 与 $0$ 之间或 $0$ 与 $1$ 之间有没有根。所以试 $3$ 和 $-3$。因为 $g(x)$ 的常数项为奇数，$2$ 和 $-2$ 不可能是根。用综合除法算出 $g(3)=-1728$，它与 $g(1)$ 同号，于是再算 $g(-3)$。发现 $g(-3)=4320$。因为 $g(-3)>0$、$g(-1)<0$，可知 $-3$ 与 $-1$ 之间有一个根。（注意，无需求出 $g(-3)$ 的确切值。只要看出 $g(-3)$ 是一个很大的正数，就知道 $-1$ 和 $-3$ 之间有一个根。）用综合除法可知 $g(-2)$ 也是一个很大的正数，所以 $-2$ 与 $-1$ 之间有一个根。
+
+  试 $-\frac32$。因为 $-3$ 整除常数项，$2$ 整除首项系数，所以 $-\frac32$ 可能是 $g(x)$ 的根。即使 $-\frac32$ 不是根，至少可以把范围缩小到 $-2$ 与 $-\frac32$ 之间，或者 $-\frac32$ 与 $-1$ 之间。幸运的是，下列综合除法给出
+  \[
+  \PolySynthetic{5}{-\frac32&30&-133&-121&189&-45}{&&-45&267&-219&45}{30&-178&146&-30&\PolyRemainder{0}}
+  \]
+  \begin{align*}
+  g(x)&=(x+\tfrac32)(30x^3-178x^2+146x-30)\\
+  &=2(x+\tfrac32)(15x^3-89x^2+73x-15).
+  \end{align*}
+  现在注意到 $15x^3-89x^2+73x-15$ 没有负根，因为 $x$ 为负时，每一项都为负。于是只需求正根。已经知道 $1$ 和 $3$ 都不行，而 $15$ 的另外两个正约数只有 $5$ 和 $15$。试出 $5$ 是根，得到
+  \[
+  g(x)=2(x+\tfrac32)(x-5)(15x^2-14x+3).
+  \]
+  现在可以分解二次式，也可以用求根公式，得到
+  \begin{align*}
+  g(x)&=2(x+\tfrac32)(x-5)(3x-1)(5x-3)\\
+  &=30(x+\tfrac32)(x-5)(x-\tfrac13)(x-\tfrac35).
+  \end{align*}
+  $g(x)$ 的根为 $-\frac32,\frac13,\frac35,5$。注意 $0$ 和 $1$ 之间有根。为什么检验 $g(0)$ 和 $g(1)$ 时没有发现这一点？（有一道练习会请你回答这个问题。）\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{polyroot-15}
+先将各项移到左边，得到
+\[
+12r^4-16r^3-41r^2+69r-18>0.
+\]
+接下来分解左边的多项式，记它为 $f(r)$。因为 $f(0)=-18$、$f(1)=6$，所以 $0$ 与 $1$ 之间有一个根。算得 $f(1/2)=5$，所以这个根在 $0$ 和 $\frac12$ 之间。试 $\frac13$，得到
+\[
+f(r)=(r-\tfrac13)(12r^3-12r^2-45r+54)
+=3(r-\tfrac13)(4r^3-4r^2-15r+18).
+\]
+继续处理 $4r^3-4r^2-15r+18$，发现 $-1$ 和 $2$ 都不是根，$-2$ 是根，得到
+\begin{align*}
+f(r)&=3(r-\tfrac13)(r+2)(4r^2-12r+9)\\
+&=3(r-\tfrac13)(r+2)(2r-3)^2.
+\end{align*}
+因此不等式为 $3(r-\frac13)(r+2)(2r-3)^2>0$。
+
+当 $r=-2,\frac13,\frac32$ 时，不等式左边的式子为 $0$。考察由这些数划分的各个区间，包括两端的区间，列出下表：
+\[
+\begin{array}{r|ccc|c}
+&r+2&r-\frac13&(2r-3)^2&f(r)\\\hline
+r<-2&-&-&+&+\\
+-2<r<\frac13&+&-&+&-\\
+\frac13<r<\frac32&+&+&+&+\\
+r>\frac32&+&+&+&+
+\end{array}
+\]
+可知 $r\in(-\infty,-2)\cup(\frac13,\frac32)\cup(\frac32,+\infty)$ 时，$f(r)>0$。因为不等式是严格不等式，所以 $f(r)$ 的根不满足不等式。\qedhere
+\end{solution}
+
+\Needspace{8\baselineskip}
+\Exercises
+\begin{exercise}
+求下列多项式的所有根：
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $g(y)=12y^3-28y^2-9y+10$
+  \item $f(x)=45x^3+48x^2+17x+2$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+在问题~\ref{prob:polyroot-14} 的 (b) 中，$g(0)$ 和 $g(1)$ 都是负数，却仍然在 $0$ 与 $1$ 之间找到了根。这是怎么回事？如果 $0$ 和 $1$ 之间有某个 $x$ 使 $g(x)=0$，$g(0)$ 与 $g(1)$ 不该异号吗？
+\end{exercise}
+\begin{exercise}
+设 $f(x)=x^3+\frac34x^2-4x-3$。注意 $f(2)=0$，所以 $2$ 是 $f(x)$ 的根，可 $2$ 不能整除 $f(x)$ 的常数项。这似乎违背了有理根定理！真的违背了吗？
+\end{exercise}
+\begin{exercise}
+在问题~\ref{prob:polyroot-15} 中，我们列表求出了使 $3(r-\frac13)(r+2)(2r-3)^2>0$ 的 $r$。怎样通过考察 $y=3(x-\frac13)(x+2)(2x-3)^2$ 的图像来解这个不等式？
+\end{exercise}
+\begin{exercise}
+解下面两个不等式：
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $24x^3+26x^2\ge21x+9$
+  \item[(b)\AlgebraDifficultyStar] $6s^4+13s^3-2s^2+35s-12<0$
+\end{problemparts}
+\end{multicols}
+\end{exercise}

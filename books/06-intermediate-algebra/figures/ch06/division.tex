@@ -1,0 +1,88 @@
+% 长除法竖式按次数分列，最后一列保留原书行号。
+\newcommand{\PolyDivideBy}[1]{\multicolumn{1}{r|}{#1}}
+\newcommand{\PolyDivisionSteps}[2]{%
+  \begin{array}{r@{}r@{\;}r@{\;}r@{\;}r@{\quad}l}
+  #2\\ \cline{2-5}
+  \PolyDivideBy{x-5}&x^3&+7x^2&-x&+11&(6.2)\\
+  \ifnum#1>1
+    &x^3&-5x^2&&&(6.3)\\ \cline{2-5}
+    &&12x^2&-x&+11&(6.4)\\
+  \fi
+  \ifnum#1>3
+    &&12x^2&-60x&&(6.5)\\ \cline{3-5}
+    &&&59x&+11&(6.6)\\
+  \fi
+  \ifnum#1>4
+    &&&59x&-295&(6.7)\\ \cline{4-5}
+    &&&&306&(6.8)\\
+  \fi
+  \end{array}%
+}
+\newcommand{\PolyDivisionSix}{%
+  \begin{array}{r@{}r@{\;}r@{\;}r@{\quad}l}
+  &3x&-15&&(6.6.1)\\ \cline{2-4}
+  \PolyDivideBy{x+6}&3x^2&+3x&-7&(6.6.2)\\
+  &3x^2&+18x&&(6.6.3)\\ \cline{2-4}
+  &&-15x&-7&(6.6.4)\\
+  &&-15x&-90&(6.6.5)\\ \cline{3-4}
+  &&&83&(6.6.6)
+  \end{array}%
+}
+\newcommand{\PolyDivisionSeven}{%
+  \begin{array}{r@{}r@{\;}r@{\;}r@{\;}r@{\;}r@{\quad}l}
+  &3x^3&-2x^2&+10x&-7&&(6.7.1)\\ \cline{2-6}
+  \PolyDivideBy{2x-1}&6x^4&-7x^3&+22x^2&-24x&-13&(6.7.2)\\
+  &6x^4&-3x^3&&&&(6.7.3)\\ \cline{2-6}
+  &&-4x^3&+22x^2&-24x&-13&(6.7.4)\\
+  &&-4x^3&+2x^2&&&(6.7.5)\\ \cline{3-6}
+  &&&20x^2&-24x&-13&(6.7.6)\\
+  &&&20x^2&-10x&&(6.7.7)\\ \cline{4-6}
+  &&&&-14x&-13&(6.7.8)\\
+  &&&&-14x&+7&(6.7.9)\\ \cline{5-6}
+  &&&&&-20&(6.7.10)
+  \end{array}%
+}
+\newcommand{\PolyDivisionEight}{%
+  \begin{array}{r@{}r@{\;}r@{\;}r@{\;}r@{\;}r@{\quad}l}
+  &x^2&&-5&&&(6.8.1)\\ \cline{2-6}
+  \PolyDivideBy{x^2-3x+5}&x^4&-3x^3&+0x^2&+7x&-1&(6.8.2)\\
+  &x^4&-3x^3&+5x^2&&&(6.8.3)\\ \cline{2-6}
+  &&&-5x^2&+7x&-1&(6.8.4)\\
+  &&&-5x^2&+15x&-25&(6.8.5)\\ \cline{4-6}
+  &&&&-8x&+24&(6.8.6)
+  \end{array}%
+}
+
+\newcommand{\PolySyntheticSteps}[2]{%
+  \begin{array}{r|rrrr@{\quad}l}
+  5&1&7&-1&11&(\heartsuit)\\
+  #1&(\diamondsuit)\\ \cline{2-5}
+  \multicolumn{1}{r}{}&#2&(\spadesuit)
+  \end{array}%
+}
+\newcommand{\PolyDivisionByTwo}{%
+  \begin{array}{r@{}r@{\;}r@{\;}r@{\;}r@{\;}r}
+  &3x^3&-3x^2&-4x&+9&\\ \cline{2-6}
+  \PolyDivideBy{x-2}&3x^4&-9x^3&+2x^2&+17x&-24\\
+  &3x^4&-6x^3&&&\\ \cline{2-6}
+  &&-3x^3&+2x^2&+17x&-24\\
+  &&-3x^3&+6x^2&&\\ \cline{3-6}
+  &&&-4x^2&+17x&-24\\
+  &&&-4x^2&+8x&\\ \cline{4-6}
+  &&&&9x&-24\\
+  &&&&9x&-18\\ \cline{5-6}
+  &&&&&-6
+  \end{array}%
+}
+\newcommand{\PolyDivisionByPlusFive}{%
+  \begin{array}{r@{}r@{\;}r@{\;}r@{\;}r}
+  &x^2&-8x&+45&\\ \cline{2-5}
+  \PolyDivideBy{x+5}&x^3&-3x^2&+5x&-2\\
+  &x^3&+5x^2&&\\ \cline{2-5}
+  &&-8x^2&+5x&-2\\
+  &&-8x^2&-40x&\\ \cline{3-5}
+  &&&45x&-2\\
+  &&&45x&+225\\ \cline{4-5}
+  &&&&-227
+  \end{array}%
+}

@@ -1,3 +1,68 @@
-% 7.7 Summary
-% 在下一行填写本章总结。可用 definitions 和 \SummaryTopic。
+% 7.7 小结。原书第 225–226 页（PDF 第 244–245 页）。
+如果 $f(r)=0$，就称 $r$ 为多项式 $f(x)$ 的一个\textbf{根}。多项式的根有时也称为多项式的\textbf{零点}。若多项式 $f(x)$ 除以多项式 $d(x)$ 时，余式为 $0$，就说 $d(x)$ 整除 $f(x)$，并称 $d(x)$ 为 $f(x)$ 的一个\textbf{因式}。
 
+\begin{important}
+\textbf{因式定理}指出，设 $a$ 为常数，则 $x-a$ 是多项式 $p(x)$ 的因式，当且仅当 $p(a)=0$。
+\end{important}
+\begin{important}
+\textbf{代数基本定理}指出，每个 $n$ 次一元多项式恰有 $n$ 个复数根。
+\end{important}
+\begin{important}
+若多项式 $f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0$ 的根为 $r_1,r_2,r_3,\ldots,r_n$，则可写成
+\[
+f(x)=a_n(x-r_1)(x-r_2)\cdots(x-r_n).
+\]
+\end{important}
+\begin{important}
+如果发现 $a$ 是多项式 $p(x)$ 的一个根，可以用 $p(x)$ 除以 $x-a$，简化寻找 $p(x)$ 其他根的过程。因为 $a$ 是 $p(x)$ 的根，这次除法的余式为 $0$，于是有
+\[
+p(x)=(x-a)q(x).
+\]
+接着寻找 $q(x)$ 的根，就可以继续寻找 $p(x)$ 的根。
+\end{important}
+
+我们讨论了几种缩小多项式有理根搜索范围的方法。
+
+\begin{important}
+设多项式
+\[
+f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0
+\]
+的各个 $a_i$ 都是整数，且 $a_n$、$a_0$ 都不为零。若 $p,q$ 是互质的整数，且 $f(p/q)=0$，则 $p\mid a_0$，$q\mid a_n$。这个定理叫作\textbf{有理根定理}。
+\end{important}
+\begin{important}
+若 $f(x)$ 是多项式，$a,b$ 是实数，且 $f(a)$ 与 $f(b)$ 异号，则 $f(x)$ 在 $a$ 与 $b$ 之间有一个根。
+\end{important}
+\begin{important}
+如果一个多项式没有常数项，那么 $0$ 就是它的一个根。
+\end{important}
+\begin{important}
+若多项式的所有系数同号，则多项式没有正根。若多项式的系数均非零且正负交替，则多项式没有负根。
+\end{important}
+
+我们用代数基本定理处理了关于多项式图像的若干问题，还用它证明了多项式的\textbf{恒等定理}：
+\begin{important}
+设 $p_1(x)$ 和 $p_2(x)$ 是次数不超过 $n$ 的多项式。若 $p_1(x)=p_2(x)$ 对 $n+1$ 个不同的 $x$ 值成立，则对所有 $x$ 都有 $p_1(x)=p_2(x)$。
+\end{important}
+
+下面是恒等定理的一个常见应用：
+\begin{important}
+设 $f(x)$ 是形如
+\[
+f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0
+\]
+的多项式，且至少有 $n+1$ 个不同的 $x$ 值使 $f(x)=0$，则对所有 $x$ 都有 $f(x)=0$。也就是说，$a_n=a_{n-1}=a_{n-2}=\cdots=a_0=0$。
+\end{important}
+
+\SummaryTopic{解题策略}
+\begin{concept}
+\AlgebraCalloutItem{如果待分解的多项式的所有系数都能被同一个整数（$1$ 除外）整除，就先提取这个整数，化为较简单的多项式再处理。}
+\AlgebraCalloutItem{如果某种策略能提供一些信息，却未能完全解决问题，就稍微改变一下用法，再试一次。}
+\AlgebraCalloutItem{寻找有理根时，常从计算 $f(-1)$、$f(0)$ 和 $f(1)$ 开始，因为它们容易计算，结果可能告诉我们接下来去哪里找。}
+\AlgebraCalloutItem{要证明一个一般性的数学命题，通常可以先研究这个命题的一个具体例子，再依照这个例子写出一般性的证明。}
+\end{concept}
+
+\begin{algebraextra}
+法国数学家阿德里安-马里·勒让德证明，没有多项式（也没有多项式之商）能对每一个整数输入都输出质数。
+\end{algebraextra}
+{\small\textbf{译者注：}这里讨论的是非常数多项式及非常数有理函数。常数函数 $f(n)\equiv2$ 对每个整数输入的值都是质数。\par}

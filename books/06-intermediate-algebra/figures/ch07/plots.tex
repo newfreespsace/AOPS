@@ -1,0 +1,106 @@
+% 无刻度的函数图按原书的视窗比例重绘，曲线取自题中的多项式。
+\newcommand{\RootAxes}[4]{%
+  \draw[algebra axis,<->] (#1,0)--(#2,0) node[right] {$x$};
+  \draw[algebra axis,<->] (0,#3)--(0,#4) node[above left] {$y$};
+}
+\newcommand{\RootBeside}[3]{%
+  \par\noindent
+  \begin{minipage}[t]{\dimexpr\linewidth-#1-1em\relax}
+    \vspace{0pt}\setlength{\parskip}{\AlgebraParagraphSkip}#3%
+  \end{minipage}\hfill
+  \begin{minipage}[t]{#1}
+    \vspace{0pt}\centering\AlgebraFitPlot{\linewidth}{#2}%
+  \end{minipage}\par
+}
+\newcommand{\RootCubicPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.17cm,y=.97cm,baseline=(current bounding box.center)]
+    \RootAxes{-5}{7}{-1}{4.15}
+    \draw[<->,domain=-3.18:5.28,samples=101,variable=\x]
+      plot ({\x},{(\x-2)*(\x+3)*(\x-4)/8});
+  \end{tikzpicture}%
+}
+\newcommand{\RootQuarticPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.25cm,y=.50cm,baseline=(current bounding box.center)]
+    \RootAxes{-5.7}{5.8}{-4.3}{4.1}
+    \draw[<->,domain=-3.16:-2.78,samples=31,variable=\x]
+      plot ({\x},{(\x-2)^2*(\x-4)*(\x+3)/8});
+    \draw[<->,domain=.35:4.62,samples=101,variable=\x]
+      plot ({\x},{(\x-2)^2*(\x-4)*(\x+3)/8});
+  \end{tikzpicture}%
+}
+\newcommand{\RootInequalityPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.18cm,y=.55cm]
+    \RootAxes{-7}{6}{-3.6}{3.6}
+    \draw[<->,domain=-5.61:-3.10,samples=51,variable=\x]
+      plot ({\x},{(\x-4)*(\x+4)*(\x+5)/4});
+    \draw[<->,domain=3.80:4.19,samples=31,variable=\x]
+      plot ({\x},{(\x-4)*(\x+4)*(\x+5)/4});
+  \end{tikzpicture}%
+}
+
+% 图 7.1 未给出函数式，按原图的极值、交点和两端方向绘制示意曲线。
+\newcommand{\RootOddDegreeSketch}[1]{%
+  \begin{tikzpicture}[algebra plot,x=.27cm,y=.27cm]
+    \ifnum#1=1
+      \AlgebraFunctionGrid{-7}{7}{-11}{9}
+    \else
+      \draw[dashed] (-7,-4)--(7,-4);
+    \fi
+    \RootAxes{-7.3}{7.3}{-11.6}{9.6}
+    \draw[<->] (-3.25,-11.1)
+      .. controls (-3.2,0) and (-3.15,8.1) .. (-2.86,8.1)
+      .. controls (-2.48,8.1) and (-2.22,-5.1) .. (-1.44,-5.1)
+      .. controls (-1.08,-5.1) and (-.86,-2.9) .. (-.52,-2.9)
+      .. controls (.02,-2.9) and (.25,-10.6) .. (.75,-10.6)
+      .. controls (1.15,-10.6) and (1.13,3.3) .. (1.19,9.1);
+  \end{tikzpicture}%
+}
+\newcommand{\RootThreeIntercepts}[1]{%
+  \begin{tikzpicture}[algebra plot,x=.27cm,y=.27cm]
+    \ifnum#1=1
+      \AlgebraFunctionGrid{-7}{7}{-11}{9}
+    \fi
+    \RootAxes{-7.3}{7.3}{-11.6}{9.6}
+    \draw[<->,domain=-1.91:3.24,samples=161,variable=\x]
+      plot ({\x},{(\x+1)^2*(\x-1)*(\x-3)});
+  \end{tikzpicture}%
+}
+\newcommand{\RootDoubleRootPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.29cm,y=.23cm]
+    \RootAxes{-4.3}{4.3}{-3.3}{18.5}
+    \draw[<->,domain=-2.86:2.86,samples=121,variable=\x]
+      plot ({\x},{(\x-2)^2*(\x+2)^2});
+  \end{tikzpicture}%
+}
+\newcommand{\RootNonrealRootPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.29cm,y=.23cm]
+    \RootAxes{-4.3}{4.3}{-18}{3.8}
+    \draw[<->,domain=-2.102:2.102,samples=121,variable=\x]
+      plot ({\x},{(\x)^4-16});
+  \end{tikzpicture}%
+}
+\newcommand{\RootExercisePlot}{%
+  \begin{tikzpicture}[algebra plot,x=.32cm,y=.35cm]
+    \RootAxes{-6.1}{4.1}{-5.4}{8.2}
+    \draw[<->,domain=-4.65:2.50,samples=121,variable=\x]
+      plot ({\x},{\x*(\x+4)*(\x+3)*(\x-2)/8});
+  \end{tikzpicture}%
+}
+\newcommand{\RootSidewaysPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.34cm,y=.39cm]
+    \RootAxes{-6.1}{6.1}{-7}{7}
+    \draw[<->,domain=-5.29:4.02,samples=121,variable=\y]
+      plot ({-(\y-3)*(\y+2)*(\y+4)/8},{\y});
+  \end{tikzpicture}%
+}
+% 7.55 只给出对称性及标注点，曲线为示意图。
+\newcommand{\RootRestrictedPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.59cm,y=.71cm]
+    \RootAxes{-1}{6.15}{-1.35}{5.35}
+    \draw (1,-1.65)
+      .. controls (1.60,1.7) and (2.1,4.55) .. (3,4.55)
+      .. controls (3.9,4.55) and (4.40,1.7) .. (5,-1.65);
+    \foreach \x/\y/\labelpos/\pointtext in {1/-1.65/below/{(1,-200)},3/4.55/above/{(3,824)},5/-1.65/below/{(5,-200)}}
+      \fill (\x,\y) circle[radius=1.25pt] node[\labelpos] {$\pointtext$};
+  \end{tikzpicture}%
+}

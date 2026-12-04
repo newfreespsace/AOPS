@@ -1,3 +1,125 @@
-% 7.5 Graphing and the Fundamental Theorem of Algebra
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 7.5 函数图像与代数基本定理。原书第 215–219 页（PDF 第 234–238 页）。
+本节通过几个关于多项式图像的问题，进一步体会代数基本定理。
 
+\Problems
+\begin{problem}{polyroot-20}
+设 $f(x)$ 是 $n$ 次多项式，其中 $n>0$。证明 $y=c$ 与 $y=f(x)$ 的图像的交点不超过 $n$ 个。
+\end{problem}
+\begin{problem}{polyroot-21}
+一个多项式的图像与 $x$ 轴有两个不同的交点。这是否说明这个多项式是二次多项式？
+\end{problem}
+\Needspace{25\baselineskip}
+\begin{problem}{polyroot-22}
+下方左图为 $y=f(x)$ 的图像，其中 $f(x)$ 是一个多项式。
+\begin{problemparts}
+  \item 说明为什么多项式的次数至少为 $5$。
+  \item 说明为什么多项式的次数一定是奇数。
+\end{problemparts}
+\end{problem}
+
+\noindent
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\AlgebraFitPlot{.47\linewidth}{\RootOddDegreeSketch{1}}\par
+\small 图 7.1\enspace 问题~\ref{prob:polyroot-22} 的图
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\AlgebraFitPlot{.47\linewidth}{\RootThreeIntercepts{1}}\par
+\small 图 7.2\enspace 问题~\ref{prob:polyroot-23} 的图
+\end{minipage}\par
+
+\begin{problem}{polyroot-23}
+上方右图为 $y=f(x)$ 的图像，其中 $f(x)$ 是一个多项式。图像与坐标轴仅有交点 $(-1,0)$、$(1,0)$、$(3,0)$ 和 $(0,3)$，且 $\deg f<5$。求 $f(x)$。
+\end{problem}
+
+\begin{solution}{polyroot-20}
+对于图像 $y=c$ 与 $y=f(x)$ 的每个交点 $(x,y)$，都有 $f(x)=c$。两边减去 $c$，得 $f(x)-c=0$。使 $f(x)-c=0$ 的 $x$ 值就是 $f(x)-c$ 的根。因为 $c$ 是常数，所以 $f(x)-c$ 的次数与 $f(x)$ 的次数相同，都是 $n$。因此，由代数基本定理，$f(x)-c$ 有 $n$ 个根，所以使 $f(x)-c=0$ 的 $x$ 值按重数计有 $n$ 个。由此可知，使 $f(x)-c=0$ 的实数 $x$ 至多有 $n$ 个，故 $y=c$ 与 $y=f(x)$ 的图像至多有 $n$ 个交点 $(x,y)$。\qedhere
+\end{solution}
+
+\begin{solution}{polyroot-21}
+设该多项式为 $f(x)$。因为 $y=f(x)$ 的图像与 $x$ 轴交于两个不同的点，所以有两个不同的实数 $x$ 使 $f(x)=0$，即 $f(x)$ 有两个不同的实根。不过，这并未告诉我们 $f(x)$ 是否有非实根，或者是否有二重根（三重根等也一样）。例如，下方左图是 $y=(x-2)^2(x+2)^2$ 的图像，右图是 $y=x^4-16$ 的图像。
+
+\noindent
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\AlgebraFitPlot{.36\linewidth}{\RootDoubleRootPlot}\par
+\small 图 7.3\enspace $y=(x-2)^2(x+2)^2$ 的图像
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\AlgebraFitPlot{.36\linewidth}{\RootNonrealRootPlot}\par
+\small 图 7.4\enspace $y=x^4-16$ 的图像
+\end{minipage}\par
+
+两种情况下，多项式的图像都只与 $x$ 轴有两个交点，但它的次数是 $4$。第一个多项式有两个二重根，第二个多项式有两个非实根。
+
+虽然不能断定这个多项式是二次多项式，但它至少有两个根，这说明它的次数至少为 $2$，因为多项式的次数等于它的根的个数。\qedhere
+\end{solution}
+
+\begin{solution}{polyroot-22}[下图是 $y=f(x)$ 的图像，其中 $f(x)$ 是一个多项式。
+\begin{problemparts}
+  \item 说明为什么多项式的次数至少为 $5$。
+  \item 说明为什么多项式的次数一定是奇数。
+\end{problemparts}]
+\leavevmode
+\RootBeside{.22\linewidth}{\RootOddDegreeSketch{0}}{%
+\begin{problemparts}
+  \item $y=-4$ 的图像（图中虚线）与曲线有 $5$ 个交点。因此有 $5$ 个 $x$ 值使 $f(x)=-4$，也就是有 $5$ 个 $x$ 值使 $f(x)+4=0$。因为多项式 $f(x)+4$ 有 $5$ 个不同的根，所以它的次数至少为 $5$。因为 $\deg f>0$，$f(x)+4$ 的次数等于 $\deg f$，所以 $f$ 的次数至少是 $5$。
+  \item 当 $x$ 远大于 $0$ 或远小于 $0$ 时，$f(x)$ 的值主要由它的首项决定。如果多项式 $f(x)$ 的次数是偶数，那么它的首项为 $ax^{2n}$，其中 $a$ 为常数，$n$ 为整数。当 $x$ 远大于 $0$ 或远小于 $0$ 时，$x^{2n}$ 都是很大的正数。所以 $ax^{2n}$ 的符号与 $a$ 相同，\emph{而且在 $x$ 远大于 $0$ 和远小于 $0$ 时符号相同}。
+
+  在这幅图中，$x$ 很大时，$f(x)$ 为正，$x$ 远小于 $0$ 时，$f(x)$ 为负。因此 $f(x)$ 的次数不能是偶数，所以一定是奇数。\qedhere
+\end{problemparts}}
+\end{solution}
+
+注意，我们不能断定问题~\ref{prob:polyroot-22} 所画多项式的次数恰好等于 $5$，只知道其次数至少为 $5$。例如，在问题~\ref{prob:polyroot-21} 中画了 $f(x)=x^4-16$ 的图像。任何水平直线与 $f(x)$ 的图像至多有两个交点，但 $f(x)$ 的次数为 $4$。因此，水平直线与多项式图像的交点个数只给出了多项式次数的一个下界。
+
+\Needspace{15\baselineskip}
+\begin{solution}{polyroot-23}[下图是 $y=f(x)$ 的图像，其中 $f(x)$ 是一个多项式。图像与坐标轴仅有交点 $(-1,0)$、$(1,0)$、$(3,0)$ 和 $(0,3)$，且 $\deg f<5$。求 $f(x)$。]
+\leavevmode
+\RootBeside{.22\linewidth}{\RootThreeIntercepts{0}}{%
+先注意到 $f(x)$ 的次数至少为 $4$，因为存在一条水平直线（如 $y=1$）经过 $y=f(x)$ 图像上的 $4$ 个点。又因为 $\deg f<5$，所以 $\deg f=4$。由图可知，$-1,1,3$ 都是 $f(x)$ 的根。另一个根是什么？图像会不会在更靠左或更靠右的某个地方再次与 $x$ 轴相交？
+
+不会。我们知道图像不能再与 $x$ 轴相交，因为那样就还得和直线 $y=1$ 相交一次，迫使多项式的次数大于 $4$。因此，图中所示的三个交点就是图像与 $x$ 轴的全部交点。那么另一个根在哪里？}
+
+一种可能是 $f(x)$ 有二重根。仔细看图像与 $x$ 轴的三个交点，会发现图像在其中一点 $(-1,0)$ 处并未穿过 $x$ 轴。具体地说，当 $x$ 略大于 $-1$ 或略小于 $-1$ 时，$f(x)$ 都为正。如果 $(x+1)^2$ 能整除 $f(x)$，就应当有这样的表现，因为 $x>-1$ 和 $x<-1$ 时 $(x+1)^2$ 都为正。找到二重根了！（如果 $-1$ 是单根，那么当 $x$ 从略小于 $-1$ 变为略大于 $-1$ 时，$f(x)$ 会变号。）现在已经知道 $f(x)$ 的全部四个根，所以
+\[
+f(x)=c(x+1)^2(x-1)(x-3),
+\]
+其中 $c$ 为常数。图像经过 $(0,3)$，所以 $f(0)=3$。把 $f(0)=3$ 代入上面的表达式，得到 $c=1$，所以 $f(x)=(x+1)^2(x-1)(x-3)$。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}原文将根 $-1$ 误写为因式 $x+1$。\par}
+
+\Exercises
+\begin{exercise}
+画出下列各函数的图像。图像不必完全精确，但与坐标轴的交点应正确，各段曲线也应画在 $x$ 轴的正确一侧。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $f(x)=0.2(x-3)(x+2)(x+3)$
+  \item $f(x)=-(x-2)^2(x-1)^2(x+1)^2$
+  \item $f(x)=0.1(x+1)^3(x-2)(x-4)$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+  \item 方程 $x^4-8x^2+16=0$ 的实根是什么？
+  \item 在实数范围内解不等式 $x^4-8x^2+16<0$。
+  \item 画出函数 $f(x)=x^4-8x^2+16$ 的图像。
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+设 $f(x)$ 为下图所示的多项式。图像经过 $(-4,0)$、$(-3,0)$、$(2,0)$ 及原点。
+\[
+\AlgebraFitPlot{.20\linewidth}{\RootExercisePlot}
+\]
+\begin{problemparts}
+  \item 说明怎样看出 $-4$ 不是 $f(x)$ 的二重根。
+  \item $f$ 可能的最低次数是多少？
+  \item 设 $f$ 的次数为 (b) 所求的次数，且图像经过 $(-2,4)$，求 $f(x)$。
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+设 $f(x)$ 是六次多项式。$y=x$ 的图像可能与 $y=f(x)$ 的图像有 $7$ 个不同的交点吗？为什么？
+\end{exercise}

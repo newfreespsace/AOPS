@@ -1,3 +1,126 @@
-% 6.1 Polynomial Review
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 6.1 多项式复习。原书第 163–166 页（PDF 第 182–185 页）。
+本节复习多项式的加法、乘法和求值。
 
+\Problems
+\begin{problem}{polydiv-01}
+设 $f(x)=2x^2+5x+13$，$g(x)=x^3-3x-4$。
+\begin{problemparts}
+  \item 求 $f(g(3))$。
+  \item 求 $f(x)+g(x)$，并确定它的次数。
+  \item 常数 $c$ 取何值时，$x\cdot f(x)+c\cdot g(x)$ 的次数等于 $2$？
+  \item 求 $f(x)g(x)$，并确定它的次数。
+\end{problemparts}
+\end{problem}
+\begin{problem}{polydiv-02}
+证明：如果 $f$ 和 $g$ 都是非零多项式，那么 $\deg(f\cdot g)=(\deg f)+(\deg g)$。
+\end{problem}
+\begin{problem}{polydiv-03}
+\begin{problemparts}
+  \item 设多项式 $f(x)=3x^3-4x^2+ax-11$ 满足 $f(1)=2$。求 $a$ 的值。
+  \item 设 $(3x-1)^7=a_7x^7+a_6x^6+\cdots+a_0$，其中 $a_0,a_1,\ldots,a_7$ 为常数。求 $a_7+a_6+\cdots+a_1+a_0$。\ProblemSource{AHSME}
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polydiv-01}
+\leavevmode
+\begin{problemparts}
+  \item 由 $g(3)=3^3-3(3)-4=14$，得 $f(g(3))=f(14)=2(14)^2+5(14)+13=475$。
+  \item 两个多项式相加，和任意两个代数式相加一样，只需合并同类项：
+  \begin{align*}
+  f(x)+g(x)&=2x^2+5x+13+x^3-3x-4\\
+  &=x^3+2x^2+(5x-3x)+(13-4)\\
+  &=x^3+2x^2+2x+9.
+  \end{align*}
+  $f(x)+g(x)$ 中 $x$ 的最高次幂是 $x^3$，所以 $f(x)+g(x)$ 的次数是 $3$。
+  \item 我们有
+  \begin{align*}
+  x\cdot f(x)+c\cdot g(x)&=2x^3+5x^2+13x+cx^3-3cx-4c\\
+  &=(2+c)x^3+5x^2+(13-3c)x-4c.
+  \end{align*}
+  如果这个多项式的次数为 $2$，就不能有 $x^3$ 项。所以必须有 $2+c=0$，即 $c=-2$。当 $c=-2$ 时，$x\cdot f(x)+c\cdot g(x)=5x^2+19x+8$，次数确实为 $2$。
+  \item 任意两个多项式都可以利用乘法分配律相乘：
+  \begin{align*}
+  &(2x^2+5x+13)(x^3-3x-4)\\
+  &\quad=2x^2(x^3-3x-4)+5x(x^3-3x-4)+13(x^3-3x-4)\\
+  &\quad=(2x^5-6x^3-8x^2)+(5x^4-15x^2-20x)+(13x^3-39x-52) \tag{$\diamond$}\\
+  &\quad=2x^5+5x^4+7x^3-23x^2-59x-52.
+  \end{align*}
+  所以乘积的次数是 $5$。\qedhere
+\end{problemparts}
+\end{solution}
+
+也可以像做整数乘法那样，用竖式乘两个多项式。下面是一个例子：
+\[
+\begin{array}{r@{\;}r@{\;}r@{\;}r@{\;}r@{\;}r@{\qquad}l}
+&&x^3&&-3x&-4\\
+&&\times&2x^2&+5x&+13\\ \cline{1-6}
+&&+13x^3&&-39x&-52&(*)\\
+&+5x^4&&-15x^2&-20x&&(*)\\
++2x^5&&-6x^3&-8x^2&&&(*)\\ \cline{1-6}
+2x^5&+5x^4&+7x^3&-23x^2&-59x&-52
+\end{array}
+\]
+竖式中标有 $(*)$ 的各行，是把 $x^3-3x-4$ 依次乘以 $2x^2+5x+13$ 的每一项所得的结果。换句话说，我们用的仍是乘法分配律。对照上面展开式中标有 $(\diamond)$ 的那一行，就能看到其中的多项式和竖式中的这几行一一对应。
+
+注意，在最后一小问中，$\deg f=2$，$\deg g=3$，$\deg(f\cdot g)=2+3=5$。这只是巧合吗？
+
+\begin{solution}{polydiv-02}
+设 $\deg f=n$，$\deg g=m$。为了把 $f(x)$、$g(x)$ 的次数与 $f(x)\cdot g(x)$ 的次数联系起来，先把 $f(x)$ 和 $g(x)$ 写成一般形式：
+\begin{align*}
+f(x)&=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0,\\
+g(x)&=b_mx^m+b_{m-1}x^{m-1}+b_{m-2}x^{m-2}+\cdots+b_1x+b_0.
+\end{align*}
+因为 $f(x)$ 的次数为 $n$，所以 $a_n\ne0$。（否则 $f(x)$ 就没有 $x^n$ 项。）同理，因为 $g(x)$ 的次数为 $m$，所以 $b_m\ne0$。计算乘积 $f(x)\cdot g(x)$ 时，把 $f(x)$ 与 $g(x)$ 中 $x$ 的最高次幂相乘，所得 $(a_nx^n)(b_mx^m)=a_nb_mx^{n+m}$ 含有 $x$ 的最高次幂。由于 $a_n$ 和 $b_m$ 均非零，故 $a_nb_m\ne0$，因此 $f(x)\cdot g(x)$ 有 $x^{n+m}$ 项。$f(x)\cdot g(x)$ 中其余各项的次数都更低。记 $h(x)=f(x)\cdot g(x)$，因为 $x^{n+m}$ 是 $h(x)$ 中 $x$ 的最高次幂，所以 $h$ 的次数为 $n+m$。又因为 $f$ 的次数是 $n$、$g$ 的次数是 $m$，所以
+\[
+(\deg f)+(\deg g)=\deg h.
+\]
+
+即使 $f(x)$ 或 $g(x)$ 只是非零常数，这个关系也成立，因为非零常数的次数是 $0$。可是，如果试图给多项式 $0$ 的次数赋值，上面的规律就行不通了。设 $f(x)=0$，$g(x)=x^2$，$h(x)=f(x)\cdot g(x)$，那么 $h(x)=0$。上面的关系给出
+\[
+\deg f+2=\deg h,
+\]
+也就是 $(\deg 0)+2=(\deg 0)$。找不到任何数值赋给 $\deg 0$ 使这个等式成立，因此我们无法这样给 $0$ 定义次数。
+
+\begin{warning}
+多项式 $0$ 的次数没有定义，不过有些数学家约定它的次数为 $-\infty$。\qedhere
+\end{warning}
+\end{solution}
+
+\begin{solution}{polydiv-03}
+\leavevmode
+\begin{problemparts}
+  \item 将 $x=1$ 代入多项式，得 $f(1)=3-4+a-11=a-12$。因为 $f(1)=2$，所以 $a-12=2$，即 $a=14$。
+  \item 要把 $(3x-1)^7$ 展开，乍看有些吓人。不过，稍看一眼 (a) 就有了思路。在 (a) 中，$f(1)=3-4+a-11$。这些数很眼熟，它们正是 $f(x)$ 的各项系数！这可不是巧合。令 $x=1$ 后，每一项的值都等于这一项的系数。回到本小问，令 $x=1$，右边就变成了 $a_7+a_6+\cdots+a_1+a_0$，于是方程为
+  \[
+  (3\cdot1-1)^7=a_7+a_6+\cdots+a_1+a_0.
+  \]
+  算出左边的值，得到 $a_7+a_6+\cdots+a_1+a_0=2^7=128$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{concept}
+给多项式的变量代入一个值，可以得到关于多项式系数的有用信息。特别地，令变量等于 $1$，就得到多项式的各项系数之和。
+\end{concept}
+
+说到系数，继续之前还要介绍几个术语。多项式中变量幂次最高的一项叫作\textbf{首项}，这一项的系数叫作\textbf{首项系数}。如果多项式的首项系数为 $1$，就称它为\textbf{首一多项式}。
+
+\Exercises
+\begin{exercise}
+设 $g(x)=2x^2+5x+7$。若多项式 $h(x)=[g(x)+3][g(x)+9]$，求 $h(x)$ 的次数。
+\end{exercise}
+\begin{exercise}
+设 $f(x)=x^4+x^2-2$，$g(x)=2x^3+3x^2+4x+5$。
+\begin{problemparts}
+  \item $f(x)$ 的次数是多少？
+  \item $g(x)$ 的次数是多少？
+  \item 求 $f(g(x))$ 的次数。
+  \item 求 $f^4(x)$ 的次数。
+  \item 求 $g(f(x))$ 展开后各项系数之和。
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+如果对于所有 $x$，都有 $ax^3+bx^2+cx+d=(x^2+2x-8)(x-3)-(x-2)(x^2+5x+4)$，那么 $a+b+c+d$ 是多少？
+\end{exercise}
+\begin{exercise}
+设多项式 $f$、$g$ 的次数分别为 $m$、$n$，其中 $m$、$n$ 为非负整数。求 $f(g(x))$ 的次数。
+\end{exercise}
