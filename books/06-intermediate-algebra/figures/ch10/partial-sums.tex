@@ -1,0 +1,36 @@
+% 原书第 305、309 页的无穷等比级数部分和示意图。
+\newcommand{\PositiveRatioPartialSums}{%
+  \begin{tikzpicture}[x=.78\linewidth,y=1cm]
+    \draw[algebra axis,<->] (-.06,0) -- (1.06,0);
+    \foreach \position/\label in {0/0,.5/{\frac12},.75/{\frac34},.875/{\frac78},.9375/{\frac{15}{16}},1/1}{
+      \draw (\position,-.12) -- (\position,.17);
+      \node[below,font=\small] at (\position,-.12) {$\label$};
+    }
+    \foreach \start/\finish in {0/.5,.5/.75,.75/.875,.875/.9375}{
+      \draw[dashed,->,line width=.65pt]
+        (\start,.17) to[out=26,in=154,looseness=1.3] (\finish,.17);
+    }
+  \end{tikzpicture}%
+}
+
+\newcommand{\NegativeRatioPartialSums}{%
+  \begin{tikzpicture}[x=.195\linewidth,y=1cm]
+    \draw[algebra axis,<->] (-.25,0) -- (4.25,0);
+    \foreach \position in {0,{4/3},{52/27},{12/5},{220/81},{28/9},4}{
+      \draw (\position,-.16) -- (\position,.16);
+    }
+    \draw[dashed,->,line width=.65pt]
+      (0,.16) .. controls (1.3,.87) and (2.7,.87) .. (4,.16);
+    \draw[dashed,->,line width=.65pt]
+      ({4/3},.16) .. controls (1.9,.7) and (2.6,.7) .. ({28/9},.16);
+    \draw[dashed,->,line width=.65pt]
+      ({52/27},.16) .. controls (2.15,.51) and (2.5,.51) .. ({220/81},.16);
+    \draw[dashed,->,line width=.65pt]
+      (4,-.16) .. controls (3.25,-1.35) and (2.08,-1.35) .. ({4/3},-.16);
+    \draw[dashed,->,line width=.65pt]
+      ({28/9},-.16) .. controls (2.91,-1.03) and (2.12,-1.03) .. ({52/27},-.16);
+    \foreach \position/\label in {0/0,{4/3}/{\frac43},{52/27}/{\frac{52}{27}},{12/5}/{\frac{12}5},{220/81}/{\frac{220}{81}},{28/9}/{\frac{28}9},4/4}{
+      \node[below,font=\small,fill=white,inner sep=.65pt] at (\position,-.21) {$\label$};
+    }
+  \end{tikzpicture}%
+}

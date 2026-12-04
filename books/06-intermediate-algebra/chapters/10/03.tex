@@ -1,3 +1,141 @@
-% 10.3 Geometric Sequences
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 298–301 页（PDF 第 317–320 页）。
+\begin{definitions}
+如果存在一个常数 $r$，使数列从第二项起每一项都是前一项的 $r$ 倍，就称这个数列为\textbf{等比数列}。常数 $r$ 称为该数列的\textbf{公比}。
+\end{definitions}
 
+例如，
+\[
+  1,3,9,27,81,243
+\]
+是等比数列，因为每一项都是前一项的 $3$ 倍。英语中，等比数列也叫 \textbf{geometric progression}。
+
+\Problems
+\begin{problem}{seq-14}
+设一个等比数列的首项为 $a$，公比为 $r$。用 $a,r,n$ 表示其第 $n$ 项。
+\end{problem}
+
+\begin{problem}{seq-15}
+一个各项均为正数的等比数列的首项是 $12$，第四项是 $24$。
+\begin{problemparts}
+  \item 求该等比数列的公比。
+  \item 求该等比数列第 $n$ 项的公式。
+  \item 求该等比数列的第 $10$ 项。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-16}
+$n$ 个正数的\textbf{几何平均数}是这些数的乘积的 $n$ 次算术根。设一个 $n$ 项等比数列的首项为 $a$，公比为 $r$。证明：若 $a,r$ 均为正数，则数列各项的几何平均数等于首项和末项的几何平均数。
+\end{problem}
+
+\begin{problem}{seq-17}
+设 $x,y,z$ 成等比，公比为 $r$，且 $x\ne y$。如果 $x,2y,3z$ 成等差，求 $r$ 的值。\ProblemSource{AHSME}
+\end{problem}
+
+\begin{problem}{seq-18}
+证明：若 $a,b,c,d$ 是一个等比数列的连续四项，则
+\[
+  (b-c)^2+(c-a)^2+(d-b)^2=(a-d)^2.
+\]
+\ProblemSource{CEMC}
+\end{problem}
+
+\begin{solution}{seq-14}
+等比数列的首项是 $a$，第二项是 $ar$，第三项是 $ar^2$。一般地，从首项出发，连续乘 $r$ 共 $n-1$ 次，就得到第 $n$ 项，所以第 $n$ 项是 $ar^{n-1}$。\qedhere
+\end{solution}
+
+\begin{important}
+如果等比数列的首项为 $a$、公比为 $r$，那么第 $n$ 项为 $ar^{n-1}$。
+\end{important}
+
+\begin{solution}{seq-15}[一个各项均为正数的等比数列的首项是 $12$，第四项是 $24$。求它的第 $10$ 项。]
+\textbf{解法一：求公比。}设公比为 $r$。从首项到第四项，共乘了 $3$ 次 $r$，所以 $12r^3=24$。两边同除以 $12$，再开立方，得到公比 $r=\sqrt[3]2$。因此，第十项为
+\[
+  12\cdot(\sqrt[3]2)^{10-1}=12\cdot(2^{1/3})^9=12\cdot2^3=96.
+\]
+
+\textbf{解法二：想一想！}先不求公比。注意，从第一项到第四项，要连续乘三次公比。从第四项到第七项，再从第七项到第十项，也各要连续乘三次公比。因为 $12$ 连乘三次公比后变成 $24$，任何数连乘三次公比后都会变成原来的两倍。所以，第七项是 $24(2)=48$，第十项是 $48(2)=96$。\qedhere
+\end{solution}
+
+在第 10.2 节中，我们看到等差数列各项的平均数等于首项与末项的平均数。等比数列中有没有类似的关系？
+
+\begin{solution}{seq-16}[$n$ 个正数的\textbf{几何平均数}是这些数的乘积的 $n$ 次算术根。证明：任意各项均为正数的有穷等比数列，其各项的几何平均数等于首项与末项的几何平均数。]
+设等比数列的首项为 $a$、公比为 $r$、项数为 $n$。数列的末项为 $ar^{n-1}$，所以首项与末项的几何平均数为
+\[
+  \sqrt{a\cdot ar^{n-1}}=\sqrt{a^2r^{n-1}}=ar^{(n-1)/2}.
+\]
+全部 $n$ 项的几何平均数为
+\begin{align*}
+  \sqrt[n]{a(ar)(ar^2)\cdots(ar^{n-1})}
+  &=\sqrt[n]{a^n\cdot r^{[1+2+\cdots+(n-1)]}}\\
+  &=\sqrt[n]{a^n\cdot r^{n(n-1)/2}}\\
+  &=ar^{(n-1)/2},
+\end{align*}
+这与首项和末项的几何平均数一致。\qedhere
+\end{solution}
+
+\begin{solution}{seq-17}
+先减少需要处理的变量数。由等比数列得 $y=rx$、$z=r^2x$。既然 $y,z$ 都能用 $r,x$ 表示，等差数列也可以只用 $x,r$ 表示。因为 $x,2rx,3r^2x$ 成等差，得
+\[
+  2rx-x=3r^2x-2rx.
+\]
+移项得 $3r^2x-4rx+x=0$。分解因式得
+\[
+  x(r-1)(3r-1)=0.
+\]
+$x=0$ 或 $r=1$ 都会得到 $x=y$，与题设矛盾。所以 $r$ 的唯一可能值为 $1/3$。\qedhere
+\end{solution}
+
+\begin{solution}{seq-18}
+设等比数列的公比为 $r$，则 $b=ar$、$c=ar^2$、$d=ar^3$。待证等式的左边为
+\begin{align*}
+  &(b-c)^2+(c-a)^2+(d-b)^2\\
+  &\quad=(ar-ar^2)^2+(ar^2-a)^2+(ar^3-ar)^2\\
+  &\quad=a^2r^2(1-r)^2+a^2(r^2-1)^2+a^2r^2(r^2-1)^2\\
+  &\quad=a^2\bigl((r^4-2r^3+r^2)+(r^4-2r^2+1)+(r^6-2r^4+r^2)\bigr)\\
+  &\quad=a^2(r^6-2r^3+1)=a^2(r^3-1)^2.
+\end{align*}
+待证等式的右边为 $(a-d)^2=(a-ar^3)^2=a^2(1-r^3)^2=a^2(r^3-1)^2$，所以 $(b-c)^2+(c-a)^2+(d-b)^2=(a-d)^2$。\qedhere
+\end{solution}
+
+\begin{concept}
+许多等比数列问题都可以通过用首项与公比表示各项来解决。
+\end{concept}
+
+\Exercises
+\begin{exercise}
+一个各项均为正数的等比数列的第二项为 $6$，第六项为 $3/8$。
+\begin{problemparts}
+  \item 求这个数列的公比。
+  \item 求这个数列第 $m$ 项的公式。
+  \item 若这个数列的第 $1977$ 项为 $\dfrac3{2^a}$，求 $a$。
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+电子邮件接力俱乐部的指导委员会按如下方式向全体会员发消息：第一天，每位委员给俱乐部的另外三人发一封邮件。此后每天，前一天收到邮件的人各给俱乐部的另外三人发一封邮件。如果没有人会在同一天收到这封邮件的两份副本，而且第五天比第四天多发了 $972$ 封邮件，那么指导委员会有多少人？
+\end{exercise}
+
+\begin{exercise}
+三个实数成等差，首项为 $9$。第二项加上 $2$、第三项加上 $20$ 后，所得三个数成等比。这个等比数列的第三项最小可能是多少？\ProblemSource{AMC 12}
+\end{exercise}
+
+\begin{exercise}
+\begin{problemparts}
+  \item 证明：非零数 $x,y,z$ 成等比，当且仅当 $y^2=xz$。
+  \item 「非零数 $x,y,z$ 成等比，当且仅当 $y=\sqrt{xz}$」这个说法正确吗？
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+对某个常数 $k$，方程 $2x^3-19x^2+kx-54=0$ 的根成等比。求 $k$。
+\end{exercise}
+
+\begin{exercise}*
+某个等比数列中，连续三项之和为 $39$，它们的平方和为 $741$。求这三项。\enspace\mbox{\textbf{提示：}51}
+\end{exercise}
+
+\begin{algebraextra}
+\emph{伟大的成就源于一件件小事的积累，而非一时的冲动。}
+
+\hfill ——文森特·梵高
+\end{algebraextra}

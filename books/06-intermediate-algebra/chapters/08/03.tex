@@ -1,3 +1,359 @@
-% 8.3 Vieta's Formulas
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 244–253 页（PDF 第 263–272 页）。
+第 4.2 节初次讨论韦达定理时，我们考察了二次多项式的系数与两根之和、两根之积的关系。本节把韦达定理推广到所有多项式。
 
+\begin{algebraextra}
+弗朗索瓦·韦达是 16 世纪后期的法国数学家。他曾说过：「没有解决不了的问题。」他之所以抱有这样的信念，可能是因为他在数学上取得了许多成就。韦达能取得这些成就，部分归功于他在欧洲率先于公开发表的数学著作中用字母表示未知量。
+\end{algebraextra}
+
+\Problems
+\begin{problem}{polyroot-ii-16}
+设 $f(x)=x^3-4x^2+15x-7$，其根为 $p,q,r$。
+\begin{problemparts}
+  \item 为什么必有 $f(x)=(x-p)(x-q)(x-r)$？
+  \item 展开 $(x-p)(x-q)(x-r)$。
+  \item 比较 (b) 的结果与 $f(x)=x^3-4x^2+15x-7$，求 $p+q+r$。
+  \item 求 $pq+qr+rp$。
+  \item 求 $pqr$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-17}
+设 $f(x)=c(x-p)(x-q)(x-r)$，其中 $c,p,q,r$ 都是常数。
+\begin{problemparts}
+  \item $f(x)$ 的根是什么？
+  \item 展开给出的 $f(x)$ 的表达式。
+  \item 假设将 $f(x)$ 写成 $f(x)=a_3x^3+a_2x^2+a_1x+a_0$。利用 (b) 的展开式，分别用 $c,p,q,r$ 表示 $a_3,a_2,a_1,a_0$。
+  \item 为什么必有 $p+q+r=-a_2/a_3$？
+  \item 用 $f(x)$ 的系数表示其根的乘积。
+  \item 用 $f(x)$ 的系数表示 $pq+qr+rp$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-18}
+设 $p,q,r,s$ 是 $f(x)=3x^4+2x^3-7x^2+9x-10$ 的根。求 $pqr+pqs+prs+qrs$。
+\end{problem}
+
+\begin{problem}{polyroot-ii-19}
+设 $f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0$，多项式 $f(x)$ 的根为 $r_1,r_2,r_3,\ldots,r_n$。
+\begin{problemparts}
+  \item 为什么也可以把 $f(x)$ 写成 $f(x)=a_n(x-r_1)(x-r_2)(x-r_3)\cdots(x-r_n)$？
+  \item 展开 (a) 中的乘积时，哪些项含有 $x^{n-1}$？完全展开后，$x^{n-1}$ 的系数是多少？
+  \item 展开 (a) 中的乘积时，$x^{n-2}$ 的系数是多少？
+  \item 展开 (a) 中的乘积时，$x^{n-3}$ 的系数是多少？
+  \item 展开 (a) 中的乘积时，常数项是多少？
+  \item 多项式的系数与它的根有怎样的关系？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-20}
+设 $r,s,t$ 是方程 $3x^3-4x^2+5x+7=0$ 的解。
+\begin{problemparts}
+  \item 求 $r+s+t$。
+  \item 求 $r^2+s^2+t^2$。
+  \item 求 $\dfrac1r+\dfrac1s+\dfrac1t$。
+\end{problemparts}
+\end{problem}
+
+\begin{algebraextra}
+16 世纪后期，韦达在法国政府中地位显赫。他深受亨利四世的器重，国王在许多与数学有关的事务上都倚重他。韦达十分擅长破译亨利四世的敌人、西班牙国王腓力二世的密信，以至于腓力向教皇投诉，说对方用了妖术。
+\end{algebraextra}
+
+\begin{problem}{polyroot-ii-21}
+方程 $x^3+ax+b=0$ 的一个根是 $1+2i$，其中 $a,b$ 为实数。
+\begin{problemparts}
+  \item 求上述多项式的另一个非实根。
+  \item 求上述多项式的根之和。
+  \item 求 $a$ 和 $b$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-22}
+设 $r,s,t$ 是 $f(x)=2x^3-4x^2+3x-9$ 的根，求 $(2-r)(2-s)(2-t)$ 的值。
+\end{problem}
+
+\begin{problem}{polyroot-ii-23}
+多项式 $f(x)=x^4+6x^3+ax^2-54x+c$ 有四个实根 $r_1,r_2,r_3,r_4$，满足 $r_1+r_2=0$ 和 $r_4-r_3=4$。求 $a$ 和 $c$。
+\end{problem}
+
+\begin{problem}{polyroot-ii-24}
+方程 $x^3-2x^2-11x+a=0$ 的根 $r_1,r_2,r_3$ 满足 $r_1+2r_2+3r_3=0$。求 $a$ 的所有可能值。
+\end{problem}
+
+\begin{solution}{polyroot-ii-16}[设 $p,q,r$ 是 $f(x)=x^3-4x^2+15x-7$ 的根。求 $p+q+r$、$pq+qr+rp$ 和 $pqr$ 的值。]
+因为 $p,q,r$ 是 $f(x)$ 的根，由因式定理可得
+\[
+  f(x)=x^3-4x^2+15x-7=k(x-p)(x-q)(x-r),
+\]
+其中 $k$ 为常数。右边展开后 $x^3$ 项的系数必为 $1$，所以 $k=1$。展开右边，得
+\[
+  x^3-4x^2+15x-7=x^3-(p+q+r)x^2+(pq+qr+rp)x-pqr.
+\]
+由于这两个多项式相同，右边的每个系数都必须等于左边相应的系数，所以
+\begin{align*}
+  p+q+r&=4,\\
+  pq+qr+rp&=15,\\
+  pqr&=7.\qedhere
+\end{align*}
+\end{solution}
+
+对于一组变量 $x_1,x_2,\ldots,x_n$，用 $s_k$ 表示每次从中取出 $k$ 个不同变量相乘所得的所有乘积的和。例如，对两个变量 $x_1,x_2$，有 $s_1=x_1+x_2$ 和 $s_2=x_1x_2$。对三个变量 $x_1,x_2,x_3$，有
+\begin{align*}
+  s_1&=x_1+x_2+x_3,\\
+  s_2&=x_1x_2+x_2x_3+x_3x_1,\\
+  s_3&=x_1x_2x_3.
+\end{align*}
+
+表达式 $s_1,s_2,\ldots,s_n$ 称为变量 $x_1,x_2,\ldots,x_n$ 的\textbf{初等对称多项式}。我们简称它们为\textbf{对称和}。问题~\ref{prob:polyroot-ii-16} 提示，三次多项式的系数与根的对称和之间存在一般关系。
+
+\begin{solution}{polyroot-ii-17}[设 $f(x)=a_3x^3+a_2x^2+a_1x+a_0$，其根为 $p,q,r$。仅用 $a_0,a_1,a_2,a_3$ 表示 $p,q,r$ 的各个对称和。]
+因为 $p,q,r$ 是 $f(x)$ 的根，所以对一切 $x$ 都有
+\[
+  a_3x^3+a_2x^2+a_1x+a_0=a_3(x-p)(x-q)(x-r).
+\]
+右边乘以 $a_3$，是为了让右边的 $x^3$ 项系数与左边相同。
+
+展开右边，得
+\begin{align*}
+  a_3x^3+a_2x^2+a_1x+a_0
+  &=a_3x^3-(a_3p+a_3q+a_3r)x^2\\
+  &\quad +(a_3pq+a_3qr+a_3rp)x-a_3pqr.
+\end{align*}
+因为这两个多项式完全相同，所以对应系数必须相同。因此，
+\begin{align*}
+  a_3&=a_3,\\
+  a_2&=-a_3(p+q+r),\\
+  a_1&=a_3(pq+qr+rp),\\
+  a_0&=-a_3pqr.
+\end{align*}
+
+把最后三个等式中的对称和分别单独移到一边，得到
+\begin{align*}
+  p+q+r&=-\frac{a_2}{a_3},\\
+  pq+qr+rp&=\frac{a_1}{a_3},\\
+  pqr&=-\frac{a_0}{a_3}.\qedhere
+\end{align*}
+\end{solution}
+
+这些关系和我们得到的二次多项式的根与系数的关系很相似。再看看四次多项式的情形。
+
+\begin{solution}{polyroot-ii-18}
+我们以三次多项式的研究为参照。因为 $p,q,r,s$ 是 $f(x)$ 的根，而首项系数为 $3$，所以可写成
+\[
+  f(x)=3(x-p)(x-q)(x-r)(x-s).
+\]
+右边展开式的每一项，都是 $3$ 与从四个一次因式中各取出一项的乘积。我们要在展开式中寻找含 $pqr$ 这类乘积的项。只要从一个一次因式中取 $x$，从另外三个因式中各取常数，就会得到这样的项。有四个因式可供选取 $x$，对应了 $f(x)$ 的展开式中的四个一次项。因此，展开式中 $x$ 的系数是
+\[
+  3(-pqr-pqs-prs-qrs).
+\]
+$f(x)$ 中 $x$ 的系数是 $9$，所以 $3(-pqr-pqs-prs-qrs)=9$。两边除以 $-3$，得到 $pqr+pqs+prs+qrs=-3$。\qedhere
+\end{solution}
+
+对于二次、三次和四次多项式，我们已经找出了系数与根的对称和之间的一些关系。这提示我们，任意多项式的根与系数之间可能也有类似的关系。来试试看。
+
+\begin{solution}{polyroot-ii-19}[设 $f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0$，其根为 $r_1,r_2,r_3,\ldots,r_n$。用 $f(x)$ 的系数表示其根的各个对称和。]
+由于 $f(x)$ 的首项系数为 $a_n$，且根为 $r_1,r_2,\ldots,r_n$，所以可以写成
+\begin{align*}
+  a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0
+  ={}&a_n(x-r_1)(x-r_2)(x-r_3)\cdots(x-r_n).
+\end{align*}
+
+处理二次和三次多项式时，我们展开右边的乘积，再将展开式的系数与左边相应的系数分别相等。不过，现在要展开 $n$ 个二项式的乘积，看起来有点吓人。要得到展开式中的每一项，我们从每个二项式中各选一项，再把选出的各项和首项系数 $a_n$ 相乘。完全展开式就是这样得到的所有可能乘积之和。
+
+来看
+\[
+  a_n(x-r_1)(x-r_2)(x-r_3)\cdots(x-r_n)
+\]
+的展开式中会出现哪些项。
+
+从每个二项式中都选 $x$，得到 $a_nx^n$。展开式的其余各项呢？假设从第一个二项式中选 $-r_1$，从其余 $n-1$ 个二项式中选 $x$，就得到 $-a_nr_1x^{n-1}$。同样，可以依次选每个 $-r_i$，再从其余 $n-1$ 个二项式中选 $x$。把所得各项加起来，得到
+\begin{align*}
+  &-a_nr_1x^{n-1}-a_nr_2x^{n-1}-a_nr_3x^{n-1}-\cdots-a_nr_nx^{n-1}\\
+  &\qquad=-a_n(r_1+r_2+\cdots+r_n)x^{n-1}=-a_ns_1x^{n-1},
+\end{align*}
+其中 $s_1$ 是每次取一个根所得的对称和。
+
+你也许已经看出了接下来的思路。来看看从两个二项式中各选一个 $-r_i$ 会怎样。如果从前两个二项式中分别取 $-r_1$、$-r_2$，从其余 $n-2$ 个二项式中取 $x$，就得到 $a_nr_1r_2x^{n-2}$。照此选出两个 $r_i$ 的所有可能组合，再从其余 $n-2$ 个二项式中取 $x$，得
+\begin{align*}
+  &a_nr_1r_2x^{n-2}+a_nr_1r_3x^{n-2}+a_nr_1r_4x^{n-2}+\cdots+a_nr_{n-1}r_nx^{n-2}\\
+  &\qquad=a_n(r_1r_2+r_1r_3+\cdots+r_{n-1}r_n)x^{n-2}=a_ns_2x^{n-2},
+\end{align*}
+其中 $s_2$ 是根两两相乘所得的对称和。
+
+同样，取 $k$ 个 $-r_i$ 的所有可能组合，并从其余 $n-k$ 个二项式中取 $x$，就得到 $(-1)^ka_ns_kx^{n-k}$，其中 $s_k$ 是每次取 $k$ 个根相乘所得的和。出现 $(-1)^k$，是因为在每个按此方式组成的项中，都乘了 $k$ 个形如 $-r_i$ 的因子。因此，$k$ 为偶数时，这些因子的积等于所选 $k$ 个根的积。$k$ 为奇数时，这些因子的积是所选各根之积的相反数。
+
+因此，展开 $f(x)=a_n(x-r_1)(x-r_2)(x-r_3)\cdots(x-r_n)$，有
+\begin{align*}
+  f(x)&=a_nx^n-a_ns_1x^{n-1}+a_ns_2x^{n-2}+\cdots+(-1)^ka_ns_kx^{n-k}\\
+      &\quad+\cdots+(-1)^{n-1}a_ns_{n-1}x+(-1)^na_ns_n.
+\end{align*}
+将上式每一项的系数与
+\[
+  f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0
+\]
+中相应的系数分别相等，就得到了所求的多项式根与系数之间的关系：
+
+\begin{important}
+设 $f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0$，其根为 $r_1,r_2,\ldots,r_n$。则
+\begin{alignat*}{2}
+  s_1&=r_1+r_2+r_3+\cdots+r_n &&=-\frac{a_{n-1}}{a_n},\\
+  s_2&=r_1r_2+r_1r_3+r_1r_4+\cdots+r_{n-1}r_n &&=\frac{a_{n-2}}{a_n},\\
+  s_3&=r_1r_2r_3+r_1r_2r_4+\cdots+r_{n-2}r_{n-1}r_n &&=-\frac{a_{n-3}}{a_n},\\[-2pt]
+     &\vdots\\[-2pt]
+  s_n&=r_1r_2r_3\cdots r_n &&=(-1)^n\frac{a_0}{a_n},
+\end{alignat*}
+其中 $s_k$ 为 $f(x)$ 的根每次取 $k$ 个相乘所得的对称和。我们把这些等式称为\textbf{韦达定理}。
+\end{important}
+\end{solution}
+
+来用一用韦达定理。
+
+\begin{solution}{polyroot-ii-20}
+\begin{problemparts}
+  \item 由韦达定理，得 $r+s+t=-(-4)/3=4/3$。
+  \item 我们已知 $r+s+t$，而且把 $r+s+t$ 平方会得到 $r^2,s^2,t^2$，所以展开 $(r+s+t)^2=(4/3)^2$，得到
+  \[
+    r^2+s^2+t^2+2rs+2st+2tr=\frac{16}{9}.
+  \]
+  两边减去 $2(rs+st+tr)$，将平方和单独移到一边：
+  \[
+    r^2+s^2+t^2=\frac{16}{9}-2(rs+st+tr).
+  \]
+  可以看出，$rs+st+tr$ 是根两两相乘所得的对称和。由韦达定理，$rs+st+tr=5/3$，所以 $r^2+s^2+t^2=\frac{16}{9}-2\cdot\frac53=-\frac{14}{9}$。
+  \item 通分后，得到两个对称和的商，可以利用韦达定理求值：
+  \[
+    \frac1r+\frac1s+\frac1t=\frac{st+tr+rs}{rst}
+    =\frac{\frac53}{-\frac73}=-\frac57.\qedhere
+  \]
+\end{problemparts}
+\end{solution}
+
+多元\textbf{对称式}是指任意交换其中两个变量后都保持不变的式子。例如，$p^2r^2+r^2q^2+q^2p^2$ 是对称式，因为交换任意两个变量，所得式子都与原式相同。问题~\ref{prob:polyroot-ii-20} 的后两小题，都是用初等对称多项式（也就是对称和）表示对称式的例子。
+
+\begin{important}
+任意对称多项式都能用初等对称多项式表示，因此可以把初等对称多项式看作构成对称多项式的基本成分。
+\end{important}
+
+在节末练习中，你会继续练习用对称和表示对称多项式。现在，我们用韦达定理来处理几个更有挑战性的多项式问题。
+
+\begin{solution}{polyroot-ii-21}[方程 $x^3+ax+b=0$ 的一个根是 $1+2i$，其中 $a,b$ 为实数。求 $a$ 和 $b$。]
+因为这个三次多项式的系数都是实数，所以另外两个根中必有一个是 $1+2i$ 的共轭复数 $1-2i$。设第三个根为 $r$。因为 $x^3+ax+b$ 中 $x^2$ 的系数是 $0$，由韦达定理可知 $r+(1+2i)+(1-2i)=0$。因此，第三个根必为 $r=-[(1+2i)+(1-2i)]=-2$。
+
+现在再用韦达定理，得
+\begin{align*}
+  a&=(-2)(1+2i)+(-2)(1-2i)+(1+2i)(1-2i)=1,\\
+  b&=-(-2)(1+2i)(1-2i)=10.
+\end{align*}
+所以这个多项式是 $x^3+x+10$。（也可以先找出以 $1+2i$ 和 $1-2i$ 为根的二次多项式，再乘以 $x+2$，得到所求多项式。）\qedhere
+\end{solution}
+
+\begin{solution}{polyroot-ii-22}
+\emph{解法一：应用韦达定理。}展开所求的式子，对称和便显现出来了：
+\begin{align*}
+  (2-r)(2-s)(2-t)&=(4-2(r+s)+rs)(2-t)\\
+                 &=4(2-t)-2(r+s)(2-t)+rs(2-t)\\
+                 &=8-4t-4r+2rt-4s+2st+2rs-rst\\
+                 &=8-4(r+s+t)+2(rt+st+rs)-rst.
+\end{align*}
+由韦达定理，$r+s+t=-(-4)/2=2$，$rt+st+rs=3/2$，$rst=-(-9)/2=9/2$。因此，
+\begin{align*}
+  (2-r)(2-s)(2-t)&=8-4(r+s+t)+2(rt+st+rs)-rst\\
+                 &=8-8+3-\frac92=-\frac32.
+\end{align*}
+
+\emph{解法二：认出所求式子的形式。}所求的式子与多项式的因式分解形式很相似。因为 $f(x)$ 的首项系数为 $2$，所以
+\[
+  f(x)=2x^3-4x^2+3x-9=2(x-r)(x-s)(x-t),
+\]
+其中 $r,s,t$ 是 $f(x)$ 的根。令 $x=2$，等式最右边就出现了所求的式子，于是
+\[
+  2(2-r)(2-s)(2-t)=f(2)=2\cdot2^3-4\cdot2^2+3\cdot2-9=-3.
+\]
+因此，$(2-r)(2-s)(2-t)=-3/2$。\qedhere
+\end{solution}
+
+在前面两题中，除了运用韦达定理的方法，我们还给出了无须使用韦达定理的解法或关键步骤。
+
+\begin{warning}
+韦达定理常常很有用，也别忘了我们还有许多处理多项式的其他工具。
+\end{warning}
+
+\begin{solution}{polyroot-ii-23}
+这道题涉及多项式的根与系数，因此试用韦达定理。我们已经知道两个根的和，于是先考察四个根的总和。由韦达定理，
+\[
+  r_1+r_2+r_3+r_4=-6.
+\]
+因 $r_1+r_2=0$，有 $r_3+r_4=-6$。将此式与 $r_4-r_3=4$ 相加得 $2r_4=-2$，所以 $r_4=-1$，$r_3=-5$。但我们还不知道 $r_1$ 和 $r_2$，怎样求 $a$ 和 $c$ 呢？
+
+\begin{concept}
+解题遇到困难时，找找还有哪些信息没有用上。
+\end{concept}
+
+我们还没有用到 $x$ 的系数为 $-54$ 这个条件，就从这里入手。韦达定理给出
+\[
+  r_1r_2r_3+r_1r_2r_4+r_1r_3r_4+r_2r_3r_4=54.
+\]
+因为 $r_2=-r_1$，$r_4=-1$，$r_3=-5$，所以
+\[
+  5r_1^2+r_1^2+5r_1-5r_1=54.
+\]
+于是 $r_1^2=9$，也就是说，$r_1,r_2$ 分别为 $3,-3$，次序无关紧要。令 $r_1=3$、$r_2=-3$，现在可由韦达定理算出
+\[
+  a=r_1r_2+r_1r_3+r_1r_4+r_2r_3+r_2r_4+r_3r_4=-4
+\]
+和 $c=r_1r_2r_3r_4=-45$。注意，也可以巧用因式分解，再结合 $r_1+r_2=0$，更快地计算 $a$：
+\begin{align*}
+  a&=r_1r_2+r_1r_3+r_1r_4+r_2r_3+r_2r_4+r_3r_4\\
+   &=r_1r_2+r_1(r_3+r_4)+r_2(r_3+r_4)+r_3r_4\\
+   &=r_1r_2+(r_1+r_2)(r_3+r_4)+r_3r_4=-9+(0)(-6)+5=-4.\qedhere
+\end{align*}
+\end{solution}
+
+\begin{concept}
+把韦达定理同已知的多项式根或系数的信息结合起来，可以解决很多问题。
+\end{concept}
+
+\begin{solution}{polyroot-ii-24}
+韦达定理给出了几个关于多项式的根的等式。将它们与 $r_1+2r_2+3r_3=0$ 联立，得
+\begin{align*}
+  r_1+2r_2+3r_3&=0,\\
+  r_1+r_2+r_3&=2,\\
+  r_1r_2+r_1r_3+r_2r_3&=-11,\\
+  r_1r_2r_3&=-a.
+\end{align*}
+好家伙！四个方程，四个变量，其中只有两个方程是一次的。我们试着用前三个方程求 $r_1,r_2,r_3$，再用结果求 $a$。
+
+用第一个方程减去第二个方程，消去 $r_1$，得 $r_2+2r_3=-2$。所以 $r_2=-2-2r_3$。还可以用第一个方程减去第二个方程的两倍，将 $r_1$ 用 $r_3$ 表示。这样得到 $-r_1+r_3=-4$，所以 $r_1=4+r_3$。将 $r_1,r_2$ 的这两个表达式代入第三个方程，得只含 $r_3$ 的方程
+\[
+  (4+r_3)(-2-2r_3)+(4+r_3)(r_3)+(-2-2r_3)(r_3)=-11.
+\]
+化简得 $3r_3^2+8r_3-3=0$。将二次式分解为 $(r_3+3)(3r_3-1)$，得 $r_3=1/3$ 或 $r_3=-3$。当 $r_3=1/3$ 时，有 $r_1=13/3$、$r_2=-8/3$，且 $a=-r_1r_2r_3=104/27$。当 $r_3=-3$ 时，有 $r_1=1$、$r_2=4$，且 $a=-r_1r_2r_3=12$。\qedhere
+\end{solution}
+
+求解问题~\ref{prob:polyroot-ii-24} 中这个不寻常的方程组，关键一步是用 $r_3$ 表示 $r_1$ 和 $r_2$。这样就能构造一个只含一个变量的方程，求出该变量的值。
+
+\begin{concept}
+解方程组时，一个有用的方法是选定一个变量，用它表示其余所有变量，再代入得到只含这个变量的方程。
+\end{concept}
+
+\Exercises
+\begin{exercise}
+求方程 $3x^3-7x^2+2x-6=0$ 的根的乘积。
+\end{exercise}
+\begin{exercise}
+设 $p(x)=x^3-5x^2+12x-19$ 的根为 $a,b,c$。求 $\dfrac1{ab}+\dfrac1{bc}+\dfrac1{ca}$ 的值。
+\end{exercise}
+\begin{exercise}
+若 $x^3-t_1x+t_2$ 有两个因式 $x+2$ 和 $x-1$，求 $x^2-t_1x+t_2$ 的根。
+\end{exercise}
+\begin{exercise}
+设 $a,b$ 为实数，且方程 $x^3+ax^2-4x+b=0$ 的一个根是 $1+i$。求另外两个根。
+\end{exercise}
+\begin{exercise}
+设 $r,s,t,u$ 是 $f(x)=3x^4-x^3+2x^2+7x+2$ 的根，求 $(2+r)(2+s)(2+t)(2+u)$。
+\end{exercise}
+\begin{exercise}
+求使 $2x^3-9x^2+12x-k$ 有二重根的两个 $k$ 值。\ProblemSource{ARML}
+\end{exercise}
+\begin{exercise}*
+对某些实数 $a,b,c,d$，方程 $x^4+ax^3+bx^2+cx+d=0$ 有四个非实根。其中两个根的积是 $13+i$，另外两个根的和是 $3+4i$。求 $b$。\ProblemSource{AIME}
+\end{exercise}

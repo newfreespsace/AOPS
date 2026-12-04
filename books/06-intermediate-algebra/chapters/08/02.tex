@@ -1,3 +1,237 @@
-% 8.2 Nonreal Roots
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 239–244 页（PDF 第 258–263 页）。
+\Problems
+\begin{problem}{polyroot-ii-10}
+求下列两个多项式的根。
+\begin{problemparts}
+  \item $f(x)=x^3-2x^2+3x-18$
+  \item $g(x)=2x^4-8x^3-3x^2+22x-40$
+\end{problemparts}
+\end{problem}
 
+\begin{problem}{polyroot-ii-11}
+设 $p(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0$ 和 $q(x)=a_mx^m$ 都是实系数多项式。回顾一下，若 $z=c+di$，其中 $c,d$ 为实数，则 $\bar z=c-di$。
+\begin{problemparts}
+  \item 证明对一切复数 $z$，都有 $\overline{q(z)}=q(\bar z)$。
+  \item 证明对一切复数 $z$，都有 $\overline{p(z)}=p(\bar z)$。
+  \item 证明若 $p(z)=0$，则 $p(\bar z)=0$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-12}
+\begin{problemparts}
+  \item 求以 $1+i$ 为根的首一实系数二次多项式。
+  \item 求以 $-1+i$ 为根的首一实系数二次多项式。
+  \item 求次数最低的首一实系数多项式 $f(x)$，使 $f(1+i)=f(-1+i)=0$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-13}
+设 $f(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_0$，其中所有 $a_i$ 都是实数。这道题要证明：若 $r$ 是多项式 $f(x)$ 的非实二重根，则 $\bar r$ 也是 $f(x)$ 的二重根。
+\begin{problemparts}
+  \item 设 $r=c+di$。求一个能整除 $f(x)$ 的实系数二次多项式 $g(x)$（用 $c,d$ 表示）。
+  \item 证明 $f(x)$ 除以 $g(x)$ 所得的商具有实系数。
+  \item 证明 $\bar r$ 是 $f(x)$ 的二重根。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-14}
+证明任意非常数实系数多项式都能分解为实系数的一次或二次多项式的乘积。
+\end{problem}
+
+\begin{problem}{polyroot-ii-15}
+考虑方程 $c_4z^4+ic_3z^3+c_2z^2+ic_1z+c_0=0$，其中 $c_0,c_1,c_2,c_3,c_4$ 都是实常数。
+\begin{problemparts}
+  \item 求一个函数 $h$，使 $z=h(x)$ 代入上面的多项式后，得到一个关于 $x$ 的实系数四次多项式。
+  \item 若 $z=a+bi$ 是原方程的一个解，其中 $a,b$ 为实数，求 (a) 所得方程中与它对应的解 $x$。
+  \item (a) 所得方程还必有哪个 $x$ 值为解？
+  \item 证明 $z=-a+bi$ 是原方程的一个解。\ProblemSource{AHSME}
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polyroot-ii-10}
+\begin{problemparts}
+  \item 首先注意到，$f(x)$ 各项系数的符号交替出现，所以 $f(x)$ 没有负根。接着，用有理根定理寻找根，检验 $18$ 的因数是否为根。我们发现 $f(3)=0$，且
+  \[
+    f(x)=(x-3)(x^2+x+6).
+  \]
+  $x^2+x+6$ 不容易分解，于是改用求根公式，得 $x^2+x+6$ 的根为
+  \[
+    x=\frac{-1\pm i\sqrt{23}}2.
+  \]
+  因此，$f(x)$ 的三个根为 $3$ 和 $\dfrac{-1\pm i\sqrt{23}}2$。
+  \item 先找有理根。我们发现 $x+2$ 能整除 $g(x)$，得到
+  \[
+    g(x)=(x+2)(2x^3-12x^2+21x-20).
+  \]
+  继续寻找 $2x^3-12x^2+21x-20$ 的根。先注意到，各项系数的符号交替出现（且都不为 $0$），所以没有负根。于是检验可能的正根，最终发现 $x-4$ 是一个因式。用 $x-4$ 除 $2x^3-12x^2+21x-20$，得
+  \[
+    g(x)=(x+2)(x-4)(2x^2-4x+5).
+  \]
+  和 (a) 一样，用求根公式处理二次多项式，得它的根为
+  \[
+    x=\frac{4\pm 2i\sqrt6}{4}=1\pm\frac{i\sqrt6}2.
+  \]
+  因此，$g(x)$ 的四个根为 $-2$、$4$、$1-\dfrac{i\sqrt6}2$ 和 $1+\dfrac{i\sqrt6}2$。\qedhere
+\end{problemparts}
+\end{solution}
+
+咦，问题~\ref{prob:polyroot-ii-10} 中的两个多项式，非实根都成共轭对出现（也就是说，若 $a+bi$ 是根，则 $a-bi$ 也是根）。我们已经知道，实系数二次多项式的非实根必成共轭对。来看看能否为更高次的多项式证明类似的结论。
+
+回顾一下，我们用 $\bar z$ 表示复数 $z$ 的共轭复数。
+
+\begin{solution}{polyroot-ii-11}[设 $p(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0$ 和 $q(x)=a_mx^m$ 都是实系数多项式。
+\begin{problemparts}
+  \item 证明对一切复数 $z$，都有 $\overline{q(z)}=q(\bar z)$。
+  \item 证明对一切复数 $z$，都有 $\overline{p(z)}=p(\bar z)$。
+  \item 证明若 $p(z)=0$，则 $p(\bar z)=0$。
+\end{problemparts}]
+\begin{problemparts}
+  \item 在第 3 章，我们证明过，对于任意复数 $w,z$，都有 $\overline{wz}=\bar w\cdot\bar z$。利用这个关系以及 $a_m$ 是实数这一事实，得到
+  \[
+    \overline{a_mz^m}=\overline{a_m}\cdot\overline{z^m}=a_m\overline{z^m}.
+  \]
+  再注意到
+  \[
+    \overline{z^m}=\bar z\cdot\overline{z^{m-1}}
+    =\bar z\cdot\bar z\cdot\overline{z^{m-2}}
+    =\cdots=\underbrace{\bar z\cdot\bar z\cdots\bar z}_{m\text{ 个 }\bar z}
+    =\bar z^m,
+  \]
+  所以 $\overline{q(z)}=\overline{a_mz^m}=a_m\overline{z^m}=a_m\bar z^m=q(\bar z)$。
+  \item 在第 3 章，我们证明过，对于任意复数 $w,z$，都有 $\overline{w+z}=\bar w+\bar z$。结合 (a)，得
+  \begin{align*}
+    \overline{p(z)}
+    &=\overline{a_nz^n+a_{n-1}z^{n-1}+\cdots+a_1z+a_0}\\
+    &=\overline{a_nz^n}+\overline{a_{n-1}z^{n-1}}+\cdots+\overline{a_1z}+\overline{a_0}\\
+    &=a_n\bar z^n+a_{n-1}\bar z^{n-1}+\cdots+a_1\bar z+a_0\\
+    &=p(\bar z),
+  \end{align*}
+  这正是所要证明的。
+  \item 由 (b) 得 $p(\bar z)=\overline{p(z)}$。所以，若 $p(z)=0$，就有 $p(\bar z)=\overline{p(z)}=\bar0=0$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+设 $p(x)$ 是实系数多项式。若 $z$ 是 $p(x)$ 的根，则 $\bar z$ 也是 $p(x)$ 的根。换句话说，$p(x)$ 的非实根成共轭对出现。
+\end{important}
+
+有时，只知道一个多项式的部分根，就可以利用这个事实把它构造出来。
+
+\begin{solution}{polyroot-ii-12}[求次数最低的首一实系数多项式 $f(x)$，使 $f(1+i)=f(-1+i)=0$。]
+实系数多项式的非实根成共轭对，所以 $1\pm i$ 和 $-1\pm i$ 都是 $f(x)$ 的根。因此，$f$ 至少是四次的。
+
+我们可以直接求四个一次因式的乘积，让四个已知的根各对应一个因式。不过，先找以给定的数为根的二次多项式更容易。$1+i$ 和 $1-i$ 的和是 $2$，积 $(1+i)(1-i)$ 也等于 $2$。所以由韦达定理，以 $1\pm i$ 为根的一个二次多项式是
+\[
+  x^2-2x+2.
+\]
+同样，$(-1+i)+(-1-i)=-2$，$(-1+i)(-1-i)=2$，所以以 $-1\pm i$ 为根的一个二次多项式是
+\[
+  x^2+2x+2.
+\]
+这两个二次多项式的乘积以 $f(x)$ 的所有已知根为根。相乘得
+\[
+  (x^2-2x+2)(x^2+2x+2)=x^4+4.
+\]
+所得多项式是四次的，因此 $f(x)=x^4+4$ 就是所求多项式。\qedhere
+\end{solution}
+
+到目前为止，我们遇到的每一个实系数多项式都可以分解为实系数一次和二次因式的乘积。接下来的两道题将证明，所有实系数多项式都可以这样做。
+
+\begin{solution}{polyroot-ii-13}[设 $f(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_0$，其中所有 $a_i$ 都是实数。证明若 $r$ 是多项式 $f(x)$ 的非实二重根，则 $\bar r$ 也是 $f(x)$ 的二重根。]
+设 $r=c+di$ 是 $f(x)$ 的根。因为 $r$ 是非实数，所以 $d\ne0$。由于 $f(x)$ 的系数都是实数，$\bar r=c-di$ 也必是 $f(x)$ 的根，并且因 $d\ne0$ 而有 $r\ne\bar r$。因此，$x-r$ 和 $x-\bar r$ 都是 $f(x)$ 的因式，所以存在多项式 $q(x)$，使得
+\[
+  f(x)=(x-r)(x-\bar r)q(x).
+\]
+把 $(x-r)(x-\bar r)$ 用 $c,d$ 表示，得
+\[
+  (x-r)(x-\bar r)=x^2-(r+\bar r)x+r\cdot\bar r=x^2-2cx+c^2+d^2,
+\]
+所以
+\[
+  f(x)=(x^2-2cx+c^2+d^2)q(x).
+\]
+换句话说，$q(x)$ 是 $f(x)$ 除以这个实系数二次多项式所得的商。这意味着 $q(x)$ 的系数都是实数。（想一想第 6.2 节中多项式除法的过程，就能明白为什么。）
+
+已知 $r$ 是 $f(x)$ 的二重根，所以 $x-r$ 必须在 $f(x)$ 的因式分解中出现两次。在 $f(x)=(x-r)(x-\bar r)q(x)$ 中，目前只写出了一个 $x-r$，于是 $q(x)$ 必须再提供一个 $x-r$ 因式。因此，$r$ 是 $q(x)$ 的根。由于 $q(x)$ 的系数都是实数，而 $r$ 为非实数，所以 $\bar r$ 也是 $q(x)$ 的根。因此，$x-\bar r$ 是 $q(x)$ 的一个因式，这意味着 $\bar r$ 是 $f(x)$ 的二重根。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}上述论证说明 $\bar r$ 的重数至少为 $2$。交换 $r$ 与 $\bar r$ 同样推理，若 $\bar r$ 的重数大于 $2$，则 $r$ 的重数也会大于 $2$。因此 $\bar r$ 恰为二重根。\par}
+
+\begin{solution}{polyroot-ii-14}
+设 $p(x)$ 是 $n$ 次实系数多项式，其中 $n$ 为正整数。由代数基本定理，$p$ 恰有 $n$ 个复数根。设这些根为 $r_1,r_2,\ldots,r_n$，则
+\begin{equation}
+  p(x)=c(x-r_1)(x-r_2)\cdots(x-r_n),
+  \label{eq:polyroot-ii-factorization}
+\end{equation}
+其中 $c$ 是某个非零实常数。
+
+如果 $r_i$ 是实数，那么 $x-r_i$ 就是一个实系数一次因式。否则，$r_i$ 是非实数，而 $p(x)$ 的系数都是实数，所以 $\bar r_i$ 也是 $p(x)$ 的根。这意味着 $x-\bar r_i$ 也是式 \eqref{eq:polyroot-ii-factorization} 中 $p$ 的一个一次因式。令 $r_i=a+bi$，则 $\bar r_i=a-bi$，且
+\begin{align*}
+  (x-r_i)(x-\bar r_i)&=x^2-(r_i+\bar r_i)x+r_i\bar r_i\\
+                     &=x^2-2ax+a^2+b^2.
+\end{align*}
+因为 $2a$ 和 $a^2+b^2$ 都是实数，所以这个二次多项式的系数也都是实数。看来，我们可以把 $p(x)$ 中系数含非实数的一次因式两两配对，得到实系数的二次因式。
+
+不过，现在还不能断定所有以非实数为根的一次因式都能这样配对！例如，假设 $f(x)$ 含因式 $(x+i)^2$ 和 $x-i$。按上面的做法，可以让两个 $x+i$ 中的任意一个与 $x-i$ 配对，得到一个实系数二次因式。可是，两个 $x+i$ 无法与同一个 $x-i$ 配对。一旦将 $x+i$ 和 $x-i$ 配成一对，就会「剩下」一个 $x+i$。所以，仅仅知道有非实根 $r_i$ 的一次因式 $x-r_i$ 总有对应因式 $x-\bar r_i$ 还不够，我们还要留意重数。
+
+\begin{warning}
+当心特殊情形。
+\end{warning}
+
+这就用上了问题~\ref{prob:polyroot-ii-13} 的结论。我们已证明，若实系数多项式有一个非实二重根，则其共轭复数也是二重根。类似地，可以证明：若实系数多项式的一个非实根的重数是 $k$（也就是说，它在根中出现 $k$ 次），那么它的共轭复数的重数也是 $k$。这样，以非实数为根的一次因式就可以两两配对，没有此类因式「剩下」。
+
+还差最后一步。到目前为止，我们只说明了 $p(x)$ 能写成某个非零常数与若干实系数一次、二次式的乘积。还得处理这个常数。好在这很容易。若有实根 $r_i$，可以把常数并入相应的一次式，写成 $c(x-r_i)=cx-cr_i$。也可以用同样的方法把常数并入某个二次式。
+
+所以，每个实系数多项式都能写成实系数的一次和二次式的乘积。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}解答末句的「每个」沿用题设，指每个非常数实系数多项式。\par}
+
+\begin{solution}{polyroot-ii-15}[设 $z=a+bi$ 是多项式方程
+\[
+  c_4z^4+ic_3z^3+c_2z^2+ic_1z+c_0=0
+\]
+的一个解，其中 $c_0,c_1,c_2,c_3,c_4,a,b$ 是实常数。证明 $-a+bi$ 也是一个解。\ProblemSource{AHSME}]
+设 $g(z)=c_4z^4+ic_3z^3+c_2z^2+ic_1z+c_0$。$g(z)$ 的系数并非全为实数，所以无法断定它的非实根成共轭对。对于系数含非实数的多项式的根，我们所知不多，因此希望把 $g(z)$ 和某个实系数多项式联系起来。如果有了这样的多项式，至少可以知道它的非实根是成共轭对的。
+
+注意到虚数系数出现在 $z$ 的奇数次幂前面，因此，令 $z=xi$，所得的关于 $x$ 的多项式各项系数均为实数：
+\[
+  g(xi)=c_4x^4+c_3x^3-c_2x^2-c_1x+c_0.
+\]
+
+找到了！现在，我们已经把 $g(z)$ 和一个实系数多项式联系起来了。令
+\[
+  f(x)=g(xi)=c_4x^4+c_3x^3-c_2x^2-c_1x+c_0
+\]
+并考察 $f(x)$ 的根。已知 $g(a+bi)=0$。因为 $f(x)=g(xi)$，所以当 $xi=a+bi$ 时，$f(x)=0$。解得 $x=(a+bi)/i=b-ai$，于是 $f(b-ai)=g((b-ai)i)=g(a+bi)=0$。由于 $f(b-ai)=0$，且 $f(x)$ 的系数都是实数，可知 $\overline{b-ai}=b+ai$ 也是 $f(x)$ 的一个根。现在，当 $x=b+ai$ 时，$g(xi)=f(x)=0$，所以当 $z=(b+ai)i=-a+bi$ 时，$g(z)=0$，这正是所要证明的。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}引导题 (a) 所说的「四次」要求 $c_4\ne0$。即使 $c_4=0$，上述关于根的结论也仍然成立。\par}
+
+\Exercises
+\begin{exercise}
+求 $g(x)=2x^3+5x^2+15x+18$ 的所有根。
+\end{exercise}
+\begin{exercise}
+求 $f(t)=2t^4-23t^2+27t-36$ 的所有根。
+\end{exercise}
+\begin{exercise}
+设 $g(x)$ 是实系数多项式，满足 $g(2+i)=g(3+i)=0$，且 $\deg g\le4$。求除 $2+i$ 与 $3+i$ 之外 $g$ 的所有可能的根。
+\end{exercise}
+\begin{exercise}
+证明一个有实根的实系数四次多项式必有另一个实根（两根可以相同）。
+\end{exercise}
+\begin{exercise}
+利用问题~\ref{prob:polyroot-ii-12} 中求得的 $x^4+4$ 的根，求 $-1$ 的四个四次方根。换句话说，找出四次幂等于 $-1$ 的四个数。
+\end{exercise}
+\begin{exercise}*
+一个首一整系数四次多项式有两个实零点，且都是整数。下列哪个数也可能是它的零点？
+\[
+  \frac{1+i\sqrt{11}}2,\quad \frac{1+i}{2},\quad \frac12+i,\quad
+  1+\frac i2,\quad \frac{1+i\sqrt{13}}2.
+\]
+\ProblemSource{AMC 12}\enspace\mbox{\textbf{提示：}101}
+\end{exercise}
+\begin{exercise}*
+求满足 $x^4+5x^2+4x+5=0$ 的所有 $x$。\enspace\mbox{\textbf{提示：}112}
+\end{exercise}

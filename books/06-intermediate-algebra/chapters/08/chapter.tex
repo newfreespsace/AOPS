@@ -1,11 +1,18 @@
-% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
-\AlgebraChapter{Polynomial Roots Part II}
+\begingroup
+\AlgebraChineseLabels
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch08/banner}
+\makeatletter
+\let\algebra@chaptergrid\PolynomialRootsSecondBanner
+\makeatother
+\AlgebraChapter[][教育的根是苦的，果实却是甜的。\enspace\textup{——亚里士多德}]{多项式的根（下）}
 \input{chapters/08/00-introduction}
 
-\AlgebraSection{Irrational Roots}{chapters/08/01}
-\AlgebraSection{Nonreal Roots}{chapters/08/02}
-\AlgebraSection{Vieta's Formulas}{chapters/08/03}
-\AlgebraSection{Using Roots to Make Equations}{chapters/08/04}
-\AlgebraSection{Summary}{chapters/08/05}
+\AlgebraSection{无理根}{chapters/08/01}
+\AlgebraSection{非实根}{chapters/08/02}
+\AlgebraSection{韦达定理}{chapters/08/03}
+\AlgebraSection{由根构造方程}{chapters/08/04}
+\AlgebraSection{小结}{chapters/08/05}
 
 \input{chapters/08/chapter-end}
+\endgroup

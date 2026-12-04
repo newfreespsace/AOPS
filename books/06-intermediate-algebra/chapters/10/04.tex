@@ -1,3 +1,485 @@
-% 10.4 Geometric Series
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 302–313 页（PDF 第 321–332 页）。
+\input{figures/ch10/partial-sums}
 
+\begin{definitions}
+等比数列各项相加所成的级数叫作\textbf{等比级数}。
+\end{definitions}
+
+例如，$4+8+16+32+64$ 是等比级数。本节还要讨论\textbf{无穷等比级数}，即有无穷多项的等比级数。例如，首项为 $1$、公比为 $\frac12$ 的无穷等比级数是
+\[
+  1+\frac12+\frac14+\frac18+\cdots,
+\]
+其中「$\cdots$」表示级数无限延续下去。
+
+\Problems
+\begin{problem}{seq-19}
+本题要用 $a,r,n$ 表示和 $S=a+ar+ar^2+\cdots+ar^{n-1}$，其中 $r\ne1$。
+\begin{problemparts}
+  \item 用什么式子乘 $S$ 的表达式，能得到一个与 $S$ 有许多相同项的级数？
+  \item 用 $a,r,n$ 表示 $S$。
+  \item 说明 (b) 的结果与前面某一章讨论过的一种因式分解方法有何联系。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-20}
+已知 $3^8=6561$。求等比级数 $1+3+9+27+\cdots+2187$ 的和。
+\end{problem}
+
+\begin{problem}{seq-21}
+将下列各式的商写成一个多项式：
+\[
+  \frac{(t^2+t+1)(t^{12}+t^9+t^6+t^3+1)}{t^{10}+t^5+1}.
+\]
+\ProblemSource{Mandelbrot}
+\end{problem}
+
+\begin{problem}{seq-22}
+本题学习怎样求无穷等比级数
+\[
+  \frac12+\frac14+\frac18+\frac1{16}+\cdots
+\]
+的和。先设 $S=\frac12+\frac14+\frac18+\frac1{16}+\cdots+\frac1{2^n}$。
+\begin{problemparts}
+  \item 说明为什么 $S$ 不可能大于 $1$。
+  \item 将 $S$ 乘以哪个数，能得到一个几乎所有项都与 $S$ 相同的级数？
+  \item 利用 (b) 说明为什么 $S=1-\frac1{2^n}$。
+  \item 分别取 $n=5$、$n=10$、$n=20$，求 $S$。（这次可以用计算器！）
+  \item 利用 (c) 和 (d) 说明为什么 $\frac12+\frac14+\frac18+\frac1{16}+\cdots=1$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-23}
+求首项为 $a$、公比为 $r$ 的无穷等比级数的和的公式，其中 $|r|<1$。为什么必须有 $|r|<1$ 这一限制？
+\end{problem}
+
+\begin{problem}{seq-24}
+求 $4-\dfrac83+\dfrac{16}9-\dfrac{32}{27}+\cdots$ 的和。
+\end{problem}
+
+\begin{problem}{seq-25}
+求所有第二项为 $4$、和为 $18$ 的无穷等比级数。
+\end{problem}
+
+\begin{problem}{seq-26}
+等比级数 $a+ar+ar^2+ar^3+\cdots$ 的和为 $15$，等比级数 $a+ar^2+ar^4+ar^6+\cdots$ 的和为 $9$。求等比级数 $a+ar^3+ar^6+ar^9+\cdots$ 的和。
+\end{problem}
+
+\begin{problem}{seq-27}
+$n$ 个数成等比。设 $P$ 为它们的乘积，$S$ 为它们的和，$S'$ 为它们的倒数之和。本题要用 $S,S',n$ 表示 $P$。\ProblemSource{AHSME}
+\begin{problemparts}
+  \item 设首项为 $a$，公比为 $r$。用 $a,r,n$ 表示 $P,S,S'$。
+  \item 结合 (a) 中的表达式，用 $S,S'$ 表示 $P$。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{seq-19}[用 $a,r,n$ 表示等比级数 $a+ar+ar^2+\cdots+ar^{n-1}$ 的和，其中 $r\ne1$。]
+令级数的和为 $S$，希望可以用与推导等差级数求和公式类似的办法：
+\[
+  S=a+ar+ar^2+\cdots+ar^{n-1}.
+\]
+此处简单地将级数倒过来与原级数相加，并不能得到答案。不过，把级数乘以 $r$，就会得到另一个与 $S$ 有许多相同项的级数：
+\[
+  \begin{array}{r@{\;=\;}r@{\;}c@{\;}l@{\;}l@{\;}l@{\;}l@{\;}l}
+    rS&&&ar&{}+ar^2&{}+\cdots&{}+ar^{n-1}&{}+ar^n,\\
+    S&a&+&ar&{}+ar^2&{}+\cdots&{}+ar^{n-1}.&
+  \end{array}
+\]
+用第一式减去第二式，大部分项相互抵消，剩下
+\[
+  rS-S=ar^n-a,
+\]
+即 $S(r-1)=a(r^n-1)$。两边除以 $r-1$，得到公式 $S=a(r^n-1)/(r-1)$。为避免除以 $0$，必须要求 $r\ne1$。若一个 $n$ 项等比级数的公比 $r=1$，它就由 $n$ 个首项组成。因此若首项为 $a$，其和就是 $an$。
+
+\begin{important}
+首项为 $a$、公比为 $r$（$r\ne1$）的 $n$ 项等比级数的和为
+\[
+  \frac{a(r^n-1)}{r-1}.
+\]
+\end{important}
+也可以提取整个级数的公因式 $a$ 来得到这个公式：
+\[
+  a+ar+ar^2+\cdots+ar^{n-1}=a(r^{n-1}+r^{n-2}+\cdots+r^2+r+1).
+\]
+我们认出 $r^{n-1}+r^{n-2}+\cdots+r^2+r+1$ 是 $r^n-1$ 的一个因式：
+\[
+  r^n-1=(r-1)(r^{n-1}+r^{n-2}+\cdots+r^2+r+1).
+\]
+两边除以 $r-1$，得到 $r^{n-1}+r^{n-2}+\cdots+r^2+r+1=(r^n-1)/(r-1)$。于是
+\[
+  a+ar+ar^2+\cdots+ar^{n-1}
+  =a(r^{n-1}+r^{n-2}+\cdots+r^2+r+1)=\frac{a(r^n-1)}{r-1}.\qedhere
+\]
+\end{solution}
+
+\begin{solution}{seq-20}
+直接应用刚求得的公式：
+\[
+  1+3+3^2+\cdots+3^7=\frac{1(3^8-1)}{3-1}=\frac{6561-1}2=3280.\qedhere
+\]
+\end{solution}
+
+\begin{solution}{seq-21}
+可以把分子乘开，再费力地用长除法除以分母。不过，每个因式都是等比级数，也许能用等比级数的知识避开长除法。把 $t^2+t+1$ 写成 $1+t+t^2$，可以认出这是首项为 $1$、公比为 $t$ 的等比级数，所以
+\[
+  1+t+t^2=\frac{1(t^3-1)}{t-1}=\frac{t^3-1}{t-1}.
+\]
+注意到 $t^2+t+1$ 是 $t^3-1$ 的一个因式，也能得到这个关系。
+
+同样，$1+t^3+t^6+t^9+t^{12}$ 是首项为 $1$、公比为 $t^3$ 的等比级数，而 $1+t^5+t^{10}$ 是首项为 $1$、公比为 $t^5$ 的等比级数。因此，
+\begin{align*}
+  1+t^3+t^6+t^9+t^{12}&=\frac{1((t^3)^5-1)}{t^3-1}=\frac{t^{15}-1}{t^3-1},\\
+  1+t^5+t^{10}&=\frac{1((t^5)^3-1)}{t^5-1}=\frac{t^{15}-1}{t^5-1}.
+\end{align*}
+这些新式子有许多公因式，看来可以约掉不少：
+\begin{align*}
+  \frac{(t^2+t+1)(t^{12}+t^9+t^6+t^3+1)}{t^{10}+t^5+1}
+  &=\frac{\dfrac{t^3-1}{t-1}\cdot\dfrac{t^{15}-1}{t^3-1}}
+          {\dfrac{t^{15}-1}{t^5-1}}\\
+  &=\frac{(t^3-1)(t^{15}-1)(t^5-1)}{(t^{15}-1)(t-1)(t^3-1)}\\
+  &=\frac{t^5-1}{t-1}=\frac{(t-1)(t^4+t^3+t^2+t+1)}{t-1}\\
+  &=t^4+t^3+t^2+t+1.
+\end{align*}
+注意，若 $t=1$，上面好几步都会除以 $0$。所以这个解法只证明了 $t\ne1$ 时原式等于 $t^4+t^3+t^2+t+1$。当 $t=1$ 时，原式等于 $(3)(5)/3=5$，而 $t^4+t^3+t^2+t+1=5$。因此，$t=1$ 时两式也确实相等。\qedhere
+\end{solution}
+
+\begin{concept}
+当 $x\ne0$ 且 $x\ne y$ 时，分解式
+\[
+  x^n-y^n=(x-y)(x^{n-1}+x^{n-2}y+x^{n-3}y^2+\cdots+xy^{n-2}+y^{n-1})
+\]
+等价于对首项为 $x^{n-1}$、公比为 $y/x$ 的等比级数求和得到的关系：
+\begin{align*}
+  &x^{n-1}+x^{n-2}y+x^{n-3}y^2+\cdots+xy^{n-2}+y^{n-1}\\
+  &\quad=\frac{x^{n-1}((y/x)^n-1)}{y/x-1}
+  =\frac{y^n/x-x^{n-1}}{y/x-1}
+  =\frac{y^n-x^n}{y-x}=\frac{x^n-y^n}{x-y}.
+\end{align*}
+\end{concept}
+
+遇到本身是等比级数的多项式时，最常用到这个关系，例如 $t^2+t+1$、$t^{10}+t^5+1$ 或 $t^{12}+t^9+t^6+t^3+1$。
+
+有些等比级数永不结束，称为\textbf{无穷等比级数}。尽管这些级数有无穷多项，我们仍然可以求出其中某些级数的和。
+
+\begin{solution}{seq-22}[求无穷等比级数 $\dfrac12+\dfrac14+\dfrac18+\cdots$ 的和。]
+可以把这个级数想象成从数轴上的 $0$ 出发，向右先走 $\frac12$，再走 $\frac14$，接着走 $\frac18$，如此继续。第一步走了 $\frac12$，也就是从 $0$ 到 $1$ 的一半距离，因此还差 $\frac12$ 才到 $1$。下一步走 $\frac14$，走完从 $\frac12$ 到 $1$ 的一半距离。这时到达 $\frac34$，离 $1$ 还有 $\frac14$。再走 $\frac18$，走完从 $\frac34$ 到 $1$ 的一半距离。照这样走下去，每步都使我们与 $1$ 的距离减半。
+
+\begin{center}
+  \PositiveRatioPartialSums
+\end{center}
+
+由于每一步只是把与 $1$ 的距离减半，看起来我们总是差一点到 $1$，当然更不可能超过 $1$。
+
+看来级数
+\[
+  \frac12+\frac14+\frac18+\cdots
+\]
+总也到不了 $1$。可它究竟等于几呢？
+
+要回答这个问题，先从我们熟悉的有穷等比级数入手。
+
+\begin{concept}
+遇到难题时，试着将它与一个你会解的类似问题作比较。
+\end{concept}
+
+不妨先试着求和
+\[
+  S(n)=\frac12+\frac14+\frac18+\frac1{16}+\cdots+\frac1{2^{n-1}}+\frac1{2^n}
+\]
+的表达式。这是一个首项为 $\frac12$、公比为 $\frac12$、共有 $n$ 项的有穷等比级数，可以用前面的公式求出它的闭式：
+\[
+  S(n)=\frac{\frac12((\frac12)^n-1)}{\frac12-1}
+      =\frac{\frac12((\frac12)^n-1)}{-\frac12}=1-\frac1{2^n}.
+\]
+现在，可以很容易地计算出不同 $n$ 对应的 $S(n)$。下表列出几个值，最后两个是近似值。
+
+\begin{center}
+\begin{tabular}{r|l}
+  $n$ & $S(n)$\\\hline
+  $1$ & $0.5$\\
+  $5$ & $0.96875$\\
+  $10$ & $0.9990234$\\
+  $20$ & $0.9999990$
+\end{tabular}
+\end{center}
+
+可见，$n$ 越大，$S(n)$ 越接近 $1$。来看看为什么。因为
+\[
+  S(n)=1-\frac1{2^n},
+\]
+所以 $S(n)$ 不可能大于 $1$。不过，$n$ 越大，$\frac1{2^n}$ 就越接近 $0$，因而 $S(n)$ 越接近 $1$。
+
+若说「$n$ 是无穷的」，意思是级数永不结束，于是回到了原来的无穷级数：
+\[
+  \frac12+\frac14+\frac18+\frac1{16}+\cdots.
+\]
+而且，当「$n$ 是无穷的」时，$\frac1{2^n}$ 的值为 $0$，所以 $S(n)=1-\frac1{2^n}$ 等于 $1$。因此，
+\[
+  \frac12+\frac14+\frac18+\cdots=1.
+\]
+这里省略了「$n$ 是无穷的」究竟是什么意思的一些细节，但这样的说明可以帮助你直观地理解为什么这个无穷级数的和是有限的。
+
+\begin{sidenote}
+省略的细节属于微积分的入门内容。以后学习\textbf{极限}这个数学概念时，你会更深入地了解这些细节。
+\end{sidenote}
+
+一旦知道这个无穷级数的和是有限的，就能用问题~\ref{prob:seq-19} 中同样的变形，更快地算出它的和。
+
+设这个无穷等比级数等于 $T$。将 $T$ 乘以 $1/2$，得到的级数每一项都与 $T$ 中的一项相同：
+\[
+  \begin{array}{r@{\;=\;}c@{\;}c@{\;}c@{\;}c}
+    T&\frac12&{}+\frac14&{}+\frac18&{}+\cdots,\\[4pt]
+    \dfrac T2&&\frac14&{}+\frac18&{}+\cdots.
+  \end{array}
+\]
+用第一式减去第二式，得到 $T/2=1/2$。其他项全抵消了！所以 $T=1$。\qedhere
+\end{solution}
+
+研究这个无穷级数时，一个关键步骤是考察它的前面有限项的和。级数前面一部分项的和叫作\textbf{部分和}。例如，$\frac12+\frac14$、$\frac12+\frac14+\frac18$ 和 $\frac12+\frac14+\frac18+\frac1{16}$ 都是无穷等比级数 $\frac12+\frac14+\frac18+\cdots$ 的部分和。
+
+\begin{concept}
+研究一个无穷级数的部分和，常能让我们更深入地了解这个级数。
+\end{concept}
+
+接下来求无穷等比级数的求和公式。
+
+\begin{solution}{seq-23}
+我们要求
+\[
+  a+ar+ar^2+ar^3+\cdots
+\]
+的和。参照上一题，令 $T(n)$ 为有穷级数
+\[
+  T(n)=a+ar+ar^2+ar^3+\cdots+ar^{n-1}.
+\]
+这个有穷等比级数的首项为 $a$、公比为 $r$、项数为 $n$，所以用有穷等比级数的求和公式可得
+\[
+  T(n)=\frac{ar^n-a}{r-1}=\frac{ar^n}{r-1}-\frac a{r-1}.
+\]
+
+与前面一样，想想 $n$ 趋于无穷时 $T(n)$ 的变化，就能求出无穷级数的和。当 $|r|<1$ 时，$n$ 趋于无穷，$r^n$ 就趋于 $0$。无论 $r$ 多接近 $1$，都是如此。（拿出计算器，算算 $0.999^{1000000}$。）所以当 $|r|<1$ 且 $n$ 趋于无穷时，$\frac{ar^n}{r-1}$ 趋于 $0$，于是
+\[
+  a+ar+ar^2+ar^3+\cdots=\frac{-a}{r-1}=\frac a{1-r}.
+\]
+若 $r=1$，无穷级数就是 $a+a+a+\cdots$，显然求不出它的和。若 $r>1$，那么随着 $n$ 增大，$r^n$ 越来越大，$T(n)$ 或不断增大（$a>0$），或不断减小（$a<0$）。这两种情形都称为级数\textbf{发散}，它没有有限的和。
+
+\begin{sidenote}
+若 $r=-1$，情况又不同。这时，无穷级数为
+\[
+  a-a+a-a+a-a+a-a+\cdots.
+\]
+前两项的和为 $0$，前三项的和为 $a$。前四项的和又为 $0$，前五项的和为 $a$。所以，取偶数项时和为 $0$，取奇数项时和为 $a$。但无穷级数的项数既非偶数也非奇数。
+
+这个级数的和无法定义，我们把这样的级数叫作不定级数。
+
+若 $r<-1$，会遇到类似的问题。加的项越来越多时，和在远小于 $0$ 和远大于 $0$ 之间来回变化。因此，甚至连和是正是负都无法确定，更无法求出它的值。
+\end{sidenote}
+
+一旦知道无穷级数有和，就可以用前面那道题解答末尾的简便方法。令无穷级数等于 $S$：
+\[
+  S=a+ar+ar^2+ar^3+\cdots.
+\]
+两边乘以 $r$，得到一个每一项都能在 $S$ 中找到的级数：
+\[
+  \begin{array}{r@{\;=\;}c@{\;}c@{\;}c@{\;}c@{\;}c}
+    S&a&{}+ar&{}+ar^2&{}+ar^3&{}+\cdots,\\
+    rS&&ar&{}+ar^2&{}+ar^3&{}+\cdots.
+  \end{array}
+\]
+两式相减，右边几乎所有项都抵消了，只剩
+\[
+  S-rS=a.
+\]
+提取 $S$，再除以 $1-r$，得到如下结论：
+
+\begin{important}
+首项为 $a$、公比为 $r$ 且 $|r|<1$ 的无穷等比级数的和为
+\[
+  \frac a{1-r}.
+\]
+\end{important}
+
+\begin{concept}
+无穷等比级数的求和公式很方便，但更要留意推导公式的方法。后面还会用到这种方法，忘了公式时也可以随时用它重新推导。
+\end{concept}
+
+如前所见，必须加上限制 $|r|<1$，否则等比级数无法求和。能够求得有限和的无穷级数叫作\textbf{收敛级数}，也说这个级数\textbf{收敛}。反之，不收敛的无穷级数，例如 $1+2+4+8+16+\cdots$，叫作\textbf{发散级数}，也说这个级数\textbf{发散}。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}讨论 $|r|\ge1$ 时的发散，以 $a\ne0$ 为前提。若 $a=0$，各项都是 $0$，级数的和为 $0$。原文的「不定级数」在通常的级数理论中也属于发散级数。\par}
+
+来试试新公式。
+
+\begin{solution}{seq-24}
+这个无穷等比级数的首项为 $4$。公比就是第二项与首项的比，即
+\[
+  \frac{-\frac83}{4}=-\frac23.
+\]
+首项为 $4$，而公比的绝对值小于 $1$，所以可以用公式求得
+\[
+  4-\frac83+\frac{16}9-\frac{32}{27}+\cdots
+  =\frac4{1-(-\frac23)}=\frac4{\frac53}=\frac{12}5.\qedhere
+\]
+\end{solution}
+
+在问题~\ref{prob:seq-22} 中，我们用图说明了公比为正的无穷等比级数怎样逐项相加。下图展示了问题~\ref{prob:seq-24} 中公比为负的级数的前几项怎样相加。
+
+\begin{center}
+  \NegativeRatioPartialSums
+\end{center}
+
+上方第一条长虚线箭头表示首项 $4$。之后每条虚线箭头都表示加上级数的下一项。例如，$4$ 后面的一项是 $-\frac83$，对应下方最长的箭头。加的项越来越多时，部分和越来越接近 $\frac{12}5$。每加上一个正项，和就略大于 $\frac{12}5$。每加上一个负项，和就略小于 $\frac{12}5$。无论加的是正项还是负项，都会更接近 $\frac{12}5$。
+
+\begin{solution}{seq-25}
+设首项为 $a$、公比为 $r$。因为第二项是 $4$，和是 $18$，有方程组
+\[
+  ar=4,\qquad \frac a{1-r}=18.
+\]
+第二个方程两边乘 $1-r$，得 $a=18-18r$。由第一个方程得 $a=4/r$。令这两个表达式相等，得 $18-18r=4/r$。整理得 $9r^2-9r+2=0$，解得 $r=1/3$ 或 $r=2/3$。若 $r=1/3$，则 $a=12$，级数为
+\[
+  12+4+\frac43+\frac49+\cdots.
+\]
+若 $r=2/3$，则 $a=4/r=6$，级数为
+\[
+  6+4+\frac83+\frac{16}9+\cdots.
+\]
+利用无穷等比级数的求和公式，可以很快验证两个级数的和都等于 $18$，符合题意。\qedhere
+\end{solution}
+
+\begin{solution}{seq-26}[若 $a+ar+ar^2+ar^3+\cdots=15$ 且 $a+ar^2+ar^4+ar^6+\cdots=9$，求等比级数 $a+ar^3+ar^6+ar^9+\cdots$ 的和。]
+题目给出的两个级数都是无穷等比级数，公比分别是 $r$ 和 $r^2$。对两者应用无穷等比级数的求和公式，得
+\[
+  \frac a{1-r}=15,\qquad \frac a{1-r^2}=9.
+\]
+解这个方程组有多种方法。也许最直接的方法是把第二个方程左边的分母分解：
+\[
+  \frac a{(1+r)(1-r)}=9.
+\]
+已知 $a/(1-r)=15$，所以
+\[
+  9=\frac a{(1+r)(1-r)}=\frac a{1-r}\cdot\frac1{1+r}=15\cdot\frac1{1+r}.
+\]
+解 $9=15/(1+r)$ 得 $r=2/3$。从 $a/(1-r)=15$ 得 $a=15(1-r)=5$，所以
+\[
+  a+ar^3+ar^6+ar^9+\cdots=\frac a{1-r^3}=\frac5{1-(\frac23)^3}=\frac{135}{19}.\qedhere
+\]
+\end{solution}
+
+\begin{solution}{seq-27}[设 $P$ 为成等比的 $n$ 个数的乘积，$S$ 为它们的和，$S'$ 为它们的倒数之和。用 $S,S',n$ 表示 $P$。\ProblemSource{AHSME}]
+乍一看，$P,S,S',n$ 似乎没有什么简单关系。为了寻找这样的关系，沿用处理等比数列的常用方法，设首项为 $a$、公比为 $r$。接着用 $a,r,n$ 写出题中的各个量。先处理 $n$ 项的乘积：
+\[
+  P=a\cdot ar\cdot ar^2\cdots ar^{n-2}\cdot ar^{n-1}.
+\]
+因为共有 $n$ 项，乘积等于 $a^n$ 乘上所有 $r$ 的幂：
+\[
+  P=a\cdot ar\cdot ar^2\cdots ar^{n-2}\cdot ar^{n-1}
+   =a^n r^{1+2+3+\cdots+(n-1)}=a^n r^{n(n-1)/2}.
+\]
+我们也知道怎样把 $S$ 写成闭式：
+\[
+  S=a+ar+ar^2+\cdots+ar^{n-1}=\frac{a(r^n-1)}{r-1}.
+\]
+求 $S'$ 的闭式稍难一些。先提取公因式：
+\[
+  S'=\frac1a+\frac1{ar}+\frac1{ar^2}+\cdots+\frac1{ar^{n-1}}
+    =\frac1a\left(1+\frac1r+\frac1{r^2}+\cdots+\frac1{r^{n-1}}\right).
+\]
+右边括号里是首项为 $1$、公比为 $1/r$ 的等比级数，因此
+\[
+  S'=\frac1a\left(1+\frac1r+\frac1{r^2}+\cdots+\frac1{r^{n-1}}\right)
+    =\frac1a\cdot\frac{(1/r)^n-1}{1/r-1}.
+\]
+这个式子不太好看，不过稍作代数变形，就可以写得简洁得多：
+\begin{align*}
+  S'&=\frac1a\cdot\frac{(1/r)^n-1}{1/r-1}
+     =\frac1a\cdot\frac{(1-r^n)/r^n}{(1-r)/r}\\
+    &=\frac{r^n-1}{ar^{n-1}(r-1)}.
+\end{align*}
+接着，把 $P,S,S'$ 的表达式写在一起，看能否找出它们的联系：
+\[
+  P=a^n r^{n(n-1)/2},\qquad
+  S=\frac{a(r^n-1)}{r-1},\qquad
+  S'=\frac{r^n-1}{ar^{n-1}(r-1)}.
+\]
+$P$ 的表达式里没有 $r^n-1$ 或 $r-1$，因此要把 $S$ 与 $S'$ 组合起来，消去这两个因式。恰好 $S$ 与 $S'$ 相除（或反过来相除），就能约去 $r^n-1$ 和 $r-1$：
+\[
+  \frac{S}{S'}=
+  \frac{\dfrac{a(r^n-1)}{r-1}}{\dfrac{r^n-1}{ar^{n-1}(r-1)}}
+  =\frac{a(r^n-1)}{r-1}\cdot\frac{ar^{n-1}(r-1)}{r^n-1}
+  =a^2r^{n-1}.
+\]
+有了！$S/S'=a^2r^{n-1}$，而 $P=a^n r^{n(n-1)/2}$。只要取前者的 $n/2$ 次幂，就得到后者。于是
+\[
+  \left(\frac S{S'}\right)^{n/2}=(a^2r^{n-1})^{n/2}=a^n r^{n(n-1)/2}=P.
+\]
+我们得到了想要的、且令人意外的关系：$P=(S/S')^{n/2}$。
+
+结果如此简单，我们再看看能否直接对 $S$ 和 $S'$ 的级数作变形，得到同一个结果。
+
+\begin{concept}
+如果经过复杂的代数变形得到了简单的代数关系，可以以这个关系为指引，寻找更简洁的证明。
+\end{concept}
+
+现在知道要找什么了，从 $S/S'$ 出发：
+\begin{align*}
+  \frac S{S'}&=\frac{a+ar+ar^2+\cdots+ar^{n-1}}
+    {\frac1a+\frac1{ar}+\frac1{ar^2}+\cdots+\frac1{ar^{n-1}}}\\
+    &=\frac{a(1+r+r^2+\cdots+r^{n-1})}
+    {\frac1a(1+\frac1r+\frac1{r^2}+\cdots+\frac1{r^{n-1}})}\\
+    &=a^2\cdot\frac{1+r+r^2+\cdots+r^{n-1}}
+      {(r^{n-1}+r^{n-2}+\cdots+r^2+r+1)/r^{n-1}}\\
+    &=a^2r^{n-1}.
+\end{align*}
+瞧！与 $P=a^n r^{n(n-1)/2}$ 比较，仍得到 $P=(a^2r^{n-1})^{n/2}=(S/S')^{n/2}$。（还可以注意到，$S/S'=a\cdot ar^{n-1}$ 正是该数列首项与末项的乘积。这也提示 $S/S'$ 与 $P$ 有简单关系。）\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}若各项为正，所求公式成立。原题未注明这个条件。对一般的非零实数，$S'=0$ 时不能取商。若 $n$ 为奇数且 $a<0$，右边取实数主值时也会丢失乘积的负号。第一个解法使用的有穷等比求和公式还要求 $r\ne1$，而各项为正且 $r=1$ 的情形可由第二个解法处理。\par}
+
+\Exercises
+\begin{exercise}
+求下列各级数的和。
+\begin{problemparts}
+  \item $2+8+32+\cdots+2048$
+  \item $54-18+6-2+\cdots+\dfrac2{243}$
+  \item[(c)\AlgebraDifficultyStar] $1+2+3+6+9+18+\cdots+729+1458$
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+求下列各无穷等比级数的和。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\dfrac1{6^1}+\dfrac1{6^2}+\dfrac1{6^3}+\cdots$
+  \item $192+144+108+\cdots$
+  \item $2-\sqrt2+1-\dfrac{\sqrt2}{2}+\dfrac12-\cdots$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+求 $\dfrac17+\dfrac2{7^2}+\dfrac1{7^3}+\dfrac2{7^4}+\cdots$ 的和。\ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+求满足 $1+x+x^2+\cdots=4$ 的 $x$。\ProblemSource{Mandelbrot}
+\end{exercise}
+
+\begin{exercise}
+求满足下式的所有实数 $a$：
+\[
+  \frac{(a^8+a^4+1)(a^3+a^2+a+1)}{a^9+a^6+a^3+1}=21.
+\]
+\end{exercise}
+
+\begin{exercise}
+一个实数有穷等比级数的首项为正、和为负。证明该级数的项数为偶数。
+\end{exercise}
+
+\begin{exercise}
+观察下面 $5$ 的幂的和与其他 $5$ 的幂之间的关系：
+\begin{alignat*}{2}
+  5^1+5^0&=6 &\qquad 6\cdot100+25&=625=5^4\\
+  5^2+5^1+5^0&=31 & 31\cdot100+25&=3125=5^5\\
+  5^3+5^2+5^1+5^0&=156 & 156\cdot100+25&=15625=5^6.
+\end{alignat*}
+说明其中的规律，并解释它为什么成立。
+\end{exercise}

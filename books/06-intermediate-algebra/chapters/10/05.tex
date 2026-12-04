@@ -1,3 +1,424 @@
-% 10.5 Sequence, Summation, and Product Notation
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 313–325 页（PDF 第 332–344 页）。
+我们可以用专门的记号，更简洁地写出数列、级数和连乘积。下面用几个例子来介绍这些记号。先看数列：
+\begin{align*}
+  \{3n+5\}_{n=1}^5&=8,11,14,17,20,\\
+  \{2^k+1\}_{k=0}^{\infty}&=2,3,5,9,17,\ldots
+\end{align*}
+在第一行，把公式 $3n+5$ 括在花括号里，就表示了数列 $8,11,14,17,20$。公式中的变量称为\textbf{占位变量}，也称为\textbf{指标}，取值范围由花括号外侧右边的上下标给出。下标表示占位变量的下界（起点），上标表示占位变量的上界（终点）。注意，这些指标不一定是数列中的最小值与最大值。
 
+第二个数列是无穷数列，所以用无穷大的符号 $\infty$ 表示占位变量的上界。
+
+有时定义数列时会省略上下标。只有在占位变量及其起始值都很清楚时，才可以只写花括号而省略上下标。例如，若规定 $F_0=0$、$F_1=1$，且对所有 $n\ge2$ 有 $F_n=F_{n-1}+F_{n-2}$，那么可以直接写数列 $\{F_n\}$，其中默认所指的是无穷数列 $F_0,F_1,F_2,\ldots$。
+
+为了表示某些级数，我们用大写希腊字母 $\Sigma$，读作 sigma。例如，
+\begin{align*}
+  \sum_{n=1}^{10}2n&=2+4+6+8+10+12+14+16+18+20,\\
+  \sum_{k=0}^{\infty}2^{-k}&=1+\frac12+\frac14+\frac18+\cdots.
+\end{align*}
+这叫作\textbf{求和记号}。每个 $\Sigma$ 表示将紧跟在它后面的公式所给出的数列各项相加。$\Sigma$ 下方是求和占位变量的起始值，上方是它的上界。注意，第一个和是有穷等差级数，第二个是无穷等比级数。
+
+最后，类似于用 $\Sigma$ 表示求和，我们用大写希腊字母 $\Pi$ 表示连乘：
+\begin{align*}
+  \prod_{k=2}^{7}(k+1)&=3\cdot4\cdot5\cdot6\cdot7\cdot8,\\
+  \prod_{n=1}^{\infty}\frac n{n+1}&=\frac12\cdot\frac23\cdot\frac34\cdots.
+\end{align*}
+你可能注意到 $\Pi$ 和 $\pi$ 很像。这并非巧合，$\Pi$ 是希腊字母 pi 的大写形式，$\pi$ 是它的小写形式。和求和记号一样，$\Pi$ 下方的指标给出连乘占位变量的起始值，上方的数给出终止值。
+
+级数在数学以及大部分科学中都极其重要，尤其是在计算机科学中。你会经常遇到 $\Sigma$，所以要弄懂它的含义，并学会处理包含这种记号的表达式。
+
+\newcommand{\SeqExpansionParts}{%
+  \begin{multicols}{4}
+  \begin{problemparts}
+    \item $\{7k+12\}_{k=1}^{8}$
+    \item $\{2^n-n\}_{n=2}^{6}$
+    \item $\displaystyle\sum_{n=1}^6 n^3$
+    \item $\displaystyle\sum_{k=1}^8(2k-1)$
+    \item $\displaystyle\sum_{n=0}^{\infty}x^n$
+    \item $\displaystyle\sum_{i=3}^{\infty}\left(-\frac23\right)^i$
+    \item $\displaystyle\prod_{i=1}^{10} i$
+    \item $\displaystyle\prod_{n=1}^{9}\frac n{n+1}$
+  \end{problemparts}
+  \end{multicols}}
+\newcommand{\SeqNotationParts}{%
+  \begin{multicols}{2}
+  \begin{problemparts}
+    \item $4,-2,1,-\frac12,\frac14,-\frac18$
+    \item $\ldots,-10,-7,-4,-1,2,5,\ldots$
+    \item $1+3+5+\cdots+101$
+    \item $83+79+75+\cdots+(-105)+(-109)$
+    \item $2-6+18-54+\cdots+118098$
+    \item $3+0.9+0.27+0.081+\cdots$
+    \item $\dfrac13\cdot\dfrac24\cdot\dfrac35\cdots\dfrac8{10}$
+    \item $\dfrac{2^2-1}{2^2+1}\cdot\dfrac{3^2-1}{3^2+1}\cdot\dfrac{4^2-1}{4^2+1}\cdots\dfrac{18^2-1}{18^2+1}$
+  \end{problemparts}
+  \end{multicols}}
+\Problems
+\begin{problem}{seq-28}
+逐项展开下列数列、级数和连乘积。无需求出和或积，但有兴趣的话也可以算一算。
+\SeqExpansionParts
+\end{problem}
+
+\begin{problem}{seq-29}
+将下列各式用数列、求和或连乘记号表示。假设 (a) 到 (f) 中的每个数列或级数都是等差或等比的。
+\SeqNotationParts
+\end{problem}
+
+\begin{problem}{seq-30}
+判断各小题中的两个级数是否相同，并说明理由。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=2}^{21}3i$ 与 $\displaystyle\sum_{k=-3}^{16}(3k+15)$
+  \item $\displaystyle\sum_{k=2}^{10}\frac1k$ 与 $\displaystyle\sum_{k=4}^{11}\frac1{k-2}$
+  \item $\displaystyle\sum_{j=-2}^{15}(-3)^j$ 与 $\displaystyle\sum_{j=0}^{17}(-3)^{j+2}$
+  \item $\displaystyle\sum_{i=0}^{\infty}(0.5)^i$ 与 $\displaystyle\sum_{i=1}^{\infty}(0.5)^{i-1}$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{seq-31}
+\begin{problemparts}
+  \item 将 $\displaystyle\sum_{i=4}^{12}\frac{2i}{i-3}$ 写成占位变量从 $7$ 取到 $15$ 的求和式。
+  \item 将 $\displaystyle\sum_{j=0}^{\infty}0.1^j$ 写成占位变量从 $-5$ 开始的求和式。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-32}
+计算 $\displaystyle\sum_{j=1}^{100}(5j+7)$。
+\end{problem}
+
+\begin{problem}{seq-33}
+设 $a_1,a_2,\ldots,a_{10}$ 与 $b_1,b_2,\ldots,b_{10}$ 满足 $\displaystyle\sum_{k=1}^{10}a_k=6$ 且 $\displaystyle\sum_{k=1}^{10}b_k=13$。求 $\displaystyle\sum_{k=1}^{10}(3a_k-2b_k+1)$。
+\end{problem}
+
+\begin{problem}{seq-34}
+\begin{problemparts}
+  \item 求 $\displaystyle\sum_{n=1}^k2n$ 的闭式。也就是说，求一个关于 $k$ 的公式，使它对每个整数 $k$ 都等于 $\displaystyle\sum_{n=1}^k2n$。
+  \item 求 $\displaystyle\sum_{n=1}^k3$ 的闭式。
+  \item 求 $\displaystyle\sum_{n=1}^k(2n+3)$ 的闭式。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-35}
+考虑求和式 $\displaystyle\sum_{k=0}^{\infty}\frac{1+4^k}{5^k}$。
+\begin{problemparts}
+  \item 写出前五项，保留每项分子中的加法。
+  \item 将它拆成两个可以求值的求和式，再分别求值。
+  \item 计算 $\displaystyle\sum_{k=0}^{\infty}\frac{1+4^k}{5^k}$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-36}
+求多项式 $f(x)$，使得对所有正整数 $n$ 都有 $\displaystyle\sum_{k=1}^nf(k)=n^2-3n$。
+\end{problem}
+
+先做一点练习，读懂这些新记号。
+
+\begin{solution}{seq-28}[逐项展开下列数列、级数和连乘积。（无需求出和或积。）
+\SeqExpansionParts]
+\begin{problemparts}
+  \item 为得到数列 $\{7k+12\}_{k=1}^8$ 的各项，将从 $1$ 到 $8$ 的每个 $k$ 代入 $7k+12$。结果是 $19,26,33,40,47,54,61,68$。注意这是一个等差数列。
+  \item 为得到数列 $\{2^n-n\}_{n=2}^6$ 的各项，把从 $2$ 到 $6$ 的每个 $n$ 代入 $2^n-n$。结果是 $2,5,12,27,58$。
+  \item $\displaystyle\sum_{n=1}^6n^3=1^3+2^3+3^3+4^3+5^3+6^3$。
+  \item $\displaystyle\sum_{k=1}^8(2k-1)=1+3+5+7+9+11+13+15$。这是等差级数。
+  \item $\displaystyle\sum_{n=0}^{\infty}x^n=1+x+x^2+x^3+\cdots$。看到这是首项为 $1$、公比为 $x$ 的无穷等比级数，也许会想进一步化简。但是还不知道 $|x|<1$ 是否成立，也就不知道级数是否收敛到 $1/(1-x)$。因此只能保留上述形式。
+  \item 有
+  \[
+    \sum_{i=3}^{\infty}\left(-\frac23\right)^i
+    =\left(-\frac23\right)^3+\left(-\frac23\right)^4+\left(-\frac23\right)^5+\cdots.
+  \]
+  这是首项为 $(-2/3)^3=-8/27$、公比为 $-2/3$ 的无穷等比级数，所以其和为
+  \[
+    \frac{-\frac8{27}}{1-(-\frac23)}=\frac{-\frac8{27}}{\frac53}=-\frac8{45}.
+  \]
+  \item $\displaystyle\prod_{i=1}^{10}i=1\cdot2\cdot3\cdot4\cdot5\cdot6\cdot7\cdot8\cdot9\cdot10=10!$。
+  \item $\displaystyle\prod_{n=1}^9\frac n{n+1}=\frac12\cdot\frac23\cdot\frac34\cdot\frac45\cdot\frac56\cdot\frac67\cdot\frac78\cdot\frac89\cdot\frac9{10}=\frac1{10}$。\qedhere
+\end{problemparts}
+\end{solution}
+
+现在练习用新的记号表示数列、级数和连乘积。
+
+\begin{solution}{seq-29}
+如果你的答案与下面给出的答案不同，先别慌！正如后面要讨论的那样，你的答案仍可能是正确的。
+\begin{problemparts}
+  \item 首项为 $4$，公比为 $-1/2$，所以通项公式为 $4(-1/2)^{n-1}$。共有六项，因此把数列写成
+  \[
+    \left\{4\left(-\frac12\right)^{n-1}\right\}_{n=1}^{6}.
+  \]
+  \item 这个等差数列没有起点和终点。已知它的公差为 $3$。据此可以构造许多不同的通项公式。这里选 $3k+2$，也可以选 $3k-1$、$3k+11$，或任何能产生所有比 $3$ 的倍数大 $2$ 的数的公式。用 $3k+2$ 作通项，数列可写为 $\{3k+2\}_{k=-\infty}^{\infty}$。
+  \item 下面这个解法错在哪里？
+  \begin{bogussolution}
+  这个级数由最小的 $51$ 个正奇数组成。奇数可写成 $2n+1$，而我们要取最小的 $51$ 个正奇数，所以级数可写成 $\displaystyle\sum_{n=1}^{51}(2n+1)$。
+  \end{bogussolution}
+  如果把 $\displaystyle\sum_{n=1}^{51}(2n+1)$ 展开，首项为 $2(1)+1=3$，末项为 $2(51)+1=103$。所以得到的是 $3+5+7+\cdots+103$，而题目要的是 $1+3+5+\cdots+101$。占位变量的起始值和终止值都大了 $1$！分别减去 $1$ 就能修正，因此可写成 $\displaystyle\sum_{n=0}^{50}(2n+1)$。
+  \begin{warning}
+  用求和记号表示级数时，要留意占位变量的起始值与终止值。最简单的检查办法是将它们代入求和式中的公式。起始值应给出第一项，终止值应给出最后一项。
+  \end{warning}
+  也可以这样想：这个等差级数的公差为 $2$，通项为 $1+2(n-1)=2n-1$。当 $n=51$ 时，$2n-1=101$，所以令 $n$ 从 $1$ 取到 $51$，将 $2n-1$ 相加，写为 $\displaystyle\sum_{n=1}^{51}(2n-1)$。它与 $\displaystyle\sum_{n=0}^{50}(2n+1)$ 的写法不同，实际却是同一个级数。二者都表示 $1+3+5+\cdots+101$。
+  \item 这个等差级数的公差为 $-4$，通项为 $83-4(n-1)=87-4n$。看末项可知，当 $n=49$ 时 $87-4n=-109$，所以把 $n$ 从 $1$ 到 $49$ 的 $87-4n$ 相加即可，写为 $\displaystyle\sum_{n=1}^{49}(87-4n)$。
+  \item 这个等比级数的公比为 $-3$，通项为 $2\cdot(-3)^{n-1}$。当 $n=11$ 时，$2\cdot(-3)^{n-1}=118098=2\cdot3^{10}$，所以级数是 $n$ 从 $1$ 到 $11$ 的 $2\cdot(-3)^{n-1}$ 之和，写为 $\displaystyle\sum_{n=1}^{11}(2\cdot(-3)^{n-1})$。
+  \item 这个无穷等比级数的公比为 $0.3$，通项为 $3(0.3)^{n-1}$。写成 $\displaystyle\sum_{n=1}^{\infty}3(0.3)^{n-1}$。
+  \item 和其他小题一样，先找能产生每一项的公式。每个分数的分母都比分子大 $2$，所以通项为 $n/(n+2)$。令 $n$ 从 $1$ 到 $8$，就能产生乘积中的全部各项，所以乘积可写为 $\displaystyle\prod_{n=1}^8\frac n{n+2}$。
+  \item 显然，可以用 $(n^2-1)/(n^2+1)$ 产生连乘积中的各项。不过要注意，乘积从 $n=2$ 开始，一直到 $n=18$。因此写成 $\displaystyle\prod_{n=2}^{18}\frac{n^2-1}{n^2+1}$。\qedhere
+\end{problemparts}
+\end{solution}
+
+你的答案可能和上面的不同，却依然正确。出现不同答案有以下两种可能的原因。
+
+\begin{itemize}
+  \item 使用了不同的占位变量。例如，$\displaystyle\sum_{n=1}^{49}(87-4n)$ 与 $\displaystyle\sum_{j=1}^{49}(87-4j)$ 表示同一个和。
+  \item 使用了另一个能产生同一数列、和或积的公式。例如，在 $1+3+5+7+\cdots+101$ 中，可以用 $2n+1$ 表示各个奇数。此时必须留意占位变量的范围。如果用 $2n+1$ 表示 $1+3+5+\cdots+101$ 的各项，$n$ 从 $0$ 取到 $50$，于是得到 $\displaystyle\sum_{n=0}^{50}(2n+1)$。这与 $\displaystyle\sum_{n=1}^{51}(2n-1)$、$\displaystyle\sum_{n=-1}^{49}(2n+3)$、$\displaystyle\sum_{n=3}^{53}(2n-5)$ 等都表示同一个和。
+\end{itemize}
+
+来仔细看看后一种情况。
+
+\begin{solution}{seq-30}
+\begin{problemparts}
+  \item 要判断两个求和式是否表示同一个级数，一个方法是把两者都展开。我们有
+  \begin{align*}
+    \sum_{i=2}^{21}3i&=6+9+12+15+\cdots+63,\\
+    \sum_{k=-3}^{16}(3k+15)&=6+9+12+15+\cdots+63.
+  \end{align*}
+  没错，它们是同一个级数。想想不展开能不能看出来。设
+  \[
+    A=\sum_{i=2}^{21}3i,\qquad B=\sum_{k=-3}^{16}(3k+15).
+  \]
+  首先，$A$ 与 $B$ 都有 $20$ 项。由 $A$ 的两个端点分别比 $B$ 的对应端点大 $5$，也能看出两者项数相同。
+
+  由于 $A$ 的端点分别比 $B$ 的端点大 $5$，所以 $A$ 中每一项的占位变量也比 $B$ 中对应项的占位变量大 $5$。也就是说，$A$ 中的每个 $i$ 与 $B$ 中对应的 $k$ 都满足 $i=k+5$。在 $A$ 中，每个 $i$ 对应的求和项为 $3i$。令 $i=k+5$，把 $i$ 从 $2$ 到 $21$ 的 $3i$ 相加，等价于把 $k$ 从 $-3$ 到 $16$ 的 $3(k+5)=3k+15$ 相加。（$k=i-5$，而 $i$ 从 $2$ 到 $21$，所以 $k$ 从 $-3$ 到 $16$。）因此，级数 $A$ 和 $B$ 相同。
+  \item 第一个级数有 $10-2+1=9$ 项，第二个有 $11-4+1=8$ 项，所以两个级数不同。（它们的和可能相等，也可能不等，但两个级数本身不同。）
+  \item 两个级数都有 $18$ 项。为便于讨论，给两个级数分别命名，并把第二个级数的占位变量改为 $k$。（更换占位变量的名称不改变求和结果。）于是写成
+  \[
+    C=\sum_{j=-2}^{15}(-3)^j,\qquad D=\sum_{k=0}^{17}(-3)^{k+2}.
+  \]
+  下面错在哪里？
+  \begin{bogussolution}
+  每个 $k$ 都比对应的 $j$ 大 $2$，所以在 $C$ 的项 $(-3)^j$ 中令 $j=k+2$，得到 $D$ 中的对应项 $(-3)^{k+2}$。因此两个级数相同。
+  \end{bogussolution}
+  当心！每个 $k$ 都比对应的 $j$ 大 $2$，所以应该令 $j=k-2$。把 $j=k-2$ 代入 $C$ 的求和项，得到的是 $(-3)^{k-2}$，与 $D$ 的求和项不同。具体来说，
+  \[
+    \sum_{j=-2}^{15}(-3)^j=\sum_{k=0}^{17}(-3)^{k-2}.
+  \]
+  写出每个求和式的前几项，也能发现错误：
+  \begin{align*}
+    \sum_{j=-2}^{15}(-3)^j&=(-3)^{-2}+(-3)^{-1}+(-3)^0+\cdots+(-3)^{15},\\
+    \sum_{k=0}^{17}(-3)^{k+2}&=(-3)^2+(-3)^3+(-3)^4+\cdots+(-3)^{19}.
+  \end{align*}
+  显然，两个级数不同。
+  \begin{concept}
+  对求和记号有疑问时，先把级数展开来看看。
+  \end{concept}
+  \item 起初可能以为两个级数不同，因为第二个看起来比第一个少一项。但是把两者展开，有
+  \begin{align*}
+    \sum_{i=0}^{\infty}(0.5)^i&=(0.5)^0+(0.5)^1+(0.5)^2+(0.5)^3+\cdots,\\
+    \sum_{i=1}^{\infty}(0.5)^{i-1}&=(0.5)^0+(0.5)^1+(0.5)^2+(0.5)^3+\cdots.
+  \end{align*}
+  它们其实是同一个级数。两个级数都有无穷多项，无法像有穷级数那样比较项数。也就是说，虽然第二个求和式的占位变量起始值较大，也不能说第二个级数比第一个的项数「更多」。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{algebraextra}
+这里有一个令人惊讶的求和结果：
+\[
+  \sum_{k=1}^{\infty}\frac1{k^2}=\frac{\pi^2}6.
+\]
+\end{algebraextra}
+
+\begin{solution}{seq-31}
+\begin{problemparts}
+  \item 新求和式的占位变量设为 $k$，它从 $7$ 取到 $15$，所以已经知道了上下限。只需找出新的求和项即可。旧级数的每个 $i$ 都比新级数中对应的 $k$ 小 $3$。因此把 $i=k-3$ 代入 $\frac{2i}{i-3}$，得到 $\frac{2(k-3)}{k-3-3}=\frac{2k-6}{k-6}$。于是新求和式为 $\displaystyle\sum_{k=7}^{15}\frac{2k-6}{k-6}$。写出每边的几项来检验：
+  \begin{align*}
+    \sum_{i=4}^{12}\frac{2i}{i-3}&=\frac81+\frac{10}2+\frac{12}3+\cdots+\frac{24}9,\\
+    \sum_{k=7}^{15}\frac{2k-6}{k-6}&=\frac81+\frac{10}2+\frac{12}3+\cdots+\frac{24}9.
+  \end{align*}
+  这两个级数确实相同。
+  \item 新求和式的占位变量仍设为 $k$。它的起始值比旧求和式的起始值小 $5$。因此，对于每个 $k$ 和对应的 $j$，有 $k=j-5$，即 $j=k+5$。所以新的求和项为 $0.1^{k+5}$。新求和式的上下限又是什么呢？已知从 $k=-5$ 开始，那么到哪里结束？
+
+  新的求和式仍表示无穷级数，所以上限仍是 $\infty$：
+  \[
+    \sum_{j=0}^{\infty}0.1^j=\sum_{k=-5}^{\infty}0.1^{k+5}.
+  \]
+  写出前几项可见，两边都等于 $(0.1)^0+(0.1)^1+(0.1)^2+\cdots$。\qedhere
+\end{problemparts}
+\end{solution}
+
+把 $\displaystyle\sum_{i=4}^{12}\frac{2i}{i-3}$ 写成等价的求和式 $\displaystyle\sum_{k=7}^{15}\frac{2k-6}{k-6}$，叫作给原求和式\textbf{平移指标}。平移指标只改变级数的表示方法，级数本身并不改变。如第二个例子所示，平移无穷级数的指标时，只有下限改变。
+
+现在熟悉了求和记号，来试着计算用这种记号表示的和。
+
+\begin{solution}{seq-32}
+\textbf{解法一：写出级数的前几项。}每步将 $j$ 增加 $1$，$5j+7$ 就增加 $5$。也就是说，这是公差为 $5$ 的等差级数。把 $j=1$ 和 $j=100$ 分别代入 $5j+7$，得到首项和末项。所以
+\[
+  \sum_{j=1}^{100}(5j+7)=12+17+22+\cdots+507.
+\]
+已知共有 $100$ 项，所以和为
+\[
+  \sum_{j=1}^{100}(5j+7)=100\cdot\frac{12+507}{2}=100\cdot\frac{519}{2}=25950.
+\]
+
+\textbf{解法二：保留各项的通项形式。}分组并提取公因数可使每组容易计算：
+\begin{align*}
+  \sum_{j=1}^{100}(5j+7)
+    &=(5\cdot1+7)+(5\cdot2+7)+(5\cdot3+7)+\cdots\\
+    &\qquad +(5\cdot99+7)+(5\cdot100+7)\\
+    &=(5\cdot1+5\cdot2+5\cdot3+\cdots+5\cdot99+5\cdot100)
+     +\underbrace{(7+7+7+\cdots+7+7)}_{100\text{ 个 }7}\\
+    &=5(1+2+3+\cdots+99+100)+\underbrace{(7+7+7+\cdots+7+7)}_{100\text{ 个 }7}\\
+    &=5\sum_{j=1}^{100}j+\sum_{j=1}^{100}7.
+\end{align*}
+原本可以直接把
+\[
+  5(1+2+3+\cdots+99+100)+\underbrace{(7+7+7+\cdots+7+7)}_{100\text{ 个 }7}
+\]
+算成 $5(100\cdot101/2)+7\cdot100=25950$。特意把它改写成两个求和式，是为了说明怎样把原来的求和拆成更简单的求和。今后遇到类似的求和，可以直接跳到拆开的形式，算起来更容易。具体来说，先拆成两个求和式，再从第一个求和式提出 $5$：
+\begin{align*}
+  \sum_{j=1}^{100}(5j+7)
+    &=\sum_{j=1}^{100}(5j)+\sum_{j=1}^{100}7
+     =5\sum_{j=1}^{100}j+\sum_{j=1}^{100}7\\
+    &=5\cdot\frac{100(100+1)}2+100\cdot7
+     =5\cdot5050+700=25950.
+\end{align*}
+乍一看，第二种解法似乎没有更简单。随着你越来越熟悉求和记号，这些变形会越来越自然，也会在更难的求和问题中发挥更大作用。\qedhere
+\end{solution}
+
+第二种解法用到了以下两种求和变形。
+
+\begin{important}
+对于任意实数 $a_1,a_2,\ldots,a_n,b_1,b_2,\ldots,b_n$ 和常数 $c$，
+\begin{align*}
+  \sum_{k=1}^n(a_k+b_k)&=\sum_{k=1}^na_k+\sum_{k=1}^nb_k,\\
+  \sum_{k=1}^n ca_k&=c\sum_{k=1}^na_k.
+\end{align*}
+\end{important}
+
+再练习一下这些性质。
+
+\begin{solution}{seq-33}[已知 $\displaystyle\sum_{k=1}^{10}a_k=6$ 和 $\displaystyle\sum_{k=1}^{10}b_k=13$。求 $\displaystyle\sum_{k=1}^{10}(3a_k-2b_k+1)$。]
+把所求的和拆成几个可以计算的部分，并尽量利用已知的求和值：
+\begin{align*}
+  \sum_{k=1}^{10}(3a_k-2b_k+1)
+    &=\sum_{k=1}^{10}3a_k+\sum_{k=1}^{10}(-2b_k)+\sum_{k=1}^{10}1\\
+    &=3\sum_{k=1}^{10}a_k-2\sum_{k=1}^{10}b_k+10\\
+    &=3\cdot6-2\cdot13+10=18-26+10=2.\qedhere
+\end{align*}
+\end{solution}
+
+\begin{solution}{seq-34}[求 $\displaystyle\sum_{n=1}^k(2n+3)$ 的闭式。]
+把求和拆成两部分，把各自的结果相加得到闭式：
+\begin{align*}
+  \sum_{n=1}^k(2n+3)&=\sum_{n=1}^k(2n)+\sum_{n=1}^k3
+    =2\sum_{n=1}^k n+3k\\
+    &=2\cdot\frac{k(k+1)}2+3k=k^2+4k.
+\end{align*}
+注意，最后的答案给出了用 $k$ 表示的一个简洁的闭式。闭式通常比求和式容易处理。例如，给定一个 $k$，你更愿意计算哪一个：
+\[
+  \sum_{n=1}^k(2n+3)\qquad\text{还是}\qquad k^2+4k\text{？}\qedhere
+\]
+\end{solution}
+
+{\small\textbf{译者注：}引导题 (a) 的「每个整数 $k$」应理解为每个正整数 $k$。如果约定空和为 $0$，公式也适用于 $k=0$。\par}
+
+\begin{solution}{seq-35}[计算 $\displaystyle\sum_{k=0}^{\infty}\frac{1+4^k}{5^k}$。]
+先看看和式的前几项：
+\begin{align*}
+  \sum_{k=0}^{\infty}\frac{1+4^k}{5^k}
+  &=\frac{1+1}1+\frac{1+4}5+\frac{1+16}{25}+\frac{1+64}{125}+\frac{1+256}{625}+\cdots\\
+  &=\frac11+\frac11+\frac15+\frac45+\frac1{25}+\frac{16}{25}+\frac1{125}+\frac{64}{125}+\cdots.
+\end{align*}
+从第一项开始，每隔一项取一项，得到无穷等比级数 $1+\frac15+\frac1{25}+\frac1{125}+\cdots$。余下的分数也构成无穷等比级数，首项为 $1$，公比为 $4/5$。把原求和式拆成两个求和式，就能直接看出这一点：
+\[
+  \sum_{k=0}^{\infty}\frac{1+4^k}{5^k}=\sum_{k=0}^{\infty}\left(\frac15\right)^k
+  +\sum_{k=0}^{\infty}\left(\frac45\right)^k
+  =\frac1{1-\frac15}+\frac1{1-\frac45}=\frac54+5=\frac{25}4.\qedhere
+\]
+\end{solution}
+
+\begin{solution}{seq-36}
+在求和式中令 $n=x$，得到
+\[
+  f(1)+f(2)+f(3)+\cdots+f(x-1)+f(x)=x^2-3x.
+\]
+要是能去掉左边的前 $x-1$ 项就好了。
+
+可以做到！再用一次求和式，这次令 $n=x-1$，得到
+\[
+  f(1)+f(2)+f(3)+\cdots+f(x-1)=(x-1)^2-3(x-1).
+\]
+用 $n=x$ 时所得的等式减去这个等式，左边除 $f(x)$ 外都消去了，所以
+\[
+  f(x)=x^2-3x-(x-1)^2+3(x-1)=2x-4.\qedhere
+\]
+\end{solution}
+
+\begin{concept}
+如果求和式的上下限有一个含变量，往往可以给这个变量取不同的值，从而进一步了解这个求和式。
+\end{concept}
+
+\Exercises
+\begin{exercise}
+用数列记号表示下列等差数列和等比数列。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $-91,-81,-71,\ldots,1999$
+  \item $\dfrac18,\dfrac12,2,8,32,\ldots,8192$
+  \item $15,11,7,3,-1,\ldots$
+  \item $54,36,24,16,\dfrac{32}3,\ldots$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\Needspace{10\baselineskip}
+\begin{exercise}
+用求和记号表示下列各式。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $3+3+3+3+3+3+3+3$
+  \item $\dfrac12+1+\dfrac32+2+\dfrac52+3$
+  \item $n+(n-1)+(n-2)+\cdots+1$
+  \item $\dfrac12+\dfrac23+\dfrac34+\cdots+\dfrac n{n+1}$
+  \item $\dfrac{x}{1!}+\dfrac{x^2}{2!}+\dfrac{x^3}{3!}+\cdots$
+  \item $1-x+x^2-x^3+\cdots$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+将下列各式写成占位变量从 $5$ 开始的求和式。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=-3}^{71}\frac{2^i}{i+5}$
+  \item $\displaystyle\sum_{i=7}^{\infty}\frac1{i^2}$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+计算下列各和，或将它们写成闭式。
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=1}^{15}(3i-4)$
+  \item $\displaystyle\sum_{i=1}^n(2-i)$
+  \item $\displaystyle\sum_{n=1}^{\infty}4\cdot\frac1{2^n}$
+  \item $\displaystyle\sum_{k=0}^nx^k$
+  \item $\displaystyle\sum_{n=1}^6(3^n-3n)$
+  \item[(f)\AlgebraDifficultyStar] $\displaystyle\sum_{k=1}^{100}(-1)^kk^2$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+若 $\displaystyle\sum_{k=1}^{99}x_k=7$ 且 $\displaystyle\sum_{k=1}^{99}y_k=17$，求 $\displaystyle\sum_{n=1}^{99}(107x_n-74y_n)$ 的值。
+\end{exercise}
+
+\begin{exercise}
+计算 $\displaystyle\sum_{k=0}^{\infty}\frac{3^k+6^k}{9^k}$。
+\end{exercise}
+
+\Needspace{8\baselineskip}
+\begin{exercise}*
+尽可能简洁地写出下列乘积的值：
+\begin{multline*}
+  (0^3-350)(1^3-349)(2^3-348)(3^3-347)\\
+  \cdots(349^3-1)(350^3-0).
+\end{multline*}
+\ProblemSource{HMMT}\enspace\mbox{\textbf{提示：}18}
+\end{exercise}

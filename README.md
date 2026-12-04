@@ -14,6 +14,18 @@ latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 
 第 05 册 *Introduction to Number Theory* 已有[编译入口](books/05-introduction-to-number-theory/main.tex)，可在开始翻译时按原书目录添加章、节。项目使用 TeX Live 中的 CTeX、Fandol 和 TeX Gyre 字体，可直接排版中文、英文和数学公式。
 
+## 预览当前章
+
+在 VS Code 打开一个节文件或章内插图的 TikZ 源码，运行默认构建任务 **预览当前章**（macOS 上按 `⇧⌘B`）。从任务终端打开它给出的 PDF 路径。任务运行期间，保存本章或其插图会自动更新预览。切换章时，先用 **Tasks: Terminate Task** 停止当前任务，再从新章启动。
+
+也可以在项目根目录用 Python 3 编译一次。加 `--watch` 可在终端持续预览。
+
+```sh
+python3 scripts/preview_chapter.py books/06-intermediate-algebra/chapters/03/04.tex
+```
+
+预览输出在本册的 `build/preview/03/preview.pdf`。章号按目录设置，起始页取上次全册编译的目录页码，没有对应记录时从第 1 页开始。需要核对全书目录、跨章引用或最终页码时，打开本册 `main.tex` 并在 VS Code 运行 **LaTeX Workshop: Build LaTeX project**，或使用上面的全册编译命令。
+
 ## 在 GitHub 编译和发布
 
 每次推送 `main`，GitHub Actions 都会编译 `books/*/main.tex` 对应的所有书册。编译成功后，工作流会自动创建版本标签和正式 Release，并附上该版本的各册 PDF。新增书册随源码一起提交后会自动纳入编译。

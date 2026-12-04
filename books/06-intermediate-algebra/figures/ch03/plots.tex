@@ -77,6 +77,7 @@
 
 \newcommand{\ChapterThreeVerticalLine}{%
   \begin{tikzpicture}[chapter three plot,baseline={(0,0)}]
+    \AlgebraFunctionGrid{-8}{8}{-8}{8}
     \ChapterThreeAxes{-8}{8}{-8}{8}
     \draw (6,-8)--(6,8);
     \node[below,inner sep=2pt] at (0,-8) {$\operatorname{Re}(z)=6$};
@@ -85,6 +86,7 @@
 
 \newcommand{\ChapterThreeHorizontalLine}{%
   \begin{tikzpicture}[chapter three plot,baseline={(0,0)}]
+    \AlgebraFunctionGrid{-8}{8}{-8}{8}
     \ChapterThreeAxes{-8}{8}{-8}{8}
     \draw (-8,{-sqrt(7)})--(8,{-sqrt(7)});
     \node[below,inner sep=2pt] at (0,-8) {$\operatorname{Im}(z)=-\sqrt7$};
@@ -93,6 +95,7 @@
 
 \newcommand{\ChapterThreeSlopedLine}{%
   \begin{tikzpicture}[chapter three plot]
+    \AlgebraFunctionGrid{-8}{8}{-8}{8}
     \ChapterThreeAxes{-8}{8}{-8.4}{8.4}
     \draw[<->] (.4,-8.4)--(8.15,{1.5*8.15-9});
     \node[below,inner sep=2pt] at (0,-8.4)
@@ -102,6 +105,7 @@
 
 \newcommand{\ChapterThreeCircle}{%
   \begin{tikzpicture}[chapter three plot,x=.25cm,y=.25cm]
+    \AlgebraFunctionGrid{-9}{9}{-9}{9}
     \ChapterThreeAxes{-9}{9}{-9}{9}
     \draw (2,1) circle[radius=6];
     \draw[dashed] (2,1)--++(-70:6) node[midway,left,inner sep=2pt] {$c$};
@@ -111,6 +115,7 @@
 
 \newcommand{\ChapterThreeBisector}{%
   \begin{tikzpicture}[chapter three plot]
+    \AlgebraFunctionGrid{-8}{8}{-8}{8}
     \ChapterThreeAxes{-8}{8}{-8}{8}
     \draw (-4.5,8)--({37/6},-8);
   \end{tikzpicture}%

@@ -1,0 +1,12 @@
+% 原书第 335 页第 10.65 题的方格。
+\begin{tikzpicture}[x=.86cm,y=.86cm]
+  \foreach \line in {0,...,5}{
+    \draw[AlgebraDark,line width=.6pt] (0,\line) -- (5,\line);
+    \draw[AlgebraDark,line width=.6pt] (\line,0) -- (\line,5);
+  }
+  \node at (3.5,4.5) {$\star$};
+  \node at (1.5,3.5) {$74$};
+  \node at (4.5,2.5) {$186$};
+  \node at (2.5,1.5) {$103$};
+  \node at (.5,.5) {$0$};
+\end{tikzpicture}

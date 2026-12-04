@@ -1,10 +1,17 @@
-% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
-\AlgebraChapter{Factoring Multivariable Polynomials}
+\begingroup
+\AlgebraChineseLabels
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch09/banner}
+\makeatletter
+\let\algebra@chaptergrid\MultivariableBanner
+\makeatother
+\AlgebraChapter[][思想是推动文明的因子。它能引发革命。一个思想比许多炸弹更具爆发力。\enspace\textup{——文森特主教}]{多元多项式的因式分解}
 \input{chapters/09/00-introduction}
 
-\AlgebraSection{Grouping}{chapters/09/01}
-\AlgebraSection{Sums and Differences of Powers}{chapters/09/02}
-\AlgebraSection*{The Factor Theorem for Multivariable Polynomials}{chapters/09/03}
-\AlgebraSection{Summary}{chapters/09/04}
+\AlgebraSection{分组分解法}{chapters/09/01}
+\AlgebraSection{幂的和与差}{chapters/09/02}
+\AlgebraSection*{多元多项式的因式定理}{chapters/09/03}
+\AlgebraSection{小结}{chapters/09/04}
 
 \input{chapters/09/chapter-end}
+\endgroup

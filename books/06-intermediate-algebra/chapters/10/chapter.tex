@@ -1,13 +1,20 @@
-% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
-\AlgebraChapter{Sequences and Series}
+\begingroup
+\AlgebraChineseLabels
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch10/banner}
+\makeatletter
+\let\algebra@chaptergrid\SequencesBanner
+\makeatother
+\AlgebraChapter[][我们不断遇到一连串绝佳的机会，它们巧妙地伪装成了无法解决的问题。\enspace\textup{——约翰·W. 加德纳}]{数列与级数}
 \input{chapters/10/00-introduction}
 
-\AlgebraSection{Arithmetic Sequences}{chapters/10/01}
-\AlgebraSection{Arithmetic Series}{chapters/10/02}
-\AlgebraSection{Geometric Sequences}{chapters/10/03}
-\AlgebraSection{Geometric Series}{chapters/10/04}
-\AlgebraSection{Sequence, Summation, and Product Notation}{chapters/10/05}
-\AlgebraSection{Nested Sums}{chapters/10/06}
-\AlgebraSection{Summary}{chapters/10/07}
+\AlgebraSection{等差数列}{chapters/10/01}
+\AlgebraSection{等差级数}{chapters/10/02}
+\AlgebraSection{等比数列}{chapters/10/03}
+\AlgebraSection{等比级数}{chapters/10/04}
+\AlgebraSection{数列、求和与连乘记号}{chapters/10/05}
+\AlgebraSection{嵌套求和}{chapters/10/06}
+\AlgebraSection{小结}{chapters/10/07}
 
 \input{chapters/10/chapter-end}
+\endgroup

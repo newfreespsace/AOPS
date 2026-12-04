@@ -1,3 +1,133 @@
-% 8.4 Using Roots to Make Equations
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 253–256 页（PDF 第 272–275 页）。
+除了韦达定理，还有别的办法把多项式的根与系数联系起来。一个更直接的办法是注意到：若 $r$ 是 $f$ 的根，则 $f(r)=0$。
 
+\Problems
+\begin{problem}{polyroot-ii-25}
+设 $r$ 是 $x^2-x+7$ 的根。
+\begin{problemparts}
+  \item 证明 $r^3=r^2-7r$。
+  \item 求 $r^3+6r+\pi$ 的值。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-26}
+这道题要求出 $z^{20}-19z+2$ 的各个根的 $20$ 次幂之和。
+\begin{problemparts}
+  \item 设 $r_1$ 是这个多项式的一个根。写出一个关于 $r_1$ 的方程。
+  \item 由 (a) 的方程解出 $r_1^{20}$。
+  \item 参考 (b) 的结果，写出各根的 $20$ 次幂之和的表达式。
+  \item 利用 (c) 的表达式和原来的多项式，求出这个和。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-27}
+设 $a,b,c$ 是方程 $x^3+3x^2-24x+1=0$ 的根，且三根均为实数。证明 $\sqrt[3]a+\sqrt[3]b+\sqrt[3]c=0$。
+\begin{problemparts}
+  \item 求一个多项式 $f(a)$，使 $\sqrt[3]a=f(a)$。\enspace\mbox{\textbf{提示：}41，69}
+  \item 利用 (a) 证明 $\sqrt[3]a+\sqrt[3]b+\sqrt[3]c=0$。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polyroot-ii-25}[设 $r$ 是 $x^2-x+7$ 的根。求 $r^3+6r+\pi$ 的值。]
+我们可以先求出 $r$ 的所有可能值，再把它们分别代入所给的式子求值，但这样很费时间。我们可以注意到，$r$ 是 $x^2-x+7$ 的根，就意味着 $r^2-r+7=0$，再把这个方程与 $r^3+6r+\pi$ 联系起来。
+
+\emph{解法一。}由 $r^2-r+7=0$ 得 $r^2=r-7$，所以可以反复用 $r-7$ 替换 $r^2$，直到将 $r^3+6r+\pi$ 化为一个与它相等的一次式或常数式：
+\begin{align*}
+  r^3+6r+\pi&=r(r^2)+6r+\pi=r(r-7)+6r+\pi\\
+            &=r^2-r+\pi=(r-7)-r+\pi=\pi-7.
+\end{align*}
+所以 $r^3+6r+\pi=\pi-7$。注意，只要 $r$ 满足 $r^2-r+7=0$，以上每一步就都成立。也就是说，无论 $r$ 取 $x^2-x+7$ 的哪个根，总有 $r^3+6r+\pi=\pi-7$。
+
+\emph{解法二。}为了将 $r^2-r+7=0$ 与所求的三次式联系起来，我们把方程两边乘以 $r$，产生一项 $r^3$，得到 $r^3-r^2+7r=0$。因此 $r^3=r^2-7r$，所以 $r^3+6r+\pi=r^2-r+\pi$。已知 $r^2-r=-7$，于是 $r^3+6r+\pi=r^2-r+\pi=\pi-7$。\qedhere
+\end{solution}
+
+\begin{important}
+用多项式建立关于其根的方程，除了韦达定理，还可以直接把根代回多项式！具体来说，若 $x=k$ 是 $f(x)$ 的根，那么 $f(k)=0$。
+\end{important}
+
+\begin{solution}{polyroot-ii-26}[求 $z^{20}-19z+2$ 的各个根的 $20$ 次幂之和。]
+设这 $20$ 个根为 $r_1,r_2,\ldots,r_{20}$。我们要求的是
+\[
+  r_1^{20}+r_2^{20}+r_3^{20}+\cdots+r_{20}^{20}.
+\]
+可以用韦达定理求这些根的对称和，但要用这些对称和表示根的 $20$ 次幂之和，实在令人望而生畏。因此，我们另找一种方法。
+
+因为 $r_1$ 是 $z^{20}-19z+2$ 的根，所以
+\[
+  r_1^{20}-19r_1+2=0.
+\]
+我们关心的是根的 $20$ 次幂的和，于是从这个方程解出 $r_1^{20}=19r_1-2$。有了！对每一个根，都可以这样做。把所得的等式相加，得到各根的 $20$ 次幂之和：
+\[
+  r_1^{20}+r_2^{20}+\cdots+r_{20}^{20}
+  =19(r_1+r_2+\cdots+r_{20})-2(20).
+\]
+由韦达定理，$z^{20}-19z+2$ 的各根之和为 $0$，所以各根的 $20$ 次幂之和是 $-2(20)=-40$。\qedhere
+\end{solution}
+
+\begin{solution}{polyroot-ii-27}[设 $a,b,c$ 是方程 $x^3+3x^2-24x+1=0$ 的根，且三根均为实数。证明 $\sqrt[3]a+\sqrt[3]b+\sqrt[3]c=0$。]
+下面的解法有什么问题？
+
+\begin{bogussolution}
+我们先倒着推，希望推出一个知道怎样证明的等式。将 $\sqrt[3]a$ 单独移到一边，得到 $\sqrt[3]a=-\sqrt[3]b-\sqrt[3]c$。两边立方并整理，得
+\begin{align*}
+  a+b+c&=-3\sqrt[3]{b^2c}-3\sqrt[3]{bc^2}\\
+       &=3\sqrt[3]{bc}\bigl(-\sqrt[3]b-\sqrt[3]c\bigr).
+\end{align*}
+有了！由上面可知 $-\sqrt[3]b-\sqrt[3]c=\sqrt[3]a$，所以 $a+b+c=3\sqrt[3]{abc}$。再回到我们的多项式，由韦达定理可知 $a+b+c=-3$ 且 $abc=-1$，所以确实有 $a+b+c=3\sqrt[3]{abc}$。
+
+将上述各步倒过来，就得到所求结论 $\sqrt[3]a+\sqrt[3]b+\sqrt[3]c=0$。
+\end{bogussolution}
+
+这个论证的错误很隐蔽。要是把证明按正向写出来，我们就会发现它。
+
+\begin{warning}
+倒推解题后，一定要把解答按正向写出来。这样有助于发现推理中的漏洞。
+\end{warning}
+
+这里，若按正向写解答，就会发现无法从 $a+b+c=3\sqrt[3]{abc}$ 推出
+\[
+  a+b+c=3\sqrt[3]{bc}\bigl(-\sqrt[3]b-\sqrt[3]c\bigr),
+\]
+因为还没有证明 $\sqrt[3]a=-\sqrt[3]b-\sqrt[3]c$。所以，这些步骤不能倒过来！得另想办法。
+
+这道题的主要难处在于立方根。要是能消去它们就好了。
+
+\begin{concept}
+解决难题时，着力消除最主要的障碍。
+\end{concept}
+
+立方可以消去立方根，所以我们在题中寻找立方。起初也许会把多项式方程改写为 $x^3=-3x^2+24x-1$，但这似乎无济于事。接着会发现，多项式本身差一点就是一个立方。具体地说，这个多项式等于 $(x+1)^3-27x$，而且 $27$ 本身就是一个立方！现在，方程成了 $(x+1)^3-27x=0$，解题的路也找到了。两边加上 $27x$，再除以 $27$，得到
+\[
+  x=\frac{(x+1)^3}{27}.
+\]
+已知 $a,b,c$ 都是这个方程的解，所以 $a=\frac{(a+1)^3}{27}$。两边开立方，得
+\[
+  \sqrt[3]a=\sqrt[3]{\frac{(a+1)^3}{27}}=\frac{a+1}{3}.
+\]
+对 $b,c$ 也一样。立方根消去了！现在有
+\[
+  \sqrt[3]a+\sqrt[3]b+\sqrt[3]c
+  =\frac{a+1}{3}+\frac{b+1}{3}+\frac{c+1}{3}
+  =\frac{a+b+c}{3}+1.
+\]
+由韦达定理，$a+b+c=-3$，所以 $\sqrt[3]a+\sqrt[3]b+\sqrt[3]c=0$，正是所要证明的。\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}
+设 $t$ 是 $f(x)=x^3-x+2$ 的根。求 $t^6-t^2+4t$ 的值。
+\end{exercise}
+\begin{exercise}
+设 $r$ 是方程 $x^2+7x+17=0$ 的根。分别求下列各式的值。
+\begin{problemparts}
+  \item $(r+3)(r+4)$。
+  \item $(r-2)(r+9)$。
+  \item[(c)\AlgebraDifficultyStar] $(r-1)(r+2)(r+8)(r+5)$。\enspace\mbox{\textbf{提示：}84}
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+求方程 $z^{20}-19z^2+2=0$ 的各个根的 $20$ 次幂之和。\enspace\mbox{\textbf{提示：}52}
+\end{exercise}
+\begin{exercise}*
+设 $a,b,c,d$ 是四个互不相同的实数，其中 $a,b$ 是方程 $x^2-3cx-8d=0$ 的根，$c,d$ 是方程 $x^2-3ax-8b=0$ 的根。求 $a+b+c+d$。\ProblemSource{哥斯达黎加}
+\end{exercise}

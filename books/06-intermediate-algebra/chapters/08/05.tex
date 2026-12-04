@@ -1,3 +1,46 @@
-% 8.5 Summary
-% 在下一行填写本章总结。可用 definitions 和 \SummaryTopic。
+% 原书第 256–257 页（PDF 第 275–276 页）。
+\begin{important}
+设 $p(x)$ 是实系数多项式。若 $z$ 是 $p(x)$ 的根，则 $\bar z$ 也是 $p(x)$ 的根。换句话说，$p(x)$ 的非实根成共轭对出现。
+\end{important}
 
+\begin{important}
+若 $b,c,d$ 均为有理数，$\sqrt d$ 为无理数，且 $b+c\sqrt d$ 是某个有理系数多项式的根，则 $b-c\sqrt d$ 也是这个多项式的根。
+\end{important}
+
+\begin{important}
+证明一个命题时，有时可以先假设命题不成立，再由此导出矛盾。这种方法叫作\textbf{反证法}，也称\textbf{间接证明}。
+\end{important}
+
+\begin{important}
+设 $f(x)=a_nx^n+a_{n-1}x^{n-1}+a_{n-2}x^{n-2}+\cdots+a_1x+a_0$，其根为 $r_1,r_2,\ldots,r_n$。则
+\begin{alignat*}{2}
+  s_1&=r_1+r_2+r_3+\cdots+r_n &&=-\frac{a_{n-1}}{a_n},\\
+  s_2&=r_1r_2+r_1r_3+r_1r_4+\cdots+r_{n-1}r_n &&=\frac{a_{n-2}}{a_n},\\
+  s_3&=r_1r_2r_3+r_1r_2r_4+\cdots+r_{n-2}r_{n-1}r_n &&=-\frac{a_{n-3}}{a_n},\\[-2pt]
+     &\vdots\\[-2pt]
+  s_n&=r_1r_2r_3\cdots r_n &&=(-1)^n\frac{a_0}{a_n},
+\end{alignat*}
+其中 $s_k$ 为 $f(x)$ 的根每次取 $k$ 个相乘所得的对称和。我们把这些等式称为\textbf{韦达定理}。
+\end{important}
+
+\begin{important}
+用多项式建立关于其根的方程，除了韦达定理，还可以直接把根代回多项式！具体来说，若 $x=k$ 是 $f(x)$ 的根，那么 $f(k)=0$。
+\end{important}
+
+\SummaryTopic{易错点}
+\begin{itemize}
+  \item 当心特殊情形。
+  \item 为了简化代数运算而换元时，别忘了各个变量代表什么。
+  \item 倒推解题后，一定要把解答按正向写出来。这样有助于发现推理中的漏洞。
+\end{itemize}
+
+\SummaryTopic{解题策略}
+\begin{concept}
+\AlgebraCalloutItem{遇到新类型的题目时，把它与已经解决过的类似题目作比较，可以帮助你找到解法。}
+\AlgebraCalloutItem{猜想没有什么不妥！在数学和科学中，猜想有着悠久而光辉的传统。先作猜想，再验证它是否正确，完全是一种正当的解题方法。}
+\AlgebraCalloutItem{一时没有头绪，就试试因式分解。因式分解往往能简化式子。}
+\AlgebraCalloutItem{解题遇到困难时，找找还有哪些信息没有用上。}
+\AlgebraCalloutItem{把韦达定理同已知的多项式根或系数的信息结合起来，可以解决很多问题。}
+\AlgebraCalloutItem{解方程组时，一个有用的方法是选定一个变量，用它表示其余所有变量，再代入得到只含这个变量的方程。}
+\AlgebraCalloutItem{解决难题时，着力消除最主要的障碍。}
+\end{concept}

@@ -1,3 +1,259 @@
-% 10.2 Arithmetic Series
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 292–298 页（PDF 第 311–317 页）。
+我们已经解决了几个有关等差数列的问题，接下来研究怎样求等差数列各项的和。
 
+\begin{definitions}
+等差数列各项相加所成的级数叫作\textbf{等差级数}。
+\end{definitions}
+
+\Problems
+\begin{problem}{seq-08}
+考虑首项为 $a$、末项为 $b$、公差为 $d$ 的等差数列，以及把各项倒过来排列所得的数列：
+\[
+  \begin{aligned}
+    &a,a+d,a+2d,\ldots,b-2d,b-d,b,\\
+    &b,b-d,b-2d,\ldots,a+2d,a+d,a.
+  \end{aligned}
+\]
+\begin{problemparts}
+  \item 先求原数列各项之和的公式。
+  \begin{enumerate}[label=(\roman*),leftmargin=*]
+    \item 把第一个数列的首项与第二个数列的首项相加。再分别将两个数列的第二项相加、第三项相加。你发现了什么有趣的现象？
+    \item 假设两个数列各有 $n$ 项。先求两个数列共 $2n$ 项的和，再求原数列各项之和的公式。
+  \end{enumerate}
+  \item 证明：等差数列各项的平均数等于首项与末项的平均数。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-09}
+求等差级数 $5+11+17+\cdots+107$ 的和。
+\end{problem}
+
+\begin{problem}{seq-10}
+求首项为 $a$、公差为 $d$ 的等差数列前 $n$ 项和的公式。
+\end{problem}
+
+\begin{problem}{seq-11}
+一本书的页码从 $1$ 编到 $n$。有人把全书页码相加时，误将其中一个页码加了两次，得到了错误的和 $1986$。被加了两次的是哪一页的页码？\ProblemSource{AIME}
+\end{problem}
+
+\begin{problem}{seq-12}
+求所有满足 $46+44+42+\cdots+k=510$ 的整数 $k$。
+\end{problem}
+
+\begin{problem}{seq-13}
+设 $a_1,a_2,a_3,\ldots$ 为公差为 $1$ 的等差数列，并设
+\[
+  \begin{aligned}
+    S_1&=a_1+a_2+a_3+\cdots+a_{98},\\
+    S_2&=a_2+a_4+a_6+\cdots+a_{98}.
+  \end{aligned}
+\]
+\begin{problemparts}
+  \item 列出联系 $S_1$ 与 $S_2$ 的等式。
+  \item 已知 $S_1=137$，求 $S_2$。\ProblemSource{AIME}
+\end{problemparts}
+\end{problem}
+
+\begin{sidenote}
+德国数学家\textbf{卡尔·弗里德里希·高斯}（$1777$--$1855$）被公认为有史以来最伟大的数学家之一。由于他在许多领域作出重大贡献，有时人们称他为「数学王子」。
+
+高斯是个神童。他小时候的数学才华让大人们惊叹，就像童年的莫扎特用精湛的音乐技艺令听众折服一样。据说，高斯三岁时就发现过父亲计算工人工资时犯的错误。另一个故事说，高斯的一位小学老师为了让学生在课堂上有事可做，让他们计算从 $1$ 到 $100$ 的整数之和。高斯发现了一个方便的配对方法，立刻就写下了和 $5050$：
+\begin{align*}
+  &1+2+3+4+\cdots+97+98+99+100\\
+  &\quad=(1+100)+(2+99)+(3+98)+(4+97)\\
+  &\qquad+\cdots+(50+51)\\
+  &\quad=101+101+101+101+\cdots+101\\
+  &\quad=50(101)=5050.
+\end{align*}
+\end{sidenote}
+
+沿着高斯的巧妙思路，我们来推导一个用首项、末项与项数表示等差级数之和的公式。
+
+\begin{algebraextra}
+\emph{我说的「证明」，是数学家所说的证明。在律师那里，两份不完整的证明可以合成一份完整的证明。在数学家这里，半个证明毫无效力，证明必须排除一切疑问。}
+
+\hfill ——卡尔·高斯
+\end{algebraextra}
+
+\begin{solution}{seq-08}[考虑首项为 $a$、末项为 $b$ 的 $n$ 项等差级数：
+\[
+  a+(a+d)+(a+2d)+\cdots+(b-2d)+(b-d)+b.
+\]
+\begin{problemparts}
+  \item 用 $a,b,n$ 写出这个级数的和的公式。
+  \item 求级数各项的平均数。
+\end{problemparts}]
+\begin{problemparts}
+  \item 受高斯巧妙做法的启发，我们把级数正着写一遍，再倒着写一遍。若 $S$ 是级数的和，则
+  \begin{align*}
+    S&=a+(a+d)+(a+2d)+\cdots+(b-2d)+(b-d)+b,\\
+    S&=b+(b-d)+(b-2d)+\cdots+(a+2d)+(a+d)+a.
+  \end{align*}
+  按列将对应项相加，得到
+  \[
+    2S=(a+b)+(a+b)+(a+b)+\cdots+(a+b)+(a+b)+(a+b).
+  \]
+  相加的两个级数各有 $n$ 项，所以右边是 $n$ 个 $a+b$ 的和。因此，$2S=n(a+b)$。两边除以 $2$，得 $S=n(a+b)/2$。
+  \item $n$ 项的和是 $\dfrac{n(a+b)}2$，所以平均数为 $\dfrac{n(a+b)}2\div n=\dfrac{a+b}2$。\qedhere
+\end{problemparts}
+\end{solution}
+
+在问题~\ref{prob:seq-08} 中，我们证明了一个非常有用的结论。
+
+\begin{important}
+等差数列各项的平均数等于首项与末项的平均数。
+\end{important}
+
+由此可得：
+
+\begin{important}
+等差数列各项的和等于项数乘以首项与末项的平均数。
+\end{important}
+
+\begin{solution}{seq-09}[求等差级数 $5+11+17+23+29+\cdots+107$ 的和。]
+已知首项和末项，只要求出项数，就能求出级数的和。首先，公差为 $11-5=6$。因此，从 $5$ 到 $107$ 需要走 $(107-5)/6=17$ 步，每步加 $6$。所以级数有 $18$ 项，即一个首项，加上每走一步得到的一项。
+
+\begin{warning}
+从数列首项向后数 $k$ 项，得到的是数列的第 $k+1$ 项。
+\end{warning}
+
+首项和末项的平均数为 $(5+107)/2=112/2=56$。这也是全部各项的平均数，所以等差级数的和为 $18\cdot56=1008$。\qedhere
+\end{solution}
+
+\begin{concept}
+我们常用一组数的和计算其平均数，也可以反过来利用平均数计算这组数的和。
+\end{concept}
+
+\begin{solution}{seq-10}
+等差级数的首项是 $a$，末项是 $a+(n-1)d$。这两项的平均数就是全部各项的平均数，等于
+\[
+  \frac{a+[a+(n-1)d]}2=\frac{2a+(n-1)d}2.
+\]
+因此得到如下公式。
+\begin{important}
+首项为 $a$、公差为 $d$ 的 $n$ 项等差级数之和为
+\[
+  \frac{n(2a+(n-1)d)}2.
+\]
+\end{important}
+不用费心记这个公式。它只是把「等差级数的和等于项数乘以首末两项的平均数」换了一种写法。\qedhere
+\end{solution}
+
+简单的公式 $\dfrac{n(2a+(n-1)d)}{2}$ 比等价的级数
+\[
+  a+(a+d)+(a+2d)+\cdots+(a+(n-1)d)
+\]
+容易处理得多。我们把这个简单公式称为该级数的\textbf{闭式}。简单说来，闭式是不含带「$\cdots$」的求和或其他重复运算的表达式。
+
+\begin{solution}{seq-11}
+全书页码之和为 $1+2+\cdots+n$。这是一个首项为 $1$、末项为 $n$、共有 $n$ 项的等差级数，所以
+\begin{important}
+\[
+  1+2+3+\cdots+n=\frac{n(n+1)}2.
+\]
+\end{important}
+但其中一个页码加了两次，才得到 $1986$。设第 $k$ 页的页码加了两次，则 $\frac{n(n+1)}2+k=1986$。解得 $k=1986-\frac{n(n+1)}2$。虽然不知道 $n$，但由于 $k$ 是书上的一个页码，必有 $1\le k\le n$。因此，可以尝试几个 $n$，计算 $1986-\frac{n(n+1)}2$，看看是否能得到 $1$ 到 $n$ 之间的正整数。
+\begin{concept}
+别忽视试误法。有些问题最容易通过猜测解并加以检验来解决。
+\end{concept}
+取 $n=60$，得到 $1986-\frac{60(61)}2=156$，所以 $n$ 应该取更大的值。取 $n=61$ 得 $k=95$，取 $n=62$ 得 $k=33$，取 $n=63$ 得 $k=-30$。$n$ 再增大，$k$ 仍为负。$n$ 小于 $60$ 时，$k$ 大于 $60$。所以，唯一能使 $k$ 落在 $1$ 到 $n$ 之间的取值是 $n=62$，此时 $k=33$，就是被加了两次的页码。\qedhere
+\end{solution}
+
+注意，在解答中，我们用试误法找到了满足要求的 $n$，还说明了为什么其他 $n$ 都不行。后一项工作很重要，下一道题会说明这一点。
+
+\begin{solution}{seq-12}
+充分理解等差级数，可以避免出现下面这类错误。
+\begin{bogussolution}
+从 $46+44$ 开始，继续逐项相加，直到和等于 $510$。最后得到 $46+44+42+\cdots+16+14=510$，所以 $k=14$。
+\end{bogussolution}
+$k=14$ 的确是本题的一个解，但还有别的解！
+
+\begin{warning}
+如果问题要求找出所有可能的解，找到一个解还不够。必须找出问题的解，而且要证明只有这些解。单靠试误法或猜测检验法无法做到后一件事，因为有可能漏解。
+\end{warning}
+
+我们用代数法，确保找全所有可能的解。从 $46$ 走到 $k$，每步加 $-2$，共走 $(k-46)/(-2)$ 步。因此，级数 $46+44+42+\cdots+k$ 的项数为
+\[
+  \frac{k-46}{-2}+1=\frac{48-k}{2}.
+\]
+这些项的平均数为 $\dfrac{46+k}2$，所以它们的和为
+\[
+  \left(\frac{48-k}{2}\right)\left(\frac{46+k}{2}\right)=\frac{2208+2k-k^2}{4}.
+\]
+这个和必须等于 $510$，于是
+\[
+  \frac{2208+2k-k^2}{4}=510.
+\]
+整理得 $k^2-2k-168=0$，解得 $k=14$ 或 $k=-12$。注意这两个解之间的联系。$k=-12$ 的级数，等于 $k=14$ 的级数加上 $12+10+\cdots+(-10)+(-12)$。后面这个和显然为 $0$，因为每个非零项都与它的相反数抵消。\qedhere
+\end{solution}
+
+\begin{solution}{seq-13}[设 $a_1,a_2,a_3,\ldots$ 是公差为 $1$ 的等差数列，且 $a_1+a_2+a_3+\cdots+a_{98}=137$。求 $a_2+a_4+a_6+\cdots+a_{98}$ 的值。\ProblemSource{AIME}]
+\textbf{解法一：全部用 $a_1$ 表示。}因为知道等差数列的公差，所给等式的左边可以全部用 $a_1$ 表示。具体来说，$a_2=a_1+1$、$a_3=a_1+2$、$a_4=a_1+3$，依此类推，故
+\[
+  a_1+(a_1+1)+(a_1+2)+\cdots+(a_1+97)=137.
+\]
+\begin{concept}
+解决等差级数问题时，常可把已知信息全部用首项、公差和项数表示。
+\end{concept}
+级数有 $98$ 项，且前 $97$ 个正整数的和为 $97(98)/2=4753$，所以 $98a_1+4753=137$，从而 $a_1=-2308/49$。因此，级数 $a_2+a_4+a_6+\cdots+a_{98}$ 的首项为 $a_2=a_1+1=-2259/49$，公差为 $2$，项数为 $49$，所以其和为
+\[
+  \frac{49(2a_2+(48)(2))}{2}=93.
+\]
+这个解法的计算量很大，稍有不慎就会算错。当我们看到 $a_1$ 是个很难看的分数时，可以先花几分钟寻找更简单的解法。
+
+\begin{concept}
+在陷入繁琐的计算或代数变形之前，先看看有没有更巧妙的解法。
+\end{concept}
+
+\textbf{解法二：巧妙变形。}我们知道一个等差级数的和，要找另一个与之相关的级数的和。可以利用两者的关系，把已知的级数变成所求的级数。要得到所求级数，必须从 $a_1+a_2+a_3+\cdots+a_{98}$ 中去掉全部奇数项。每个奇数项都比紧跟其后的偶数项小 $1$，所以
+\begin{align*}
+  137&=a_1+a_2+a_3+\cdots+a_{98}\\
+     &=(a_2-1)+a_2+(a_4-1)+a_4+\cdots+(a_{98}-1)+a_{98}\\
+     &=(2a_2-1)+(2a_4-1)+\cdots+(2a_{98}-1)\\
+     &=2(a_2+a_4+\cdots+a_{98})-49.
+\end{align*}
+现在得到了一个简洁的等式 $2(a_2+a_4+a_6+\cdots+a_{98})-49=137$。两边加上 $49$，再除以 $2$，得 $a_2+a_4+a_6+\cdots+a_{98}=93$。\qedhere
+\end{solution}
+
+注意，在第二种解法中，我们没有求出任何未知项。
+
+\begin{concept}
+利用数列与级数之间的代数关系，有时可以直接求出级数的和，无需求其中任何一项的值。
+\end{concept}
+
+\Exercises
+\begin{exercise}
+求等差级数 $639+631+623+\cdots+(-97)$ 的和。
+\end{exercise}
+
+\begin{exercise}
+怀特太太有 $13$ 个孙辈。其中最小的 $5$ 岁，年龄相邻的两个相差 $2$ 岁。她所有孙辈的年龄之和是多少？
+\end{exercise}
+
+\begin{exercise}
+设 $n$ 为正整数。
+\begin{problemparts}
+  \item 求最小的 $n$ 个正奇数之和。
+  \item 求大于 $100$ 的最小的 $n$ 个正奇数之和。
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+设 $a,b$ 为正整数，且 $a\le b$。用 $a,b$ 表示从 $a$ 到 $b$ 的所有正整数之和（包括 $a,b$）。
+\end{exercise}
+
+\begin{exercise}
+设 $a_1,a_2,\ldots$ 与 $b_1,b_2,\ldots$ 均为等差数列，且 $a_1=25$、$b_1=75$、$a_{100}+b_{100}=100$。求数列 $a_1+b_1,a_2+b_2,\ldots$ 的前 $100$ 项之和。\ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+对于任意 $n$，某等差数列的前 $n$ 项和为 $2n+3n^2$。求该数列第 $n$ 项的公式。\ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+若前 $3n$ 个正整数之和比前 $n$ 个正整数之和大 $150$，求前 $4n$ 个正整数之和。\ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}*
+在某个等差数列中，对任意 $r,s$，前 $r$ 项和与前 $s$ 项和的比为 $r^2/s^2$。求第 $8$ 项与第 $23$ 项的比。\ProblemSource{ARML}
+\end{exercise}

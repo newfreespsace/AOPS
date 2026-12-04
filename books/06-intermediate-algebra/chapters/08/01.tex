@@ -1,3 +1,340 @@
-% 8.1 Irrational Roots
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 230–239 页（PDF 第 249–258 页）。
+\textbf{毕达哥拉斯学派}是由伟大的数学家\textbf{毕达哥拉斯}领导的古希腊数学家和哲学家团体。他们相信「万物皆数」。不过，正如我们将看到的，他们漏掉了一些数。
 
+毕达哥拉斯学派从我们现在所说的\textbf{正整数}出发：
+\[
+  1,2,3,4,5,\ldots
+\]
+他们不承认零是数，也不使用我们现在所说的负数。不过，他们确实使用正整数的比，例如
+\[
+  \frac43,\quad \frac{19}{4},\quad \frac{203}{2},\quad \frac1{17}.
+\]
+现在，我们用\textbf{有理数}指可以表示为整数之比的数，其中包括 $0$ 和负的比值。就像我们用 $\mathbb R$ 表示实数集、用 $\mathbb C$ 表示复数集一样，我们用 $\mathbb Z$ 表示整数集，用 $\mathbb Q$ 表示有理数集。
+
+起初，毕达哥拉斯学派相信，每个数都能表示为两个正整数的比。后来，他们中的一位有了惊人的发现。希腊人\textbf{希帕索斯}证明了，$2$ 的平方根不能写成两个正整数的比。
+
+我们把不是有理数的实数叫作\textbf{无理数}，也就是说，无理数不能写成两个整数的比。据传，希帕索斯是在海上作出这一发现的，得到的「奖赏」却是被扔下船。但他的命运并没有改变无理数确实存在这一事实。新数的发现也没有就此停止。几个世纪以后，不同文化中的数学家陆续引入了 $0$、负数和非实数。
+
+本节先证明 $\sqrt2$ 是无理数。放心，即使你能自己证明，我们也不会把你扔下船！
+
+\Needspace{11\baselineskip}
+\Problems
+\begin{problem}{polyroot-ii-01}
+这道题要证明 $\sqrt2$ 不能写成两个正整数的比。
+\begin{problemparts}
+  \item 假设 $\sqrt2=p/q$，其中 $p$ 和 $q$ 是互质的正整数。将等式两边平方，并用所得等式证明 $p$ 必为偶数。
+  \item 由 (a) 知道 $p=2r$，其中 $r$ 为正整数。将它代入 (a) 所得的等式，并用结果证明 $q$ 是偶数。
+  \item 起初我们假设 $\sqrt2=p/q$，其中 $p$ 和 $q$ 是互质的正整数。为什么 (a) 和 (b) 的结论表明这是不可能的？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-02}
+\begin{problemparts}
+  \item 证明两个有理数的比一定是有理数。
+  \item 证明：若 $\sqrt d$ 是无理数，且有理数 $b,c$ 满足 $b+c\sqrt d=0$，则必有 $b=c=0$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-03}
+若 $b,c,d$ 都是有理数，且 $\sqrt d$ 是无理数，记 $\underline{b+c\sqrt d}=b-c\sqrt d$。例如，$\underline{-2+3\sqrt2}=-2-3\sqrt2$，$\underline{4-5\sqrt3}=4+5\sqrt3$。
+
+以下各小题中，设 $t_i=b_i+c_i\sqrt d$，其中 $b_i,c_i,d$ 为有理数，且 $\sqrt d$ 为无理数。
+\begin{problemparts}
+  \item 证明 $\underline{t_1+t_2}=\underline{t_1}+\underline{t_2}$。
+  \item 证明 $\underline{t_1t_2}=\underline{t_1}\cdot\underline{t_2}$。
+  \item 证明：若 $f(x)$ 是有理系数多项式，且 $t_1$ 是 $f(x)$ 的根，则 $\underline{t_1}$ 也是 $f(x)$ 的根。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polyroot-ii-01}[证明 $\sqrt2$ 是无理数。]
+我们用\textbf{反证法}来证明 $\sqrt2$ 不能写成两个正数的比。为此，先假设 $\sqrt2$ 是有理数，然后说明这个假设会导出不可能成立的结论。如果 $\sqrt2$ 是有理数，就可以将它写成分数 $p/q$，其中 $p,q$ 为整数，且 $p/q$ 为最简分数。于是
+\[
+  \sqrt2=\frac pq.
+\]
+两边平方，得 $2=p^2/q^2$，所以 $2q^2=p^2$。因为 $p,q$ 是整数，这意味着 $p$ 是偶数。于是 $p=2r$，其中 $r$ 为整数。代入 $2q^2=p^2$，得 $2q^2=(2r)^2=4r^2$。等式 $2q^2=4r^2$ 两边除以 $2$，得 $q^2=2r^2$。可见 $q$ 也是偶数！可是，我们已经假设 $p/q$ 是最简分数，因此 $p$ 和 $q$ 不可能同时被 $2$ 整除。
+
+我们的假设是 $\sqrt2$ 能写成两个正整数的最简比，却得出了这个比\emph{并未}约至最简的矛盾结论。因此，原来的假设是错误的。具体来说，$\sqrt2$ 不能写成两个整数的比。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}解答首句中的「两个正数」应为「两个正整数」。\par}
+
+\begin{important}
+证明一个命题时，有时可以先假设命题不成立，再由此导出矛盾。这种方法叫作\textbf{反证法}，也称\textbf{间接证明}。
+\end{important}
+
+用与问题~\ref{prob:polyroot-ii-01} 基本相同的论证，可以证明：如果正整数 $d$ 不是完全平方数，那么 $\sqrt d$ 是无理数。
+
+\begin{solution}{polyroot-ii-02}[
+\begin{problemparts}
+  \item 证明两个有理数的比一定是有理数。
+  \item 证明：若 $\sqrt d$ 是无理数，且有理数 $b,c,d$ 满足 $b+c\sqrt d=0$，则必有 $b=c=0$。
+\end{problemparts}]
+\begin{problemparts}
+  \item 设 $p,q$ 为两个非零有理数。因为 $p,q$ 是有理数，所以存在整数 $m,n,r,s$，使得 $p=m/n$，$q=r/s$。因此
+  \[
+    \frac pq=\frac{m/n}{r/s}=\frac{ms}{rn}.
+  \]
+  因为 $m,n,r,s$ 都是整数，所以 $ms$ 和 $rn$ 也都是整数。因此，$p/q$ 能写成两个整数的比，也就是有理数。
+  \item 若 $b+c\sqrt d=0$，则 $c\sqrt d=-b$。有两种可能。第一种是 $c=0$，这时 $b$ 也为 $0$。第二种是 $c\ne0$，这时也有 $b\ne0$，等式两边除以 $c$，得 $\sqrt d=-b/c$。这样一来，$\sqrt d$ 就可以表示为两个非零有理数 $-b$ 和 $c$ 的比。由 (a) 可知，这两个有理数的比仍是有理数。这就意味着 $\sqrt d$ 是有理数，与已知条件矛盾。因此 $c\ne0$ 不可能，唯一的可能是 $b=c=0$。\qedhere
+\end{problemparts}
+\end{solution}
+
+{\small\textbf{译者注：}(a) 中作除数的有理数须非零。若分子为 $0$ 而分母非零，所得的比是有理数 $0$。\par}
+
+\begin{important}
+若 $\sqrt d$ 是无理数，且有理数 $b,c$ 满足 $b+c\sqrt d=0$，则 $b=c=0$。
+\end{important}
+
+回顾第 3.1 节，我们曾为共轭复数引入专用记号，具体来说，记 $\overline{a+bi}=a-bi$。现在为 $1+2\sqrt3$ 这样的数引入类似的记号。如果 $b,c,d$ 为有理数，且 $\sqrt d$ 为无理数，就记 $\underline{b+c\sqrt d}=b-c\sqrt d$。例如，$\underline{-2+3\sqrt2}=-2-3\sqrt2$，$\underline{4-5\sqrt3}=4+5\sqrt3$。我们把 $b-c\sqrt d$ 称为 $b+c\sqrt d$ 的\textbf{根式共轭}。
+
+$\underline{b+c\sqrt d}$ 并不是标准记号。共轭复数有标准记号，根式共轭却没有。不过，新引入的术语和记号会让接下来的证明更方便。
+
+\begin{solution}{polyroot-ii-03}[设 $t_i=b_i+c_i\sqrt d$，其中 $b_i,c_i,d$ 为有理数，且 $\sqrt d$ 是无理数。
+\begin{problemparts}
+  \item 证明 $\underline{t_1+t_2}=\underline{t_1}+\underline{t_2}$。
+  \item 证明 $\underline{t_1t_2}=\underline{t_1}\cdot\underline{t_2}$。
+  \item 证明：若 $f(x)$ 是有理系数多项式，且 $t_1$ 是 $f(x)$ 的根，则 $\underline{t_1}$ 也是 $f(x)$ 的根。
+\end{problemparts}]
+\begin{problemparts}
+  \item 我们有
+  \[
+    t_1+t_2=(b_1+c_1\sqrt d)+(b_2+c_2\sqrt d)=(b_1+b_2)+(c_1+c_2)\sqrt d,
+  \]
+  所以 $\underline{t_1+t_2}=(b_1+b_2)-(c_1+c_2)\sqrt d$。因为 $\underline{t_1}=b_1-c_1\sqrt d$，$\underline{t_2}=b_2-c_2\sqrt d$，所以
+  \[
+    \underline{t_1}+\underline{t_2}
+    =b_1-c_1\sqrt d+b_2-c_2\sqrt d
+    =(b_1+b_2)-(c_1+c_2)\sqrt d
+    =\underline{t_1+t_2}.
+  \]
+  \item 我们有
+  \begin{align*}
+    \underline{t_1t_2}
+    &=\underline{(b_1+c_1\sqrt d)(b_2+c_2\sqrt d)}\\
+    &=\underline{(b_1b_2+c_1c_2d)+(b_1c_2+b_2c_1)\sqrt d}\\
+    &=(b_1b_2+c_1c_2d)-(b_1c_2+b_2c_1)\sqrt d,
+  \end{align*}
+  并且
+  \[
+    \underline{t_1}\cdot\underline{t_2}
+    =(b_1-c_1\sqrt d)(b_2-c_2\sqrt d)
+    =(b_1b_2+c_1c_2d)-(b_1c_2+b_2c_1)\sqrt d,
+  \]
+  所以 $\underline{t_1t_2}=\underline{t_1}\cdot\underline{t_2}$。
+  \item 设 $f(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0$。应用 (a) 和 (b)，得
+  \begin{align*}
+    f(\underline{t_1})
+    &=a_n(\underline{t_1})^n+a_{n-1}(\underline{t_1})^{n-1}+\cdots+a_1(\underline{t_1})+a_0\\
+    &=a_n(\underline{t_1^n})+a_{n-1}(\underline{t_1^{n-1}})+\cdots+a_1(\underline{t_1})+a_0\\
+    &=\underline{a_nt_1^n}+\underline{a_{n-1}t_1^{n-1}}+\cdots+\underline{a_1t_1}+\underline{a_0}\\
+    &=\underline{a_nt_1^n+a_{n-1}t_1^{n-1}+\cdots+a_1t_1+a_0}\\
+    &=\underline{f(t_1)}.
+  \end{align*}
+  如果 $t_1$ 是 $f(x)$ 的根，则 $f(t_1)=0$，所以 $f(\underline{t_1})=\underline{f(t_1)}=\underline{0}=0$，即 $\underline{t_1}$ 也是 $f(x)$ 的根。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+若 $b,c,d$ 均为有理数，$\sqrt d$ 为无理数，且 $b+c\sqrt d$ 是某个有理系数多项式的根，则 $b-c\sqrt d$ 也是这个多项式的根。
+\end{important}
+
+\begin{warning}
+$\underline{b+c\sqrt d}=b-c\sqrt d$ 并非标准记号！这里引入它，只是为了把问题~\ref{prob:polyroot-ii-03} 的解答写得简单些。本书后面不会再使用这个记号。
+\end{warning}
+
+\Problems
+\begin{problem}{polyroot-ii-04}
+设 $f(x)=x^3-x-2$。
+\begin{problemparts}
+  \item 证明 $f(x)$ 没有有理根。
+  \item 证明 $f(x)$ 至少有一个无理根。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-05}
+求一个有理系数多项式，使 $2-\sqrt3$ 和 $3+2\sqrt5$ 都是它的根。
+\end{problem}
+
+\begin{problem}{polyroot-ii-06}
+求一个有理系数多项式，使 $\sqrt{3+\sqrt7}$ 是它的根。
+\end{problem}
+
+\begin{problem}{polyroot-ii-07}
+设 $g(x)=4x^4-16x^2+15$。
+\begin{problemparts}
+  \item 求 $g(x)$ 的所有根。
+  \item 将 $g(x)$ 彻底分解为有理系数因式的乘积。
+  \item 将 $g(x)$ 彻底分解为实系数因式的乘积。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-08}
+设 $r=\sqrt2+\sqrt3$。
+\begin{problemparts}
+  \item 证明 $r$ 是方程 $x^4-10x^2+1=0$ 的根。
+  \item 证明 $r$ 是无理数。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-09}
+证明 $\sqrt[3]5+\sqrt[3]{25}$ 是无理数。
+\end{problem}
+
+\begin{solution}{polyroot-ii-04}[证明 $f(x)=x^3-x-2$ 至少有一个无理根。]
+我们有 $f(0)=-2$ 和 $f(2)=4$，所以 $0$ 与 $2$ 之间有一个根。由有理根定理，$f(x)$ 在 $0$ 与 $2$ 之间唯一可能的有理根是 $1$。可是 $f(1)=-2$，所以 $1$ 并不是根。因此 $0$ 与 $2$ 之间有一个无理根。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}原解答只证明了 (b)。(a) 可用有理根定理：可能的有理根只有 $\pm1,\pm2$，代入后函数值均不为零。\par}
+
+\begin{solution}{polyroot-ii-05}
+设 $f(x)$ 是所求多项式。因为 $2-\sqrt3$ 是根，且 $f(x)$ 的系数都是有理数，所以 $2+\sqrt3$ 也是根。同样，因为 $3+2\sqrt5$ 是 $f(x)$ 的根，所以 $3-2\sqrt5$ 也是根。现在我们可以猜想
+\[
+  f(x)=\bigl(x-(2-\sqrt3)\bigr)\bigl(x-(2+\sqrt3)\bigr)
+       \bigl(x-(3-2\sqrt5)\bigr)\bigl(x-(3+2\sqrt5)\bigr)
+\]
+符合要求。下面来看两种展开方法，免得在一堆平方根中迷失方向。两种方法都利用根式共轭。
+
+首先注意到，$2-\sqrt3$ 和 $2+\sqrt3$ 互为根式共轭，它们的和与积都是整数，即 $(2-\sqrt3)+(2+\sqrt3)=4$，$(2-\sqrt3)(2+\sqrt3)=1$。所以，由韦达定理，以这两个数为根的首一二次多项式是 $x^2-4x+1$。它的系数里没有根式，正合我们的需要。同样，$(3+2\sqrt5)+(3-2\sqrt5)=6$，$(3+2\sqrt5)(3-2\sqrt5)=9-20=-11$，所以 $f(x)$ 的后两个因式的乘积为 $x^2-6x-11$。因此，多项式
+\[
+  f(x)=(x^2-4x+1)(x^2-6x-11)=x^4-10x^3+14x^2+38x-11
+\]
+的系数都是有理数，并且以 $2-\sqrt3$ 和 $3+2\sqrt5$ 为根。
+
+另一种利用根式共轭的方法，是把乘积 $\bigl(x-(2-\sqrt3)\bigr)\bigl(x-(2+\sqrt3)\bigr)$ 改写成平方差的因式形式，再展开：
+\begin{align*}
+  \bigl(x-(2-\sqrt3)\bigr)\bigl(x-(2+\sqrt3)\bigr)
+  &=\bigl((x-2)+\sqrt3\bigr)\bigl((x-2)-\sqrt3\bigr)\\
+  &=(x-2)^2-(\sqrt3)^2=x^2-4x+1.
+\end{align*}
+同样，将 $f(x)$ 的另外两个因式相乘，得
+\begin{align*}
+  \bigl(x-(3-2\sqrt5)\bigr)\bigl(x-(3+2\sqrt5)\bigr)
+  &=\bigl((x-3)+2\sqrt5\bigr)\bigl((x-3)-2\sqrt5\bigr)\\
+  &=(x-3)^2-(2\sqrt5)^2=x^2-6x-11.
+\end{align*}
+因此 $f(x)=(x^2-4x+1)(x^2-6x-11)=x^4-10x^3+14x^2+38x-11$，与前面一样。\qedhere
+\end{solution}
+
+\begin{solution}{polyroot-ii-06}
+显然，这个数不可能是多项式唯一的根，因为我们要求多项式的系数都是有理数。但要让系数都是有理数，还需要哪些数作为根，一时并不明显。于是，我们作一个有根据的猜想。
+
+\begin{concept}
+猜想没有什么不妥！在数学和科学中，猜想有着悠久而光辉的传统。先作猜想，再验证它是否正确，完全是一种正当的解题方法。
+\end{concept}
+
+我们知道，若 $0+b\sqrt c$ 是某个有理系数多项式的根，其中 $b,c$ 为有理数而 $\sqrt c$ 为无理数，则 $0-b\sqrt c$ 也是根。于是我们猜想，所求多项式的另一个根必定是 $-\sqrt{3+\sqrt7}$。方程 $x^2=3+\sqrt7$ 的解显然是 $\pm\sqrt{3+\sqrt7}$，因此，以这两个不好看的数为根的一个二次多项式是
+\[
+  x^2-(3+\sqrt7).
+\]
+到这里还不算太糟，只是仍有一个无理系数。把 $x^2-(3+\sqrt7)$ 写成 $(x^2-3)-\sqrt7$，就会发现，乘以 $(x^2-3)+\sqrt7$ 可以消去平方根，得到多项式
+\[
+  (x^2-3-\sqrt7)(x^2-3+\sqrt7)=(x^2-3)^2-(\sqrt7)^2=x^4-6x^2+2.
+\]
+成功了！注意，这个多项式的另外两个根是 $\pm\sqrt{3-\sqrt7}$。\qedhere
+\end{solution}
+
+\begin{solution}{polyroot-ii-07}
+\begin{problemparts}
+  \item 令 $y=x^2$，可将 $g(x)$ 当作二次多项式分解。于是
+  \[
+    4x^4-16x^2+15=4y^2-16y+15=(2y-3)(2y-5).
+  \]
+  因为 $y=x^2$，所以
+  \[
+    g(x)=(2x^2-3)(2x^2-5).
+  \]
+  因此，$2x^2-3$ 和 $2x^2-5$ 的根就是 $g(x)$ 的根。故 $g(x)$ 的根为 $\pm\sqrt6/2$ 和 $\pm\sqrt{10}/2$。
+  \item 如果 $g(x)$ 有形如 $ax+b$ 的因式，其中 $a,b$ 为有理数，那么有理数 $x=-b/a$ 就是 $g(x)$ 的根。但我们已经发现 $g(x)$ 没有有理根，所以它没有有理系数的一次因式。这样，在要求所有因式的系数都是有理数的情况下，上面的 $g(x)=(2x^2-3)(2x^2-5)$ 已经分解到底了。
+  \item $g(x)$ 的根为 $\pm\frac{\sqrt6}{2}$ 和 $\pm\frac{\sqrt{10}}2$，首项系数为 $4$，所以
+  \[
+    g(x)=4\left(x+\frac{\sqrt6}{2}\right)\left(x-\frac{\sqrt6}{2}\right)
+          \left(x+\frac{\sqrt{10}}{2}\right)\left(x-\frac{\sqrt{10}}{2}\right).
+  \]
+  我们也可以在 $g(x)=(2x^2-3)(2x^2-5)$ 中，把 $2x^2-3$ 和 $2x^2-5$ 按平方差分解，得到
+  \[
+    g(x)=(\sqrt2 x-\sqrt3)(\sqrt2 x+\sqrt3)(\sqrt2 x-\sqrt5)(\sqrt2 x+\sqrt5).
+  \]
+  第一种分解的好处是，读出 $g(x)$ 的根比用第二种分解容易得多。\qedhere
+\end{problemparts}
+\end{solution}
+
+问题~\ref{prob:polyroot-ii-07} 的最后两小题说明，允许因式含有无理系数时，有时能比仅允许有理系数时分解出更多因式。
+
+如果把多项式尽可能彻底地分解，并且每个因式的系数都是有理数，我们就说「在有理数范围内分解这个多项式」。类似地，若把它尽可能彻底地分解为实系数因式，就说「在实数范围内分解这个多项式」。同样，我们也可以「在整数范围内分解多项式」（因式的系数为整数），或者「在复数范围内分解多项式」（因式的系数为复数）。
+
+有理根定理还给了我们另一种证明一个数是无理数的方法。
+
+\begin{solution}{polyroot-ii-08}[设 $r=\sqrt2+\sqrt3$。证明 $r$ 是无理数。]
+在问题~\ref{prob:polyroot-ii-04} 中，我们先证明多项式有实根，再证明它没有有理根，从而推断它有无理根。这给眼前的问题提供了一个思路。如果能找到有理系数多项式 $f(x)$，使 $f(r)=0$，而 $f(x)$ 又没有有理根，那么就能推断 $r$ 是无理数。问题~\ref{prob:polyroot-ii-06} 给出了构造以 $\sqrt2+\sqrt3$ 为根的多项式的方法。
+
+设 $f(x)$ 是以 $r$ 为根的有理系数多项式。先猜想 $\sqrt2-\sqrt3$ 也是 $f(x)$ 的根。因为 $(\sqrt2+\sqrt3)+(\sqrt2-\sqrt3)=2\sqrt2$，且 $(\sqrt2+\sqrt3)(\sqrt2-\sqrt3)=-1$，所以以 $\sqrt2+\sqrt3$ 和 $\sqrt2-\sqrt3$ 为根的一个二次多项式是
+\[
+  x^2-2\sqrt2 x-1.
+\]
+
+我们可以沿用问题~\ref{prob:polyroot-ii-06} 解答中的办法来消去平方根。将 $x^2-2\sqrt2 x-1$ 写成 $x^2-1-2\sqrt2 x$。乘以 $x^2-1+2\sqrt2 x$，即可消去根式：
+\[
+  (x^2-1-2\sqrt2 x)(x^2-1+2\sqrt2 x)=(x^2-1)^2-(2\sqrt2 x)^2=x^4-10x^2+1.
+\]
+所以 $f(x)=x^4-10x^2+1$ 以 $\sqrt2+\sqrt3$ 为根。由有理根定理，$f(x)$ 可能的有理根只有 $1$ 和 $-1$。因为 $f(1)=-8$，$f(-1)=-8$，可知 $f(x)$ 没有有理根。因此 $f(x)$ 的所有实根都是无理数。$\sqrt2+\sqrt3$ 是这些实根之一，所以它是无理数。\qedhere
+\end{solution}
+
+\begin{solution}{polyroot-ii-09}
+我们想沿用上一题的方法。令 $r=\sqrt[3]5+\sqrt[3]{25}$，试着找一个以 $r$ 为根的整系数多项式 $f(x)$。
+
+我们先猜 $f$ 的次数一定是 $3$，因为预计要将 $r$ 立方才能消去立方根。令 $a=\sqrt[3]5$，$b=\sqrt[3]{25}$，于是 $r=a+b$。这样，求 $r$ 的立方时，代数运算会简单一些：
+\[
+  r^3=(a+b)^3=(a+b)(a+b)^2=(a+b)(a^2+2ab+b^2)=a^3+3a^2b+3ab^2+b^3.
+\]
+因为 $a^3=5$，$b^3=25$，所以
+\[
+  r^3=30+3a^2b+3ab^2.
+\]
+对右边的 $3a^2b+3ab^2$ 作因式分解，得到 $r^3=30+3ab(a+b)$。
+
+\begin{concept}
+一时没有头绪，就试试因式分解。因式分解往往能简化式子。
+\end{concept}
+
+可是，怎样处理 $3ab(a+b)$ 呢？
+
+\begin{warning}
+为了简化代数运算而换元时，别忘了各个变量代表什么。
+\end{warning}
+
+我们有 $r=a+b$ 和 $ab=\sqrt[3]{125}=5$，所以 $3ab(a+b)=15r$，于是 $r^3=30+15r$。移项得 $r^3-15r-30=0$，所求多项式找到了！因为 $r^3-15r-30=0$，所以 $r=\sqrt[3]5+\sqrt[3]{25}$ 是 $f(x)=x^3-15x-30$ 的根。显然 $r$ 是正数，因而只需检验 $f(x)$ 有没有正的有理根。很快就能检验完有理根定理给出的所有可能值（即 $30$ 的正因数），发现 $f(x)$ 没有正的有理根。因此，$f(x)$ 的根 $\sqrt[3]5+\sqrt[3]{25}$ 是无理数。\qedhere
+\end{solution}
+
+\begin{sidenote}
+如果一个实数不是任何非零有理系数多项式的根，就称它为\textbf{超越数}。例如，$\sqrt2$ 不是超越数，因为它是 $x^2-2$ 的根。所有超越数都是无理数，因为任意有理数 $r$ 都是多项式 $x-r$ 的根。
+
+自然，我们也给那些能作为某个非零有理系数多项式的根的数起了名字，称为\textbf{代数数}。所有有理数都是代数数，所有平方根也都是代数数。（当然，正如本节几道题所示，代数数可不只有有理数和平方根！）
+
+关于超越数，有一个有趣的事实：给定一条长为 $1$ 的线段，若 $k$ 是超越数，就不可能用直尺和圆规作出一条长为 $k$ 的线段。1882 年，数学家费迪南德·冯·林德曼利用这一事实，解决了一个困扰数学家数千年的问题。这个问题称为「化圆为方」，要求作一个圆，使其面积等于给定正方形的面积。这个作图实质上要求能从一条长为 $1$ 的线段作出一条长为 $\sqrt\pi$ 的线段。费迪南德·冯·林德曼证明了 $\pi$ 是超越数，终于为此问题画上了句号。
+\end{sidenote}
+
+{\small\textbf{译者注：}旁注中的「所有平方根」按上下文指有理数的平方根。「化圆为方」的通常表述是给定圆，作等面积的正方形。原文写的是逆向作图。两种表述在尺规作图中等价，因为可作出已知非零线段长度的倒数。\par}
+
+\Exercises
+\begin{exercise}
+求多项式 $x^3-7x^2+12x-4$ 的根。
+\end{exercise}
+\begin{exercise}
+求一个首一的有理系数四次多项式，使 $2-3\sqrt2$ 和 $1-\sqrt3$ 都是它的根。
+\end{exercise}
+\begin{exercise}
+证明 $\sqrt[3]4$ 是无理数。
+\end{exercise}
+\begin{exercise}
+设 $h(x)=x^4-3x^2+2$。
+\begin{problemparts}
+  \item 在有理数范围内彻底分解 $h(x)$。
+  \item 在实数范围内彻底分解 $h(x)$。
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+设 $p(x)$ 是有理系数多项式。如果 $p(4+\sqrt[3]7)=0$，是否一定有 $p(4-\sqrt[3]7)=0$？
+\end{exercise}
+\begin{exercise}*
+求一个整系数多项式，使 $\sqrt{\sqrt2+\sqrt3}$ 是它的根。\enspace\mbox{\textbf{提示：}153}
+\end{exercise}

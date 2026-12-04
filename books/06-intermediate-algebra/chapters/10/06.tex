@@ -1,3 +1,257 @@
-% 10.6 Nested Sums
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 325–331 页（PDF 第 344–350 页）。
+我们已经知道怎样对简单的表达式求和，例如 $\displaystyle\sum_{i=1}^{10}(2i)$。只需在 $2i$ 中依次令 $i$ 等于 $1$ 到 $10$ 的每个整数，再将结果相加。如果求和项本身就是一个求和式，又该怎样做呢？
 
+\begin{algebraextra}
+\emph{我们应当学会动手做事，别等灵感降临才开始。行动总能带来灵感，灵感却很少带来行动。}
+
+\hfill ——弗兰克·蒂博尔特
+\end{algebraextra}
+
+\Problems
+\begin{problem}{seq-37}
+计算下列各和。
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=1}^4\left(\sum_{j=1}^6 i\right)$
+  \item $\displaystyle\sum_{i=1}^4\left(\sum_{j=1}^6 j\right)$
+  \item $\displaystyle\sum_{i=1}^4\left(\sum_{j=1}^6(i+j)\right)$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{seq-38}
+\begin{problemparts}
+  \item 计算 $\displaystyle\left(\sum_{i=1}^5i\right)\left(\sum_{j=1}^5j\right)$。
+  \item 计算 $\displaystyle\sum_{i=1}^5\left(\sum_{j=1}^5ij\right)$。
+  \item 解释两个答案之间的关系。
+  \item 计算 $\displaystyle\sum_{i=1}^{\infty}\left(\sum_{j=1}^{\infty}\frac1{2^{i+j}}\right)$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-39}
+\begin{multicols}{2}
+\begin{problemparts}
+  \item 求 $\displaystyle\sum_{j=1}^n(1)$ 的闭式。
+  \item 计算 $\displaystyle\sum_{i=1}^{10}\left(\sum_{j=1}^i(1)\right)$。
+  \item 求 $\displaystyle\sum_{j=i}^{\infty}\left(\frac13\right)^j$ 的闭式。
+  \item 计算 $\displaystyle\sum_{i=0}^{\infty}\left(\sum_{j=i}^{\infty}\frac1{3^j}\right)$。
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{seq-40}
+比尔想了一个数，它是 $\frac12$ 的某个正整数次幂。贝蒂也想了一个数，它是 $\frac13$ 的某个正整数次幂。鲍勃将比尔和贝蒂所想的数相乘。求鲍勃能够得到的所有乘积之和。
+\end{problem}
+
+我们把对求和式再求和的表达式，例如
+\[
+  \sum_{i=1}^{10}\left(\sum_{j=1}^{5}(2ij)\right),
+\]
+称为\textbf{嵌套和}。往往可以省略内层求和式外面的括号，直接把这样的嵌套求和写成
+\[
+  \sum_{i=1}^{10}\sum_{j=1}^5(2ij).
+\]
+
+\begin{solution}{seq-37}[计算 $\displaystyle\sum_{i=1}^4\sum_{j=1}^6(i+j)$。]
+先把要反复求和的表达式拆开：
+\[
+ \sum_{i=1}^4\sum_{j=1}^6(i+j)
+ =\sum_{i=1}^4\left(\sum_{j=1}^6 i+\sum_{j=1}^6 j\right)
+ =\sum_{i=1}^4\sum_{j=1}^6 i+\sum_{i=1}^4\sum_{j=1}^6 j.
+\]
+接着，分别计算两部分的内层和：
+\begin{align*}
+  \sum_{i=1}^4\sum_{j=1}^6 i&=\sum_{i=1}^4\left(\sum_{j=1}^6 i\right)=\sum_{i=1}^4 6i,\\
+  \sum_{i=1}^4\sum_{j=1}^6 j&=\sum_{i=1}^4\left(\sum_{j=1}^6 j\right)=\sum_{i=1}^4 21.
+\end{align*}
+再分别计算：
+\begin{align*}
+  \sum_{i=1}^4\sum_{j=1}^6 i&=\sum_{i=1}^4 6i=6\sum_{i=1}^4 i
+    =6\left(\frac{4\cdot5}{2}\right)=60,\\
+  \sum_{i=1}^4\sum_{j=1}^6 j&=\sum_{i=1}^4 21=4(21)=84.
+\end{align*}
+最后，将两部分相加，求得整个和：
+\[
+  \sum_{i=1}^4\sum_{j=1}^6(i+j)
+  =\sum_{i=1}^4\sum_{j=1}^6 i+\sum_{i=1}^4\sum_{j=1}^6 j=60+84=144.\qedhere
+\]
+\end{solution}
+
+\begin{solution}{seq-38}[
+\begin{multicols}{2}
+\begin{problemparts}
+  \item 计算 $\displaystyle\sum_{i=1}^5\sum_{j=1}^5ij$。
+  \item 计算 $\displaystyle\sum_{i=1}^{\infty}\left(\sum_{j=1}^{\infty}\frac1{2^{i+j}}\right)$。
+\end{problemparts}
+\end{multicols}]
+\begin{problemparts}
+  \item 先看内层和 $\displaystyle\sum_{j=1}^5ij$。计算这个和时，将 $i$ 看成常数，让 $j$ 从 $1$ 取到 $5$。所以可以把 $i$ 提到求和号外面：
+  \[
+    \sum_{j=1}^5ij=i\sum_{j=1}^5j.
+  \]
+  这个式子对任意 $i$ 成立，所以嵌套和可写成
+  \[
+    \sum_{i=1}^5\sum_{j=1}^5ij=\sum_{i=1}^5\left(i\sum_{j=1}^5j\right).
+  \]
+  内层求和现在与外层变量无关，因此可以先算内层和：
+  \[
+    \sum_{i=1}^5\left(i\sum_{j=1}^5j\right)
+    =\sum_{i=1}^5 i(1+2+3+4+5).
+  \]
+  再把常数 $(1+2+3+4+5)$ 提到剩下的求和号外面，算出其余部分：
+  \begin{align*}
+    \sum_{i=1}^5i(1+2+3+4+5)
+      &=(1+2+3+4+5)\sum_{i=1}^5i\\
+      &=(1+2+3+4+5)(1+2+3+4+5),
+  \end{align*}
+  结果为 $15^2=225$。
+  \item 受第一小题启发，试着把嵌套和拆成两个求和式。首先，要分离内层求和项中的变量：
+  \[
+    \sum_{i=1}^{\infty}\left(\sum_{j=1}^{\infty}\frac1{2^{i+j}}\right)
+    =\sum_{i=1}^{\infty}\left(\sum_{j=1}^{\infty}\frac1{2^i}\cdot\frac1{2^j}\right).
+  \]
+  现在可以把 $1/2^i$ 提到内层求和号外面：
+  \[
+    \sum_{i=1}^{\infty}\left(\sum_{j=1}^{\infty}\frac1{2^i}\cdot\frac1{2^j}\right)
+    =\sum_{i=1}^{\infty}\left(\frac1{2^i}\sum_{j=1}^{\infty}\frac1{2^j}\right)
+    =\sum_{i=1}^{\infty}\frac1{2^i}\left(\sum_{j=1}^{\infty}\frac1{2^j}\right).
+  \]
+  因为无穷等比级数 $\displaystyle\sum_{j=1}^{\infty}\frac1{2^j}$ 的和是 $\dfrac{1/2}{1-(1/2)}=1$，所以
+  \[
+    \sum_{i=1}^{\infty}\left(\sum_{j=1}^{\infty}\frac1{2^{i+j}}\right)
+    =\sum_{i=1}^{\infty}\frac1{2^i}\left(\sum_{j=1}^{\infty}\frac1{2^j}\right)
+    =\sum_{i=1}^{\infty}\frac1{2^i}=1.\qedhere
+  \]
+\end{problemparts}
+\end{solution}
+
+在问题~\ref{prob:seq-38} 中，我们发现每个嵌套和都是两个较简单的和的乘积。例如，在第一小题中，
+\[
+  \sum_{i=1}^5\sum_{j=1}^5ij=\sum_{i=1}^5\left(i\sum_{j=1}^5j\right).
+\]
+外层求和中的每一项都是 $i$ 乘以\emph{与 $i$ 无关}的另一个求和式。因此可以把这个求和式提出外层求和号，将整个式子写成两个求和式的乘积：
+\[
+  \sum_{i=1}^5\sum_{j=1}^5ij
+  =\sum_{i=1}^5\left(i\sum_{j=1}^5j\right)
+  =\left(\sum_{i=1}^5 i\right)\left(\sum_{j=1}^5j\right).
+\]
+类似地，在第二小题中，
+\[
+  \sum_{i=1}^{\infty}\left(\sum_{j=1}^{\infty}\frac1{2^{i+j}}\right)
+  =\sum_{i=1}^{\infty}\left(\frac1{2^i}\left(\sum_{j=1}^{\infty}\frac1{2^j}\right)\right)
+  =\left(\sum_{i=1}^{\infty}\frac1{2^i}\right)\left(\sum_{j=1}^{\infty}\frac1{2^j}\right).
+\]
+
+\begin{concept}
+计算嵌套和的内层和时，可以把外层变量当成常数。有时可以将外层变量或它的函数提到内层求和号外面，把嵌套和拆成两个简单求和式的乘积。
+\end{concept}
+
+现在我们知道怎样对同时含内、外层占位变量的表达式作嵌套求和。接下来看看，若外层占位变量出现在内层求和式的\emph{上下限}中，会发生什么。
+
+\begin{solution}{seq-39}[
+\begin{multicols}{2}
+\begin{problemparts}
+  \item 计算 $\displaystyle\sum_{i=1}^{10}\left(\sum_{j=1}^i(1)\right)$。
+  \item 计算 $\displaystyle\sum_{i=0}^{\infty}\left(\sum_{j=i}^{\infty}\frac1{3^j}\right)$。
+\end{problemparts}
+\end{multicols}]
+\begin{problemparts}
+  \item 照常从内到外，先看 $\displaystyle\sum_{j=1}^i(1)$。暂且不管 $i$ 本身也是某个求和式的占位变量，先把它当作普通变量，这样就能写出关于 $i$ 的闭式。这个和是 $i$ 个 $1$ 相加，因此
+  \[
+    \sum_{j=1}^i(1)=i.
+  \]
+  于是
+  \[
+    \sum_{i=1}^{10}\left(\sum_{j=1}^i(1)\right)=\sum_{i=1}^{10}i
+    =1+2+3+\cdots+10=\frac{10(11)}2=55.
+  \]
+  \item 再次从内到外，先求 $\displaystyle\sum_{j=i}^{\infty}\frac1{3^j}$ 的闭式。这是首项为 $1/3^i$、公比为 $1/3$ 的无穷等比级数。因此，
+  \[
+    \sum_{j=i}^{\infty}\frac1{3^j}
+    =\frac{\frac1{3^i}}{1-\frac13}=\frac{\frac1{3^i}}{\frac23}
+    =\frac32\cdot\frac1{3^i}.
+  \]
+  这意味着
+  \[
+    \sum_{i=0}^{\infty}\left(\sum_{j=i}^{\infty}\frac1{3^j}\right)
+    =\sum_{i=0}^{\infty}\frac32\cdot\frac1{3^i}
+    =\frac32\sum_{i=0}^{\infty}\frac1{3^i}.
+  \]
+  这又是一个等比级数！首项为 $1$，公比为 $1/3$，所以
+  \[
+    \sum_{i=0}^{\infty}\left(\sum_{j=i}^{\infty}\frac1{3^j}\right)
+    =\frac32\sum_{i=0}^{\infty}\frac1{3^i}=\frac32\cdot\frac1{1-\frac13}=\frac94.\qedhere
+  \]
+\end{problemparts}
+\end{solution}
+
+\begin{concept}
+计算嵌套和时，有时需要把内层的和写成用外层占位变量表示的闭式。
+\end{concept}
+
+\begin{solution}{seq-40}
+比尔的数形如 $(\frac12)^i$，其中 $i$ 是正整数。贝蒂的数形如 $(\frac13)^j$，其中 $j$ 是正整数。因此，所求的和就是对所有正整数对 $(i,j)$，把 $(\frac12)^i(\frac13)^j$ 加起来。一时看不出该怎么计算，但可以用求和记号表示。把「对所有整数 $i,j\ge1$，将 $(\frac12)^i(\frac13)^j$ 相加」写成
+\[
+  \sum_{i=1}^{\infty}\sum_{j=1}^{\infty}\left(\frac12\right)^i\left(\frac13\right)^j.
+\]
+务必弄清为什么这是所求的和：每一对正整数 $i,j$ 都产生一项 $(\frac12)^i(\frac13)^j$。这种写法还告诉我们怎样计算。把 $(\frac12)^i$ 提到内层求和号外面，得到
+\begin{align*}
+  \sum_{i=1}^{\infty}\sum_{j=1}^{\infty}\left(\frac12\right)^i\left(\frac13\right)^j
+  &=\sum_{i=1}^{\infty}\left(\left(\frac12\right)^i
+    \sum_{j=1}^{\infty}\left(\frac13\right)^j\right)\\
+  &=\left(\sum_{i=1}^{\infty}\left(\frac12\right)^i\right)
+    \left(\sum_{j=1}^{\infty}\left(\frac13\right)^j\right).
+\end{align*}
+也就是说，所求的和是两个无穷等比级数的乘积！分别求和，得到
+\[
+  \left(\sum_{i=1}^{\infty}\left(\frac12\right)^i\right)
+  \left(\sum_{j=1}^{\infty}\left(\frac13\right)^j\right)
+  =\left(\frac{\frac12}{1-\frac12}\right)\left(\frac{\frac13}{1-\frac13}\right)=\frac12.
+\]
+
+知道了要找的形式，不用求和记号也能看出原因。考虑如下两个无穷等比级数的乘积：
+\[
+  \left(\frac12+\frac1{2^2}+\frac1{2^3}+\cdots\right)
+  \left(\frac13+\frac1{3^2}+\frac1{3^3}+\cdots\right).
+\]
+展开时，每项都是第一个级数中 $\frac12$ 的某次幂与第二个级数中 $\frac13$ 的某次幂相乘，且每种这样的乘积都会出现。\qedhere
+\end{solution}
+
+这个解法的关键是先用求和记号表示所求的和。写成这样以后，怎么算就很清楚了。
+
+\begin{concept}
+有时把一个和写成求和记号，就能看出求值的方法。
+\end{concept}
+
+\Exercises
+\begin{exercise}
+尽可能彻底地计算下列各和。
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=1}^5\sum_{j=1}^5(i+j)$
+  \item $\displaystyle\sum_{i=1}^4\sum_{j=1}^7 3^{i+j}$
+  \item $\displaystyle\sum_{i=1}^4\sum_{j=1}^5\sum_{k=1}^6ijk$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+计算下列各和。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=1}^{5}\sum_{j=1}^iij$
+  \item $\displaystyle\sum_{i=0}^{5}\sum_{j=0}^i2^j$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+计算 $\displaystyle\sum_{i=1}^5\sum_{j=i}^{12}(2j-7)$。
+\end{exercise}
+
+\begin{exercise}
+证明：对于任意数列 $x_1,x_2,\ldots,x_n$，有
+\[
+  \sum_{i=1}^n\sum_{j=1}^i x_j=\sum_{i=1}^n(n+1-i)x_i.
+\]
+\end{exercise}

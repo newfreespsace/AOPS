@@ -1,3 +1,40 @@
-% 10.7 Summary
-% 在下一行填写本章总结。可用 definitions 和 \SummaryTopic。
+% 原书第 331–333 页（PDF 第 350–352 页）。
+\textbf{数列}是一列数，\textbf{级数}是这列数的和。
 
+在\textbf{等差数列}中，任意相邻两项中后一项与前一项的差都相同。这个固定的差叫作数列的\textbf{公差}。将等差数列的各项相加，就得到一个\textbf{等差级数}。
+
+下面是关于等差数列和等差级数的一些有用结论。
+\begin{itemize}
+  \item 首项为 $a$、公差为 $d$ 的等差数列，其第 $n$ 项为 $a+(n-1)d$。
+  \item $a,b,c$ 成等差，当且仅当 $b$ 是 $a$ 与 $c$ 的平均数。
+  \item 等差数列各项的平均数等于首项与末项的平均数。
+  \item 等差数列各项的和等于项数乘以首项与末项的平均数。
+  \item 首项为 $a$、公差为 $d$ 的 $n$ 项等差级数的和为 $\dfrac{n(2a+(n-1)d)}2$。
+  \item 前 $n$ 个正整数之和为 $\dfrac{n(n+1)}2$。
+\end{itemize}
+
+如果存在一个常数 $r$，使数列从第二项起每一项都是前一项的 $r$ 倍，这个数列就是\textbf{等比数列}。常数 $r$ 叫作数列的\textbf{公比}。把等比数列的各项相加，就得到一个\textbf{等比级数}。
+
+下面是关于等比数列和等比级数的一些重要结论。
+\begin{itemize}
+  \item 首项为 $a$、公比为 $r$ 的等比数列，其第 $n$ 项为 $ar^{n-1}$。
+  \item 首项为 $a$、公比为 $r$（$r\ne1$）的 $n$ 项等比级数的和为 $\dfrac{a(r^n-1)}{r-1}$。
+  \item 首项为 $a$、公比为 $r$ 且 $|r|<1$ 的无穷等比级数的和为 $\dfrac a{1-r}$。
+\end{itemize}
+
+我们用专门的记号表示数列、级数和连乘积。用花括号表示数列，用大写希腊字母 sigma（$\Sigma$）表示求和，用大写希腊字母 pi（$\Pi$）表示连乘。
+
+\SummaryTopic{解题策略}
+
+\begin{concept}
+\AlgebraCalloutItem{对于项数为奇数的等差数列，把中间项设为未知数往往能利用对称性，让问题更容易求解。}
+\AlgebraCalloutItem{解决等差级数问题时，常可把已知信息全部用首项、公差和项数表示。}
+\AlgebraCalloutItem{在陷入繁琐的计算或代数变形之前，先看看有没有更巧妙的解法。}
+\AlgebraCalloutItem{别忽视试误法。有些方程最容易通过猜测解并加以检验来求解。}
+\AlgebraCalloutItem{许多等比数列问题都可以通过用首项与公比表示各项来解决。}
+\AlgebraCalloutItem{遇到难题时，试着将它与一个你会解的类似问题作比较。}
+\AlgebraCalloutItem{给 $n$ 取几个较小的值，研究无穷级数的前 $n$ 项和，常能让我们更深入地了解这个级数。}
+\AlgebraCalloutItem{如果经过复杂的代数变形得到了简单的代数关系，可以以这个关系为指引，寻找更简洁的证明。}
+\AlgebraCalloutItem{对求和记号有疑问时，先把级数展开来看看。}
+\AlgebraCalloutItem{如果求和式的上下限有一个含变量，往往可以给这个变量取不同的值，从而进一步了解这个求和式。}
+\end{concept}

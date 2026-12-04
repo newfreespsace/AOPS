@@ -1,3 +1,261 @@
-% 10.1 Arithmetic Sequences
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 286–292 页（PDF 第 305–311 页）。
+\newenvironment{sequenceproof}{%
+  \begin{algebracallout}[width=\linewidth]{证明：}{%
+    \draw (7,-8) rectangle (14,-1);
+    \draw (8,-4.5) -- (10,-7) -- (15,0);
+  }%
+}{\end{algebracallout}}
+\begin{definitions}
+如果一个数列从第二项起，每一项与前一项的差都等于同一个常数，就称这个数列为\textbf{等差数列}。这个固定的差叫作数列的\textbf{公差}。
+\end{definitions}
 
+例如，
+\[
+  28,33,38,43,48,53,58,63,68
+\]
+是一个等差数列，因为每一项都比前一项大 $5$。
+
+英语中，等差数列也叫 \textbf{arithmetic progression}。若几个数按顺序组成等差数列，就说这些数\textbf{成等差}。例如，$7,9,11,13$ 成等差。
+
+\Problems
+\begin{problem}{seq-01}
+一个等差数列的首项为 $5$，第六项为 $40$。
+\begin{problemparts}
+  \item 求该数列的公差。
+  \item 求该数列的第 $n$ 项的公式。
+  \item 求该数列的第 $717$ 项。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-02}
+设一个等差数列的首项为 $a$，公差为 $d$。用 $a,d,n$ 表示该数列的第 $n$ 项。
+\end{problem}
+
+\begin{problem}{seq-03}
+证明：若 $a,b,c$ 成等差，则对于任意常数 $k$，$ak,bk,ck$ 也成等差。
+\end{problem}
+
+\begin{problem}{seq-04}
+一个等差数列的首项和末项分别为 $42$ 和 $-138$，公差为 $-10$。
+\begin{problemparts}
+  \item 用 $k$ 表示该数列的第 $k$ 项。
+  \item 该数列共有多少项？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-05}
+一个等差数列的前四项依次为 $x+y$、$x-y$、$xy$ 和 $x/y$。
+\begin{problemparts}
+  \item 利用前两项，用 $y$ 表示该数列的公差。
+  \item 利用公差，写出第三项和第四项的另一种表达式。
+  \item 利用 (b) 所得的表达式列出方程组，求出 $x$ 和 $y$。
+  \item 求该数列的第五项。\ProblemSource{AMC 10}
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-06}
+方程 $64x^3-144x^2+92x-15=0$ 的根成等差。求这些根。\ProblemSource{AHSME}
+\end{problem}
+
+\begin{problem}{seq-07}
+设 $a,b,c$ 成等差。
+\begin{problemparts}
+  \item 证明 $2b=a+c$。
+  \item 证明 $a^2-bc$、$b^2-ac$、$c^2-ab$ 成等差。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{seq-01}[一个等差数列的首项为 $5$，第六项为 $40$。求该数列的第 $717$ 项。]
+知道公差以后，就能算出该数列的任意一项。从首项到第六项，共加了 $5$ 次公差。因此，若公差为 $d$，则 $5+5d=40$，所以 $d=\frac{40-5}{5}=7$。
+
+对任意正整数 $n$，从首项起加 $n-1$ 次公差就得到第 $n$ 项。因此，第 $n$ 项为
+\[
+  5+(n-1)7=7n-2.
+\]
+用已知的两项来检验公式。分别代入 $n=1$ 和 $n=6$，得到 $7(1)-2=5$ 和 $7(6)-2=40$，确实是首项和第六项。
+
+费力的部分已经做完了。现在只需把 $n=717$ 代入公式，得第 $717$ 项为 $7(717)-2=5017$。\qedhere
+\end{solution}
+
+\begin{solution}{seq-02}
+等差数列的第 $n$ 项由首项加上恰好 $n-1$ 次公差得到。因此，第 $n$ 项是 $a+(n-1)d$。\qedhere
+\end{solution}
+
+\begin{important}
+首项为 $a$、公差为 $d$ 的等差数列，其第 $n$ 项为
+\[
+  a+(n-1)d.
+\]
+\end{important}
+
+\begin{solution}{seq-03}
+因为 $a,b,c$ 成等差，$b$ 与 $a$ 的差等于 $c$ 与 $b$ 的差，于是
+\[
+  b-a=c-b.
+\]
+要证明 $ak,bk,ck$ 成等差，就要证明 $bk$ 与 $ak$ 的差等于 $ck$ 与 $bk$ 的差，也就是 $bk-ak=ck-bk$。两边提取 $k$，得到 $k(b-a)=k(c-b)$。这正是前面的等式 $b-a=c-b$ 两边同乘 $k$ 得到的。现在可以写出如下证明。
+
+\begin{sequenceproof}
+因为 $a,b,c$ 成等差，有
+\[
+  b-a=c-b.
+\]
+等式两边同乘 $k$，得 $k(b-a)=k(c-b)$。展开两边，得到 $bk-ak=ck-bk$。所以 $ak,bk,ck$ 成等差。
+\end{sequenceproof}
+\end{solution}
+
+在问题~\ref{prob:seq-03} 中，我们把等差数列的各项乘以一个常数，得到另一个等差数列。在练习中，你将证明：给等差数列的每一项都加上一个常数，所得也是等差数列。
+
+\begin{solution}{seq-04}[一个等差数列的首项和末项分别为 $42$ 和 $-138$。若公差为 $-10$，这个数列共有多少项？]
+设数列共有 $n$ 项。从首项到末项，要加 $n-1$ 次公差。由于公差为 $-10$，必有 $42+(n-1)(-10)=-138$。解得 $n=19$，即数列共有 $19$ 项。\qedhere
+\end{solution}
+
+\begin{concept}
+等差数列的每一项都可以用首项（通常记为 $a$）、公差（通常记为 $d$）和这一项在数列中的位置（常记为 $n$）表示。若题目没有给出其中某些值，可以设未知数并列方程。
+\end{concept}
+
+例如，在问题~\ref{prob:seq-04} 中，已知 $a=42$、$d=-10$ 和第 $n$ 项，就可以很快列出关于 $n$ 的方程。
+
+\begin{solution}{seq-05}[一个等差数列的前四项依次为 $x+y$、$x-y$、$xy$ 和 $x/y$。第五项是多少？\ProblemSource{AMC 10}]
+由前两项知公差为 $(x-y)-(x+y)=-2y$。从第二项 $x-y$ 开始依次加上公差，得到第三项和第四项分别为 $x-3y$ 和 $x-5y$。它们必须和题目所给的第三项和第四项相等，因此有方程组
+\[
+  \begin{aligned}
+    x-3y&=xy,\\
+    x-5y&=\frac xy.
+  \end{aligned}
+\]
+从第一个方程用 $y$ 表示 $x$，得
+\[
+  x=\frac{3y}{1-y}.
+\]
+可以直接把 $x$ 代入第二个方程。不过，先对第二个方程作些变形去掉分母，代入时会更方便。两边同乘 $y$，得 $xy-5y^2=x$，移项得 $5y^2+x-xy=0$，即
+\[
+  5y^2+(1-y)x=0.
+\]
+代入 $x$，得到 $5y^2+3y=0$，所以可能的解为 $y=0$ 或 $y=-3/5$。然而，$y$ 出现在数列某一项的分母中，所以必须有 $y\ne0$。因此，$y$ 只能取 $-3/5$，从而
+\[
+  x=\frac{3y}{1-y}=\frac{-\frac95}{\frac85}=-\frac98.
+\]
+再一次使用公差 $-2y$，求得第五项为
+\[
+  (x-5y)+(-2y)=x-7y=-\frac98-7\left(-\frac35\right)=-\frac98+\frac{21}5=\frac{123}{40}.\qedhere
+\]
+\end{solution}
+
+\begin{solution}{seq-06}
+有许多方法可以用未知数表示方程的根。可以把三个根写成 $a$、$a+d$ 和 $a+2d$，再用韦达定理得到
+\[
+  a+(a+d)+(a+2d)=-\frac{-144}{64}=\frac94.
+\]
+也可以把三个根写成 $r-d$、$r$、$r+d$。这种写法以数列的中间项为基准。把根相加，优势就显现出来了：
+\[
+  (r-d)+r+(r+d)=3r.
+\]
+由韦达定理，这个和必须等于 $9/4$，所以 $3r=9/4$，解得 $r=3/4$。
+
+韦达定理帮我们找到了 $r$，再试着用它求 $d$。由韦达定理，三个根的乘积为
+\[
+  (r-d)r(r+d)=\frac{15}{64}.
+\]
+因为 $r=3/4$，所以
+\[
+  \frac34\left(\frac9{16}-d^2\right)=\frac{15}{64}.
+\]
+解得 $d=\pm1/2$。因为三个根为 $r$ 和 $r\pm d$，所以 $d$ 的符号无关紧要。代入 $r$ 和 $d$ 的值，得到三次方程的根为 $1/4$、$3/4$、$5/4$。\qedhere
+\end{solution}
+
+注意，在问题~\ref{prob:seq-06} 中，我们设等差数列的中间项为未知数。
+
+\begin{concept}
+对于项数为奇数的等差数列，把中间项设为未知数往往能利用对称性，让问题更容易求解。
+\end{concept}
+
+若数列有偶数项，通常可以把中间两项的平均数设为未知数，达到同样的效果。
+
+\begin{solution}{seq-07}[证明：若 $a,b,c$ 成等差，则 $a^2-bc$、$b^2-ac$、$c^2-ab$ 也成等差。]
+由 $a,b,c$ 成等差，得 $b-a=c-b$。解出
+\[
+  b=\frac{a+c}{2}.
+\]
+也就是说，$b$ 是 $a$ 与 $c$ 的平均数。
+
+要证明 $a^2-bc$、$b^2-ac$、$c^2-ab$ 成等差，需要证明
+\[
+  (c^2-ab)-(b^2-ac)=(b^2-ac)-(a^2-bc).
+\]
+因为已知 $b$ 可以用 $a,c$ 表示，所以将含 $b$ 的项移到同一边：
+\[
+  a^2+2ac+c^2=2b^2+ab+bc.
+\]
+瞧，左边是一个二项式的平方！右边提取 $b$，待证等式变为
+\[
+  (a+c)^2=b(2b+a+c).
+\]
+代入 $b=(a+c)/2$，右边成为
+\[
+  \left(\frac{a+c}{2}\right)\left(2\left(\frac{a+c}{2}\right)+a+c\right)
+  =\frac{a+c}{2}(a+c+a+c)=(a+c)^2,
+\]
+这正是我们所需的结果。
+
+我们从待证等式
+\[
+  (c^2-ab)-(b^2-ac)=(b^2-ac)-(a^2-bc)
+\]
+出发，通过变形得到一个已证为真的等式。务必想清楚，这为什么还不是一个完整的证明！我们必须确保每一步都可逆。也就是说，应该能从成立的等式出发，正向推到待证等式。以上面的推导为指引，写出证明如下。
+
+\begin{sequenceproof}
+因为 $a,b,c$ 成等差，所以 $c-b=b-a$，于是 $2b=a+c$。在 $2b=a+c$ 两边同乘 $a+c$，得 $2b(a+c)=(a+c)^2$，所以
+\[
+  (a+c)^2=b(2a+2c)=b(a+c+a+c)=b(2b+a+c)=2b^2+ab+bc.
+\]
+将 $(a+c)^2=2b^2+ab+bc$ 的左边展开，得到
+\[
+  a^2+2ac+c^2=2b^2+ab+bc.
+\]
+移项整理，得
+\[
+  (c^2-ab)-(b^2-ac)=(b^2-ac)-(a^2-bc).
+\]
+于是 $a^2-bc$、$b^2-ac$、$c^2-ab$ 成等差。
+\end{sequenceproof}
+\end{solution}
+
+\begin{warning}
+倒推是寻找解法的好方法。不过，倒推得到解法后，必须确保每一步都可逆。最好的办法是正向写出证明，从已知条件出发，一直推到想要证明的结论。
+\end{warning}
+
+解答开始时，我们证明了若 $a,b,c$ 成等差，则 $b$ 是 $a$ 与 $c$ 的平均数。你将在练习中证明其逆命题也成立，于是有以下结论。
+
+\begin{important}
+$a,b,c$ 成等差，当且仅当 $b$ 是 $a$ 与 $c$ 的平均数。
+\end{important}
+
+\Exercises
+\begin{exercise}
+某个无穷等差数列的第四项为 $203$，第十三项为 $167$。若第 $n$ 项为负，求 $n$ 的最小值。
+\end{exercise}
+
+\begin{exercise}
+一个等差数列的第五项为 $10$，第十项为 $4$。
+\begin{problemparts}
+  \item 求该数列的第二十项。
+  \item 求该数列第 $n$ 项的公式。
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+证明：如果 $b$ 是 $a$ 与 $c$ 的平均数，那么 $a,b,c$ 成等差。
+\end{exercise}
+
+\begin{exercise}
+证明：给等差数列的每一项都加上一个常数 $k$，所得数列仍为等差数列。
+\end{exercise}
+
+\begin{exercise}
+一名学生抄写由六个正整数组成的等差数列时，漏抄了一个数，只写下 $113$、$137$、$149$、$155$、$173$ 五个数。后来他又发现其中一个数抄错了。你能帮他还原原数列吗？\ProblemSource{USAMTS}
+\end{exercise}
+
+\begin{exercise}*
+求所有使方程 $x^4-(3k+4)x^2+k=0$ 有四个成等差的实根的 $k$。\enspace\mbox{\textbf{提示：}265}
+\end{exercise}
