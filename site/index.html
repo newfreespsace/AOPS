@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>AoPS 中文书稿</title>
+    <title>AoPS 书稿</title>
     <style>
       :root {
         color-scheme: light;
@@ -18,29 +18,35 @@
       h1 { font-size: clamp(2rem, 7vw, 3.75rem); letter-spacing: -0.035em; margin: 0 0 0.65rem; }
       .release { font-size: 0.95rem; color: #35615e; text-underline-offset: 0.2em; }
       ul { list-style: none; padding: 0; margin: 0; border-top: 1px solid #c9d9d6; }
-      li { border-bottom: 1px solid #c9d9d6; }
-
-      li a {
+      li {
         display: flex;
         align-items: center;
         flex-wrap: wrap;
         justify-content: space-between;
         gap: 0.6rem 1rem;
         padding: 1.35rem 0.75rem;
-        text-decoration: none;
-        color: inherit;
+        border-bottom: 1px solid #c9d9d6;
       }
 
-      li a:hover, li a:focus-visible { background: #eaf4f1; }
-      a:focus-visible { outline: 2px solid #006b67; outline-offset: 2px; }
       .book-title { font-size: 1.125rem; font-weight: 650; overflow-wrap: anywhere; }
-      .book-action { font-size: 0.9rem; color: #006b67; white-space: nowrap; }
+      .book-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+      .book-actions a {
+        padding: 0.45rem 0.7rem;
+        border: 1px solid #c9d9d6;
+        border-radius: 0.25rem;
+        text-decoration: none;
+        font-size: 0.9rem;
+        color: #006b67;
+      }
+
+      .book-actions a:hover, .book-actions a:focus-visible { background: #eaf4f1; }
+      a:focus-visible { outline: 2px solid #006b67; outline-offset: 2px; }
     </style>
   </head>
   <body>
     <main>
       <header>
-        <h1>AoPS 中文书稿</h1>
+        <h1>AoPS 书稿</h1>
         <a class="release" href="$release_url">发布版本 $release_tag</a>
       </header>
       <ul>

@@ -1,0 +1,136 @@
+% Printed pages 126–129 (source PDF pages 145–148).
+The locus of points in a plane that are a fixed distance from a given point in that plane is called a \textbf{circle}. The fixed distance is the \textbf{radius} of the circle, and the given point is the \textbf{center} of the circle.
+
+You’re probably already familiar with representing circles in the Cartesian plane with equations. In this chapter, we review this material and apply it to a couple more challenging problems.
+
+\Problems
+
+\begin{problem}{conics-circle-standard}
+Show that the circle with center $(h, k)$ and radius $r$, where $r > 0$, is the graph of the equation $(x - h)^2 + (y - k)^2 = r^2$
+\end{problem}
+
+\begin{problem}{conics-circle-nearest}
+Find the distance from $(5, 7)$ to the nearest point on the graph of $2x^2 + 4x + 2y^2 - 8y = 6$.
+\end{problem}
+
+\begin{problem}{conics-circle-extreme-radius}
+Let $x$ and $y$ be real numbers satisfying the equation $x^2 - 4x + y^2 + 3 = 0$. Find the maximum and minimum values of $x^2 + y^2$. \ProblemSource{NYSML}
+\end{problem}
+
+\begin{problem}{conics-storm-circle}
+A car travels due east at $\frac{2}{3}$ mile per minute on a long, straight road. At the same time, a circular storm, whose radius is 51 miles, moves southeast at $\frac{\sqrt{2}}{2}$ mile per minute. At time $t = 0$, the center of the storm is 110 miles due north of the car. At time $t = t_1$ minutes, the car enters the storm circle, and at time $t = t_2$ minutes, the car leaves the storm circle. Find $(t_1 + t_2)/2$. \ProblemSource{AIME} \textbf{Hints:} 346
+\end{problem}
+
+\begin{solution}{conics-circle-standard}[{
+Show that the circle with center $(h, k)$ and radius $r$, where $r > 0$, is the graph of the equation $(x - h)^2 + (y - k)^2 = r^2$
+}]
+Suppose that the point $(x, y)$ is on the circle with center $(h, k)$ and radius $r$.
+Then, the distance between $(x, y)$ and $(h, k)$ is $r$, so the distance formula gives us
+
+\[
+  \sqrt{(x - h)^2 + (y - k)^2} = r.
+\]
+
+Conversely, any point $(x, y)$ that satisfies this equation is $r$ away from $(h, k)$, which means that $(x, y)$ is on the circle with center $(h, k)$ and radius $r$. Because $(x - h)^2 + (y - k)^2$ is nonnegative, the equation above is equivalent to
+
+\[
+  (x - h)^2 + (y - k)^2 = r^2.
+\]
+
+The graph of this equation is a circle with center $(h, k)$ and radius $r$.
+\end{solution}
+
+\begin{important}
+The standard form of an equation whose graph is a circle with center $(h, k)$ and radius $r$ is
+
+\[
+  (x - h)^2 + (y - k)^2 = r^2.
+\]
+
+\end{important}
+
+\begin{solution}{conics-circle-nearest}[{
+Find the distance from $(5, 7)$ to the nearest point on the graph of $2x^2 + 4x + 2y^2 - 8y = 6.$
+}]
+We begin by finding the graph of the given equation. We first divide by 2 to make the coefficients of $x^2$ and $y^2$ equal to 1. This gives $x^2 + 2x + y^2 - 4y = 3$. We complete the square in $x$ and in $y$ by adding both 1 and 4 to both sides. This gives us $x^2 + 2x + 1 + y^2 - 4y + 4 = 3 + 1 + 4$, so
+
+\[
+  (x + 1)^2 + (y - 2)^2 = 8.
+\]
+
+\ConicBeside[.25\linewidth]{\ConicCircleNearest}{%
+The graph of this equation is a circle with center $(-1, 2)$ and radius $\sqrt{8} = 2\sqrt{2}$. The circle is shown in the graph at right. The center of the circle is labeled $C$, and the point $(5, 7)$ is labeled $X$.}
+
+The nearest point on the circle to $X$ is the point where $\overline{CX}$ intersects the circle. To see why, we let $\overline{CX}$ intersect the circle at $Y$, and let $Z$ be some other point on the circle. The Triangle Inequality tells us that $CZ + XZ > CX$. We also have $CX = XY + CY$ and $CY = CZ$ (because both are radii of the circle), so $CZ + XZ > CX$ becomes $CY + XZ > XY + CY$. This means that $XZ > XY$, so $Y$ is closer to $X$ than any other point on the circle is.
+
+Because $\overline{CY}$ is a radius of the circle, we have $CY = 2\sqrt{2}$. The distance formula gives us
+
+\[
+  CX = \sqrt{(5 + 1)^2 + (7 - 2)^2} = \sqrt{61},
+\]
+
+so $XY = CX - CY = \sqrt{61} - 2\sqrt{2}$.
+\end{solution}
+
+\begin{solution}{conics-circle-extreme-radius}
+Let $k = x^2 + y^2$. We now seek an expression in terms of $k$ that we can maximize and minimize. We might at this point substitute $k$ for $x^2 + y^2$ in the given equation, but before we do so, we recognize the form of the two equations $x^2 + y^2 = k$ and $x^2 - 4x + y^2 + 3 = 0$. The graphs of these two equations are circles; maybe we can solve this problem with geometry instead of algebra.
+The graph of $x^2 + y^2 = k$ is a circle with center $(0, 0)$ and radius $\sqrt{k}$. Completing the square in $x$ and rearranging the equation $x^2 - 4x + y^2 + 3 = 0$ gives $(x - 2)^2 + y^2 = 1$.
+
+\ConicBeside[.23\linewidth]{\ConicCircleExtremes}{%
+The graph of this equation is a circle with center $(2, 0)$ and radius 1. We'll call this circle $C$, and its graph is the solid circle shown at right. Every point $(x, y)$ that satisfies $x^2 - 4x + y^2 + 3 = 0$ must be on this circle. If we also have $x^2 + y^2 = k$, then the point $(x, y)$ must be on the circle with center $(0, 0)$ and radius $\sqrt{k}$.}
+
+So, to find the largest and smallest possible values of $k$, we must simply find the largest and smallest circles centered at the origin that intersect circle $C$. The largest is shown as a dashed circle, and has radius 3. The smallest is shown as a dotted circle, and has radius 1. Since the radius in each case equals $\sqrt{k}$, the largest possible value of $k$ is 9 and the smallest possible value is 1.
+
+\begin{concept}
+Be alert for equations you know how to graph easily. Sometimes geometry can be used to solve algebra problems.
+\end{concept}
+\end{solution}
+
+\begin{solution}{conics-storm-circle}[{
+A car travels due east at $\frac{2}{3}$ mile per minute on a long, straight road. At the same time, a circular storm, whose radius is 51 miles, moves southeast at $\frac{\sqrt{2}}{2}$ mile per minute. At time $t = 0$, the center of the storm is 110 miles due north of the car. At time $t = t_1$ minutes, the car enters the storm circle, and at time $t = t_2$ minutes, the car leaves the storm circle. Find $(t_1 + t_2)/2$. \ProblemSource{AIME}
+}]
+We have a long, wordy problem, so we first try to turn all these words into equations and expressions we can manipulate. We set the problem up on the Cartesian plane, since this will give us a way to model the location of the car and the storm at any time $t$. We let the car start at the origin. Because it travels due east at $\frac{2}{3}$ mile per minute, its location is $(\frac{2}{3}t, 0)$ after $t$ minutes.
+
+The storm is a little harder to work with. At time $t = 0$, the center of the storm is 110 miles north of the car, at $(0, 110)$. Because the storm moves southeast at $\frac{1}{2}\sqrt{2}$ mile per minute, its center moves south $\frac{1}{2}$ mile and east $\frac{1}{2}$ mile each minute. Therefore, the center of the storm at time $t$ is $(\frac{t}{2}, 110 - \frac{t}{2})$. The radius of the storm is always 51, so the equation whose graph represents the storm's boundary on the Cartesian plane is
+
+\[
+  \left(x - \frac{t}{2}\right)^2 + \left(y - \left(110 - \frac{t}{2}\right)\right)^2 = 51^2.
+\]
+
+The values of $t$ at which the car enters and leaves the storm correspond to the values of $t$ at which the point representing the car is on the circle representing the storm. So, we seek the values of $t$ such that $(\frac{2}{3}t, 0)$ satisfies the equation for our storm. Setting $x = \frac{2}{3}t$ and $y = 0$ in our storm equation gives us
+
+\[
+  \left(\frac{2t}{3} - \frac{t}{2}\right)^2 + \left(0 - \left(110 - \frac{t}{2}\right)\right)^2 = 51^2.
+\]
+
+Simplifying the left side gives us
+
+\[
+  \left(\frac{2t}{3} - \frac{t}{2}\right)^2 + \left(-110 + \frac{t}{2}\right)^2 = \frac{t^2}{36} + \frac{t^2}{4} - 110t + 110^2 = \frac{5t^2}{18} - 110t + 110^2,
+\]
+
+so our equation is $\frac{5t^2}{18} - 110t + 110^2 = 51^2$. Solving that doesn't look like much fun. Before we dive into the quadratic formula, we reread the problem and notice that all we want is the average of the solutions to this equation, not the solutions themselves.
+\begin{concept}
+Keep your eye on the ball! Don’t forget what you’re looking for in a problem—you don’t always have to solve for every variable in a problem to solve the problem itself.
+\end{concept}
+
+The average of the solutions to this quadratic is half the sum of the quadratic’s roots. Vieta’s Formulas give us this sum quickly: $-\frac{(-110)}{(5/18)} = 396$. Half this sum is our desired average, 198.
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find the center and the radius of the graph of $4x^2 + 4y^2 + 12x + 16y + 9 = 0$.
+\end{exercise}
+
+\begin{exercise}
+Find an equation whose graph is a circle that has a diameter with endpoints $(3,2)$ and $(7,-4)$.
+\end{exercise}
+
+\begin{exercise}
+A chord of a circle is a line segment whose endpoints are on the circle. Find the length of the common chord of the two circles whose equations are $x^2 + y^2 = 4$ and $x^2 + y^2 - 6x + 2 = 0$. \ProblemSource{CEMC}
+\end{exercise}
+
+\begin{exercise}
+Square $ABCD$ has sides of length 4, and $M$ is the midpoint of $\overline{CD}$. A circle with radius 2 and center $M$ intersects a circle with radius 4 and center $A$ at points $P$ and $D$. What is the distance from $P$ to $\overline{AD}$? \ProblemSource{AMC}
+\end{exercise}

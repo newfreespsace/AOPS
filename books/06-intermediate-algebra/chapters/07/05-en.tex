@@ -1,0 +1,143 @@
+% Printed pages 215–219 (source PDF pages 234–238).
+In this section, we get a further feel for the Fundamental Theorem of Algebra by tackling a few questions about graphs of polynomials.
+
+\Problems
+
+\begin{problem}{polyroot-20}
+Let $f(x)$ be a polynomial of degree $n$, where $n > 0$. Show that the graphs of $y = c$ and $y = f(x)$ cannot intersect at more than $n$ points.
+\end{problem}
+
+\begin{problem}{polyroot-21}
+The graph of a polynomial intersects the $x$-axis at two distinct points. Does this mean that the polynomial is a quadratic?
+\end{problem}
+
+\begin{problem}{polyroot-22}
+At left below is the graph of $y = f(x)$, where $f(x)$ is a polynomial.
+\begin{problemparts}
+  \item Explain why the degree of the polynomial is at least 5.
+  \item Explain why the polynomial must have an odd degree.
+
+\end{problemparts}
+\end{problem}
+
+\noindent
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\AlgebraFitPlot{.47\linewidth}{\RootOddDegreeSketch{1}}\par
+\small Figure 7.1\enspace Diagram for Problem~\ref{prob:polyroot-22}
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\AlgebraFitPlot{.47\linewidth}{\RootThreeIntercepts{1}}\par
+\small Figure 7.2\enspace Diagram for Problem~\ref{prob:polyroot-23}
+\end{minipage}\par
+
+\begin{problem}{polyroot-23}
+At right above is the graph of $y = f(x)$, where $f(x)$ is a polynomial. The only intercepts of the graph are $(-1, 0), (1, 0), (3, 0),$ and $(0, 3)$, and we have $\deg f < 5$. Find $f(x)$.
+\end{problem}
+
+\begin{solution}{polyroot-20}
+For each point $(x, y)$ at which the graphs of $y = c$ and $y = f(x)$ intersect, we must have $f(x) = c$. Subtracting $c$ from both sides, we have $f(x) - c = 0$. The values of $x$ for which $f(x) - c = 0$ are the roots of $f(x) - c$. Because $c$ is a constant, the degree of $f(x) - c$ equals the degree of $f(x)$, which is $n$. So, by the Fundamental Theorem of Algebra, there are $n$ roots of $f(x) - c$, and therefore $n$ values of $x$ such that $f(x) - c = 0$. This tells us that there are no more than $n$ real values of $x$ such that $f(x) - c = 0$, so there are no more than $n$ points $(x, y)$ at which the graphs of $y = c$ and $y = f(x)$ intersect.
+\end{solution}
+
+\begin{solution}{polyroot-21}
+Let the polynomial be $f(x)$. Because the graph of $y = f(x)$ intersects the $x$-axis at two different points, there are two real values of $x$ such that $f(x) = 0$. So, $f(x)$ has two distinct real roots. However, this doesn't say anything about nonreal roots of $f(x)$, or about double roots (or about
+triple roots, etc.). For example, at left below is the graph of $y = (x - 2)^2(x + 2)^2$ and at right is the graph of $y = x^4 - 16$.
+
+\noindent
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\AlgebraFitPlot{.36\linewidth}{\RootDoubleRootPlot}\par
+\small Figure 7.3\enspace Graph of $y=(x-2)^2(x+2)^2$
+\end{minipage}\hfill
+\begin{minipage}[t]{.48\linewidth}
+\vspace{0pt}\centering
+\AlgebraFitPlot{.36\linewidth}{\RootNonrealRootPlot}\par
+\small Figure 7.4\enspace Graph of $y=x^4-16$
+\end{minipage}\par
+
+In both cases, the graph of the polynomial has only two $x$-intercepts, but the polynomial has degree 4. In the first case, the polynomial has two double roots, while in the second, the polynomial has two nonreal roots.
+
+While we cannot say for sure that the polynomial is a quadratic, the fact that the polynomial has at least 2 roots tells us that its degree is at least 2, because the degree of a polynomial equals the number of roots it has.
+\end{solution}
+
+\begin{solution}{polyroot-22}[{
+At right below is the graph of $y = f(x)$, where $f(x)$ is a polynomial.
+\begin{problemparts}
+  \item Explain why the degree of the polynomial is at least 5.
+  \item Explain why the polynomial must have an odd degree.
+\end{problemparts}
+}]
+\[
+\AlgebraFitPlot{.22\linewidth}{\RootOddDegreeSketch{0}}
+\]
+\begin{problemparts}
+  \item The graph of $y = -4$ (dashed in the diagram) intersects the graph at 5 points. Therefore, there are 5 values of $x$ for which $f(x) = -4$, so there are 5 values of $x$ such that $f(x) + 4 = 0$. Since $f(x) + 4$ is a polynomial with 5 distinct roots, the degree of $f(x) + 4$ is at least 5. Since $\deg f > 0$, the degree of $f(x) + 4$ equals $\deg f$, so the degree of $f$ is at least 5.
+  \item When $x$ is much more than 0 or much less than 0, the value of $f(x)$ is largely determined by its leading term. If a polynomial $f(x)$ has even degree, then its leading term is $ax^{2n}$ for some constant $a$ and some integer $n$. When $x$ is much more than 0 or much less than 0, the term $x^{2n}$ is a large positive number. So, the sign of $ax^{2n}$ is same as the sign of $a$, and it is the same both when $x$ is much more than 0 and when $x$ is much less than 0.
+
+  In our graph, for large values of $x$, the value of $f(x)$ is positive, but when $x$ is much less than 0, the value of $f(x)$ is negative. Therefore, the degree of $f(x)$ cannot be even, so the degree of $f(x)$ must be odd.
+
+\end{problemparts}
+\end{solution}
+
+Notice that we cannot be sure that the degree of the polynomial graphed in Problem 7.22 is exactly 5. We only know that the degree is at least 5. For example, in Problem 7.21, we graphed $f(x) = x^4 - 16$. No horizontal line hits more than 2 points on the graph of $f(x)$, but the degree of $f(x)$ is 4, not 2. So, the number of intersection points of a horizontal line with the graph of a polynomial only gives a lower bound for the degree of the polynomial.
+
+\begin{solution}{polyroot-23}[{
+At right below is the graph of $y = f(x)$, where $f(x)$ is a polynomial. The only intercepts of the graph are $(-1, 0), (1, 0), (3, 0),$ and $(0, 3),$ and we have $\deg f < 5$. Find $f(x)$.
+}]
+\[
+\AlgebraFitPlot{.22\linewidth}{\RootThreeIntercepts{0}}
+\]
+
+First, we note that the degree of $f(x)$ is at least 4, because there is a horizontal line $(y = 1$, for example) that passes through 4 points on the graph of $y = f(x)$. Since we know also that $\deg f < 5$, we now know that $\deg f = 4$. From our graph, we see that $-1, 1,$ and 3 are all roots of $f(x)$. But what is the other root? Is it possible that somewhere off to the left or right, the graph intersects the $x$-axis again?
+
+No; we know the graph cannot intersect the $x$-axis yet again, because this would require the graph to intersect the line $y = 1$ again, which would force the polynomial to have degree greater than 4. Therefore, we know that the three $x$-intercepts shown are the only points at which the graph intersects the $x$-axis. So, where is the other root?
+
+One possibility is that $f(x)$ has a double root. Examining the three $x$-intercepts of the graph, we see that at one of them, $(-1, 0)$, the graph does not cross the $x$-axis. Specifically, we see that $f(x)$ is positive both for $x$ slightly larger than $-1$ and for $x$ slightly smaller than $-1$. This is exactly the behavior we expect if $(x + 1)^2$ divides $f(x)$ evenly, since $(x + 1)^2$ is positive both for $x > -1$ and $x < -1$. We've found our double root! (If $x + 1$ were a single root, then $f(x)$ would change sign as $x$ goes from slightly less than $-1$ to slightly greater than $-1$.) So, now that we know all four roots of $f(x)$, we know that
+
+\[
+  f(x) = c(x + 1)^2(x - 1)(x - 3)
+\]
+
+for some constant $c$. The graph passes through $(0, 3)$, so $f(0) = 3$. Combining $f(0) = 3$ with our expression for $f(x)$ above gives us $c = 1$, so $f(x) = (x + 1)^2(x - 1)(x - 3).$
+\end{solution}
+
+\emph{Editor’s note.} The source refers to $x+1$ as a root. The root is $-1$, with corresponding factor $x+1$.
+
+\Exercises
+
+\begin{exercise}
+Sketch the graphs of each of the following functions. Your graphs don't have to be precisely correct, but they should have the correct intercepts and be above or below the $x$-axis at the right places.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $f(x) = 0.2(x - 3)(x + 2)(x + 3)$
+  \item $f(x) = -(x - 2)^2(x - 1)^2(x + 1)^2$
+  \item $f(x)=0.1(x+1)^3(x-2)(x-4)$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+\begin{problemparts}
+  \item What are the real roots of the polynomial $x^4 - 8x^2 + 16 = 0$?
+  \item Solve the inequality $x^4 - 8x^2 + 16 < 0$ for real values of $x$.
+  \item Graph the function $f(x) = x^4 - 8x^2 + 16$.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Let $f(x)$ be the polynomial that is graphed at right. The graph passes through $(-4,0)$, $(-3,0)$, $(2,0)$, and the origin.
+\[
+\AlgebraFitPlot{.20\linewidth}{\RootExercisePlot}
+\]
+
+\begin{problemparts}
+  \item Explain how we know that $-4$ is not a double root of $f(x)$.
+  \item What is the minimum possible degree of $f$?
+  \item Suppose $f$ has the degree found in part (b) and passes through $(-2, 4)$. Find $f(x)$.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Suppose that $f(x)$ is a polynomial with degree 6. Is it possible for the graph of $y = x$ to intersect the graph of $y = f(x)$ at 7 different points? Why or why not?
+\end{exercise}

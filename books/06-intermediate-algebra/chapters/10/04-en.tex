@@ -1,0 +1,532 @@
+% Printed pages 302–313 (source PDF pages 321–332).
+\input{figures/ch10/partial-sums}
+\begin{definitions}
+The sum of the numbers in a geometric sequence is called a \textbf{geometric series}.
+\end{definitions}
+
+For example, the series $4+8+16+32+64$ is a geometric series. In this section, we will also work with \textbf{infinite geometric series}, which are geometric series with infinitely many terms. For example, the infinite geometric series that starts with 1 and has common ratio $\frac12$ is
+\[
+  1+\frac12+\frac14+\frac18+\cdots,
+\]
+where the “$\cdots$” indicates that the series continues infinitely.
+
+\Problems
+
+\begin{problem}{seq-19}
+In this problem, we evaluate the sum $S=a+ar+ar^2+\cdots+ar^{n-1}$, where $r\ne1$, in terms of $a$, $r$, and $n$.
+\begin{problemparts}
+ \item By what expression can we multiply our expression for $S$ to produce another series that has many terms in common with $S$?
+ \item Compute $S$ in terms of $a$, $r$, and $n$.
+ \item Explain the relationship between your result from (b) and a factoring method we’ve discussed in a previous chapter.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-20}
+Note that $3^8=6561$. Compute the geometric series $1+3+9+27+\cdots+2187$.
+\end{problem}
+
+\begin{problem}{seq-21}
+Write the following expression as a single polynomial:
+\[
+  \frac{(t^2+t+1)(t^{12}+t^9+t^6+t^3+1)}{t^{10}+t^5+1}.
+\]
+\ProblemSource{Mandelbrot}
+\end{problem}
+
+\begin{problem}{seq-22}
+In this problem we learn how to evaluate the infinite geometric series
+\[
+ \frac12+\frac14+\frac18+\frac1{16}+\cdots.
+\]
+We start by letting $S=\frac12+\frac14+\frac18+\frac1{16}+\cdots+\frac1{2^n}$.
+\begin{problemparts}
+  \item Explain why $S$ cannot be greater than 1.
+  \item By what number can we multiply $S$ to create another series that has nearly all of its terms in common with $S$?
+  \item Use part (b) to explain why $S=1-\dfrac1{2^n}$.
+  \item Evaluate $S$ for $n=5$, $n=10$, and $n=20$. (Yes you can use a calculator!)
+  \item Use parts (c) and (d) to explain why $\dfrac12+\dfrac14+\dfrac18+\dfrac1{16}+\cdots=1$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-23}
+Find a formula for the sum of an infinite geometric series with first term $a$ and common ratio $r$, where $|r|<1$. Why must we have the $|r|<1$ restriction?
+\end{problem}
+
+\begin{problem}{seq-24}
+Evaluate the sum $4-\dfrac83+\dfrac{16}9-\dfrac{32}{27}+\cdots$.
+\end{problem}
+
+\begin{problem}{seq-25}
+Find all infinite geometric series that have 4 as the second term and a sum of 18.
+\end{problem}
+
+\begin{problem}{seq-26}
+The sum of the geometric series $a + ar + ar^2 + ar^3 + \cdots$ is 15, and the sum of the geometric series $a + ar^2 + ar^4 + ar^6 + \cdots$ is 9. Find the sum of the geometric series $a + ar^3 + ar^6 + ar^9 + \cdots$.
+\end{problem}
+
+\begin{problem}{seq-27}
+Let $P$ be the product of $n$ numbers in geometric progression, $S$ their sum, and $S'$ the sum of their reciprocals. In this problem, we find $P$ in terms of $S, S'$, and $n$. \ProblemSource{AHSME}
+\begin{problemparts}
+  \item Let the first term of the progression be $a$ and the common ratio be $r$. Find $P, S$, and $S'$ in terms of $a, r$, and $n$.
+  \item Combine your expressions from part (a) to write $P$ in terms of $S$ and $S'$.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{seq-19}[{
+Find the sum of the geometric series $a+ar+ar^2+\cdots+ar^{n-1}$, where $r\ne1$, in terms of $a$, $r$, and $n$.
+}]
+We set the series equal to $S$, hoping to perform a manipulation similar to the one we used to find a formula for arithmetic series:
+\[
+ S=a+ar+ar^2+\cdots+ar^{n-1}.
+\]
+We can’t simply write this series backwards and add it to the original series to get our answer. However, if we multiply this series by $r$, we create another series that has many terms in common with $S$:
+\[
+ \begin{array}{r@{\;=\;}r@{\;}r@{\;}r@{\;}r@{\;}r@{\;}l}
+ rS& &ar&+ar^2&+\cdots&+ar^{n-1}&+ar^n,\\
+ S&a+&ar&+ar^2&+\cdots&+ar^{n-1}.&
+ \end{array}
+\]
+Subtracting the second equation from the first cancels most of the terms and leaves
+\[
+ rS-S=ar^n-a,
+\]
+so $S(r-1)=a(r^n-1)$. Dividing by $r-1$ gives us our formula, $S=a(r^n-1)/(r-1)$. To avoid dividing by 0, we must note that we cannot have $r=1$. If we have an $n$-term geometric series in which $r=1$, the series simply consists of $n$ copies of the first term. So, if we call the first term $a$, the sum is just $an$.
+\begin{important}
+A geometric series with $n$ terms, first term $a$, and common ratio $r$ (with $r\ne1$) has sum
+\[
+ \frac{a(r^n-1)}{r-1}.
+\]
+\end{important}
+
+We might also have found this formula by factoring $a$ out of the whole series:
+\[
+ ar^{n-1}+ar^{n-2}+\cdots+ar^2+ar+a=a(r^{n-1}+r^{n-2}+\cdots+r^2+r+1).
+\]
+We recognize $r^{n-1}+r^{n-2}+\cdots+r^2+r+1$ as one of the factors of $r^n-1$:
+\[
+ r^n-1=(r-1)(r^{n-1}+r^{n-2}+\cdots+r^2+r+1).
+\]
+Dividing both sides by $r-1$ gives $r^{n-1}+r^{n-2}+\cdots+r^2+r+1=(r^n-1)/(r-1)$, so we have
+\begin{align*}
+ ar^{n-1}+ar^{n-2}+\cdots+ar^2+ar+a
+ &=a(r^{n-1}+r^{n-2}+\cdots+r^2+r+1)\\
+ &=\frac{a(r^n-1)}{r-1}.
+\end{align*}
+\end{solution}
+
+\begin{solution}{seq-20}
+We simply apply the formula we just found:
+\[
+1+3^1+3^2+\cdots+3^7=\frac{3^8-1}{3-1}=\frac{6561-1}{2}=3280.\qedhere
+\]
+\end{solution}
+
+
+\begin{solution}{seq-21}
+We could multiply out the numerator and wade through long division of the product by the denominator. But each factor is a geometric series, so maybe we can use our understanding of geometric series to avoid long division. Writing $t^2+t+1$ as $1+t+t^2$, we recognize it as a geometric series with first term 1 and common ratio $t$, so we have
+\[
+1+t+t^2=\frac{1(t^3-1)}{t-1}=\frac{t^3-1}{t-1}.
+\]
+You might also have recognized this relationship by noting that $t^2+t+1$ is a factor of $t^3-1$.
+
+Similarly, the series $1+t^3+t^6+t^9+t^{12}$ is geometric with first term 1 and common ratio $t^3$, and the series $1+t^5+t^{10}$ is geometric with first term 1 and common ratio $t^5$. So, we have
+\begin{align*}
+1+t^3+t^6+t^9+t^{12}&=\frac{1((t^3)^5-1)}{t^3-1}=\frac{t^{15}-1}{t^3-1},\\
+1+t^5+t^{10}&=\frac{1((t^5)^3-1)}{t^5-1}=\frac{t^{15}-1}{t^5-1}.
+\end{align*}
+We see a lot of common factors among our new expressions. So, we expect we can do a lot of cancellation:
+\begin{align*}
+\frac{(t^2+t+1)(t^{12}+t^9+t^6+t^3+1)}{t^{10}+t^5+1}
+&=\frac{\frac{t^3-1}{t-1}\cdot\frac{t^{15}-1}{t^3-1}}{\frac{t^{15}-1}{t^5-1}}\\
+&=\frac{(t^3-1)(t^{15}-1)(t^5-1)}{(t^{15}-1)(t-1)(t^3-1)}\\
+&=\frac{t^5-1}{t-1}
+=\frac{(t-1)(t^4+t^3+t^2+t+1)}{t-1}\\
+&=t^4+t^3+t^2+t+1.
+\end{align*}
+Note that if $t=1$, we have division by 0 in many steps of this solution. So, our solution only shows that the original expression equals $t^4+t^3+t^2+t+1$ if $t\ne1$. We take care of the case $t=1$ by noting that when $t=1$, the original expression equals $(3)(5)/3=5$, and $t^4+t^3+t^2+t+1=5$. Therefore, the original expression does indeed equal $t^4+t^3+t^2+t+1$ when $t=1$, as well.
+\end{solution}
+
+\begin{concept}
+When $x\ne0$ and $x\ne y$, the factorization
+\[
+ x^n-y^n=(x-y)(x^{n-1}+x^{n-2}y+x^{n-3}y^2+\cdots+xy^{n-2}+y^{n-1})
+\]
+is the same as the relationship found by summing the geometric series with first term $x^{n-1}$ and common ratio $y/x$:
+\begin{align*}
+ x^{n-1}+x^{n-2}y+x^{n-3}y^2+\cdots+xy^{n-2}+y^{n-1}
+ &=\frac{x^{n-1}\bigl((\frac yx)^n-1\bigr)}{\frac yx-1}\\
+ &=\frac{\frac{y^n}x-x^{n-1}}{\frac yx-1}\\
+ &=\frac{y^n-x^n}{y-x}=\frac{x^n-y^n}{x-y}.
+\end{align*}
+\end{concept}
+
+We most frequently use this relationship when confronted with a polynomial that is a geometric series, such as $t^2+t+1$, $t^{10}+t^5+1$, or $t^{12}+t^9+t^6+t^3+1$.
+
+Some geometric series never end. These are called \textbf{infinite geometric series}. Despite the fact that these series are infinite, we can still find the sum of some of them.
+
+\begin{solution}{seq-22}[{
+Evaluate the infinite geometric series $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots$.
+}]
+We can view our series as starting from 0 on the number line, and taking steps to the right of length $\frac{1}{2}$, then $\frac{1}{4}$, then $\frac{1}{8}$, and so on. Our first step, $\frac{1}{2}$, takes us half the distance from 0 to 1. We are therefore $\frac{1}{2}$ away from 1. The next step, $\frac{1}{4}$, takes us half the distance from $\frac{1}{2}$ to 1. We’re then at $\frac{3}{4}$, which is still $\frac{1}{4}$ from 1. The next step, $\frac{1}{8}$, covers half the distance from $\frac{3}{4}$ to 1. Continuing in this way, each step halves our distance from 1.
+
+{\centering\PositiveRatioPartialSums\par}
+
+Since each step just halves our distance from 1, it appears that we never quite get to 1 and we certainly can’t get beyond it.
+
+It appears that the series
+
+\[
+  \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots
+\]
+
+never quite gets to 1. But what number does it equal?
+
+To answer that question, we start with something that we know how to deal with: a finite geometric series.
+
+\begin{concept}
+When stuck on a problem, compare it to a similar problem you know how to solve.
+\end{concept}
+
+Suppose we instead try to find an expression for the sum
+
+\[
+  S(n) = \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} + \cdots + \frac{1}{2^{n-1}} + \frac{1}{2^n}
+\]
+
+This is a finite geometric series with first term $\frac{1}{2}$, common ratio $\frac{1}{2}$, and $n$ terms, so we can use our earlier formula to find a closed form for it:
+
+\[
+  S(n) = \frac{\frac{1}{2}\left(\left(\frac{1}{2}\right)^n - 1\right)}{\frac{1}{2} - 1} = \frac{\frac{1}{2}\left(\left(\frac{1}{2}\right)^n - 1\right)}{-\frac{1}{2}} = 1 - \frac{1}{2^n}
+\]
+
+Now, we can easily evaluate $S(n)$ for different values of $n$. A few such values are shown in the table below. (The last two are approximations.)
+\[
+\begin{array}{r|l}
+ n&S(n)\\\hline
+ 1&0.5\\
+ 5&0.96875\\
+ 10&0.9990234\\
+ 20&0.9999990
+\end{array}
+\]
+
+We see that the larger $n$ gets, the closer $S(n)$ gets to 1. Let's see why. Since
+
+\[
+  S(n) = 1 - \frac{1}{2^n},
+\]
+
+the value of $S(n)$ cannot ever be larger than 1. However, the value of $\frac{1}{2^n}$ gets closer to 0 as $n$ gets larger, so $S(n)$ will get closer to 1 as $n$ gets larger.
+
+If "$n$ is infinite," meaning our series never stops, we have our original infinite series,
+
+\[
+  \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots.
+\]
+
+Moreover, when "$n$ is infinite," the value of $\frac{1}{2^n}$ is 0, so $S(n) = 1 - \frac{1}{2^n}$ equals 1 when $n$ is infinite. Therefore, we have
+
+\[
+  \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots = 1.
+\]
+
+This explanation omits several details about exactly what we mean by "$n$ is infinite," but it should give you an intuitive understanding why our infinite series has a finite sum.
+\begin{sidenote}
+The details we omitted are some of the beginning steps of calculus. You'll learn much more about these details later when you study the mathematical concept of a \textbf{limit}.
+\end{sidenote}
+
+Once we know our infinite series has a finite sum, we can find that sum even more quickly using the same manipulation we used in Problem 10.19.
+
+Let our infinite geometric series equal $T$. We multiply $T$ by 1/2, producing a series that has all of its terms in common with $T$:
+
+\[
+  T = \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots,
+\]
+
+\[
+  \frac{T}{2} = \frac{1}{4} + \frac{1}{8} + \cdots.
+\]
+
+Subtracting the second equation from the first gives $\frac{T}{2} = \frac{1}{2}$. All the other terms cancel! Therefore, $T=1$.
+\end{solution}
+
+A key step in our investigation of this infinite series was looking at sums of a finite number of terms of the series. These sums of just part of a series are referred to as \textbf{partial sums}. For example, $\frac{1}{2} + \frac{1}{4}, \frac{1}{2} + \frac{1}{4} + \frac{1}{8},$ and $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16}$ are all partial sums of the infinite geometric series $\frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots.$
+
+\begin{concept}
+We can often learn more about an infinite series by investigating partial sums of the series.
+\end{concept}
+
+Let's find a formula for computing the sum of an infinite geometric series.
+
+\begin{solution}{seq-23}[{
+Find a formula for the sum of an infinite geometric series with first term $a$ and common ratio $r$, where $|r| < 1$. Why must we have the $|r| < 1$ restriction?
+}]
+The series we wish to evaluate is
+
+\[
+  a + ar + ar^2 + ar^3 + \cdots.
+\]
+
+We use our previous problem as a guide, and let $T(n)$ be the finite series
+
+\[
+  T(n) = a + ar + ar^2 + ar^3 + \cdots + ar^{n-1}.
+\]
+
+This finite geometric series has first term $a$, common ratio $r$, and $n$ terms, so we can use our formula for the sum of a finite geometric series to give
+
+\[
+  T(n) = \frac{ar^n - a}{r-1} = \frac{ar^n}{r-1} - \frac{a}{r-1}.
+\]
+
+As we did before, we evaluate the infinite series by thinking about what happens to $T(n)$ when $n$ is infinite. If $|r| < 1$, then $r^n$ becomes 0 when $n$ is infinite. This is true no matter how close to 1 that $r$ is.
+(Grab your calculator and calculate $0.999^{1000000}$.) So, when $|r| < 1$ and $n$ is infinite, the term $ar^n / (r - 1)$ equals 0, and we have
+
+\[
+  a + ar + ar^2 + ar^3 + \cdots = \frac{-a}{r - 1} = \frac{a}{1 - r}.
+\]
+
+If $r = 1$, then our infinite series is just $a + a + a + \cdots$, which we clearly cannot evaluate. If $r > 1$, then $r^n$ just gets bigger and bigger as $n$ gets larger, so $T(n)$ either keeps getting bigger (if $a > 0$) or it keeps getting smaller (if $a < 0$). In either case, we say that the series diverges, and it does not have a finite sum.
+
+\begin{sidenote}
+If $r = -1$, we have a different problem. Then, our infinite series is
+
+\[
+  a - a + a - a + a - a + \cdots.
+\]
+
+After 2 terms, the sum is 0, but after 3 terms, the sum is $a$. After 4 terms, the sum is 0 again, and after 5 terms, the sum is $a$. So, if the series has an even number of terms, then the sum is 0. If the sum has an odd number of terms, then the sum is $a$. But our infinite series doesn't have an even or an odd number of terms.
+
+It turns out that there is no way to define what the sum of this series is, and we call such a series an \textbf{indeterminate series}.
+
+If $r < -1$, then we have similar problems. As we add more and more terms of the series, the sum goes back and forth from being much less than 0 to being much greater than 0. Therefore, we can't even say whether or not the sum is negative or positive, so we certainly can't evaluate it.
+\end{sidenote}
+
+Once we know that an infinite series does have a sum, we could also use the shortcut we used in our last solution to Problem 10.19. We let our infinite series equal $S$:
+
+\[
+  S = a + ar + ar^2 + ar^3 + \cdots.
+\]
+
+We multiply this equation by $r$ to produce a series that has all of its terms in common with $S$:
+
+\[
+  S = a + ar + ar^2 + \cdots,
+\]
+
+\[
+  rS = ar + ar^2 + \cdots.
+\]
+
+We then subtract, forcing nearly all the terms on the right to cancel and leaving
+
+\[
+  S - rS = a.
+\]
+
+Factoring out $S$ and dividing by $1 - r$ gives us:
+
+\begin{important}
+The sum of an infinite geometric series with first term $a$ and common ratio $r$, where $|r| < 1$, is
+
+\[
+  \frac{a}{1 - r}.
+\]
+
+\end{important}
+
+\begin{concept}
+While the formula for an infinite geometric series is very handy, pay more attention to the method we used to derive it. We’ll use this method again, and you can always use it to rederive the formula if you forget it.
+\end{concept}
+
+As we saw earlier, we must include the restriction $|r| < 1$ because otherwise the geometric series cannot be evaluated. An infinite series that we can evaluate is called \textbf{convergent}, and we say that such a series \textbf{converges}. On the other hand, an infinite series that doesn't converge, such as $1+2+4+8+16+\cdots$, is called \textbf{divergent}, or is said to \textbf{diverge}.
+\end{solution}
+
+Let's try out our new formula.
+
+\begin{solution}{seq-24}
+We have an infinite geometric series with first term 4. The common ratio between the terms is the ratio of the second term to the first, or
+\[
+ \frac{-\frac83}{4}=-\frac23.
+\]
+We have an infinite geometric series with first term 4 and a common ratio with absolute value less than 1, so we can use our formula to find that
+\[
+ 4-\frac83+\frac{16}9-\frac{32}{27}+\cdots
+ =\frac4{1-\left(-\frac23\right)}=\frac4{\frac53}=\frac{12}5.
+\]
+\end{solution}
+
+Just as we drew a picture on page 305 for an infinite geometric series with a positive ratio, we illustrate below the addition of the first few terms of the geometric series with negative ratio from Problem 10.24.
+{\centering\NegativeRatioPartialSums\par}
+
+The first long dashed arrow on top represents the initial 4. Each subsequent dashed arrow represents adding another term in the series. For example, the term after the 4, which is $-\frac83$, is the longest arrow on the bottom. As we add more and more terms, we’ll continue to get closer and closer to $\frac{12}5$. Each positive term we add makes our sum a little greater than $\frac{12}5$, and each negative term we add makes our sum a little less than $\frac{12}5$. In both cases, we get closer to $\frac{12}5$ with each term we add.
+
+\begin{solution}{seq-25}
+Let $a$ be the first term of the series, and let $r$ be the common ratio. Since the second term is 4 and the sum is 18, we have the system of equations
+\begin{align*}
+ ar&=4,\\
+ \frac a{1-r}&=18.
+\end{align*}
+Multiplying the second equation by $1-r$ gives us $a=18-18r$. From the first equation, we have $a=4/r$. We equate these two expressions for $a$ to give $18-18r=\frac4r$. Rearranging this equation gives $9r^2-9r+2=0$, from which we find the solutions $r=1/3$ and $r=2/3$. If $r=1/3$, we have $a=12$, so the series is
+\[
+ 12+4+\frac43+\frac49+\cdots.
+\]
+If $r=2/3$, then $a=4/r=6$, and our series is
+\[
+ 6+4+\frac83+\frac{16}9+\cdots.
+\]
+We can use our formula for the sum of an infinite geometric series to quickly confirm that each of these sums equals 18, as required.
+\end{solution}
+
+\begin{solution}{seq-26}[{
+If $a+ar+ar^2+ar^3+\cdots=15$ and $a+ar^2+ar^4+ar^6+\cdots=9$, then what is the sum of the geometric series $a+ar^3+ar^6+ar^9+\cdots$?
+}]
+Both of the given series are infinite geometric series, one with common ratio $r$ and the other with common ratio $r^2$. Applying our formula for infinite geometric series to both series gives us
+\begin{align*}
+ \frac a{1-r}&=15,\\
+ \frac a{1-r^2}&=9.
+\end{align*}
+There are a variety of ways to solve this system of equations. Perhaps the most straightforward is to notice that we can factor the denominator of the left side in the second equation to give us
+\[
+ \frac a{(1+r)(1-r)}=9.
+\]
+We already know that $a/(1-r)=15$, so we have
+\[
+ 9=\frac a{(1+r)(1-r)}=\frac a{1-r}\cdot\frac1{1+r}=15\cdot\frac1{1+r}.
+\]
+Solving $9=15/(1+r)$ gives $r=2/3$. From $a/(1-r)=15$, we find that $a=15(1-r)=5$, so we have
+\[
+ a+ar^3+ar^6+ar^9+\cdots=\frac a{1-r^3}=\frac5{1-(2/3)^3}=\frac{135}{19}.
+\]
+\end{solution}
+
+\begin{solution}{seq-27}[{
+If $P$ is the product of $n$ numbers in geometric progression, $S$ their sum, and $S'$ the sum of their reciprocals, then find $P$ in terms of $S$, $S'$, and $n$. \ProblemSource{AHSME}
+}]
+At first glance, it seems unlikely that there’s a simple relationship between $P$, $S$, $S'$, and $n$. To search for one, we take our usual approach for working with geometric sequences: we let the first term be $a$ and the common ratio be $r$. Then, we write the quantities in the problem in terms of $a$, $r$, and $n$. First, we take care of the product of the $n$ terms:
+\[
+ P=a\cdot ar\cdot ar^2\cdots ar^{n-2}\cdot ar^{n-1}.
+\]
+Since there are $n$ terms, our product equals $a^n$ times all the $r$ terms:
+\[
+ P=a\cdot ar\cdot ar^2\cdots ar^{n-2}\cdot ar^{n-1}
+ =a^nr^{1+2+3+\cdots+(n-1)}=a^nr^{n(n-1)/2}.
+\]
+
+We also know how to write $S$ in closed form:
+\[
+ S=a+ar+ar^2+\cdots+ar^{n-1}=\frac{a(r^n-1)}{r-1}.
+\]
+
+Writing $S'$ in closed form is a little trickier. We start with factoring:
+\[
+ S'=\frac1a+\frac1{ar}+\frac1{ar^2}+\cdots+\frac1{ar^{n-1}}
+   =\frac1a\left(1+\frac1r+\frac1{r^2}+\cdots+\frac1{r^{n-1}}\right).
+\]
+The series on the right is a geometric series with first term 1 and common ratio $\frac1r$, so we have
+\[
+ S'=\frac1a\left(1+\frac1r+\frac1{r^2}+\cdots+\frac1{r^{n-1}}\right)
+    =\frac1a\left(\frac{1\bigl((\frac1r)^n-1\bigr)}{\frac1r-1}\right).
+\]
+That’s not too pretty, but after a little algebra, we can get the expression in a much nicer form:
+\begin{align*}
+ S'&=\frac1a\left(\frac{1\bigl((\frac1r)^n-1\bigr)}{\frac1r-1}\right)
+   =\frac1a\left(\frac{\frac1{r^n}-1}{\frac1r-1}\cdot\frac{-r^n}{-r^n}\right)\\
+   &=\frac1a\left(\frac{r^n-1}{r^n-r^{n-1}}\right)
+   =\frac{r^n-1}{ar^{n-1}(r-1)}.
+\end{align*}
+Next, we write our expressions for $P$, $S$, and $S'$ all together, hoping we see some way to relate them:
+\begin{align*}
+ P&=a^nr^{n(n-1)/2},\\
+ S&=\frac{a(r^n-1)}{r-1},\\
+ S'&=\frac{r^n-1}{ar^{n-1}(r-1)}.
+\end{align*}
+Our expression for $P$ doesn’t have $r^n-1$ or $r-1$, so we have to combine $S$ and $S'$ in a way that cancels these. Fortunately, we see that dividing $S$ by $S'$ (or vice versa) eliminates both $r^n-1$ and $r-1$:
+\[
+ \frac S{S'}
+ =\frac{\frac{a(r^n-1)}{r-1}}{\frac{r^n-1}{ar^{n-1}(r-1)}}
+ =\frac{a(r^n-1)}{r-1}\cdot\frac{ar^{n-1}(r-1)}{r^n-1}
+ =a^2r^{n-1}\cdot\frac{r^n-1}{r-1}\cdot\frac{r-1}{r^n-1}=a^2r^{n-1}.
+\]
+Aha! We have $S/S'=a^2r^{n-1}$ and $P=a^nr^{n(n-1)/2}$. To get from $a^2r^{n-1}$ to $a^nr^{n(n-1)/2}$, we only have to raise the former to the $n/2$ power. So, we have
+\[
+ \left(\frac S{S'}\right)^{n/2}=(a^2r^{n-1})^{n/2}=a^nr^{n(n-1)/2}=P.
+\]
+We now have the desired (and surprising) relationship: $P=(S/S')^{n/2}$.
+
+Seeing such a simple relationship, we check to see if we could have derived it by manipulating the series for $S$ and $S'$.
+\begin{concept}
+If you derive a simple algebraic relationship after complex algebraic manipulation, use the simple relationship as a guide to look for a simpler proof.
+\end{concept}
+
+Now that we know what to look for, we start with $S/S'$:
+\begin{align*}
+ \frac S{S'}
+ &=\frac{a+ar+ar^2+\cdots+ar^{n-1}}{\frac1a+\frac1{ar}+\frac1{ar^2}+\cdots+\frac1{ar^{n-1}}}\\
+ &=\frac{a(1+r+r^2+\cdots+r^{n-1})}{\frac1a(1+\frac1r+\frac1{r^2}+\cdots+\frac1{r^{n-1}})}\\
+ &=a^2\cdot\frac{1+r+r^2+\cdots+r^{n-1}}{\frac{r^{n-1}+r^{n-2}+\cdots+r^2+r+1}{r^{n-1}}}\\
+ &=a^2r^{n-1}.
+\end{align*}
+Aha! Comparing this to $P=a^nr^{n(n-1)/2}$, we have $P=(a^2r^{n-1})^{n/2}=(S/S')^{n/2}$, as before. (Notice also that $S/S'=a\cdot ar^{n-1}$, which is the product of the first and last terms of the sequence. This also is a clue that there is a simple relationship between $S/S'$ and $P$.)
+\end{solution}
+
+{\small\textbf{Editor’s note.} The formula as written can fail for real progressions. For example, when $r=-1$ and $n$ is even, both $S$ and $S'$ vanish. When $n$ is odd, the positive square root implicit in the formula cannot recover a negative product.\par}
+
+\Exercises
+\begin{exercise}
+Find the sum of each of the following series:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $2+8+32+\cdots+2048$
+  \item $54-18+6-2+\cdots+\dfrac2{243}$
+  \columnbreak
+  \item[(c)\AlgebraDifficultyStar] $1+2+3+6+9+18+\cdots+729+1458$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Sum each of the following infinite geometric series:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\dfrac1{6^1}+\dfrac1{6^2}+\dfrac1{6^3}+\cdots$
+  \item $192+144+108+\cdots$
+  \columnbreak
+  \item $2-\sqrt2+1-\dfrac{\sqrt2}2+\dfrac12-\cdots$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Find the sum $\frac{1}{7} + \frac{2}{7^2} + \frac{1}{7^3} + \frac{2}{7^4} + \cdots$ \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+Find the value of $x$ that satisfies the equation $1 + x + x^2 + \cdots = 4$ \ProblemSource{Mandelbrot}
+\end{exercise}
+
+\begin{exercise}
+Find all real values of $a$ such that $\frac{(a^8 + a^4 + 1)(a^3 + a^2 + a + 1)}{a^9 + a^6 + a^3 + 1} = 21$.
+\end{exercise}
+
+\begin{exercise}
+The first term of a finite geometric series of real numbers is positive, and the sum of the series is negative. Show that the series has an even number of terms.
+\end{exercise}
+
+\begin{exercise}
+Note the following relationship between sums of powers of 5 and other powers of 5:
+
+\[
+  5^1 + 5^0 = 6 \quad 6 \cdot 100 + 25 = 625 = 5^4
+\]
+
+\[
+  5^2 + 5^1 + 5^0 = 31 \quad 31 \cdot 100 + 25 = 3125 = 5^5
+\]
+
+\[
+  5^3 + 5^2 + 5^1 + 5^0 = 156 \quad 156 \cdot 100 + 25 = 15625 = 5^6
+\]
+
+Explain the pattern and why it works.
+\end{exercise}

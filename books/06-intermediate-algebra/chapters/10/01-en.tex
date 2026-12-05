@@ -1,0 +1,310 @@
+% Printed pages 286–292 (source PDF pages 305–311).
+\newenvironment{sequenceproof}{%
+  \begin{algebracallout}[width=\linewidth]{Proof:}{%
+    \draw (7,-8) rectangle (14,-1);
+    \draw (8,-4.5) -- (10,-7) -- (15,0);
+  }%
+}{\end{algebracallout}}
+
+\begin{definitions}
+An \textbf{arithmetic sequence} is a sequence in which the difference between any two consecutive terms is the same. This fixed difference is known as the \textbf{common difference} of the sequence.
+\end{definitions}
+
+For example,
+
+\[
+  28, 33, 38, 43, 48, 53, 58, 63, 68
+\]
+
+is an arithmetic sequence, because each term is 5 greater than the previous term.
+
+Arithmetic sequences are sometimes referred to as \textbf{arithmetic progressions}, and terms that form an arithmetic sequence are said to be "in arithmetic progression." For example, $7,9,11,$ and $13$ are in arithmetic progression.
+
+\Problems
+
+\begin{problem}{seq-01}
+The first term of an arithmetic sequence is 5 and the sixth term is 40.
+\begin{problemparts}
+  \item Find the common difference of the sequence.
+  \item Find a formula for the $n^{\mathrm{th}}$ term of the sequence.
+  \item Find the $717^{\mathrm{th}}$ term of the sequence.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-02}
+Let $a$ be the first term of an arithmetic sequence with common difference $d$. Find a formula for the $n^{\mathrm{th}}$ term of the sequence in terms of $a$, $d$, and $n$.
+\end{problem}
+
+\begin{problem}{seq-03}
+Prove that if $a$, $b$, and $c$ are in arithmetic progression, then for any constant $k$, the numbers $ak$, $bk$, and $ck$ are also in arithmetic progression.
+\end{problem}
+
+\begin{problem}{seq-04}
+An arithmetic sequence has first and last terms of 42 and $-138$ respectively. Its common difference is $-10$.
+\begin{problemparts}
+  \item Find a formula for the $k^{\mathrm{th}}$ term of the sequence in terms of $k$.
+  \item How many terms are there in the sequence?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-05}
+The first four terms of an arithmetic sequence, in order, are $x + y, x - y, xy,$ and $x/y$.
+\begin{problemparts}
+  \item Using the first two terms, express the common difference of the sequence in terms of $y$.
+  \item Using the common difference, find new expressions for the third and fourth terms in the sequence.
+  \item Using your expressions from part (b), build and solve a system of equations to find $x$ and $y$.
+  \item Find the fifth term in the sequence. \ProblemSource{AMC 10}
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-06}
+The roots of $64x^3-144x^2+92x-15=0$ are in arithmetic progression. Find them. \ProblemSource{AHSME}
+\end{problem}
+
+\begin{problem}{seq-07}
+Let $a$, $b$, and $c$ be in arithmetic progression.
+\begin{problemparts}
+  \item Prove that $2b=a+c$.
+  \item Prove that $a^2-bc$, $b^2-ac$, and $c^2-ab$ are in arithmetic progression.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{seq-01}[{
+The first term of an arithmetic sequence is 5 and the sixth term is 40. Find the $717^{\mathrm{th}}$ term of the sequence.
+}]
+Finding the common difference will allow us to calculate any term of the sequence. In going from the first term to the sixth, we add the common difference 5 times. So, if the common difference is $d$, then $5 + 5d = 40$. Therefore, we have $d = \frac{40-5}{5} = 7$.
+
+For any positive integer $n$, the $n^{\mathrm{th}}$ term in the arithmetic sequence is produced by adding the common difference to the first term of the sequence $n - 1$ times. Therefore, the $n^{\mathrm{th}}$ term of the sequence is
+
+\[
+  5 + (n - 1)7 = 7n - 2.
+\]
+
+We can test this formula with the terms we already know. Letting $n = 1$ and $n = 6$ in our formula gives $7(1) - 2 = 5$ and $7(6) - 2 = 40$. These are indeed the first and sixth terms.
+
+We've done all the heavy lifting. Now we simply substitute $n = 717$ into our formula and find that $7(717) - 2 = 5017$ is the $717^{\mathrm{th}}$ term of the sequence.
+\end{solution}
+
+\begin{solution}{seq-02}[{
+Let $a$ be the first term of an arithmetic sequence with common difference $d$. Find a formula for the $n^{\mathrm{th}}$ term of the arithmetic sequence in terms of $a, d,$ and $n$.
+}]
+The $n^{\mathrm{th}}$ term of an arithmetic progression is the result of adding the common difference to the first term exactly $n-1$ times. The resulting $n^{\mathrm{th}}$ term then is $a+(n-1)d$.
+\end{solution}
+
+\begin{important}
+The $n^{\mathrm{th}}$ term of an arithmetic sequence that has first term $a$ and common difference $d$ is
+
+\[
+  a+(n-1)d.
+\]
+
+\end{important}
+
+\begin{solution}{seq-03}[{
+Prove that if $a, b,$ and $c$ are in arithmetic progression, then for any constant $k$, the numbers $ak, bk,$ and $ck$ are also in arithmetic progression.
+}]
+Because $a, b,$ and $c$ are in arithmetic progression, the difference between $b$ and $a$ equals the difference between $c$ and $b$. Therefore, we have
+
+\[
+  b-a=c-b.
+\]
+
+To show that $ak, bk,$ and $ck$ are in arithmetic progression, we must show that the difference between $bk$ and $ak$ equals the difference between $ck$ and $bk$. In other words, we must show that $bk-ak=ck-bk$. Factoring $k$ out of both sides of this equation gives $k(b-a)=k(c-b)$. This is just $k$ times our equation $b-a=c-b$ from above. We can now write our proof as follows:
+\begin{sequenceproof}
+Because $a$, $b$, and $c$ are in arithmetic progression, we have
+\[
+ b-a=c-b.
+\]
+Multiplying this equation by $k$ gives $k(b-a)=k(c-b)$. Expanding both sides gives us $bk-ak=ck-bk$. Therefore, $ak$, $bk$, and $ck$ are in arithmetic progression.
+\end{sequenceproof}
+\end{solution}
+
+In Problem 10.3, we multiplied an arithmetic sequence by a constant to generate another arithmetic sequence. As an Exercise, you'll show that adding a constant to each term in an arithmetic sequence produces another arithmetic sequence.
+
+\begin{solution}{seq-04}[{
+An arithmetic sequence has first and last terms of 42 and $-138$ respectively. How many terms are there in the sequence if it has a common difference of $-10$?
+}]
+Let $n$ be the number of terms in the sequence. To get from the first term to the last, we add the common difference $n - 1$ times. Since the common difference is $-10$, we must therefore have $42 + (n - 1)(-10) = -138$. Solving this equation, we find that $n = 19$ is the number of terms in the sequence.
+\end{solution}
+
+\begin{concept}
+Each term in an arithmetic sequence can be expressed in terms of the first term of the sequence (usually denoted $a$), the common difference of the sequence (usually denoted $d$), and the position of the term in the sequence (often denoted $n$). When a problem does not provide some of these values, we can introduce variables for them to create equations.
+\end{concept}
+
+For example, in Problem 10.4, we are given $a=42$, $d=-10$, and the $n^{\mathrm{th}}$ term, so we can quickly write an equation for $n$.
+
+\begin{solution}{seq-05}[{
+The first four terms of an arithmetic sequence, in order, are $x + y, x - y, xy, and x/y$, in that order. What is the fifth term? \ProblemSource{AMC 10}
+}]
+The first two terms tell us that the common difference of the sequence is $(x - y) - (x + y) = -2y$. Starting from our second term, $x - y$, and adding this common difference gives us third and fourth terms of $x - 3y$ and $x - 5y$ respectively. These must match the given expressions for the third and fourth terms of the sequence, so we have the system of equations
+\begin{align*}
+ x-3y&=xy,\\
+ x-5y&=\frac{x}{y}.
+\end{align*}
+We solve the first equation for $x$ in terms of $y$ to find
+\[
+ x=\frac{3y}{1-y}.
+\]
+
+We could go ahead and substitute for $x$ in the second equation. However, we can first manipulate the second equation a bit to get rid of the fraction, making substitution easier. Multiplying both sides by $y$ gives $xy-5y^2=x$, and rearranging this gives $5y^2+x-xy=0$, from which we have
+\[
+ 5y^2+(1-y)x=0.
+\]
+Substituting for $x$, we get $5y^2+3y=0$, which gives us the possible solutions $y=0$ and $y=-3/5$. However, because $y$ is in the denominator of one of the terms of the sequence, we must have $y\ne0$. Therefore, the only possible value of $y$ is $-3/5$, which gives us
+\[
+ x=\frac{3y}{1-y}=\frac{-\frac95}{\frac85}=-\frac98.
+\]
+
+Now, using the common difference $-2y$ again, the fifth term is
+\[
+ (x-5y)+(-2y)=x-7y=-\frac98-7\left(-\frac35\right)=-\frac98+\frac{21}5=\frac{123}{40}.
+\]
+\end{solution}
+
+\begin{solution}{seq-06}
+We could assign variables to the values of the roots in many ways. We might write them as $a, a + d$, and $a + 2d$, and then use Vieta’s Formulas to note that
+
+\[
+  a + (a + d) + (a + 2d) = -\frac{-144}{64} = \frac{9}{4}.
+\]
+
+However, we can also write the roots as $r - d$, $r$, and $r + d$. In other words, we write them in terms of the middle term of the sequence instead of the first term. The advantage of this approach becomes clear when we add the roots, which gives
+
+\[
+  (r - d) + r + (r + d) = 3r.
+\]
+
+By Vieta, this sum must equal $9/4$, so we have $3r = 9/4$, which gives us $r = 3/4$.
+
+Vieta’s Formulas helped us find $r$, so we try it again to find $d$. By Vieta, the product of the roots is
+
+\[
+  (r - d)r(r + d) = \frac{15}{64}.
+\]
+
+Since $r = 3/4$, we have
+
+\[
+  \frac{3}{4}\left(\frac{9}{16} - d^2\right) = \frac{15}{64}.
+\]
+
+Solving this equation gives $d = \pm 1/2$. The sign of $d$ does not matter since the roots are $r$ and $r \pm d$. From our values of $r$ and $d$, the roots of the cubic are $1/4, 3/4$, and $5/4$.
+\end{solution}
+
+Note that in Problem 10.6, we set the middle term in the arithmetic sequence equal to a variable.
+
+\begin{concept}
+Setting the middle term of an arithmetic sequence with an odd number of terms equal to a variable often introduces a symmetry that allows us to solve problems more easily.
+\end{concept}
+
+If the sequence has an even number of terms, we can often accomplish the same feat by assigning a variable to the average of the two middle terms.
+
+\begin{solution}{seq-07}[{
+Prove that if the numbers $a, b,$ and $c$ are in arithmetic progression, then so are $a^2 - bc,$ $b^2 - ac,$ and $c^2 - ab.$
+}]
+The fact that $a, b,$ and $c$ are in arithmetic progression gives us $b - a = c - b.$ Solving this equation for $b$ in terms of $a$ and $c$ gives
+
+\[
+  b = \frac{a + c}{2}.
+\]
+
+In other words, $b$ is the average of $a$ and $c.$
+
+To show that the sequence $a^2 - bc, b^2 - ac, c^2 - ab$ is an arithmetic sequence, we must show that
+
+\[
+  (c^2 - ab) - (b^2 - ac) = (b^2 - ac) - (a^2 - bc).
+\]
+
+We rearrange this to put the terms with $b$ on one side, since we know $b$ in terms of $a$ and $c:$
+
+\[
+  a^2 + 2ac + c^2 = 2b^2 + ab + bc.
+\]
+
+Aha! We have the square of a binomial on the left. Factoring $b$ out of the right side leaves us the equation
+
+\[
+  (a+c)^2 = b(2b + a + c)
+\]
+
+to prove. Substituting $b = (a + c)/2$ makes the right side
+
+\[
+  \left(\frac{a + c}{2}\right)\left(2\left(\frac{a + c}{2}\right) + a + c\right) = \frac{1}{2}(a + c)(a + c + a + c) = (a + c)^2,
+\]
+
+as desired.
+
+We started from an equation we wish to show true,
+
+\[
+  (c^2-ab)-(b^2-ac) = (b^2 - ac) - (a^2 - bc),
+\]
+
+and manipulated it to produce an equation that we proved is true. Make sure you see why this isn't yet a complete proof! We must make sure that all our steps are reversible. That is, we must show that we can start from true equations and work forwards to the desired equation. Using our work above as a guide, we write our proof below:
+
+\begin{sequenceproof}
+Because $a, b,$ and $c$ are in arithmetic progression, we have $c - b = b - a,$ so $2b = a + c$. Multiplying both sides of $2b = a + c$ by $a + c$ gives $2b(a + c) = (a + c)^2,$ so
+
+\[
+  (a+c)^2 = b(2a + 2c) = b(a + c + a + c) = b(2b + a + c) = 2b^2 + ab + bc.
+\]
+
+Expanding the left side of $(a + c)^2 = 2b^2 + ab + bc$ gives
+
+\[
+  a^2 + 2ac + c^2 = 2b^2 + ab + bc,
+\]
+
+and rearranging this equation gives us
+
+\[
+  \left(c^2 - ab\right) - \left(b^2 - ac\right) = \left(b^2 - ac\right) - \left(a^2 - bc\right),
+\]
+
+so $a^2 - bc, b^2 - ac,$ and $c^2 - ab$ are in arithmetic progression.
+\end{sequenceproof}
+\end{solution}
+
+\begin{warning}
+Working backwards is a great way to find a solution. However, if you work backwards to find a solution, you must make sure that all your steps are reversible. The best way to do so is to write your proof forwards, starting from what is known and ending with what you wanted to prove.
+\end{warning}
+
+At the beginning of our solution, we showed that if $a, b,$ and $c$ are in arithmetic progression, then $b$ is the average of $a$ and $c$. As you'll show in the Exercises, the converse is also true, so that we have:
+
+\begin{important}
+The quantities $a, b,$ and $c$ are in arithmetic progression if and only if $b$ is the average of $a$ and $c$.
+\end{important}
+
+\Exercises
+
+\begin{exercise}
+The fourth term of a particular infinite arithmetic sequence is 203 and the thirteenth term is 167. What is the smallest value of $n$ such that the $n^{\mathrm{th}}$ term of the sequence is negative?
+\end{exercise}
+
+\begin{exercise}
+The fifth term of an arithmetic sequence is 10 and the tenth term is 4.
+\begin{problemparts}
+  \item Find the twentieth term in the sequence.
+  \item Find a formula for the $n^{\mathrm{th}}$ term of the sequence.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Show that if $b$ is the average of $a$ and $c$, then $a, b,$ and $c$ are in arithmetic progression.
+\end{exercise}
+
+\begin{exercise}
+Prove that when a constant $k$ is added to each term in an arithmetic progression, the resulting sequence is also arithmetic.
+\end{exercise}
+
+\begin{exercise}
+In an attempt to copy down a sequence of six positive integers in arithmetic progression, a student wrote down the five numbers 113, 137, 149, 155, 173, accidentally omitting one. He later discovered that he also miscopied one of them. Can you help him recover the original sequence? \ProblemSource{USAMTS}
+\end{exercise}
+
+\begin{exercise}*
+Find all values of $k$ such that $x^4 - (3k + 4)x^2 + k^2 = 0$ has 4 real roots in arithmetic progression.
+
+\textbf{Hints:} 265
+\end{exercise}

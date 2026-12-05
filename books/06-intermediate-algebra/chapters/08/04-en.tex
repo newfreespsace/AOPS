@@ -1,0 +1,157 @@
+% Printed pages 253–256 (source PDF pages 272–275).
+Vieta’s Formulas are not the only way to relate roots of a polynomial to the coefficients of the polynomial. An even more straightforward way is to note that if $r$ is a root of $f,$ then $f(r) = 0$.
+
+\Problems
+
+\begin{problem}{polyroot-ii-25}
+Let $r$ be a root of $x^2 - x + 7$.
+\begin{problemparts}
+  \item Show that $r^3 = r^2 - 7r$.
+  \item Find the value of $r^3 + 6r + \pi$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-26}
+In this problem, we find the sum of the $20^{th}$ powers of the roots of $z^{20} - 19z + 2$.
+\begin{problemparts}
+  \item Suppose $r_1$ is a root of the polynomial. Write an equation in terms of $r_1$.
+  \item Solve the equation in part (a) for $r_1^{20}$.
+  \item Use part (b) as inspiration to find an expression for the sum of the $20^{th}$ powers of the roots.
+  \item Use your expression in (c) and the original polynomial to evaluate the sum.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-27}
+Let $a, b, c$ be the roots of $x^3 + 3x^2 - 24x + 1 = 0$. All three roots are real. Prove that $\sqrt[3]{a} + \sqrt[3]{b} + \sqrt[3]{c} = 0$.
+\begin{problemparts}
+  \item Find a polynomial $f(a)$ such that $\sqrt[3]{a} = f(a).$ \textbf{Hints:} 41, 69
+  \item Use part (a) to show that $\sqrt[3]{a} + \sqrt[3]{b} + \sqrt[3]{c} = 0$.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polyroot-ii-25}[{
+Let $r$ be a root of $x^2 - x + 7$. Find the value of $r^3 + 6r + \pi$.
+}]
+We could find the possible values of $r,$ and then evaluate the given expression for each of them. But that would take a lot of time. Instead, we note that $r$ being a root of $x^2 - x + 7$ means that $r^2 - r + 7 = 0,$ and then relate this equation to the expression $r^3 + 6r + \pi$.
+
+\emph{Solution 1:} From $r^2 - r + 7 = 0,$ we have $r^2 = r - 7,$ so we can substitute $r - 7$ for $r^2$ until we reduce $r^3 + 6r + \pi$ to an equivalent linear or constant expression:
+
+\[
+  r^3 + 6r + \pi = r(r^2) + 6r + \pi = r(r - 7) + 6r + \pi = r^2 - r + \pi = (r - 7) - r + \pi = \pi - 7.
+\]
+
+So, we have $r^3 + 6r + \pi = \pi - 7.$ Notice that all our steps hold for any $r$ that satisfies $r^2 - r + 7 = 0.$ In
+other words, we have $r^3 + 6r + \pi = \pi - 7$ no matter which root of $x^2 - x + 7$ we take to be $r$.
+
+\emph{Solution 2:} Looking for a way to relate $r^2 - r + 7 = 0$ to the cubic expression we’re trying to evaluate, we multiply our equation by $r$ to produce an $r^3$, which gives us $r^3 - r^2 + 7r = 0$. Therefore, we have $r^3 = r^2 - 7r$, so $r^3 + 6r + \pi = r^2 - r + \pi$. We know that $r^2 - r = -7$, so we have $r^3 + 6r + \pi = r^2 - r + \pi = \pi - 7$.
+
+\end{solution}
+
+\begin{important}
+Vieta’s Formulas are not the only way to use a polynomial to create equations in terms of the polynomial’s roots. We can substitute the roots into the polynomial itself! Specifically, if $x = k$ is a root of $f(x)$, then $f(k) = 0$.
+\end{important}
+
+\begin{solution}{polyroot-ii-26}[{
+Find the sum of the $20^{th}$ powers of the roots of $z^{20} - 19z + 2$.
+}]
+Let the roots be $r_1, r_2, \ldots, r_{20}$. We seek
+
+\[
+  r_1^{20} + r_2^{20} + r_3^{20} + \cdots + r_{20}^{20}.
+\]
+
+We can use Vieta to evaluate the symmetric sums of the roots, but expressing the sum of the $20^{th}$ powers of the roots in terms of these symmetric sums is daunting. So, we look for another approach.
+
+Because $r_1$ is a root of $z^{20} - 19z + 2$, we have
+
+\[
+  r_1^{20} - 19r_1 + 2 = 0.
+\]
+
+We’re interested in adding the $20^{th}$ powers of the roots so we solve this equation for $r_1^{20}$ to find that $r_1^{20} = 19r_1 - 2$. Aha! We can do the same for every root. Adding the resulting equations to get the sum of the $20^{th}$ powers gives us
+
+\[
+  r_1^{20} + r_2^{20} + \cdots + r_{20}^{20} = 19(r_1 + r_2 + \cdots + r_{20}) - 2(20).
+\]
+
+By Vieta, the sum of the roots of $z^{20} - 19z + 2$ is 0, so the sum of the $20^{th}$ powers of the roots is $-2(20) = -40.$
+\end{solution}
+
+\begin{solution}{polyroot-ii-27}[{
+Let $a, b, c$ be the roots of $x^3 + 3x^2 - 24x + 1 = 0$, and all three roots are real. Prove that $\sqrt[3]{a} + \sqrt[3]{b} + \sqrt[3]{c} = 0$.
+}]
+What’s wrong with this solution:
+
+\begin{bogussolution}
+We start by working backwards, hoping to produce an equation we know how to prove is true. We isolate $\sqrt[3]{a}$ to get $\sqrt[3]{a} = -\sqrt[3]{b} - \sqrt[3]{c}$. Cubing both sides and rearranging gives
+
+\[
+  a + b + c = -3\sqrt[3]{b^2c} - 3\sqrt[3]{bc^2} = 3\sqrt[3]{bc}(-\sqrt[3]{b} - \sqrt[3]{c}).
+\]
+
+Aha! We recognize that $-\sqrt[3]{b} - \sqrt[3]{c} = \sqrt[3]{a}$ from above, and we have $a + b + c = 3\sqrt[3]{abc}$. Turning to our polynomial, we use Vieta to see that $a + b + c = -3$ and $abc = -1$, so we do indeed have $a + b + c = 3\sqrt[3]{abc}$. Then, reversing our steps above, we find that $\sqrt[3]{a} + \sqrt[3]{b} + \sqrt[3]{c} = 0$, as desired.
+\end{bogussolution}
+
+The error in this argument is a subtle one, and had we written our proof forwards, we would have found it.
+
+\begin{warning}
+When you solve a problem by working backwards, always write your solution forwards. This will help you catch flaws in your reasoning.
+\end{warning}
+
+Here, when we write our solution forwards, we see that we cannot go from $a + b + c = 3\sqrt[3]{abc}$ to
+
+\[
+  a + b + c = 3\sqrt[3]{bc}(-\sqrt[3]{b} - \sqrt[3]{c})
+\]
+
+because we haven't shown that $\sqrt[3]{a} = -\sqrt[3]{b} - \sqrt[3]{c}$. So, our steps are not reversible! We'll have to find another way.
+
+The main complication in this problem is the cube roots. It would be nice if we could get rid of them.
+
+\begin{concept}
+Focus on removing the main complication in difficult problems.
+\end{concept}
+
+We get rid of cube roots by cubing, so we look for cubes in the problem. We first might rewrite the polynomial equation as $x^3 = -3x^2 + 24x - 1$, but this doesn't seem to help. Then, we notice that the polynomial itself is almost a cube. Specifically, the polynomial equals $(x + 1)^3 - 27x$, and 27 itself is a cube! So, now our equation is $(x + 1)^3 - 27x = 0$, and we have a path to our solution. Adding $27x$ to both sides, and then dividing by 27, gives
+
+\[
+  x = \frac{(x + 1)^3}{27}.
+\]
+
+We know that $a, b,$ and $c$ are solutions to this equation, so we have $a = \frac{(a + 1)^3}{27}$. Taking the cube root of both sides gives
+
+\[
+  \sqrt[3]{a} = \sqrt[3]{\frac{(a + 1)^3}{27}} = \frac{a + 1}{3},
+\]
+
+and likewise for $b$ and $c$. No more cube roots! We now have
+
+\[
+  \sqrt[3]{a} + \sqrt[3]{b} + \sqrt[3]{c} = \frac{a + 1}{3} + \frac{b + 1}{3} + \frac{c + 1}{3} = \frac{a + b + c}{3} + 1.
+\]
+
+Using Vieta, we have $a + b + c = -3$, so we have the desired $\sqrt[3]{a} + \sqrt[3]{b} + \sqrt[3]{c} = 0.$
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Let $t$ be a root of $f(x) = x^3 - x + 2$. Evaluate $t^6 - t^2 + 4t.$
+\end{exercise}
+
+\begin{exercise}
+Let $r$ be a root of $x^2 + 7x + 17 = 0$. Compute each of the following:
+\begin{problemparts}
+  \item $(r + 3)(r + 4).$
+  \item $(r - 2)(r + 9).$
+  \item[(c)\AlgebraDifficultyStar] $(r - 1)(r + 2)(r + 8)(r + 5)$. \textbf{Hints:} 84
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}*
+Find the sum of the $20^{th}$ powers of the roots of $z^{20} - 19z^2 + 2 = 0$. \textbf{Hints:} 52
+\end{exercise}
+
+\begin{exercise}*
+Let $a, b, c,$ and $d$ be four distinct real numbers such that $a$ and $b$ are the roots of the equation $x^2 - 3cx - 8d = 0,$ and $c$ and $d$ are the roots of the equation $x^2 - 3ax - 8b = 0.$ Find $a + b + c + d.$ \ProblemSource{Costa Rica}
+\end{exercise}

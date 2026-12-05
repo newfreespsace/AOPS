@@ -1,0 +1,75 @@
+% Printed pages 49–51 (source PDF pages 68–70).
+
+\label{sec:functions-summary}
+
+A \textbf{function} gives a single output for each input. The \textbf{domain} of a function consists of all the values we are able to input to the function and get an output. Meanwhile, the \textbf{range} of the function consists of all the values that can possibly come out of the function.
+
+When we graph the function $f$, we graph the equation $y = f(x)$ on the Cartesian plane. Therefore, if the point $(a, b)$ is on the graph of $y = f(x)$, then $f(a) = b$. Conversely, if $f(a) = b$, then $(a, b)$ is on the graph of $y = f(x)$.
+
+\begin{important}
+A curve on the Cartesian plane is the graph of some function if and only if every vertical line passes through no more than one point on the curve. We call this the vertical line test.
+\end{important}
+
+\begin{important}
+When $k > 0$, the graph of $y = f(x) + k$ results from shifting the graph of $y = f(x)$ vertically upward by $k$ units, while the graph of $y = f(x + k)$ results from shifting the graph of $y = f(x)$ horizontally to the left by $k$ units. Similarly, the graph of $y = f(x) - k$ is a $k$-unit downward shift of the graph of $y = f(x)$ and the graph of $y = f(x - k)$ is a $k$-unit rightward shift.
+\end{important}
+
+\begin{important}
+The graph of $y = -f(x)$ is the result of reflecting the graph of $y = f(x)$ over the $x$-axis. The graph of $y = f(-x)$ is the result of reflecting the graph of $y = f(x)$ over the $y$-axis.
+\end{important}
+
+\begin{important}
+When $k > 0$, the graph of $y = kf(x)$ results from scaling the graph of $y = f(x)$ vertically by a factor of $k$, while the graph of $y = f(kx)$ results from scaling the graph of $y = f(x)$ horizontally by a factor of $1/k$.
+\end{important}
+
+When we perform a composition of two functions, we place the output from the first function into the second. For example, both $f(g(x))$ and $(f \circ g)(x)$ indicate that we take the output $g(x)$ and input this result to $f$. We have a special notation for when we feed the output of a function back into the function itself. In this text, we write $f^2(x)$ to mean $f(f(x))$. Likewise, $f^n(x)$ refers to applying the function $f(x)$ exactly $n$ times; for example, $f^5(x) = f(f(f(f(f(x)))))$.
+
+Finally, we have a special name for a pair of functions such that each function "undoes" the action of the other:
+
+
+
+\begin{definitions}
+Functions $f$ and $g$ are \textbf{inverse functions} of each other if and only if
+\[
+  \begin{aligned}
+    g(f(x))&=x &&\text{for all values of }x\text{ in the domain of }f,\text{ and}\\
+    f(g(x))&=x &&\text{for all values of }x\text{ in the domain of }g.
+  \end{aligned}
+\]
+If $f$ is the inverse function of $g$, then $g$ is the inverse function of $f$.
+\end{definitions}
+
+
+Not every function has an inverse. If a function gives the same output for two different inputs, then the function does not have an inverse. If there are no two different inputs to a function that produce the same output, then the function has an inverse. If $f$ has an inverse $g$, then we can often find that inverse by solving the equation $f(g(x)) = x$ for $g(x)$.
+
+We usually denote the inverse of the function $f$ as $f^{-1}$. If $f$ has an inverse, then the graph of $f^{-1}$ is the reflection of the graph of $f$ over the line $y = x$.
+
+\begin{important}
+A function has an inverse if and only if there does not exist a horizontal line that passes through more than one point on the graph of the function.
+\end{important}
+
+
+\SummaryTopic{Things To Watch Out For!}
+
+\begin{itemize}[itemsep=5pt plus 1pt]
+
+  \item When evaluating a function that accepts multiple inputs, make sure you assign the values to the dummy variables in the correct order.
+  \item We must take into account any restrictions on the domain of a function.
+  \item Sometimes there is more than one constraint on the domain of a function.
+  \item A common mistake is to think that the graph of $y = f(x + k)$ is a rightward shift of the graph of $y = f(x)$ when $k$ is positive. This is incorrect; make sure you see why.
+  \item The graph of $y = f(kx)$ is a horizontal scaling of the graph of $y = f(x)$ by a factor of $1/k$, not by $k$. So, the graph of $y = f(3x)$ is the result of compressing the graph of $y = f(x)$ towards the $y$-axis, not stretching it away from the $y$-axis.
+  \item Some sources use $f^2(x)$ to mean $f(x) \cdot f(x)$ instead of $f(f(x))$. Likewise, $f^n(x)$ is sometimes used to denote $[f(x)]^n$. You'll often have to determine by context whether $f^n(x)$ refers to a function applied $n$ times, or to a function raised to the $n^{th}$ power.
+  \item Don't be intimidated by notation. Often the notation is a fancy way of representing very simple ideas.
+  \item When working with functions, $f^{-1}$ does not mean $\frac{1}{f}$! The expression $f^{-1}$ is a special notation that denotes the inverse of the function $f$.
+
+\end{itemize}
+
+\SummaryTopic{Problem Solving Strategies}
+
+\begin{concept}
+
+\AlgebraCalloutItem{We can often check our answers in algebra problems by plugging the solutions we find back into the original question.}
+\AlgebraCalloutItem{Keep your eye on the ball. Sometimes we don't need to evaluate every variable in a problem in order to solve the problem.}
+\AlgebraCalloutItem{We can often find the range of a function by setting the function definition equal to a new variable, then solving for the dummy variable in terms of the new variable.}
+
+\end{concept}

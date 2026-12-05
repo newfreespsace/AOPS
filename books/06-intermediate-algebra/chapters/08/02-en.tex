@@ -1,0 +1,294 @@
+% Printed pages 239–244 (source PDF pages 258–263).
+\Problems
+
+\begin{problem}{polyroot-ii-10}
+Find the roots of the following two polynomials:
+\begin{problemparts}
+  \item $f(x) = x^3 - 2x^2 + 3x - 18$
+  \item $g(x) = 2x^4 - 8x^3 - 3x^2 + 22x - 40$
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-11}
+Let $p(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0$ and $q(x) = a_mx^m$ be polynomials with real coefficients, and recall that if $z = c + di$, where $c$ and $d$ are real, then $\bar{z} = c - di$.
+\begin{problemparts}
+  \item Show that $\overline{q(z)} = q(\bar{z})$ for all complex numbers $z$.
+  \item Show that $\overline{p(z)} = p(\bar{z})$ for all complex numbers $z$.
+  \item Show that if $p(z) = 0$, then $p(\bar{z}) = 0$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-12}
+\begin{problemparts}
+  \item Find the monic quadratic with real coefficients that has $1 + i$ as a root.
+  \item Find the monic quadratic with real coefficients that has $-1 + i$ as a root.
+  \item Find the monic polynomial $f(x)$ of minimal degree such that $f(1 + i) = f(-1 + i) = 0$ and all the coefficients of $f(x)$ are real.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-13}
+Let $f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_0$, where all the $a_i$ are real. In this problem, we show that if $r$ is a nonreal double root of the polynomial $f(x)$, then $\bar{r}$ is also a double root of $f(x)$.
+\begin{problemparts}
+  \item Let $r = c + di$. Find a quadratic $g(x)$ with real coefficients (in terms of $c$ and $d$) such that $g(x)$ evenly divides $f(x)$.
+  \item Show that when $f(x)$ is divided by $g(x)$, the quotient has real coefficients.
+  \item Show that $\bar{r}$ is a double root of $f(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-14}
+Prove that a nonconstant polynomial with real coefficients can be factored into a product of linear and/or quadratic polynomials with real coefficients.
+\end{problem}
+
+\begin{problem}{polyroot-ii-15}
+Consider the equation $c_4z^4 + ic_3z^3 + c_2z^2 + ic_1z + c_0 = 0$, where $c_0, c_1, c_2, c_3,$ and $c_4$ are real constants.
+\begin{problemparts}
+  \item Find a function $h$ such that substituting $z = h(x)$ into the polynomial above produces a fourth degree polynomial in $x$ with real coefficients.
+  \item If $z = a + bi$ is a solution to the original equation, where $a$ and $b$ are real, then what value of $x$ solves your equation from part (a)?
+  \item What other value of $x$ must be a solution to your equation from (a)?
+  \item Prove that $z = -a + bi$ is a solution to the original equation.
+\end{problemparts}
+\ProblemSource{AHSME}
+\end{problem}
+
+\begin{solution}{polyroot-ii-10}[{
+Find the roots of the following two polynomials:
+\begin{problemparts}
+  \item $f(x) = x^3 - 2x^2 + 3x - 18$
+  \item $g(x) = 2x^4 - 8x^3 - 3x^2 + 22x - 40$
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item We first note that because the signs of the coefficients of $f(x)$ alternate, there are no negative roots of $f(x)$. Next, we use the Rational Root Theorem to hunt for roots by testing divisors of 18 to see if they are roots of $f(x)$. We find that $f(3) = 0$ and
+
+  \[
+    f(x) = (x - 3)(x^2 + x + 6).
+  \]
+
+  We can't factor $x^2 + x + 6$ easily, so we turn to the quadratic formula to find that the roots of $x^2 + x + 6$ are
+
+  \[
+    x = \frac{-1 \pm i \sqrt{23}}{2}.
+  \]
+
+  So, the three roots of $f(x)$ are 3 and $\frac{-1 \pm i \sqrt{23}}{2}$.
+  \item We start by searching for rational roots. We find that $x + 2$ divides $g(x)$ evenly and gives us
+
+  \[
+    g(x) = (x + 2)(2x^3 - 12x^2 + 21x - 20).
+  \]
+
+  We continue by searching for roots of $2x^3 - 12x^2 + 21x - 20$. First, we note that there are no negative roots because the signs of the coefficients alternate (and none of them is 0). So, we test for positive roots and eventually find that $x - 4$ is a factor. Dividing $2x^3 - 12x^2 + 21x - 20$ by $x - 4$ gives us
+
+  \[
+    g(x) = (x + 2)(x - 4)(2x^2 - 4x + 5).
+  \]
+
+  As in part (a), we tackle the quadratic with the quadratic formula and find that its roots are
+
+  \[
+    x = \frac{4 \pm 2i \sqrt{6}}{4} = 1 \pm \frac{i \sqrt{6}}{2}.
+  \]
+
+  So, the four roots of $g(x)$ are $-2, 4, 1 - \frac{i \sqrt{6}}{2}$, and $1 + \frac{i \sqrt{6}}{2}$.
+
+\end{problemparts}
+\end{solution}
+
+Hmmm... For both polynomials in Problem 8.10, the nonreal roots come in conjugate pairs (in other words, if $a + bi$ is a root, then so is $a - bi$). We've already seen that nonreal roots of a quadratic with real coefficients must form a conjugate pair. Let's see if we can prove a similar statement for higher degree polynomials.
+
+As a reminder, we use $\overline z$ to denote the conjugate of the complex number $z$.
+
+\begin{solution}{polyroot-ii-11}[{
+Let $p(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0$ and $q(x) = a_m x^m$ be polynomials with real coefficients.
+\begin{problemparts}
+  \item Show that $\overline{q(z)}=q(\overline z)$ for all complex numbers $z$.
+  \item Show that $\overline{p(z)}=p(\overline z)$ for all complex numbers $z$.
+  \item Show that if $p(z) = 0$, then $p(\bar z)=0$.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item In Chapter 3, we showed that for all complex numbers $w$ and $z$, we have $\overline{wz} = \overline{w} \cdot \overline{z}$. Using this relationship, along with the fact that $a_m$ is real, we see that
+
+  \[
+    \overline{a_m z^m} = \overline{a_m} \cdot \overline{z^m} = a_m \overline{z^m}.
+  \]
+
+  Now, we note that
+
+  \[
+    \overline{z^m} = \overline{z} \cdot \overline{z^{m-1}} = \overline{z} \cdot \overline{z} \cdot \overline{z^{m-2}} = \cdots = \underbrace{\overline{z} \cdot \overline{z} \cdots \overline{z}}_{m \text{ z's}} = \overline{z}^m,
+  \]
+
+  which gives us $\overline{q(z)} = \overline{a_m z^m} = a_m \overline{z^m} = a_m \bar z^m = q(\bar z)$.
+  \item In Chapter 3, we showed that for all complex numbers $w$ and $z$, we have $\overline{w+z} = \overline{w} + \overline{z}$. Combining this with part (a), we have
+
+  \begin{align*}
+    \overline{p(z)}
+      &=\overline{a_nz^n+a_{n-1}z^{n-1}+\cdots+a_1z+a_0}\\
+      &=\overline{a_nz^n}+\overline{a_{n-1}z^{n-1}}+\cdots+\overline{a_1z}+\overline{a_0}\\
+      &=a_n\bar z^n+a_{n-1}\bar z^{n-1}+\cdots+a_1\bar z+a_0\\
+      &=p(\bar z),
+  \end{align*}
+  as desired.
+  \item From part (b), we have $p(\bar z)=\overline{p(z)}$. So, if $p(z) = 0$, then we have $p(\overline{z}) = \overline{p(z)} = \overline{0} = 0.$
+
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+Let $p(x)$ be a polynomial with real coefficients. If $z$ is a root of $p(x)$, then $\overline{z}$ is also a root of $p(x)$. In other words, the nonreal roots of $p(x)$ come in conjugate pairs.
+\end{important}
+
+We can sometimes use this fact to build a polynomial given some, but not all, of its roots.
+
+\begin{solution}{polyroot-ii-12}[{
+Find the monic polynomial $f(x)$ of minimal degree such that $f(1+i) = f(-1+i) = 0$ and all the coefficients of $f(x)$ are real.
+}]
+Nonreal roots of a polynomial with real coefficients come in conjugate pairs, so we know that $1 \pm i$ and $-1 \pm i$ are all roots of $f(x)$. So, the degree of $f$ is at least four.
+
+Now, we could find the product of four linear factors whose roots are the four known roots of $f(x)$. However, finding quadratics with the given roots is easier. The sum of $1+i$ and $1-i$ is 2 and the product $(1+i)(1-i)$ equals 2. So, Vieta’s Formulas tell us that a quadratic with roots $1 \pm i$ is
+
+\[
+  x^2 - 2x + 2.
+\]
+
+Similarly, we have $(-1+i) + (-1-i) = -2$ and $(-1+i)(-1-i) = 2$, so a quadratic with roots $-1 \pm i$ is
+
+\[
+  x^2 + 2x + 2.
+\]
+
+The product of these quadratics contains all the known roots of $f(x)$. Multiplying these quadratics gives us
+
+\[
+  (x^2 - 2x + 2)(x^2 + 2x + 2) = x^4 + 4,
+\]
+
+which is of degree four, so $f(x) = x^4 + 4$ is the desired polynomial.
+\end{solution}
+
+For all the polynomials with real coefficients that we've factored so far, we've been able to write the polynomial as the product of linear and quadratic factors with real coefficients. In our next two problems, we prove that we can do so with all polynomials that have real coefficients.
+
+\begin{solution}{polyroot-ii-13}[{
+Let $f(x) = a_n x^n + a_{n-1} x^{n-1} + \cdots + a_0$, where all the $a_i$ are real. Show that if $r$ is a nonreal double root of the polynomial $f(x)$, then $\bar{r}$ is also a double root of $f(x)$.
+}]
+Let $r = c + di$ be a root of $f(x)$, where $d \neq 0$ because $r$ is nonreal. Because the coefficients of $f(x)$ are real, $\bar{r} = c - di$ must also be a root of $f(x)$, and we have $r \neq \bar{r}$ because $d \neq 0$. Therefore, both $x - r$ and $x - \bar{r}$ are factors of $f(x)$, which means there is some polynomial $q(x)$ such that
+
+\[
+  f(x) = (x - r)(x - \bar{r}) q(x).
+\]
+
+Writing $(x - r)(x - \bar{r})$ in terms of $c$ and $d$, and we have
+
+\[
+  (x - r)(x - \bar{r}) = x^2 - (r + \bar{r}) x + r \cdot \bar{r} = x^2 - 2 c x + c^2 + d^2,
+\]
+
+so we have
+
+\[
+  f(x) = (x^2 - 2 c x + c^2 + d^2) q(x).
+\]
+
+In other words, $q(x)$ is the quotient when $f(x)$ is divided by a particular quadratic with real coefficients. This means all of the coefficients of $q(x)$ are real. (Consider our process in Section 6.2 for polynomial division to see why.)
+
+We know that $r$ is a double root of $f(x)$, so $x - r$ must appear twice as a factor in the factorization of $f(x)$. We only have one factor of $x - r$ so far in $f(x) = (x - r)(x - \bar{r}) q(x)$, so $q(x)$ must contribute another factor of $x - r$. Therefore, $r$ is a root of $q(x)$. Since all the coefficients of $q(x)$ are real but $r$ is nonreal, we know that $\bar{r}$ is also a root of $q(x)$. Therefore, $x - \bar{r}$ is a factor of $q(x)$, which means that $\bar{r}$ is a double root of $f(x)$.
+\end{solution}
+
+\begin{solution}{polyroot-ii-14}
+Let $p(x)$ be a polynomial of degree $n$, for some positive integer $n$, such that all the coefficients of $p(x)$ are real. By the Fundamental Theorem of Algebra, $p$ has exactly $n$ complex roots. Let these roots be $r_1, r_2, \ldots, r_n$, so we have
+
+\begin{equation}\label{eq:nonreal-roots-factorization}
+  p(x)=c(x-r_1)(x-r_2)\cdots(x-r_n),
+\end{equation}
+
+for some nonzero real constant $c$.
+
+When $r_i$ is real, the expression $x - r_i$ is a linear factor with real coefficients. Otherwise, $r_i$ is nonreal, so $\bar{r}_i$ is also a root of $p(x)$, because the coefficients of $p(x)$ are real. This means that $(x - \bar{r}_i)$ is also one of the linear factors of $p$ in Equation~\eqref{eq:nonreal-roots-factorization}. Letting $r_i = a + bi$, we have $\bar{r}_i = a - bi$, and
+
+\[
+  \begin{aligned}
+(x - r_i)(x - \bar{r}_i) &= x^2 - (r_i + \bar{r}_i)x + r_i \bar{r}_i \\
+ &= x^2 - 2ax + a^2 + b^2.
+\end{aligned}
+\]
+
+Since $2a$ and $a^2 + b^2$ are real, this quadratic has only real coefficients. So, it appears we can pair the linear factors of $p(x)$ that don't have real coefficients to create quadratic factors that do have real coefficients.
+
+We can't yet simply deduce that all the linear factors with nonreal roots can be paired off this way! For example, suppose $f(x)$ has $(x + i)^2$ and $(x - i)$ among its factors. Then, from our work above, we can pair off either $x + i$ with the $x - i$ to produce a quadratic with real coefficients. But we can't pair off both $x + i$ factors with the same $x - i$ factor; once we pair off $x + i$ and $x - i$, we'll have one $x + i$ "left over." So, it's not enough to simply note that for every factor $x - r_i$ with $r_i$ nonreal, there is a factor $x - \bar{r}_i$. We have to be careful about multiplicity.
+
+\begin{warning}
+Watch out for special cases.
+\end{warning}
+
+This is where our work in Problem 8.13 comes into play. We showed there that if a polynomial with real coefficients has a double root that is nonreal, then the conjugate of the root is also a double root. Similarly, we can show that if a nonreal root of a polynomial with real coefficients has multiplicity $k$ (that is, it appears $k$ times among the roots), then the conjugate of the nonreal root also has multiplicity $k$. So, we can pair off linear factors with nonreal roots and not have any extra factors with nonreal roots "left over."
+
+We're still not quite finished, because at this point, we've only explained that $p(x)$ can be written as the product of some nonzero constant, linear expressions with real coefficients, and quadratics with real coefficients. We still have to deal with the constant. Fortunately, that's easy. We can either include it in one of our linear expressions by writing $c(x - r_i) = cx - cr_i$ for any one of the real roots, or we can include it similarly in one of the quadratics.
+
+So, every polynomial with real coefficients can be written as the product of linear and quadratic expressions with real coefficients.
+\end{solution}
+
+\begin{solution}{polyroot-ii-15}[{
+Suppose $z = a + bi$ is a solution of the polynomial equation
+
+\[
+  c_4z^4 + ic_3z^3 + c_2z^2 + ic_1z + c_0 = 0,
+\]
+
+where $c_0, c_1, c_2, c_3, c_4, a,$ and $b$ are real constants. Prove that $-a + bi$ is also a solution. \ProblemSource{AHSME}
+}]
+Let $g(z) = c_4z^4 + ic_3z^3 + c_2z^2 + ic_1z + c_0$. The coefficients of $g(z)$ are not all real, so we can't deduce that the nonreal roots come in conjugate pairs. We don't know much about roots of polynomials with nonreal coefficients, so we'd like to relate $g(z)$ to a polynomial in which all the coefficients are real. If we had such a polynomial, we'd at least then know that its nonreal roots come in conjugate pairs.
+
+We notice that the imaginary coefficients are of the odd powers of $z$, so if we let $z = xi$, the resulting
+coefficients of $x$ are real:
+
+\[
+  g(xi) = c_4 x^4 + c_3 x^3 - c_2 x^2 - c_1 x + c_0.
+\]
+
+Aha! Now, we’ve related $g(z)$ to a polynomial with real coefficients. We let
+
+\[
+  f(x) = g(xi) = c_4 x^4 + c_3 x^3 - c_2 x^2 - c_1 x + c_0
+\]
+
+and investigate the roots of $f(x)$. We are given that $g(a + bi) = 0$. Because $f(x) = g(xi)$, we therefore know that $f(x)$ is 0 when $xi = a + bi$. Solving for $x$ gives us $x = (a + bi)/i = b - ai$, and we have $f(b - ai) = g((b - ai)i) = g(a + bi) = 0$. Since $f(b - ai) = 0$ and $f(x)$ has real coefficients, we know that $\overline{b-ai}=b+ai$ is also a root of $f(x)$. Now, because $g(xi) = f(x) = 0$ when $x = b + ai$, we see that $g(z) = 0$ when $z = (b + ai)i = -a + bi$, as desired.
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find all roots of $g(x) = 2x^3 + 5x^2 + 15x + 18.$
+\end{exercise}
+
+\begin{exercise}
+Find all roots of $f(t) = 2t^4 - 23t^2 + 27t - 36.$
+\end{exercise}
+
+\begin{exercise}
+Let $g(x)$ be a polynomial with real coefficients such that $g(2 + i) = g(3 + i) = 0$, and $\deg g \leq 4$. Other than $2 + i$ and $3 + i$, find all possible roots of $g.$
+\end{exercise}
+
+\begin{exercise}
+Prove that a fourth degree polynomial with a real root and real coefficients must have another (not necessarily distinct) real root.
+\end{exercise}
+
+\begin{exercise}
+Use the roots of $x^4 + 4$ we found in Problem 8.12 to find the four fourth roots of $-1$. In other words, find the four numbers whose fourth power equals $-1.$
+\end{exercise}
+
+\begin{exercise}*
+A polynomial of degree four with leading coefficient 1 and integer coefficients has two real zeros, both of which are integers. Which of the following can also be a zero of the polynomial?
+
+\[
+  \frac{1 + i \sqrt{11}}{2}, \frac{1 + i}{2}, \frac{1}{2} + i, 1 + \frac{i}{2}, \frac{1 + i \sqrt{13}}{2}.
+\]
+
+\ProblemSource{AMC 12} \textbf{Hints:} 101
+\end{exercise}
+
+\begin{exercise}*
+Find all values of $x$ such that $x^4 + 5x^2 + 4x + 5 = 0$. \textbf{Hints:} 112
+\end{exercise}

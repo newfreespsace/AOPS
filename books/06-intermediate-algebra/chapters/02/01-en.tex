@@ -1,0 +1,421 @@
+% Printed pages 24–32 (source PDF pages 43–51).
+\label{sec:function-basics}
+\begingroup
+\setlength{\parindent}{2em}
+\newenvironment{functionbasicscolumns}[1]{%
+  \setlength{\multicolsep}{3pt}%
+  \begin{multicols}{#1}\begin{problemparts}%
+}{\end{problemparts}\end{multicols}}
+
+Suppose we have a machine that accepts any number, multiplies it by two, adds three to this product,
+and then outputs the result. Mathematically speaking, this machine is a \textbf{function} because there is only
+one possible output from the machine for each input to the machine. We can give this function a label,
+$f$, and write the function as
+\[
+  f(x)=2x+3.
+\]
+
+This simple equation describes the machine. “$(x)$” after $f$ on the left side indicates that we are
+putting $x$ into the function $f$. When speaking, $f(x)$ is read “$f$ of $x$.” The $x$ in the equation $f(x)=2x+3$ is
+a \textbf{dummy variable}, which means that it is essentially a placeholder. When we put a specific number in
+our machine, we replace $x$ with that number in the equation $f(x)=2x+3$ to determine what the machine
+outputs. For example,
+\[
+  f(5)=2\cdot 5+3=13,
+\]
+so the machine outputs $13$ when we put $5$ into it.
+
+Functions are really that simple. We define the function, then whenever we input a number to the
+function, we follow the definition to get an output. Usually, we use an equation, such as $f(x)=2x+3$,
+to define a function. For the obvious reason, $f$ is the most commonly used label for \emph{f}unctions.
+
+In this chapter, we will only discuss functions that take real number inputs and give real number
+outputs. The \textbf{domain} of a function consists of all the values we are able to input to the function and
+get an output, and the \textbf{range} of the function consists of all the values that can possibly come out of the
+function.
+
+For example, consider the function
+\[
+  f(x)=\frac{1}{x-3}.
+\]
+The value $x=3$ is not part of the domain of this function, because $\frac{1}{x-3}$ is not defined when $x=3$. We
+can safely put any other value of $x$ into this function, so the domain of $f$ is “all real numbers except 3.”
+Similarly, there is no value of $x$ for which it is possible to make the function output $0$. However, we can
+make the function output any other real number, so the range of $f$ is “all real numbers except 0.”
+
+We call a function that can only output real numbers a \textbf{real-valued function}, or, even more simply, a
+\textbf{real function}. Unless a problem states otherwise, you can assume that all functions in this chapter are
+real functions. Moreover, you can assume that they are only defined for real number inputs. Later in
+this book we will explore a variety of functions that can take nonreal inputs and give nonreal outputs.
+
+\Problems
+
+\begin{problem}{function-basics-evaluate}
+Let $f(x)=2x^2-3$.
+\begin{problemparts}
+  \item Find $f(2)$.
+  \item Find all values of $t$ such that $f(t)=47$.
+  \item Find $f(3x+1)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{function-basics-multiple-inputs}
+A function can be defined to accept multiple inputs. For example, let
+\[
+  g(a,b,c)=3a-2b+7c^2.
+\]
+\begin{functionbasicscolumns}{2}
+  \item Evaluate $g(3,-5,-1)$.
+  \item Find $b$ if $g(b,2,-1)=21$.
+\end{functionbasicscolumns}
+\end{problem}
+
+\begin{problem}{function-basics-fourth-power}
+Suppose $t(x)=ax^4+bx^2+x+5$, where $a$ and $b$ are constants. In this problem, we find $t(4)$ if $t(-4)=3$.
+\begin{problemparts}
+  \item Use $t(-4)=3$ to write an equation in terms of $a$ and $b$.
+  \item Express $t(4)$ in terms of $a$ and $b$.
+  \item Find $t(4)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{function-basics-domain-range}
+Find the domain and range of each of the following functions:
+\begin{functionbasicscolumns}{2}
+  \item $f(x)=2x-3$
+  \item $f(x)=\sqrt{-2x+7}$
+  \columnbreak
+  \item $g(t)=\dfrac{2t}{t-1}$
+  \item $h(x)=9x^2+4$
+\end{functionbasicscolumns}
+\end{problem}
+
+\begin{problem}{function-basics-restricted-domain}
+Suppose $p(x)=2\sqrt{x}+3$, but that $p(x)$ is only defined for $4\le x\le9$.
+\begin{problemparts}
+  \item Is there a value of $x$ for which $p(x)=5$?
+  \item What is the range of $p$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{function-basics-domain-constraints}
+Find the domain of each of the following functions:
+\begin{functionbasicscolumns}{2}
+  \item $f(x)=\dfrac{\sqrt{2x-5}}{x-3}$
+  \item $g(t)=\dfrac{2t-4}{\frac1t-\frac1{3t-4}}$
+\end{functionbasicscolumns}
+\end{problem}
+
+\begin{problem}{function-basics-same-function}
+Notice that $\dfrac{x^2-x}{x-1}=\dfrac{(x-1)(x)}{x-1}=x$. Are $f(x)=\dfrac{x^2-x}{x-1}$ and $g(x)=x$ the same function?
+\end{problem}
+
+\begin{solution}{function-basics-evaluate}
+\leavevmode
+\begin{problemparts}
+  \item We simply replace $x$ with $2$ in the function definition, which gives us $f(2)=2(2)^2-3=8-3=5$.
+
+  \item If $f(t)=47$, we must have $2t^2-3=47$. Adding $3$ to both sides gives $2t^2=50$, and dividing by $2$
+  gives $t^2=25$. The two values of $t$ that satisfy this equation are $t=5$ and $t=-5$. Checking our
+  answer, we find $f(5)=2(5)^2-3=47$ and $f(-5)=2(-5)^2-3=47$.
+
+  \begin{concept}
+  We can often check our answers in algebra problems by plugging the solutions we find back into the original question.
+  \end{concept}
+
+  \item We can input an entire expression into a function by replacing the dummy variable in the function
+  definition with the expression. Moreover, we can replace the $x$ in $f(x)=2x^2-3$ with an expression
+  that contains $x$. For example, we have
+  \[
+    f(3x+1)=2(3x+1)^2-3=2(9x^2+6x+1)-3=18x^2+12x-1.
+  \]
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{function-basics-multiple-inputs}
+\leavevmode
+\begin{problemparts}
+  \item We replace the dummy variables $a$, $b$, and $c$ in the function definition with the values $3$, $-5$, and
+  $-1$, in that order. This gives us $g(3,-5,-1)=3(3)-2(-5)+7(-1)^2=26$.
+
+  \item What's wrong with this solution:
+
+  \begin{bogussolution}
+  We have
+  \[
+    g(b,2,-1)=3(2)-2b+7(-1)^2=-2b+13,
+  \]
+  so we seek the value of $b$ such that $-2b+13=21$, which is $b=-4$.
+  \end{bogussolution}
+
+  We see our mistake immediately if we check our answer. We have
+  \[
+    g(-4,2,-1)=3(-4)-2(2)+7(-1)^2=-9,
+  \]
+  but we want $g(b,2,-1)=21$. Looking at our Bogus Solution above, we see that in finding an
+  expression for $g(b,2,-1)$, we set $a=2$ and $c=-1$, and left $b$ as $b$. But this isn't what we must do
+  to evaluate $g(b,2,-1)$.
+
+  \begin{warning}
+  When evaluating a function that accepts multiple inputs, make sure you assign the values to the dummy variables in the correct order.
+  \end{warning}
+
+  To evaluate $g(b,2,-1)$, we replace $a$ in the function definition with $b$, we replace $b$ with $2$, and
+  replace $c$ with $-1$. This gives us
+  \[
+    g(b,2,-1)=3b-2(2)+7(-1)^2=3b+3.
+  \]
+  So, we seek the value of $b$ such that $3b+3=21$, which gives us $b=6$. Checking our answer, we
+  find that $g(6,2,-1)=21$, as desired.
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{function-basics-fourth-power}[Suppose $t(x)=ax^4+bx^2+x+5$, where $a$ and $b$ are constants. Find $t(4)$ if $t(-4)=3$.]
+We have
+\[
+  t(4)=256a+16b+4+5=256a+16b+9.
+\]
+If we can find $a$ and $b$, then we can evaluate $t(4)$. We turn to the only other piece of information we have,
+which is $t(-4)=3$. We have
+\[
+  t(-4)=256a+16b-4+5=256a+16b+1,
+\]
+so $t(-4)=3$ gives us $256a+16b+1=3$, which means $256a+16b=2$. Unfortunately, this doesn't tell us
+$a$ or $b$. However, looking back at our expression for $t(4)$, we see that we don't need $a$ and $b$. We need
+$256a+16b$, which we know equals $2$. So, we have $t(4)=256a+16b+9=2+9=11$.
+\end{solution}
+
+\begin{concept}
+Keep your eye on the ball. Sometimes we don't need to evaluate every variable in a problem in order to solve the problem.
+\end{concept}
+
+Now that we have a little practice evaluating functions, let's try finding the domain and range of specific functions.
+
+\begin{solution}{function-basics-domain-range}
+\leavevmode
+\begin{problemparts}
+  \item We can input any real number to $f$, so the domain of $f$ is all real numbers. It appears that any
+  real number can be output from $f$. To show that the range of $f$ is all real numbers, we show that
+  for any real number $y$, we can find an $x$ such that $f(x)=y$. Since $f(x)=2x-3$, we seek the value
+  of $x$ such that $2x-3=y$. Solving for $x$ gives $x=(y+3)/2$. So, for any real number $y$, if we let
+  $x=(y+3)/2$, then we have $f(x)=y$. This tells us that every real number is in the range of $f$.
+  Therefore, both the domain and range are all real numbers. Remember, we can use the symbol $\mathbb R$
+  to indicate the real numbers, so we can write, “The domain and range of $f$ are both $\mathbb R$.”
+
+  \item The square root of a negative number is not a real number, so we must have $-2x+7\ge0$. This
+  gives us $x\le7/2$, so the domain is all real numbers less than or equal to $7/2$. In interval notation,
+  the domain is $(-\infty,7/2]$.
+
+  Intuitively, we might guess that because $-2x+7$ can equal any nonnegative number, the range
+  of $f$ is all nonnegative real numbers. We can explicitly show that this is the range of $f$ as we did
+  in part (a). We let
+  \[
+    y=f(x)=\sqrt{-2x+7}.
+  \]
+  We then solve this equation for $x$ in terms of $y$. Squaring both sides of $y=\sqrt{-2x+7}$ gives
+  $y^2=-2x+7$. We solve for $x$ by subtracting $7$ from both sides, then dividing by $-2$, to find
+  $x=(7-y^2)/2$. So, for any nonnegative value of $y$, if we let $x=(7-y^2)/2$, then we have
+  \[
+    f(x)=f\left(\frac{7-y^2}{2}\right)
+    =\sqrt{-2\left(\frac{7-y^2}{2}\right)+7}
+    =\sqrt{-7+y^2+7}=\sqrt{y^2}=y.
+  \]
+  This final step, $\sqrt{y^2}=y$, is only valid \emph{because $y$ is nonnegative}. We therefore see that all nonnegative
+  real numbers are in the range of $f$, because for every nonnegative value of $y$, we can find an $x$ such
+  that $f(x)=y$. Since $\sqrt{-2x+7}$ cannot be negative, no negative numbers are in the range of $f$. So,
+  the range of $f$ is all nonnegative real numbers, which we can write as $[0,+\infty)$.
+
+  \item We cannot have $t=1$ in $g(t)=2t/(t-1)$, since this would make the denominator equal to $0$. There
+  are no other restrictions on the input to $g$, so the domain is all real numbers except $1$.
+
+  Finding the range of $g$ is a little trickier. We let $y=g(t)$, so we have
+  \[
+    y=\frac{2t}{t-1}.
+  \]
+  Then we solve for $t$ in terms of $y$. Multiplying both sides by $t-1$ gives $yt-y=2t$. Solving this
+  equation for $t$ in terms of $y$ gives
+  \[
+    t=\frac{y}{y-2}.
+  \]
+  For any desired output $y$ except $y=2$, we can use this equation to find the input, $t$, to $g(t)$ that will
+  produce the desired output. To see that $2$ is definitely not in the range of $g$, note what happens
+  when we try to solve $g(t)=2$. We have $2t/(t-1)=2$, and multiplying both sides by $t-1$ gives
+  $2t=2t-2$, which clearly has no solution. Therefore, the range is all real numbers except $2$. We
+  can denote “all real numbers except 2” with interval notation as $(-\infty,2)\cup(2,+\infty)$.
+
+  The “$\cup$” in $(-\infty,2)\cup(2,+\infty)$ means “or,” so, “$y\in(-\infty,2)\cup(2,+\infty)$” means
+  \begin{center}
+    $y$ is in the interval $(-\infty,2)$ or the interval $(2,+\infty)$.
+  \end{center}
+
+  \begin{sidenote}
+  The \textbf{union} of two intervals consists of all numbers that are in either one or both of the intervals. As we just saw, we use the symbol $\cup$ to denote a union of two intervals, so $(-\infty,2)\cup(2,+\infty)$ means “all numbers in the interval $(-\infty,2)$ or the interval $(2,+\infty)$.”
+
+  The \textbf{intersection} of two intervals consists of all numbers that are in both of the intervals. We use the symbol $\cap$ to refer to the intersection of two intervals. For example, the numbers that are in both the interval $[3,7]$ and $[5,11]$ form the interval $[5,7]$, so we can write
+  \[
+    [3,7]\cap[5,11]=[5,7].
+  \]
+  On the other hand, the numbers that are either in the interval $[3,7]$ or $[5,11]$ or both form the interval $[3,11]$. Therefore, we have
+  \[
+    [3,7]\cup[5,11]=[3,11].
+  \]
+  \end{sidenote}
+
+  We also have a special notation for “all real numbers except a few specific values.” We can
+  write “all real numbers except 2” as $\mathbb R\setminus\{2\}$. If we wish to exclude several specific values, we just
+  list them inside the curly braces. So, we write “all real numbers except 5, 6, and 7” as $\mathbb R\setminus\{5,6,7\}$.
+
+  \item We can input any real number to the function $h(x)=9x^2+4$, so the domain of $h$ is $\mathbb R$. Because
+  the square of a real number is always nonnegative, the expression $9x^2$ is always nonnegative.
+  Therefore, the expression $9x^2+4$ must be greater than or equal to $4$. Since $9x^2+4$ can equal any
+  number that is greater than or equal to $4$, the range of $h$ is $[4,+\infty)$.
+\end{problemparts}
+\end{solution}
+
+Note that in parts (b) and (c), we find the domain by considering operations that we are not able to
+perform. Specifically, we cannot take the square root of a negative number in a real function, and we
+cannot divide by zero. This is typically how we find the domain when it is not obvious, as it is in parts
+(a) and (d), that the domain is all real numbers. Finding the range is also often a matter of considering
+the possible outputs of special expressions like square roots, perfect squares, or absolute values. But, as
+shown in part (c), the restrictions on the range can also be more subtle. There, we found a strategy that
+is often useful for determining the range of complicated functions:
+
+\begin{concept}
+We can often find the range of a function by setting the function definition equal to a new variable, then solving for the dummy variable in terms of the new variable.
+\end{concept}
+
+Sometimes functions are defined with explicit constraints on the domain of the function. The range
+of such a function consists only of those outputs that can be obtained from the permitted inputs. Here's
+an example:
+
+\begin{solution}{function-basics-restricted-domain}[Suppose $p(x)=2\sqrt{x}+3$, but that $p(x)$ is only defined for $4\le x\le 9$. Find the range of $p$.]
+What's wrong with this solution:
+
+\begin{bogussolution}
+The output of $\sqrt{x}$ can be any nonnegative real number, so the result of $2\sqrt{x}+3$ can be any nonnegative real number greater than or equal to $3$.
+\end{bogussolution}
+
+Our Bogus Solution completely ignores the restriction on the domain of $p$.
+
+\begin{warning}
+We must take into account any restrictions on the domain of a function when finding the range of the function.
+\end{warning}
+
+Since $p$ is only defined for inputs $x$ such that $4\le x\le9$, the range consists of all values of $p$ that
+can result from inputting a value of $x$ such that $4\le x\le9$. Because $4\le x\le9$, we have $2\le\sqrt{x}\le3$.
+Multiplying all parts of this inequality chain by $2$ gives $4\le2\sqrt{x}\le6$ and adding $3$ to all parts of this
+chain gives $7\le2\sqrt{x}+3\le9$. Therefore, for all $x$ such that $4\le x\le9$, we have $7\le p(x)\le9$.
+
+We're not finished yet! We've only shown that all values in the range of $p$ are between $7$ and $9$,
+\emph{inclusive} (which means $7$ and $9$ are included). We haven't shown that all real numbers from $7$ to $9$ are
+in the range. This is somewhat “obvious,” since $p(x)$ goes “smoothly” from $7$ to $9$ as $x$ goes from $4$ to $9$.
+However, to explicitly prove that all possible values from $7$ to $9$ are in the range, we let $y=p(x)=2\sqrt{x}+3$
+and solve for $x$ in terms of $y$. This gives us
+\[
+  x=\left(\frac{y-3}{2}\right)^2.
+\]
+For any value of $y$ from $7$ to $9$, we can use this equation to find the value of $x$ for which $p(x)$ equals this
+$y$. (Make sure you see why all the resulting values of $x$ are in the domain of $p$!)
+\end{solution}
+
+Finding the domain and range of more complicated functions can be pretty tricky. We'll try finding
+the domain of a couple of such functions.
+
+\begin{solution}{function-basics-domain-constraints}
+\leavevmode
+\begin{problemparts}
+  \item The input to a square root must be nonnegative, so we must have $2x-5\ge0$. This gives us $x\ge5/2$.
+  However, we cannot have $x=3$, since this will make the denominator equal to $0$.
+
+  \begin{warning}
+  Sometimes there is more than one constraint on the domain of a function.
+  \end{warning}
+
+  Combining these two constraints tells us that the domain is all real numbers greater than or equal
+  to $5/2$ except $3$. We can write this in interval notation as $[5/2,3)\cup(3,+\infty)$.
+
+  \item First, we notice that we cannot have $t=0$ or $3t-4=0$, because we cannot divide by $0$. This tells
+  us that we must exclude $t=0$ and $t=4/3$ from the domain. However, we're not finished, because
+  we cannot have the entire denominator of $g(t)$ equal to $0$. Therefore, we must exclude from our
+  domain those values of $t$ for which
+  \[
+    \frac1t-\frac1{3t-4}=0.
+  \]
+  Multiplying both sides by $t(3t-4)$ to get rid of the fractions gives us $3t-4-t=0$, from which
+  we find $t=2$. So, the domain of $g$ is all real numbers except $0$, $4/3$, and $2$. We could write this as
+  intervals with the unwieldy $(-\infty,0)\cup(0,\tfrac43)\cup(\tfrac43,2)\cup(2,+\infty)$. We can also write it as
+  $\mathbb R\setminus\{0,\tfrac43,2\}$, which reads “all real numbers except $0$, $\frac43$, and $2$.”
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{function-basics-same-function}
+No! The function $f$ is not defined for $x=1$, even though we can simplify our expression for $f(x)$ to just $x$. The simplification
+\[
+  \frac{x^2-x}{x-1}=\frac{x(x-1)}{x-1}=x
+\]
+is only valid if $x\ne1$. If $x=1$, then $\frac{x^2-x}{x-1}$ is $\frac00$, which is not defined. In other words, $1$ is not in the domain of $f$, but it is in the domain of $g$. So, $f$ and $g$ are not the same function.
+\end{solution}
+
+We finish this section with the relatively obvious observation that the sum, product, and quotient of
+two functions are all themselves functions. For example, if $f$ and $g$ are functions, we can define a new
+function $h$ as $h=f+g$, where this means that $h(x)=f(x)+g(x)$. Note that $h(x)$ is only defined if both
+$f(x)$ and $g(x)$ are defined. Therefore, a number must be in the domains of both $f$ and $g$ in order to be in
+the domain of $f+g$.
+
+In much the same way, we can define a new function as a \textbf{linear combination} of any two functions $f$
+and $g$. Specifically, if $a$ and $b$ are constants, then we can define a new function $t$ as $t=a\cdot f+b\cdot g$, where
+this means that $t(x)=a\cdot f(x)+b\cdot g(x)$.
+
+We can also define the function $p=f\cdot g$ such that $p(x)=f(x)\cdot g(x)$ and the function $q=f/g$ such
+that $q(x)=f(x)/g(x)$. Note that if $q=f/g$, then we must exclude values of $x$ for which $g(x)=0$ from the
+domain of $q$.
+
+\Exercises
+
+\begin{exercise}[function-basics-quadratic]
+Let $f(x)=x^2-x-6$.
+\begin{functionbasicscolumns}{2}
+  \item Compute $f(2)$.
+  \item Find all $x$ such that $f(x)=0$.
+  \item Find $f(x-1)$.
+  \columnbreak
+  \item Is there a real value of $x$ such that $f(x)=6$?
+  \item \AlgebraDifficultyStar\ Find the range of $f$. \textbf{Hints:} 134
+\end{functionbasicscolumns}
+\end{exercise}
+
+\begin{exercise}[function-basics-four-ranges]
+Find the domain and range of each of the following real-valued functions:
+\begin{functionbasicscolumns}{4}
+  \item $f(x)=\lvert1-x\rvert$
+  \item $f(t)=\sqrt{2-t}$
+  \item $h(x)=1-x^2$
+  \item $g(u)=\dfrac{1}{1+\frac1u}$
+\end{functionbasicscolumns}
+\end{exercise}
+
+\begin{exercise}[function-basics-product-quotient]
+Let $f(x)=\sqrt{4-x}$ and $g(x)=\sqrt{2x-6}$. Find the domain of $f\cdot g$ and the domain of $f/g$. Explain why these domains are different.
+\end{exercise}
+
+\begin{exercise}[function-basics-quotient-of-roots]
+Do the functions $f(x)=\sqrt{\dfrac{2x-5}{x-8}}$ and $g(x)=\dfrac{\sqrt{2x-5}}{\sqrt{x-8}}$ have the same domain? Why or why not?
+\end{exercise}
+
+\begin{exercise}[function-basics-reflected-argument]
+Let $f(x)=\dfrac{x+1}{x-1}$. Suppose $\lvert x\rvert\ne1$. Simplify $f(x)\cdot f(-x)$.
+\end{exercise}
+
+\begin{exercise}[function-basics-restricted-quadratic]
+A function $g(x)$ is defined for $-3\le x\le4$ such that $g(x)=(2+x)^2$. Find the range of $g$.
+\end{exercise}
+
+\begin{exercise}[function-basics-three-arguments]
+Let $T(a,b,c)=3a^b-c$.
+\begin{problemparts}
+  \item Find $T(2,3,-5)$.
+  \item Find all values of $x$ such that $T(x,2,6)=21$.
+\end{problemparts}
+\end{exercise}
+
+\endgroup

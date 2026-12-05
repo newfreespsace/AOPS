@@ -1,0 +1,22 @@
+\begingroup
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch11/dominoes}
+\newenvironment{identityproof}{%
+  \begin{algebracallout}[width=\linewidth]{Proof:}{%
+    \draw (7,-8) rectangle (14,-1);
+    \draw (8,-4.5) -- (10,-7) -- (15,0);
+  }%
+}{\end{algebracallout}}
+\input{figures/ch11/banner}
+\makeatletter
+\let\algebra@chaptergrid\IdentitiesBanner
+\makeatother
+\AlgebraChapter[][{Science is nothing but the finding of analogy, identity, in the most remote parts. --- Ralph Waldo Emerson}]{Identities, Manipulations, and Induction}
+\input{chapters/11/00-introduction-en}
+\AlgebraSection{Brute Force}{chapters/11/01-en}
+\AlgebraSection{Ratios}{chapters/11/02-en}
+\AlgebraSection{Induction}{chapters/11/03-en}
+\AlgebraSection{Binomial Theorem}{chapters/11/04-en}
+\AlgebraSection{Summary}{chapters/11/05-en}
+\input{chapters/11/chapter-end-en}
+\endgroup

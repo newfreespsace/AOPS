@@ -1,0 +1,191 @@
+% Printed pages 384–388 (source PDF pages 403–407).
+While the Trivial Inequality is the most fundamental of the inequalities we will study, there are many others that are powerful problem solving tools. As we'll see, the Trivial Inequality is a key tool in proving many of these other inequalities.
+
+The first new inequality we will explore is the \textbf{Arithmetic Mean-Geometric Mean Inequality}, which is usually more succinctly called the \textbf{AM-GM Inequality}.
+
+\begin{definitions}[Definition]
+The \textbf{arithmetic mean} (AM) of the nonnegative numbers $a_1,a_2,\ldots,a_n$ is
+\[
+  \frac{a_1+a_2+\cdots+a_n}{n},
+\]
+and the \textbf{geometric mean} (GM) of these numbers is
+\[
+  \sqrt[n]{a_1a_2\cdots a_n}.
+\]
+\end{definitions}
+
+You probably already know the arithmetic mean of a group of numbers as the \textbf{average} of the numbers.
+
+We'll start by comparing the arithmetic mean and geometric mean of pairs of nonnegative numbers.
+
+\Problems
+
+\begin{problem}{ineq-12}
+Show that $\dfrac{a+b}{2}\ge\sqrt{ab}$ for all $a,b\ge0$. For what values of $a$ and $b$ are the two sides equal?
+\end{problem}
+
+\begin{problem}{ineq-13}
+Let $x$ and $y$ be positive real numbers.
+\begin{problemparts}
+  \item Find the geometric mean of $\dfrac xy$ and $\dfrac yx$.
+  \item Show that $\dfrac xy+\dfrac yx\ge2$. When does equality occur?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-14}
+Show that if $x,y>0$, then $\dfrac1{x^2}+\dfrac1{y^2}\ge\dfrac2{xy}$.
+\end{problem}
+
+\begin{problem}{ineq-15}
+Show that if $x$, $y$, and $z$ are nonnegative, then $xy+yz+zx\ge x\sqrt{yz}+y\sqrt{zx}+z\sqrt{xy}$.
+\end{problem}
+
+\begin{problem}{ineq-16}
+Show that $(x+y)(y+z)(z+x)\ge8xyz$ for all nonnegative numbers $x$, $y$, and $z$.
+\end{problem}
+
+\begin{solution}{ineq-12}
+Working backwards, we start by multiplying both sides by 2 to give $a+b\ge2\sqrt{ab}$. Because $a,b\ge0$, we can square both sides to give $(a+b)^2\ge4ab$. Expanding the left side and rearranging gives $a^2-2ab+b^2\ge0$. Factoring then gives $(a-b)^2\ge0$, which is true by the Trivial Inequality. We can now walk backwards through our steps to write our proof:
+
+\begin{inequalityproof}
+Let $a,b\ge0$. The Trivial Inequality gives us $(a-b)^2\ge0$, and expanding the left side gives $a^2-2ab+b^2\ge0$. Adding $4ab$ to both sides gives $a^2+2ab+b^2\ge4ab$, so we have $(a+b)^2\ge4ab$. Because both sides are positive, we can take the square root of both sides to give $a+b\ge2\sqrt{ab}$. Dividing both sides by 2 gives us $(a+b)/2\ge\sqrt{ab}$.
+\end{inequalityproof}
+
+\emph{Editor’s note.} The square-root step requires both sides to be nonnegative, which includes the case $ab=0$.
+
+We only have equality in our first step, $(a-b)^2\ge0$, if $a=b$. Otherwise, the left side is strictly larger than the right. If we have $a=b$, we have $(a+b)/2=\sqrt{ab}$, so equality holds in $(a+b)/2\ge\sqrt{ab}$ if and only if $a=b$.
+\end{solution}
+
+We have now proved the AM-GM Inequality for two variables:
+
+\begin{important}
+The arithmetic mean of two nonnegative numbers is greater than or equal to the geometric mean of the numbers. The two means are equal if and only if the two numbers are equal. In other words, if $a$ and $b$ are nonnegative, then
+\[
+  \frac{a+b}{2}\ge\sqrt{ab},
+\]
+and equality holds if and only if $a=b$.
+\end{important}
+
+Don't overlook the equality condition of the AM-GM Inequality. The sentence, “The two means are equal if and only if the two numbers are equal,” not only tells us that the two means are the same if the two numbers are equal, but it also tells us that the two numbers must be equal if the two means are the same.
+
+Let's try AM-GM on some problems.
+
+\begin{solution}{ineq-13}[{Let $x$ and $y$ be positive real numbers. Show that $\dfrac xy+\dfrac yx\ge2$. When does equality occur?}]
+Because $x$ and $y$ are positive, so are $x/y$ and $y/x$. So, we can apply the AM-GM Inequality to find
+\[
+  \frac{x/y+y/x}{2}\ge\sqrt{\frac xy\cdot\frac yx}=1.
+\]
+Multiplying the far left side and the far right side by 2, we get
+\[
+  \frac xy+\frac yx\ge2.
+\]
+Equality occurs if and only if $\frac xy=\frac yx$. Cross-multiplying gives $x^2=y^2$. So, because $x$ and $y$ are positive, equality occurs if and only if $x=y$.
+\end{solution}
+
+One of our biggest clues to try AM-GM in Problem~\ref{prob:ineq-13} is the fact that $\frac xy$ and $\frac yx$ have a constant product. This means that if we apply AM-GM to these quantities, we will have a constant on the lesser side of the inequality, just as our desired inequality has.
+
+Similarly, if we have nonnegative expressions with a constant sum, we can apply AM-GM to produce an inequality in which the larger side is constant.
+
+\begin{concept}
+When trying to prove an inequality involving nonnegative expressions that have a constant sum or product, consider using AM-GM.
+\end{concept}
+
+\begin{solution}{ineq-14}
+We have a sum on the greater side and a product on the lesser side. This looks like a job for AM-GM. Applying AM-GM to $\frac1{x^2}$ and $\frac1{y^2}$ gives
+\[
+  \frac{\frac1{x^2}+\frac1{y^2}}{2}\ge
+  \sqrt{\left(\frac1{x^2}\right)\left(\frac1{y^2}\right)}.
+\]
+Multiplying both sides by 2 and simplifying the right side gives the desired $\dfrac1{x^2}+\dfrac1{y^2}\ge\dfrac2{xy}$.
+\end{solution}
+
+\begin{solution}{ineq-15}
+We're not sure where to start, but we see sums of expressions, so we try AM-GM. What's wrong with the following start:
+
+\begin{bogussolution}
+We try applying AM-GM to the sum $x\sqrt{yz}+y\sqrt{zx}$. This gives us
+\[
+  \frac{x\sqrt{yz}+y\sqrt{zx}}{2}
+  \ge\sqrt{(x\sqrt{yz})(y\sqrt{zx})}.
+\]
+\end{bogussolution}
+
+Not only is the expression on the right a mess, but the result is an inequality in which $x\sqrt{yz}$ is on the greater side, not the lesser side.
+
+\begin{warning}
+If you want to show that $A\ge B$, then inequalities like $C\ge A$ or $B\ge D$ are not going to help you. You need to work with inequalities in which $A$ is on the greater side or $B$ is on the lesser side.
+\end{warning}
+
+The $\sqrt{yz}$ term is a big clue how to use AM-GM, particularly because the square root is on the lesser side of the inequality. We produce the square roots by applying AM-GM to each pair of $x$, $y$, and $z$:
+\begin{align*}
+  \frac{x+y}{2}&\ge\sqrt{xy},\\
+  \frac{y+z}{2}&\ge\sqrt{yz},\\
+  \frac{z+x}{2}&\ge\sqrt{zx}.
+\end{align*}
+Multiplying these by $z$, $x$, and $y$, respectively, gives us all the terms we want on the lesser side:
+\begin{align*}
+  z\cdot\frac{x+y}{2}&\ge z\sqrt{xy},\\
+  x\cdot\frac{y+z}{2}&\ge x\sqrt{yz},\\
+  y\cdot\frac{z+x}{2}&\ge y\sqrt{zx}.
+\end{align*}
+Aha! This gives us the terms we want on the greater side, too!
+
+\begin{concept}
+Focus on one side of an inequality and the other will often fall into place.
+\end{concept}
+
+Adding all three of these inequalities gives the desired $xy+yz+zx\ge x\sqrt{yz}+y\sqrt{zx}+z\sqrt{xy}$.
+\end{solution}
+
+Addition is not the only way we can combine inequalities.
+
+\begin{solution}{ineq-16}
+We have a product of sums on the greater side of the inequality. Sums on the greater side---that sounds like AM-GM. Let's try it! We use AM-GM to produce each sum on the desired left side, which gives us
+\begin{align*}
+  \frac{x+y}{2}&\ge\sqrt{xy},\\
+  \frac{y+z}{2}&\ge\sqrt{yz},\\
+  \frac{z+x}{2}&\ge\sqrt{zx}.
+\end{align*}
+We want the product of these sums, so we multiply all three inequalities to get
+\[
+  \frac{(x+y)(y+z)(z+x)}8\ge\sqrt{x^2y^2z^2}.
+\]
+We have $\sqrt{x^2y^2z^2}=xyz$ because $x,y,z\ge0$, so multiplying both sides by 8 gives the desired inequality $(x+y)(y+z)(z+x)\ge8xyz$.
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Show that the sum of any positive number and its reciprocal is no less than 2.
+\end{exercise}
+
+\begin{exercise}
+Show that $a^6+b^4\ge2a^3b^2$ for all positive real numbers $a$ and $b$.
+\end{exercise}
+
+\begin{exercise}
+Let $a$, $b$, $c$, and $d$ be nonnegative real numbers. Show that $(ab+cd)(ac+bd)\ge4abcd$.
+\end{exercise}
+
+\begin{exercise}
+Show that if $x,y>0$, then $\sqrt{x+\frac1y}+\sqrt{y+\frac1x}\ge2\sqrt2$.
+\end{exercise}
+
+\begin{exercise}
+Let $x$ and $y$ be positive real numbers such that $x+y=1$. Show that $\left(1+\frac1x\right)\left(1+\frac1y\right)\ge9$. \ProblemSource{CMO}
+\end{exercise}
+
+\begin{exercise}
+Use AM-GM to show that $\dfrac{x^2+2}{\sqrt{x^2+1}}\ge2$ for all real $x$.
+\end{exercise}
+
+\begin{exercise}*
+Show that for all nonnegative $a$, $b$, $c$, and $d$, we have $\dfrac{a+b+c+d}4\ge\sqrt[4]{abcd}$. \textbf{Hints:} 254
+\end{exercise}
+
+\begin{algebraextra}
+The beginning of knowledge is the discovery of something we do not understand.
+\begin{flushright}
+--- Frank Herbert
+\end{flushright}
+\end{algebraextra}

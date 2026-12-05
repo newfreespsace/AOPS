@@ -1,0 +1,263 @@
+% Printed pages 338–343 (source PDF pages 357–362).
+We can prove the difference of squares identity, $x^2 - y^2 = (x - y)(x + y)$, by simply multiplying out the right side:
+
+\[
+  (x-y)(x+y) = x(x + y) - y(x + y) = x^2 + xy - xy - y^2 = x^2 - y^2.
+\]
+
+Many identities can be proved similarly, though often the necessary algebra is more complicated. We call this approach \textbf{brute force}.
+
+\Problems
+
+\begin{problem}{ident-01}
+Show that $(a + b + c)(a^2 + b^2 + c^2 - ab - bc - ca) = a^3 + b^3 + c^3 - 3abc$.
+\end{problem}
+
+\begin{problem}{ident-02}
+\begin{problemparts}
+  \item Prove that $(a_1^2 + a_2^2)(b_1^2 + b_2^2) - (a_1b_1 + a_2b_2)^2 = (a_1b_2 - a_2b_1)^2$.
+  \item Prove that $(a_1^2 + a_2^2)(b_1^2 + b_2^2) \geq (a_1b_1 + a_2b_2)^2$ for all real numbers $a_1, a_2, b_1,$ and $b_2$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-03}
+\begin{problemparts}
+  \item Find an identity that relates the expressions $x^2 + y^2 + z^2, \frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2},$ and $\left(\frac{x}{y} + \frac{y}{x}\right)^2 + \left(\frac{y}{z} + \frac{z}{y}\right)^2 + \left(\frac{z}{x} + \frac{x}{z}\right)^2$.
+  \item Given that $x^2 + y^2 + z^2 = 6$ and $\left(\frac{x}{y} + \frac{y}{x}\right)^2 + \left(\frac{y}{z} + \frac{z}{y}\right)^2 + \left(\frac{z}{x} + \frac{x}{z}\right)^2 = 16.5,$ what is $\frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2}$? \ProblemSource{Duke Math Meet}
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-04}
+In this problem, we evaluate $\sqrt{50 \cdot 51 \cdot 52 \cdot 53 + 1}$ without a calculator. \ProblemSource{MATHCOUNTS}
+\begin{problemparts}
+  \item Experiment. Evaluate $\sqrt{1 \cdot 2 \cdot 3 \cdot 4 + 1}, \sqrt{2 \cdot 3 \cdot 4 \cdot 5 + 1}, \sqrt{3 \cdot 4 \cdot 5 \cdot 6 + 1},$ and $\sqrt{4 \cdot 5 \cdot 6 \cdot 7 + 1}$. Can you guess the answer to the problem?
+  \item Let $x = 50$ and write the expression we wish to evaluate in terms of $x$. Let the expression inside the radical be $f(x).$ What is $\deg f$?
+  \item If there is a polynomial $g(x)$ such that $(g(x))^2 = f(x),$ then what is $\deg g$?
+  \item Find $\sqrt{50 \cdot 51 \cdot 52 \cdot 53 + 1}$ without a calculator.
+
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{ident-01}
+We have
+\begin{align*}
+ &(a+b+c)(a^2+b^2+c^2-ab-bc-ca)\\
+ &\quad = a(a^2+b^2+c^2-ab-bc-ca)\\
+ &\qquad {}+b(a^2+b^2+c^2-ab-bc-ca)\\
+ &\qquad {}+c(a^2+b^2+c^2-ab-bc-ca)\\
+ &\quad = a^3+ab^2+ac^2-a^2b-abc-a^2c\\
+ &\qquad {}+a^2b+b^3+bc^2-ab^2-b^2c-abc\\
+ &\qquad {}+a^2c+b^2c+c^3-abc-bc^2-ac^2\\
+ &\quad = a^3+b^3+c^3-3abc.
+\end{align*}
+
+Make sure you see how all the other terms cancel out.
+\end{solution}
+
+Our work in Problem 11.1 doesn't require any particular insight; it's simply careful algebraic manipulation.
+
+\begin{concept}
+When performing complicated algebra, stay organized and write neatly.
+\end{concept}
+
+\begin{solution}{ident-02}[{
+\begin{problemparts}
+  \item Prove that $(a_1^2 + a_2^2)(b_1^2 + b_2^2) - (a_1b_1 + a_2b_2)^2 = (a_1b_2 - a_2b_1)^2$.
+  \item Prove that $(a_1^2 + a_2^2)(b_1^2 + b_2^2) \geq (a_1b_1 + a_2b_2)^2$ for all real numbers $a_1, a_2, b_1,$ and $b_2$.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item We have
+
+\begin{align*}
+   &(a_1^2+a_2^2)(b_1^2+b_2^2)-(a_1b_1+a_2b_2)^2\\
+   &\quad = a_1^2b_1^2+a_1^2b_2^2+a_2^2b_1^2+a_2^2b_2^2-a_1^2b_1^2-2a_1a_2b_1b_2-a_2^2b_2^2\\
+   &\quad = a_1^2b_2^2-2a_1a_2b_1b_2+a_2^2b_1^2\\
+   &\quad = (a_1b_2-a_2b_1)^2.
+  \end{align*}
+
+  This is yet another example of how useful it is to be able to recognize the square of a binomial.
+  \item Our identity from part (a) gives us
+
+  \[
+    (a_1^2 + a_2^2)(b_1^2 + b_2^2) - (a_1b_1 + a_2b_2)^2 = (a_1b_2 - a_2b_1)^2.
+  \]
+
+  Because $a_1b_2 - a_2b_1$ is a real number, we have $(a_1b_2 - a_2b_1)^2 \geq 0$. Combining this with the equation above gives us
+
+  \[
+    (a_1^2 + a_2^2)(b_1^2 + b_2^2) - (a_1b_1 + a_2b_2)^2 \geq 0.
+  \]
+
+  Adding $(a_1b_1+a_2b_2)^2$ to both sides of this inequality gives us the desired
+  \[
+    (a_1^2+a_2^2)(b_1^2+b_2^2)\ge(a_1b_1+a_2b_2)^2.
+  \]
+\end{problemparts}
+\end{solution}
+
+The identity we proved in part (a) of Problem 11.2 is a special case of \textbf{Lagrange’s Identity}. The inequality we proved in part (b) is a similar special case of the \textbf{Cauchy-Schwarz Inequality}, which we discuss in much greater detail in Chapter 12.
+
+We continue with a couple problems in which we must discover an identity to evaluate expressions.
+
+\begin{solution}{ident-03}[{
+Given that $x^2 + y^2 + z^2 = 6$ and $\left( \frac{x}{y} + \frac{y}{x} \right)^2 + \left( \frac{y}{z} + \frac{z}{y} \right)^2 + \left( \frac{z}{x} + \frac{x}{z} \right)^2 = 16.5$, what is $\frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2}$?
+
+\ProblemSource{Duke Math Meet}
+}]
+We start by expanding the left side of the second equation, since doing so will produce squares and reciprocals of squares. This gives us
+
+\[
+  \frac{x^2}{y^2} + 2 + \frac{y^2}{x^2} + \frac{y^2}{z^2} + 2 + \frac{z^2}{y^2} + \frac{z^2}{x^2} + 2 + \frac{x^2}{z^2} = 16.5,
+\]
+so
+\[
+  \frac{x^2}{y^2} + \frac{y^2}{x^2} + \frac{y^2}{z^2} + \frac{z^2}{y^2} + \frac{z^2}{x^2} + \frac{x^2}{z^2} = 10.5.
+\]
+
+Our hope is to relate this equation to the first given equation and to the expression we must evaluate. The left side looks like some of what we expect from expanding the product of $x^2 + y^2 + z^2$ (the left side of the first given equation) and $\frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2}$ (the expression we're trying to evaluate). So, we take a look at that product:
+
+\[
+  \left( x^2 + y^2 + z^2 \right) \left( \frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2} \right) = 3 + \frac{x^2}{y^2} + \frac{y^2}{x^2} + \frac{y^2}{z^2} + \frac{z^2}{y^2} + \frac{z^2}{x^2} + \frac{x^2}{z^2}.
+\]
+
+Aha—we recognize many of the expressions in this identity! We know that $x^2 + y^2 + z^2 = 6$, and the expression on the right equals $3 + 10.5 = 13.5$. Substituting these into our new identity, we have
+
+\[
+  6 \left( \frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2} \right) = 13.5,
+\]
+
+so $\frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2} = 2.25$.
+\end{solution}
+
+Recall from our discussion of Vieta's Formulas that expressions like $x^2 + y^2 + z^2$ and $\frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2}$ are called \textbf{symmetric}, because exchanging any two of the variables in the expression does not change the expression. Our solution to Problem 11.3 is an example that:
+
+\begin{concept}
+We can often relate symmetric expressions with identities.
+\end{concept}
+
+As we saw in Problem 11.3, we’ll sometimes have to develop identities as we need them. Often these identities won’t be immediately obvious, so we’ll have to experiment a little to find them, as we did when we multiplied $x^2 + y^2 + z^2$ and $\frac{1}{x^2} + \frac{1}{y^2} + \frac{1}{z^2}$.
+
+\begin{concept}
+If it’s not immediately obvious how to solve a problem, don’t just sit and stare at it. Experiment!
+\end{concept}
+
+\begin{solution}{ident-04}[{
+Evaluate $\sqrt{50 \cdot 51 \cdot 52 \cdot 53 + 1}$ without a calculator. \ProblemSource{MATHCOUNTS}
+}]
+Multiplying that out doesn’t look like much fun. Then, finding the square root of the result looks like even less fun. Let’s find a more clever approach. We start by making the problem simpler by evaluating similar expressions for smaller numbers.
+
+\begin{concept}
+When asked to evaluate an expression involving large numbers, you can get a feel for the problem by evaluating similar expressions with small numbers.
+\end{concept}
+
+We find:
+\[
+  \sqrt{0 \cdot 1 \cdot 2 \cdot 3 + 1} = 1,
+\]
+
+\[
+  \sqrt{1 \cdot 2 \cdot 3 \cdot 4 + 1} = 5,
+\]
+
+\[
+  \sqrt{2 \cdot 3 \cdot 4 \cdot 5 + 1} = 11,
+\]
+
+\[
+  \sqrt{3 \cdot 4 \cdot 5 \cdot 6 + 1} = 19.
+\]
+
+There's a subtle pattern here. The second result is 4 more than the first, the third is 6 more than the second, and the fourth is 8 more than the third. However, it's not clear how to prove this pattern continues. To see if it does, we replace 50 with $x$ in $\sqrt{50 \cdot 51 \cdot 52 \cdot 53 + 1}$, and see if we can find the square root of the resulting expression:
+
+\[
+  \sqrt{x(x + 1)(x + 2)(x + 3) + 1} = \sqrt{(x^2 + x)(x^2 + 5x + 6) + 1} = \sqrt{x^4 + 6x^3 + 11x^2 + 6x + 1}.
+\]
+
+Our examples make us suspect that this quartic is the perfect square of some polynomial. If it is, then that polynomial must be a quadratic. Because the first and last terms of the quartic are $x^4$ and 1, and all the coefficients of the quartic are positive, we guess that the square root is of the form $x^2 + ax + 1$ for some positive value of $a$. Rather than square $x^2 + ax + 1$, we note that the $x^3$ term of the expansion of $(x^2 + ax + 1)(x^2 + ax + 1)$ is $2ax^3$, so we guess that $a = 3$ to make this term equal to $6x^3$. Testing, we find that
+
+\[
+  (x^2 + 3x + 1)^2 = x^4 + 6x^3 + 11x^2 + 6x + 1,
+\]
+
+so we have
+
+\[
+  \sqrt{x(x+1)(x+2)(x+3)+1}=\sqrt{x^4+6x^3+11x^2+6x+1}=x^2+3x+1.
+\]
+
+Letting $x=50$, we find $\sqrt{50\cdot51\cdot52\cdot53+1}=50^2+3\cdot 50+1=2651.$
+\end{solution}
+
+You might be wondering if it's possible to perform expansions like
+
+\[
+  (x^2+y^2+z^2)\left(\frac{1}{x^2}+\frac{1}{y^2}+\frac{1}{z^2}\right)=3+\frac{x^2}{y^2}+\frac{y^2}{x^2}+\frac{y^2}{z^2}+\frac{z^2}{y^2}+\frac{z^2}{x^2}+\frac{x^2}{z^2}
+\]
+
+and
+
+\[
+  (x^2+3x+1)(x^2+3x+1)=x^4+6x^3+11x^2+6x+1
+\]
+
+in your head without filling up a lot of paper with intermediate steps. It is possible, but you have to be careful.
+For example, consider
+
+\[
+  (x^2+y^2+z^2)\left(\frac{1}{x^2}+\frac{1}{y^2}+\frac{1}{z^2}\right)=3+\frac{x^2}{y^2}+\frac{y^2}{x^2}+\frac{y^2}{z^2}+\frac{z^2}{y^2}+\frac{z^2}{x^2}+\frac{x^2}{z^2}.
+\]
+
+When expanding the left side, we are multiplying two expressions with 3 terms each. So, the expansion must have $3\times 3=9$ terms. Because each term in the expansion is the product of one term of $x^2+y^2+z^2$ and one term of $\frac{1}{x^2}+\frac{1}{y^2}+\frac{1}{z^2}$, we see that each of the possible ratios of one of $x^2, y^2$, or $z^2$ to one of $x^2, y^2$, or $z^2$ is formed in the expansion. Three of these ratios equal 1, which gives us the 3 on the right side. The remaining possible ratios give us the other terms. We can quickly test our expansion by checking if the identity holds for $x=y=z=1$. We find $(1+1+1)(1+1+1)=3+1+1+1+1+1+1$, which is true.
+
+\begin{concept}
+Because an identity must be true for all permissible values of the variables in the identity, we can test an identity we develop by substituting convenient values for the variables.
+\end{concept}
+
+To expand $(x^2+3x+1)(x^2+3x+1)$, we focus on each power of $x$ in the expansion in turn.
+
+\begin{itemize}
+\item $x^4$. There’s only one way to form $x^4$: $(x^2)(x^2)=x^4$.
+\item $x^3$. There are two ways to form $x^3$: $(x^2)(3x)+(3x)(x^2)=6x^3$.
+\item $x^2$. There are three ways to form $x^2$: $(x^2)(1)+(3x)(3x)+(1)(x^2)=11x^2$.
+\item $x$. There are two ways to form $x$: $(3x)(1)+(1)(3x)=6x$.
+\item Constant. There’s only one way to form a constant: $(1)(1)=1$.
+\end{itemize}
+
+Notice that across all five of these cases, we form a total of 9 different products of terms in the two expressions we are multiplying. Combining all five cases gives us
+
+\[
+  (x^2+3x+1)(x^2+3x+1)=x^4+6x^3+11x^2+6x+1.
+\]
+
+We can quickly test this by letting $x=1$, which gives us $(5)(5)$ on the left and $1+6+11+6+1$ on the right. These both equal 25, so the expansion passes our quick test.
+
+\Exercises
+
+\begin{exercise}
+Show that $a^2(b-c)+b^2(c-a)+c^2(a-b)=bc(b-c)+ca(c-a)+ab(a-b)$ for all $a$, $b$, and $c$.
+\end{exercise}
+
+\begin{exercise}
+Show that $2(x-y)^2-3x^2+3xy=(y-x)(x+2y)$ for all values of $x$ and $y$.
+\end{exercise}
+
+\begin{exercise}
+Consider the following equations:
+
+\[
+  \begin{aligned}
+1^2+2^2+2^2&=3^2,\\
+2^2+3^2+6^2&=7^2,\\
+3^2+4^2+12^2&=13^2,\\
+4^2+5^2+20^2&=21^2.
+\end{aligned}
+\]
+
+State and prove a one-variable identity that is suggested by these examples.
+\end{exercise}
+
+\begin{exercise}
+If $xyz=x+y+z=\dfrac1x+\dfrac1y+\dfrac1z=8$, then find $\left(x-\dfrac1y\right)\left(y-\dfrac1z\right)\left(z-\dfrac1x\right)$.
+\end{exercise}

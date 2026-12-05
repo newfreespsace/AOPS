@@ -1,0 +1,200 @@
+% Printed pages 84–88 (source PDF pages 103–107).
+While factoring quadratics in which the coefficient of the quadratic term is 1, you might have noticed an interesting relationship between the roots of a quadratic and its coefficients. If not, find the roots of $x^2 - 7x + 10$ and see if you can find the relationship.
+
+In this section, we explore this relationship in more detail.
+
+\Problems
+
+\begin{problem}{quadratic-vieta}
+Suppose the roots of the quadratic $ax^2 + bx + c$ are $r$ and $s$.
+\begin{problemparts}
+  \item Why must we have $ax^2 + bx + c = a(x - r)(x - s)$ for all values of $x$?
+  \item Express $r + s$ in terms of only $a$ and $b$.
+  \item Express $rs$ in terms of only $a$ and $c$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-sum-product}
+Find the sum and the product of the roots of each of the following quadratic equations:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2 - 13x + 36 = 0$
+  \item $-2006x^2 = 2007x + 1977$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{quadratic-root-squares}
+Let $r$ and $s$ be the roots of $x^2 - px + q = 0$. In this problem, we find $r^2 + s^2$ in terms of $p$ and $q$.
+\begin{problemparts}
+  \item Find equations relating $r$ and $s$ to $p$ and $q$.
+  \item Express $r^2 + s^2$ in terms of $r + s$ and $rs$.
+  \item Find $r^2 + s^2$ in terms of $p$ and $q$. \ProblemSource{AHSME}
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-complex-vieta}
+Find real numbers $a$ and $b$ if $a + 2i$ and $b - 5i$ are the roots of $x^2 + (-4 + 3i)x + (13 + i) = 0$.
+\end{problem}
+
+\begin{problem}{quadratic-equal-sums}
+The sum of the zeros, the product of the zeros, and the sum of the coefficients of the function $f(x) = ax^2 + bx + c$ are equal. Show that all three of these quantities must equal $a$. \ProblemSource{AMC 12}
+\end{problem}
+
+\begin{solution}{quadratic-vieta}[{
+Express the sum and product of the roots of the quadratic $ax^2 + bx + c$ in terms of $a, b,$ and $c$.
+}]
+In order to look for a relationship between the roots and the coefficients of a general quadratic, we write the quadratic using its roots. Suppose the roots are $r$ and $s$. Then, the product $(x - r)(x - s)$ will give us a quadratic with roots $r$ and $s$. However, to produce the quadratic $ax^2 + bx + c$, we must have $a$ as the coefficient of the quadratic term. So, we multiply $(x - r)(x - s)$ by $a,$ and we have
+
+\[
+  ax^2 + bx + c = a(x - r)(x - s). \tag{4.1}\label{eq:quadratics-vieta-product}
+\]
+
+Expanding the right side of Equation~\eqref{eq:quadratics-vieta-product}, we have
+
+\[
+  ax^2 + bx + c = ax^2 - a(r + s)x + ars. \tag{4.2}\label{eq:quadratics-vieta-expanded}
+\]
+
+These two quadratics are the same for all values of $x$, so the corresponding coefficients of the two quadratics must be the same. Equating the coefficients of each power of $x$, we get
+
+\[
+  a = a,
+\]
+
+\[
+  b = -a(r + s),
+\]
+
+\[
+  c = ars.
+\]
+
+While the first of these equations is true by design (we chose to multiply $(x - r)(x - s)$ by $a$ in order to match the coefficients of the $x^2$ term in Equation~\eqref{eq:quadratics-vieta-expanded}), the other two equations tell an interesting story. Isolating the sum and product of $r$ and $s$ in these equations, we have
+
+\[
+  r + s = -\frac{b}{a} \quad \text{and} \quad rs = \frac{c}{a}.
+\]
+
+In other words, the sum of the roots of $ax^2 + bx + c$ is $-b/a$, and the product of those roots is $c/a$.
+\end{solution}
+
+These relationships between the roots and coefficients of a quadratic are called Vieta's Formulas.
+
+\begin{important}
+If $r$ and $s$ are the roots of the quadratic $ax^2 + bx + c$, then
+
+\[
+  r + s = -\frac{b}{a} \quad \text{and} \quad rs = \frac{c}{a}.
+\]
+
+\end{important}
+
+When using these formulas, we will often simply write, "By Vieta..." For example, by Vieta, we know that the sum of the roots of $x^2 - 4x + 3$ is $-(-4)/1 = 4.$
+
+\begin{solution}{quadratic-sum-product}
+\leavevmode
+\begin{problemparts}
+  \item We can factor this quadratic as $(x - 4)(x - 9) = 0$, so the roots are 4 and 9. Or, we could have used Vieta to find that the sum of the roots is $-(-13)/1 = 13$ and the product of the roots is $36/1 = 36.$
+  \item Factoring doesn't look like much fun on this problem, so let's try Vieta. What's wrong with this solution:
+
+  \begin{bogussolution}
+  We have $a = -2006, b = 2007,$ and $c = 1977,$ so the sum of the roots is $-b/a = 2007/2006$ and the product of the roots is $c/a = -1977/2006.$
+  \end{bogussolution}
+
+  The problem here is that Vieta's Formulas are for quadratics in the form $ax^2 + bx + c$. So, we have to move all terms to one side of the equation before proceeding with Vieta. Reorganizing the terms on one side of the equation gives us $2006x^2 + 2007x + 1977 = 0.$ So, the sum of the roots is $-2007/2006$ and their product is $1977/2006.$
+
+  We can also use Vieta to find other relationships between the roots and the coefficients of a quadratic.
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{quadratic-root-squares}[{
+If $r$ and $s$ are the roots of $x^2 - px + q = 0,$ then find $r^2 + s^2$ (in terms of $p$ and $q$). \ProblemSource{AHSME}
+}]
+While it's not immediately obvious how to express $r^2 + s^2$ in terms of $p$ and $q,$ we can use Vieta to relate $r$ and $s$ to $p$ and $q:$
+
+\[
+  r + s = p,
+\]
+
+\[
+  rs = q.
+\]
+
+Our goal is to find an expression for $r^2 + s^2$. But Vieta’s Formulas don’t directly provide us with any expressions involving squares of the roots. However, we can get an equation involving $r^2 + s^2$ by squaring both sides of $r + s = p$. This gives us $r^2 + 2rs + s^2 = p^2$. Now, subtracting $2rs$ from both sides gives us what we want:
+
+\[
+  r^2 + s^2 = p^2 - 2rs = p^2 - 2q.\qedhere
+\]
+\end{solution}
+
+{\emergencystretch=1em
+We call a two-variable expression \textbf{symmetric} if it remains the same when the variables are swapped. For example, $r^2 + s^2$ is symmetric because swapping the variables gives $s^2 + r^2$, which is the same as $r^2 + s^2$. But $r + 2s$ is not symmetric because swapping the variables gives $s + 2r$, which is different from $r + 2s$. As shown in Problem 4.8, we can use $r + s$ and $rs$ to evaluate more complicated symmetric expressions in $r$ and $s$.
+
+}
+
+\begin{concept}
+Symmetric expressions involving the roots of a quadratic are a clue to try using Vieta’s Formulas.
+\end{concept}
+
+\begin{solution}{quadratic-complex-vieta}
+Nothing in our proof of Vieta’s Formulas prevents the roots or the coefficients of the quadratic from being nonreal. So, we can use Vieta for quadratics in which the roots and/or the coefficients are not real. By Vieta, the sum of the roots of the given quadratic is $-(-4 + 3i)/1 = 4 - 3i$, so
+
+\[
+  4 - 3i = a + 2i + b - 5i = (a + b) - 3i,
+\]
+
+and the product of the roots is $(13 + i)/1 = 13 + i$, so
+
+\[
+  13 + i = (a + 2i)(b - 5i) = ab - 5ai + 2bi - 10i^2 = (ab + 10) + (-5a + 2b)i.
+\]
+
+Equating real parts of $(a + b) - 3i = 4 - 3i$ gives $a + b = 4$. Equating the real parts of $(ab + 10) + (-5a + 2b)i = 13 + i$ gives $ab + 10 = 13$, and equating the imaginary parts gives $-5a + 2b = 1$.
+
+Solving the system of linear equations $a + b = 4$ and $-5a + 2b = 1$ gives us $a = 1$ and $b = 3$, which is consistent with the equation $ab + 10 = 13$. Therefore, we have $a = 1$ and $b = 3$.
+\end{solution}
+
+\begin{solution}{quadratic-equal-sums}
+By Vieta, the sum of the zeros is $-b/a$ and their product is $c/a$. So, we can write the given information as
+
+\[
+  -\frac{b}{a} = \frac{c}{a} = a + b + c.
+\]
+
+From the first two parts of this equation chain, we see that $-b = c$. Therefore, we have $a + b + c = a + b - b = a$, so the sum of the coefficients, and therefore the sum and product of the zeros, equals $a$.
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find the sum and product of the roots of each of the following quadratic equations:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2 - 5x + 7 = 0$
+  \item $2x^2 = 7x + 120$
+  \columnbreak
+  \item $12x^2 + 13x + 14 = 15x^2 + 16x + 17$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Find the product of the roots of the equation $(x - 1)(x - 2) + (x - 3)(x - 4) + (x - 5)(x - 6) = 0$.
+\end{exercise}
+
+\begin{exercise}
+One root of the equation $a(b - c)x^2 + b(c - a)x + c(a - b) = 0$ is $x = 1$. Find the other root in terms of $a, b,$ and $c$. \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+Let $p(x) = 2x^2 + 7x + c$, where $c \neq 0$. If $r_1$ and $r_2$ are the roots of $p(x)$, then find the value of $\frac{1}{r_1} + \frac{1}{r_2}$ in terms of $c$.
+\end{exercise}
+
+\begin{exercise}
+Let $m$ and $n$ be the roots of $ax^2 + bx + c = 0$. Prove that if $m^2 + n^2 = 1$, then $2ac = b^2 - a^2$.
+\end{exercise}
+
+\begin{exercise}
+Back on page 85, we made the claim that if two quadratics are the same for all values of the variable, then the corresponding coefficients of the two quadratics are the same. In other words, if $ax^2 + bx + c = dx^2 + ex + f$ for all $x$, then we must have $a = d, b = e,$ and $c = f$. However, we didn’t prove this fact! Remedy that oversight now by proving it yourself.
+\end{exercise}

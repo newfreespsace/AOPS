@@ -1,0 +1,235 @@
+% Printed pages 400–406 (source PDF pages 419–425).
+In this section, we use our inequality tools to find the minimum or maximum value of various expressions.
+
+\begin{important}
+Maximization and minimization problems are two-part problems. We must show that the maximum or minimum value is attainable, and that no better value (no higher for maximization, no lower for minimization) can be attained.
+\end{important}
+
+We sometimes refer to maximization or minimization problems as \textbf{optimization} problems.
+
+\Problems
+
+\begin{problem}{ineq-26}
+Suppose that $a+b\le c+d+3$ and $c-b\le3$. Find the maximum possible value of $a-d$.
+\end{problem}
+
+\begin{problem}{ineq-27}
+Let $x^2+3xy+y^2=60$, where $x$ and $y$ are real. In this problem, we determine the maximum possible value of $xy$. \ProblemSource{CEMC}
+\begin{problemparts}
+  \item Isolate $xy$ in the equation, and then maximize the expression that $xy$ equals.
+  \item Confirm that your maximum value in part (a) can be attained. If it cannot, return to part (a), and find a different way to isolate $xy$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-28}
+Let $\mathcal B$ be a rectangle with perimeter 36. In this problem, we find the largest possible area of $\mathcal B$.
+\begin{problemparts}
+  \item Use one of the inequalities in this chapter to relate the perimeter and the area of the rectangle.
+  \item Use your inequality from part (a) to maximize the area of the rectangle. What must be true of the rectangle if it has this maximum area?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-29}
+BigBox Company is making big rectangular cardboard boxes. They don't want to use any more cardboard than they have to. A customer requests boxes that have a volume of 1000 cubic inches.
+\begin{problemparts}
+  \item Suppose the customer wants each box to have a top, a bottom, and all four sides. Show that the BigBox Company should make boxes that are cubes in order to minimize the amount of cardboard they have to use.
+  \item Suppose the customer wants each box to have a bottom and all four sides, but no top. What dimensions should BigBox Company use to minimize the amount of cardboard they use on each box?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-30}
+For $x>0$, let $f(x)=\dfrac{x^2+16}{3x}$. Find the minimum possible value of $f(x)$.
+\end{problem}
+
+\begin{algebraextra}
+Which facts are likely to reappear? The simple facts. How to recognize them? Choose those that seem simple.
+\begin{flushright}
+--- Robert M. Pirsig
+\end{flushright}
+\end{algebraextra}
+
+\begin{problem}{ineq-31}
+Let $x_1,x_2,\ldots,x_n$ be a sequence of integers such that
+\begin{enumerate}[label=(\roman*)]
+  \item $-1\le x_i\le2$, for $i=1,2,3,\ldots,n$,
+  \item $x_1+x_2+\cdots+x_n=19$, and
+  \item $x_1^2+x_2^2+\cdots+x_n^2=99$.
+\end{enumerate}
+Find the minimal and maximal possible values of $x_1^3+x_2^3+\cdots+x_n^3$. \ProblemSource{AHSME}
+\end{problem}
+
+\begin{solution}{ineq-26}
+What's wrong with the following:
+
+\begin{bogussolution}
+If equality holds in our inequalities, we have $c - b = 3$ and $a + b = c + d + 3$. Solving for $c$ in the first equation gives us $c = b + 3$, and substituting this in the second equation gives us $a + b = b + 3 + d + 3$. Simplifying this equation gives us $a - d = 6$, so the maximum value of $a - d$ is 6.
+\end{bogussolution}
+
+As we'll see, the numerical answer is correct, but we haven't proved that $a - d$ cannot possibly equal anything higher.
+
+\begin{warning}
+We can’t be sure we have the maximum or minimum value of an expression until we show that no better value can be achieved.
+\end{warning}
+
+We want to maximize $a - d$, so we want to find an inequality of the form
+
+\[
+  a - d \leq \text{some number.}
+\]
+
+If we also show that $a - d$ can equal this number, then we have found the maximum of $a - d$.
+
+Since we want $a - d$ on the lesser side of an inequality, we subtract $b$ and $d$ from both sides of $a + b \leq c + d + 3$ to get $a - d \leq c - b + 3$. We also know that $c - b \leq 3$, so we have
+
+\[
+  a - d \leq c - b + 3 \leq 3 + 3 = 6.
+\]
+
+Therefore, we have $a - d \leq 6$. We now want to show that it is possible to have $a - d = 6$. Our Bogus Solution above shows us how. We choose values such that equality holds in all the inequalities. For example, if $(a, b, c, d) = (6, 2, 5, 0)$, then both inequalities are satisfied and $a - d = 6$.
+\end{solution}
+
+\begin{solution}{ineq-27}[{If $x^2+3xy+y^2=60$, where $x$ and $y$ are real, then determine the maximum possible value of $xy$. \ProblemSource{CEMC}}]
+Here's another common error in maximization and minimization problems:
+
+\begin{bogussolution}
+We recognize the left side as $xy+(x+y)^2$, so we have $xy+(x+y)^2=60$. Isolating $xy$ gives $xy=60-(x+y)^2$. By the Trivial Inequality, we have $(x+y)^2\ge0$, so $60-(x+y)^2\le60$. Therefore, we have $xy\le60$, which means the maximum possible value of $xy$ is 60.
+\end{bogussolution}
+
+What we haven’t done in this Bogus Solution is shown that the value 60 can be achieved. We only have $xy = 60$ if $60 - (x + y)^2 = 60$. That is, we achieve our maximum when $(x + y)^2 = 0$. We have $(x + y)^2 = 0$ if and only if $x = -y$. But if $x = -y$, then we have $-x^2 = 60$, so $x^2 = -60$. There are no real solutions to this equation! So, we see that we cannot have $xy = 60$.
+
+\begin{warning}
+To show that an expression has a specific maximum value, there are two steps:
+\begin{enumerate}
+  \item Show that the expression cannot be greater than this value.
+  \item Show that the expression can be equal to this value.
+\end{enumerate}
+Both steps are necessary! Similarly, if we wish to show that an expression has a minimum value, we show both that the expression cannot be less than this value, and that the expression can equal this value.
+\end{warning}
+
+Back to the drawing board. We might next try to isolate $xy$ directly, and we find that
+
+\[
+  xy = 20 - \frac{x^2}{3} - \frac{y^2}{3}.
+\]
+
+Here, we have $x^2 \ge 0$ and $y^2 \ge 0$, so $xy \le 20$. But once again, showing that this value can be attained stymies us. We only have $xy = 20$ in our equation if $x^2/3 = y^2/3 = 0$. But in this case, we have $x = y = 0$, so $xy = 0$, not 20.
+
+Each of our false leads has failed us when we looked at the equality condition of the Trivial Inequality. In the first failed solution, the equality condition had $x = -y$, which failed. The second failed solution offered $x = 0$ and $y = 0$ as the equality condition for the Trivial Inequality. That’s a clear loser. What might a successful equality condition be? Due to symmetry, a reasonable guess is $x = y$. So, we think about what Trivial Inequality application has $x = y$ as the equality condition. This leads us to $(x - y)^2$.
+
+The Trivial Inequality gives us $(x - y)^2 \ge 0$. Expanding the left side gives $x^2 - 2xy + y^2 \ge 0$. Adding $5xy$ to both sides of this inequality to match the left side of the given equation yields $x^2 + 3xy + y^2 \ge 5xy$. Because $x^2 + 3xy + y^2 = 60$, we have $60 \ge 5xy$, so $12 \ge xy$. We’ve been fooled before, so we check our equality condition again. Here, the equality condition is $x = y$. Substituting this in our given equation gives us $5y^2 = 60$, so $y^2 = 12$. If $y^2 = 12$ and $x = y$, we have $xy = y^2 = 12$, so $12$ is the maximum.
+\end{solution}
+
+\begin{solution}{ineq-28}[{Let $\mathcal B$ be a rectangle with perimeter 36. Find the largest possible area of $\mathcal B$.}]
+Here's a common mistake in geometric optimization problems:
+
+\begin{bogussolution}
+The maximum area occurs when the rectangle is a square. Since the perimeter is 36, each side has length 9, so the area is $9^2=81$.
+\end{bogussolution}
+
+The answer is correct, but we've skipped the most important step: we haven't proved the statement “The maximum area occurs when the rectangle is a square.”
+
+To do so, we let the side lengths of the rectangle be $x$ and $y$. From the information about the perimeter, we have $2x+2y=36$, so $x+y=18$. We wish to maximize the area, which is $xy$. We have an inequality that relates $x+y$ and $xy$. The AM-GM Inequality gives us
+\[
+  \frac{x+y}{2}\ge\sqrt{xy}.
+\]
+Since $x+y=18$, we have $\sqrt{xy}\le9$. Squaring both sides gives $xy\le81$. This shows that the area of the rectangle cannot be greater than 81. To show that it can possibly equal 81, we note that the equality condition of AM-GM gives us $x=y$, which describes the case in which the rectangle is a square with perimeter 36 and area 81.
+\end{solution}
+
+With Problem~\ref{prob:ineq-28} as a guide, we're ready to tackle a tougher geometric problem.
+
+\begin{solution}{ineq-29}
+We let the dimensions of the box be $x$, $y$, and $z$. The volume of the box is $xyz=1000$.
+\begin{problemparts}
+  \item We wish to minimize the surface area of the box, which equals $2(xy+yz+zx)$. This means we want $xy+yz+zx$ on the greater side of an inequality. A sum on the greater side of an inequality---this is a job for AM-GM. Applying AM-GM to the nonnegative quantities $xy$, $yz$, and $zx$ gives
+  \[
+    \frac{xy+yz+zx}{3}\ge\sqrt[3]{(xy)(yz)(zx)}=\sqrt[3]{x^2y^2z^2}.
+  \]
+  We have $xyz=1000$, so $\sqrt[3]{x^2y^2z^2}=100$. Multiplying our inequality above by 6 therefore gives $2(xy+yz+zx)\ge6\sqrt[3]{x^2y^2z^2}=600$. The equality condition of AM-GM tells us that this surface area occurs when $xy=yz=zx$. From $xy=yz$, we have $x=z$, and from $yz=zx$, we have $y=x$. So, our minimum surface area occurs when $x=y=z$, which means that BigBox Company should make cubes. If we have $x=y=z=10$, then we do indeed have a box with volume $1000\,\mathrm{in}^3$ and surface area $600\,\mathrm{in}^2$.
+
+  \item The results of Problem~\ref{prob:ineq-28} and part (a) of this problem are intuitively obvious. However, if BigBox Company must make boxes \emph{without tops}, then the answer is not so intuitively obvious. They could go ahead and still make cubes of volume $1000\,\mathrm{in}^3$. Without the top, such a cubical box would have surface area $500\,\mathrm{in}^2$. But can they do better?
+
+  Let $x$ be the “height” of the box, so that $y$ and $z$ are the dimensions of the top and bottom. So, the surface area of the box is $2xy+2xz+yz$. Again, we have a sum that we must minimize, so we try AM-GM:
+  \[
+    \frac{2xy+2xz+yz}{3}
+    \ge\sqrt[3]{(2xy)(2xz)(yz)}
+    =\sqrt[3]{4x^2y^2z^2}=100\sqrt[3]4.
+  \]
+  Multiplying by 3 gives us $2xy+2xz+yz\ge300\sqrt[3]4$. Since $300\sqrt[3]4\approx476.2$, this does indeed suggest we can make a box with less than 500 square inches of cardboard. To find out how to build the boxes, we use the equality condition of AM-GM, which gives us $2xy=2xz=yz$. From $2xy=2xz$, we have $y=z$. From $2xz=yz$, we have $y=2x$. Therefore, we must have $2x=y=z$. So, the dimensions of the bottom must each be twice the height of the box.
+
+  To find out what these dimensions are exactly, we let $y=2x$ and $z=2x$ in $xyz=1000$ to find $4x^3=1000$, so $x^3=250$. This gives us $x=5\sqrt[3]2$, so $y=z=10\sqrt[3]2$. A topless box whose bottom is a square with side length $10\sqrt[3]2$ inches and whose sides have height $5\sqrt[3]2$ inches does indeed have volume $1000\,\mathrm{in}^3$ and surface area $300\sqrt[3]4\,\mathrm{in}^2$, so our minimum surface area is $300\sqrt[3]4\,\mathrm{in}^2$.
+\end{problemparts}
+\end{solution}
+
+So far, all of our optimization problems have involved expressions with more than one variable. We can also sometimes optimize one-variable functions using the inequalities we have studied in this chapter. We've already seen examples of this when we studied quadratic optimization in Section 5.3.
+
+\begin{solution}{ineq-30}
+As written, it's not clear how we can minimize $f(x)$. So, we look for other ways in which we can write $f(x)$. We can rewrite the function as a sum of two expressions, one with the variable in the numerator, and one with the variable in the denominator:
+\[
+  f(x)=\frac x3+\frac{16}{3x}.
+\]
+We do so because this produces two expressions whose product is a constant. This suggests we can use AM-GM to compare $f(x)$ to a constant. (Note that we can only use AM-GM because $x>0$, so both $\frac x3$ and $\frac{16}{3x}$ are positive.) AM-GM gives us
+\[
+  \frac{\frac x3+\frac{16}{3x}}2\ge
+  \sqrt{\frac x3\cdot\frac{16}{3x}}=\sqrt{\frac{16}9}=\frac43.
+\]
+Multiplying by 2 gives us $f(x)\ge8/3$. We have equality when $x/3=16/(3x)$. Solving this equation (and remembering that we must have $x>0$) gives us $x=4$. We confirm that
+\[
+  f(4)=\frac{4^2+16}{3\cdot4}=\frac83,
+\]
+so the minimum value $8/3$ can be achieved.
+\end{solution}
+
+We finish our study of maximization and minimization with a problem that doesn't quite fit the mold of any of the inequalities we have studied in this chapter.
+
+\begin{solution}{ineq-31}
+The sum of squares suggests Cauchy, but before we go too far with Cauchy, we note the odd restrictions on the $x_i$. First, all the $x_i$ must be integers. Second, each must be $-1$, 0, 1, or 2. This doesn't fit the restrictions of any of our inequalities from this chapter. Furthermore, it looks pretty difficult to express the sum of the cubes of the $x_i$ in terms of the sum of the $x_i$ and the sum of the squares of the $x_i$. So, we need to try something different than just applying our toolbox of inequalities.
+
+We focus on the most unusual restriction, which is that each $x_i$ is either $-1$, 0, 1, or 2.
+
+\begin{concept}
+When stuck on an unusual problem, try focusing on what makes the problem unusual.
+\end{concept}
+
+We can use this idea to recast the problem by counting the number of $x_i$ that equal each of $-1$, 0, 1, or 2. We let $a$, $b$, $c$, and $d$ denote the number of appearances among the $x_i$ of $-1$, 0, 1, and 2, respectively. Now, we have 4 variables instead of $n$ variables. Writing our two given equations in terms of $a$, $b$, $c$, and $d$ gives
+\begin{align*}
+  -a+c+2d&=19,\\
+  a+c+4d&=99.
+\end{align*}
+We want the minimum and maximum values of $(-1)^3a+0^3b+1^3c+2^3d=-a+c+8d$. From the first of our two linear equations above, we have $a=c+2d-19$, so the expression we want to maximize and minimize is $-a+c+8d=-c-2d+19+c+8d=19+6d$. Now, our task is simply to find the minimum and maximum possible values of $d$.
+
+The only restrictions we have on $d$ are the two linear equations in our system above. We must choose $d$ such that both $a$ and $c$ are nonnegative integers. So, we solve the linear equations for $a$ and $c$ in terms of $d$. Subtracting the first equation from the second gives $2a+2d=80$, so $a=40-d$. Adding the equations gives $2c+6d=118$, so $c=59-3d$. For $a$ to be nonnegative, we therefore must have $d\le40$. For $c$ to be nonnegative, we must have $d\le\frac{59}3=19\frac23$. Since $d$ is an integer, this means $d\le19$.
+
+Now, we're ready to maximize and minimize $19+6d$. We know that $d$ must be a nonnegative integer, so the smallest we can allow $d$ to be is 0, which gives us $19+6d=19$. To show that this case is possible, we note that it gives us $a=40-d=40$ and $c=59-3d=59$, so the $x_i$ must have forty $-1$'s and fifty-nine $1$'s. If we let these be all the $x_i$, then the sum of the $x_i$ is indeed 19 and the sum of their squares is $40(-1)^2+59(1)^2=99$.
+
+To maximize $19+6d$, we must have $d$ as large as possible. Above, we found that $d\le19$ and $d\le40$. Clearly, the former is more restrictive. So, we let $d=19$, which gives us $a=40-d=21$ and $c=59-3d=2$. If the $x_i$ consist of twenty-one $-1$'s, two $1$'s, and nineteen $2$'s, then the sum of the $x_i$ is $21(-1)+2(1)+19(2)=19$ and the sum of their squares is $21(-1)^2+2(1)^2+19(2)^2=99$, as required. So, the maximum value of $19+6d=19+6(19)=133$ can be achieved.
+
+To summarize, the minimum is 19 and the maximum is 133.
+\end{solution}
+
+Because the Trivial Inequality, AM-GM, and Cauchy can be used to solve so many problems, some people fall into the trap of forgetting the rest of their problem solving toolbox when faced with an inequality problem.
+
+\begin{warning}
+Not all optimization and inequality problems are straightforward applications of the inequalities we have studied in this chapter. Don't forget all your basic problem solving skills when faced with an optimization or inequality problem. The Trivial Inequality, AM-GM, and Cauchy are nice tools, but they won't solve every problem. Be ready to use all your problem solving strategies: experiment, recast the problem in different forms, focus on what makes the problem unusual, compare the problem to others you know how to do, and so on.
+\end{warning}
+
+\Exercises
+
+\begin{exercise}
+A box contains chips, each of which is red, white, or blue. The number of blue chips is at least half the number of white chips, and at most one third the number of red chips. The number of chips that are white or blue is at least 55. What is the minimum possible number of red chips? \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+If $a-7=b+3=c-9=d+22$, which of $a$, $b$, $c$, and $d$ is largest?
+\end{exercise}
+
+\begin{exercise}
+What is the largest possible volume of a rectangular box whose diagonal length is 12? Prove that your answer is correct.
+\end{exercise}
+
+\begin{exercise}
+Find the minimum value of $\dfrac{x^2-2x+2}{2x-2}$ for $x>1$. \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}*
+Find the minimum value of $\sqrt{x^2+y^2}$ if $5x+12y=60$. \ProblemSource{AHSME}
+\end{exercise}

@@ -1,0 +1,23 @@
+\begingroup
+\tcbset{algebra box/.append style={unbreakable}}
+\newenvironment{inequalityproof}{%
+  \begin{algebracallout}[width=\linewidth]{Proof:}{%
+    \draw (7,-8) rectangle (14,-1);
+    \draw (8,-4.5) -- (10,-7) -- (15,0);
+  }%
+}{\end{algebracallout}}
+\input{figures/ch12/banner}
+\makeatletter
+\let\algebra@chaptergrid\InequalitiesBanner
+\makeatother
+\AlgebraChapter[][{Nature is unfair? So much the better. Inequality is the only bearable thing; the monotony of equality can only lead us to boredom. --- Francis Picabia}]{Inequalities}
+\input{chapters/12/00-introduction-en}
+\AlgebraSection{Manipulating Inequalities}{chapters/12/01-en}
+\AlgebraSection{The Trivial Inequality}{chapters/12/02-en}
+\AlgebraSection{AM-GM Inequality with Two Variables}{chapters/12/03-en}
+\AlgebraSection{AM-GM with More Variables}{chapters/12/04-en}
+\AlgebraSection{The Cauchy-Schwarz Inequality}{chapters/12/05-en}
+\AlgebraSection{Maxima and Minima}{chapters/12/06-en}
+\AlgebraSection{Summary}{chapters/12/07-en}
+\input{chapters/12/chapter-end-en}
+\endgroup

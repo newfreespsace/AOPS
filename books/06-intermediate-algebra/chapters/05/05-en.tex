@@ -1,0 +1,489 @@
+% Printed pages 129–142 (source PDF pages 148–161).
+\ConicBeside[.31\linewidth]{\ConicEllipseGeometry{0}}{%
+Suppose we have points $F_1$ and $F_2$ in a plane. For any positive constant $k$ greater than the distance $F_1F_2$, the locus of all points $P$ in the plane such that $PF_1 + PF_2$ equals $k$ is called an \textbf{ellipse}, an example of which is shown at right. The points $F_1$ and $F_2$ are the \textbf{foci} of the ellipse. (“Foci” is the plural of focus.) The midpoint of the segment connecting the foci is the \textbf{center} of the ellipse.}
+
+A line segment with its endpoints on the ellipse is called a \textbf{chord} of the ellipse. The chord that passes through both foci is the \textbf{major axis} of the ellipse, while the chord through the center that is perpendicular to the major axis is called the \textbf{minor axis}. So, in the given diagram, $A_1A_2$ is the major axis and $B_1B_2$ is the minor axis of the ellipse above. These axes meet at the center, point $C$.
+
+\begin{sidenote}
+You can make your own ellipse with two pins, a string, and a pencil. Push your pins into a piece of paper on a hard surface. These are the foci of your ellipse. Make sure that your string is at least twice as long as the distance between the pins. Tie the ends of the string together so that you now have a loop. Place your loop around both pins. Finally, make your ellipse: hook your pencil inside the loop, pull the loop taut against the pins and pencil, then, keeping the string taut and pencil perpendicular to the paper throughout, trace the entire boundary you can reach with the pencil.
+Why does this process produce an ellipse?
+\end{sidenote}
+
+\Problems
+
+\begin{problem}{conics-ellipse-standard-origin}
+Suppose the ellipse $\mathcal{E}$ has foci $F_1 = (c, 0)$ and $F_2 = (-c, 0)$ for some positive $c$. Moreover, suppose that for every point $P$ on $\mathcal{E}$, we have $PF_1 + PF_2 = 2a$ for some nonzero constant $a$ such that $a > c$.
+\begin{problemparts}
+  \item Why must we have $a > c$?
+  \item In terms of $a$ and/or $c$, find the coordinates of the points on the $x$-axis that are on $\mathcal{E}$, and prove that $PF_1 + PF_2$ equals the length of the major axis of $\mathcal{E}$ for any point $P$ on $\mathcal{E}$.
+  \item Suppose $\mathcal{E}$ passes through the point $(0, b)$, where $b > 0$. Find $b$ in terms of $a$ and $c$.
+  \item Suppose $P = (x, y)$ is on $\mathcal{E}$. Use the equation $PF_1 + PF_2 = 2a$ to show that $\mathcal{E}$ is the graph of the equation
+
+  \[
+    \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1.
+  \]
+
+  (This part requires a considerable amount of algebraic manipulation to get rid of square root symbols; don't give up too quickly!)
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-ellipse-shapes}
+Consider the graph of the equation $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$.
+\begin{problemparts}
+  \item What happens to the graph if $a = b$?
+  \item In which of the three graphs below is $a/b$ largest? The smallest?
+\ConicFigure[.82\linewidth]{\ConicEllipseCompare}
+
+  \item What happens if $a < b$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-ellipse-translate}
+Suppose that ellipse $\mathcal{E}$ has $(h, k)$ as its center, $(h + c, k)$ as a focus, and a major axis of length $2a$. Show that $\mathcal{E}$ is the graph of the equation
+
+\[
+  \frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1,
+\]
+
+where $b^2 = a^2 - c^2$.
+\end{problem}
+
+\begin{problem}{conics-ellipse-axes-pythagoras}
+Let $C$ be the center of an ellipse, $A_1$ and $A_2$ be the endpoints of the ellipse's major axis, $B_1$ and $B_2$ be the endpoints of its minor axis, and $F_1$ and $F_2$ be its foci.
+\begin{problemparts}
+  \item Why must $B_1F_1 = B_1F_2$? Why must $B_1F_1 + B_1F_2 = A_1A_2$?
+  \item Show that $B_1F_1$ equals half the length of the major axis of the ellipse.
+  \item Find an equation that relates the distance between the foci to the lengths of the axes of the ellipse
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-ellipse-from-properties}
+Graph each of the ellipses described below, and find an equation that produces the given graph. Then, find the center, foci, and the lengths of both axes of each ellipse.
+\begin{problemparts}
+  \item The center is $(4, -2)$, the major axis is horizontal with length 6, and $(4, -3)$ is one endpoint of the minor axis.
+  \item The foci are $(-3, -1)$ and $(-3, 3)$, and the ellipse passes through $(-5, 1)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-ellipse-from-equations}
+Find the center, foci, and the lengths of both axes of the graph of each of the equations below, and then graph each equation.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\frac{(x - 1)^2}{16} + \frac{(y + 7)^2}{25} = 1$
+  \item $x^2 + 4y^2 + 6x + 16y + 24 = 0$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{conics-ellipse-degenerate}
+What is the graph of each of the following equations:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\frac{x^2}{4} + \frac{(y - 2)^2}{9} = 0$
+  \item $9x^2 + 4y^2 - 16y + 52 = 0$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{conics-ellipse-scale}
+\ConicBeside[.24\linewidth]{\ConicEllipsePlot{-6}{6}{-5.3}{5.3}{0}{0}{4}{2}}{%
+The graphics program we used to write this book doesn’t have a command to graph an ellipse. It does, however, have a command to graph a circle given its center and radius. It also allows the user to scale a graph horizontally or vertically. (When we “scale a graph horizontally,” we multiply the $x$-coordinate of every point on the graph by some fixed constant.) In this problem, we figure out how to use this program to produce the ellipse at right, and explain why this process does indeed produce the correct ellipse.}
+\begin{problemparts}
+  \item Draw a circle on the Cartesian plane that you can scale horizontally by a factor of 2 to produce the shown ellipse. What is the equation whose graph is your circle?
+  \item Suppose that $(x, y)$ is on the circle you produced in part (a). What point must be on the graph produced by scaling your part (a) graph horizontally by a factor of 2?
+  \item Find the equation whose graph results from scaling the circle in part (a) horizontally by a factor of 2.
+  \item Does this process of scaling a circle horizontally produce an ellipse?
+  \item Take a guess at a formula for the area of an ellipse with axes of lengths $2a$ and $2b$.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{conics-ellipse-standard-origin}[{
+Suppose the ellipse $\mathcal{E}$ has foci $F_1 = (c, 0)$ and $F_2 = (-c, 0)$ for some positive $c$. Moreover, suppose that for every point $P$ on $\mathcal{E}$, we have $PF_1 + PF_2 = 2a$ for some nonzero constant $a$ such that $a > c$. Find the equation whose graph is this ellipse.
+}]
+We start by wondering why we must have $a > c$. The Triangle Inequality tells us that $PF_1 + PF_2 \geq F_1F_2$, where equality holds if and only if $P$ is on $F_1F_2$. Since $PF_1 + PF_2 = 2a$ and $F_1F_2 = 2c$, we must have $a \geq c$, with equality if and only if $P$ is on $F_1F_2$. Therefore, if $a < c$, then there are no points $P$ that satisfy $PF_1 + PF_2 = 2a$; and if $a = c$, then only points on $\overline{F_1F_2}$ satisfy $PF_1 + PF_2 = 2a$ (and our locus of points such that $PF_1 + PF_2 = 2a$ is a line segment). So, we must have $a > c$ to produce an ellipse as our locus.
+
+\ConicBeside[.33\linewidth]{\ConicEllipseGeometry{1}}{%
+To find the equation whose graph is this ellipse, we first find a few points on the ellipse. We aim first at the easy points: the points where the ellipse intersects the axes. Let $A_1 = (x_1, 0)$ be a point where $\mathcal{E}$ intersects the $x$-axis. Because $A_1$ is on the ellipse, we have $A_1 F_1 + A_1 F_2 = 2a$. We know that $A_1$ is not on $\overline{F_1 F_2}$, since the sum of the distances from any point on $\overline{F_1 F_2}$ to the endpoints of this segment is $2c$, not $2a$. So, suppose $x_1 > c$, so $A_1$ is to the right of $F_1$. Then, we have $A_1 F_1 = x_1 - c$ and $A_1 F_2 = x_1 + c$, so $A_1 F_1 + A_1 F_2 = 2x_1$. Since this must equal $2a$, we have $x_1 = a$, which means $A_1 = (a, 0)$. Similarly, the other point where $\mathcal{E}$ intersects the $x$-axis is $A_2 = (-a, 0)$. Therefore, the length of the major axis is $2a$, and this length equals the constant sum $PF_1 + PF_2$ for points $P$ on the ellipse.}
+
+\begin{important}
+If $P$ is on an ellipse with foci $F_1$ and $F_2$, then $PF_1 + PF_2$ equals the length of the major axis of the ellipse.
+\end{important}
+
+Next, suppose that $B_1 = (0, b)$, with $b > 0$, is a point where $\mathcal{E}$ intersects the $y$-axis. Then, since $F_1 = (c, 0)$ and $F_2 = (-c, 0)$, we have
+
+\[
+  B_1 F_1 + B_1 F_2 = \sqrt{b^2 + c^2} + \sqrt{b^2 + c^2} = 2 \sqrt{b^2 + c^2}.
+\]
+
+Because $B_1$ is on the ellipse, this sum must equal $2a$, which gives us $\sqrt{b^2 + c^2} = a$. Squaring both sides of this and rearranging the result gives us $b^2 = a^2 - c^2$. Similarly, the point $B_2 = (0, -b)$, where $b^2 = a^2 - c^2$ and $b > 0$, is on $\mathcal{E}$. So, the minor axis has length $2b$.
+
+We now have the endpoints of both axes. Let's try to find an equation whose graph is the whole ellipse. Let $P = (x, y)$ be a point on the ellipse. From $PF_1 + PF_2 = 2a$, we have
+
+\[
+  \sqrt{(x - c)^2 + y^2} + \sqrt{(x + c)^2 + y^2} = 2a.
+\]
+
+Unfortunately, we have no choice but to square this equation to get rid of the radicals. Instead of squaring right away, we first move one of the radicals to the right to get
+
+\[
+  \sqrt{(x - c)^2 + y^2} = 2a - \sqrt{(x + c)^2 + y^2}.
+\]
+
+This allows us to square the equation without having to multiply the two radical expressions. Squaring this equation gives $(x - c)^2 + y^2 = 4a^2 - 4a \sqrt{(x + c)^2 + y^2} + (x + c)^2 + y^2$. The $y^2$ terms cancel, and we can isolate the remaining square root to find
+
+\[
+  4a \sqrt{(x + c)^2 + y^2} = 4a^2 + (x + c)^2 - (x - c)^2 = 4a^2 + 4xc.
+\]
+
+Dividing by 4 gives us $a \sqrt{(x + c)^2 + y^2} = a^2 + xc$. Squaring again gives $a^2(x + c)^2 + a^2y^2 = a^4 + 2a^2xc + x^2c^2$. Expanding the square on the left gives
+
+\[
+  a^2x^2 + 2a^2xc + a^2c^2 + a^2y^2 = a^4 + 2a^2xc + x^2c^2.
+\]
+
+The $2a^2xc$ terms cancel. We then move the $x^2$ and $y^2$ terms to the left and the other terms to the right to give
+
+\[
+  (a^2 - c^2)x^2 + a^2y^2 = a^4 - a^2c^2.
+\]
+
+Aha! We recognize $a^2 - c^2 = b^2$ on the left. We find $b^2$ again on the right when we factor $a^2$ out: $a^4 - a^2c^2 = a^2(a^2 - c^2) = a^2b^2$. Now, our equation is $b^2x^2 + a^2y^2 = a^2b^2$. Dividing by $a^2b^2$ gives us the surprisingly simple
+
+\[
+  \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1.
+\]
+\end{solution}
+
+We can reverse the steps above to show that:
+
+\begin{important}
+The graph of the equation $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$, where $a > b > 0$, is an ellipse with major axis of length $2a$, minor axis of length $2b$, and foci $(c, 0)$ and $(-c, 0)$, where $c = \sqrt{a^2 - b^2}$.
+\end{important}
+
+The endpoints of the horizontal axis of the graph of $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ are $(a, 0)$ and $(-a, 0)$. To get a sense for why, we note that in the equation $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$, both $\frac{x^2}{a^2}$ and $\frac{y^2}{b^2}$ are squares, so they are both nonnegative. Since their sum is 1 and both are nonnegative, each must be no greater than 1. We can only have $\frac{x^2}{a^2} = 1$ if $\frac{y^2}{b^2} = 0$, so we only have $x = a$ or $x = -a$ if $y = 0$. Moreover, we cannot have $x^2 > a^2$, so $x$ can be no farther from 0 than $a$ is. Therefore, $(a, 0)$ and $(-a, 0)$ are the most extreme points horizontally from the center. Similarly, $(0, b)$ and $(0, -b)$ are the most extreme points vertically from the center.
+
+With this in mind, we can now get a feel for this equation by thinking about what happens as we vary $a$ and $b$.
+
+\begin{solution}{conics-ellipse-shapes}
+\leavevmode
+\begin{problemparts}
+  \item If $a = b$, then we can rewrite the equation as $x^2 + y^2 = a^2$. The graph of this equation is a circle with center $(0, 0)$ and radius $a$. But how can this be? We’re studying ellipses, not circles.
+
+  \begin{important}
+  Circles are ellipses.
+  \end{important}
+
+  But if circles are ellipses, what are the foci of a circle? We know that the foci of an ellipse that is the graph of the equation $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ are the points $(c, 0)$ and $(-c, 0)$, where $c = \sqrt{a^2 - b^2}$. But when $a = b$, we have $c = 0$, which puts both of our foci at the center of the circle, $(0, 0)$.
+
+  Now, we see why a circle can be considered an ellipse. If we let the foci $F_1$ and $F_2$ of an ellipse be the same point, which we’ll call $O$, then our condition that “$PF_1 + PF_2$ is constant” becomes “$2PO$ is constant.” In other words, every point on the ellipse is the same distance from $O$, which means the ellipse is a circle.
+  \item We know we have a circle when $a = b$. To analyze the shape of the ellipses that result as we choose values of $a$ that are larger than $b$, we consider the endpoints of the axes of the ellipses.
+
+  \ConicFigure[.82\linewidth]{\ConicEllipseCompare}
+
+  The endpoints of the major axis of the ellipse are $(a, 0)$ and $(-a, 0)$, while the endpoints of the minor axis of the ellipse are $(0, b)$ and $(0, -b)$. As we saw in part (a), when $a = b$, we have a circle. If $a/b$ is slightly greater than 1, then the ratio of the length of the major axis to the length of the minor axis is slightly greater than 1. This means the ellipse is almost a circle, as in the ellipse at left above. Increasing the ratio $a/b$ increases the ratio of the major axis to the minor axis. The larger this ratio is, the more “stretched” the resulting ellipse is. So, the ellipse at right above has the largest ratio $a/b$ and the one at left above has the smallest ratio $a/b$.
+
+  \begin{sidenote}
+  \textbf{Eccentricity} is one measure of how “stretched” an ellipse is. The eccentricity of an ellipse is defined as the ratio of the distance between the ellipse’s foci to the length of its major axis. So, the eccentricity of a circle is 0, and the greater the eccentricity of an ellipse, the more “stretched” the ellipse is.
+  \end{sidenote}
+  \item \ConicBeside[.23\linewidth]{\ConicEllipsePlot{-3.8}{3.8}{-4.45}{4.45}{0}{0}{1.75}{3.2}}{%
+Now that we’ve tackled what happens if $a = b$ and as $a$ gets greater and greater than $b$, we wonder what happens if $a < b$. We start by finding a few points on the resulting graph when $a < b$. The easiest, as usual, are those on the coordinate axes. As before, $(a, 0)$ and $(-a, 0)$ are on the graph, as are $(0, b)$ and $(0, -b)$. However, this time, we have $a < b$. In other words, the major axis is vertical, not horizontal! So, the graph is still an ellipse, but the foci and major axis are on the $y$-axis, not the $x$-axis. At right, we have the graph of an ellipse in which the major axis is vertical.}
+\end{problemparts}
+\end{solution}
+
+We have just discovered that the major axis of the graph of an equation of the form $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$ is horizontal when $a > b$ and vertical when $b > a$. We don't need to memorize this. As described in Problem 5.21, we can simply think about where the endpoints of the axes are to see when the major axis is vertical and when it is horizontal.
+
+We now have a pretty good handle on ellipses centered at the origin. Of course, not all ellipses are centered at the origin.
+
+\begin{solution}{conics-ellipse-translate}
+Back in Section 5.1, we started with a parabola with its vertex at the origin, and then translated the parabola so that its vertex was at $(h, k)$. We use a similar strategy here.
+
+In Problem 5.20, we found that an ellipse with foci $(c, 0)$ and $(-c, 0)$ and major axis of length $2a$ is the graph of the equation
+
+\[
+  \frac{x^2}{a^2} + \frac{y^2}{b^2} = 1,
+\]
+
+where $a > b > 0$ and $b^2 = a^2 - c^2$. Let this ellipse be $\mathcal{D}$. The origin is the center of this ellipse, since it is the midpoint of the major and minor axes.
+
+Because $(h, k)$ is the center of $\mathcal{E}$ and $(h + c, k)$ is one focus of $\mathcal{E}$, the other focus is $c$ to the left of the center, at $(h - c, k)$. So, the center and the foci of $\mathcal{E}$ result from translating the center and foci of $\mathcal{D}$ right $h$ units and up $k$ units. Furthermore, the major axes of the two ellipses are equal in length, so we suspect that $\mathcal{E}$ is the result of translating $\mathcal{D}$ right $h$ units and up $k$ units.
+
+\ConicBeside[.43\linewidth]{\ConicEllipseShift}{%
+To show this is the case, we let $F_1$ and $F_2$ be the foci of $\mathcal D$ and $F'_1$ and $F'_2$ be the foci of $\mathcal E$. We also let $P=(x,y)$ be on $\mathcal D$ and let $P'=(x+h,y+k)$, so $P'$ is the result of translating $P$ right $h$ units and up $k$ units. We wish to show that $P'$ is on $\mathcal E$.
+
+Since $P$ is on $\mathcal D$, we have $PF_1+PF_2=2a$. Because $\overline{P'F'_1}$ is a translation of $\overline{PF_1}$, we have $P'F'_1=PF_1$. Similarly, we have $P'F'_2=PF_2$, so $P'F'_1+P'F'_2=PF_1+PF_2=2a$, which means that $P'$ is on ellipse $\mathcal E$. Conversely, every point on $\mathcal E$ is the result of translating some point on $\mathcal D$ right $h$ units and up $k$ units.}
+
+So, for every point $(x,y)$ on the graph of $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$, there is a point $(x',y')$ on the graph of $\mathcal E$, where $(x',y')=(x+h,y+k)$. We therefore have $x=x'-h$ and $y=y'-k$, where $(x,y)$ is on $\mathcal D$ and $(x',y')$ is on $\mathcal E$. Substituting these into our equation for $\mathcal D$ tells us that $\mathcal E$ consists of all points $(x',y')$ such that
+\[
+  \frac{(x'-h)^2}{a^2}+\frac{(y'-k)^2}{b^2}=1.
+\]
+
+Therefore, we have:
+
+\begin{important}
+The \textbf{standard form} of an equation whose graph is an ellipse with a horizontal major axis is
+
+\[
+  \frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1,
+\]
+
+where $a > b > 0$. The center of the ellipse is $(h, k)$, its major axis has length $2a$, its minor axis has length $2b$, and its foci are $(h \pm c, k)$, where $c = \sqrt{a^2 - b^2}$.
+\end{important}
+
+Note that we don't have to memorize the expressions for the lengths of the axes of the graph of
+
+\[
+  \frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1.
+\]
+
+Since the major axis is horizontal, its endpoints have $y = k$, just like the center. This leaves us $\frac{(x - h)^2}{a^2} = 1$, so $(x - h)^2 = a^2$, which means $x - h = \pm a$. This tells us that the endpoints of the major axis are $a$ to the left and right of the center, so the major axis has length $2a$. In other words, thinking about the values of $x$ and $y$ that make each fraction equal 1 tells us the lengths of the axes.
+\end{solution}
+
+In much the same way, we can show that for an ellipse with a vertical major axis, we have:
+
+\begin{important}
+The \textbf{standard form} of an equation whose graph is an ellipse with a vertical major axis is
+
+\[
+  \frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1,
+\]
+
+where $b > a > 0$. The center of the ellipse is $(h, k)$, its major axis has length $2b$, its minor axis has length $2a$, and its foci are $(h, k \pm c)$, where $c = \sqrt{b^2 - a^2}$.
+\end{important}
+
+Make sure you see that there's nothing really new here. This is basically the same information that we learned in Problem 5.22. You shouldn't memorize all this information. Even the relationship between $c$ (the distance from each focus and the center) and the lengths of the axes has a nice geometric relationship that prevents us from having to memorize a formula for $a, b,$ and $c$.
+
+\begin{solution}{conics-ellipse-axes-pythagoras}[{
+Show that in an ellipse, the distance between an endpoint of the minor axis to either focus equals half the length of the major axis. Use this to find an equation that relates the distance between the foci to the lengths of the axes.
+}]
+\leavevmode
+\ConicBeside[.32\linewidth]{\ConicEllipseGeometry{2}}{%
+We start with a diagram at right. Let $C$ be the center of the ellipse, $A_1$ and $A_2$ be the endpoints of the major axis, $B_1$ and $B_2$ be the endpoints of the minor axis, and $F_1$ and $F_2$ be the foci. We wish to relate $B_1F_1$ to $A_1A_2$, the length of the major axis, so we note that $B_1F_1 + B_1F_2 = A_1A_2$ because $B_1$ is on the ellipse. All we have to do now is take care of $B_1F_2$. Our diagram suggests that $B_1F_1 = B_1F_2$. To see that this is the case, we note that $CF_1 = CF_2$ because the center of the ellipse is the midpoint of the segment connecting the foci. Since we also have $\overline{B_1C} \perp \overline{F_1F_2}$, we can apply the Pythagorean Theorem to triangles $\Delta B_1CF_1$ and $\Delta B_1CF_2$ to see that}
+
+\[
+  B_1F_1 = \sqrt{(CF_1)^2 + (CB_1)^2} = \sqrt{(CF_2)^2 + (CB_1)^2} = B_1F_2.
+\]
+
+We also could have determined this by noting that the two right triangles are congruent.
+
+Combining $B_1F_1 = B_1F_2$ and $B_1F_1 + B_1F_2 = A_1A_2$ gives us $2B_1F_1 = A_1A_2$, so $B_1F_1 = A_1A_2/2$. The Pythagorean Theorem applied to $\Delta B_1CF_1$ gives us $(B_1F_1)^2 = (CB_1)^2 + (CF_1)^2$. Substituting $B_1F_1 = A_1A_2/2$ into this gives $(A_1A_2/2)^2 = (CB_1)^2 + (CF_1)^2$. Multiplying by 4 gives us
+
+\[
+  (A_1A_2)^2 = 4(CB_1)^2 + 4(CF_1)^2 = (2CB_1)^2 + (2CF_1)^2.
+\]
+
+Since $C$ is the midpoint of $\overline{B_1B_2}$, we have $2CB_1 = B_1B_2$. Similarly, we have $2CF_1 = F_1F_2$, so the equation $(A_1A_2)^2 = (2CB_1)^2 + (2CF_1)^2$ gives us $(A_1A_2)^2 = (B_1B_2)^2 + (F_1F_2)^2$. This means we have
+
+\[
+  (\text{major axis length})^2 = (\text{minor axis length})^2 + (\text{distance between foci})^2
+\]
+
+\end{solution}
+
+This problem revealed a couple useful facts about ellipses:
+
+\begin{important}
+Let $B$ be an endpoint of the minor axis of an ellipse, $F$ be a focus of the ellipse, and $C$ be the center of an ellipse. Then, $\Delta BFC$ is a right triangle, $BC$ equals half the length of the minor axis, and $BF$ equals half the length of the major axis. Therefore, the length of the major axis, the length of the minor axis, and the distance between the foci can be related by the Pythagorean Theorem:
+
+\[
+  (\text{major axis length})^2 = (\text{minor axis length})^2 + (\text{distance between foci})^2.
+\]
+
+\end{important}
+
+As with our other formulas, this one doesn’t need to be memorized. Once you understand it, you can produce it whenever you need it.
+
+To recap, we’re now able to relate many notable parts of the graph of an ellipse with horizontal and vertical axes to the equation that produced the graph. We first put the equation in the form
+
+\[
+  \frac{(x-h)^2}{a^2} + \frac{(y-k)^2}{b^2} = 1.
+\]
+
+The center is $(h, k)$, since this point makes both fractions 0. The endpoints of the horizontal axis are those points that make the first fraction 1 and the second 0, and the endpoints of the vertical axis make the
+first fraction 0 and the second 1. Finally, we can find the distance from the foci to the center with the relationship we just discovered with the Pythagorean Theorem.
+
+If the axes of an ellipse are not horizontal and vertical, then the equation that produces the ellipse cannot be written in the standard form $\frac{(x-h)^2}{a^2} + \frac{(y-k)^2}{b^2} = 1$. We will learn how to handle such ellipses in a later text in the \emph{Art of Problem Solving} series.
+
+We'll now get a little practice working with specific ellipses.
+
+\begin{solution}{conics-ellipse-from-properties}
+\leavevmode
+\begin{problemparts}
+  \item \ConicBeside[.20\linewidth]{\ConicEllipsePlot{-2.1}{8.2}{-4.4}{4.4}{4}{-2}{3}{1}}{%
+We start with a sketch of the graph. Because the major axis is horizontal with length 6, its endpoints are 3 to the left and to the right of the center, at $(1, -2)$ and $(7, -2)$, as shown. Since the given endpoint of the minor axis is 1 unit below the center, the other endpoint is 1 unit above the center, at $(4, -1)$ as shown.
+
+  To find the equation whose graph is this ellipse, we start with the standard form}
+  \[
+    \frac{(x-h)^2}{a^2} + \frac{(y-k)^2}{b^2} = 1.
+  \]
+
+  From the center $(4, -2)$, we know that our numerators on the left are $(x - 4)^2$ and $(y + 2)^2$. From the lengths of the axes, the denominator of the $x$ term is $(6/2)^2 = 9$ and the denominator of the $y$ term is $(2/2)^2 = 1$. (The $x$ term has the larger denominator because the major axis is horizontal.)
+
+  Finally, we can find the distance between the foci with the relationship
+
+  \[
+    (\text{major axis length})^2 = (\text{minor axis length})^2 + (\text{distance between foci})^2,
+  \]
+
+  from which we find that the foci are $4\sqrt{2}$ apart. The major axis is horizontal, so the foci are $2\sqrt{2}$ to the left and to the right of the center, at $(4 + 2\sqrt{2}, -2)$ and $(4 - 2\sqrt{2}, -2)$.
+  \item \ConicBeside[.20\linewidth]{\ConicEllipsePlot{-7.6}{1.7}{-4.8}{5.4}{-3}{1}{2}{{sqrt(8)}}}{%
+We start with a sketch of the ellipse. At first, we only know one point on the ellipse, so we'll have to see what information about the ellipse we can get from the foci. The foci of this ellipse are on the same vertical line, so the major axis is vertical. The center is the midpoint of the segment connecting the foci, which is $(-3, 1)$. Aha! This point is 2 units to the right of the given point on the ellipse $(-5, 1)$. From this, we know that the minor axis has length $2 \cdot 2 = 4$. The minor axis is horizontal and the center is $(-3, 1)$, so the equation whose graph is the ellipse is}
+  \[
+    \frac{(x + 3)^2}{2^2} + \frac{(y - 1)^2}{b^2} = 1
+  \]
+
+  for some value of $b$. (We know the denominator of the first fraction is $(4/2)^2$ because the minor axis is horizontal with length 4. We can even check our work at this point by noting that $(-5, 1)$ satisfies this equation.) To find the denominator of the second fraction, we have to find the length of the major axis. Since
+
+  \[
+    (\text{major axis length})^2 = (\text{minor axis length})^2 + (\text{distance between foci})^2,
+  \]
+
+  the length of the major axis is $4\sqrt{2}$. Therefore, the denominator of the $(y - 1)^2$ term in the equation is $(4\sqrt{2}/2)^2 = 8$, and our equation is
+
+  \[
+    \frac{(x + 3)^2}{4} + \frac{(y - 1)^2}{8} = 1.
+  \]
+
+  Now that we have the length of the major axis, we see that the endpoints of the major axis are $(-3, 1 + 2\sqrt{2})$ and $(-3, 1 - 2\sqrt{2})$. Using $2\sqrt{2} \approx 2.8$, we can locate these endpoints on the Cartesian plane and produce the graph shown.
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{conics-ellipse-from-equations}[{
+Graph each of the equations below, then find the center, foci, and the lengths of both axes of the graph.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item \[
+    \frac{(x - 1)^2}{16} + \frac{(y + 7)^2}{25} = 1
+  \]
+  \item $x^2 + 4y^2 + 6x + 16y + 24 = 0$
+\end{problemparts}
+\end{multicols}
+}]
+\leavevmode
+\begin{problemparts}
+  \item First, we note that the denominator of the $y$ term is larger than that of the $x$ term, so the major axis is vertical. The numerators are both zero for $(x, y) = (1, -7)$, so this point is the center of the ellipse. The endpoints of the major axis are directly above and below the center, so they occur when $x = 1$, which leaves us
+  \[
+    \frac{(y + 7)^2}{25} = 1,
+  \]
+  so $y + 7 = \pm \sqrt{25}$. This tells us that the endpoints of the major axis are $\sqrt{25}$ above and below the center, so the major axis has length $2\sqrt{25} = 10$. Similarly, the minor axis has length $2\sqrt{16} = 8.$
+
+  Using the relationship among the distance between the foci and the lengths of the axes, we find that the foci are $\sqrt{100 - 64} = 6$ apart, so they are 3 from the center. Because the major axis is vertical, the foci are 3 above and 3 below the center, at $(1, -10)$ and $(1, -4)$. Using the center and the lengths of the axes, we can produce the graph below.
+
+\ConicFigure[.22\linewidth]{\ConicEllipsePlot{-5.6}{8.2}{-14}{2.4}{1}{-7}{4}{5}}
+  \item The equation has both an $x^2$ and a $y^2$ term, but the coefficients of these two terms are different. So, we know the graph of the equation isn't a circle, since the coefficients of $x^2$ and $y^2$ are the same in the general form of an equation whose graph is a circle. Therefore, we suspect the graph is an ellipse, so we try to write the equation in the standard form of an equation whose graph is an ellipse.
+
+  We start by completing the square. We first group the $x$ terms and the $y$ terms, and move the constant to the other side. This gives us
+
+  \[
+    x^2 + 6x + 4y^2 + 16y = -24.
+  \]
+
+  Adding 9 to both sides completes the square in $x$. Factoring 4 out of each of the $y$ terms gives $4(y^2 + 4y)$, so we must add $4 \cdot 4$ to both sides to complete the square in $y$:
+
+  \[
+    x^2 + 6x + 9 + 4(y^2 + 4y + 4) = -24 + 9 + 4(4).
+  \]
+
+  Therefore, our equation is $(x + 3)^2 + 4(y + 2)^2 = 1$. Uh-oh. Where are the denominators on the left side? We can view the denominator of the $(x + 3)^2$ term as 1, but what about the $4(y + 2)^2$ term; do we let that denominator be 1 also? But then what do we do with the 4?
+
+  We move the 4 to the denominator of the $4(y + 2)^2$ term by writing this term with a denominator of $\frac{1}{4}$. This makes our equation
+
+  \[
+    \frac{(x + 3)^2}{1} + \frac{(y + 2)^2}{1/4} = 1.
+  \]
+
+  We know how to deal with this equation. The center is $(-3, -2)$. The major axis is horizontal because the denominator of the $x$ term is greater than that of the $y$ term. The length of the major axis is $2\sqrt{1} = 2$ and the length of the minor axis is $2\sqrt{\frac{1}{4}} = 1$. The foci are $\sqrt{1 - \frac{1}{4}} = \frac{\sqrt{3}}{2}$ units horizontally from the center, so the foci are $(-3 + \frac{\sqrt{3}}{2}, -2)$ and $(-3 - \frac{\sqrt{3}}{2}, -2)$. Finally, we can produce the graph shown below.
+
+\ConicFigure[.23\linewidth]{\ConicEllipsePlot{-5.8}{2.1}{-5.6}{3.25}{-3}{-2}{1}{.5}}
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{conics-ellipse-degenerate}[{
+What is the graph of each of the following equations:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item \[
+    \frac{x^2}{4} + \frac{(y - 2)^2}{9} = 0
+  \]
+  \item \[
+    9x^2 + 4y^2 - 16y + 52 = 0
+  \]
+\end{problemparts}
+\end{multicols}
+}]
+\leavevmode
+\begin{problemparts}
+  \item A quick glance at the left side might make us suspect that the graph of this equation is an ellipse. However, the right side is 0, not 1. Because the numerators of the terms on the left are squares, both terms are nonnegative for all real $x$ and $y$. Therefore, we can only have 0 on the left side if both terms equal 0, which happens only when $(x, y) = (0, 2)$. So, the graph of this equation consists of this single point.
+  \item The $9x^2$ and $4y^2$ terms suggest that the graph is an ellipse, so we try to write the equation in the standard form for an ellipse. Completing the square in $y$ and moving the constant to the right gives $9x^2 + 4(y - 2)^2 = -36$. Then, we divide by 36 to get
+
+  \[
+    \frac{x^2}{4} + \frac{(y - 2)^2}{9} = -1.
+  \]
+
+  As in part (a), the two terms on the left must be nonnegative, so their sum cannot be negative. Therefore, no ordered pair $(x, y)$ of real numbers satisfies this equation. Hence, the graph of this equation is empty—there are no points on the Cartesian plane whose coordinates satisfy the equation.
+\end{problemparts}
+\end{solution}
+
+In part (b) of Problem 5.25, we rearranged an equation of the form $Ax^2 + By^2 + Cx + Dy + E = 0$, where $A, B, C, D,$ and $E$ are constants with $AB > 0$, into the standard form of an ellipse. However, in Problem 5.26, we see that not all such equations can be put in the standard form of an ellipse. Therefore, we see that:
+
+\begin{warning}
+Not every equation of the form $Ax^2 + By^2 + Cx + Dy + E = 0,$ where $A, B, C, D, E$ are constants with $AB > 0,$ has a graph that is an ellipse. The graph of the equation may be a point, or may be empty.
+\end{warning}
+
+In order to tell if the graph of an equation of this form is an ellipse, we try to write it in the standard form of an ellipse by making one side $\frac{(x-h)^2}{a^2} + \frac{(y-k)^2}{b^2}$ and the other side constant. If the constant is positive, we can divide by it to produce our standard form, and the graph is an ellipse. If the constant is nonpositive, then the graph is not an ellipse.
+
+\begin{sidenote}
+If the graph of $Ax^2 + By^2 + Cx + Dy + E = 0,$ where $A, B, C, D, E$ are constants with $AB > 0,$ is a point, the graph is sometimes referred to as a \textbf{degenerate ellipse}.
+\end{sidenote}
+
+\begin{solution}{conics-ellipse-scale}[{
+\ConicBeside[.24\linewidth]{\ConicEllipsePlot{-6}{6}{-5.3}{5.3}{0}{0}{4}{2}}{%
+The graphics program we used to write this book doesn’t have a command to graph an ellipse. It does, however, have a command to graph a circle given its center and radius. It also allows the user to scale a graph horizontally or vertically. (When we “scale a graph horizontally,” we multiply the $x$-coordinate of every point on the graph by a fixed constant.) How can we use this program to produce the ellipse at right?}
+}]
+We’ve already seen that a circle is a specific type of ellipse. This wasn’t a surprise, because an ellipse looks like a circle that has been “stretched.” Our graphics program allows us to stretch a graph horizontally or vertically, so maybe we can simply stretch a circle into an ellipse.
+
+Our desired ellipse has a horizontal major axis with length 8 and a vertical minor axis with length 4. So, we start with a circle with diameter 4 (shown below), and we plan to scale it horizontally by a factor of 2 to make our ellipse.
+
+\ConicFigure[.23\linewidth]{\ConicEllipsePlot{-5.2}{5.2}{-5.4}{5.4}{0}{0}{2}{2}}
+
+We have to show that this scaling does produce an ellipse, and not just some curve that looks a lot like an ellipse but isn’t quite an ellipse. To do this, we start with the equation whose graph is the circle, and consider the effect of the scaling on this equation. The equation of the circle is simply $x^2 + y^2 = 4$. But what does the scaling do?
+
+The scaling doubles the $x$-coordinate of every point on the graph. So, for every point $(x, y)$ on the graph of $x^2 + y^2 = 4,$ there is a point $(x', y')$ on the scaled graph such that $(x', y') = (2x, y).$ From $x' = 2x,$ we have $x = x'/2$. Letting $x = x'/2$ and $y = y'$ in $x^2 + y^2 = 4$ gives us $(x'/2)^2 + (y')^2 = 4,$ which looks a lot
+like an equation of an ellipse. Dividing by 4 then gives us
+
+\[
+  \frac{(x')^2}{16} + \frac{(y')^2}{4} = 1.
+\]
+
+Graphing this equation does indeed give us the desired ellipse with horizontal major axis of length 8 and vertical minor axis of length 4.
+\end{solution}
+
+There’s nothing special about scaling horizontally. If we similarly scale a circle in any direction, we produce an ellipse. With some more advanced geometric tools, we can show that if we scale a closed figure in some direction by a factor $k$ , then the area of the scaled figure is $k$ times the area of the original figure. As an Exercise, you’ll use this fact to explain why we have the following:
+
+\begin{important}
+The area of an ellipse with major axis of length $2a$ and minor axis of length $2b$ is $ab\pi$.
+\end{important}
+
+\Exercises
+
+\begin{exercise}
+Find an equation whose graph is the ellipse shown below.
+
+{\centering\includegraphics[width=.25\linewidth]{figures/ch05/exercise-5-5-1.png}\par}
+{\small\textbf{Editor’s note.} Some details of the original scan are indistinct.\par}
+\end{exercise}
+
+\begin{exercise}
+Find the foci, center, and lengths of the axes of the graph of the equation $x^2 + 4y^2 + 8y = -3$ . Graph the equation.
+\end{exercise}
+
+\begin{exercise}
+Find the foci, the lengths of the major and minor axes, and the center of the graph of the equation $x^2 + 2y^2 - 12y + 4x + 2 = 0$ .
+\end{exercise}
+
+\begin{exercise}
+An ellipse has foci at $(0,0)$ and $(14,0)$ and passes through the vertex of the parabola with equation $y = x^2 - 10x + 37$ . Find the length of the major axis of this ellipse.
+\end{exercise}
+
+\begin{exercise}
+Scaling a closed figure in some direction by a factor $k$ produces a figure with area $k$ times the area of the original figure. Use this fact to explain why the area of an ellipse with major axis of length $2a$ and minor axis of length $2b$ is $ab\pi$ .
+\end{exercise}

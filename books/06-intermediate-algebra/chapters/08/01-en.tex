@@ -1,0 +1,393 @@
+% Printed pages 230–238 (source PDF pages 249–257).
+The \textbf{Pythagoreans}, an ancient Greek society of mathematicians and philosophers headed by the great mathematician \textbf{Pythagoras}, believed that “all is number.” However, as we shall see, they were missing a few numbers.
+
+The Pythagoreans started with the numbers we now know as the \textbf{positive integers}:
+
+\[
+  1, 2, 3, 4, 5, \ldots
+\]
+
+They didn’t accept zero as a number, nor did they use what we now call negative numbers. They did, however, use ratios of positive integers, such as
+
+\[
+  \frac{4}{3}, \frac{19}{4}, \frac{203}{2}, \frac{1}{17}.
+\]
+
+Nowadays, we use the term \textbf{rational numbers} to describe ratios of integers, including 0 and negative ratios. Just as we use $\mathbb{R}$ to refer to the real numbers and $\mathbb{C}$ for the set of complex numbers, we use $\mathbb{Z}$ to refer to the set of all integers and $\mathbb{Q}$ for the set of rational numbers.
+
+At first, the Pythagoreans believed that every number could be expressed as the ratio of two positive integers. Then, one of them made a startling discovery. The Greek \textbf{Hippasus} proved that the square root of 2 could not be written as a ratio of two positive integers.
+
+We use the term \textbf{irrational number} to describe a real number that is not rational; that is, an irrational number cannot be written as the ratio of two integers. According to legend, Hippasus made his discovery while at sea and was rewarded by being thrown overboard. But his fate didn’t change the fact that there are, indeed, irrational numbers. And the discovery of new numbers didn’t stop there. Centuries later, mathematicians of various cultures would introduce 0, negative numbers, and nonreal numbers.
+
+We’ll start this section with a proof that $\sqrt{2}$ is irrational, but don’t worry, we won’t throw you overboard if you’re able to prove it yourself!
+
+\Problems
+
+\begin{problem}{polyroot-ii-01}
+In this problem, we prove that $\sqrt{2}$ cannot be written as a ratio of two positive integers.
+\begin{problemparts}
+  \item Suppose that $\sqrt{2} = p/q$, where $p$ and $q$ are positive integers that have no common factors. Square this equation and use the resulting equation to prove that $p$ must be even.
+  \item Part (a) tells us that $p = 2r$ for some positive integer $r$. Substitute this into your equation in (a) and use the result to prove that $q$ is even.
+  \item We started by assuming that $\sqrt{2} = p/q$, where $p$ and $q$ are positive integers that have no common factors. Why do your conclusions in parts (a) and (b) show that this is impossible?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-02}
+\begin{problemparts}
+  \item Prove that the ratio of two rational numbers must be rational.
+  \item Prove that if $\sqrt{d}$ is irrational, and $b$ and $c$ are rational numbers such that $b + c\sqrt{d} = 0$, then we must have $b = c = 0$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-03}
+If $b, c$, and $d$ are rational and $\sqrt{d}$ is irrational, then let $\underline{b+c\sqrt d}=b-c\sqrt d$. So, for example, we have $\underline{-2+3\sqrt2}=-2-3\sqrt2$ and $\underline{4-5\sqrt3}=4+5\sqrt3$.
+
+For the following parts, let $t_i = b_i + c_i\sqrt{d}$, where $b_i, c_i$, and $d$ are rational and $\sqrt{d}$ is irrational.
+\begin{problemparts}
+  \item Show that $\underline{t_1+t_2}=\underline{t_1}+\underline{t_2}$,
+  \item Show that $\underline{t_1t_2}=\underline{t_1}\cdot\underline{t_2}$.
+  \item Show that if $f(x)$ is a polynomial with rational coefficients such that $t_1$ is a root of $f(x)$, then $\underline{t_1}$ is also a root of $f(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polyroot-ii-01}[{
+Show that $\sqrt{2}$ is irrational.
+}]
+We show that $\sqrt{2}$ cannot be written as the ratio of two positive numbers by using \textbf{proof by contradiction}. To do so, we start by assuming that $\sqrt{2}$ is rational, and then show that this assumption leads to an impossible conclusion. Assuming $\sqrt{2}$ is rational, it can be written as a fraction $p/q$, where $p$ and $q$ are integers and $p/q$ is in lowest terms. So, we have
+
+\[
+  \sqrt{2} = \frac{p}{q}.
+\]
+
+We square both sides to get $2 = p^2/q^2$, so $2q^2 = p^2$. Since $p$ and $q$ are integers, this means that $p$ is even. So, we have $p = 2r$, for some integer $r$. Substituting this into $2q^2 = p^2$ gives $2q^2 = (2r)^2 = 4r^2$. Dividing both sides of $2q^2 = 4r^2$ by 2 gives us $q^2 = 2r^2$. So, now we see that $q$ is even, too! However, we assumed that $p/q$ is in lowest terms, so $p$ and $q$ can't both be divisible by 2.
+
+Because our assumption (that $\sqrt{2}$ can be written as a ratio of positive integers in lowest terms) leads to the impossible conclusion that the ratio is also not in lowest terms, we must conclude that our original assumption is wrong. Specifically, we conclude that $\sqrt{2}$ cannot be written as a ratio of integers.
+\end{solution}
+
+\begin{important}
+We can sometimes prove a statement by showing that if we assume the statement is false, then an impossible conclusion results. We call this strategy proof by contradiction or \textbf{indirect proof}.
+\end{important}
+
+Essentially the same argument that we used in Problem 8.1 can be used to show that if $d$ is a positive integer that is not a perfect square, then $\sqrt{d}$ is irrational.
+
+\begin{solution}{polyroot-ii-02}[{
+\begin{problemparts}
+  \item Prove that the ratio of two rational numbers must be rational.
+  \item Prove that if $\sqrt{d}$ is irrational, and $b, c$, and $d$ are rational numbers such that $b + c\sqrt{d} = 0$, then we must have $b = c = 0$.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item Let $p$ and $q$ be two nonzero rational numbers. Because $p$ and $q$ are rational, we have $p = m/n$ and $q = r/s$ for some integers $m, n, r$, and $s$. Therefore, we have
+
+  \[
+    \frac{p}{q} = \frac{m/n}{r/s} = \frac{ms}{rn}.
+  \]
+
+  Since $m, n, r,$ and $s$ are integers, both $ms$ and $rn$ are integers. So, we can write the ratio $p/q$ as the ratio of two integers, which means $p/q$ is rational.
+  \item If $b + c\sqrt{d} = 0$, then we have $c\sqrt{d} = -b$. From here, there are two possibilities. First, we could have $c = 0$, which makes $b = 0$, too. Second, if $c \neq 0$, then $b \neq 0$ also, and dividing our equation by $c$ gives $\sqrt{d} = -b/c$. This means that we can express $\sqrt{d}$ as the ratio of two nonzero rational numbers, $-b$ and $c$. From part (a), we know that the ratio of these two rational numbers is also rational. But this means $\sqrt{d}$ is equal to a rational number, which we are given is not true. So, we conclude that we cannot have $c \neq 0$, which leaves $b = c = 0$ as the only possibility.
+
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+If $\sqrt{d}$ is irrational, and $b$ and $c$ are rational numbers such that $b + c\sqrt{d} = 0$, then $b = c = 0$.
+\end{important}
+
+Back in Section 3.1, we introduced a special notation for complex conjugates. Specifically, we let $\overline{a+bi}=a-bi$. We'll now introduce a similar notation for numbers like $1 + 2\sqrt{3}$. If $b, c,$ and $d$ are rational
+and $\sqrt{d}$ is irrational, then we let $\underline{b+c\sqrt d}=b-c\sqrt d$. So, for example, we have $\underline{-2+3\sqrt2}=-2-3\sqrt2$ and $\underline{4-5\sqrt3}=4+5\sqrt3$. We call $b - c\sqrt{d}$ the \textbf{radical conjugate} of $b + c\sqrt{d}$.
+
+The notation $\underline{b+c\sqrt d}$ is not standard. There isn't a standard notation for radical conjugates the way there is for complex conjugates. However, this new terminology and notation will help us with our next proof.
+
+\begin{solution}{polyroot-ii-03}[{
+Let $t_i = b_i + c_i\sqrt{d}$, where $b_i, c_i$, and $d$ are rational and $\sqrt{d}$ is irrational.
+\begin{problemparts}
+  \item Show that $\underline{t_1+t_2}=\underline{t_1}+\underline{t_2}$.
+  \item Show that $\underline{t_1t_2}=\underline{t_1}\cdot\underline{t_2}$.
+  \item Show that if $f(x)$ is a polynomial with rational coefficients such that $t_1$ is a root of $f(x)$, then $\underline{t_1}$ is also a root of $f(x)$.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item We have $t_1 + t_2 = (b_1 + c_1\sqrt{d}) + (b_2 + c_2\sqrt{d}) = (b_1 + b_2) + (c_1 + c_2)\sqrt{d}$, so $\underline{t_1+t_2}=(b_1+b_2)-(c_1+c_2)\sqrt d$. Because $\underline{t_1}=b_1-c_1\sqrt d$ and $\underline{t_2}=b_2-c_2\sqrt d$, we have
+
+  \[
+    \begin{aligned}\underline{t_1}+\underline{t_2}&=b_1-c_1\sqrt d+b_2-c_2\sqrt d\\&=(b_1+b_2)-(c_1+c_2)\sqrt d=\underline{t_1+t_2}.\end{aligned}
+  \]
+  \item We have
+
+  \[
+    \begin{aligned}
+      \underline{t_1t_2}&=\underline{(b_1+c_1\sqrt d)(b_2+c_2\sqrt d)}\\
+        &=\underline{(b_1b_2+c_1c_2d)+(b_1c_2+b_2c_1)\sqrt d}\\
+        &=(b_1b_2+c_1c_2d)-(b_1c_2+b_2c_1)\sqrt d,
+    \end{aligned}
+  \]
+
+  and $\underline{t_1}\cdot\underline{t_2}= (b_1 - c_1\sqrt{d})(b_2 - c_2\sqrt{d}) = (b_1b_2 + c_1c_2d) - ((b_1c_2 + b_2c_1)\sqrt{d})$, so $\underline{t_1t_2}=\underline{t_1}\cdot\underline{t_2}$.
+  \item Let $f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0$. Applying parts (a) and (b) gives us
+
+  \[
+    \begin{aligned}
+      f(\underline{t_1})
+        &=a_n(\underline{t_1})^n+a_{n-1}(\underline{t_1})^{n-1}+\cdots+a_1(\underline{t_1})+a_0\\
+        &=a_n\underline{t_1^n}+a_{n-1}\underline{t_1^{n-1}}+\cdots+a_1\underline{t_1}+a_0\\
+        &=\underline{a_nt_1^n}+\underline{a_{n-1}t_1^{n-1}}+\cdots+\underline{a_1t_1}+\underline{a_0}\\
+        &=\underline{a_nt_1^n+a_{n-1}t_1^{n-1}+\cdots+a_1t_1+a_0}
+         =\underline{f(t_1)}.
+    \end{aligned}
+  \]
+
+  If $t_1$ is a root of $f(x)$, we have $f(t_1) = 0$, so $f(\underline{t_1})=\underline{f(t_1)}=\underline{0}=0$, which means $\underline{t_1}$ is also a root of $f(x)$.
+
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+If $b + c\sqrt{d}$, where $b, c$, and $d$ are rational and $\sqrt{d}$ is irrational, is the root of a polynomial with rational coefficients, then $b - c\sqrt{d}$ is also a root of the polynomial.
+\end{important}
+
+\begin{warning}
+The notation $\underline{b+c\sqrt d}=b-c\sqrt d$ is not standard! We only introduced it here to be able to write our solution to Problem 8.3 more simply. We won't use this notation again in this book.
+\end{warning}
+
+\Problems
+
+\begin{problem}{polyroot-ii-04}
+Let $f(x) = x^3 - x - 2$.
+\begin{problemparts}
+  \item Show that $f(x)$ has no rational roots.
+  \item Show that $f(x)$ has at least one irrational root.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-05}
+Find a polynomial with rational coefficients that has $2 - \sqrt{3}$ and $3 + 2\sqrt{5}$ as roots.
+\end{problem}
+
+\begin{problem}{polyroot-ii-06}
+Find a polynomial with rational coefficients that has $\sqrt{3+\sqrt7}$ as a root.
+\end{problem}
+
+\begin{problem}{polyroot-ii-07}
+Let $g(x) = 4x^4 - 16x^2 + 15$.
+\begin{problemparts}
+  \item Find all roots of $g(x)$.
+  \item Factor $g(x)$ completely into factors with rational coefficients.
+  \item Factor $g(x)$ completely into factors with real coefficients.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-08}
+Let $r = \sqrt{2} + \sqrt{3}$.
+\begin{problemparts}
+  \item Show that $r$ is a root of $x^4 - 10x^2 + 1 = 0$.
+  \item Prove that $r$ is irrational.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-09}
+Prove that $\sqrt[3]{5}+\sqrt[3]{25}$ is irrational.
+\end{problem}
+
+\begin{solution}{polyroot-ii-04}[{
+Show that $f(x) = x^3 - x - 2$ has at least one irrational root.
+}]
+We have $f(0) = -2$ and $f(2) = 4$, so there is a root between 0 and 2. By the Rational Root Theorem, the only possible rational root of $f(x)$ between 0 and 2 is 1. However, we have $f(1) = -2$, so 1 is not a root. Therefore, there is an irrational root between 0 and 2.
+\end{solution}
+
+\begin{solution}{polyroot-ii-05}
+Let $f(x)$ be our desired polynomial. Because $2 - \sqrt{3}$ is a root and $f(x)$ has rational coefficients, we know that $2 + \sqrt{3}$ is also a root. Similarly, because $3 + 2\sqrt{5}$ is a root of $f(x)$, so is $3 - 2\sqrt{5}$. We can now guess that
+
+\[
+  f(x) = \left( x - (2 - \sqrt{3}) \right) \left( x - (2 + \sqrt{3}) \right) \left( x - (3 - 2\sqrt{5}) \right) \left( x - (3 + 2\sqrt{5}) \right)
+\]
+
+will work. We'll look at a couple ways to multiply this out without getting lost in a forest of square roots. Both involve taking advantage of the radical conjugates.
+
+First, we might note that because $2 - \sqrt{3}$ and $2 + \sqrt{3}$ are radical conjugates, their sum and their product are integers, namely $(2 - \sqrt{3}) + (2 + \sqrt{3}) = 4$ and $(2 - \sqrt{3})(2 + \sqrt{3}) = 1$. So, by Vieta's Formulas, the monic quadratic with these numbers as roots is $x^2 - 4x + 1$, which is nice because it has no radicals in its coefficients. Similarly, we have $(3 + 2\sqrt{5}) + (3 - 2\sqrt{5}) = 6$ and $(3 + 2\sqrt{5})(3 - 2\sqrt{5}) = 9 - 20 = -11$, so the product of the second two factors in our expression for $f(x)$ is $x^2 - 6x - 11$. Therefore, the polynomial
+
+\[
+  f(x) = (x^2 - 4x + 1)(x^2 - 6x - 11) = x^4 - 10x^3 + 14x^2 + 38x - 11
+\]
+
+has rational coefficients and has $2 - \sqrt{3}$ and $3 + 2\sqrt{5}$ as roots.
+
+Another way we can use the radical conjugates is to rewrite the product $(x - (2 - \sqrt{3}))(x - (2 + \sqrt{3}))$ as a factored difference of squares, and then expand the product:
+
+\[
+  \left(x - (2 - \sqrt{3})\right)\left(x - (2 + \sqrt{3})\right) = \left((x - 2) + \sqrt{3}\right)\left((x - 2) - \sqrt{3}\right) = (x - 2)^2 - (\sqrt{3})^2 = x^2 - 4x + 1.
+\]
+
+Similarly, we can multiply the other two factors of $f(x)$ to find
+
+\begin{align*}
+  \left(x-(3-2\sqrt5)\right)\left(x-(3+2\sqrt5)\right)
+    &=\left((x-3)+2\sqrt5\right)\left((x-3)-2\sqrt5\right)\\
+    &=(x-3)^2-(2\sqrt5)^2\\
+    &=x^2-6x-11,
+\end{align*}
+
+so $f(x) = (x^2 - 4x + 1)(x^2 - 6x - 11) = x^4 - 10x^3 + 14x^2 + 38x - 11$, as before.
+\end{solution}
+
+\begin{solution}{polyroot-ii-06}
+Clearly, this can't be the only root of the polynomial, since the polynomial must have rational coefficients. However, it's not immediately clear what other numbers must be roots in order to create a polynomial with rational coefficients. So, we take an educated guess.
+
+\begin{concept}
+There's nothing wrong with guessing! Guessing has a long and glorious tradition in math and science. Guessing, and then confirming that your guess is correct, is a perfectly valid way to solve problems.
+\end{concept}
+
+We know that if $0 + b\sqrt{c}$, where $b$ and $c$ are rational but $\sqrt{c}$ is not, is a root of a polynomial with rational coefficients, then $0 - b\sqrt{c}$ is also a root. So, we guess that another root of our polynomial must be $-\sqrt{3+\sqrt7}$. The equation $x^2 = 3 + \sqrt{7}$ clearly has $\pm\sqrt{3+\sqrt7}$ as solutions, so a quadratic with these two ugly numbers as roots is
+
+\[
+  x^2 - (3 + \sqrt{7}).
+\]
+
+That's not so bad. But we still have one irrational coefficient. Writing $x^2 - (3 + \sqrt{7})$ as $(x^2 - 3) - \sqrt{7}$, we see that can get rid of the square root by multiplying by $(x^2 - 3) + \sqrt{7}$, which gives us the polynomial
+
+\[
+  \left(x^2 - 3 - \sqrt{7}\right)\left(x^2 - 3 + \sqrt{7}\right) = (x^2 - 3)^2 - (\sqrt{7})^2 = x^4 - 6x^2 + 2.
+\]
+
+Success! Notice that the other two roots of this polynomial are $\pm\sqrt{3-\sqrt7}$.
+\end{solution}
+
+\begin{solution}{polyroot-ii-07}[{
+Let $g(x)=4x^4-16x^2+15$.
+\begin{problemparts}
+  \item Find all roots of $g(x)$.
+  \item Factor $g(x)$ completely into factors with rational coefficients.
+  \item Factor $g(x)$ completely into factors with real coefficients.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item We can factor $g(x)$ as a quadratic by letting $y = x^2$. This gives us
+
+  \[
+    4x^4 - 16x^2 + 15 = 4y^2 - 16y + 15 = (2y - 3)(2y - 5).
+  \]
+
+  Since $y = x^2$, we have
+
+  \[
+    g(x) = (2x^2 - 3)(2x^2 - 5).
+  \]
+
+  So, the roots of $2x^2 - 3$ and $2x^2 - 5$ are the roots of $g(x)$. Therefore, the roots of $g(x)$ are $\pm \sqrt{6}/2$ and $\pm \sqrt{10}/2$.
+  \item If $g(x)$ has a factor of the form $ax + b$, where $a$ and $b$ are rational, then the rational number $x = -b/a$ is a root of $g(x)$. However, we have already found that $g(x)$ has no rational roots. Therefore, $g(x)$ does not have any linear factors with rational coefficients. So, our factorization above, $g(x) = (2x^2 - 3)(2x^2 - 5)$, is the most we can factor $g(x)$ such that all the factors have rational coefficients.
+  \item The roots of $g(x)$ are $\pm \frac{\sqrt{6}}{2}$ and $\pm \frac{\sqrt{10}}{2}$, and the leading coefficient of $g(x)$ is 4, so
+
+  \[
+    g(x) = 4 \left( x + \frac{\sqrt{6}}{2} \right) \left( x - \frac{\sqrt{6}}{2} \right) \left( x + \frac{\sqrt{10}}{2} \right) \left( x - \frac{\sqrt{10}}{2} \right).
+  \]
+
+  We also could have factored $2x^2 - 3$ and $2x^2 - 5$ in $g(x) = (2x^2 - 3)(2x^2 - 5)$ as differences of squares to find
+
+  \[
+    g(x) = \left( \sqrt{2}x - \sqrt{3} \right) \left( \sqrt{2}x + \sqrt{3} \right) \left( \sqrt{2}x - \sqrt{5} \right) \left( \sqrt{2}x + \sqrt{5} \right).
+  \]
+
+  The advantage of our first factorization is that it is much easier to read the roots of $g(x)$ than it is in the second factorization.
+
+\end{problemparts}
+\end{solution}
+
+The final two parts of Problem 8.7 show that we can sometimes factor a polynomial into more factors if we allow irrational coefficients among the factors than we can if we only allow rational coefficients.
+
+When we factor a polynomial as completely as possible such that each factor has rational coefficients, we say we "factor the polynomial over the rational numbers." Similarly, if we factor the polynomial as completely as possible such that each factor has real coefficients, we "factor the polynomial over the reals." Likewise, we can "factor a polynomial over the integers" (meaning the factors have integer coefficients) or "factor a polynomial over the complex numbers" (meaning the factors have complex coefficients).
+
+The Rational Root Theorem also gives us another method to prove that a number is irrational.
+
+\begin{solution}{polyroot-ii-08}[{
+Let $r = \sqrt{2} + \sqrt{3}$. Prove that $r$ is irrational.
+}]
+In Problem 8.4, we deduced that a polynomial had an irrational root by first showing that it had a real root, then showing that it didn't have any rational roots. This gives us an idea for the present problem. If we can find a polynomial $f(x)$ with rational coefficients but no rational roots such that $f(r) = 0$, then we can deduce that $r$ is irrational. Problem 8.6 gives us a guide for building a polynomial with $\sqrt{2} + \sqrt{3}$ as a root.
+
+Let $f(x)$ be a polynomial with rational coefficients and $r$ as a root. We start by guessing that $\sqrt{2} - \sqrt{3}$ is also a root of $f(x)$. Because $(\sqrt{2} + \sqrt{3}) + (\sqrt{2} - \sqrt{3}) = 2\sqrt{2}$ and $(\sqrt{2} + \sqrt{3})(\sqrt{2} - \sqrt{3}) = -1$, a quadratic with $\sqrt{2} + \sqrt{3}$ and $\sqrt{2} - \sqrt{3}$ as roots is
+
+\[
+  x^2 - 2\sqrt{2}x - 1.
+\]
+
+We can use the same tactic we used in our solution to Problem 8.6 to get rid of the square root. We write $x^2 - 2\sqrt{2}x - 1$ as $x^2 - 1 - 2\sqrt{2}x$. Multiplying by $x^2 - 1 + 2\sqrt{2}x$ will get rid of the radicals:
+
+\[
+  \left(x^2 - 1 - 2\sqrt{2}x\right)\left(x^2 - 1 + 2\sqrt{2}x\right) = \left(x^2 - 1\right)^2 - \left(2\sqrt{2}x\right)^2 = x^4 - 10x^2 + 1.
+\]
+
+So, $f(x) = x^4 - 10x^2 + 1$ has $\sqrt{2} + \sqrt{3}$ as a root. By the Rational Root Theorem, the only possible rational roots of $f(x)$ are 1 and $-1$. Since $f(1) = -8$ and $f(-1) = -8$, we know that $f(x)$ has no rational roots. Therefore, all the real roots of $f(x)$ are irrational. Since $\sqrt{2} + \sqrt{3}$ is one of these roots, we know that it is irrational.
+\end{solution}
+
+\begin{solution}{polyroot-ii-09}[{
+Prove that $\sqrt[3]{5} + \sqrt[3]{25}$ is irrational.
+}]
+We'd like to take the same approach as in the previous problem. We let $r = \sqrt[3]{5} + \sqrt[3]{25}$, and we try to find a polynomial $f(x)$ with integer coefficients and $r$ as a root.
+
+We start off by guessing that $f$ must have degree 3, because we expect we'll have to cube $r$ to get rid of the cube roots. We can simplify our steps when cubing $r$ by letting $a = \sqrt[3]{5}$ and $b = \sqrt[3]{25}$, so $r = a + b$. This makes the algebraic manipulation of cubing $r$ a little easier:
+
+\[
+  r^3 = (a + b)^3 = (a + b)(a + b)^2 = (a + b)(a^2 + 2ab + b^2) = a^3 + 3a^2b + 3ab^2 + b^3.
+\]
+
+Because $a^3 = 5$ and $b^3 = 25$, we have
+
+\[
+  r^3 = 30 + 3a^2b + 3ab^2.
+\]
+
+We can factor $3a^2b + 3ab^2$ on the right to give $r^3 = 30 + 3ab(a + b)$.
+
+\begin{concept}
+When in doubt, factor. Factoring often simplifies expressions.
+\end{concept}
+
+But what can we do with $3ab(a + b)$?
+
+\begin{warning}
+When you make a substitution to help with algebra, don't forget what your variables stand for.
+\end{warning}
+
+We have $r = a + b$ and $ab = \sqrt[3]{125} = 5$, so $3ab(a + b) = 15r$, and we have $r^3 = 30 + 15r$. Rearranging this gives $r^3 - 15r - 30 = 0$, and we have our polynomial! The number $r = \sqrt[3]{5} + \sqrt[3]{25}$ is a root of $f(x) = x^3 - 15x - 30$ because $r^3 - 15r - 30 = 0$. Clearly, $r$ is positive, so we only have to test $f(x)$ for positive rational roots. We can quickly work through the possibilities given by the Rational Root Theorem (namely, the divisors of 30) and see that there are no positive rational roots of $f(x)$. Therefore, the root $\sqrt[3]{5} + \sqrt[3]{25}$ of $f(x)$ is irrational.
+\end{solution}
+
+\begin{sidenote}
+A real number that is not a root of any nonzero polynomial with rational coefficients is called a \textbf{transcendental number}. For example, the number $\sqrt{2}$ is not transcendental, because it is a root of $x^2 - 2$. All transcendental numbers are irrational, because any rational number $r$ is a root of the polynomial $x - r$.
+
+Naturally, we also have a name for a number that is a root of some nonzero polynomial with rational coefficients. Such a number is called an \textbf{algebraic number}. All rational numbers are algebraic, as are all square roots. (Of course, as we have seen in several problems in this section, rational numbers and square roots are not the only algebraic numbers!)
+
+One interesting fact about transcendental numbers is that, given a segment of length 1, it is impossible to construct a segment of length $k$ with straightedge and compass if $k$ is transcendental. In 1882, mathematician Ferdinand von Lindemann used this fact to put to rest a problem that had baffled mathematicians for millennia. The problem, known as "squaring the circle," was to construct a circle with area equal to the area of a given square. Performing this construction essentially requires being able to construct a segment of length $\sqrt{\pi}$ given a segment of length 1. Ferdinand von Lindemann proved that $\pi$ is transcendental, thus putting this problem to rest at last.
+\end{sidenote}
+
+\emph{Editor’s note.} In this sidenote, “all square roots” refers to square roots of rational numbers.
+
+\Exercises
+
+\begin{exercise}
+Find the roots of the polynomial $x^3 - 7x^2 + 12x - 4$.
+\end{exercise}
+
+\begin{exercise}
+Find a monic quartic polynomial with rational coefficients such that $2 - 3\sqrt{2}$ and $1 - \sqrt{3}$ are roots of the polynomial.
+\end{exercise}
+
+\begin{exercise}
+Prove that $\sqrt[3]{4}$ is irrational.
+\end{exercise}
+
+\begin{exercise}
+Let $h(x) = x^4 - 3x^2 + 2$.
+\begin{problemparts}
+  \item Factor $h(x)$ completely over the rational numbers.
+  \item Factor $h(x)$ completely over the reals.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Let $p(x)$ be a polynomial with rational coefficients. Is it true that if $p(4 + \sqrt[3]{7}) = 0$, then $p(4 - \sqrt[3]{7}) = 0$?
+\end{exercise}
+
+\begin{exercise}*
+Find a polynomial with integer coefficients that has $\sqrt{\sqrt{2} + \sqrt{3}}$ as a root. \textbf{Hints:} 153
+\end{exercise}

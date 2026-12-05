@@ -1,0 +1,287 @@
+% Printed pages 219–224 (source PDF pages 238–243).
+Suppose that we are given two polynomials, $p_1(x)$ and $p_2(x)$. How can we tell if they are the same polynomial? At first, this appears to be an obvious question, because we can tell if two polynomials are the same simply by comparing their coefficients. However, what if we don't know the coefficients, but instead just know the values of $p_1(x)$ and $p_2(x)$ for a few values of $x$?
+
+To investigate this question, let's play a game called "Guess the Polynomial." In this game, I think of a polynomial $f(x)$, and I give you $f(x)$ for certain values of $x$. Then, based on these values, you guess what polynomial I am thinking of. Ready?
+
+OK, here are the values: $f(1) = 1$, $f(2) = 8$, $f(3) = 27$, and $f(4) = 64$. What do you think $f(x)$ is?
+
+You're probably guessing that $f(x) = x^3$, right? Sorry, but I was thinking of the polynomial
+
+\[
+  f(x) = x^3 + (x - 1)(x - 2)(x - 3)(x - 4) \left( 16{,}000{,}000x^{427} - 473.15x^{101} - \frac{\pi}{\sqrt{2}}x^{23} + x^5 + 99 \right).
+\]
+
+But you were close. Thanks for playing "Guess the Polynomial."
+
+Well, obviously that wasn't a very fair game. But I'm not trying to be whimsical (not completely, anyway); I want to show that the values of a polynomial are not enough to deduce what the polynomial is. We need to know something else about the polynomial, something more fundamental. The key piece of additional information is the degree of the polynomial.
+
+\Problems
+
+\begin{problem}{polyroot-24}
+Suppose $f(x)$ is a polynomial such that
+
+\[
+  f(x) = a_nx^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2} + \cdots + a_1x + a_0,
+\]
+
+and there are at least $n + 1$ different values of $x$ for which $f(x) = 0$.
+\begin{problemparts}
+  \item If $a_n \neq 0$, then what does the Fundamental Theorem of Algebra tell us about the number of different values of $x$ for which $f(x) = 0$?
+  \item Why must we have $f(x) = 0$ for all values of $x$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-25}
+Let $f(x)$ be a quadratic polynomial such that $f(2) = 4, f(3) = 9,$ and $f(4) = 16$.
+\begin{problemparts}
+  \item Let $g(x) = f(x) - x^2$. What’s the greatest possible degree of $g$?
+  \item Find at least three solutions to $g(x) = 0$.
+  \item Prove that $g(x) = 0$ for all values of $x$.
+  \item What does this tell us about $f(x)$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-26}
+Let $p_1(x)$ and $p_2(x)$ be polynomials of degree at most $n$. In this problem, we prove that if $p_1(x) = p_2(x)$ for $n + 1$ distinct values of $x$, then $p_1(x) = p_2(x)$ for all values of $x$.
+\begin{problemparts}
+  \item Consider the polynomial $p(x) = p_1(x) - p_2(x)$. What is the greatest possible degree of $p(x)$?
+  \item Based on your answer from (a), what is the greatest number of roots the polynomial $p(x)$ can have if $p(x)$ is not 0 for all values of $x$?
+  \item If $p_1(x) = p_2(x)$ for $n + 1$ distinct values of $x$, then at least how many roots does $p_1(x) - p_2(x)$ have?
+  \item Combine your answers to parts (b) and (c) to prove that $p_1(x) = p_2(x)$ for all values of $x$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-27}
+\begin{problemparts}
+  \item Consider the system of equations
+
+  \begin{align*}
+  a_1 + 8a_2 + 27a_3 + 64a_4 &= 1,\\
+  8a_1 + 27a_2 + 64a_3 + 125a_4 &= 27,\\
+  27a_1 + 64a_2 + 125a_3 + 216a_4 &= 125,\\
+  64a_1 + 125a_2 + 216a_3 + 343a_4 &= 343.
+\end{align*}
+
+  These four equations determine $a_1, a_2, a_3,$ and $a_4$. Show that
+
+  \[
+    a_1m^3 + a_2(m + 1)^3 + a_3(m + 2)^3 + a_4(m + 3)^3 = (2m - 1)^3
+  \]
+
+  for all values of $m$.
+  \item Prove that $a_1 + a_2 + a_3 + a_4 = 8$ and $64a_1 + 27a_2 + 8a_3 + a_4 = 729$.
+\end{problemparts}
+\ProblemSource{Mandelbrot}
+\end{problem}
+
+\begin{problem}{polyroot-28}
+There is a unique polynomial $P(x)$ of the form $P(x) = 7x^7 + c_1x^6 + c_2x^5 + \cdots + c_6x + c_7$ such that $P(1) = 1, P(2) = 2, \ldots,$ and $P(7) = 7$.
+\begin{problemparts}
+  \item Find the roots of $P(x) - x$.
+  \item Find the constants $a, r_1, r_2, r_3, \ldots, r_7$ such that $P(x) - x = a(x - r_1)(x - r_2) \cdots (x - r_7)$ for all values of $x$.
+  \item Determine $P(0)$. \ProblemSource{Mandelbrot}
+
+\end{problemparts}
+\end{problem}
+
+\begin{algebraextra}
+The polynomial $f(n) = n^2 + n + 41$ is prime for all integers $n$ such that $0 \leq n < 40,$ but $f(40) = 40^2 + 40 + 41 = 40(41) + 41 = 41^2,$ which is not prime. This might make us wonder if there is any polynomial that is prime for all integers. Try to find one (but don't try too hard). (Continued in Section 7.7.)
+\end{algebraextra}
+
+\begin{problem}{polyroot-29}
+Let $g(x)$ and $f(x)$ be polynomials. Back in Problem 7.4 we showed that it is not necessarily true that $g(x)$ is a factor of $f(x)$ if every root of $g(x)$ is a root of $f(x)$. We showed this by considering $g(x) = (x - 1)^2$ and $f(x) = x(x - 1)$. Notice that our choice of $g(x)$ has a double root.
+
+What if $g(x)$ does not have any multiple roots? Specifically, suppose that the roots of the polynomial $g(x)$ are distinct, and that each of these roots is a root of the polynomial $f(x)$. Must $g(x)$ be a factor of $f(x)?$
+\end{problem}
+
+\begin{solution}{polyroot-24}[{
+Suppose $f(x)$ is a polynomial such that
+
+\[
+  f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0
+\]
+
+and there are at least $n + 1$ different values of $x$ for which $f(x) = 0$. Show that $f(x) = 0$ for all $x$.
+}]
+If any of the $a_i$ are nonzero, then $\deg f \leq n$. Therefore, by the Fundamental Theorem of Algebra, if any of the $a_i$ are nonzero, then $f(x)$ cannot have more than $n$ roots. However, we are told that there are at least $n + 1$ values of $x$ for which $f(x) = 0$. So, it is impossible for any of the $a_i$ to be nonzero (since then the Fundamental Theorem of Algebra would force $f(x)$ to have no more than $n$ roots). Therefore, all the $a_i$ must be 0, which means $f(x) = 0$ for all values of $x$.
+\end{solution}
+
+\begin{important}
+If $f(x)$ is a polynomial such that
+
+\[
+  f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0
+\]
+
+and there are at least $n + 1$ different values of $x$ for which $f(x) = 0$, then $f(x) = 0$ for all values of $x$. That is, $a_n = a_{n-1} = a_{n-2} = \cdots = a_0 = 0$.
+\end{important}
+
+\begin{solution}{polyroot-25}[{
+Suppose that $f(x)$ is a quadratic polynomial such that $f(2) = 4$, $f(3) = 9$, and $f(4) = 16$. Prove that $f(x) = x^2$.
+}]
+By inspection, we note that $f(x) = x^2$ satisfies $f(2) = 4$, $f(3) = 9$, and $f(4) = 16$. However, maybe there are other quadratics $f(x)$ such that $f(2) = 4$, $f(3) = 9$, and $f(4) = 16$. How can we tell if $f(x) = x^2$ is the only possible one?
+
+We let $g(x) = f(x) - x^2$ and focus on $g(x)$, because we know that 2, 3, and 4 are all roots of $g(x)$. Therefore, the Factor Theorem tells us that $x - 2, x - 3,$ and $x - 4$ are all factors of $g(x)$. So, we have
+
+\[
+  g(x) = (x - 2)(x - 3)(x - 4)q(x),
+\]
+
+for some polynomial $q(x)$. This tells us that either the degree of $g(x)$ is at least 3, or $q(x) = g(x) = 0$ for all values of $x$. However, because $g(x) = f(x) - x^2$ and $f(x)$ is a quadratic, we know that the degree of $g(x)$ cannot be larger than 2. Therefore, we must have $q(x) = g(x) = 0$ for all $x$. Finally, since $f(x) = g(x) + x^2,$ we know that $f(x) = x^2$ for all $x$.
+
+Notice that we have used the Fundamental Theorem of Algebra in this problem. The degree of $f(x) - x^2$ is at most 2. If $f(x) - x^2$ is not 0 for all $x$, then by the Fundamental Theorem of Algebra, it must
+have no more than 2 roots. However, we know that 2, 3, and 4 are all roots of $f(x) - x^2$. So, we violate the Fundamental Theorem of Algebra if $f(x)$ is anything except $x^2$. (If $f(x) = x^2$, then $f(x) - x^2 = 0$ for all $x$ so we cannot apply the Fundamental Theorem of Algebra to $f(x) - x^2$ because its degree is undefined.)
+\end{solution}
+
+Let's see if we can generalize our work in Problem~\ref{prob:polyroot-25}.
+
+\begin{solution}{polyroot-26}[{
+Let $p_1(x)$ and $p_2(x)$ be polynomials of degree at most $n$. Prove that if $p_1(x) = p_2(x)$ for $n + 1$ distinct values of $x$, then $p_1(x) = p_2(x)$ for all $x$.
+}]
+In Problem 7.25, we saw that $f(x) = x^2$ for $x = 2, 3,$ and 4, so we examined the polynomial $f(x) - x^2$ to prove that $f(x) = x^2$. Let's try the same general strategy here.
+
+Let $x_1, x_2, \ldots, x_{n+1}$ be the $n + 1$ distinct values of $x$ for which $p_1(x) = p_2(x)$. We let $p(x) = p_1(x) - p_2(x)$. Since $p_1(x_i) = p_2(x_i)$ for $1 \leq i \leq n + 1,$ we have $p(x_1) = p(x_2) = \cdots = p(x_{n+1}) = 0,$ which means that either $\deg p \geq n + 1$ or $p(x) = 0$ for all $x.$ However, because $p_1(x)$ and $p_2(x)$ have degree at most $n,$ there are no terms of $p(x)$ with degree greater than $n.$ Therefore, we cannot have $\deg p \geq n + 1,$ so we must have $p(x) = 0$ for all $x$.
+\end{solution}
+
+\begin{important}
+Let $p_1(x)$ and $p_2(x)$ be polynomials of degree at most $n.$ If $p_1(x) = p_2(x)$ for $n + 1$ distinct values of $x,$ then $p_1(x) = p_2(x)$ for all $x.$ We call this the \textbf{Identity Theorem} for polynomials.
+\end{important}
+
+\begin{solution}{polyroot-27}[{
+Consider the system of equations
+
+\begin{align*}
+  a_1 + 8a_2 + 27a_3 + 64a_4 &= 1,\\
+  8a_1 + 27a_2 + 64a_3 + 125a_4 &= 27,\\
+  27a_1 + 64a_2 + 125a_3 + 216a_4 &= 125,\\
+  64a_1 + 125a_2 + 216a_3 + 343a_4 &= 343.
+\end{align*}
+
+These four equations determine $a_1, a_2, a_3,$ and $a_4.$ Find $a_1 + a_2 + a_3 + a_4$ and $64a_1 + 27a_2 + 8a_3 + a_4.$ \ProblemSource{Mandelbrot}
+}]
+In each equation in the system, the coefficients on the left side form a sequence of consecutive cubes. The constants on the right are the cubes of consecutive odd integers. We therefore see that all four equations have the form
+
+\[
+  m^3a_1 + (m + 1)^3a_2 + (m + 2)^3a_3 + (m + 3)^3a_4 = (2m - 1)^3,
+\]
+
+where $m$ is 1, 2, 3, or 4. The right side of this equation is a cubic polynomial in $m.$ We can also view the left side as a cubic polynomial, where $m$ is the variable and $a_1, a_2, a_3,$ and $a_4$ are constants. Since the two cubic polynomials are equal for the four values $m = 1, 2, 3,$ and 4, the Identity Theorem tells us that they must be the same cubic, so we have
+
+\[
+  m^3a_1 + (m + 1)^3a_2 + (m + 2)^3a_3 + (m + 3)^3a_4 = (2m - 1)^3
+\]
+
+for all values of $m.$
+We wish to evaluate $a_1 + a_2 + a_3 + a_4$. In the expansion of
+
+\[
+  m^3 a_1 + (m + 1)^3 a_2 + (m + 2)^3 a_3 + (m + 3)^3 a_4,
+\]
+
+the coefficient of $m^3$ is $a_1 + a_2 + a_3 + a_4$. (We don't have to multiply the whole thing out; we can see that the leading term of each of $(m + 1)^3, (m + 2)^3$ and $(m + 3)^3$ is $m^3$ without expanding the cubes.) This must match the coefficient of $m^3$ in $(2m - 1)^3$, so we have $a_1 + a_2 + a_3 + a_4 = 8$.
+
+We can't easily find $64a_1 + 27a_2 + 8a_3 + a_4$ just by matching up coefficients. However, since
+
+\[
+  m^3 a_1 + (m + 1)^3 a_2 + (m + 2)^3 a_3 + (m + 3)^3 a_4 = (2m - 1)^3
+\]
+
+for all $m$, we might be able to choose a value of $m$ that enables us to evaluate $64a_1 + 27a_2 + 8a_3 + a_4$. We first try $m = 4$, since this makes the coefficient of $a_1$ equal to 64. Unfortunately, this makes the coefficient of $a_2$ equal to 125. So, we instead try $m = -4$, which makes the coefficient of $a_1$ equal to $-64$ and gives us
+
+\[
+  -64a_1 - 27a_2 - 8a_3 - a_4 = -729.
+\]
+
+Aha! Multiplying by $-1$ gives us $64a_1 + 27a_2 + 8a_3 + a_4 = 729$.
+\end{solution}
+
+Our key step in Problem 7.27 was noticing that all four equations in the given system had the same form. This enabled us to express all four equations using a single equation.
+
+\begin{solution}{polyroot-28}[{
+There is a unique polynomial $P(x)$ of the form
+
+\[
+  P(x) = 7x^7 + c_1 x^6 + c_2 x^5 + \cdots + c_6 x + c_7
+\]
+
+such that $P(1) = 1$, $P(2) = 2$, ..., and $P(7) = 7$. Find $P(0)$. \ProblemSource{Mandelbrot}
+}]
+The statements $P(1) = 1$, $P(2) = 2$, ..., and $P(7) = 7$ all have the same form, so we write them all at once by noting that $P(x) = x$ for $x = 1, 2, 3, \ldots, 7$. Now, we're in familiar territory. We rearrange this equation to give $P(x) - x = 0$ for $x = 1, 2, 3, \ldots, 7$, so these seven values are all roots of the polynomial $P(x) - x$. Because $P(x)$ is a $7^{th}$ degree polynomial, we know from the Fundamental Theorem of Algebra that $P(x) - x$ has exactly 7 roots. We've already found the seven roots, so we know that
+
+\[
+  P(x) - x = a(x - 1)(x - 2)(x - 3)(x - 4)(x - 5)(x - 6)(x - 7)
+\]
+
+for some constant $a$. Because the leading term of $P(x) - x$ is $7x^7$, the leading term of the right side must also be $7x^7$. Therefore, we have $a = 7$, and
+
+\[
+  P(x) - x = 7(x - 1)(x - 2)(x - 3)(x - 4)(x - 5)(x - 6)(x - 7).
+\]
+
+So, we find $P(0) = 7(0 - 1)(0 - 2)(0 - 3)(0 - 4)(0 - 5)(0 - 6)(0 - 7) + 0 = -35280$.
+\end{solution}
+
+Our solution to Problem 7.28 revisits an important use of the Fundamental Theorem of Algebra that we'll be seeing many more times throughout this book:
+
+\begin{important}
+Let the polynomial $f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0$ have roots $r_1, r_2, r_3, \ldots, r_n$. Then we can write $f(x)$ as
+
+\[
+  f(x) = a_n(x - r_1)(x - r_2) \cdots (x - r_n).
+\]
+
+\end{important}
+
+We'll often find it useful to express a polynomial in terms of its roots instead of its coefficients.
+
+We started this chapter with the Factor Theorem. We'll finish with one more look at relationships between factors and roots of polynomials.
+
+Let $g(x)$ and $f(x)$ be polynomials. Back in Problem 7.4 we showed that it is not necessarily true that $g(x)$ is a factor of $f(x)$ if every root of $g(x)$ is a root of $f(x)$. We showed this by considering $g(x) = (x - 1)^2$ and $f(x) = x(x - 1)$. Notice that our choice of $g(x)$ has a double root.
+
+What if $g(x)$ does not have any multiple roots?
+
+\begin{solution}{polyroot-29}[{
+Suppose that the roots of the polynomial $g(x)$ are distinct, and that each of these roots is a root of the polynomial $f(x)$. Must $g(x)$ be a factor of $f(x)$?
+}]
+Let $q(x)$ and $r(x)$ be the quotient and remainder, respectively, when $f(x)$ is divided by $g(x)$. We then have $f(x) = q(x)g(x) + r(x)$, where $r(x) = 0$ or $\deg r < \deg g$. Let the degree of $g(x)$ be $n$, so that it has $n$ roots. Let these roots be $s_1, s_2, \ldots, s_n$. Since $g(s_i) = 0$ for each $i$ with $1 \leq i \leq n$, we have
+
+\[
+  f(s_i) = q(s_i)g(s_i) + r(s_i) = q(s_i) \cdot 0 + r(s_i) = r(s_i)
+\]
+
+for $1 \leq i \leq n$. But these $s_i$ are roots of $f(x)$, so $f(s_i) = 0$. Therefore, we have $r(s_i) = 0$ for $1 \leq i \leq n$. But this means that $r(x)$ has at least $n$ roots, because the $s_i$ are distinct. However, we must have $\deg r < \deg g$ if $r$ is nonzero. We therefore conclude that $r(x)$ must be 0 for all $x$, which means that $g(x)$ is a factor of $f(x)$.
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+\begin{problemparts}
+  \item Show that if $f$ is a polynomial of degree 4, such that $f(0) = f(1) = f(2) = f(3) = 1$ and $f(4) = 0$, then $f(5) = -4$.
+  \item Show that if $f$ is a polynomial of degree $n$, such that $f(0) = f(1) = \cdots = f(n - 1) = 1$ and $f(n) = 0$, then $f(n + 1) = -n$.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Find all possible polynomials $p(x)$ of degree 3 such that $p(1) = 0, p(2) = 7, p(3) = 26,$ and $p(4) = 63$.
+\end{exercise}
+
+\begin{exercise}
+A certain polynomial $p(x)$ leaves a remainder of $a$ when divided by $x - a$, a remainder of $b$ when divided by $x - b$, and a remainder of $c$ when divided by $x - c$, where $a, b,$ and $c$ are different. What is the remainder when $p(x)$ is divided by $(x - a)(x - b)(x - c)?$
+\end{exercise}
+
+\begin{exercise}*
+Solve the system
+
+\begin{align*}
+  a + b + c + d &= 1,\\
+  8a + 4b + 2c + d &= 16,\\
+  27a + 9b + 3c + d &= 81,\\
+  64a + 16b + 4c + d &= 256.
+\end{align*}
+
+\textbf{Hints:} 205
+\end{exercise}
+
+\begin{exercise}*
+Let $P(x)$ be a polynomial whose degree is 1996. If $P(n)=1/n$ for $n=1,2,3,\ldots,1997$, compute the value of $P(1998)$. \ProblemSource{ARML} \textbf{Hints:} 324
+\end{exercise}

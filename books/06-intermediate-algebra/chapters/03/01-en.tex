@@ -1,0 +1,347 @@
+% Printed pages 55–61 (source PDF pages 74–80).
+\begingroup
+\newenvironment{complexarithmeticcolumns}[1]{%
+  \setlength{\multicolsep}{3pt}%
+  \begin{multicols}{#1}\begin{problemparts}%
+}{\end{problemparts}\end{multicols}}
+
+\Problems
+
+\begin{problem}{complex-square-equation}
+Find all values of $z$ such that $z^2+81=0$.
+\end{problem}
+
+\begin{problem}{complex-add-multiply}
+Let $w=5-3i$, $x=-1+4i$, $y=2-i$, and $z=1+2i$. Compute each of the following:
+\begin{complexarithmeticcolumns}{3}
+  \item $x+y+z$
+  \item $xyz$
+  \columnbreak
+  \item $wz-2w-z$
+  \item $w^2+2wz+z^2$
+  \columnbreak
+  \item $2w^2z+3wz^2$
+\end{complexarithmeticcolumns}
+\end{problem}
+
+\begin{problem}{complex-i-powers}
+Evaluate $i^{2007}$.
+\end{problem}
+
+\begin{problem}{complex-evaluate-function}
+Let $f(x)=(-2+3i)x^2-(7+2i)x+37-13i$, where the domain of $f$ is all complex numbers. Determine each of the following:
+\begin{complexarithmeticcolumns}{3}
+  \item $f(1)$
+  \item $f(i)$
+  \item $f(2+i)$
+\end{complexarithmeticcolumns}
+\end{problem}
+
+\begin{problem}{complex-real-product}
+\begin{problemparts}
+  \item Find all real values of $k$ such that the product $(3+2i)(3+ki)$ is a real number.
+  \item Let $z=a+bi$, where $a$ and $b$ are real numbers, and let $\bar z=a-bi$. Prove that $z\cdot\bar z$ is real.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-reciprocal}
+Write $\dfrac{1}{3+2i}$ as a complex number. In other words, find real numbers $a$ and $b$ such that $\dfrac{1}{3+2i}=a+bi$.
+\end{problem}
+
+\begin{problem}{complex-quotients}
+Let $w=2-5i$ and $z=-3+i$. Express each of the following in the form $a+bi$, where $a$ and $b$ are real numbers.
+\begin{complexarithmeticcolumns}{3}
+  \item $\dfrac1w$
+  \item $\dfrac1{\bar w}$
+  \columnbreak
+  \item $\dfrac zw$
+  \item $\dfrac{\bar z}{\bar w}$
+  \columnbreak
+  \item $\dfrac z{1+i}+\dfrac{\bar z}{1-i}$
+\end{complexarithmeticcolumns}
+\end{problem}
+
+\begin{problem}{complex-rational-equation}
+Find all complex numbers $z$ such that $\dfrac{2z-3i}{z+4}=-5+i$.
+\end{problem}
+
+\begin{solution}{complex-square-equation}
+Isolating $z$ gives $z^2 = -81$. Since the square of $z$ is negative, $z$ must be imaginary. We might immediately see that our solutions are $z = \pm 9i$, because $i^2 = -1$ and both $9^2$ and $(-9)^2$ equal 81. We could also "take the square root" of both sides of $z^2 = -81$ and write $z = \pm \sqrt{-81}$, where $\sqrt{-81}$ is a shorthand for $i\sqrt{81}$. So, we have $z=\pm i\sqrt{81}=\pm9i$.\qedhere
+\end{solution}
+
+\begin{warning}
+We have to be careful about using notation like $\sqrt{-81}$. The real-valued function $f(x) = \sqrt{x}$ is only defined for $x \geq 0$. When we write $\sqrt{-81}$ as an intermediate step to solving an equation like $z^2 = -81$, we should keep in mind that we mean $i\sqrt{81}$.
+\end{warning}
+
+\begin{solution}{complex-add-multiply}
+
+\leavevmode
+\begin{problemparts}
+  \item We add complex numbers by adding the real parts and the imaginary parts separately:
+
+\[
+  x + y = (-1 + 4i) + (2 - i) = (-1 + 2) + (4 - 1)i = 1 + 3i,
+\]
+
+so $x + y + z = (x + y) + z = (1 + 3i) + (1 + 2i) = (1 + 1) + (3 + 2)i = 2 + 5i.$
+
+  \item We use the distributive property to multiply complex numbers:
+
+\[
+  \begin{aligned}
+    xy&=(-1+4i)(2-i)=-1(2-i)+4i(2-i)\\
+      &=-2+i+8i-4i^2\\
+      &=-2+9i-4(-1)\\
+      &=2+9i.
+  \end{aligned}
+\]
+
+\begin{warning}
+Be careful with signs when working with complex numbers. One common error is to incorrectly simplify an expression like $1 - 4i^2$ as $1 - 4$, rather than $1 + 4$. Make sure you see why $1 - 4i^2 = 1 + 4.$
+\end{warning}
+
+Similarly, for any two complex numbers $a + bi$ and $c + di,$ we have
+
+\[
+  \begin{aligned}
+    (a+bi)(c+di)&=a(c+di)+bi(c+di)\\
+                &=ac+adi+bci+bdi^2\\
+                &=ac+adi+bci-bd\\
+                &=(ac-bd)+(ad+bc)i.
+  \end{aligned}
+\]
+
+You shouldn't memorize this as a formula; this is just an example of the expansion of the product of two binomials using the distributive property.
+
+Since $xy = 2 + 9i,$ we have $xyz = (xy)z = (2 + 9i)(1 + 2i) = 2(1 + 2i) + 9i(1 + 2i) = -16 + 13i.$
+
+  \item Since $wz = (5 - 3i)(1 + 2i) = 5 + 10i - 3i - 6i^2 = 11 + 7i,$ we have
+
+\[
+  \begin{aligned}
+    wz-2w-z&=(5-3i)(1+2i)-2(5-3i)-(1+2i)\\
+           &=11+7i-10+6i-1-2i=11i.
+  \end{aligned}
+\]
+
+  \item We note that $w^2 + 2wz + z^2 = (w + z)^2$, so
+
+\[
+  \begin{aligned}
+    w^2+2wz+z^2&=(w+z)^2=[(5-3i)+(1+2i)]^2\\
+               &=(6-i)^2=6^2+2(6)(-i)+(-i)^2.
+  \end{aligned}
+\]
+
+In simplifying the last expression on the right, we note that $(-i)^2 = (-1)^2(i^2) = -1$, so we have $w^2 + 2wz + z^2 = 36 - 12i - 1 = 35 - 12i$.
+
+\begin{concept}
+Factoring and other manipulations can make some calculations easier.
+\end{concept}
+
+  \item The given expression factors as $wz(2w + 3z)$, so
+
+\[
+  \begin{aligned}
+    2w^2z+3wz^2&=wz(2w+3z)=(5-3i)(1+2i)[2(5-3i)+3(1+2i)]\\
+               &=(5-3i)(1+2i)(13)=(11+7i)(13)=143+91i.
+  \end{aligned}
+\]
+
+Notice how factoring saved a lot of work. Without factoring we would have had to perform several multiplications of binomials, but factoring allowed us to get the answer with just one.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{complex-i-powers}
+At first, it's not obvious how to compute $i^{2007}$, so we experiment with smaller powers of $i$, hoping to find a pattern. We have $i^1 = i, i^2 = -1, i^3 = i^2 \cdot i = -i$, and $i^4 = i^2 \cdot i^2 = (-1)^2 = 1$. Then, the powers repeat: $i^5 = i^4 \cdot i = i, i^6 = i^4 \cdot i^2 = i^2, i^7 = i^4 \cdot i^3 = i^3$, and $i^8 = i^4 \cdot i^4$. Therefore, we see that:
+
+\begin{important}
+The powers of $i$ repeat in blocks of 4:
+\[\begin{aligned}
+  i^1 &= i^5 = i^9 = \cdots = i, \\
+  i^2 &= i^6 = i^{10} = \cdots = -1, \\
+  i^3 &= i^7 = i^{11} = \cdots = -i, \\
+  i^4 &= i^8 = i^{12} = \cdots = 1.
+\end{aligned}\]
+\end{important}
+
+Because 2007 leaves a remainder of 3 when divided by 4, we have $i^{2007} = i^3 = -i$.\qedhere
+\end{solution}
+
+In Chapter 2, we reviewed functions with real domains and real ranges. We'll continue practicing complex number arithmetic by considering a function that accepts nonreal inputs and has nonreal numbers in its range.
+
+\par\Needspace{10\baselineskip}
+\begin{solution}{complex-evaluate-function}
+Just as with the real functions we have studied, we substitute each input for $x$ to determine the value of the function $f$ for that input.
+\leavevmode
+\begin{problemparts}
+  \item \[f(1) = (-2 + 3i) \cdot 1^2 - (7 + 2i) \cdot 1 + 37 - 13i = 28 - 12i.\]
+  \item \begin{align*}
+    f(i)&=(-2+3i)\cdot i^2-(7+2i)\cdot i+37-13i\\
+        &=(-2+3i)(-1)-(7i-2)+37-13i=41-23i.
+  \end{align*}
+  \item \begin{align*}
+    f(2+i)&=(-2+3i)\cdot(2+i)^2-(7+2i)\cdot(2+i)+37-13i\\
+          &=(-2+3i)(3+4i)-(12+11i)+37-13i\\
+          &=(-18+i)-(12+11i)+37-13i=7-23i.\qedhere
+  \end{align*}
+\end{problemparts}
+\end{solution}
+
+As we've seen in our examples so far in this chapter, the product of two complex numbers is itself a complex number. Let's take a look at when the product of two nonreal complex numbers turns out to be a real number.
+
+\begin{solution}{complex-real-product}[
+\begin{problemparts}
+  \item Find all values of $k$ such that the product $(3+2i)(3+ki)$ is a real number.
+  \item Let $z=a+bi$, where $a$ and $b$ are real numbers, and let $\bar z=a-bi$. Prove that $z\cdot\bar z$ is real.
+\end{problemparts}
+]
+
+\leavevmode
+\begin{problemparts}
+  \item Expanding the given product, we have $(3 + 2i)(3 + ki) = 9 - 2k + (6 + 3k)i$. The result is a real number when $6 + 3k = 0$, so $k = -2$.
+  \item In part (a) we saw that the product of the nonreal numbers $3 + 2i$ and $3 - 2i$ is real. Notice that the only difference between these two numbers is the sign of the imaginary part. Let's see if we can generalize our observation by checking whether or not the product $(a + bi)(a - bi)$ is a real number. We find
+
+\[
+  (a+bi)(a-bi)=a(a-bi)+bi(a-bi)=a^2-abi+abi-b^2i^2=a^2+b^2,
+\]
+which is real because $a$ and $b$ are real.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{definitions}
+If $z = a + bi$, then $a - bi$ is called the \textbf{conjugate} of $z$. We denote the conjugate of $z$ as $\bar{z}$. So, we have $\overline{a+bi}=a-bi$. Together, a number and its conjugate are referred to as a \textbf{conjugate pair}.
+\end{definitions}
+
+\begin{important}
+The product of a complex number and its conjugate is a real number.
+\end{important}
+
+Note that in order to prove this fact in Problem~\ref{prob:complex-real-product}, we wrote a general complex number in terms of its real and imaginary parts by writing $z = a + bi$.
+
+\begin{concept}
+In general, if you are given a problem involving a general complex number $z$, it may help to write $z$ in the form $a + bi$, and then express the problem in terms of $a$ and $b$.
+\end{concept}
+
+We've covered addition, subtraction, and multiplication of complex numbers. Let's put conjugates to work by turning to division.
+
+\begin{solution}{complex-reciprocal}
+Knowing that $(3 + 2i)(3 - 2i)$ is real, we multiply the given fraction by $\frac{3-2i}{3-2i}$ which equals 1, to produce an equivalent fraction with a real denominator:
+
+\[
+  \frac{1}{3+2i} = \frac{1}{3+2i} \cdot \frac{3-2i}{3-2i} = \frac{3-2i}{(3+2i)(3-2i)} = \frac{3-2i}{3^2 + 2^2} = \frac{3-2i}{13}.
+\]
+
+Therefore, we have $\frac{1}{3+2i} = \frac{3}{13} - \frac{2}{13} i$.\qedhere
+\end{solution}
+
+The fact that $z\bar{z}$ is real for all complex numbers $z$ gives us a way to divide by a complex number.
+
+\begin{important}
+If $w$ and $z$ are complex numbers and $z \neq 0$, then we express the quotient $w/z$ as a complex number by multiplying both the numerator and denominator by the conjugate of the denominator, $\bar{z}$:
+
+\[
+  \frac{w}{z} = \frac{w}{z} \cdot \frac{\bar{z}}{\bar{z}} = \frac{w\bar{z}}{z\bar{z}}.
+\]
+
+Since $z\bar{z}$ is always real, we can easily express $w\bar{z}/(z\bar{z})$ as a complex number.
+\end{important}
+
+Let's give this technique some practice.
+
+\par\Needspace{12\baselineskip}
+\begin{solution}{complex-quotients}
+
+\leavevmode
+\begin{problemparts}
+  \item \[\frac{1}{2-5i} \cdot \frac{2+5i}{2+5i} = \frac{2+5i}{(2-5i)(2+5i)} = \frac{2+5i}{2^2 + 5^2} = \frac{2}{29} + \frac{5i}{29}.\]
+
+  \item \[\frac{1}{2+5i} \cdot \frac{2-5i}{2-5i} = \frac{2-5i}{(2+5i)(2-5i)} = \frac{2-5i}{2^2 + 5^2} = \frac{2}{29} - \frac{5i}{29}.\]
+
+  \item \[\frac{-3+i}{2-5i} \cdot \frac{2+5i}{2+5i} = \frac{(-3+i)(2+5i)}{(2-5i)(2+5i)} = -\frac{11}{29} - \frac{13i}{29}.\]
+
+  \item \[\frac{-3-i}{2+5i} \cdot \frac{2-5i}{2-5i} = \frac{(-3-i)(2-5i)}{(2+5i)(2-5i)} = -\frac{11}{29} + \frac{13i}{29}.\]
+
+  \item We could simplify each fraction, and then add. Instead, we recognize that the denominators in the problem are conjugates, so their product is real. Therefore, the common denominator of the two fractions is a real number:
+  \begin{align*}
+    \frac{-3+i}{1+i}+\frac{-3-i}{1-i}
+      &=\frac{(-3+i)(1-i)+(-3-i)(1+i)}{(1+i)(1-i)}\\
+      &=\frac{-2+4i+-2-4i}{1^2+1^2}=\frac{-4}{2}=-2.\qedhere
+  \end{align*}
+\end{problemparts}
+\end{solution}
+
+Notice that the answer to part (b) is the conjugate of the answer to part (a), and the answer to part (d) is the conjugate of the answer to part (c). This isn’t a coincidence. We’ll explore why in Section 3.3. See if you can figure out why on your own before getting there.
+
+\begin{solution}{complex-rational-equation}[Find $z$ such that $\dfrac{2z-3i}{z+4}=-5+i$.]
+We begin by multiplying both sides by the denominator of the left side, which gives us $2z - 3i = (-5 + i)(z + 4)$. Expanding the right side then gives $2z - 3i = -5z - 20 + iz + 4i$. Putting all terms with $z$ on one side and terms without $z$ on the other gives us
+
+\[
+  7z - iz = -20 + 7i.
+\]
+
+Factoring $z$ out of the left side gives $z(7 - i) = -20 + 7i$. Dividing both sides by $7 - i$ then gives us
+
+\[
+  z = \frac{-20 + 7i}{7 - i} = \frac{-20 + 7i}{7 - i} \cdot \frac{7 + i}{7 + i} = \frac{-147 + 29i}{50} = -\frac{147}{50} + \frac{29}{50}i.\qedhere
+\]
+\end{solution}
+
+{\small\textbf{Editor's note.} The original equation requires $z\ne-4$. The value found above satisfies this condition.\par}
+
+\begin{sidenote}
+Mathematicians frequently use $w$ and $z$ as variables to represent complex numbers, and use $x$ and $y$ as variables to represent real numbers. Of course, this is not a hard-and-fast rule! As you’ll see in this book, the variable $x$ is so universally common that we will have many equations in terms of $x$ to which some solutions turn out to be nonreal.
+\end{sidenote}
+
+\Exercises
+
+\begin{exercise}
+Find all $z$ such that $4z^2 + 12 = 0.$
+\end{exercise}
+
+\begin{exercise}
+Let $a = 3 + 4i$ and $b = 12 - 5i$. Compute each of the following:
+\begin{complexarithmeticcolumns}{2}
+  \item $a - b$
+  \item $ab$
+  \columnbreak
+  \item $a^2 + 3a + 2$
+  \item $\dfrac{a}{\bar{b}} + \dfrac{\bar{a}}{b}$
+\end{complexarithmeticcolumns}
+\end{exercise}
+
+\begin{exercise}
+Write each of the following as a complex number:
+\begin{complexarithmeticcolumns}{2}
+  \item $\overline{2i} + \overline{7 - 2i}$
+  \item $\dfrac{1}{\overline{2+3i}+\overline{1+2i}}$
+\end{complexarithmeticcolumns}
+\end{exercise}
+
+\begin{exercise}
+$f(x) = \frac{x^6 + x^4}{x + 1}$. Find each of the following:
+\begin{complexarithmeticcolumns}{3}
+  \item $f(i)$
+  \item $f(-i)$
+  \item $f(i - 1)$
+\end{complexarithmeticcolumns}
+\end{exercise}
+
+\begin{exercise}
+What is $(i - i^{-1})^{-1}$? \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+Solve each of the following equations for $z$:
+\begin{complexarithmeticcolumns}{3}
+  \item $\dfrac{z + 3i}{z - 3} = 2$
+  \item $\dfrac{1 + 2i}{3z} = 4 + 5i$
+  \item $3z + \dfrac{z}{1 + i} = 10 - 4i$
+\end{complexarithmeticcolumns}
+\end{exercise}
+
+\begin{exercise}
+Let $S = i^n + i^{-n}$, where $n$ is an integer. Find the total number of possible distinct values of $S$. \ProblemSource{AHSME}
+\end{exercise}
+
+\endgroup

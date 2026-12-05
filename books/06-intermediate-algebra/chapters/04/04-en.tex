@@ -1,0 +1,145 @@
+% Printed pages 96–99 (source PDF pages 115–118).
+\Problems
+
+\begin{problem}{quadratic-classify-roots}
+\emph{Without finding the roots}, determine whether the roots of each of the following quadratics are nonreal, irrational, or rational. Also, determine the number of distinct roots each quadratic has.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2 - 4x + 20 = 0$
+  \item $2x^2 - 3x - 7 = 0$
+  \columnbreak
+  \item $r^2 - r - 462 = 0$
+  \item $-\frac{t^2}{2} + 4t - 8 = 0$
+
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+The quadratic formula gives us a quick way to determine the nature of the roots of a quadratic with real coefficients \emph{without even determining the roots of the quadratic}. To see how, we note that the roots of $ax^2 + bx + c$ are
+
+\[
+  x = \frac{-b}{2a} \pm \frac{\sqrt{b^2 - 4ac}}{2a}.
+\]
+
+So, if $a, b,$ and $c$ are real, these roots are nonreal if and only if $b^2 - 4ac < 0$. Moreover, the $\pm$ tells us that these roots form a conjugate pair, since $-b/2a$ is the real part of each root and the $\pm$ tells us that the imaginary parts of the roots are opposites.
+
+If the coefficients are real and $b^2 - 4ac = 0$, then both roots equal $-\frac{b}{2a}$. We say that such a quadratic has a double root at $x = -\frac{b}{2a}$, and it has only one distinct root. Finally, if $b^2 - 4ac > 0$, then the quadratic has two different real roots.
+
+If the coefficients are rational, we can go a step further. If $b^2 - 4ac$ is the square of a rational number, then both roots are rational, since each equals the sum or difference of two rational numbers divided by another rational number. Otherwise, the roots are both irrational.
+\begin{important}
+The \textbf{discriminant} of the quadratic $ax^2 + bx + c$ is $b^2 - 4ac$. When $a, b,$ and $c$ are real, we can use the discriminant to determine the nature of the roots of the quadratic:
+
+\AlgebraCalloutItem{If $b^2 - 4ac \ge 0$, the roots of the quadratic are real.}
+\AlgebraCalloutItem{If $b^2 - 4ac < 0$, the roots of the quadratic are a nonreal conjugate pair.}
+
+Furthermore, if $b^2 - 4ac = 0$, then the quadratic has a double root.
+
+If the coefficients of the quadratic are rational, then the roots of the quadratic are rational if and only if $b^2 - 4ac$ is the square of a rational number.
+\end{important}
+
+\begin{solution}{quadratic-classify-roots}[{
+\emph{Without finding the roots}, determine whether the roots of each of the following quadratics are nonreal, irrational, or rational. Also, determine the number of distinct roots the quadratic has.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2 - 4x + 20 = 0$
+  \item $2x^2 - 3x - 7 = 0$
+  \columnbreak
+  \item $r^2 - r - 462 = 0$
+  \item $-\frac{t^2}{2} + 4t - 8 = 0$
+\end{problemparts}
+\end{multicols}
+}]
+\leavevmode
+\begin{problemparts}
+  \item The discriminant is $(-4)^2 - 4(1)(20) = -64$, so the two distinct roots are not real.
+  \item The discriminant is $(-3)^2 - 4(2)(-7) = 65$, which is positive but not the square of a rational number. So, the roots are two distinct irrational numbers.
+  \item The discriminant is $(-1)^2 - 4(1)(-462) = 1849 = 43^2$, which is the square of a rational number. The coefficients of the quadratic are rational, so the roots are two different rational numbers.
+  \item The discriminant is $(4)^2 - 4\left(-\frac{1}{2}\right)(-8) = 0$, so this quadratic has one distinct root. The coefficients of the quadratic are rational, so the double root is rational.
+\end{problemparts}
+\end{solution}
+
+\Problems
+
+\begin{problem}{quadratic-conjugate-construction}
+\begin{problemparts}
+  \item Find the quadratic with real coefficients and quadratic term $x^2$ that has $3 + 2i$ as a root.
+  \item Find the quadratic with rational coefficients and quadratic term $x^2$ that has $-3 + 2\sqrt{7}$ as a root.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-real-parameter}
+In this problem, we find all pairs of real numbers $(x, y)$ such that there is at least one real number $t$ for which $y = 2tx - t^2$
+\begin{problemparts}
+  \item Treat $x$ and $y$ as constants, and write the equation as a quadratic with $t$ as the variable. Find the discriminant of the quadratic in terms of $x$ and $y$.
+  \item Use the discriminant from part (a) to describe all pairs of real numbers $(x, y)$ such that the quadratic has real roots. For all of these pairs, is it true that the equation $y = 2tx - t^2$ has at least one real solution $t$?
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{quadratic-conjugate-construction}[{
+\begin{problemparts}
+  \item Find the quadratic with real coefficients and quadratic term $x^2$ that has $3 + 2i$ as a root.
+  \item Find the quadratic with rational coefficients and quadratic term $x^2$ that has $-3 + 2\sqrt{7}$ as a root.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item Since the roots are nonreal but the coefficients are real, the roots form a conjugate pair. Therefore, the other root is $\overline{3+2i}=3-2i$. To find the quadratic, we note that the sum of the roots is $3 + 2i + 3 - 2i = 6$ and the product of the roots is $(3 + 2i)(3 - 2i) = 13$. Using Vieta’s Formulas, we now see that the quadratic is $x^2 - 6x + 13$.
+  \item The roots of $ax^2 + bx + c$ are
+
+  \[
+    x = \frac{-b}{2a} \pm \frac{\sqrt{b^2 - 4ac}}{2a}.
+  \]
+
+  If $a, b,$ and $c$ are rational, the only way a square root can be part of a root is from the second term. The $\pm$ before that term tells us that if $-3 + 2\sqrt{7}$ is one root of a quadratic with rational coefficients, then $-3 - 2\sqrt{7}$ is the other root. To build the quadratic, we again use Vieta. The sum of the roots is $-6$ and their product is $(-3 + 2\sqrt{7})(-3 - 2\sqrt{7}) = -19$, so the quadratic is $x^2 + 6x - 19$.
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{quadratic-real-parameter}[{
+Find all pairs of real numbers $(x, y)$ such that there is at least one real number $t$ for which $y = 2tx - t^2$.
+}]
+We wish to know when we can find real values of $t$ that satisfy the equation, so we view the given equation as a quadratic equation in $t$,
+
+\[
+  t^2 - 2xt + y = 0.
+\]
+
+The coefficient of $t$ is $-2x$ and the “constant term” of the quadratic (i.e., the term without $t$) is $y$. If $t$ is real, the discriminant of the quadratic must be nonnegative, so we must have
+
+\[
+  (-2x)^2 - 4(1)(y) \ge 0.
+\]
+
+Simplifying this inequality gives us $x^2 \ge y$. Therefore, if the ordered pair $(x, y)$ satisfies $x^2 \ge y$, then there is at least one real solution $t$ to the equation $y = 2tx - t^2$.
+\end{solution}
+
+The hardest part of Problem 4.21 was figuring out where to start. The subsequent algebraic manipulation in the problem was pretty straightforward. What helped us get started was focusing on just one of the three variables in the given equation. Our goal was to find the circumstances under which real values of $t$ exist, so we rewrote the equation as a quadratic in the variable $t$. This allowed us to use the discriminant to answer the question.
+
+\begin{concept}
+If an equation with multiple variables is quadratic in one of the variables, then viewing the equation as a quadratic in that variable allows us to use all our quadratic equation tools on the problem.
+\end{concept}
+
+\Exercises
+
+\begin{exercise}
+One of the roots of a quadratic with real coefficients is $6 + i\sqrt{5}$. Find the other root.
+\end{exercise}
+
+\begin{exercise}
+Find all $a$ such that $ax^2 - 5x + 9 = 0$ has only one distinct root.
+\end{exercise}
+
+\begin{exercise}
+Is it possible for a quadratic with real coefficients to have a double root that is nonreal? Why or why not?
+\end{exercise}
+
+\begin{exercise}
+In part (c) of Problem 4.16, we found the roots of the quadratic to be $3 - i$ and $8 - i$. Why is it possible for the quadratic to have roots that are not a conjugate pair?
+\end{exercise}
+
+\begin{exercise}
+It is given that one root of $2x^2 + rx + s = 0$, with $r$ and $s$ real numbers, is $3 + 2i$. Find $s$. \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+Find the real values of $K$ for which the equation $x = K^2(x - 1)(x - 2)$ has real roots.
+\end{exercise}

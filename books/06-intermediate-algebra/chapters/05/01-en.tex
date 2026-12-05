@@ -1,0 +1,393 @@
+% Printed pages 107–118 (source PDF pages 126–137).
+Geometrically speaking, a \textbf{parabola} is the locus of points in a plane that are equidistant from a given line and a point not on the line. The line is called the \textbf{directrix} of the parabola and the point is the parabola’s \textbf{focus}.
+
+\ConicBeside[.24\linewidth]{\ConicParabolaGeometry{0}}{%
+The solid curve at right is a parabola. The dashed horizontal line $\ell$ below the parabola is the parabola’s directrix and point $F$ “inside” the parabola is its focus. The line through the focus perpendicular to the directrix is the parabola’s \textbf{axis of symmetry}. As the name indicates (and we’ll prove in the first problem below), a parabola is symmetric about its axis of symmetry. The point where the axis intersects the parabola is the \textbf{vertex} of the parabola. As shown at right, the vertex of an upward-opening parabola with a horizontal directrix is the bottommost point of the parabola.}
+
+You may already know that the graph of a quadratic produces a parabola. In this section, we learn how our geometric definition of a parabola produces a quadratic equation.
+
+\Problems
+
+\begin{problem}{conics-parabola-symmetry}
+\ConicBeside[.25\linewidth]{\ConicParabolaGeometry{3}}{%
+In the diagram, $F$ is the focus of the parabola, $P$ is on the parabola, $\ell$ is the directrix, and $Q$ is the foot of the altitude from $P$ to $\ell$. Line $k$ passes through the focus and is perpendicular to the directrix. In this problem, we prove that the parabola is symmetric about line $k$.}
+
+Let $P'$ be the image of $P$ upon reflection over the line $k$. Our goal is to show that $P'$ is also on the parabola.
+\begin{problemparts}
+  \item Explain why $PQ = PF$.
+  \item Explain why $P'F = PF$.
+  \item Explain why the distance from $P'$ to $\ell$ equals $PQ$.
+  \item Explain why $P'$ is on the parabola. Why does this mean that the parabola is symmetric about line $k$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-parabola-midpoint}
+Show that the vertex of a parabola is the midpoint of the segment that connects the focus of the parabola to the point where the parabola's axis of symmetry intersects the parabola's directrix.
+\end{problem}
+
+\begin{problem}{conics-parabola-origin}
+Suppose a parabola on the Cartesian plane has focus $(0, t)$ and vertex $(0, 0)$, where $t > 0$.
+\begin{problemparts}
+  \item First, we show that the equation whose graph is this parabola can be written in the form $y = ax^2$, where $a = 1/(4t)$.
+
+  \begin{enumerate}[label=(\roman*),leftmargin=2.6em]
+    \item Find the equation whose graph is the directrix of the parabola.
+    \item Suppose that $(x, y)$ is a point on the parabola. In terms of $x, y$, and $t$, how far is the point $(x, y)$ from the focus? How far is the point from the directrix?
+    \item Because $(x, y)$ is on the parabola, what must be true about the two distances you found in part (ii)?
+    \item Find an equation that must be satisfied by $x$ and $y$. Show that your equation can be written in the form $y = ax^2$, where $a = 1/(4t)$. Does the same equation result if $t < 0$?
+  \end{enumerate}
+  \item Let $a$ be a nonzero constant. Find the focus and directrix of the graph of $y = ax^2$ in terms of $a$.
+  \item Graph the equation $y = ax^2$ for several values of $a$. How does the value of $a$ affect the graph?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-parabola-translate}
+\begin{problemparts}
+  \item Find an equation whose graph is a parabola with vertex $(0, 0)$ and focus $(0, 2)$.
+  \item Suppose we wish to find an equation whose graph is a parabola with vertex $(-6, 3)$ and focus $(-6, 5)$. How can we use our answer to part (a) to quickly find the desired equation?
+  \item Use the strategy from part (b) and your final equation from Problem 5.3 to find an equation whose graph is a parabola with vertex $(h, k)$ and focus $(h, k + t)$.
+  \item Find the vertex, focus, axis of symmetry, and directrix of the graph of $y = a(x - h)^2 + k$, where $a, h$, and $k$ are constants, and $a \neq 0$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-parabolas-two-directions}
+Graph the equations $y = (x + 2)^2 + 3$ and $x = (y + 2)^2 + 3$.
+\end{problem}
+
+\begin{problem}{conics-parabolas-find-equations}
+\begin{problemparts}
+  \item A parabola has vertex $(-2, 5)$ and directrix $y = \frac{7}{2}$. Find an equation whose graph is this parabola, and graph the parabola.
+  \item Find an equation whose graph is a parabola with vertex $(4, -1)$ and focus $(0, -1)$, and graph the parabola.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-parabolas-find-vertices}
+\begin{problemparts}
+  \item Find the vertex and axis of symmetry of the graph of $y^2 - 8y + x = 2$.
+  \item Find the vertex and axis of symmetry of the graph of $2x^2 + 14x - y = 1$.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{conics-parabola-symmetry}[{
+Prove that a parabola is symmetric about the line through its focus that is perpendicular to its directrix. In other words, show why this line earns the name "axis of symmetry."
+}]
+\leavevmode
+\ConicBeside[.27\linewidth]{\ConicParabolaGeometry{1}}{%
+We let $\ell$ be the directrix, $F$ be the focus, $P$ be a point on the parabola, and $k$ be the line through $F$ perpendicular to $\ell$. To show that $k$ is a line of symmetry of the parabola, we consider the reflection of $P$ over $k$, which we call point $P'$. We wish to show that $P'$ is on the parabola.}
+
+To show that $P'$ is on the parabola, we must show that it is just as far from $\ell$ as it is from $F$. Since $P$ is on the parabola, we already know that $PF = PQ$, where $Q$ is the foot of the altitude from $P$ to $\ell$ (so $PQ$ is the distance from $P$ to $\ell$). Because $P'$ is the image of $P$ upon reflection over $k$, and $F$ is its own image upon this reflection, we have $P'F = PF$. Meanwhile, because $\overline{PQ}$ is parallel to $k$, the image of $\overline{PQ}$, which is $\overline{P'Q'}$, is parallel to both $k$ and $\overline{PQ}$. Since $\overline{PQ} \perp \ell$ and $\overline{PQ} \parallel \overline{P'Q'}$, we know that $\overline{P'Q'} \perp \ell$ as well. This means that $P'Q'$ is the distance from $P'$ to $\ell$. Since $\overline{P'Q'}$ is the image of $\overline{PQ}$ upon reflection over $k$, we have $P'Q' = PQ$. Finally, because $PF = PQ$, $PF = P'F$, and $PQ = P'Q'$, we have $P'F = P'Q'$. So, $P'$ is equidistant from $F$ and from $\ell$, which means that $P'$ is on the parabola. Therefore, the image of each point on the parabola upon reflection over $k$ is also on the parabola, which means that $k$ is a line of symmetry of the parabola.
+
+This is why the line through the focus of a parabola that is perpendicular to the directrix is called the \textbf{axis of symmetry}.
+\end{solution}
+
+\begin{solution}{conics-parabola-midpoint}[{
+Show that the vertex of a parabola is the midpoint of the segment that connects the focus of the parabola to the point where the parabola’s axis of symmetry intersects the parabola’s directrix.
+}]
+\leavevmode
+\ConicBeside[.25\linewidth]{\ConicParabolaGeometry{2}}{%
+Let $V$ be the point where the axis intersects the parabola, and let $Z$ be the point where the axis meet the directrix. Because the axis is perpendicular to the directrix, $\overline{VZ}$ is perpendicular to the directrix. Therefore, $VZ$ is the distance between the vertex and the directrix. Since $V$ is on the parabola, it is equidistant from the focus and the directrix. Letting the focus be $F$, we therefore have $VF = VZ$. Because $F, V$, and $Z$ are different points on the same line such that $VF = VZ$, point $V$ is the midpoint of $\overline{FZ}$, as desired.}
+\end{solution}
+
+\begin{solution}{conics-parabola-origin}[{
+Suppose a parabola on the Cartesian plane has focus $(0, t)$ and vertex $(0, 0)$, where $t \neq 0$.
+\begin{problemparts}
+  \item Let $(x, y)$ be a point on the parabola. Find an equation that must be satisfied by $x$ and $y$. Show that your equation can be written in the form $y = ax^2$, where $a = 1/(4t)$.
+  \item Let $a$ be a nonzero constant. Find the vertex, focus, and directrix of the graph of $y = ax^2$ in terms of $a$.
+  \item Graph the equation $y = ax^2$ for several values of $a$. How does the value of $a$ affect the graph?
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item We’ll first tackle the case in which $t > 0$. The axis of symmetry of a parabola passes through the vertex and the focus. Since the vertex and focus are both on the $y$-axis, the axis of symmetry of this parabola is vertical. The axis of symmetry and directrix of a parabola are perpendicular, so the directrix, which we’ll call $\ell$, is horizontal. Moreover, the vertex of a parabola is equidistant
+  from the focus and the directrix. So, because the vertex is $t$ below the focus, the directrix is $t$ below the vertex. This means that the directrix is the graph of $y = -t$.
+
+  \ConicBeside[.35\linewidth]{\ConicOriginFocus{1}}{%
+Let point $P$ be on the parabola, where $P = (x, y)$. Let the focus be point $F$ and the directrix be line $\ell$. By the definition of a parabola, the length of $\overline{PF}$ equals the distance from $P$ to $\ell$. We let $Q$ be the foot of the altitude from $P$ to $\ell$, so $PQ$ is the distance from $P$ to $\ell$.
+
+  The distance formula gives us $PF = \sqrt{(x - 0)^2 + (y - t)^2}$. $P$ and $F$ cannot be on opposite sides of $\ell$, since this would force $PF$ to be greater than the distance from $P$ to $\ell$. Therefore, $P$ is above $\ell$, as shown, so $y > -t$ and the distance $PQ$ is $y - (-t) = y + t$. This distance must equal $PF$, so we have}
+  \[
+    \sqrt{(x - 0)^2 + (y - t)^2} = y + t.
+  \]
+
+  We square both sides to get rid of the radical, and we have $x^2 + (y - t)^2 = (y + t)^2$. Subtracting $(y - t)^2$ from both sides gives
+
+  \[
+    x^2 = (y + t)^2 - (y - t)^2 = 4ty.
+  \]
+
+  Solving this equation for $y$ gives $y = \frac{1}{4t}x^2$.
+
+  \ConicBeside[.35\linewidth]{\ConicOriginFocus{-1}}{%
+If $t < 0$, then the focus is below the directrix, as shown at right. The distance from $P = (x, y)$ to $\ell$ is $-t - y$, but $PF$ equals the same expression as before, so we have}
+  \[
+    \sqrt{(x - 0)^2 + (y - t)^2} = -t - y.
+  \]
+
+  Because $(-t - y)^2 = (y + t)^2$, squaring this equation leads to the same equation as the one we found for $t > 0$.
+
+  We could have knocked off both cases at once by noting that in either case, the distance from $P$ to $\ell$ is $|y - (-t)|$. This expression equals $|y + t|$, and it must equal $PF$, so we have
+
+  \[
+    \sqrt{(x - 0)^2 + (y - t)^2} = |y + t|.
+  \]
+
+  Squaring both sides gives $(x - 0)^2 + (y - t)^2 = (|y + t|)^2$. We have $|y + t|^2 = (y + t)^2$, because $|z|^2 = z^2$ for all $z$, so $(x - 0)^2 + (y - t)^2 = (y + t)^2$, as before.
+
+  We can reverse our steps in Problem 5.3 to show that the graph of any equation of the form $y = \frac{1}{4t}x^2$, where $t$ is a nonzero constant, is a parabola with vertex $(0, 0)$, focus $(0, t)$, and directrix $y = -t$.
+  \item We just found that a parabola with vertex $(0, 0)$, focus $(0, t)$, and directrix $y = -t$ is the graph of the equation $y = \frac{1}{4t}x^2$. If we let $a = \frac{1}{4t}$, then this equation is $y = ax^2$. Solving $a = \frac{1}{4t}$ for $t$ in terms of $a$ gives $t = \frac{1}{4a}$. The vertex is still just $(0, 0)$, but using this expression for $t$ allows us to write the focus as $(0, \frac{1}{4a})$ and the directrix as $y = -\frac{1}{4a}$.
+  \item Below are graphs of $y = ax^2$ for $a = 5, a = 1/5$, and $a = -1/5$.
+
+\ConicFigure[.94\linewidth]{\ConicParabolaCompare{5}{.88}{2.6}\quad\ConicParabolaCompare{.2}{4.3}{2.1}\quad\ConicParabolaCompare{-.2}{4.3}{-.1}}
+
+  These three graphs give us a good idea how the coefficient of $x^2$ affects the graph of the quadratic. The most striking difference is that the graph of $y = -x^2/5$ opens downward, while our other two graphs open upward. This suggests that whenever the coefficient of $x^2$ is negative, the graph opens downward, and when this coefficient is positive, the graph opens upward.
+
+  We can see why this is true by considering very large values of $x$. When $x$ gets very large and $y = x^2/5$, then $y$ becomes a large positive number. When $x$ gets very large and $y = -x^2/5$, then $y$ becomes much less than 0.
+
+  \ConicBeside[.33\linewidth]{\ConicParabolaWidths}{%
+The coefficient of $x^2$ also affects the width of the parabola. The graph of $y = 5x^2$ is much narrower than that of $y = x^2$, which is narrower than that of $y = x^2/5$. To see this effect more clearly, consider the graphs of $y = 5x^2$, $y = x^2$, and $y = x^2/5$ all on the same Cartesian plane at right.
+
+  Another feature we note from these graphs is that we have an algebraic explanation for why a parabola is symmetric about its axis. Focusing on the graph of $y = x^2$, we see that for every point $(x, x^2)$ on the graph with $x \neq 0$, there is a point $(-x, x^2)$ also on the graph. The point $(-x, x^2)$ is the reflection of the point $(x, x^2)$ over the $y$-axis, so the parabola is symmetric about the $y$-axis, which is its axis of symmetry.}
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{conics-parabola-translate}[{
+\begin{problemparts}
+  \item Find an equation whose graph is a parabola with vertex $(0, 0)$ and focus $(0, 2)$.
+  \item Suppose we wish to find an equation whose graph is a parabola with vertex $(-6, 3)$ and focus $(-6, 5)$. How can we use our answer to part (a) to quickly find the desired equation?
+  \item Use the strategy from part (b) and your final equation from Problem 5.3 to find an equation whose graph is a parabola with vertex $(h, k)$ and focus $(h, k + t)$.
+  \item Find the vertex, focus, axis of symmetry, and directrix of the graph of $y = a(x - h)^2 + k$, where $a$, $h$, and $k$ are constants.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item A parabola with vertex $(0, 0)$ and focus $(0, \frac{1}{4a})$ is the graph of the equation $y = ax^2$. Therefore, to find an equation whose graph is a parabola with vertex $(0, 0)$ and focus $(0, 2)$, we must find the value of $a$ such that $\frac{1}{4a} = 2$. Solving this equation gives us $a = \frac{1}{8}$, so the parabola is the graph of $y = \frac{1}{8}x^2$.
+  \item Let $\mathcal{P}$ be the parabola with vertex $(-6, 3)$ and focus $(-6, 5)$. The vertex of $\mathcal{P}$ is 2 units below the focus, just as in part (a). But the vertex of $\mathcal{P}$ is not the origin, so it appears at first that we cannot use what we know about the graphs of equations of the form $y = ax^2$.
+
+  However, if we shift the parabola with vertex $(0, 0)$ and focus $(0, 2)$ left 6 units and up 3 units, we get a parabola with vertex $(-6, 3)$ and focus $(-6, 5)$. Mathematically speaking, this "shift" is a \textbf{translation}. But is the result of this translation the only parabola with vertex $(-6, 3)$ and focus $(-6, 5)$?
+
+  To answer this question, we note that once we know the vertex and the focus of a parabola, we can find the directrix of the parabola. Moreover, there is only one possible parabola with a given focus and directrix. Combining these observations tells us that there is only one possible parabola with a given focus and vertex. Therefore, there is only one parabola with vertex $(-6, 3)$ and focus $(-6, 5)$, so the result of our translation is the parabola $\mathcal{P}$ we seek.
+
+  Now, we're ready to find the equation that has $\mathcal{P}$ as its graph. $\mathcal{P}$ is the result of translating the parabola in part (a) left 6 units and up 3 units. Therefore, for every point $(x, y)$ on the graph of $y = \frac{1}{8}x^2$, there is a point $(x', y')$ on $\mathcal{P}$ where $(x', y') = (x - 6, y + 3)$. For example, the vertex of $\mathcal{P}$ is $(0 - 6, 0 + 3) = (-6, 3)$.
+
+  \ConicBeside[.30\linewidth]{\ConicParabolaShift}{%
+Parabola $\mathcal{P}$ is graphed as a solid curve at right, and the graph of $y = \frac{1}{8}x^2$ is dashed. Notice that every point on $\mathcal{P}$ is 6 units to the left and 3 units above a corresponding point on the dashed parabola.
+
+  We can now use the relationship $(x', y') = (x - 6, y + 3)$ to find an equation whose graph is $\mathcal{P}$. For any point $(x', y')$ on $\mathcal{P}$, we must have $x' = x - 6$ and $y' = y + 3$, where $(x, y)$ is a point on the graph of $y = \frac{1}{8}x^2$. We solve $x' = x - 6$ and $y' = y + 3$ for $x$ and $y$, respectively, to find $x = x' + 6$ and $y = y' - 3$. Since $(x, y)$ must satisfy $y = \frac{1}{8}x^2$, we substitute our expressions for $x$ and $y$ to get an equation relating $x'$ and $y'$:}
+  \[
+    y' - 3 = \frac{1}{8}(x' + 6)^2.
+  \]
+
+  Therefore, $\mathcal{P}$ consists of every point $(x', y')$ that satisfies $y' - 3 = \frac{1}{8}(x' + 6)^2$. In other words, $\mathcal{P}$ is the graph of the equation $y - 3 = \frac{1}{8}(x + 6)^2$.
+
+  We can test our equation by confirming that the vertex satisfies the equation. Indeed, when $x = -6$ and $y = 3$, both sides of the equation equal 0. This check doesn't mean our equation is definitely correct; there are infinitely many equations whose graphs pass through $(-6, 3)$. However, quick checks like this help us catch errors.
+
+  You may have noticed that our using a translation to produce the equation $y - 3 = \frac{1}{8}(x + 6)^2$ from the equation $y = \frac{1}{8}x^2$ is a lot like our discussion of transforming functions in Section 2.2. It's
+  not only "a lot like" transforming functions; it's exactly the same! If we let $f(x) = \frac{1}{8}x^2$, then the parabola in part (a) is the graph of $f$. In part (b), we must shift this graph to the left 6 units and up 3. Our work in Section 2.2 tells us that the result is the graph of $y = f(x + 6) + 3$, which is $y = \frac{1}{8}(x + 6)^2 + 3$, or $y - 3 = \frac{1}{8}(x + 6)^2$.
+  \item Let $\mathcal{P}$ be the parabola with vertex $(h, k)$ and focus $(h, k + t)$. We follow the same steps as in part (b) to find an equation whose graph is $\mathcal{P}$.
+
+  The graph of the equation $y = \frac{1}{4t}x^2$ is a parabola with vertex $(0, 0)$ and focus $(0, t)$. So, the vertex and focus of $\mathcal{P}$ are $h$ to right and $k$ above the vertex and focus, respectively, of the graph of $y = \frac{1}{4t}x^2$. Therefore, $\mathcal{P}$ is the result of shifting the graph of $y = \frac{1}{4t}x^2$ right $h$ units and up $k$ units. In other words, for every point $(x, y)$ on the graph of $y = \frac{1}{4t}x^2$, there is a point $(x', y')$ on $\mathcal{P}$ where $(x', y') = (x + h, y + k)$. This means $\mathcal{P}$ consists of all points $(x', y')$ such that $x' = x + h$ and $y' = y + k$. Solving these equations for $x$ and $y$, respectively, gives $x = x' - h$ and $y = y' - k$. Because $(x, y)$ must satisfy the equation $y = \frac{1}{4t}x^2$, we can substitute our expressions for $x$ and $y$ to find
+
+  \[
+    y' - k = \frac{1}{4t}(x' - h)^2.
+  \]
+
+  As before, we can get rid of the prime symbols and write that $\mathcal{P}$ is the graph of the equation $y - k = \frac{1}{4t}(x - h)^2$. We can also write this equation as $y = \frac{1}{4t}(x - h)^2 + k$.
+  \item We just learned that the graph of the equation $y = \frac{1}{4t}(x - h)^2 + k$ is a parabola with vertex $(h, k)$ and focus $(h, k + t)$. If we let $a = \frac{1}{4t}$, then the equation becomes $y = a(x - h)^2 + k$. The vertex is still $(h, k)$, and we can solve $a = \frac{1}{4t}$ for $t$ to find that the focus is $(h, k + \frac{1}{4a})$.
+
+  Because the focus has the same $x$-coordinate as the vertex, the axis of symmetry is the vertical line through the vertex, which is $x = h$. Since the axis of symmetry is vertical, the directrix is horizontal. The $y$-coordinate of the vertex is $k$, the $y$-coordinate of the focus is $k + \frac{1}{4a}$, and the vertex is equidistant from the focus and directrix, so the directrix must be the line $y = k - \frac{1}{4a}$.
+
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+The \textbf{standard form} of an equation whose graph is a parabola that opens vertically (upward or downward) is
+
+\[
+  y = a(x - h)^2 + k,
+\]
+
+where $a, h$, and $k$ are constants with $a \neq 0$. If the $a > 0$, then the parabola opens upward, and if $a < 0$, then the parabola opens downward. The vertex of the parabola is $(h, k)$ and the axis of symmetry is $x = h$.
+\end{important}
+
+The power of this standard form is that every equation whose graph is a parabola that opens upward or downward can be written in this form. Once we have the equation in this form, we can easily determine the vertex and axis of symmetry of the parabola as described above. We can also note that the focus of such a parabola is $(h, k + \frac{1}{4a})$ and the directrix is $y = k - \frac{1}{4a}$.
+
+Now, let's graph a couple particular parabolas.
+
+\begin{solution}{conics-parabolas-two-directions}
+From our work in Problem 5.4, we recognize $y = (x + 2)^2 + 3$ as an equation that is in the standard form of an equation whose graph is an upward-opening parabola. Since $(x + 2)^2$ is nonnegative for all real $x$, the smallest possible value of $(x + 2)^2 + 3$ occurs when $(x + 2)^2 = 0$, which is when $x = -2$. When $x = -2$, we have $y = 3$, so the bottommost point of the parabola, which is the vertex of the parabola, is $(-2, 3)$.
+
+We find more points on the graph by choosing various values of $x$ and find the corresponding values of $y$. We thereby produce the graph below.
+
+\ConicFigure[.21\linewidth]{\ConicParabolaPlot{-5.7}{4.2}{-2}{9.8}{-4.5}{.5}{(\x,{(\x+2)^2+3})}}
+
+At first glance, the equation $x = (y + 2)^2 + 3$ resembles the standard form we discussed in Problem 5.4. However, in this equation, the $y$ term is squared, rather than the $x$ term. We can get a sense for the graph the same way we found the graph of $y = (x + 2)^2 + 3$. First, we note that $(y + 2)^2$ is nonnegative for all real $y$, and is zero for $y = -2$. Therefore, $(y + 2)^2 + 3$ is minimized when $y = -2$, which makes $x = 3$. For all other values of $y$, the value of $x$ is greater than 3, which means that $(x, y) = (3, -2)$ is the leftmost point of the graph.
+
+Choosing more values of $y$ and computing the corresponding values of $x$, we produce the next graph. As expected, the graph is a parabola with vertex $(3, -2)$, but its axis of symmetry is horizontal rather than vertical.
+\ConicFigure[.23\linewidth]{\ConicParabolaPlot{-3}{10}{-6}{3.5}{-4.65}{.65}{({(\x+2)^2+3},\x)}}
+\end{solution}
+
+Using similar methods to those we used in Problem 5.4, we can show that the graph of any equation of the form $x = a(y - k)^2 + h$ is a horizontally-opening parabola:
+
+\begin{important}
+The \textbf{standard form} of an equation whose graph is a parabola that opens horizontally (rightward or leftward) is
+
+\[
+  x = a(y - k)^2 + h,
+\]
+
+where $a, h$, and $k$ are constants with $a \neq 0$. If $a > 0$, then the parabola opens rightward and if $a < 0$, it opens leftward. The vertex of the parabola is $(h, k)$ and the axis of symmetry is $y = k$.
+\end{important}
+
+We can also show that the graph of $x = a(y - k)^2 + h$ has focus $(h + \frac{1}{4a}, k)$ and directrix $x = h - \frac{1}{4a}$.
+
+Combining our observations about the graphs of equations of the form $y = a(x - h)^2 + k$ and $x = a(y - k)^2 + h$, where $a, h$, and $k$ are constants with $a \neq 0$, we have the following:
+
+\begin{important}
+Suppose we have an equation of the form $Ax^2 + By^2 + Cx + Dy + E = 0$, where $A, B, C, D, E$ are constants such that one of $A$ or $B$ is zero and the other is nonzero. The graph of the equation is a parabola. If $A \neq 0$, then the parabola opens upward or downward. If $B \neq 0$, then the parabola opens leftward or rightward.
+\end{important}
+
+\emph{Editor’s note.} The first case also requires $D\ne0$ ($A\ne0$), and the second requires $C\ne0$ ($B\ne0$), for the equation to represent a parabola.
+
+An equation does not have to be in the form described above in order to have a graph that is a parabola. Specifically, if the axis of symmetry of a parabola on the Cartesian plane is not horizontal or vertical, then the equation whose graph is this parabola does not fit either of the standard forms we discuss in this section. We need more advanced mathematical tools to study these parabolas thoroughly, so we'll focus on vertically-opening and horizontally-opening parabolas in this text.
+
+\begin{solution}{conics-parabolas-find-equations}
+\leavevmode
+\begin{problemparts}
+  \item Because the vertex is $\frac{3}{2}$ above the directrix, the focus is $\frac{3}{2}$ above the vertex, at $(-2, \frac{13}{2})$. Therefore, any point $(x, y)$ on the parabola is equidistant from $(-2, \frac{13}{2})$ (the focus) and $y = \frac{7}{2}$ (the directrix), so we have
+
+  \[
+    \sqrt{(x + 2)^2 + \left(y - \frac{13}{2}\right)^2} = y - \frac{7}{2}.
+  \]
+
+  Squaring both sides and rearranging gives
+
+  \[
+    (x + 2)^2 = \left(y - \frac{7}{2}\right)^2 - \left(y - \frac{13}{2}\right)^2 = \left(y - \frac{7}{2} + y - \frac{13}{2}\right)\left(y - \frac{7}{2} - \left(y - \frac{13}{2}\right)\right) = 6y - 30.
+  \]
+
+  Solving for $y$ in terms of $x$ gives $y = \frac{1}{6}(x + 2)^2 + 5$.
+
+  We could also have used the standard form of the equation of a parabola to find the desired equation. Specifically, we know that since the directrix is a horizontal line, the equation must be of the form
+
+  \[
+    y = a(x - h)^2 + k.
+  \]
+
+  Furthermore, since the vertex is $(-2, 5)$ and the vertex must be $(h, k)$, we have $h = -2$ and $k = 5$. Now all we have to do is find $a$. For that, we use the directrix. The directrix must have the form $y = k - \frac{1}{4a}$. Since we are given that the directrix is $y = \frac{7}{2}$ and we found above that $k = 5$, we must have $5 - \frac{1}{4a} = \frac{7}{2}$. Therefore, $a = \frac{1}{6}$, so our equation is
+
+  \[
+    y = \frac{1}{6}(x + 2)^2 + 5.
+  \]
+
+  \ConicBeside[.21\linewidth]{\ConicParabolaPlot{-7}{5}{-1.5}{11}{-6.4}{2.4}{(\x,{(\x+2)^2/6+5})}}{%
+To graph the parabola, we start with the vertex $(-2, 5)$. Since $x$ is squared and $a$ is positive, the parabola opens upward. We then choose values of $x$ greater than $-2$ and find the corresponding values of $y$ to graph the right side of the parabola. The left side is the reflection of the right side over the axis of symmetry $x = -2$, and we have the graph shown at right.}
+  \item The focus and vertex are on the same horizontal line, so the axis of symmetry is horizontal. Therefore, the directrix is vertical. Since the focus is 4 to the left of the vertex, the directrix must be 4 to the right of the vertex, which means the directrix is the graph of $x = 8$.
+  Because the parabola has focus $(0, -1)$ and directrix $x = 8$, every point $(x, y)$ on the parabola must satisfy
+
+  \[
+    \sqrt{(x - 0)^2 + (y + 1)^2} = 8 - x.
+  \]
+
+  We have $8 - x$ on the right rather than $x - 8$ because the fact that the focus is to the left of the directrix tells us that every point on the parabola is to the left of the directrix. Therefore, if $(x, y)$ is on the parabola, we have $x < 8$, and the distance from this point to the directrix is $8 - x$.
+
+  Squaring both sides of this equation gives us $x^2 + (y + 1)^2 = x^2 - 16x + 64$, and solving for $x$ gives us $x = -\frac{1}{16}(y + 1)^2 + 4.$
+
+  As in part (a), we could also have used our understanding of the standard form of a parabola. The vertex $(4, -1)$ is 4 units to the right of the focus $(0, -1)$, so the parabola opens leftward, and its equation has the form $x = a(y - k)^2 + h$. From the vertex, we have $h = 4$ and $k = -1$. From the $x$-coordinate of the focus we have $h + \frac{1}{4a} = 0$, from which we find $\frac{1}{4a} = -h = -4$, so $a = -\frac{1}{16}$. Therefore, our equation is
+
+  \[
+    x = -\frac{1}{16}(y + 1)^2 + 4.
+  \]
+
+  \ConicBeside[.18\linewidth]{\ConicParabolaPlot{-1.6}{6.6}{-11}{9}{-10}{8}{({4-(\x+1)^2/16},\x)}}{%
+To graph this equation, we again start with the vertex $(4, -1)$. We then choose values of $y$ (because we have $x$ in terms of $y$ in our equation above) and find corresponding values of $x$ to produce the graph shown at right.}
+\end{problemparts}
+\end{solution}
+
+In Problem 5.6, we showed two methods to get the equation for each parabola to highlight what's important in this chapter. In each case, using our standard form looks easier. This shows the power of understanding how to use standard forms of equations, and why we bother developing them. However, our other approach, starting from the geometric definition of a parabola, shows that even when we don't know or remember our formulas, all is not lost. We can start from the fundamentals and follow the footsteps of the work we did when deriving the standard form.
+
+\begin{solution}{conics-parabolas-find-vertices}[{
+\begin{problemparts}
+  \item Find the vertex and axis of symmetry of the graph of $y^2 - 8y + x = 2.$
+  \item Find the vertex and axis of symmetry of the graph of $2x^2 + 14x - y = 1.$
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item First, we note that $y$ is squared, not $x$. So, the parabola opens left or right. If we write the equation in the form $x = a(y - k)^2 + h$, we can easily identify the vertex and axis.
+
+  We start by solving for $x$ to find $x = -y^2 + 8y + 2$. We then complete the square on the right side. To do so, we first factor $-1$ out of the first two terms, to get $x = -1(y^2 - 8y) + 2$. We then complete the square by adding $(-1)(16) - (-1)(16)$ (which equals 0) to the right side to give
+
+  \[
+    x = -(y^2 - 8y) + (-1)(16) - (-1)(16) + 2 = -1(y^2 - 8y + 16) + 18 = -1(y - 4)^2 + 18.
+  \]
+
+  What's wrong with this next step:
+
+  \begin{bogussolution}
+  We have $a=-1$, $h=4$, and $k=18$, so the vertex is $(4,18)$.
+  \end{bogussolution}
+
+  We see our mistake immediately if we check to see if the point $(4, 18)$ satisfies the original equation. The vertex is on the parabola, so this point should satisfy the equation. However, when we substitute $(x, y) = (4, 18)$ in the left side of the equation $y^2 - 8y + x = 2$, we have $y^2 - 8y + x = 18^2 - 8(18) + 4 = 184$, so clearly something is wrong.
+
+  We overlooked which variable is squared. Our equation in standard form is $x = -1(y - 4)^2 + 18$. Since $y$ is squared, the parabola opens horizontally. We can read off the correct answer by comparing $x = -1(y - 4)^2 + 18$ to the standard form we found earlier, $x = -1(y - k)^2 + h$. We then have $a = -1, h = 18$, and $k = 4$, so the vertex is $(18, 4)$ and the axis is $y = 4$.
+
+  We can also simply think about the equation to determine the axis and vertex. We can see that the parabola opens leftward by noting that as $y$ gets much larger than 0 or much smaller than 0, the corresponding value of $x$ is much less than 0. Since $x = -1(y - 4)^2 + 18$ and $-1(y - 4)^2 \leq 0$ for all real $y$, the rightmost point on the parabola occurs when $y = 4$. This makes our squared term 0, and gives $x = 18$, so our vertex is $(18, 4)$. The axis of symmetry is the horizontal line through the vertex (because the parabola opens horizontally), so the axis is $y = 4$.
+  \item We again start by isolating the non-squared variable, to get $y = 2x^2 + 14x - 1$, then we complete the square to get
+
+  \[
+    y = 2\left(x + \frac{7}{2}\right)^2 - \frac{51}{2}.
+  \]
+
+  This fits our standard form, $y = a(x - h)^2 + k$, of a parabola that opens vertically. What’s wrong with this next step:
+
+  \begin{bogussolution}
+  We therefore have $a = 2, h = \frac{7}{2}$, and $k = -\frac{51}{2}$, so the vertex is $(\frac{7}{2}, -\frac{51}{2})$.
+  \end{bogussolution}
+
+  We see our error by putting the supposed vertex into our equation in standard form. We quickly see it doesn’t work, because the expression $2(x + \frac{7}{2})^2$ isn’t 0 when $x = \frac{7}{2}$ (so $y \neq -\frac{51}{2}$ when $x = \frac{7}{2}$).
+
+  This time, we made a sign error. Notice that in our standard form, we have $(x - h)^2$, not $(x + h)^2$. So, for our equation $y = 2\left(x + \frac{7}{2}\right)^2 - \frac{51}{2}$, we have $h = -\frac{7}{2}$, not $h = \frac{7}{2}$. We also have $k = -\frac{51}{2}$, so the vertex is $(- \frac{7}{2}, -\frac{51}{2})$ and the axis is $x = -\frac{7}{2}$.
+
+  \begin{warning}
+  Be very wary of sign errors when working with parabolas (or other conic sections). One quick way to check for mistakes when working with parabolas is to plug the point that you think is the vertex into your equation. If the resulting equation isn’t true, then you’ve made a mistake somewhere.
+  \end{warning}
+
+  We could have avoided the sign error by thinking about the equation rather than reaching for our formulas right away. Since $y = 2\left(x + \frac{7}{2}\right)^2 - \frac{51}{2}$ and $2\left(x + \frac{7}{2}\right)^2$ is always nonnegative, the bottommost point on the graph will occur when $2\left(x + \frac{7}{2}\right)^2 = 0$, which gives us $x = -\frac{7}{2}$, so $y = -\frac{51}{2}$. Therefore, the vertex is $(- \frac{7}{2}, -\frac{51}{2})$. The axis of symmetry is the vertical line through the vertex, which is $x = -\frac{7}{2}$.
+\end{problemparts}
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find an equation whose graph is a parabola with directrix $y = -1$ and vertex $(1, 3)$.
+\end{exercise}
+
+\begin{exercise}
+\begin{problemparts}
+  \item What is the directrix of a parabola with focus $(3, 5)$ and vertex $(2, 5)$?
+  \item What is the directrix of a parabola with focus $(3, 7)$ and vertex $(2, 5)$? \textbf{Hints:} 250
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Find the vertex and axis of symmetry of the parabolas that result from graphing the following equations. Draw the graph of each.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $y = \frac{1}{4}(x - 3)^2 + 2$
+  \item $x = 5y^2 - 20y + 23$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+For each of the following parts, find an equation whose graph is a parabola with the given properties.
+\begin{problemparts}
+  \item The focus is $(2, 2)$ and the directrix is $x = 4$.
+  \item The vertex is $(4, 6)$, the axis of symmetry is horizontal, and the parabola passes through $(-2, 2)$.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}*
+\ConicBeside[.24\linewidth]{\ConicLatus}{%
+The \textbf{latus rectum} of a parabola is a line segment passing through the focus of the parabola such that the segment is parallel to the directrix and has both endpoints on the parabola, as shown in the diagram. Show that the latus rectum of the graph of the equation $y = a(x - h)^2 + k$ with $a > 0$ has length $1/a$. \textbf{Hints:} 327}
+\end{exercise}

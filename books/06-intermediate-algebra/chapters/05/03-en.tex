@@ -1,0 +1,175 @@
+% Printed pages 121–126 (source PDF pages 140–145).
+\Problems
+
+\begin{problem}{conics-quadratic-minimum-graph}
+Let $f(x) = x^2 + 6x + 5$.
+\begin{problemparts}
+  \item Graph $f$.
+  \item Find the smallest possible value of $f(x)$ if $x$ is a real number.
+  \item How is the value of $x$ for which $f(x)$ is minimized related to the roots of $f(x)$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-quadratic-extremum-general}
+Let $f(x) = ax^2 + bx + c$, where $a, b,$ and $c$ are real numbers and $a > 0$. In terms of $a, b,$ and/or $c$, find the real value of $x$ that makes $f(x)$ as small as possible. What happens if $a$ is negative?
+\end{problem}
+
+\begin{problem}{conics-complex-minimum-distance}
+Let $k$ be a real number. Find the minimum possible distance between $k(1 + 3i)$ and $2i$ in the complex plane.
+\end{problem}
+
+\begin{problem}{conics-track-max-area}
+Greg can bicycle at 20 miles per hour on pavement and 10 miles per hour on gravel. Greg is building a rectangular track with one side paved and three sides gravel. Greg would like to build the track so that it takes him 3 hours to ride all the way around the track. In this problem, we find how long the paved side should be if he wishes his track to enclose as large an area as possible. (We assume the track itself has negligible width.)
+\begin{problemparts}
+  \item Let the dimensions of the track be $x$ and $y$, where the paved side has length $x$. Use Greg's speed on pavement and gravel to find an equation for $x$ and $y$, and find an expression in terms of $x$ that we wish to maximize.
+  \item Determine how long the paved side should be if he wishes his track to enclose as large an area as possible.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-equal-domain-range}
+Let $f(x) = \sqrt{ax^2 + bx}$. For how many real values of $a$ is there at least one positive value of $b$ for which the domain of $f$ and the range $f$ are the same? \ProblemSource{AMC 12}
+\end{problem}
+
+\begin{solution}{conics-quadratic-minimum-graph}
+\leavevmode
+\begin{problemparts}
+  \item \ConicBeside[.18\linewidth]{\ConicParabolaPlot{-8}{6}{-6}{7}{-6.2}{.2}{(\x,{(\x+3)^2-4})}}{%
+Since $f(x)$ is a quadratic, its graph is a parabola. We complete the square to give $f(x) = (x + 3)^2 - 4$, and we see that the graph of $f$ is an upward-opening parabola with vertex $(-3, -4)$, as shown at right.}
+  \item Our graph gives the answer right away. The smallest value of $f(x)$ corresponds to the $y$-coordinate of the lowest point on the graph of $f$. This lowest point is the vertex, $(-3, -4)$, so the smallest possible value of $f(x)$ is $-4$, which occurs when $x = -3$.
+
+  Algebraically speaking, we can see that $-4$ is the smallest possible value of $f(x)$ after we have completed the square to find $f(x) = (x + 3)^2 - 4$. Since $(x + 3)^2 \ge 0$ for all real $x$, we have $(x + 3)^2 - 4 \ge -4$, which means $f(x) \ge -4$. We also have $f(-3) = -4$, so $-4$ is indeed the minimum of $f(x)$.
+  \item Factoring gives us $f(x) = (x + 1)(x + 5)$, so the roots of $f(x)$ are $-1$ and $-5$. The value of $x$ that minimizes $f(x)$ is the average of these roots. Our graphical approach to finding the minimum explains why. The vertex of a parabola is on the axis of symmetry. The parabola’s $x$-intercepts, whose $x$-coordinates are the roots of $f(x)$, are symmetric about the axis of symmetry. So, the $x$-coordinate of the vertex is the average of the roots of $f(x)$.
+
+\end{problemparts}
+\end{solution}
+
+By thinking about the graph of a parabola, we have now learned how to find the minimum or maximum of a quadratic expression:
+
+\begin{concept}
+To find the minimum or maximum value of a quadratic, complete the square in the quadratic.
+\end{concept}
+
+We can use this tactic to generalize our solution to Problem 5.11.
+
+\begin{solution}{conics-quadratic-extremum-general}
+As we often do with generalizations, we use the solution to a specific case as our guide. In Problem 5.11, we completed the square, so we do the same here. Rather than walk
+through all the steps again, we recall that we completed the square for $ax^2 + bx + c$ when proving the quadratic formula in Section 4.4, and we found
+
+\[
+  f(x) = a \left( x + \frac{b}{2a} \right)^2 + c - \frac{b^2}{4a}.
+\]
+
+The graph of $f$ is an upward-opening parabola with vertex $\left( -\frac{b}{2a}, c - \frac{b^2}{4a} \right)$. Therefore, its lowest point has $y$-coordinate $c - \frac{b^2}{4a}$, which occurs when $x = -\frac{b}{2a}$, which means that the minimum value of $f(x)$ is $f\left( -\frac{b}{2a} \right) = c - \frac{b^2}{4a}$.
+
+If $a$ is negative, the parabola opens downwards, so $\left( -\frac{b}{2a}, c - \frac{b^2}{4a} \right)$ is the highest point on the parabola. Therefore, $f\left( -\frac{b}{2a} \right) = c - \frac{b^2}{4a}$ is the maximum value of $f(x)$.
+\end{solution}
+
+\begin{important}
+Let $f(x) = ax^2 + bx + c$, where $a, b,$ and $c$ are constants.
+
+\AlgebraCalloutItem{If $a > 0$, then the minimum value of $f(x)$ is $c - \frac{b^2}{4a}$, which occurs when $x = -\frac{b}{2a}$.}
+\AlgebraCalloutItem{If $a < 0$, then the maximum value of $f(x)$ is $c - \frac{b^2}{4a}$, which occurs when $x = -\frac{b}{2a}$.}
+\end{important}
+
+You don't have to memorize these formulas. As we have seen, we simply complete the square in a quadratic to find its minimum or maximum.
+
+Notice that this result also verifies our observation in Problem 5.11 that the value of $x$ that minimizes $f(x) = ax^2 + bx + c$ is the average of the roots of $f(x)$. Vieta's Formulas tell us that the sum of the roots of $f(x)$ is $-\frac{b}{a}$, so the average of the roots is $-\frac{b}{2a}$. Furthermore, this relationship holds even when the roots are nonreal.
+
+\begin{solution}{conics-complex-minimum-distance}
+As discussed in Section 3.2, the distance between $2i$ and the point $k(1 + 3i)$ in the complex plane is
+
+\[
+  |k(1 + 3i) - 2i| = |k + (3k - 2)i| = \sqrt{k^2 + (3k - 2)^2}.
+\]
+
+To minimize $\sqrt{k^2 + (3k - 2)^2}$, we must minimize $k^2 + (3k - 2)^2$. This is just a quadratic, which we know how to minimize. Expanding the square and combining like terms gives
+
+\[
+  k^2 + (3k - 2)^2 = k^2 + 9k^2 - 12k + 4 = 10k^2 - 12k + 4.
+\]
+
+We could complete the square, but instead we use the result of Problem 5.12 to note that this quadratic is minimized when $k = -(-12)/(2 \cdot 10) = 3/5$. Therefore, the minimum value of the quadratic is $10\left( \frac{3}{5} \right)^2 - 12\left( \frac{3}{5} \right) + 4 = \frac{2}{5}$, which means the minimum distance from $k(1 + 3i)$ to $2i$ is $\sqrt{2/5} = \sqrt{10}/5$.
+\end{solution}
+
+\begin{solution}{conics-track-max-area}[{
+Greg can bicycle at 20 miles per hour on pavement and 10 miles per hour on gravel. Greg is building a rectangular track with one side paved and three sides gravel. Greg would like to build the track so that it takes him 3 hours to ride all the way around the track. How long should the paved side be if he wishes his track to enclose as large an area as possible? (You can assume the track itself has negligible width.)
+}]
+We start as we usually do with word problems—we turn the words into math. Let the dimensions of the rectangular track be $x$ and $y$ miles, where one of the $x$-mile sides is paved. Therefore, we wish to maximize $xy$. Of course, we need more information about $x$ and $y$ to maximize $xy$.
+
+We turn to the only other information we have, the fact that it should take Greg 3 hours to ride all the way around the track. Because Greg rides 20 miles per hour on paved road, he can complete the paved side in $\frac{x}{20}$ hours. Similarly, he can cover the other three sides in $\frac{x+2y}{10}$ hours. So, we must have $\frac{x}{20} + \frac{x+2y}{10} = 3$. Multiplying both sides by 20 to get rid of fractions, then rearranging, gives $3x + 4y = 60$.
+
+We now wish to maximize $xy$ given that $3x + 4y = 60$. Specifically, we want to find the value of $x$ that gives us this maximum, so we solve $3x + 4y = 60$ for $y$ in terms of $x$, which gives $y = 15 - \frac{3}{4}x$. Substituting this into our area expression gives
+
+\[
+  xy = x \left( 15 - \frac{3}{4}x \right) = -\frac{3}{4}x^2 + 15x.
+\]
+
+We complete the square to find
+
+\[
+  -\frac{3}{4}x^2 + 15x = -\frac{3}{4} \left( x^2 - 20x \right) = -\frac{3}{4} \left( x^2 - 20x + 100 \right) + \frac{3}{4} (100) = -\frac{3}{4} \left( x - 10 \right)^2 + 75.
+\]
+
+The expression $-\frac{3}{4} \left( x - 10 \right)^2 + 75$ is maximized when $x = 10$. (Alternatively, we could have simply noted that the maximum of $-\frac{3}{4}x^2 + 15x$ occurs when $x = -\frac{b}{2a} = -15 / (2(-3/4)) = 10.$)
+
+Therefore, Greg should make the paved side 10 miles long.
+\end{solution}
+
+\begin{solution}{conics-equal-domain-range}[{
+Let $f(x) = \sqrt{ax^2 + bx}$. For how many real values of $a$ is there at least one positive value of $b$ for which the domain of $f$ and the range $f$ are the same? \ProblemSource{AMC 12}
+}]
+First, we take a little time to understand exactly what the question is asking.
+
+\begin{concept}
+If a problem is difficult to understand, take extra time reading and re-reading the problem until you are sure you understand what the problem is. You don't want to spend a lot of time working on the wrong problem!
+\end{concept}
+
+Our problem requires us to count the values of $a$ for which we can find a $b$ that makes the domain and range of $f$ the same. We start our search for such $a$ and $b$ by finding the domain and range of $f$ in terms of $a$ and $b$.
+
+There are no negative numbers in the range of $f$ because $\sqrt{ax^2 + bx}$ cannot be negative. For the domain of $f$, we must have $ax^2 + bx \geq 0$ in order for $f$ to be defined. We solved some quadratic inequalities in Section 4.5 by factoring and considering the signs of the factors. Trying the same here, we get $x(ax + b) \ge 0$. Solutions to this inequality are in the domain of $f$. In the problem, we are told that $b$ must be positive. However, we don't know if $a$ is positive, negative, or 0. So, we have 3 cases to consider:
+
+\begin{itemize}
+\item \textbf{Case 1:} $a > 0$. We know that there cannot be negative numbers in the range of $f$, so we check if there are negative numbers in the domain of $f$ when $a > 0$. If $a$ and $b$ are positive, then the solution to the inequality $x(ax + b) \ge 0$ is $x \in (-\infty, -\frac{b}{a}] \cup [0, +\infty)$. If you don't see this right away, note that if $a > 0$, then the graph of $g(x) = x(ax + b)$ is an upward-opening parabola. Since $g(x)$ has roots $x = 0$ and $x = -\frac{b}{a}$, the graph of $g$ is below the $y$-axis for $0 < x < -\frac{b}{a}$, and above or on the $y$-axis otherwise. Therefore, there are negative numbers in the domain of $f$.
+
+Since there are no negative numbers in the range of $f$, but there are negative numbers in the domain if $a > 0$, there are no positive values of $a$ that satisfy the problem.
+
+\item \textbf{Case 2:} $a = 0$. In this case, our inequality becomes $bx \ge 0$, which is true for all $x \ge 0$. Therefore, if $a = 0$, the domain of $f$ is all nonnegative numbers. Because $f(x) = \sqrt{bx}$ when $a = 0$, the range of $f$ is also all nonnegative numbers when $b > 0$. We see this by noting that for any nonnegative $y$, setting $x = y^2/b$ gives $\sqrt{bx} = y$, so $y$ is in the range of $f$. Therefore, $a = 0$ satisfies the problem.
+
+\item \textbf{Case 3:} $a < 0$. When $a < 0$ and $b > 0$, then the solution to the inequality $x(ax + b) \ge 0$ is $x \in [0, -\frac{b}{a}]$. (Note that $a < 0$ and $b > 0$, so $-\frac{b}{a}$ is positive.) We can visualize the solution to this inequality with graphing. If $a < 0$, then the graph of $g(x) = x(ax + b)$ is a downward-opening parabola. Since $g(x)$ has roots $x = 0$ and $x = -\frac{b}{a}$, the graph of $g$ is above or on the $y$-axis for $0 \leq x \leq -\frac{b}{a}$, and below the $y$-axis otherwise.
+
+The domain of $f$ when $a < 0$ is therefore $[0, -\frac{b}{a}]$. Next, we focus on the range of $f$. We first note that the smallest possible value of $f(x)$ is 0, which we attain at both $x = 0$ and $x = -b/a$. But what is the largest possible value of $f$? To find the maximum value of $f$, we must first maximize $ax^2 + bx$. Now, we're in familiar territory. The maximum of this expression occurs when $x = -\frac{b}{2a}$. So, if $a < 0$, the maximum of $f(x)$ is
+
+\[
+  f\left(-\frac{b}{2a}\right) = \sqrt{a\left(-\frac{b}{2a}\right)^2 + b\left(-\frac{b}{2a}\right)} = \sqrt{-\frac{b^2}{4a}} = \frac{b}{2\sqrt{-a}}.
+\]
+
+This must match the maximum value of our domain, $-\frac{b}{a}$, so we have $\frac{b}{2\sqrt{-a}} = -\frac{b}{a}$. Rearranging this equation gives $a = -2\sqrt{-a}$. Squaring both sides gives $a^2 = -4a$, from which we find $a = 0$ or $a = -4$. We have therefore found another value of $a$, namely $a = -4$, for which the domain and range of $f$ are the same for some positive value of $b$.
+
+\end{itemize}
+
+{\small\textbf{Editor’s note.} In Cases 1 and 3, the axis in these comparisons is the $x$-axis. In Case 1, the graph is below this axis for $-\frac{b}{a} < x < 0$.\par}
+
+Combining all our cases, we have 2 values of $a$ for which there exists a positive value of $b$ such that the domain and range of $f(x) = \sqrt{ax^2 + bx}$ are the same.
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find the largest possible value of $f(x) = -2x^2 + 6x + 9$.
+\end{exercise}
+
+\begin{exercise}
+A farmer is going to fence his field by first forming a rectangle with his fence, then cutting this rectangle into three congruent rectangles with two additional fences, where these additional fences must be parallel to each other. He has 80 yards of fence. What is the maximum area, in square yards, of field that he can enclose in this manner?
+\end{exercise}
+
+\begin{exercise}
+Suppose that $p$ and $q$ are constants such that the smallest possible value of $x^2 + px + q$ is 0. Express $q$ in terms of $p$.
+\end{exercise}
+
+\begin{exercise}
+Suppose the temperature of each point $(x, y)$ in the plane is given by the function $x^2 + y^2 - 4x + 6y$. Find the coldest point in the plane and determine its temperature.
+\end{exercise}
+
+\begin{exercise}*
+A table is to be constructed by gluing together 68 $1\times1\times1$ wooden cubes. All four legs and the rectangular top will be formed by the cubes. The four legs must be the same length and need to be one cube thick, and the top is one cube thick, as well. What is the maximum possible volume of the space between the table’s top and the floor, excluding the space taken up by the table’s legs? \textbf{Hints:} 3
+\end{exercise}

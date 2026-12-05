@@ -1,0 +1,382 @@
+% Printed pages 177–185 (source PDF pages 196–204).
+Dividing polynomials by binomials of the form $x - a$ will prove to be very useful. But long division is, well, pretty long. Fortunately, there’s a more compact way to divide a linear binomial into a polynomial. We call this method synthetic division.
+
+We’ll walk through an example of synthetic division, then let you try.
+
+\[
+\PolyDivisionSteps{0}{&&&&&(6.1)}
+\qquad
+\PolySyntheticSteps{&&&&}{&&&}
+\]
+
+Above, we have the initial set-up for long division on the left and for synthetic division on the right. When we divide a polynomial by $x - a$ using synthetic division, we start by placing $a$ to the left of our division bracket and the coefficients of the polynomial we are dividing (including coefficients of 0 for any missing terms) inside the bracket.
+
+\begin{warning}
+When we divide by $x - a$ using synthetic division, we put $a$ to the left of the division bracket, not $-a$. So, for example, when we divide by $x - 5$, we put 5 to the left of the division bracket.
+\end{warning}
+
+We have one column inside the bracket for each power of the variable in the polynomial, just as we have one column in our long division for each power of the variable. The row $(\spadesuit)$ is used for our quotient and remainder.
+
+\[
+\PolyDivisionSteps{1}{&1x^2&&&&(6.1)}
+\qquad
+\PolySyntheticSteps{&&&&}{1&&&}
+\]
+
+Because we are dividing by $x - 5$, the leading term of the quotient has the same coefficient as the leading term of the polynomial we are dividing. So, we copy the leading coefficient of the polynomial we are dividing to the quotient row $(\spadesuit)$.
+
+\begin{warning}
+Synthetic division only works when the coefficient of the linear term in the divisor is 1.
+\end{warning}
+
+Later in this section, we’ll learn how to handle divisors in which the coefficient of the linear term is not 1.
+
+\begin{algebraextra}
+Synthetic division is also occasionally referred to as Ruffini’s rule, after Italian mathematician Paolo Ruffini, who was supposedly one of the first to use this method of polynomial division. Though Ruffini was appointed professor of the foundations of analysis (a branch of mathematics) at the University of Modena in 1788 when he was only 23, he also held degrees in philosophy, medicine, and surgery.
+\end{algebraextra}
+
+\[
+\begin{array}{r@{}r@{\;}r@{\;}r@{\;}r@{\quad}l}
+&1x^2&&&&(6.1)\\ \cline{2-5}
+\PolyDivideBy{x-5}&x^3&+7x^2&-x&+11&(6.2)\\
+&x^3&-5x^2&&&(6.3)\\ \cline{2-5}
+\end{array}
+\qquad
+\PolySyntheticSteps{&&5&&}{1&&&}
+\]
+
+In the long division above, after finding the first term of the quotient, we will subtract $x^2(x - 5)$ from the polynomial on line (6.3) above. We know that the $x^3$ terms will cancel in this subtraction, so we focus on the $x^2$ terms. Notice how the $-5x^2$ term is formed: it is the product of the term we just put in the quotient $(x^2)$ and the constant term of the divisor $(-5)$. Therefore, the coefficient equals the product of the coefficient of the term we just put in the quotient and the constant term of the divisor.
+
+Turning to our synthetic division, the number to the left of the line is the negative of the constant term of the divisor, and the number we just placed in the quotient row ($\spadesuit$) is the coefficient of the term we just found in the quotient. So, we place the product of these two numbers, $5 \cdot 1 = 5$, in the next column on row $(\diamondsuit)$. The 5 we place in this row corresponds to the $-5x^2$ in line (6.3) of our long division. The 5 in row $(\diamondsuit)$ is the opposite of the coefficient of $x^2$ in line (6.3) because the sign of the number to the left of the line in the synthetic division is the opposite of the constant term of the divisor.
+
+\[
+\PolyDivisionSteps{2}{&1x^2&+12x&&&(6.1)}
+\qquad
+\PolySyntheticSteps{&&5&&}{1&12&&}
+\]
+
+In the long division, we subtract $-5x^2$ on line (6.3) from the $7x^2$ on line (6.2) to give us $12x^2$ on line (6.4). This is the leading term of the next polynomial into which we divide $x - 5$. So, the next term of our quotient is $12x^2/x = 12x$.
+
+Turning to our synthetic division, the 5 in row $(\diamondsuit)$ is the opposite of the corresponding coefficient of $x^2$ in line (6.3). Therefore, instead of subtracting the 5 in row $(\diamondsuit)$ from the 7 in row ($\heartsuit$), we add the 5 in row $(\diamondsuit)$ and the 7 in row ($\heartsuit$) to produce the 12 in row ($\spadesuit$). This represents adding $7x^2 + 5x^2$ (which is the same as the subtraction $7x^2 - (-5x^2)$) to get $12x^2$, and it indicates that the coefficient of this sum is the next term in our quotient.
+
+\begin{sidenote}
+In addition to preferring synthetic division because it's more compact and faster than long division, we also prefer it because it involves addition at each step rather than subtraction. We're less likely to make sign errors or other arithmetic errors with addition than subtraction.
+\end{sidenote}
+
+That the coefficient of the leading term of our polynomial on line (6.4) is also the coefficient of the next term in the quotient is a direct result of the fact that the coefficient of the linear term of the divisor $x - 5$ is 1. This is why we must have this coefficient equal to 1 in order to use synthetic division.
+\[
+\begin{array}{r@{}r@{\;}r@{\;}r@{\;}r@{\quad}l}
+&1x^2&+12x&&&(6.1)\\ \cline{2-5}
+\PolyDivideBy{x-5}&x^3&+7x^2&-x&+11&(6.2)\\
+&x^3&-5x^2&&&(6.3)\\ \cline{2-5}
+&&12x^2&-x&+11&(6.4)\\
+&&12x^2&-60x&&(6.5)\\ \cline{2-5}
+\end{array}
+\qquad
+\PolySyntheticSteps{&&5&60&}{1&12&&}
+\]
+
+We repeat our steps to produce the next term of the quotient. In the long division, we subtract $12x(x - 5) = 12x^2 - (5)(12)x$ on line (6.5), which is the same as adding $-12x^2 + 60x$. In our synthetic division, we multiply the 5 to the left of the line by the 12 in line $(\spadesuit)$ and place the product in the next column of line $(\diamondsuit)$.
+
+\[
+\PolyDivisionSteps{4}{&1x^2&+12x&+59&&(6.1)}
+\qquad
+\PolySyntheticSteps{&&5&60&}{1&12&59&}
+\]
+
+Our next step is subtracting line (6.5) from line (6.4). The $x^2$ terms cancel, and subtracting $-1x - (-60x)$ gives us $59x$ as the leading term of our polynomial on line (6.6). Turning to our synthetic division, we add the $-1$ in row $(\heartsuit)$ to the 60 below it in row $(\diamondsuit)$ to produce the 59 in row $(\spadesuit)$. This represents our adding $-1x + 60x$ (which is the same as $-1x - (-60x)$) to get $59x$, and it indicates that the coefficient of the next term in our quotient is 59.
+
+\[
+\PolyDivisionSteps{5}{&1x^2&+12x&+59&&(6.1)}
+\qquad
+\PolySyntheticSteps{&&5&60&295}{1&12&59&\PolyRemainder{306}}
+\]
+
+We repeat the process one more time to find the remainder. Subtracting $59(x - 5)$ on line (6.7) is the same as adding $-59x + 295$. The $x$ terms cancel, and we have $11 + 295 = 306$ as our remainder. Over in the synthetic division, multiplying 5 by the 59 in row $(\spadesuit)$ gives us the 295 in row $(\diamondsuit)$ that corresponds to the $-295$ we subtract in row (6.7) in our long division. Adding the 11 in row $(\heartsuit)$ to the 295 in row $(\diamondsuit)$ to get 306 in row $(\spadesuit)$ corresponds to our subtraction $11 - (-295)$ to find the remainder in our long division.
+
+We typically separate the remainder from the quotient with a vertical bar in row $(\spadesuit)$ of the synthetic division.
+
+This helps us avoid making a mistake when reading the quotient and remainder from row $(\spadesuit)$. The number after the bar is our remainder, and the other numbers are the coefficients of the quotient. The number just before the bar is the constant term. The next number to the left is the coefficient of the linear term, the next number to the left is the quadratic term's coefficient, and so on. So, our synthetic division gives us a quotient of $x^2 + 12x + 59$ with a remainder of 306.\hfill\qedsymbol
+
+Below is one more example, in which we divide $x - 2$ into $3x^4 - 9x^3 + 2x^2 + 17x - 24$.
+
+\[
+\PolyDivisionByTwo
+\qquad
+\begin{array}{r|rrrrr@{\quad}l}
+2&3&-9&2&17&-24&(\heartsuit)\\
+&&6&-6&-8&18&(\diamondsuit)\\ \cline{2-6}
+\multicolumn{1}{r}{}&3&-3&-4&9&\PolyRemainder{-6}&(\spadesuit)
+\end{array}
+\]
+
+Notice that all the numbers in our synthetic division, or their opposites, appear as coefficients (or constants) in the long division.
+
+\begin{concept}
+Synthetic division is nothing new. It's just a more compact way to represent long division of a polynomial $f(x)$ by an expression of the form $x - a$, where $a$ is a constant.
+\end{concept}
+
+\Problems
+
+\begin{problem}{polydiv-10}
+Divide $x + 5$ into $x^3 - 3x^2 + 5x - 2$ using long division, then using synthetic division.
+\end{problem}
+
+\begin{problem}{polydiv-11}
+In this problem we use synthetic division to divide $2x - 7$ into $f(x) = 4x^2 - 6x + 9$.
+\begin{problemparts}
+  \item Write $2x - 7$ in the form $c(x - a)$, where $c$ and $a$ are constants.
+  \item Use synthetic division to divide your $x - a$ from part (a) into $f(x)$.
+  \item Use your result from (b) to find the quotient and remainder when $f(x)$ is divided by $2x - 7$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polydiv-12}
+Perform the following divisions with synthetic division:
+\begin{problemparts}
+  \item $(x^3 - x + 7)/(x + 3)$
+  \item $(3y^4 - 4y^3 + 5y^2 - 11y + 2)/(2 + 3y)$
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polydiv-10}
+What’s wrong with the synthetic division below:
+
+\begin{bogussolution}
+
+\[
+\PolySynthetic{4}{5&1&-3&5&-2}{&&5&10&75}{1&2&15&\PolyRemainder{73}}
+\]
+
+\end{bogussolution}
+
+When we divide a polynomial by $x - a$ with synthetic division, we put $a$ on the left of the division bracket. Here, we are dividing by $x + 5$, which is $x - (-5)$. So, we should put $-5$, not $5$, to the left of the division bracket.
+
+\begin{warning}
+When we divide a polynomial by $x - a$ with synthetic division, we put $a$ on the left of the division bracket. So, when we divide by $x + c$, we put $-c$ to the left of the division bracket, not $c$.
+\end{warning}
+
+Below are the correct long and synthetic divisions.
+
+\[
+\PolyDivisionByPlusFive
+\qquad
+\PolySynthetic{4}{-5&1&-3&5&-2}{&&-5&40&-225}{1&-8&45&\PolyRemainder{-227}}
+\]
+
+The quotient is $x^2 - 8x + 45$ and the remainder is $-227$.
+\end{solution}
+
+\begin{solution}{polydiv-11}[{
+Divide $2x - 7$ into $4x^2 - 6x + 9$.
+}]
+Why is the following solution wrong:
+
+\begin{bogussolution}
+
+\[
+\PolySynthetic{3}{7&4&-6&9}{&&28&154}{4&22&\PolyRemainder{163}}
+\]
+
+\end{bogussolution}
+
+So, the quotient is $4x + 22$ and the remainder is $163$.
+
+We see that we’ve made a mistake when we check our answer, because we have
+
+\[
+  (2x - 7)(4x + 22) + 163 = 8x^2 + 16x + 9.
+\]
+
+Uh-oh. If we had divided correctly, we should have gotten $4x^2 - 6x + 9$ when we multiplied $2x - 7$ by the quotient and added the remainder. What went wrong?
+We forgot that synthetic division only works if the leading coefficient of the divisor is 1. So, are we stuck using long division on this problem?
+
+No! We are performing the division
+
+\[
+  \frac{4x^2 - 6x + 9}{2x - 7}
+\]
+
+We would like to convert the division into an equivalent problem such that the leading coefficient of the divisor is 1. We can make the coefficient of $x$ equal to 1 in the divisor by factoring 2 out of $2x - 7$ to give us $2(x - \frac{7}{2})$:
+
+\[
+  \frac{4x^2 - 6x + 9}{2x - 7} = \frac{4x^2 - 6x + 9}{2(x - \frac{7}{2})} = \frac{1}{2} \cdot \frac{4x^2 - 6x + 9}{x - \frac{7}{2}}
+\]
+
+Aha! We can divide $x - \frac{7}{2}$ into $4x^2 - 6x + 9$ using synthetic division.
+
+\[
+\PolySynthetic{3}{\frac72&4&-6&9}{&&14&28}{4&8&\PolyRemainder{37}}
+\]
+
+Our synthetic division is shown at right. We appear to have a quotient of $4x + 8$ and a remainder of 37. Let's check our answer:
+
+\[
+  (2x - 7)(4x + 8) + 37 = 8x^2 - 12x - 19
+\]
+
+Uh-oh. Wrong again. But why?
+
+Our synthetic division tells us that
+
+\[
+  \frac{4x^2 - 6x + 9}{x - \frac{7}{2}} = 4x + 8 + \frac{37}{x - \frac{7}{2}}
+\]
+
+However, we want to perform the division $(4x^2 - 6x + 9)/(2x - 7)$. Looking back at how we came up with $(4x^2 - 6x + 9)/(x - \frac{7}{2})$ tells us how to use the result of this division to find the desired quotient and remainder:
+
+\begin{align*}
+  \frac{4x^2 - 6x + 9}{2x - 7} &= \frac{1}{2} \cdot \frac{4x^2 - 6x + 9}{x - \frac{7}{2}}\\
+  &= \frac{1}{2} \left(4x + 8 + \frac{37}{x - \frac{7}{2}}\right)\\
+  &= 2x + 4 + \frac{37}{2(x - \frac{7}{2})}\\
+  &= 2x + 4 + \frac{37}{2x - 7}
+\end{align*}
+
+Now, we see that the quotient is $2x + 4$ and the remainder is 37.
+
+We've been wrong twice, so we better check our answer:
+
+\[
+  (2x - 7)(2x + 4) + 37 = 4x^2 - 6x + 9
+\]
+
+Phew. It works.
+\end{solution}
+
+Problem 6.11 shows us that we can use synthetic division to divide by a linear expression with a leading coefficient besides 1. However, we must first turn the division into an equivalent problem in
+which the divisor has leading coefficient 1. As we saw in our solution to Problem 6.11, we must be careful about the remainder. Here are two ways to make sure you have your division correct when dividing $f(x)$ by $d(x)$:
+
+1. Write your answer in the form
+
+\[
+  \frac{f(x)}{d(x)} = q(x) + \frac{r(x)}{d(x)},
+\]
+
+where $d(x)$ is the original divisor. In Problem 6.11, doing this enabled us to get the correct remainder.
+
+2. Check your answer! Once you have found $q(x)$ and $r(x)$, expand $d(x) \cdot q(x) + r(x)$. If the result is not $f(x)$, then you made a mistake.
+
+For one more example, we divide $9x^3 - 24x^2 + 12x - 14$ by $-3x - 1$. First, we convert the problem into a division by an expression with leading coefficient 1, by factoring $-3$ out of the divisor:
+
+\begin{align*}
+  \frac{9x^3 - 24x^2 + 12x - 14}{-3x - 1} &= \frac{9x^3 - 24x^2 + 12x - 14}{-3(x + \frac{1}{3})}\\
+  &= -\frac{1}{3} \cdot \frac{9x^3 - 24x^2 + 12x - 14}{x + \frac{1}{3}}
+\end{align*}
+
+\[
+  \PolySynthetic{4}{-\frac13&9&-24&12&-14}{&&-3&9&-7}{9&-27&21&\PolyRemainder{-21}}
+\]
+
+We divide $x + \frac{1}{3}$ into $9x^3 - 24x^2 + 12x - 14$ at right. Note that we put $-\frac{1}{3}$ to the left of the division bracket, not $\frac{1}{3}$. Our synthetic division gives us
+
+\[
+  \frac{9x^3 - 24x^2 + 12x - 14}{x + \frac{1}{3}} = 9x^2 - 27x + 21 + \frac{-21}{x + \frac{1}{3}}.
+\]
+
+So, we have
+
+\begin{align*}
+  \frac{9x^3 - 24x^2 + 12x - 14}{-3x - 1} &= -\frac{1}{3} \cdot \frac{9x^3 - 24x^2 + 12x - 14}{x + \frac{1}{3}}\\
+  &= -\frac{1}{3} \left(9x^2 - 27x + 21 + \frac{-21}{x + \frac{1}{3}}\right)\\
+  &= -3x^2 + 9x - 7 + \frac{1}{-3} \cdot \frac{-21}{x + \frac{1}{3}}\\
+  &= -3x^2 + 9x - 7 + \frac{-21}{-3x - 1}.
+\end{align*}
+
+Notice that the denominator at the end is our original divisor. So, when we divide $9x^3 - 24x^2 + 12x - 14$ by $-3x - 1$, the quotient is $-3x^2 + 9x - 7$ and the remainder is $-21$. We check our answer and find
+
+\[
+  (-3x - 1)(-3x^2 + 9x - 7) - 21 = 9x^3 - 24x^2 + 12x - 14,
+\]
+
+so our quotient and remainder are correct.
+
+We'll do a couple more for practice.
+
+\begin{solution}{polydiv-12}[{
+Perform the following divisions with synthetic division:
+\begin{problemparts}
+  \item $(x^3 - x + 7)/(x + 3)$
+  \item $(3y^4 - 4y^3 + 5y^2 - 11y + 2)/(2 + 3y)$
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item What's wrong with this solution:
+
+  \begin{bogussolution}
+
+\[
+  \PolySynthetic{3}{-3&1&-1&7}{&&-3&12}{1&-4&\PolyRemainder{19}}
+  \]
+  \end{bogussolution}
+
+  Our first clue that something is wrong is that our quotient is $x - 4$. When we divide a cubic by a linear expression, we should get a quadratic as a quotient. So, we made a mistake, but where?
+
+  Our mistake was leaving out the $0x^2$ term in $x^3 - x + 7$ in our division.
+
+  \begin{warning}
+  Be on the lookout for "missing terms" when doing synthetic division. They aren't really missing—the coefficients of these terms are 0. So, we include 0s for these coefficients in synthetic division.
+  \end{warning}
+
+  The correct synthetic division is shown at right. We find
+
+  \[
+  \PolySynthetic{4}{-3&1&0&-1&7}{&&-3&9&-24}{1&-3&8&\PolyRemainder{-17}}
+  \qquad
+  x^3-x+7=(x+3)(x^2-3x+8)-17.
+  \]
+
+  So, the quotient is $x^2 - 3x + 8$ and the remainder is $-17$.
+  \item First, we have to adjust for the fact that the coefficient of $y$ in the divisor is not 1. We have
+
+  \[
+    \frac{3y^4 - 4y^3 + 5y^2 - 11y + 2}{2 + 3y} = \frac{1}{3} \cdot \frac{3y^4 - 4y^3 + 5y^2 - 11y + 2}{y + \frac{2}{3}}.
+  \]
+
+\[
+  \PolySynthetic{5}{-\frac23&3&-4&5&-11&2}{&&-2&4&-6&\frac{34}3}{3&-6&9&-17&\PolyRemainder{\frac{40}3}}
+  \]
+
+  From our synthetic division at right, we have
+
+  \begin{align*}
+    \frac{3y^4-4y^3+5y^2-11y+2}{2+3y}
+    &=\frac13\cdot\frac{3y^4-4y^3+5y^2-11y+2}{y+\frac23}\\
+    &=\frac13\left(3y^3-6y^2+9y-17+\frac{40/3}{y+\frac23}\right)\\
+    &=y^3-2y^2+3y-\frac{17}{3}+\frac13\cdot\frac{40/3}{y+\frac23}\\
+    &=y^3-2y^2+3y-\frac{17}{3}+\frac{40/3}{3y+2}.
+  \end{align*}
+
+  So, the quotient is $y^3 - 2y^2 + 3y - \frac{17}{3}$ and the remainder is $\frac{40}{3}$.
+\end{problemparts}
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find the quotient and remainder when $x^3+4x^2-5x+19$ is divided by $x-3$.
+\end{exercise}
+
+\begin{exercise}
+Check the two divisions we performed in Problem 6.12 by multiplying the quotient by the divisor, then adding the remainder.
+\end{exercise}
+
+\begin{exercise}
+Find the quotient and remainder when $x^5 - 23x^3 + 11x^2 - 14x + 20$ is divided by $x + 5$.
+\end{exercise}
+
+\begin{exercise}
+Find the quotient and remainder when $4x^4 - 10x^3 + 14x^2 + 7x - 19$ is divided by $2x - 1$.
+\end{exercise}
+
+\begin{exercise}
+Find the quotient and remainder when $3z^3 - 4z^2 - 14z + 3$ is divided by $3z + 5$.
+\end{exercise}
+
+\begin{exercise}
+Find the quotient and remainder when $x^4 + 3x^3 - x^2 + 7x - 1$ is divided by $2 - x$.
+\end{exercise}
+
+\begin{exercise}
+Stan divided $x^3 + 3x^2 - 7x + 5$ by $2x - 3$ using synthetic division. He found a quotient of $x^2 + 6x + 11$ and a remainder of 38. By looking at his answer, he immediately realized that he had made a mistake. How could he tell? What mistake did he probably make?
+\end{exercise}

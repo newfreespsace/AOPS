@@ -1,0 +1,240 @@
+% Printed pages 185–189 (source PDF pages 204–208).
+\Problems
+
+\begin{problem}{polydiv-13}
+Let $f(x) = x^4 - 3x^3 + 7x^2 - x + 5$.
+\begin{problemparts}
+  \item What is the remainder when $f(x)$ is divided by $x - 3$?
+  \item What is $f(3)$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polydiv-14}
+In this problem we prove the Remainder Theorem for polynomials. Suppose $q(x)$ and $r(x)$ are the quotient and remainder, respectively, when the polynomial $f(x)$ is divided by $x - a$, where $a$ is a constant.
+\begin{problemparts}
+  \item What is the degree of $r(x)$?
+  \item Write an equation expressing $f(x)$ in terms of $q(x)$, $r(x)$, and $x - a$.
+  \item Use part (b) to show that $f(a) = r(a)$.
+  \item Why do (a) and (c) together tell us that the remainder when the polynomial $f(x)$ is divided by $x - a$ is $f(a)$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polydiv-15}
+Let $f(x) = x^4 - 6x^3 - 9x^2 + 20x + 7$. Use synthetic division to find $f(7)$.
+\end{problem}
+
+\begin{problem}{polydiv-16}
+Find the remainder when $2x^{10} - 3ix^8 + (1 + i)x^2 - (3 + 2i)x + 1$ is divided by $x - i$.
+\end{problem}
+
+\begin{problem}{polydiv-17}
+Let $f(x) = x^{10} - 2x^5 + 3$.
+\begin{problemparts}
+  \item Find the remainder when $f(x)$ is divided by $x - 2$
+  \item Find the remainder when $f(x)$ is divided by $2x - 4$.
+\end{problemparts}
+\end{problem}
+
+\begin{algebraextra}
+\emph{Imagination is the beginning of creation. You imagine what you desire, you will what you imagine and at last you create what you will.}
+\hfill\textup{--- George Bernard Shaw}
+\end{algebraextra}
+
+\begin{problem}{polydiv-18}
+Let $P(x)$ be a polynomial such that when $P(x)$ is divided by $x - 19$, the remainder is 99, and when $P(x)$ is divided by $x - 99$, the remainder is 19. In this problem we find the remainder when $P(x)$ is divided by $(x - 19)(x - 99)$. \ProblemSource{AHSME}
+\begin{problemparts}
+  \item Find $P(19)$ and $P(99)$.
+  \item Let $r(x)$ be the desired remainder. Write an equation representing the division of $P(x)$ by $(x - 19)(x - 99)$.
+  \item What is the degree of $r(x)$?
+  \item Choose two convenient values of $x$ and substitute these into your equation from (b). Use the results to find $r(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polydiv-19}
+Find the remainder when the polynomial $x^{81} + x^{49} + x^{25} + x^9 + x$ is divided by $x^3 - x$. \ProblemSource{Great Britain}
+\end{problem}
+
+\begin{solution}{polydiv-13}
+\leavevmode
+\begin{problemparts}
+  \item We find the remainder using the synthetic division shown at right. The remainder is 65.
+\[
+  \PolySynthetic{5}{3&1&-3&7&-1&5}{&&3&0&21&60}{1&0&7&20&\PolyRemainder{65}}
+  \]
+
+  \item We have $f(3) = 3^4 - 3 \cdot 3^3 + 7 \cdot 3^2 - 3 + 5 = 65$.\qedhere
+\end{problemparts}
+\end{solution}
+
+Hmm... We see that $f(3)$ equals the remainder when $f(x)$ is divided by $x - 3$. Is this a coincidence?
+
+\begin{solution}{polydiv-14}[{
+Suppose $q(x)$ and $r(x)$ are the quotient and remainder, respectively, when the polynomial $f(x)$ is divided by $x - a$, where $a$ is a constant. Is it always true that the remainder equals $f(a)$?
+}]
+Because $q(x)$ and $r(x)$ are the quotient and remainder, respectively, when the polynomial $f(x)$ is divided by $x - a$, we have
+
+\[
+  f(x) = (x - a)q(x) + r(x).
+\]
+
+Because either the remainder is 0 or its degree is less than the degree of the divisor $x - a$, we see that $r(x)$ must be a constant. So, we let $r(x) = c$ for some constant $c$, and we have
+
+\[
+  f(x) = (x - a)q(x) + c.
+\]
+
+This equation must hold for all $x$, and we’re interested in $f(a)$, so we let $x = a$ in the equation. This gives
+
+\[
+  f(a) = (a - a)q(a) + c = 0 \cdot q(a) + c = c.
+\]
+
+Therefore, when a polynomial $f(x)$ is divided by $x - a$, the remainder is $f(a)$.\qedhere
+\end{solution}
+
+\begin{important}
+The \textbf{Remainder Theorem} states that when a polynomial $f(x)$ is divided by $x - a$, the remainder is $f(a)$.
+\end{important}
+
+\begin{solution}{polydiv-15}
+\[
+\PolySynthetic{5}{7&1&-6&-9&20&7}{&&7&7&-14&42}{1&1&-2&6&\PolyRemainder{49}}
+\]
+
+We can put $x = 7$ into $f(x)$ to evaluate $f(7)$, but the Remainder Theorem allows us to evaluate $f(7)$ with less complicated arithmetic. The synthetic division at right tells us that the remainder when $f(x)$ is divided by $x - 7$ is 49. Therefore, we have $f(7) = 49$.\qedhere
+\end{solution}
+
+The Remainder Theorem can also be used to find remainders without division.
+
+\begin{solution}{polydiv-16}
+We could use synthetic division, even though some of our coefficients are nonreal. However, because we’re dividing a 10th degree polynomial, this synthetic division would be pretty lengthy. Instead, we use the Remainder Theorem. We let $f(x) = 2x^{10} - 3ix^8 + (1 + i)x^2 - (3 + 2i)x + 1$. By the Remainder Theorem, the remainder when we divide $f(x)$ by $x - i$ is
+
+\begin{align*}
+  f(i) &= 2 \cdot i^{10} - 3i \cdot i^8 + (1 + i) \cdot i^2 - (3 + 2i) \cdot i + 1\\
+  &= 2(-1) - 3i(1) + (1 + i)(-1) - 3i - 2i^2 + 1\\
+  &= -7i.\qedhere
+\end{align*}
+\end{solution}
+
+\begin{solution}{polydiv-17}[{
+Let $f(x) = x^{10} - 2x^5 + 3$. Find the remainder when $f(x)$ is divided by $2x - 4$.
+}]
+What’s wrong with this solution:
+
+\begin{bogussolution}
+The remainder is $f(4) = 4^{10} - 2 \cdot 4^5 + 3 = 1046531.$
+\end{bogussolution}
+
+The Remainder Theorem tells us that when $f(x)$ is divided by $x - a$, the remainder is $f(a)$. The value of $f(4)$ equals the remainder when $f(x)$ is divided by $x - 4$, not $2x - 4$.
+
+\begin{warning}
+The Remainder Theorem applies to division by linear expressions with leading coefficient 1.
+\end{warning}
+
+While we can’t directly apply the Remainder Theorem, we can use our proof of the Remainder Theorem as guidance. Because we are dividing by a linear expression, the remainder must be a constant. So, we seek the constant $r$ such that
+
+\[
+  f(x) = (2x - 4)q(x) + r
+\]
+
+for all values of $x$. When proving the Remainder Theorem, we eliminated $q(x)$ by setting $x$ equal to a value that made the divisor 0. Here, we let $x = 2$ to find $f(2) = (2 \cdot 2 - 4)q(2) + r = r$. So, our remainder is $f(2) = 2^{10} - 2 \cdot 2^5 + 3 = 963$.\qedhere
+\end{solution}
+
+Notice that the key step in this solution is not to apply the Remainder Theorem directly, but rather to use the same general technique we used to prove the Remainder Theorem.
+
+\begin{concept}
+Don't just memorize important theorems. Learn how to prove them. The methods used to prove important theorems can also be used to solve other problems to which it is not easy to directly apply these theorems.
+\end{concept}
+
+Here, the technique we use is:
+
+\begin{concept}
+Suppose $q(x)$ and $r(x)$ are the quotient and remainder, respectively, when the polynomial $f(x)$ is divided by the polynomial $d(x)$. One powerful way to learn more about $r(x)$ is to express the division as
+
+\[
+  f(x) = q(x) \cdot d(x) + r(x),
+\]
+
+and then eliminate the $q(x) \cdot d(x)$ term by choosing values of $x$ such that $d(x) = 0$. Combining this with the fact that $\deg r$ is no greater than $\deg d$ will often allow us to determine $r(x)$.
+\end{concept}
+
+This strategy works even when $d(x)$ is not linear.
+
+\begin{solution}{polydiv-18}[{
+Let $P(x)$ be a polynomial such that when $P(x)$ is divided by $x - 19$, the remainder is 99, and when $P(x)$ is divided by $x - 99$, the remainder is 19. What is the remainder when $P(x)$ is divided by $(x - 19)(x - 99)$? \ProblemSource{AHSME}
+}]
+Because we are dividing by a quadratic, the degree of the remainder is no greater than 1. So, the remainder is $ax + b$, for some constants $a$ and $b$. Therefore, we have
+
+\[
+  P(x) = (x - 19)(x - 99)Q(x) + ax + b,
+\]
+
+where $Q(x)$ is the quotient when $P(x)$ is divided by $(x - 19)(x - 99)$. We can eliminate the $Q(x)$ term by letting $x = 19$ or by letting $x = 99$. Doing each in turn gives us the system of equations
+
+\[
+  P(19) = 19a + b = 99,
+\]
+
+\[
+  P(99) = 99a + b = 19.
+\]
+
+Solving this system of equations gives us $a = -1$ and $b = 118$. So, the remainder is $-x + 118$.\qedhere
+\end{solution}
+
+\begin{solution}{polydiv-19}
+Let $P(x) = x^{81} + x^{49} + x^{25} + x^9 + x$ and let $Q(x)$ be the quotient when $P(x)$ is divided by $x^3 - x$. We are dividing by a cubic, so the degree of the remainder is no more than 2.
+Therefore, the remainder is $ax^2 + bx + c$ for some constants $a, b,$ and $c$. So, we have
+
+\[
+  P(x) = (x^3 - x)Q(x) + ax^2 + bx + c.
+\]
+
+Since $x^3 - x = x(x + 1)(x - 1),$ we can let $x=-1,0,$ or $1$ to make $x^3 - x$ equal to 0. Doing each in turn gives us the system of equations
+
+\[
+  P(-1) = a - b + c,
+\]
+
+\[
+  P(0) = c,
+\]
+
+\[
+  P(1) = a + b + c.
+\]
+
+Since $P(0) = 0,$ we have $c = 0.$ Adding the first and third equations then gives $2a = P(-1) + P(1) = -5 + 5 = 0,$ so $a = 0.$ Finally, from $P(1) = a + b + c,$ we have $b = P(1) = 5,$ so the desired remainder is $5x.$
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Let $g(x) = 2x^6 - x^4 + 4x^2 - 8.$ Find the remainder when $g(x)$ is divided by each of the following:
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $x + 1$
+  \item $x - 1$
+  \item $x + 3$
+  \item $x - 3$
+  \item $x^2 + 4x + 3$
+  \item $x^2 - 4x + 3$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+When $y^2 + my + 2$ is divided by $y - 1,$ the quotient is $f(y)$ and the remainder is $R_1.$ When $y^2 + my + 2$ is divided by $y + 1,$ the quotient is $g(y)$ and the remainder is $R_2.$ If $R_1 = R_2,$ then find $m.$ \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+Find the remainder when $x^{100}$ is divided by $(x - 1)(x - 2).$ \ProblemSource{AHSME} (You can leave constants in the form $a^b$ in your answer.)
+\end{exercise}
+
+\begin{exercise}
+Suppose $q(x)$ and $r(x)$ are the quotient and remainder, respectively, when the polynomial $f(x)$ is divided by the polynomial $d(x).$ Show that if $x = a$ is a root of $d(x),$ then $r(a) = f(a).$
+\end{exercise}
+
+\begin{exercise}*
+Find the remainder when $x^{100} - 4x^{98} + 5x + 6$ is divided by $x^3 - 2x^2 - x + 2.$ \textbf{Hints:} 91
+\end{exercise}

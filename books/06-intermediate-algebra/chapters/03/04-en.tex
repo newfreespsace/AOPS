@@ -1,0 +1,176 @@
+% Printed pages 70–74 (source PDF pages 89–93).
+We graph an equation in terms of $x$ and $y$ in the Cartesian plane by plotting all the points $(x,y)$ that satisfy the equation. Similarly, we graph an equation in terms of a complex number $z$ in the complex plane by plotting all the values of $z$ that satisfy the equation.
+
+\Problems
+
+\begin{problem}{complex-components-formulas}
+Show that $\operatorname{Re}(z)=\dfrac{z+\bar z}{2}$ and $\operatorname{Im}(z)=\dfrac{z-\bar z}{2i}$.
+\end{problem}
+
+\begin{problem}{complex-graph-linear}
+Graph in the complex plane all complex numbers $z$ that satisfy each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\dfrac{z+\bar z}{2}=6$
+  \item $z-\bar z=-2\sqrt7i$
+  \columnbreak
+  \item $(3+2i)z+(3-2i)\bar z=36$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{complex-graph-circles}
+Let $w$ be a constant complex number and $c$ be a nonnegative real constant. Describe the graphs of each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $|z|=3$
+  \item $|z-4|=3$
+  \columnbreak
+  \item $|z+5-4i|=2\sqrt2$
+  \item $|z-w|=c$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{complex-graph-bisector}
+Find and graph all $z$ such that $|z-3|=|z+2i|$.
+\end{problem}
+
+\begin{solution}{complex-components-formulas}
+Let $z=a+bi$ so that $\bar z=a-bi$. Then
+\begin{align*}
+  \frac{z+\bar z}{2}&=\frac{(a+bi)+(a-bi)}{2}=\frac{2a}{2}=a,\\
+  \frac{z-\bar z}{2i}&=\frac{(a+bi)-(a-bi)}{2i}=\frac{2bi}{2i}=b.
+\end{align*}
+So, $\operatorname{Re}(z)=a=\dfrac{z+\bar z}{2}$ and $\operatorname{Im}(z)=b=\dfrac{z-\bar z}{2i}$.\qedhere
+\end{solution}
+
+\begin{important}
+For any complex number $z$, we have
+\[
+  \operatorname{Re}(z)=\frac{z+\bar z}{2}
+  \qquad\text{and}\qquad
+  \operatorname{Im}(z)=\frac{z-\bar z}{2i}.
+\]
+\end{important}
+
+\begin{solution}{complex-graph-linear}[
+Graph in the complex plane all complex numbers $z$ that satisfy each of the following:
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $\dfrac{z+\bar z}{2}=6$
+  \item $z-\bar z=-2\sqrt7i$
+  \item $(3+2i)z+(3-2i)\bar z=36$
+\end{problemparts}
+\end{multicols}]
+\leavevmode
+\begin{problemparts}
+  \item In Problem~\ref{prob:complex-components-formulas}, we found that $\operatorname{Re}(z)=\dfrac{z+\bar z}{2}$. So, we seek all complex numbers $z$ such that $\operatorname{Re}(z)=6$. These form a vertical line in the complex plane. This line is shown in the graph on the left below.
+
+  {\centering
+  \AlgebraFitPlot{.34\linewidth}{\ChapterThreeVerticalLine}\hspace{.12\linewidth}%
+  \AlgebraFitPlot{.34\linewidth}{\ChapterThreeHorizontalLine}\par}
+
+  \item The left side of the given equation looks a lot like our expression for $\operatorname{Im}(z)$ from Problem~\ref{prob:complex-components-formulas}. We only have to divide both sides by $2i$ to match this form on the left side. Doing so gives us
+  \[
+    \frac{z-\bar z}{2i}=-\sqrt7,
+  \]
+  so we have $\operatorname{Im}(z)=-\sqrt7$. All $z$ with imaginary part $-\sqrt7$ satisfy this equation, so the graph of the given equation is the horizontal line $\sqrt7$ units below the real axis, which is shown at right above.
+
+  \item \ChapterThreeGraphBeside*[.30\linewidth]{\ChapterThreeSlopedLine}{%
+  We can't easily relate the given equation to either of the forms we found in Problem~\ref{prob:complex-components-formulas}. So, we start by writing $z$ as $a+bi$, where $a$ and $b$ are real numbers. The given equation becomes
+  \[
+    (3+2i)(a+bi)+(3-2i)(a-bi)=36.
+  \]
+  Expanding and rearranging this equation gives us $3a-2b=18$. This is simply a linear equation. To graph it on the complex plane, we note that $a=\operatorname{Re}(z)$ and $b=\operatorname{Im}(z)$, so we have
+  \[
+    3\operatorname{Re}(z)-2\operatorname{Im}(z)=18.
+  \]}
+  The graph of this line is shown at right. (If you don't see why this is the graph of the equation, try graphing the line $3x-2y=18$ on the Cartesian plane. In the complex plane, $\operatorname{Re}(z)$ takes the place of $x$ and $\operatorname{Im}(z)$ takes the place of $y$.)\qedhere
+\end{problemparts}
+\end{solution}
+
+In the next problem, we explore how distance can help us graph in the complex plane.
+
+\par\Needspace{12\baselineskip}
+\begin{solution}{complex-graph-circles}
+\leavevmode
+\begin{problemparts}
+  \item If $|z|=3$, then the distance from $z$ to the origin of the complex plane is $3$. Therefore, $z$ must be on the circle centered at the origin with radius $3$. Moreover, every point $z$ on this circle satisfies the equation $|z|=3$, because every point on this circle is $3$ units from the origin. Therefore, the graph $|z|=3$ describes a circle of radius $3$ centered at the origin.
+
+  \item The equation $|z-4|=3$ tells us that the distance between $z$ and $4$ in the complex plane is $3$, so the graph is a circle of radius $3$ centered at the point that represents $4$. Since $4=4+0i$, the center of the circle is on the real axis, $4$ units to the right of the origin.
+
+  \item Writing $z+5-4i$ as $z-(-5+4i)$, we see that the graph of the equation $|z-(-5+4i)|=2\sqrt2$ consists of all points that are $2\sqrt2$ from the point $-5+4i$. Therefore, the graph is a circle of radius $2\sqrt2$ centered at $-5+4i$.
+
+  \item \ChapterThreeGraphBeside*[.26\linewidth]{\ChapterThreeCircle}{%
+  Generalizing our work from parts (a)--(c), we note that the graph of $|z-w|=c$ consists of all points that are a distance $c$ from the complex number $w$. In other words, the graph is a circle of radius $c$ centered at $w$ (shown at right for $w=2+i$ and $c=6$).\qedhere}
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{complex-graph-bisector}
+\leavevmode\par
+\ChapterThreeGraphBeside[.27\linewidth]{\ChapterThreeBisector}{%
+\textit{Solution 1: Algebra.} Letting $z=a+bi$, for real numbers $a$ and $b$, the equation becomes $|a+bi-3|=|a+bi+2i|$, or
+\[
+  |(a-3)+bi|=|a+(b+2)i|.
+\]
+Applying the definition of the magnitude of a complex number to both sides of this equation, we have
+\[
+  \sqrt{(a-3)^2+b^2}=\sqrt{a^2+(b+2)^2}.
+\]
+Squaring both sides of this equation and expanding the squares of binomials gives
+\[
+  a^2-6a+9+b^2=a^2+b^2+4b+4.
+\]}
+Simplifying this equation gives $6a+4b=5$, so our equation is $6\operatorname{Re}(z)+4\operatorname{Im}(z)=5$. The graph of this equation is a line, shown at right above. We can write the equation $6\operatorname{Re}(z)+4\operatorname{Im}(z)=5$ in terms of $z$ and $\bar z$ by noting that $\operatorname{Re}(z)=(z+\bar z)/2$ and $\operatorname{Im}(z)=(z-\bar z)/(2i)$. Substituting these into $6\operatorname{Re}(z)+4\operatorname{Im}(z)=5$ gives us $(3-2i)z+(3+2i)\bar z=5$.
+
+\textit{Solution 2: Geometric intuition.} We rewrite the equation so that both magnitudes are of differences between complex numbers, $|z-3|=|z-(-2i)|$. The quantity on the left side of the equation is the distance from $z$ to $3$ in the complex plane. Similarly, the right side is the distance from $z$ to $-2i$ in the complex plane. Therefore, our equation tells us that $z$ is equidistant from $3$ and $-2i$ in the complex plane. So, $z$ must be on the perpendicular bisector of the segment that connects $3$ and $-2i$ in the complex plane.
+
+The slope of the line connecting $3$ and $-2i$ is $2/3$, so the slope of its perpendicular bisector is $-\frac32$. The perpendicular bisector passes through the midpoint of $3$ and $-2i$, which is $\frac{3-2i}{2}=\frac32-i$. Using this point and the slope of the line, we can write a point-slope form of the line:
+\[
+  \operatorname{Im}(z)-(-1)=-\frac32\left(\operatorname{Re}(z)-\frac32\right).
+\]
+Rearranging this equation gives us $6\operatorname{Re}(z)+4\operatorname{Im}(z)=5$, as before.\qedhere
+\end{solution}
+
+The key to our second solution was using the geometric interpretations of $|z-3|$ and $|z+2i|$.
+
+\begin{concept}
+Many complex number concepts have a strong geometric significance as well as an algebraic one, so if you have trouble understanding an algebraic relationship regarding complex numbers, try considering it in the complex plane.
+\end{concept}
+
+\Exercises
+
+\begin{exercise}
+Graph each of the following equations on the complex plane.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $z+\bar z=4$
+  \item $(1-2i)z+(-1-2i)\bar z=-6i$
+  \columnbreak
+  \item $|z-2+i|=6$
+  \item $|z-i|=|z+i|$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+In each of the following parts, find an equation whose graph in the complex plane is the following:
+\begin{problemparts}
+  \item A circle centered at $-2+5i$ with radius $3\sqrt2$.
+  \item The perpendicular bisector of the segment connecting $4+i$ and $7-2i$.
+  \item The line that passes through $3+i$ and has slope $2$.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Let $S$ be the set of points $z$ in the complex plane such that $(3+4i)z$ is a real number. Describe the graph of $S$. \ProblemSource{AMC 12}
+\end{exercise}
+
+\begin{exercise}*
+Let $O$ be the origin of the complex plane, and let $w$ and $z$ be two nonzero complex numbers. Draw the line joining $O$ to $w$, and the line joining $O$ to $z$. Show that these two lines are perpendicular if and only if $w/z$ is imaginary.
+\end{exercise}
+
+\begin{exercise}*
+Let $u$ be a complex number, and let $v$ be the reflection of $u$ over the line $\operatorname{Re}(z)=\operatorname{Im}(z)$. Express $v$ in terms of $u$ and $\bar u$. \textbf{Hints:} 301
+\end{exercise}

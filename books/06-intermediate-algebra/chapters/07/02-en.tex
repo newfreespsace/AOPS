@@ -1,0 +1,380 @@
+% Printed pages 198–206 (source PDF pages 217–225).
+Finding roots of polynomials can be extremely difficult. However, if we are looking for integer roots of a polynomial with integer coefficients, we can use the coefficients of the polynomial to considerably narrow our search.
+
+In the next three sections, we’ll explore methods for finding rational roots of polynomials. In Chapter 8, we’ll study polynomials that have irrational or nonreal roots.
+
+\Problems
+
+\begin{problem}{polyroot-06}
+In this problem we find the roots of $f(x) = x^3 - 5x^2 - 77x + 441$.
+\begin{problemparts}
+  \item Consider $f(2)$:
+
+  \[
+    f(2) = 2^3 - 5(2^2) - 77(2) + 441.
+  \]
+
+  How can we determine that $f(2) \neq 0$ without evaluating $f(2)$?
+  \item Consider $f(5)$:
+
+  \[
+    f(5) = 5^3 - 5(5^2) - 77(5) + 441.
+  \]
+
+  Which of the four terms on the right are divisible by 5? Which are not? Is 5 a root of $f(x)$?
+  \item Suppose that $n$ is an integer that is a solution to the equation $f(n) = 0$. Show that $n$ is a divisor (positive or negative) of 441.
+  \item Find the roots of $f(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-07}
+Suppose $k$ is a root of $f(x) = a_nx^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2} + \cdots + a_1x + a_0$, where $k$ is a nonzero integer, and all the coefficients of $f(x)$ are integers. Why must $k$ divide $a_0$?
+
+\end{problem}
+
+\begin{algebraextra}
+The polynomial $f(n) = n^2 + n + 41$ cannot be factored as the product of two polynomials with integer coefficients. Evaluate $f(1), f(2), f(3),$ and $f(4)$. Do you notice anything interesting about the integers that result? If so, explore further. (Continued in Section 7.3.)
+\end{algebraextra}
+
+\begin{problem}{polyroot-08}
+Let $f(x) = x^3 - 3x^2 - 10x + 24$.
+\begin{problemparts}
+  \item Graph $f(x)$.
+  \item Notice that $f(0) = 24$ and $f(3) = -6$. Explain why there must be a root between 0 and 3.
+  \item Notice that $f(1) = 12$ and $f(5) = 24$. Does this mean that there is not a root between 1 and 5?
+  \item Find the roots of $f(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-09}
+Let $f(x) = x^4 - 5x^3 - 4x^2 + 44x - 48$.
+\begin{problemparts}
+  \item Factor $f(x)$ and find its roots.
+  \item Graph $f(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-10}
+Let $g(x) = x^6 + 15x^5 + 81x^4 + 193x^3 + 198x^2 + 72x$.
+\begin{problemparts}
+  \item How can we quickly see that 0 is a root of $g(x)$?
+  \item How can we quickly see that $g(x)$ has no positive roots?
+  \item Find the roots of $g(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-11}
+In this problem, we solve the inequality $x^3 + 5x^2 - 16x - 80 \leq 0$.
+\begin{problemparts}
+  \item Factor the left side.
+  \item Find all $x$ that satisfy the inequality.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polyroot-06}[{
+Find all solutions to the equation $x^3 - 5x^2 - 77x + 441 = 0$.
+}]
+Let $f(x) = x^3 - 5x^2 - 77x + 441$. We wish to find the roots of $f(x)$. We could just go hunting for roots by evaluating $f(a)$ for various values of $a$. We'll start with integer values of $a$, since they're easier to work with than fractions:
+
+\begin{align*}
+  f(0)&= 0^3 - 5(0^2) - 77(0) + 441 = 441,\\
+  f(1)&= 1^3 - 5(1^2) - 77(1) + 441 = 360,\\
+  f(2)&= 2^3 - 5(2^2) - 77(2) + 441 = 275,\\
+  f(3)&= 3^3 - 5(3^2) - 77(3) + 441 = 192,\\
+  f(4)&= 4^3 - 5(4^2) - 77(4) + 441 = 117,\\
+  f(5)&= 5^3 - 5(5^2) - 77(5) + 441 = 56.
+\end{align*}
+
+Hmmm... This search might take a very long time. Let's see if we can find a more clever method. First, we note that $f(0), f(2),$ and $f(4)$ are all odd. Is this just a coincidence, or will we always get an odd output when we put an even number in for $x$?
+
+Suppose $x$ is an even integer. Then, the first three terms of $f(x)$ are even, but the last term, 441, is odd. Therefore, the sum of these four terms is odd. So, because 0 is even and $f(x)$ is odd for even $x$, we cannot have $f(x) = 0$ if $x$ is an even integer. This tells us that $f(x)$ cannot have a root that is divisible by 2.
+
+Considering values of $x$ that are divisible by 2 narrowed our search for roots. Let's look at other possible divisors of $x$.
+
+\begin{concept}
+If a strategy gives you some information about a problem, but doesn't completely solve it, then try that strategy again in a slightly different way.
+\end{concept}
+
+If $x$ is a multiple of 3, then the first three terms of $f(x)$ are divisible by 3. The constant term, 441, is also divisible by 3. Therefore, if $x$ is divisible by 3, then all four terms of $f(x)$ are divisible by 3. So, it is possible to have $f(x) = 0$ if $x$ is divisible by 3.
+
+That didn’t help too much. Let’s try multiples of 5. (We skip multiples of 4 because we already know that the roots can’t be even.) If $x$ is divisible by 5, then all terms of $x^3 - 5x^2 - 77x + 441$ except the constant term are divisible by 5. Therefore, if $x$ is divisible by 5, then $f(x)$ equals a multiple of 5 plus 441. This sum cannot be divisible by 5, so $f(x)$ cannot equal 0 if $x$ is a multiple of 5.
+
+We don’t have to try multiples of 6 since there are no even roots. If $x$ is divisible by 7, then all four terms of $f(x)$ are divisible by 7. So, it is possible to have $f(x) = 0$ if $x$ is divisible by 7.
+
+We have a pattern emerging. In each case, we let $x$ be divisible by some positive integer $d$. If $d$ does not divide 441 (such as when $d = 2$ or $d = 5$), then it seems that we cannot have $f(x) = 0$. If $d$ does divide 441 (such as when $d = 3$ or $d = 7$), then it seems that we cannot eliminate the possibility that $f(x) = 0$. But does the pattern hold in general?
+
+We suspect our hunt for integer solutions of $x^3 - 5x^2 - 77x + 441 = 0$ depends on whether or not 441/x is an integer. So, we isolate 441 in this equation, then divide by $x$ (clearly, $x = 0$ is not a solution, so we can divide by it). This gives us
+
+\[
+  \frac{441}{x} = -x^2 + 5x + 77.
+\]
+
+All three terms on the right are integers when $x$ is an integer, so 441/x must be an integer if the integer $x$ is a solution to the equation. Therefore, if $f(x) = 0$ for an integer $x$, then $x$ must evenly divide 441.
+
+This narrows our search for integer roots a great deal. Since 6 doesn’t divide 441 but 7 does, we try dividing $f(x)$ by $x - 7$ next to see if 7 is a root of $f(x)$. We find that $x - 7$ divides $f(x)$ evenly, and we have $f(x) = (x - 7)(x^2 + 2x - 63)$.
+\[
+  \PolySynthetic{4}{7&1&-5&-77&441}{&&7&14&-441}{1&2&-63&\PolyRemainder{0}}
+\]
+Factoring the quadratic gives us
+\[
+  f(x) = (x - 7)(x - 7)(x + 9).
+\]
+
+So, there are two solutions to the equation $f(x) = 0$, namely $x = 7$ and $x = -9$. Because $f(x)$ has two factors equal to $x - 7$, we say that 7 is a \textbf{double root} of $f(x)$. So, we say that $f(x)$ has 3 roots, which are 7, 7, and $-9$, but only 2 distinct (different) roots, which are 7 and $-9$.
+\end{solution}
+
+The number of times a number is a root of a polynomial is called the \textbf{multiplicity} of the root. So, the root 7 of $f(x) = (x - 7)(x - 7)(x + 9)$ has multiplicity 2, while the root $-9$ has multiplicity 1.
+
+Our work in Problem 7.6 suggests that any nonzero integer root of a polynomial with integer coefficients must divide the constant term of the polynomial. Let’s see if this is the case.
+
+\begin{solution}{polyroot-07}[{
+Suppose $x = k$ is a root of $f(x) = a_nx^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2} + \cdots + a_1x + a_0$, where $k$ is a nonzero integer, and all the coefficients of $f(x)$ are integers. Why must $k$ divide $a_0$?
+}]
+We take essentially the same approach we took in Problem 7.6. If $x = k$ is a root of $f(x)$, then we must have $a_n k^n + a_{n-1} k^{n-1} + a_{n-2} k^{n-2} + \cdots + a_1 k + a_0 = 0$. Since $k$ is a nonzero integer, we can divide by $k$ to find
+
+\[
+  a_n k^{n-1} + a_{n-1} k^{n-2} + a_{n-2} k^{n-3} + \cdots + a_1 + \frac{a_0}{k} = 0.
+\]
+
+Isolating the fraction then gives us
+
+\[
+  \frac{a_0}{k} = -a_n k^{n-1} - a_{n-1} k^{n-2} - a_{n-2} k^{n-3} - \cdots - a_1.
+\]
+
+Since $k$ and all the coefficients are integers, the right side is an integer. Therefore, $a_0 / k$ must be an integer, which tells us that $k$ divides $a_0$. So, if $k$ is a root of $f(x)$, then it must divide the constant term of $f(x)$.
+
+We can also show that $a_0$ is a multiple of $k$ by isolating $a_0$ in
+
+\[
+  a_n k^n + a_{n-1} k^{n-1} + a_{n-2} k^{n-2} + \cdots + a_1 k + a_0 = 0.
+\]
+
+This gives us $a_0 = -(a_n k^n + a_{n-1} k^{n-1} + a_{n-2} k^{n-2} + \cdots + a_1 k) = -k(a_n k^{n-1} + a_{n-1} k^{n-2} + a_{n-2} k^{n-3} + \cdots + a_1)$. Because all the coefficients and $k$ are integers, the expression $(a_n k^{n-1} + a_{n-1} k^{n-2} + a_{n-2} k^{n-3} + \cdots + a_1)$ is an integer. Therefore, $a_0$ equals $k$ times an integer, which means $a_0$ is a multiple of $k$.
+\end{solution}
+
+We indicate that a number $d$ divides a number $n$ by writing $d \mid n$.
+
+\begin{important}
+Let $f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_0$, where the coefficients of $f(x)$ are integers. If $r$ is a nonzero integer root of $f(x)$, then $r \mid a_0$.
+\end{important}
+
+This fact considerably reduces the number of integers we must try when searching for roots of a polynomial with integer coefficients. If $f(x)$ is a polynomial with integer coefficients and $k$ is an integer that does not divide the constant term of $f(x)$, then we know that $x - k$ does not divide $f(x)$.
+
+Now, we'll get some practice finding integer roots of polynomials, and find a few more strategies for finding roots quickly.
+
+\begin{solution}{polyroot-08}[{
+Let $f(x) = x^3 - 3x^2 - 10x + 24$. Graph $f(x)$ and find its roots.
+}]
+If $f(x)$ has any integer roots, each of these roots must evenly divide 24, the constant term of $f(x)$. We start with 1 and $-1$ because it's so easy to evaluate $f(1)$ and $f(-1)$.
+
+\begin{concept}
+We start our search for nonzero integer roots of any polynomial $f(x)$ with 1 and $-1$, since it's so easy to evaluate $f(1)$ and $f(-1)$.
+\end{concept}
+
+Unfortunately, neither of these work, as we find $f(1) = 12$ and $f(-1) = 30$. So, we must continue our search. Since 3 divides 24 evenly, we check if 3 is a root. (We see that $x^3 - 3x^2 = 0$ for $x = 3$, so evaluating $f(3)$ is particularly easy.) We find that $f(3) = -6$, so 3 is not a root. However, we notice that $f(3) < 0$ while $f(1) > 0$. Because $f(3)$ is negative and $f(1)$ is positive, we guess that there is a value between 1 and 3 that is a root. Are we right?
+The only integer between 1 and 3 is 2, and it divides 24 evenly, so it could be a root. The synthetic division below shows that 2 is indeed a root, and we have $f(x) = (x - 2)(x^2 - x - 12)$.
+\[
+  \PolySynthetic{4}{2&1&-3&-10&24}{&&2&-2&-24}{1&-1&-12&\PolyRemainder{0}}
+\]
+Factoring the quadratic gives us $f(x) = (x - 2)(x + 3)(x - 4)$, so the roots are 2, $-3$, and 4.
+
+We can use the graph of $f(x)$ to see why our guess that there is a root between 1 and 3 was correct. The roots of $f(x)$ tell us where the graph of $f(x)$ meets the $x$-axis, and we choose a few more values of $x$ to fill out the graph. Also, $f(x)$ is much greater than 0 for large values of $x$, and is much less than 0 when $x$ is much less than 0. This information gives us a good idea what the graph looks like.
+\[
+\begin{array}{r|r}
+x&f(x)\\\hline
+-4&-48\\-3&0\\-2&24\\-1&30\\0&24\\1&12\\2&0\\3&-6\\4&0\\5&24
+\end{array}
+\qquad\qquad
+\AlgebraFitPlot{.17\linewidth}{\RootCubicPlot}
+\]
+
+The graph passes through $(1, 12)$ and $(3, -6)$. So, as the graph goes from $x = 1$ to $x = 3$, it goes from above the $x$-axis to below the $x$-axis. Somewhere in between, it must cross the $x$-axis. Therefore, there must be a root between 1 and 3. This argument assumes that $f(x)$ is continuous, which means that its graph has no "jumps" in it. In other words, we can draw the portion of the graph between any two points without lifting our pencil. Proving that $f(x)$ is continuous requires too advanced tools to cover in this book.
+\end{solution}
+
+\begin{warning}
+Once we determined both that there is a root between 1 and 3, and that 2 is the only integer between 1 and 3 that divides 24, we still had to check if 2 is in fact a root.
+
+To see why we can't immediately conclude that 2 is a root, consider the polynomial $g(x) = x^3 - 14x^2 - 16x + 15$. We have $g(0) = 15$ and $g(-3) = -90$, so there is a root between 0 and $-3$. Moreover, $-1$ is the only integer between 0 and $-3$ that divides 15 evenly. However, we have $g(-1) = 16$, so $-1$ is not a root of $g(x)$. The root of $g(x)$ that is between 0 and $-3$ is not an integer. (See if you can find it!)
+\end{warning}
+
+Our method of determining that there is a root of $f(x)$ between 1 and 3 is a very handy tool for simplifying the search for roots of a polynomial.
+
+\begin{important}
+If $f(x)$ is a polynomial and $a$ and $b$ are real numbers such that $f(a)$ and $f(b)$ have different signs, then there is a root of $f(x)$ between $a$ and $b$.
+\end{important}
+
+Notice that we cannot determine whether or not there is a root between $a$ and $b$ if $f(a)$ and $f(b)$ are the same sign. For example, we have $f(1) = 12$ and $f(5) = 24$ in Problem 7.8. Even though $f(1)$ and $f(5)$ are the same sign, we cannot deduce that there are no roots between 1 and 5. (Indeed, as we saw, there are two roots of $f(x)$ between 1 and 5.)
+
+\begin{solution}{polyroot-09}[{
+Let $f(x) = x^4 - 5x^3 - 4x^2 + 44x - 48$. Factor $f(x)$, find its roots, and graph it.
+}]
+We start our hunt for roots by trying divisors of 48. We start with 1 and $-1$ because it's so easy to evaluate $f(1)$ and $f(-1)$.
+
+\begin{concept}
+We start our search for nonzero integer roots of any polynomial $f(x)$ with 1 and $-1$, since it's so easy to evaluate $f(1)$ and $f(-1)$.
+\end{concept}
+
+Unfortunately, we have $f(1) = -12$ and $f(-1) = -90$, so neither 1 nor $-1$ is a root. Since $f(1)$ is closer to 0, we try 2 next instead of $-2$. The synthetic division below shows us that 2 is a root, and we have
+\[
+  \PolySynthetic{5}{2&1&-5&-4&44&-48}{&&2&-6&-20&48}{1&-3&-10&24&\PolyRemainder{0}}
+  \]
+\[
+  f(x) = (x - 2)(x^3 - 3x^2 - 10x + 24).
+\]
+
+We continue our search for roots by finding roots of $x^3 - 3x^2 - 10x + 24$. We find that $x = 2$ is a root of this polynomial as well.
+
+\begin{warning}
+Don’t forget about multiplicity. If we find that $a$ is a root of $f(x)$, we can’t forget that $a$ may be a double root, or triple root, etc. So, we check if $x - a$ also divides the quotient $f(x)/(x - a)$.
+\end{warning}
+
+Dividing $x - 2$ into $x^3 - 3x^2 - 10x + 24$ gives us a quotient of $x^2 - x - 12$. So, we have
+
+\[
+  f(x) = (x - 2)(x^3 - 3x^2 - 10x + 24) = (x - 2)^2(x^2 - x - 12).
+\]
+
+Factoring the quadratic then gives us $f(x) = (x - 2)^2(x - 4)(x + 3)$, so the roots are $-3, 2, 2,$ and 4.
+
+When graphing $f$, the roots tell us where graph intersects the $x$-axis. We choose a few more values of $x$ in the table at left below to find a few more points on the graph. The graph of $f$ extends far off the bottom and top of the diagram shown below. To indicate this, we place arrows where the graph extends off the diagram. The graph is so steep near $x = -3$ that it almost appears to be a vertical line.
+
+\[
+\begin{array}{r|r}
+x&f(x)\\\hline
+-4&288\\-3&0\\-2&-96\\-1&-90\\0&-48\\1&-12\\2&0\\3&-6\\4&0\\5&72
+\end{array}
+\qquad\qquad
+\AlgebraFitPlot{.23\linewidth}{\RootQuarticPlot}
+\]
+
+From our table, we see that $f(x)$ is so much less than 0 for most values of $x$ between $-3$ and 2 that our graph of $y = f(x)$ extends well beyond the bottom of the shown graph. However, we do see interesting behavior of the graph near $x = 2$. It looks like the graph just touches the $x$-axis, but doesn't cross it. We know that the graph passes through $(2, 0)$. We can look at the factored form of $f(x)$ to see why the graph behaves the way it does near $x = 2$:
+
+\[
+  f(x) = (x - 2)^2 (x - 4) (x + 3).
+\]
+
+If $2 < x < 4$, then $x - 4$ is negative, $x + 3$ is positive, and $(x - 2)^2$ is positive, so $f(x)$ is negative for $2 < x < 4$. Similarly, if $-3 < x < 2$, then $(x - 2)^2$ is positive, $x - 4$ is negative, and $x + 3$ is positive, so $f(x)$ is negative for $-3 < x < 2$ as well. We capture all of this information in the table below.
+\[
+\begin{array}{r|ccc|c}
+ & x-4 & (x-2)^2 & x+3 & f(x) \\ \hline
+ x>4 & + & + & + & + \\
+ 2<x<4 & - & + & + & - \\
+ -3<x<2 & - & + & + & - \\
+ x<-3 & - & + & - & +
+\end{array}
+\]
+Therefore, the graph of $f(x)$ is below the $x$-axis both just to the left and just to the right of $(2, 0)$. (Notice that we could have omitted the $(x - 2)^2$ column, since $(x - 2)^2$ is always nonnegative.)
+
+When $x$ is very far from 0, the value of $f(x)$ is primarily determined by the $x^4$ term. So, in both cases, $f(x)$ is a large positive number. This is depicted in our graph by the fact that the graph of $f(x)$ goes far above the $x$-axis both when it is far to the right of the $y$-axis and when it is far to the left of the $y$-axis.
+\end{solution}
+
+\begin{solution}{polyroot-10}[{
+Find the roots of $g(x) = x^6 + 15x^5 + 81x^4 + 193x^3 + 198x^2 + 72x$.
+}]
+Our first step here is pretty easy. There's no constant term, so there is an $x$ in every term. This means we can factor out an $x$, and that 0 is a root of $g(x)$:
+
+\[
+  g(x) = x(x^5 + 15x^4 + 81x^3 + 193x^2 + 198x + 72).
+\]
+
+\begin{important}
+If a polynomial has no constant term, then 0 is a root of the polynomial.
+\end{important}
+
+We continue our search for roots with $x^5 + 15x^4 + 81x^3 + 193x^2 + 198x + 72$. Let this polynomial be $q(x)$. Before we start trying factors of 72, we notice that the coefficients of $q(x)$ are all positive. Therefore, whenever $x$ is positive, each term of $q(x)$ is positive, which means $q(x)$ is positive. So, there are no positive roots. This cuts our search in half.
+
+We start with $-1$ because $q(-1)$ is easy to evaluate. We find that $q(-1) = 0$, so $x + 1$ is a factor of $q(x)$. Synthetic division gives us
+
+\[
+  g(x) = xq(x) = x(x + 1)(x^4 + 14x^3 + 67x^2 + 126x + 72).
+\]
+
+That worked, so we try it again. We find that $x + 1$ divides $x^4 + 14x^3 + 67x^2 + 126x + 72$ because $1 - 14 + 67 - 126 + 72 = 0$, and we have
+
+\[
+  g(x) = x(x + 1)^2 (x^3 + 13x^2 + 54x + 72).
+\]
+
+We quickly see that $x + 1$ does not divide $x^3 + 13x^2 + 54x + 72$ (because $-1 + 13 - 54 + 72 \neq 0$). So we try $x + 2$, which fails, then $x + 3$, which does divide $x^3 + 13x^2 + 54x + 72$. Then, all we have left is a quadratic,
+and we find
+
+\[
+  g(x) = x(x + 1)^2(x + 3)(x^2 + 10x + 24) = x(x + 1)^2(x + 3)(x + 4)(x + 6).
+\]
+
+So, the roots of $g(x)$ are $-6, -4, -3, -1, -1,$ and $0$.
+\end{solution}
+
+Finding roots is not the only application of factoring.
+
+\begin{solution}{polyroot-11}[{
+Solve the inequality $x^3 + 5x^2 - 16x - 80 \leq 0.$
+}]
+We tackled quadratic inequalities by factoring them, so we try factoring the polynomial on the lesser side of the inequality. We find that
+
+\[
+  x^3 + 5x^2 - 16x - 80 = (x - 4)(x^2 + 9x + 20) = (x - 4)(x + 4)(x + 5).
+\]
+
+So, our inequality is $(x - 4)(x + 4)(x + 5) \leq 0.$
+
+Let $f(x) = (x - 4)(x + 4)(x + 5).$ We can find the solutions to $f(x) < 0$ by considering the signs of the factors of $f(x)$ for different values of $x$. All three factors of $f(x)$ are positive for $x > 4$, so $f(x) > 0$ if $x > 4$. The factor $x - 4$ is negative and the other two factors are positive if $-4 < x < 4$, so $f(x) < 0$ when $-4 < x < 4$. Similarly, $f(x)$ is positive if $-5 < x < -4$ and $f(x)$ is negative if $x < -5$. We can organize all this information in a table, as shown.
+\[
+\begin{array}{r|ccc|c}
+ & x-4 & x+4 & x+5 & f(x)\\ \hline
+ x>4 & + & + & + & +\\
+ -4<x<4 & - & + & + & -\\
+ -5<x<-4 & - & - & + & +\\
+ x<-5 & - & - & - & -
+\end{array}
+\]
+
+Because the inequality is nonstrict, the roots of $f(x)$ also satisfy it. So, the values of $x$ that satisfy the inequality are $x \leq -5$ and $-4 \leq x \leq 4$. In interval notation, our solution is $x \in (-\infty, -5] \cup [-4, 4].$
+
+\[
+\AlgebraFitPlot{.18\linewidth}{\RootInequalityPlot}
+\]
+
+We can also reason our way to the answer by thinking about the graph of $y = (x - 4)(x + 4)(x + 5).$ When $x$ is much less than $0$, then $f(x)$ is also much less than $0$. As $x$ gets larger, the graph of $y = f(x)$ approaches the $x$-axis, crossing the $x$-axis at $(-5, 0)$ because $-5$ is a root of $f(x)$. There are no roots smaller than $-5$, so the graph of $y = f(x)$ is below the $x$-axis for all $x$ less than $-5$. So, $f(x) < 0$ for $x < -5$. After passing through $(-5, 0)$, the graph goes above the $x$-axis, because as $x$ goes from just below $-5$ to just above it, the sign of $x + 5$ changes from negative to positive. The signs of $x - 4$ and $x + 4$ stay negative, so $f(x) > 0$ just after the graph passes through $(-5, 0).$
+
+The graph again crosses the $x$-axis at $(-4, 0)$, because $-4$ is a root of $f(x)$. There are no roots of $f(x)$ between $-5$ and $-4$, so the graph of $y = f(x)$ is above the $x$-axis for all $x$ such that $-5 < x < -4$. Therefore, $f(x) > 0$ for all $x$ such that $-5 < x < -4.$
+
+After passing through $(-4, 0)$, the graph goes below the $x$-axis, because the sign of $x + 4$ changes from negative to positive as $x$ goes from just below $-4$ to just above it. The signs of $x + 5$ and $x - 4$ don't change, so $f(x) < 0$ just after the graph passes through $(-4, 0)$. The graph next crosses the $x$-axis at $(4, 0)$, so for $x$ between $-4$ and $4$, the graph of $y = f(x)$ is below the $x$-axis. (In fact, it is so far below the $x$-axis for most $x$ between $-4$ and $4$ that the graph extends well off the bottom of the diagram shown.) Therefore, we have $f(x) < 0$ for all $x$ such that $-4 < x < 4$. As $x$ goes from a little less than $4$ to a little more than $4$, the value of $f(x)$ increases so fast from being much less than $0$ to being much greater than $0$ that the graph is almost vertical. Finally, for all $x > 4$, we have $f(x) > 0$. Combining the intervals of $x$
+for which our graph is below the $x$-axis with the points where the graph intersects the $x$-axis (because the inequality is nonstrict), we have the same answer as before, $x \in (-\infty, -5] \cup [-4, 4]$.
+
+Our consideration of the graph of $y = f(x)$ is essentially the same approach to the problem as the table. In both, we determine the sign of $f(x)$ for different intervals of $x$. We use the roots of $f(x)$ to determine the intervals we must consider.
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find all roots of each of the following polynomials.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $f(x) = x^3 - 4x^2 - 11x + 30$
+  \item $g(t) = t^4 + 5t^3 - 19t^2 - 65t + 150$
+  \item $f(x) = -x^5 - 12x^4 + 6x^3 + 64x^2 - 93x + 36$
+  \item $h(y) = 6y^3 - 5y^2 - 22y + 24$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Find all solutions to the inequalities below.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $t^3 + 10t^2 + 17t > 28$
+  \item $r^2(6r + 12 - r^2) \leq 5(14r + 15)$
+  \item $r^4 + r^3 + 5r^2 - 13r - 18 \leq 0$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+There are four roots of $f(x) = x^4 - 8x^3 + 24x^2 - 32x + 16$. We can easily test to find that $f(2) = 0$. We can then check all the other divisors of 16, both positive and negative, and find that no divisors of 16 besides 2 are roots of the polynomial. Is it correct to deduce that the other three roots of $f(x)$ are not integers?
+\end{exercise}
+
+\begin{exercise}*
+Suppose that $f(x)$ is a polynomial with integer coefficients such that $f(2) = 3$ and $f(7) = -7$. Show that $f(x)$ has no integer roots. \textbf{Hints:} 1, 319
+\end{exercise}

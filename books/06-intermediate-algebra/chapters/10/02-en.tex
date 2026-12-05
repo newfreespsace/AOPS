@@ -1,0 +1,307 @@
+% Printed pages 292–298 (source PDF pages 311–317).
+Now that we’ve solved a few problems involving arithmetic sequences, we move on to problems that involve summing the terms of arithmetic sequences.
+
+\begin{definitions}
+The sum of the terms of an arithmetic sequence is called an \textbf{arithmetic series}.
+\end{definitions}
+
+\Problems
+
+\begin{problem}{seq-08}
+Consider the arithmetic sequence with first term $a$, last term $b$, and common difference $d$, and also the sequence produced by reversing the order of the terms:
+\begin{gather*}
+ a,a+d,a+2d,\ldots,b-2d,b-d,b,\\
+ b,b-d,b-2d,\ldots,a+2d,a+d,a.
+\end{gather*}
+\begin{problemparts}
+ \item First, we find a formula for the sum of the terms in the original sequence.
+ \begin{enumerate}[label=(\roman*)]
+   \item Add the first term of the first sequence to the first term of the second sequence. Do the same with the second term of each sequence, and the third term of each sequence. Notice anything interesting?
+   \item Suppose there are $n$ terms in each sequence. Find the sum of all $2n$ terms in both sequences, then use your result to find a formula for the sum of the terms in the original sequence.
+ \end{enumerate}
+ \item Show that the average of all the terms in an arithmetic sequence is equal to the average of the first and last terms.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-09}
+Compute the sum of the arithmetic series $5+11+17+\cdots+107$.
+\end{problem}
+
+\begin{problem}{seq-10}
+Find a formula for the sum of the terms in an $n$-term arithmetic series with first term $a$ and common difference $d$.
+\end{problem}
+
+\begin{problem}{seq-11}
+The pages of a book are numbered 1 through $n$. When the page numbers of the book are added, one of the page numbers was mistakenly added twice, resulting in the incorrect sum of 1986. What was the number of the page that was added twice? \ProblemSource{AIME}
+\end{problem}
+
+\begin{problem}{seq-12}
+Find all integers $k$ such that $46+44+42+\cdots+k=510$.
+\end{problem}
+
+\begin{problem}{seq-13}
+Let $a_1,a_2,a_3,\ldots$ be an arithmetic progression with common difference 1 and let
+\begin{align*}
+ S_1 &= a_1+a_2+a_3+\cdots+a_{98},\\
+ S_2 &= a_2+a_4+a_6+\cdots+a_{98}.
+\end{align*}
+\begin{problemparts}
+ \item Find an equation relating $S_1$ to $S_2$.
+ \item Find the value of $S_2$ given that $S_1=137$. \ProblemSource{AIME}
+\end{problemparts}
+\end{problem}
+
+\begin{sidenote}
+German mathematician \textbf{Carl Friedrich Gauss} (1777–1855) is widely considered one of the greatest mathematicians ever. Due to his significant contributions to so many fields, he is sometimes called the “prince of mathematicians.”
+
+Gauss was a child prodigy, amazing adults with his mathematical prowess at a young age in the way Mozart as a child wowed audiences with his mastery of music. One account of Gauss has him discovering an error in his father’s payroll calculations at the age of three. Another story recounts how one of Gauss’s elementary school teachers attempted to occupy students in class by having them compute the sum of the integers from 1 to 100. Gauss immediately wrote down the sum, 5050, having recognized a convenient pairing of the terms:
+\begin{align*}
+ &1+2+3+4+\cdots+97+98+99+100\\
+ &\quad =(1+100)+(2+99)+(3+98)+(4+97)+\cdots+(50+51)\\
+ &\quad =101+101+101+101+\cdots+101\\
+ &\quad =50(101)=5050.
+\end{align*}
+\end{sidenote}
+
+Expanding on Gauss’s clever work, we now derive a formula for an arithmetic series given its first term, last term, and total number of terms.
+
+\begin{algebraextra}
+\emph{I mean the word proof not in the sense of the lawyers, who set two half proofs equal to a whole one, but in the sense of a mathematician, where half proof equals nothing, and it is demanded for proof that every doubt becomes impossible.}
+
+\hfill— Carl Gauss
+\end{algebraextra}
+
+\begin{solution}{seq-08}[{
+Consider an arithmetic series with $n$ terms whose first term is $a$ and whose last term is $b$:
+
+\[
+  a + (a + d) + (a + 2d) + \cdots + (b - 2d) + (b - d) + b.
+\]
+\begin{problemparts}
+  \item Find a formula for the series (that is, a formula for the sum of all the terms) in terms of $a, b,$ and $n$.
+  \item Compute the average of the terms in the series.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item Inspired by the creativity of Gauss, we write the series both forward and backward. If $S$ is the sum of the series, then
+
+  \[
+    S = a + (a + d) + (a + 2d) + \cdots + (b - 2d) + (b - d) + b,
+  \]
+
+  \[
+    S = b + (b - d) + (b - 2d) + \cdots + (a + 2d) + (a + d) + a.
+  \]
+
+  Instead of trying to sum across in each row, we add the equations by adding the terms in each column to get
+
+  \[
+    2S = (a + b) + (a + b) + (a + b) + \cdots + (a + b) + (a + b).
+  \]
+
+  There are $n$ terms in each of the series we just added, so the sum consists of $n$ instances of $a + b.$ Therefore, we have $2S = n(a + b).$ Dividing this equation by 2, we have $S = n(a + b)/2.$
+  \item Since the sum of all $n$ terms is $\frac{n(a + b)}{2}$, their average is $\frac{n(a + b)}{2} \div n = \frac{a + b}{2}$.
+\end{problemparts}
+\end{solution}
+
+In Problem 10.8 we proved the following highly useful fact:
+
+  \begin{important}
+  The average of the terms in an arithmetic sequence is equal to the average of the first and last terms of the sequence.
+  \end{important}
+
+  Therefore, we see that:
+
+  \begin{important}
+  The sum of the terms in an arithmetic sequence equals the product of the number of terms and the average of the first and last terms.
+  \end{important}
+
+\begin{solution}{seq-09}[{
+Compute the sum of the arithmetic series $5 + 11 + 17 + 23 + 29 + \cdots + 107$.
+}]
+We have the first and last terms, so all we need is the number of terms to sum the series. We first note that the common difference of the series is $11 - 5 = 6$. So, we take $(107 - 5)/6 = 17$ steps of 6 going from 5 to 107. Therefore, there are 18 terms in the series—the first term plus one for each step.
+
+\begin{warning}
+The term that is $k$ terms after the $1^{\mathrm{st}}$ term of a sequence is the $(k + 1)^{\mathrm{th}}$ term of the sequence, not the $k^{\mathrm{th}}$ term.
+\end{warning}
+
+The average of the first and the last terms is $(5 + 107)/2 = 112/2 = 56$. This is also the average of all the terms, so the sum of the arithmetic series is $18 \cdot 56 = 1008$.
+\end{solution}
+
+\begin{concept}
+While we often use the sum of a group of numbers to compute their average, we can also use the average of a group of numbers to compute their sum.
+\end{concept}
+
+\begin{solution}{seq-10}[{
+Find a formula for the sum of the terms in an $n$-term arithmetic series with first term $a$ and common difference $d$.
+}]
+The first term of the arithmetic series is $a$ and the last term is $a + (n - 1)d$. The average of these terms, which is also the average of all the terms in the series, is
+
+\[
+  \frac{a + [a + (n - 1)d]}{2} = \frac{2a + (n - 1)d}{2}.
+\]
+
+Therefore, we find
+
+\begin{important}
+The sum of an $n$-term arithmetic series with first term $a$ and common difference $d$ is
+
+\[
+  \frac{n(2a + (n - 1)d)}{2}.
+\]
+
+\end{important}
+
+Don't bother memorizing this formula. It's just another way of expressing the fact that the sum of an arithmetic series is the product of the number of terms in the series and the average of the first and last terms.
+\end{solution}
+
+The simple formula $\frac{n(2a+(n-1)d)}{2}$ is much easier to work with than the equivalent series
+
+\[
+  a+(a+d)+(a+2d)+\cdots+(a+(n-1)d).
+\]
+
+We call this simple formula a \textbf{closed form} for the series. A closed form is basically an expression that doesn't involve a summation with “\ldots” or some other repeated operation.
+
+\begin{solution}{seq-11}[{
+The pages of a book are numbered 1 through $n$. When the page numbers of the book are added, one of the page numbers was mistakenly added twice, resulting in the incorrect sum of 1986. What was the number of the page that was added twice? \ProblemSource{AIME}
+}]
+The sum of the page numbers in the book is $1+2+\cdots+n$. This is an arithmetic series with first term 1, last term $n$, and $n$ terms, so its sum is
+
+\begin{important}
+
+\[
+  1+2+3+\cdots+n=\frac{n(n+1)}{2}
+\]
+
+\end{important}
+
+But one page was added twice to get our sum of 1986. Suppose page $k$ was added twice, so we have $\frac{n(n+1)}{2}+k=1986$. Solving for $k$ gives us $k=1986-\frac{n(n+1)}{2}$. We don't know $n$, but we do know that $1\leq k\leq n$, because $k$ is a page number of the book. So, now we can simply guess values of $n$, evaluate $1986-\frac{n(n+1)}{2}$, and see if this expression gives us a positive integer from 1 to $n$.
+
+\begin{concept}
+Don't overlook trial and error as a problem-solving strategy. Some problems are most easily solved by guessing solutions and checking if they work.
+\end{concept}
+
+Letting $n = 60$ gives $1986 - \frac{n(n+1)}{2} = 156$, so we need a larger value of $n$. Letting $n = 61$ gives $k = 95$, $n = 62$ gives $k = 33$, and $n = 63$ gives $k = -30$. Larger values of $n$ give negative values of $k$, and values of $n$ smaller than 60 give values of $k$ larger than 60. So, the only value of $n$ that gives a value of $k$ from 1 to $n$ is $n = 62$, which gives $k = 33$, the number of the page that was added twice.
+\end{solution}
+
+Notice that in our solution, we used trial and error to find a value of $n$ that solves the problem, and we also explained why no other values of $n$ work. The latter step is very important, as our next problem exhibits.
+
+\begin{solution}{seq-12}[{
+Find all integers $k$ such that $46 + 44 + 42 + \cdots + k = 510$.
+}]
+A complete understanding of arithmetic series helps us avoid mistakes like the following:
+
+\begin{bogussolution}
+We start with $46 + 44$, then keep adding successive terms until we have a sum of 510. We eventually find that $46 + 44 + 42 + \cdots + 16 + 14 = 510$, so we know that $k = 14$.
+\end{bogussolution}
+
+While $k = 14$ is a solution to the problem, it's not the only one!
+
+\begin{warning}
+If you must find all possible solutions to a given problem, simply finding one solution isn't enough. You must not only find the solutions to the problem, but you must also show that these are the only solutions. Using "trial and error" or "guess and check" isn't enough to do the latter—you might overlook a solution.
+\end{warning}
+
+We'll use an algebraic approach to the problem to make sure we find all possible solutions. We take $(k - 46)/(-2)$ steps of size $-2$ in going from 46 down to $k$, so the number of terms in the series $46 + 44 + 42 + \cdots + k$ is
+
+\[
+  \frac{k - 46}{-2} + 1 = \frac{48 - k}{2}.
+\]
+
+The average of these terms is $\frac{46 + k}{2}$, so their sum is
+
+\[
+  \frac{48 - k}{2} \cdot \frac{46 + k}{2} = \frac{2208 + 2k - k^2}{4}.
+\]
+
+This sum must be 510, so we have
+
+\[
+  \frac{2208 + 2k - k^2}{4} = 510.
+\]
+
+Rearranging this equation gives $k^2 - 2k - 168 = 0$, and solving this quadratic gives us $k = 14$ and $k = -12$ as solutions. Notice how these two solutions are related. The series for $k = -12$ equals the series for
+$k = 14$ plus the sum $12 + 10 + \cdots + (-10) + (-12)$. This latter sum obviously equals 0, since each nonzero term is canceled by its opposite.
+\end{solution}
+
+\begin{solution}{seq-13}[{
+Find the value of $a_2 + a_4 + a_6 + \cdots + a_{98}$ if $a_1, a_2, a_3, \cdots$ is an arithmetic progression with common difference 1, and $a_1 + a_2 + a_3 + \cdots + a_{98} = 137$. \ProblemSource{AIME}
+}]
+\emph{Solution 1: Write everything in terms of $a_1$.} Because we know the common difference of the arithmetic sequence, we can write the left side of the given equation entirely in terms of $a_1$. Specifically, we have $a_2 = a_1 + 1, a_3 = a_1 + 2, a_4 = a_1 + 3$, and so on, so our equation is
+
+\[
+  a_1 + (a_1 + 1) + (a_1 + 2) + \cdots + (a_1 + 97) = 137.
+\]
+
+\begin{concept}
+We can often tackle problems involving arithmetic series by writing all the given information in terms of the first term, the common difference, and the number of terms in the series.
+\end{concept}
+
+There are 98 terms, and the sum of the first 97 positive integers is $97(98)/2 = 4753$, so we find that $98a_1 + 4753 = 137$. This gives us $a_1 = -2308/49$. Therefore, the series $a_2 + a_4 + a_6 + \cdots + a_{98}$ has first term $a_2 = a_1 + 1 = -2259/49$, common difference 2, and 49 terms, so its sum is
+
+\[
+  \frac{49(2a_2 + (48)(2))}{2} = 93.
+\]
+
+There’s a lot of computation in this solution, and a lot of ways to make careless arithmetic mistakes. As soon as we saw that $a_1$ is a pretty ugly fraction, we might instead take a few minutes to look for a simpler solution.
+
+\begin{concept}
+Before wading through excessive computation or algebraic manipulation in a problem, look for ways to solve the problem more creatively.
+\end{concept}
+
+\emph{Solution 2: Clever manipulation.} We have the sum of one arithmetic series and we want to find the sum of a related series. Instead of finding $a_1$, we look for a way to use the relationship between these two series to manipulate the series we know into the one we want. To form the series we want, we must eliminate all the odd-numbered terms from $a_1 + a_2 + a_3 + \cdots + a_{98}$. Each odd-numbered term in the series is 1 less than the next even-numbered term, so we have
+
+\begin{align*}
+ 137 &= a_1+a_2+a_3+\cdots+a_{98}\\
+     &= (a_2-1)+a_2+(a_4-1)+a_4+\cdots+(a_{98}-1)+a_{98}\\
+     &= (2a_2-1)+(2a_4-1)+\cdots+(2a_{98}-1)\\
+     &= 2(a_2+a_4+\cdots+a_{98})-49.
+\end{align*}
+
+We now have a nice equation, $2(a_2 + a_4 + a_6 + \cdots + a_{98}) - 49 = 137$. Adding 49 to both sides and dividing by 2, we see that $a_2 + a_4 + a_6 + \cdots + a_{98} = 93$.
+\end{solution}
+
+Notice that we didn’t solve for any variable in our second solution.
+
+\begin{concept}
+Algebraic relationships between sequences and series can help us compute some series without evaluating any of the terms in the series.
+\end{concept}
+
+\Exercises
+
+\begin{exercise}
+Find the sum of the arithmetic series $639 + 631 + 623 + \cdots + (-97)$.
+\end{exercise}
+
+\begin{exercise}
+Mrs. White has 13 grandchildren. If the youngest is 5 years old and they are spaced 2 years apart, what is the sum of the ages of all of Mrs. White’s grandchildren?
+\end{exercise}
+
+\begin{exercise}
+Let $n$ be a positive integer.
+\begin{problemparts}
+  \item Find the sum of the $n$ smallest positive odd integers.
+  \item Find the sum of the $n$ smallest positive odd integers greater than 100.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Let $a$ and $b$ be positive integers with $a \leq b$. Find the sum of the positive integers from $a$ to $b$, including $a$ and $b$, in terms of $a$ and $b$.
+\end{exercise}
+
+\begin{exercise}
+Let $a_1, a_2, \ldots,$ and $b_1, b_2, \ldots$ be arithmetic progressions such that $a_1 = 25, b_1 = 75,$ and $a_{100} + b_{100} = 100$. Find the sum of the first 100 terms of the progression $a_1 + b_1, a_2 + b_2, \ldots$. \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+For every $n$, the sum of the first $n$ terms of a certain arithmetic progression is $2n + 3n^2$. Find a formula for the $n^{\mathrm{th}}$ term in the progression. \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}
+If the sum of the first $3n$ positive integers is 150 more than the sum of the first $n$ positive integers, then find the sum of the first $4n$ positive integers. \ProblemSource{AHSME}
+\end{exercise}
+
+\begin{exercise}*
+In a certain arithmetic progression, the ratio of the sum of the first $r$ terms to the sum of the first $s$ terms is $r^2/s^2$ for any $r$ and $s$. Find the ratio of the $8^{\mathrm{th}}$ term to the $23^{\mathrm{rd}}$ term. \ProblemSource{ARML}
+\end{exercise}

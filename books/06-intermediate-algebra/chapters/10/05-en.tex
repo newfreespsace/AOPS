@@ -1,0 +1,525 @@
+% Printed pages 313–325 (source PDF pages 332–344).
+We have special notations that allow us to write sequences, series, and products more compactly. We introduce these notations with a few examples. We start with sequences:
+
+\[
+  \{3n + 5\}_{n=1}^5 = 8, 11, 14, 17, 20
+\]
+
+\[
+  \{2^k + 1\}_{k=0}^{\infty} = 2, 3, 5, 9, 17, \ldots
+\]
+
+In the first row, we write the sequence $8, 11, 14, 17, 20$ by enclosing the formula $3n + 5$ in curly braces. The variable in our formula is a \textbf{dummy variable}, also called the \textbf{index}, that takes on the range of values indicated by the indices outside the braces to the right. The lower index represents the lower bound (starting point) for the dummy variable. The upper index represents the upper bound (endpoint) for the dummy variable. Note that these indices are not necessarily the same as the least and greatest numbers in the sequence.
+
+The second sequence is an infinite sequence, so we denote the upper bound of the dummy variable with the symbol for infinity: $\infty$.
+
+Sometimes a sequence will be defined without indices. We should only write a sequence with braces without indices when it's clear what the dummy variable is and at what value of the dummy variable we should start the sequence. For example, if we say that $F_0 = 0$, $F_1 = 1$, and $F_n = F_{n-1} + F_{n-2}$ for all $n \geq 2$, we can then comfortably refer to the sequence $\{F_n\}$, where it is implied that this refers to the infinite sequence $F_0, F_1, F_2, \ldots$.
+
+To express some series, we use the uppercase Greek letter $\Sigma$, which is called \textbf{sigma}. For example, we have
+
+\[
+  \sum_{n=1}^{10} 2n = 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16 + 18 + 20
+\]
+
+\[
+  \sum_{k=0}^{\infty} 2^{-k} = 1 + \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \cdots
+\]
+
+We call this \textbf{summation notation}. Each $\Sigma$ symbol tells us to sum the sequence whose general formula immediately follows the sigma. Below each sigma is the starting point for the dummy variable in the sum, and above each sigma is the dummy variable’s upper bound. Note that the first sum is a finite arithmetic series and the second is an infinite geometric series.
+
+Finally, we use the uppercase Greek letter $\Pi$ for products in much the same way we use $\Sigma$ for sums:
+
+\[
+  \prod_{k=2}^7(k+1)=3\cdot4\cdot5\cdot6\cdot7\cdot8
+\]
+\[
+  \prod_{n=1}^\infty\frac n{n+1}=\frac12\cdot\frac23\cdot\frac34\cdots.
+\]
+
+You might notice the resemblance of $\Pi$ to $\pi$. This isn't a coincidence; $\Pi$ is the uppercase version of the Greek letter pi, while $\pi$ is the lowercase version. Just as with summation notation, the index below the pi represents the starting point of the dummy variable in the product while the number on top represents the endpoint.
+
+Series are extremely important in mathematics and most sciences (including, if not especially, computer science). You'll encounter $\Sigma$ frequently, so it's important to understand what it means and how to manipulate expressions involving it.
+
+\Problems
+
+\begin{problem}{seq-28}
+Rewrite each of the following sequences, series, and products by expanding them term by term. You do not need to calculate the sums and products, but feel free to do so if you like.
+\begin{multicols}{4}
+\begin{problemparts}
+  \item $\{7k+12\}_{k=1}^8$
+  \item $\{2^n-n\}_{n=2}^6$
+  \item $\displaystyle\sum_{n=1}^6 n^3$
+  \item $\displaystyle\sum_{k=1}^8(2k-1)$
+  \item $\displaystyle\sum_{n=0}^\infty x^n$
+  \item $\displaystyle\sum_{i=3}^\infty\left(-\dfrac23\right)^i$
+  \item $\displaystyle\prod_{i=1}^{10}i$
+  \item $\displaystyle\prod_{n=1}^9\dfrac{n}{n+1}$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{seq-29}
+Write each of the following using sequence, summation, or product notation. Assume that each sequence or series in parts (a) through (f) is arithmetic or geometric in nature.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $4,-2,1,-\dfrac12,\dfrac14,-\dfrac18$
+  \item $\ldots,-10,-7,-4,-1,2,5,\ldots$
+  \item $1+3+5+\cdots+101$
+  \item $83+79+75+\cdots+(-105)+(-109)$
+  \columnbreak
+  \item $2-6+18-54+\cdots+118098$
+  \item $3+0.9+0.27+0.081+\cdots$
+  \item $\dfrac13\cdot\dfrac24\cdot\dfrac35\cdots\dfrac8{10}$
+  \item $\dfrac{2^2-1}{2^2+1}\cdot\dfrac{3^2-1}{3^2+1}\cdot\dfrac{4^2-1}{4^2+1}\cdots\dfrac{18^2-1}{18^2+1}$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{seq-30}
+In each of the following parts, state whether or not the two series are the same, and explain your answer.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=2}^{21}3i$ and $\displaystyle\sum_{k=-3}^{16}(3k+15)$
+  \item $\displaystyle\sum_{k=2}^{10}\frac1k$ and $\displaystyle\sum_{k=4}^{11}\frac1{k-2}$
+  \columnbreak
+  \item $\displaystyle\sum_{j=-2}^{15}(-3)^j$ and $\displaystyle\sum_{j=0}^{17}(-3)^{j+2}$
+  \item $\displaystyle\sum_{i=0}^\infty(0.5)^i$ and $\displaystyle\sum_{i=1}^\infty(0.5)^{i-1}$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{seq-31}
+\begin{problemparts}
+  \item Express the sum $\displaystyle\sum_{i=4}^{12}\dfrac{2i}{i-3}$ as a summation in which the dummy variable ranges from 7 to 15.
+  \item Express the sum $\displaystyle\sum_{j=0}^\infty 0.1^j$ as a summation in which the dummy variable starts at $-5$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-32}
+Evaluate the summation $\displaystyle\sum_{j=1}^{100}(5j+7)$.
+\end{problem}
+
+\begin{problem}{seq-33}
+Suppose $a_1,a_2,\ldots,a_{10}$ and $b_1,b_2,\ldots,b_{10}$ are numbers such that $\displaystyle\sum_{k=1}^{10}a_k=6$ and $\displaystyle\sum_{k=1}^{10}b_k=13$. Find $\displaystyle\sum_{k=1}^{10}(3a_k-2b_k+1)$.
+\end{problem}
+
+\begin{problem}{seq-34}
+\begin{problemparts}
+  \item Find a closed form expression for $\displaystyle\sum_{n=1}^{k}2n$. In other words, find a formula in terms of $k$ that equals $\displaystyle\sum_{n=1}^k 2n$ for all integers $k$.
+  \item Find a closed form expression for $\displaystyle\sum_{n=1}^{k}3$.
+  \item Find a closed form expression for $\displaystyle\sum_{n=1}^k(2n+3)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-35}
+Consider the sum $\displaystyle\sum_{k=0}^\infty\dfrac{1+4^k}{5^k}$.
+\begin{problemparts}
+  \item Write the first five terms of the sum without adding the terms in each numerator.
+  \item Separate the sum into two sums that you can evaluate, and then compute these sums.
+  \item Compute $\displaystyle\sum_{k=0}^\infty\dfrac{1+4^k}{5^k}$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{seq-36}
+Find the polynomial $f(x)$ such that $\displaystyle\sum_{k=1}^n f(k)=n^2-3n$ for all positive integers $n$.
+\end{problem}
+
+\begin{solution}{seq-28}
+\leavevmode
+\begin{problemparts}
+  \item To produce the terms in the sequence $\{7k+12\}_{k=1}^{8}$, we evaluate $7k+12$ for each value of $k$ from $k=1$ to $k=8$. This gives us $19,26,33,40,47,54,61,68$. Notice that this is an arithmetic sequence.
+  \item To produce the terms in the sequence $\{2^n-n\}_{n=2}^{6}$, we evaluate $2^n-n$ for each value of $n$ from $n=2$ to $n=6$. This gives us $2,5,12,27,58$.
+  \item
+  \[
+    \sum_{n=1}^6 n^3=1^3+2^3+3^3+4^3+5^3+6^3.
+  \]
+  \item
+  \[
+    \sum_{k=1}^8(2k-1)=1+3+5+7+9+11+13+15.
+  \]
+  This is an arithmetic series.
+  \item $\displaystyle\sum_{n=0}^\infty x^n=1+x+x^2+x^3+\cdots$. We might be tempted to simplify this by noting that it is an infinite geometric series with first term $1$ and common ratio $x$. However, we don't know whether or not $|x|<1$, so we don't know if the sum converges to $1/(1-x)$ or not. So, we must leave it as the sum shown.
+  \item We have
+  \[
+    \sum_{i=3}^\infty\left(-\frac23\right)^i
+    =\left(-\frac23\right)^3+\left(-\frac23\right)^4+\left(-\frac23\right)^5+\cdots.
+  \]
+  This is an infinite geometric series with first term $(-2/3)^3=-8/27$ and common ratio $-2/3$, so its sum is
+  \[
+    \frac{-\frac8{27}}{1-(-\frac23)}
+    =\frac{-\frac8{27}}{\frac53}
+    =-\frac8{45}.
+  \]
+  \item
+  \[
+    \prod_{i=1}^{10}i=1\cdot2\cdot3\cdot4\cdot5\cdot6\cdot7\cdot8\cdot9\cdot10=10!.
+  \]
+  \item
+  \[
+    \prod_{n=1}^9\frac n{n+1}
+    =\frac12\cdot\frac23\cdot\frac34\cdot\frac45\cdot\frac56\cdot\frac67\cdot\frac78\cdot\frac89\cdot\frac9{10}
+    =\frac1{10}.\qedhere
+  \]
+\end{problemparts}
+\end{solution}
+
+Now, let’s get a little practice writing sequences, series, and products using our new notation.
+
+Now, let's get a little practice writing sequences, series, and products using our new notation.
+
+\begin{solution}{seq-29}[{
+Write each of the following using sequence, summation, or product notation. Assume that each sequence or series in parts (a) through (f) is arithmetic or geometric in nature.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $4,-2,1,-\dfrac12,\dfrac14,-\dfrac18$
+  \item $\ldots,-10,-7,-4,-1,2,5,\ldots$
+  \item $1+3+5+\cdots+101$
+  \item $83+79+75+\cdots+(-105)+(-109)$
+  \columnbreak
+  \item $2-6+18-54+\cdots+118098$
+  \item $3+0.9+0.27+0.081+\cdots$
+  \item $\dfrac13\cdot\dfrac24\cdot\dfrac35\cdots\dfrac8{10}$
+  \item $\dfrac{2^2-1}{2^2+1}\cdot\dfrac{3^2-1}{3^2+1}\cdot\dfrac{4^2-1}{4^2+1}\cdots\dfrac{18^2-1}{18^2+1}$
+\end{problemparts}
+\end{multicols}
+}]
+
+If your answers don't match the answers we come up with below, don't panic! Your answers may still be correct, as we'll discuss shortly.
+\leavevmode
+\begin{problemparts}
+  \item The first term is 4 and the common ratio is $-1/2$, so the general formula for each term is $4(-1/2)^{n-1}$. There are six terms, so we write the sequence as $\left\{4\left(-\frac{1}{2}\right)^{n-1}\right\}_{n=1}^6$.
+  \item There is no beginning or end to this arithmetic sequence. We do know that the common difference is 3. From this we could create any number of general formulas. We choose $3k + 2$ here, but we could just as easily choose $3k - 1, 3k + 11$, or any other that produces all the numbers that are two more than a multiple of 3. Using $3k + 2$ as our formula, we can write the sequence as $\{3k + 2\}_{k=-\infty}^{\infty}$.
+  \item What's wrong with this solution:
+
+  \begin{bogussolution}
+  This series consists of the first 51 positive odd numbers. We can write odd numbers as $2n + 1$, and we want the first 51 positive odd numbers, so we can write the series as $\sum_{n=1}^{51}(2n + 1)$.
+  \end{bogussolution}
+
+  If we write out the sum represented by $\sum_{n=1}^{51}(2n + 1)$, the first term is $2(1) + 1 = 3$, and the last term is $2(51) + 1 = 103$. So, the resulting series is $3 + 5 + 7 + \cdots + 103$, not $1 + 3 + 5 + \cdots + 101$. Our starting and ending values of the dummy variable are 1 too large! We can fix this by subtracting 1 from each, so the sum can be written as $\sum_{n=0}^{50}(2n + 1)$.
+
+  \begin{warning}
+  Pay close attention to the starting and ending values of the dummy variable when writing a series in summation notation. The easiest way to make sure you have the correct values is to simply substitute them into the formula in your summation. The starting value should produce the first term of the sum, and the ending value should produce the last term.
+  \end{warning}
+
+  We also could have noted that the common difference of this arithmetic series is 2, and a general formula for each term is $1 + 2(n - 1) = 2n - 1$. Since $2n - 1 = 101$ when $n = 51$, our series consists of the sum of $2n - 1$ from $n = 1$ to $n = 51$, which we write as $\sum_{n=1}^{51}(2n - 1)$. While this summation does not look the same as $\sum_{n=0}^{50}(2n+1)$, it is indeed the same series. Both represent the sum $1+3+5+\cdots+101$.
+  \item The common difference of this arithmetic series is $-4$, and a general formula for each term is $83-4(n-1)=87-4n$. Looking at the last term, we see that $87-4n=-109$ when $n=49$, so our series consists of the sum of $87-4n$ from $n=1$ to $n=49$. We can write this sum as $\sum_{n=1}^{49}(87-4n)$.
+  \item The common ratio of this geometric series is $-3$, and a general formula for each term is $2 \cdot(-3)^{n-1}$. Since $2 \cdot(-3)^{n-1}=118098=2 \cdot 3^{10}$ when $n=11$, the series is the sum of $2 \cdot(-3)^{n-1}$ as $n$ goes from 1 to 11. We can write this sum as $\sum_{n=1}^{11}(2 \cdot(-3)^{n-1})$.
+  \item The common ratio of this infinite geometric series is 0.3, and a general formula for each term is $3(0.3)^{n-1}$. We write the sum as $\sum_{n=1}^{\infty}3(0.3)^{n-1}$.
+  \item As we did with the other parts, we look for a formula that generates each term. The denominator is two more than the numerator in each fraction, so each term can be written as $n/(n+2)$. As we let $n$ go from $n=1$ to $n=8$ in $n/(n+2)$, we produce all the terms in the product, so the product can be written as $\prod_{n=1}^{8}\frac{n}{n+2}$.
+
+  \item One formula that generates the terms in our product is pretty clearly $(n^2 - 1)/(n^2 + 1)$. However, we must be careful to note that our product does not start with $n = 1$. It starts instead with $n = 2$ and goes through $n = 18$, so we write it as $\prod_{n=2}^{18} \frac{n^2 - 1}{n^2 + 1}$.
+
+\end{problemparts}
+\end{solution}
+
+You might have different answers from those above, but your answers might still be correct. Here are a couple of reasons why you might have different answers:
+
+\begin{itemize}
+\item You used a different variable as your dummy variable. For example, the sum $\sum_{n=1}^{49} (87 - 4n)$ is the same as the sum $\sum_{j=1}^{49} (87 - 4j)$.
+
+\item You used a different formula that produces the same sequence, sum, or product. For example, instead of using $2n - 1$ to express each odd number in the sum $1 + 3 + 5 + 7 + \cdots + 101$, you might use $2n + 1$. However, if you do so, you must be careful about the bounds of the dummy variable. If we use $2n + 1$ to represent each term in the sum $1 + 3 + 5 + \cdots + 101$, then $n$ goes from $n = 0$ to $n = 50$, so our sum is $\sum_{n=0}^{50} (2n + 1)$. Notice that this is the same sum as $\sum_{n=1}^{51} (2n - 1)$, and as $\sum_{n=-1}^{49} (2n + 3)$,
+  and as $\sum_{n=3}^{53} (2n-5)$ , and so on.
+
+\end{itemize}
+
+Let's take a closer look at this latter point.
+
+\begin{solution}{seq-30}[{
+In each of the following parts, state whether or not the two series are the same, and explain your answer.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=2}^{21}3i$ and $\displaystyle\sum_{k=-3}^{16}(3k+15)$
+  \item $\displaystyle\sum_{k=2}^{10}\frac1k$ and $\displaystyle\sum_{k=4}^{11}\frac1{k-2}$
+  \columnbreak
+  \item $\displaystyle\sum_{j=-2}^{15}(-3)^j$ and $\displaystyle\sum_{j=0}^{17}(-3)^{j+2}$
+  \item $\displaystyle\sum_{i=0}^\infty(0.5)^i$ and $\displaystyle\sum_{i=1}^\infty(0.5)^{i-1}$
+\end{problemparts}
+\end{multicols}
+}]
+\begin{problemparts}
+  \item One way to see that two summations represent the same series is to write both summations as series without summation notation. We have
+  \begin{align*}
+    \sum_{i=2}^{21}3i&=6+9+12+15+\cdots+63,\\
+    \sum_{k=-3}^{16}(3k+15)&=6+9+12+15+\cdots+63.
+  \end{align*}
+
+  Yep, these are the same series. Now, let’s think about how we might have seen this without writing out the series. Let
+  \[
+    A=\sum_{i=2}^{21}3i\qquad\text{and}\qquad B=\sum_{k=-3}^{16}(3k+15).
+  \]
+  We first note that both series $A$ and series $B$ have 20 terms. We could also see that the two series have the same number of terms by noting that each limit of $A$ is 5 more than the corresponding limit of $B$.
+
+  Since the limits of $A$ are 5 more than the limits of $B$, the dummy variable in each term of $A$ is 5 more than the dummy variable in the corresponding term in $B$. This means that for each value of $i$ in $A$ and the corresponding value of $k$ in $B$, we have $i=k+5$. In $A$, we add $3i$ for each value of $i$. Letting $i=k+5$, adding $3i$ for each value of $i$ from 2 to 21 is the same as adding $3(k+5)$, which equals $3k+15$, for each value of $k$ from $-3$ to 16. (We get the range $-3$ to 16 for $k$ by noting that $k=i-5$, and $i$ ranges from 2 to 21.) Therefore, series $A$ and series $B$ are the same.
+  \item The first series has $10-2+1=9$ terms and the second has $11-4+1=8$ terms, so these two series are not the same. (Their sums may or may not be equal, but the series are not the same.)
+  \item Both series have 18 terms. To make the two series easier to discuss, we assign a variable to each, and change the dummy variable in the second series to $k$. (Changing the dummy variable doesn’t change the sum.) So, we write
+  \[
+    C=\sum_{j=-2}^{15}(-3)^j\qquad\text{and}\qquad D=\sum_{k=0}^{17}(-3)^{k+2}.
+  \]
+
+  What’s wrong here:
+  \begin{bogussolution}
+    Each $k$ is 2 more than the corresponding $j$, so we let $j=k+2$ in the term $(-3)^j$ of $C$ to find the corresponding term $(-3)^{k+2}$ of $D$. Therefore, the two series are the same.
+  \end{bogussolution}
+
+  Be careful! Because each $k$ is 2 more than the corresponding $j$, we let $j=k-2$, not $j=k+2$. Letting $j=k-2$ in the expression we sum in $C$ gives us $(-3)^{k-2}$, which is not the expression we sum in $D$. Specifically, we have
+  \[
+    \sum_{j=-2}^{15}(-3)^j=\sum_{k=0}^{17}(-3)^{k-2}.
+  \]
+  We also could have caught our mistake by writing out a few terms of each summation:
+  \begin{align*}
+    \sum_{j=-2}^{15}(-3)^j&=(-3)^{-2}+(-3)^{-1}+(-3)^0+\cdots+(-3)^{15},\\
+    \sum_{k=0}^{17}(-3)^{k+2}&=(-3)^2+(-3)^3+(-3)^4+\cdots+(-3)^{19}.
+  \end{align*}
+  These are clearly not the same.
+  \begin{concept}
+    When in doubt with summation notation, write out the series without summation notation.
+  \end{concept}
+  \item At first, we might think that the two series are different because the second series appears to have one fewer term than the first. But, if we write both series without summation notation, we have:
+  \begin{align*}
+    \sum_{i=0}^\infty(0.5)^i&=(0.5)^0+(0.5)^1+(0.5)^2+(0.5)^3+\cdots,\\
+    \sum_{i=1}^\infty(0.5)^{i-1}&=(0.5)^0+(0.5)^1+(0.5)^2+(0.5)^3+\cdots.
+  \end{align*}
+  These are the same series. Because the series are infinite, we can’t count the number of terms. In other words, even though the dummy variable starts at a higher value in the second summation, we can’t say the second series has “more” terms than the first.
+\end{problemparts}
+\end{solution}
+
+\begin{algebraextra}
+Here’s a surprising summation:
+\[
+  \sum_{k=1}^\infty\frac1{k^2}=\frac{\pi^2}{6}.
+\]
+\end{algebraextra}
+
+\begin{solution}{seq-31}
+\leavevmode
+\begin{problemparts}
+  \item Let the dummy variable of our new summation be $k$. We wish to have $k$ range from 7 to 15, so we already have the limits on our summation. We need only to find the expression that we sum in the new series. Each $i$ in the old series is 3 less than the corresponding $k$ in the new series, so to find our new expression, we let $i = k - 3$ in $\frac{2i}{i-3}$. This gives us $\frac{2(k-3)}{k-3-3} = \frac{2k-6}{k-6}$. So our new summation is $\sum_{k=7}^{15} = \frac{2k-6}{k-6}$. As a check, we can write out a few terms in each summation:
+
+  \[
+    \sum_{i=4}^{12} \frac{2i}{i-3} = \frac{8}{1} + \frac{10}{2} + \frac{12}{3} + \cdots + \frac{24}{9},
+  \]
+
+  \[
+    \sum_{k=7}^{15} \frac{2k-6}{k-6} = \frac{8}{1} + \frac{10}{2} + \frac{12}{3} + \cdots + \frac{24}{9}.
+  \]
+  \item Let the dummy variable of our new summation again be $k$. Our new summation starts with the dummy variable 5 less than the dummy variable in our old summation. So, for each $k$ and corresponding $j$, we have $k = j - 5$, or $j = k + 5$. This means that the expression we sum in the new summation is $0.1^{k+5}$. But what are the limits of the new summation? We know the new summation starts at $k = -5$, but where does it end?
+
+  The new summation must still be an infinite series, so the upper limit is still $\infty$:
+
+  \[
+    \sum_{j=0}^{\infty} 0.1^j = \sum_{k=-5}^{\infty} 0.1^{k+5}.
+  \]
+
+  When we write a few terms of each series, we see that each equals $(0.1)^0 + (0.1)^1 + (0.1)^2 + \cdots.$
+
+\end{problemparts}
+\end{solution}
+
+When we write
+  \[
+    \sum_{i=4}^{12} \frac{2i}{i-3}
+  \]
+   as the equivalent summation
+  \[
+    \sum_{k=7}^{15} \frac{2k-6}{k-6},
+  \]
+   we say we \textbf{shift the index} of the original summation. Shifting the index of a summation does not produce a new series; it merely produces a different way to represent the series. As we saw in our second example, when we shift the index of an infinite series, only the starting limit changes.
+
+Now that we're comfortable with summation notation, let's try evaluating a sum expressed in summation notation.
+
+\begin{solution}{seq-32}[{
+Evaluate the summation $\sum_{j=1}^{100}(5j+7)$.
+}]
+\emph{Solution 1:} We write out the first few terms of the series. We see that increasing $j$ by 1 at each step increases $5j+7$ by 5. In other words, our sum is an arithmetic series with common difference 5. We get the first term by letting $j=1$ in $5j+7$ and we get the last term by letting $j=100$ in $5j+7$. This gives us the arithmetic series
+
+\[
+  \sum_{j=1}^{100}(5j+7)=12+17+22+\cdots+507.
+\]
+
+We know that there are 100 terms, so our sum is
+\[
+  \sum_{j=1}^{100}(5j+7)=100\cdot\frac{12+507}{2}=100\cdot\frac{519}{2}=25950.
+\]
+
+\emph{Solution 2:} Writing each term in the form of the general term, we see that we can group and factor in a way that makes each group easy to evaluate:
+
+\begin{align*}
+ \sum_{j=1}^{100}(5j+7)
+ &= (5\cdot1+7)+(5\cdot2+7)+(5\cdot3+7)+\cdots+(5\cdot99+7)+(5\cdot100+7)\\
+ &= (5\cdot1+5\cdot2+5\cdot3+\cdots+5\cdot99+5\cdot100)
+     +\underbrace{(7+7+7+\cdots+7+7)}_{100\text{ 7's}}\\
+ &= 5(1+2+3+\cdots+99+100)+\underbrace{(7+7+7+\cdots+7+7)}_{100\text{ 7's}}\\
+ &= 5\sum_{j=1}^{100}j+\sum_{j=1}^{100}7.
+\end{align*}
+
+We could have evaluated the expression
+
+\[
+  5(1 + 2 + 3 + \cdots + 99 + 100) + \underbrace{(7 + 7 + 7 + \cdots + 7 + 7)}_{100 \text{ 7's}}
+\]
+
+as $5(100 \cdot 101/2) + 7 \cdot 100 = 25950$, but instead we rewrote it in terms of two other summations above to make a point. We've shown how to break the original sum into simpler sums, and in the future we can jump straight to this sum of simpler sums in order to calculate similar sums more easily. Specifically, we break the initial summation into two sums, then factor the 5 out of the first sum to find:
+
+\begin{align*}
+ \sum_{j=1}^{100}(5j+7)
+ &=\sum_{j=1}^{100}(5j)+\sum_{j=1}^{100}7
+  =5\sum_{j=1}^{100}j+\sum_{j=1}^{100}7\\
+ &=5\cdot\frac{100(100+1)}2+100\cdot7=5\cdot5050+700=25950.
+\end{align*}
+
+While the second solution may not look simpler at first, these sorts of summation manipulations will become more natural as you gain experience working with summation notation, and they become more important as summation problems get harder.
+\end{solution}
+
+Our second solution is an example of the following two manipulations of summation notation:
+\begin{important}
+For any real numbers $a_1,a_2,\ldots,a_n,b_1,b_2,\ldots,b_n$ and constant $c$,
+\begin{align*}
+  \sum_{k=1}^n(a_k+b_k)&=\sum_{k=1}^na_k+\sum_{k=1}^n b_k,\\
+  \sum_{k=1}^n ca_k&=c\sum_{k=1}^na_k.
+\end{align*}
+\end{important}
+
+Here’s a little more practice using these facts.
+
+\begin{solution}{seq-33}[{
+Suppose $\displaystyle\sum_{k=1}^{10}a_k=6$ and $\displaystyle\sum_{k=1}^{10}b_k=13$. Find $\displaystyle\sum_{k=1}^{10}(3a_k-2b_k+1)$.
+}]
+We separate the sum into parts we can evaluate, using the given summation values where possible:
+\begin{align*}
+  \sum_{k=1}^{10}(3a_k-2b_k+1)
+  &=\sum_{k=1}^{10}3a_k+\sum_{k=1}^{10}(-2b_k)+\sum_{k=1}^{10}1\\
+  &=3\sum_{k=1}^{10}a_k-2\sum_{k=1}^{10}b_k+10\\
+  &=3\cdot6-2\cdot13+10=18-26+10=2.
+\end{align*}
+\end{solution}
+
+\begin{solution}{seq-34}[{
+Find a closed form expression for $\sum_{n=1}^{k}(2n+3)$.
+}]
+We separate the summation into two sums, then sum the results to get a closed form:
+
+\[
+  \sum_{n=1}^{k}(2n+3) = \sum_{n=1}^{k}(2n) + \sum_{n=1}^{k}3 = 2\sum_{n=1}^{k}n + 3k = 2 \cdot \frac{k(k+1)}{2} + 3k = k^2 + 4k.
+\]
+
+Notice that our final answer gives us a nice, simple closed form in terms of $k$ for the summation. Closed forms are usually much easier to deal with than summations. For example, which would you rather have to compute for some value of $k$,
+
+\[
+  \sum_{n=1}^{k}(2n+3) \quad \text{or} \quad k^2 + 4k?
+\]
+\end{solution}
+
+\begin{solution}{seq-35}[{
+Compute $\displaystyle\sum_{k=0}^\infty\frac{1+4^k}{5^k}$.
+}]
+Let’s start by taking a look at the first few terms of the sum:
+\begin{align*}
+ \sum_{k=0}^\infty\frac{1+4^k}{5^k}
+ &=\frac{1+1}{1}+\frac{1+4}{5}+\frac{1+16}{25}
+   +\frac{1+64}{125}+\frac{1+256}{625}+\cdots\\
+ &=\frac11+\frac11+\frac15+\frac45+\frac1{25}+\frac{16}{25}+\frac1{125}+\frac{64}{125}+\cdots.
+\end{align*}
+Starting with the first term and taking every other term, we see that we have the infinite geometric series $1+\frac15+\frac1{25}+\frac1{125}+\cdots$. The remaining fractions also form an infinite geometric series, with first term 1 and common ratio $4/5$. We could have seen this directly by separating the initial summation into a pair of summations:
+\begin{align*}
+ \sum_{k=0}^\infty\frac{1+4^k}{5^k}
+ &=\sum_{k=0}^\infty\left(\frac15\right)^k+\sum_{k=0}^\infty\left(\frac45\right)^k\\
+ &=\frac1{1-\frac15}+\frac1{1-\frac45}=\frac54+5=\frac{25}{4}.
+\end{align*}
+\end{solution}
+
+\begin{solution}{seq-36}[{
+Find the polynomial $f(x)$ such that $\sum_{k=1}^{n} f(k) = n^2 - 3n$ for all positive integers $n$.
+}]
+Letting $n = x$ in our summation gives us
+
+\[
+  f(1) + f(2) + f(3) + \cdots + f(x - 1) + f(x) = x^2 - 3x.
+\]
+
+If only we could get rid of the first $x - 1$ terms on the left.
+
+We can! We use our summation again, this time letting $n = x - 1$. This gives us
+
+\[
+  f(1) + f(2) + f(3) + \cdots + f(x - 1) = (x - 1)^2 - 3(x - 1).
+\]
+
+Subtracting this from our $n = x$ equation eliminates every term on the left except $f(x)$, and we have
+
+\[
+  f(x) = x^2 - 3x - (x - 1)^2 + 3(x - 1) = 2x - 4.
+\]
+
+\end{solution}
+
+\begin{concept}
+If we have a summation with a variable among its bounds, we can often learn more about the summation by choosing different values for the variable.
+\end{concept}
+
+\Exercises
+
+\begin{exercise}
+Rewrite each of the following arithmetic and geometric sequences using sequence notation:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $-91,-81,-71,\ldots,1999$
+  \item $\dfrac18,\dfrac12,2,8,32,\ldots,8192$
+  \item $15,11,7,3,-1,\ldots$
+  \item $54,36,24,16,\dfrac{32}{3},\ldots$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Write the following using summation notation:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $3+3+3+3+3+3+3$
+  \item $\dfrac12+1+\dfrac32+2+\dfrac52+3$
+  \item $n+(n-1)+(n-2)+\cdots+1$
+  \item $\dfrac12+\dfrac23+\dfrac34+\cdots+\dfrac{n}{n+1}$
+  \item $\dfrac{x}{1!}+\dfrac{x^2}{2!}+\dfrac{x^3}{3!}+\cdots$
+  \item $1-x+x^2-x^3+\cdots$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Express each of the following as a summation in which the dummy variable starts at 5.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=-3}^{71}\dfrac{2^i}{i+5}$
+  \item $\displaystyle\sum_{i=7}^{\infty}\dfrac{1}{i^2}$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Compute or express in closed form each of the following sums:
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $\displaystyle\sum_{i=1}^{15}(3i-4)$
+  \item $\displaystyle\sum_{i=1}^n(2-i)$
+  \item $\displaystyle\sum_{n=1}^{\infty}4\cdot\dfrac1{2^n}$
+  \item $\displaystyle\sum_{k=0}^nx^k$
+  \item $\displaystyle\sum_{n=1}^6(3^n-3n)$
+  \item[(f)\AlgebraDifficultyStar] $\displaystyle\sum_{k=1}^{100}(-1)^kk^2$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+If $\displaystyle\sum_{k=1}^{99}x_k=7$ and $\displaystyle\sum_{k=1}^{99}y_k=17$, find the value of $\displaystyle\sum_{n=1}^{99}(107x_n-74y_n)$.
+\end{exercise}
+
+\begin{exercise}
+Evaluate the sum $\displaystyle\sum_{k=0}^{\infty}\dfrac{3^k+6^k}{9^k}$.
+\end{exercise}
+
+\begin{exercise}*
+Express, as concisely as possible, the value of the product
+
+$(0^3 - 350)(1^3 - 349)(2^3 - 348)(3^3 - 347) \cdots (349^3 - 1)(350^3 - 0).$
+
+\ProblemSource{HMMT} \textbf{Hints:} 18
+\end{exercise}

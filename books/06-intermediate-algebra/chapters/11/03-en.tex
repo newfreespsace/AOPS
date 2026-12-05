@@ -1,0 +1,478 @@
+% Printed pages 348–358 (source PDF pages 367–377).
+
+The principle of \textbf{mathematical induction} (or often just \textbf{induction}) is one of the key proof methods that we use to prove statements about positive integers. The classic metaphor that is usually used to describe mathematical induction is a row of dominos all standing on end:
+
+\noindent\begin{minipage}{\linewidth}
+\InductionDominoes{0}{0}
+
+If we tip the first domino over:
+
+\InductionDominoes{0}{1}
+
+and if each domino, as it falls, knocks over the next domino in line:
+
+\InductionDominoes{2}{1}
+
+then ultimately, all of the dominos will fall over:
+
+\InductionDominoes{15}{0}
+\end{minipage}\par
+
+This is the basis of mathematical induction. Each “domino” is a mathematical statement that depends on $n$. The first domino is the statement where $n=1$, the second domino is the statement where $n=2$, and so on. If we can prove that the first statement (where $n=1$) is true, and that each statement implies the next one, then we can knock all the dominos down, and prove that the statement is true for all $n$.
+
+Obviously, this is all rather vague at the moment. We'll start by walking through a basic proof by induction to see how it works. Mathematical induction is one of the most common proof techniques, and you should master it.
+
+\Problems
+
+\begin{problem}{ident-09}
+In this problem, we prove the identity $1 + 2 + 2^2 + 2^3 + \cdots + 2^n = 2^{n+1} - 1$ for all positive integers $n$.
+\begin{problemparts}
+  \item Show that the identity holds for $n = 1$.
+  \item Show that if the equation $1 + 2 + 4 + \cdots + 2^k = 2^{k+1} - 1$ is true, then we also have
+
+  \[
+    1 + 2 + 4 + \cdots + 2^k + 2^{k+1} = 2^{k+2} - 1.
+  \]
+  \item Why can we use part (b) together with part (a) to deduce that $1 + 2^1 + 2^2 = 2^3 - 1$?
+  \item Explain why we can use part (b) together with part (a) to conclude that $1 + 2 + 4 + \cdots + 2^n = 2^{n+1} - 1$, where $n$ is any positive integer.
+
+\end{problemparts}
+\end{problem}
+
+We’ll start with an identity that you may know how to prove with other methods.
+
+\begin{solution}{ident-09}[{
+In this problem, we prove the identity $1+2+2^2+2^3+\cdots+2^n=2^{n+1}-1$ for all positive integers $n$.
+\begin{problemparts}
+  \item Show that the identity holds for $n=1$.
+  \item Show that if the equation $1+2+4+\cdots+2^k=2^{k+1}-1$ is true, then we also have
+  \[
+    1+2+4+\cdots+2^k+2^{k+1}=2^{k+2}-1.
+  \]
+  \item Why can we use part (b) together with part (a) to deduce that $1+2^1+2^2=2^3-1$?
+  \item Explain why we can use $1+2^1=2^2-1$ together with part (b) to conclude that $1+2+4+\cdots+2^n=2^{n+1}-1$, where $n$ is any positive integer.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item The identity holds for $n = 1$ because $1 + 2^1 = 2^{1+1} - 1$. We call this the \textbf{base case} of our induction.
+  \item Suppose that the identity holds if $n = k$, so that
+
+  \begin{equation}\label{eq:induction-assumption}
+    1 + 2^1 + 2^2 + \cdots + 2^k = 2^{k+1} - 1.
+  \end{equation}
+
+  We wish to show that
+
+  \begin{equation}\label{eq:induction-next}
+    1 + 2 + 4 + \cdots + 2^k + 2^{k+1} = 2^{k+2} - 1.
+  \end{equation}
+
+  By simply adding $2^{k+1}$ to both sides of Equation~\eqref{eq:induction-assumption}, we make the left side equal the left side of Equation~\eqref{eq:induction-next}, and we have
+  \[
+    1+2+4+\cdots+2^k+2^{k+1}=2^{k+1}-1+2^{k+1}.
+  \]
+  Simplifying the right side of this equation gives $2(2^{k+1}) - 1 = 2^{k+2} - 1$, so we have
+
+  \[
+    1 + 2 + 4 + \cdots + 2^k + 2^{k+1} = 2^{k+2} - 1,
+  \]
+
+  as desired.
+  \item We've shown that the identity holds for $n = 1$. We've also shown that if the identity holds for $n = k$, then it holds for $n = k + 1$. So, because the identity holds for $n = 1$, it holds for $n = 2$, which means $1 + 2 + 2^2 = 2^3 - 1$.
+  \item Because the identity holds for $n = 2$, it holds for $n = 2 + 1 = 3$. Because it holds for $n = 3$, it holds for $n = 4$. Because it holds for... You get the picture. We can continue this reasoning indefinitely, thereby showing that the identity
+
+  \[
+    1 + 2 + 2^2 + 2^3 + \cdots + 2^n = 2^{n+1} - 1
+  \]
+
+  holds for every positive integer $n$.
+
+\end{problemparts}
+\end{solution}
+
+Our solution above is a basic example of \textbf{proof by induction}. The proof involves two main steps:
+
+\begin{enumerate}
+  \item \emph{The base case.} We showed that the identity is true for $n = 1$. This is usually pretty easy.
+  \item \emph{The inductive step.} We show that if the identity is true for $n = k$, then the identity holds for $n = k + 1$.
+
+\end{enumerate}
+
+Combining the base case with the inductive step tells us that because the identity is true for $n = 1$, it is true for $n = 1 + 1 = 2$. We can then use $n = 2$ together with the inductive step to deduce that the identity is true for $n = 2 + 1 = 3$. And so on.
+
+  The inductive step is usually the hardest part of proving a statement by induction. It begins with the \textbf{inductive assumption}, which is the assumption that the statement is true for some integer $k$. The inductive assumption is also sometimes called the \textbf{inductive hypothesis}. In Problem 11.9, our inductive assumption is our identity for $n = k$, which is
+
+  \[
+    1 + 2^1 + 2^2 + \cdots + 2^k = 2^{k+1} - 1.
+  \]
+
+  In the inductive step we used this assumption to prove the identity for $n = k + 1$, which is
+
+  \[
+    1 + 2^1 + 2^2 + \cdots + 2^k + 2^{k+1} = 2^{k+2} - 1.
+  \]
+
+  This, combined with our base case $n = 1$, completed the proof by induction.
+
+  Solve each of the following problems with induction. In each case, clearly identify the base case, the inductive assumption, and the inductive step.
+\Problems
+
+\begin{problem}{ident-10}
+Show that the sum of the first $n$ positive integers is $\frac{n(n + 1)}{2}$.
+\end{problem}
+
+\begin{problem}{ident-11}
+Let $n$ be a positive integer, and let $n! = n \cdot (n - 1) \cdot (n - 2) \cdots 2 \cdot 1$. Prove that
+
+\[
+  1 \cdot 1! + 2 \cdot 2! + 3 \cdot 3! + \cdots + n \cdot n! = (n + 1)! - 1.
+\]
+\end{problem}
+
+\begin{problem}{ident-12}
+Use induction, together with the identity established in Problem 11.10, to show that
+
+\[
+  1^3 + 2^3 + 3^3 + \cdots + n^3 = (1 + 2 + 3 + \cdots + n)^2
+\]
+
+for all positive integers $n$.
+\end{problem}
+
+\begin{problem}{ident-13}
+Prove that
+
+\[
+  \frac{m!}{0!} + \frac{(m + 1)!}{1!} + \frac{(m + 2)!}{2!} + \cdots + \frac{(m + n)!}{n!} = \frac{(m + n + 1)!}{n!(m + 1)}
+\]
+
+for all nonnegative integers $m$ and $n$. (Note that $0! = 1$.)
+\end{problem}
+
+\begin{problem}{ident-14}
+Show that if $n$ is a positive integer greater than 2, then
+
+\[
+  \frac{1}{n + 1} + \frac{1}{n + 2} + \frac{1}{n + 3} + \cdots + \frac{1}{2n} > \frac{3}{5}.
+\]
+
+\end{problem}
+
+\begin{problem}{ident-15}
+Evaluate $\displaystyle\prod_{n=1}^\infty\left(3-\sum_{k=0}^{2^n}2^{-k}\right)$.
+\end{problem}
+
+\begin{solution}{ident-10}
+We wish to show that
+\[
+ 1+2+3+\cdots+n=\frac{n(n+1)}2.
+\]
+For our base case, we have $1=\frac{1(1+1)}2$, which is true.
+
+For the inductive step, we assume the identity holds for $n=k$; that is, we assume
+\begin{equation}\label{eq:induction-sum-assumption}
+ 1+2+3+\cdots+k=\frac{k(k+1)}2.
+\end{equation}
+We must now show that the identity holds for $n=k+1$. When $n=k+1$, the identity is
+\begin{equation}\label{eq:induction-sum-next}
+ 1+2+3+\cdots+k+(k+1)=\frac{(k+1)(k+2)}2.
+\end{equation}
+We wish to use our inductive assumption, Equation~\eqref{eq:induction-sum-assumption}, to show that Equation~\eqref{eq:induction-sum-next} is true. Adding $k+1$ to both sides of Equation~\eqref{eq:induction-sum-assumption} gives us
+\begin{align*}
+ 1+2+3+\cdots+k+(k+1)&=\frac{k(k+1)}2+k+1\\
+  &=\frac{k^2+k}2+\frac{2k+2}2\\
+  &=\frac{k^2+3k+2}2\\
+  &=\frac{(k+1)(k+2)}2,
+\end{align*}
+which shows that Equation~\eqref{eq:induction-sum-next} is true. So, we have shown that if the identity holds for $n=k$, then it also holds for $n=k+1$. Since we have also shown that the identity holds for $n=1$, our induction is complete and we have proved the identity for all positive integers.
+\end{solution}
+
+\begin{important}
+The sum of the first $n$ positive integers is $\dfrac{n(n+1)}2$.
+\end{important}
+
+When writing up an induction proof, we don’t have to be so long-winded. For example, we can write our solution to Problem 11.10 as:
+\begin{identityproof}
+We proceed by induction. For the base case, we have $1=\frac{1(1+1)}2$, which is true. Now, we assume that the identity holds for $n=k$, which gives
+\[
+ 1+2+3+\cdots+k=\frac{k(k+1)}2.
+\]
+Adding $k+1$ to both sides of this equation gives us
+\begin{align*}
+ 1+2+3+\cdots+k+k+1
+  &=\frac{k(k+1)}2+k+1\\
+  &=\frac{k^2+k}2+\frac{2k+2}2=\frac{(k+1)(k+2)}2,
+\end{align*}
+so the identity holds for $n=k+1$. This completes the inductive step, so the identity holds for all positive integers $n$.
+\end{identityproof}
+
+\begin{solution}{ident-11}[{
+Let $n$ be a positive integer. Prove that $1\cdot1!+2\cdot2!+3\cdot3!+\cdots+n\cdot n!=(n+1)!-1$.
+}]
+What’s wrong with this solution:
+\begin{bogussolution}
+We assume that
+\[
+ 1\cdot1!+2\cdot2!+3\cdot3!+\cdots+k\cdot k!=(k+1)!-1
+\]
+for some positive integer $k$. Using this inductive assumption, we have
+\begin{align*}
+ &1\cdot1!+\cdots+k\cdot k!+(k+1)\cdot(k+1)!\\
+ &\qquad=(k+1)!-1+(k+1)\cdot(k+1)!\\
+ &\qquad=(k+2)\cdot(k+1)!-1\\
+ &\qquad=(k+2)!-1.
+\end{align*}
+This completes the inductive step, so our induction is complete.
+\end{bogussolution}
+
+The error here is that we forgot the base case! If we don’t have a starting point for our induction, then showing that the identity holds for $n=k+1$ if it holds for $n=k$ does us no good. Trying to perform an induction without establishing the base case is like trying to knock over a row of dominos without knocking over the first domino to start the dominos falling!
+
+Fortunately, the base case is easy. For $n=1$, we have $1\cdot1!=(1+1)!-1$, which is true. Combining this with the work from our Bogus Solution gives us a complete proof by induction.
+\end{solution}
+
+\begin{warning}
+Don’t forget the base case when using induction.
+\end{warning}
+
+Notice that each of the identities we have proved with induction so far is an identity that holds “for all positive integers.” This is usually a strong sign that induction might succeed.
+
+\begin{concept}
+Mathematicians often use the letter $n$ to stand for a nonnegative or positive integer. Because of this, you’ll sometimes hear people say about a proof problem, “If it has an $n$, you can use induction.” While this isn’t always the case, it is generally true that if you must prove a mathematical statement for all positive integers, then you should consider trying induction.
+\end{concept}
+
+\begin{solution}{ident-12}[{
+Show that for any positive integer $n$, we have
+
+\[
+  1^3 + 2^3 + 3^3 + \cdots + n^3 = (1 + 2 + 3 + \cdots + n)^2.
+\]
+}]
+That square of a huge expression is pretty intimidating. Fortunately, we have already proved that
+
+\[
+  1 + 2 + 3 + \cdots + n = \frac{n(n + 1)}{2},
+\]
+
+so the identity we wish to prove can be written as
+
+\begin{equation}\label{eq:induction-cubes}
+  1^3+2^3+3^3+\cdots+n^3=\frac{n^2(n+1)^2}{4}.
+\end{equation}
+
+First, we take care of the base case: $1^3 = (1)^2(1 + 1)^2/4$, which is clearly true. Now, we assume the identity holds for $n = k$, so we have
+
+\[
+  1^3 + 2^3 + 3^3 + \cdots + k^3 = \frac{k^2(k + 1)^2}{4}.
+\]
+
+Adding $(k + 1)^3$ to both sides of this equation gives us
+
+\[
+  \begin{aligned}
+1^3 + 2^3 + 3^3 + \cdots + k^3 + (k + 1)^3 &= \frac{k^2(k + 1)^2}{4} + (k + 1)^3 \\
+&= \frac{k^2(k + 1)^2}{4} + \frac{4(k + 1)(k + 1)^2}{4} \\
+&= \frac{k^2(k + 1)^2 + (4k + 4)(k + 1)^2}{4} = \frac{(k^2 + 4k + 4)(k + 1)^2}{4} \\
+&= \frac{(k + 1)^2(k + 2)^2}{4} = \frac{(k + 1)^2((k + 1) + 1)^2}{4}.
+\end{aligned}
+\]
+
+This is our identity in Equation~\eqref{eq:induction-cubes} for $n = k + 1$, so we have completed our induction.
+\end{solution}
+
+\begin{important}
+For all positive integers $n$, we have
+
+\[
+  1^3 + 2^3 + 3^3 + \cdots + n^3 = (1 + 2 + 3 + \cdots + n)^2 = \frac{n^2(n + 1)^2}{4}.
+\]
+
+\end{important}
+
+So far, we have used induction on problems in which there is only one variable. We can also use induction to prove identities involving multiple variables.
+
+\begin{solution}{ident-13}
+In this problem, we have our choice of which variable to use for our induction. We’ll focus on $n$, since there are fewer terms that involve $n$ in the identity we wish to prove. First, we tackle our base case, $n=0$. When $n=0$, we have $\frac{m!}{0!}=m!$ on the left and $\frac{(m+0+1)!}{0!(m+1)}=m!$ on the right, so the identity holds when $n=0$. (Notice that our base case works for any $m$, as well.)
+
+\begin{warning}
+Note that we must start this induction with a base case of 0, not 1, because we must prove the identity for all nonnegative integers, not just all positive integers.
+\end{warning}
+
+Next, we assume the identity holds for $n=k$, so we have
+\[
+ \frac{m!}{0!}+\frac{(m+1)!}{1!}+\frac{(m+2)!}{2!}+\cdots+\frac{(m+k)!}{k!}
+ =\frac{(m+k+1)!}{k!(m+1)}
+\]
+for all nonnegative integers $m$. To show that the identity holds for $n=k+1$, we add $\dfrac{(m+k+1)!}{(k+1)!}$ to both sides:
+\begin{align*}
+ &\frac{m!}{0!}+\frac{(m+1)!}{1!}+\frac{(m+2)!}{2!}+\cdots+\frac{(m+k)!}{k!}+\frac{(m+k+1)!}{(k+1)!}\\
+ &\qquad=\frac{(m+k+1)!}{k!(m+1)}+\frac{(m+k+1)!}{(k+1)!}\\
+ &\qquad=\frac{(k+1)(m+k+1)!}{(k+1)k!(m+1)}+\frac{(m+1)(m+k+1)!}{(m+1)(k+1)!}\\
+ &\qquad=\frac{(k+1)(m+k+1)!+(m+1)(m+k+1)!}{(k+1)!(m+1)}\\
+ &\qquad=\frac{(m+k+2)(m+k+1)!}{(k+1)!(m+1)}\\
+ &\qquad=\frac{(m+k+2)!}{(k+1)!(m+1)}.
+\end{align*}
+This is our identity for $n=k+1$, so our induction is complete. Notice that every part of the induction holds for all nonnegative values of $m$. So, even though we must prove this statement for all nonnegative integers $m$ and $n$, we can treat $m$ as a constant and use induction on $n$. Because all of our steps are valid for any value of $m$, our induction shows that for all nonnegative values of $m$, the identity holds for all nonnegative values of $n$.
+\end{solution}
+
+We can also use induction on inequalities that we wish to prove for positive integers.
+
+\begin{solution}{ident-14}
+What’s wrong with this solution:
+\begin{bogussolution}
+For our base case, we have $n=1$, which gives us $\frac12$ on the left. This is not greater than $\frac35$, so the inequality is not true.
+\end{bogussolution}
+Read the question carefully: we have to prove this inequality for all integers $n$ \emph{greater than 2}. So, our base case is $n=3$, for which we have a left side of
+\[
+ \frac14+\frac15+\frac16=\frac{15+12+10}{60}=\frac{37}{60},
+\]
+which is indeed greater than $3/5$, because $3/5=36/60$.
+
+Our next step is to assume that the inequality holds for $n=k$, so we have
+\begin{equation}\label{eq:induction-inequality-assumption}
+ \frac1{k+1}+\frac1{k+2}+\frac1{k+3}+\cdots+\frac1{2k}>\frac35.
+\end{equation}
+We wish to use this to show that the inequality holds for $n=k+1$; that is, we wish to show
+\begin{equation}\label{eq:induction-inequality-next}
+ \frac1{k+2}+\frac1{k+3}+\frac1{k+4}+\cdots+\frac1{2k+2}>\frac35.
+\end{equation}
+To produce the left side of \eqref{eq:induction-inequality-next} from the left side of \eqref{eq:induction-inequality-assumption}, we must add $\frac1{2k+1}+\frac1{2k+2}-\frac1{k+1}$ to both sides of \eqref{eq:induction-inequality-assumption}. This gives us
+\begin{align*}
+ \frac1{k+2}+\frac1{k+3}+\frac1{k+4}+\cdots+\frac1{2k+2}
+  &>\frac35+\frac1{2k+1}+\frac1{2k+2}-\frac1{k+1}\\
+  &=\frac35+\frac1{2k+1}+\frac1{2k+2}-\frac2{2k+2}\\
+  &=\frac35+\frac1{2k+1}-\frac1{2k+2}\\
+  &=\frac35+\frac{(2k+2)-(2k+1)}{(2k+1)(2k+2)}\\
+  &=\frac35+\frac1{(2k+1)(2k+2)}.
+\end{align*}
+Because $\frac1{(2k+2)(2k+1)}$ is positive, we have
+\[
+ \frac1{k+2}+\frac1{k+3}+\frac1{k+4}+\cdots+\frac1{2k+2}>\frac35+\frac1{(2k+2)(2k+1)}>\frac35,
+\]
+so the inequality holds for $n=k+1$. This completes our induction.
+\end{solution}
+
+\begin{solution}{ident-15}[{
+Evaluate $\prod_{n=1}^{\infty} \left( 3 - \sum_{k=0}^{2^n} 2^{-k} \right).$
+}]
+We begin by evaluating the inner sum, which is a geometric series with common ratio $2^{-1}$:
+
+\[
+  \sum_{k=0}^{2^n} 2^{-k} = \frac{1 - 2^{-(2^n+1)}}{1 - 2^{-1}} = 2 - 2^{-2^n},
+\]
+
+so
+
+\[
+  \prod_{n=1}^{\infty} \left( 3 - \sum_{k=0}^{2^n} 2^{-k} \right) = \prod_{n=1}^{\infty} [3 - (2 - 2^{-2^n})] = \prod_{n=1}^{\infty} \left( 1 + 2^{-2^n} \right).
+\]
+
+Now what? We might be tempted to try this step:
+
+\begin{bogussolution}
+We separate the product into two products:
+
+\[
+  \prod_{n=1}^{\infty} \left(1 + 2^{-2^n}\right) = \prod_{n=1}^{\infty} 1 \cdot \prod_{n=1}^{\infty} 2^{-2^n}.
+\]
+
+The first product is just 1, so we focus on the second product.
+\end{bogussolution}
+
+But before we focus on that second product, we hopefully notice that we can't separate products of sums like this. For example, it is not generally true that $(1 + x)(1 + y)(1 + z) = 1 \cdot 1 \cdot 1 + xyz$. There are a bunch more terms in the expansion of $(1 + x)(1 + y)(1 + z)$.
+
+So, back to the drawing board. To get a guess at what the infinite product is, let's try looking at the product of the first few terms.
+
+\begin{concept}
+When faced with a complicated summation or product, work out the result for small numbers of terms and look for a pattern.
+\end{concept}
+
+The one-term product is easy: $1 + 2^{-2}$.
+
+If we have two terms in the product, we get $(1 + 2^{-2})(1 + 2^{-4}) = 1 + 2^{-2} + 2^{-4} + 2^{-6}$.
+
+The product of the first three terms in the product is
+
+\[
+  (1 + 2^{-2})(1 + 2^{-4})(1 + 2^{-8}) = (1 + 2^{-2} + 2^{-4} + 2^{-6})(1 + 2^{-8})
+\]
+
+\[
+  = 1(1 + 2^{-2} + 2^{-4} + 2^{-6}) + 2^{-8}(1 + 2^{-2} + 2^{-4} + 2^{-6})
+\]
+
+\[
+  = 1 + 2^{-2} + 2^{-4} + 2^{-6} + 2^{-8} + 2^{-10} + 2^{-12} + 2^{-14}.
+\]
+
+Aha! Our experimentation suggests that our product equals the infinite geometric series with first term 1 and ratio $\frac{1}{4}$. Moreover, our experimentation suggests a way to prove it. We used the product of the first two terms to get the product of the first three terms. Similarly, we can use the product of the first $k$ terms to get the product of the first $k + 1$ terms. Yep—it's induction time! We wish to show that
+
+\[
+  \prod_{n=1}^{j}(1 + 2^{-2^n}) = 1 + 2^{-2} + 2^{-4} + \cdots + 2^{-2^{j+1}+2}.
+\]
+
+We've already taken care of the base case. For the inductive step, we assume that
+
+\[
+  \prod_{n=1}^{m}(1 + 2^{-2^n}) = 1 + 2^{-2} + 2^{-4} + \cdots + 2^{-2^{m+1}+2}.
+\]
+
+Multiplying both sides of our inductive assumption by $1 + 2^{-2^{m+1}}$ gives us
+
+\[
+  \prod_{n=1}^{m+1}(1 + 2^{-2^n}) = (1 + 2^{-2^{m+1}})(1 + 2^{-2} + 2^{-4} + \cdots + 2^{-2^{m+1}+2})
+\]
+
+\begin{align*}
+ &\quad=1+2^{-2}+2^{-4}+\cdots+2^{-2^{m+1}+2}
+         +2^{-2^{m+1}}(1+2^{-2}+2^{-4}+\cdots+2^{-2^{m+1}+2})\\
+ &\quad=1+2^{-2}+2^{-4}+\cdots+2^{-2^{m+1}+2}+2^{-2^{m+1}}
+          +2^{-2^{m+1}-2}+2^{-2^{m+1}-4}+\cdots+2^{-2^{m+2}+2}.
+\end{align*}
+This completes our induction, thus showing that for all positive integers $j$, we have
+\[
+ \prod_{n=1}^{j}(1+2^{-2^n})=1+2^{-2}+2^{-4}+\cdots+2^{-2^{j+1}+2}.
+\]
+
+So, the infinite product $\prod_{n=1}^{\infty}(1 + 2^{-2^n})$ equals the infinite geometric series with first term 1 and common ratio $\frac{1}{4}$. The sum of this geometric series is $1 / (1 - \frac{1}{4}) = \frac{4}{3}$.
+\end{solution}
+
+\begin{concept}
+Many problems, particularly those involving sequences or series, can be solved with the strategy:
+\[
+ \text{Experiment}\longrightarrow\text{See Pattern}\longrightarrow\text{Prove Pattern with Induction}
+\]
+\end{concept}
+
+\Exercises
+
+\begin{exercise}
+Use induction to prove each of the following for all positive integers $n$:
+\begin{problemparts}
+  \item $1 + 4 + 7 + 10 + \cdots + (3n - 2) = \frac{n(3n - 1)}{2}$
+  \item $1^2 + 4^2 + 7^2 + \cdots + (3n - 2)^2 = \frac{n(6n^2 - 3n - 1)}{2}$
+  \item $2^{2} + 5^{2} + 8^{2} + \cdots + (3n - 1)^{2} = \frac{n(6n^{2} + 3n - 1)}{2}$
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+The $k^{\text{th}}$ triangular number is given by the formula $\frac{k(k+1)}{2}$. Prove that the sum of the first $n$ triangular numbers is $\frac{n(n+1)(n+2)}{6}$.
+\end{exercise}
+
+\begin{exercise}
+Use induction to prove that for any complex number $z$, we have $|z^n| = |z|^n$ for all positive integers $n$.
+\end{exercise}
+
+\begin{exercise}
+Use induction to show that $\frac{1}{1 \cdot 3} + \frac{1}{3 \cdot 5} + \frac{1}{5 \cdot 7} + \cdots + \frac{1}{(2n-1)(2n+1)} = \frac{n}{2n+1}$ for all positive integers $n$.
+\end{exercise}
+
+\begin{exercise}*
+Show that if $n$ is a positive integer, then $1 + \frac{1}{\sqrt{2}} + \frac{1}{\sqrt{3}} + \cdots + \frac{1}{\sqrt{n}} < 2\sqrt{n}$.
+\end{exercise}
+
+\begin{exercise}*
+The sequence $x_1, x_2, x_3, \ldots$ is defined by $x_1 = 2$ and $x_{k+1} = x_k^2 - x_k + 1$ for all $k \geq 1$. Find $\sum_{k=1}^{\infty} \frac{1}{x_k}$.
+
+\textbf{Hints:} 144
+\end{exercise}

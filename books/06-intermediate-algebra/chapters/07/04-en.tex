@@ -1,0 +1,169 @@
+% Printed pages 212–215 (source PDF pages 231–234).
+In this section, we learn how to use synthetic division to determine bounds on the roots of a polynomial.
+
+\Problems
+
+\begin{problem}{polyroot-16}
+\begin{problemparts}
+  \item Let $f(x) = x^3 + 13x^2 + 39x + 27$. Without even finding the roots, how can we tell that there are no positive values of $x$ for which $f(x) = 0$?
+  \item Let $f(x) = 3x^3 - 28x^2 + 51x - 14$. Without finding the roots, how can we tell that there are no negative values of $x$ for which $f(x) = 0$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-17}
+Let $f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0$.
+\begin{problemparts}
+  \item Show that if all the coefficients of $f(x)$ have the same sign (positive or negative), then $f(x)$ has no positive roots.
+  \item Show that if $a_i > 0$ for all odd $i$ and $a_i < 0$ for all even $i$, then $f(x)$ has no negative roots.
+  \item Is it possible for $f(x)$ to have negative roots if $a_i$ is negative for all odd $i$ and positive for all even $i$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-18}
+Let $g(x) = x^4 - 3x^3 - 12x^2 + 52x - 48$.
+\begin{problemparts}
+  \item Use synthetic division to divide $g(x)$ by $x - 6$.
+  \item What do you notice about the coefficients in the quotient and the remainder from part (a)?
+  \item How can you use your answer to part (b) to deduce that there are no roots of $g(x)$ greater than 6? (In other words, how do you know you don't have to test 8, 12, 16, etc.?)
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-19}
+Let $f(x)$ be a polynomial and $a$ be a positive constant.
+\begin{problemparts}
+  \item Let $f(x) = (x - a)q_1(x) + r_1$, so that $q_1(x)$ and $r_1$ are the quotient and remainder, respectively, when $f(x)$ is divided by $x - a$. If $r_1$ is positive and the coefficients of $q_1(x)$ are all nonnegative, explain why $f(x)$ has no roots that are greater than $a$.
+  \item Why must $a$ be positive to draw the conclusions we found in part (a)?
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polyroot-16}[{
+\begin{problemparts}
+  \item Let $f(x) = x^3 + 13x^2 + 39x + 27$. Without even finding the roots, how can we tell that there are no positive values of $x$ for which $f(x) = 0$?
+  \item Let $f(x) = 3x^3 - 28x^2 + 51x - 14$. Without finding the roots, how can we tell that there are no negative values of $x$ for which $f(x) = 0$?
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item If $x > 0$, then each term of $f(x)$ is positive, so $f(x)$ is positive. Thus, there are no positive roots of $f(x)$.
+  \item If $x < 0$, then all four terms of $f(x)$ are negative, so $f(x)$ is negative, which means there are no negative roots of $f(x)$.
+
+\end{problemparts}
+\end{solution}
+
+Problem~\ref{prob:polyroot-16} suggests a general method we can sometimes use to quickly determine if a polynomial has no positive roots or has no negative roots.
+
+\begin{solution}{polyroot-17}[{
+Let $f(x) = a_nx^n + a_{n-1}x^{n-1} + \cdots + a_1x + a_0$.
+\begin{problemparts}
+  \item Show that if all the coefficients of $f(x)$ have the same sign (positive or negative), then $f(x)$ has no positive roots.
+  \item Show that if $a_i > 0$ for all odd $i$ and $a_i < 0$ for all even $i$, then $f(x)$ has no negative roots.
+  \item Is it possible for $f(x)$ to have negative roots if $a_i$ is negative for all odd $i$ and positive for all even $i$?
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item Suppose that all the $a_i$ are positive. Then, if $x > 0$, every term of $f(x)$ is positive, so $f(x) > 0$. Therefore, $f(x)$ has no positive roots. Similarly, if all the $a_i$ are negative and $x > 0$, then every term of $f(x)$ is negative. So, $f(x) < 0$, which means $f(x)$ has no positive roots.
+  \item If $i$ is odd and $x < 0$, then $a_i > 0$ and $x^i < 0$, so $a_ix^i < 0$. Similarly, if $i$ is even and $x < 0$, then $a_i < 0$ and $x^i > 0$, so $a_ix^i < 0$ in this case, as well. Therefore, every term $a_ix^i$ of $f(x)$ is negative if $x < 0$, so $f(x) < 0$ for all negative values of $x$. This tells us that $f(x)$ has no negative roots.
+  \item We follow essentially the same steps as in the last part. If $i$ is odd and $x < 0$, then $a_i < 0$ and $x^i < 0$, so $a_ix^i > 0$. If $i$ is even and $x < 0$, then $a_i > 0$ and $x^i > 0$, so $a_ix^i > 0$. Therefore, $a_ix^i$ is positive for all $i$, which means $f(x) > 0$. So, $f(x)$ cannot have negative roots.
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+If the coefficients of a polynomial all have the same sign, then the polynomial has no positive roots. If the coefficients of a polynomial are nonzero and alternate in sign, then the polynomial has no negative roots.
+\end{important}
+
+As an Exercise, you'll explore what information we can deduce if some of the coefficients equal 0. But now, we'll apply the same reasoning we used on these first two problems to determine upper and lower bounds for roots of polynomials.
+
+\begin{solution}{polyroot-18}[{
+Find the quotient and remainder when $g(x) = x^4 - 3x^3 - 12x^2 + 52x - 48$ is divided by $x - 6$. Explain how the quotient and remainder tell us that there are no roots of $g(x)$ greater than 6.
+}]
+Our synthetic division below shows us that
+\[
+  \PolySynthetic{5}{6&1&-3&-12&52&-48}{&&6&18&36&528}{1&3&6&88&\PolyRemainder{480}}
+\]
+
+\[
+  g(x) = (x - 6)(x^3 + 3x^2 + 6x + 88) + 480.
+\]
+
+To explore whether or not $g(x)$ has any roots that are greater than 6, suppose $x > 6$ and consider each expression on the right side of our equation. The expression $x - 6$ is positive, and because the coefficients of $x^3 + 3x^2 + 6x + 88$ are all positive, this polynomial is positive, too. Finally, the remainder is positive for all values of $x$. So, if $x > 6$, the equation
+
+\[
+  g(x) = (x - 6)(x^3 + 3x^2 + 6x + 88) + 480
+\]
+
+tells us that $g(x)$ is the product of two positive numbers, plus another positive number. Therefore, we know that $g(x)$ cannot equal 0. We've found that $g(x)$ has no roots greater than 6. So, we say that 6 is an \textbf{upper bound} for the roots of $g(x)$.
+\end{solution}
+
+Let's generalize Problem 7.18.
+
+\begin{solution}{polyroot-19}[{
+Let $f(x)$ be a polynomial and $a$ be a positive constant.
+\begin{problemparts}
+  \item Let $f(x) = (x - a)q_1(x) + r_1$, so that $q_1(x)$ and $r_1$ are the quotient and remainder, respectively, when $f(x)$ is divided by $x - a$. If $r_1$ is positive and the coefficients of $q_1(x)$ are all nonnegative, explain why $f(x)$ has no roots that are greater than $a$.
+  \item Why must $a$ be positive to draw the conclusion we found in part (a)?
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item We follow essentially the same argument we used in Problem 7.18.
+
+  \begin{concept}
+  To prove a general mathematical statement, it's often helpful to work out a specific example of that statement, then build your general proof by following your example.
+  \end{concept}
+
+  If $x > a$, then $x - a$ is positive. If the coefficients of $q_1(x)$ are all nonnegative, then $q_1(x)$ is nonnegative for all positive values of $x$. The value of $r_1$ does not depend on $x$ and we are given that $r_1$ is positive. Therefore, if $x > a$ in
+
+  \[
+    f(x) = (x - a)q_1(x) + r_1,
+  \]
+
+  then $f(x)$ is positive. This means that $f(x)$ cannot have any roots greater than $a$.
+  \item In showing that $f(x) > 0$ if $x > a$ in part (a), we used the fact that $x$ is positive because $a$ is positive. However, if $a$ is negative, then $x$ is not positive for all $x > a$. If $x$ is not necessarily positive, then we cannot deduce that $q_1(x)$ is nonnegative merely from the fact that the coefficients of $q_1(x)$ are nonnegative. So, we don’t know the sign of $q_1(x)$, which means we cannot determine the sign of $(x - a)q_1(x) + r_1$. Therefore, $f(x)$ may have roots greater than $a$.
+
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+Let $f(x) = (x - a)q_1(x) + r_1$, so that $q_1(x)$ and $r_1$ are the quotient and remainder, respectively, when $f(x)$ is divided by $x - a$, where $a$ is a positive constant. If $r_1$ is positive and the coefficients of $q_1(x)$ are all nonnegative, then $f(x)$ has no roots that are greater than $a$.
+\end{important}
+
+\begin{warning}
+The rule above does not apply if $a$ is negative.
+\end{warning}
+
+\Exercises
+
+\begin{exercise}
+Find the solutions to each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $6r^3 + 31r^2 + 34r = 15$
+  \item $4r^4 - 28r^3 + 61r^2 - 42r + 9 = 0$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Larry is finding the roots of a polynomial $f(x)$. He notes that $f(1) = 34$ and $f(0) = -3$, so he knows that there is a root between 0 and 1. He finds that $x = 1/3$ is a root. Can he then deduce that all the other roots are either greater than 1 or less than 0?
+\end{exercise}
+
+\begin{exercise}
+In the text, we noted that if the coefficients of a polynomial all have the same sign, then the polynomial has no positive roots. What if some of the coefficients equal 0, but all the others still have the same sign? Then is it possible for the polynomial to have a positive root?
+\end{exercise}
+
+\begin{exercise}*
+Consider the set of all equations $x^3 + a_2x^2 + a_1x + a_0 = 0$, where $a_2, a_1, a_0$ are real constants and $|a_i| \leq 2$ for $i = 0, 1, 2$. Let $r$ be the largest positive real number that satisfies at least one of these equations. Which of the inequalities below does $r$ satisfy?
+
+(A) $1 \leq r < \frac{3}{2}$
+
+(B) $\frac{3}{2} \leq r < 2$
+
+(C) $2 \leq r < \frac{5}{2}$
+
+(D) $\frac{5}{2} \leq r < 3$
+
+(E) $3 \leq r < \frac{7}{2}$.
+
+\ProblemSource{AHSME} \textbf{Hints:} 197
+\end{exercise}

@@ -1,0 +1,38 @@
+% Printed pages 282–283 (source PDF pages 301–302).
+We can sometimes factor expressions by splitting them into groups of terms, factoring the groups, and then discovering that the factored groups have factors in common. One common example is
+
+\[
+  ap + aq + bp + bq = a(p + q) + b(p + q) = (a + b)(p + q).
+\]
+
+This factorization is so useful that we sometimes "force" it into problems. For example, if we must find all positive integer pairs such that $6xy + 4x + 9y = 247,$ we would add 6 to both sides to give us $6xy + 4x + 9y + 6 = 253,$ because we could then factor the left side to give $(2x + 3)(3y + 2) = 253.$ We call this process \textbf{Simon's Favorite Factoring Trick}.
+
+Two useful factorizations of sums and differences of powers are
+
+\[
+  x^n - y^n = (x - y) \left( x^{n-1} + x^{n-2} y + x^{n-3} y^2 + \cdots + xy^{n-2} + y^{n-1} \right),
+\]
+
+\[
+  x^{2n+1} + y^{2n+1} = (x + y) \left( x^{2n} - x^{2n-1} y + x^{2n-2} y^2 - \cdots + x^2 y^{2n-2} - xy^{2n-1} + y^{2n} \right).
+\]
+
+We can sometimes factor the sum of even powers of expressions by creating a difference of squares. We do so by adding and subtracting an appropriate perfect square so that the result is the square of a binomial minus the perfect square.
+
+The Factor Theorem can be extended to multivariable polynomials. For example:
+
+\begin{important}
+If $f(a, b)$ is a polynomial and there is a polynomial $h(b)$ in $b$ such that $f(h(b), b) = 0$ for all $b$, then we can write $f(a, b) = (a - h(b))g(a, b)$, where $g(a, b)$ is a polynomial.
+\end{important}
+
+We can also apply this to polynomials with more than 2 variables.
+
+\SummaryTopic{Problem Solving Strategies}
+
+\begin{concept}
+\AlgebraCalloutItem{A \textbf{Diophantine equation} is an equation for which we must find integer solutions. Factorization is a powerful tool for solving Diophantine equations. If we can write a Diophantine equation as a product of expressions set equal to a constant integer, we can then use the divisors of the integer to find solutions to the equation.}
+\AlgebraCalloutItem{Look for ways to use factorization to avoid having to expand complicated products.}
+\AlgebraCalloutItem{Factorization can be useful in number theory problems about divisibility.}
+\AlgebraCalloutItem{Experiment with equations that you’re unsure how to handle. Re-arrange them and look for familiar expressions or forms. Don’t just stare at them!}
+\AlgebraCalloutItem{Don’t be afraid to guess. A great many problems can be solved by looking for patterns or clues, guessing an answer, then showing that your guess is indeed the correct answer.}
+\end{concept}

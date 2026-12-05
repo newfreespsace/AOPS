@@ -14,19 +14,19 @@ latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 
 第 05 册 *Introduction to Number Theory* 已有[编译入口](books/05-introduction-to-number-theory/main.tex)，可在开始翻译时按原书目录添加章、节。项目使用 TeX Live 中的 CTeX、Fandol 和 TeX Gyre 字体，可直接排版中文、英文和数学公式。
 
-## 生成第 06 册英文原版对照稿
+## 编译第 06 册中英文书稿
 
-对照稿收录已译的第 2–12 章和篇前的 Rule 110 说明。题名页、目录及 Rule 110 说明使用项目模板，说明里的网格和示意图由中英文版共用。正文保留英文原书的扫描页、公式、题图与印刷页码，叠加本地 OCR 文字层以便检索。OCR 原始文本按章保存在本册的 `source/ocr/`，供逐页校对和录入英文 LaTeX 时使用。
+英文电子稿覆盖已译的第 2–12 章和篇前的 Rule 110 说明。英文正文以 `-en.tex` 结尾，与中文正文放在同一个 `chapters/NN/` 目录，由 `main-en.tex` 编译。第 2–12 章已对照原书校对。中英文两版共用 TikZ 插图，坐标轴成稿线宽为 0.9 pt。第 5 章有三处题图因扫描细节模糊保留原图，题旁附有说明。按原书页码保存的原始识别文本位于 `source/ocr/`。
 
-本地准备 Python 3.11 或更新版本、`pypdf`、`pypdfium2`、带 `eng` 语言数据的 Tesseract，以及与中文稿相同的 XeLaTeX 环境。从项目根目录运行下列命令。
+本地使用 Python 3 和 XeLaTeX，从项目根目录运行下列命令。
 
 ```sh
 python3 scripts/build_english_excerpt.py
 ```
 
-输出为 [第 06 册 build/main-en.pdf](books/06-intermediate-algebra/build/main-en.pdf)。下次构建会重用同一原书 PDF 的 OCR 缓存。
+输出为 [中文版 build/main.pdf](books/06-intermediate-algebra/build/main.pdf) 和 [英文版 build/main-en.pdf](books/06-intermediate-algebra/build/main-en.pdf)。编译直接读取 LaTeX 源码。
 
-## 预览当前节或章
+## 预览当前中文节或章
 
 在 VS Code 打开 `chapters/NN/SS.tex` 节文件，运行默认构建任务 **预览当前节**（macOS 上按 `⇧⌘B`）。编译成功后，PDF 会在系统默认的阅读器中打开。任务运行期间，保存该节或它用到的插图会重新生成 PDF。切换预览时，先用 **Tasks: Terminate Task** 停止当前任务，再从新文件启动。需要看章导言、章末题组或整章时，通过 **Tasks: Run Task** 选择 **预览当前章**，也可从本章的 TikZ 源码启动该任务。
 
@@ -40,7 +40,9 @@ python3 scripts/preview_chapter.py --section books/06-intermediate-algebra/chapt
 
 ## 在 GitHub 编译和发布
 
-每次推送 `main`，GitHub Actions 都会编译 `books/*/main.tex` 对应的所有书册。编译成功后，工作流会自动创建版本标签和正式 Release，并附上该版本的各册 PDF。新增书册随源码一起提交后会自动纳入编译。
+每次推送 `main`，GitHub Actions 都会自动发现 `books/` 下的书册。新增书册提交 `main.tex`、`main-en.tex` 和两版正文后，即纳入同一次构建、Release 和 Pages 部署。两版都编译成功、产物齐全且正文覆盖一致后才会发布。中文版使用 `<书册目录名>.pdf`，英文版使用 `<书册目录名>-en.pdf`。第 05 册目前沿用已有的中文入口发布。
+
+在项目根目录执行 `python3 scripts/build_pdfs.py build/release` 可以用与 GitHub Actions 相同的命令在本地生成发布用 PDF。
 
 普通推送默认递增补丁版本 `patch`，例如从 `v0.0.3` 升到 `v0.0.4`。仓库还没有版本标签时，首次普通推送会发布 `v0.0.1`。
 
@@ -55,13 +57,13 @@ git push origin main
 
 ## 在线阅读
 
-打开 [AoPS 中文书稿](https://newfreespsace.github.io/AOPS/)，点击书名即可在浏览器中阅读 PDF。首页会显示当前版本号并链接到 GitHub Release。
+打开 [AoPS 书稿](https://newfreespsace.github.io/AOPS/)，在对应书目下点「中文版」或「English」即可阅读该版本的 PDF。首页会显示当前版本号并链接到 GitHub Release。
 
-推送 `main` 并成功发布后，工作流会将书目页和同一批 PDF 部署到 GitHub Pages。新增书册会自动出现在书目页，每册通过固定的 `pdf/<书册目录名>.pdf` 地址访问。仓库的 [Pages 设置](https://github.com/newfreespsace/AOPS/settings/pages) 使用 **GitHub Actions** 作为发布来源。
+推送 `main` 或在 `main` 上手动运行工作流并成功发布后，工作流会将书目页和同一批 PDF 部署到 GitHub Pages。中文 PDF 的地址为 `pdf/<书册目录名>.pdf`，英文 PDF 的地址为 `pdf/<书册目录名>-en.pdf`。仓库的 [Pages 设置](https://github.com/newfreespsace/AOPS/settings/pages) 使用 **GitHub Actions** 作为发布来源。
 
 ## 填写一节
 
-单册内的 `chapters/章号/节序.tex` 对应原书节号。例如，第 9.3 节写在本册的 `chapters/09/03.tex`。节标题、目录和页码会随编译生成。
+每章的两种语言稿放在同一目录。例如，第 9.3 节的中文是 `chapters/09/03.tex`，英文是同目录的 `03-en.tex`。节标题、目录和页码会随各版本编译生成。
 
 在节文件中写正文，按需要加入引导题、解答和练习。以下代码可复制进节文件。
 
@@ -96,8 +98,8 @@ git push origin main
 
 ## 按需填写其他部分
 
-- 每章的 `00-introduction.tex` 可填章导言，`chapter-end.tex` 可填复习题与挑战题。后者已备好注释示例。章末题接续章内引导题的编号。
-- `chapters/NN/chapter.tex` 管理该章标题和节文件。章首默认使用 TikZ 网格图，可用 `\AlgebraChapter[figures/your-banner.pdf][可选引言]{章名}` 指定图和引言。
+- 每章的 `00-introduction.tex` 和 `00-introduction-en.tex` 分别填写中英文章导言，`chapter-end.tex` 和 `chapter-end-en.tex` 分别填写中英文复习题与挑战题。章末题接续章内引导题的编号。
+- `chapters/NN/chapter.tex` 和同目录的 `chapter-en.tex` 分别管理两版的章标题和节文件。章首默认使用 TikZ 网格图，可用 `\AlgebraChapter[figures/your-banner.pdf][可选引言]{章名}` 指定图和引言。
 - 每册的 `main.tex` 集中配置书名、作者、标签语言和可选的参考资料、提示及索引。在 `problemhint` 环境里填提示后，可用 `\HintRef{提示的键}` 从题目引用它。
 
 版式依据和对照页见 [PROJECT_RULES.md](PROJECT_RULES.md)。

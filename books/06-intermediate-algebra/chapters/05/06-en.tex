@@ -1,0 +1,519 @@
+% Printed pages 142–156 (source PDF pages 161–175).
+\ConicBeside[.21\linewidth]{\ConicHyperFoci}{%
+Suppose we have points $F_1$ and $F_2$ in a plane. For any positive constant $k$ , the locus of all points $P$ in the plane such that $|PF_1 - PF_2| = k$ is called a \textbf{hyperbola}, an example of which is shown at right. As you can see, unlike the other conic sections we have studied, a hyperbola consists of two pieces, which are called \textbf{branches} of the hyperbola.}
+
+As with an ellipse, the points $F_1$ and $F_2$ are the \textbf{foci} of the hyperbola. The line connecting the foci meets the hyperbola at the \textbf{vertices} of the hyperbola (just as with a parabola, the vertex of each branch of a hyperbola is an “extreme” point of a branch of the hyperbola). The midpoint of the segment connecting a hyperbola’s vertices is the hyperbola’s \textbf{center}.
+
+\Problems
+
+\begin{problem}{conics-hyperbola-derive}
+\begin{problemparts}
+  \item Let $\mathcal{H}$ be a hyperbola with foci $F_1 = (c, 0)$ and $F_2 = (-c, 0)$ and vertices $V_1 = (a, 0)$ and $V_2 = (-a, 0)$, where $a$ and $c$ are positive constants with $c > a$. Show that if $P$ is on the hyperbola, then $|PF_1 - PF_2| = 2a$. Suppose that $P$ is closer to $F_2$ than to $F_1$. Then, how can we write the equation $|PF_1 - PF_2| = 2a$ without the absolute value signs?
+  \item Let $P$ be $(x, y)$. Show that if $P$ is on $\mathcal{H}$, then $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$, where $b^2 = c^2 - a^2$. Let $\mathcal{H}'$ be a hyperbola with foci $(h \pm c, k)$ and vertices $(h \pm a, k)$, where $a, c, h,$ and $k$ are positive constants and $c > a$. Find an equation whose graph is $\mathcal{H}'$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-asymptotes}
+\begin{problemparts}
+  \item Graph the equation $\frac{x^2}{9} - \frac{y^2}{4} = 1$ by finding several points on the graph.
+  \item Graph the equations $\frac{x}{3} = \frac{y}{2}$ and $\frac{x}{3} = -\frac{y}{2}$ on the same Cartesian plane as your graph in part (a).
+  \item Is it possible for your graphs in parts (a) and (b) to meet?
+  \item What happens to these graphs as $x$ gets very large? Why?
+  \item How can you use the graphs of $\frac{x - h}{a} = \frac{y - k}{b}$ and $\frac{x - h}{a} = -\frac{y - k}{b}$ to help you graph the hyperbola $\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-shapes}
+\begin{problemparts}
+  \item Graph the hyperbola $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ for various values of $a$ and $b$. How do the values of $a$ and $b$ affect the graph?
+  \item What happens if the $y$ term is positive and the $x$ term is negative? For example, what is the graph of $\frac{y^2}{9} - \frac{x^2}{4} = 1$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-centers}
+Find the center and vertices of the graph of each equation given below, and then graph the equation.
+\begin{problemparts}
+  \item $\frac{(y + 1)^2}{9} - \frac{(x - 2)^2}{16} = 1$
+  \item $4y^2 - x^2 + 16y + 6x = -23$
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-degenerate}
+Back in Problem 5.26, we looked at equations that produce "degenerate" ellipses. These equations almost exactly matched the standard form of an equation whose graph is an ellipse, except that the isolated constant term was 0 or negative rather than being 1. In this problem, we investigate corresponding equations that look like they have hyperbolas as their graphs. Find the graphs of each of the following:
+\begin{problemparts}
+  \item $\frac{x^2}{4} - \frac{(y - 2)^2}{9} = 0$
+  \item $\frac{x^2}{4} - \frac{(y - 2)^2}{9} = -1$
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{conics-hyperbola-derive}[{
+\begin{problemparts}
+  \item Let $\mathcal H$ be a hyperbola with foci $F_1=(c,0)$ and $F_2=(-c,0)$ and vertices $V_1=(a,0)$ and $V_2=(-a,0)$, where $a$ and $c$ are positive constants with $c>a$. Find an equation whose graph is $\mathcal H$.
+  \item Let $\mathcal H'$ be a hyperbola with foci $(h\pm c,k)$ and vertices $(h\pm a,k)$, where $a$, $c$, $h$, and $k$ are positive constants. Find an equation whose graph is $\mathcal H'$.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item We start with the definition of a hyperbola. Suppose the point $P = (x, y)$ is on the hyperbola. Then, the difference $|PF_1 - PF_2|$ is constant for all possible $P$. But what is this constant?
+
+  We find this constant difference the same way we found the constant sum for an ellipse.
+
+  \begin{concept}
+  When faced with a new problem that's very similar to a problem you know how to do, use your solution to the known problem as a guide for the new problem.
+  \end{concept}
+
+  We consider a specific point on the hyperbola, namely, vertex $V_1$. Since $V_1F_1 = c - a$ and $V_1F_2 = c + a,$ we have $|V_1F_1 - V_1F_2| = |(c - a) - (c + a)| = |-2a| = 2a.$ Because $V_1$ is on the hyperbola and $|V_1F_1 - V_1F_2| = 2a,$ we know that the constant difference $|PF_1 - PF_2|$ is $2a.$
+
+  To get rid of the absolute value, we'll first investigate points on the hyperbola that are closer to $F_2$ than to $F_1$. If $P$ is closer to $F_2$ than to $F_1,$ then we have $PF_1 > PF_2.$ This means $PF_1 - PF_2 > 0,$ so $|PF_1 - PF_2| = PF_1 - PF_2.$ Therefore, the equation $|PF_1 - PF_2| = 2a$ is $PF_1 - PF_2 = 2a.$ We can use the distance formula to find $PF_1$ and $PF_2,$ so we now have an equation for our hyperbola:
+
+  \[
+    \sqrt{(x - c)^2 + y^2} - \sqrt{(x + c)^2 + y^2} = 2a.
+  \]
+
+  This is very close to the initial equation we had in Problem 5.20 for an ellipse, which was
+
+  \[
+    \sqrt{(x - c)^2 + y^2} + \sqrt{(x + c)^2 + y^2} = 2a.
+  \]
+
+  The only difference between these two equations is the sign before the second radical. We have a situation very much like our ellipse equation, so we use the same strategy we used to simplify the ellipse equation. We first isolate one radical,
+
+  \[
+    \sqrt{(x - c)^2 + y^2} = 2a + \sqrt{(x + c)^2 + y^2},
+  \]
+
+  then square both sides, to get
+
+  \[
+    (x - c)^2 + y^2 = (2a)^2 + 2(2a) \left( \sqrt{(x + c)^2 + y^2} \right) + (x + c)^2 + y^2.
+  \]
+
+  Rearranging, we have
+  \begin{align*}
+    4a\sqrt{(x+c)^2+y^2}&=(x-c)^2+y^2-(x+c)^2-y^2-(2a)^2\\
+      &=x^2-2xc+c^2+y^2-x^2-2xc-c^2-y^2-4a^2\\
+      &=-4xc-4a^2.
+  \end{align*}
+
+  Dividing both sides by 4 and squaring again will get rid of the radical and give us
+
+  \[
+    a^2((x + c)^2 + y^2) = x^2c^2 + 2xca^2 + a^4.
+  \]
+
+  Expanding the left side gives us $a^2x^2 + 2xca^2 + a^2c^2 + a^2y^2 = x^2c^2 + 2xca^2 + a^4$. Bringing the $x$'s and $y$'s to one side and moving the constants to the other gives
+
+  \[
+    x^2(c^2 - a^2) - a^2y^2 = a^2(c^2 - a^2).
+  \]
+
+  Dividing both sides by $a^2(c^2 - a^2)$ gives us
+
+  \[
+    \frac{x^2}{a^2} - \frac{y^2}{c^2 - a^2} = 1.
+  \]
+
+  Finally, we let $b^2 = c^2 - a^2$, and we have $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1.$
+
+  We've now shown that if $P = (x, y)$ is on the hyperbola such that $PF_1 > PF_2$, then $(x, y)$ satisfies the equation $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$. If $P$ is closer to $F_1$ than to $F_2$, we have $PF_1 < PF_2$, so $PF_1 - PF_2 < 0$. In this case, we have $|PF_1 - PF_2| = -(PF_1 - PF_2)$, so the equation $|PF_1 - PF_2| = 2a$ becomes $PF_1 - PF_2 = -2a.$
+
+  We can then work through essentially the same steps as above to find that $(x, y)$ satisfies $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ in this case, as well.
+  \item The center of the hyperbola in part (a) is $(0, 0)$ and the center of the hyperbola in this part is $(h, k)$. Otherwise, the two hyperbolas are the same. That is, hyperbola $\mathcal H'$ in this part is the result of translating hyperbola $\mathcal H$ rightward $h$ units and upward $k$ units. So, for each point $(x, y)$ on $\mathcal H$, there is a point $(x', y')$ on $\mathcal H'$ such that $(x', y') = (x + h, y + k)$. Therefore, we have $x = x' - h$ and $y = y' - k$. Substituting these into our equation in part (a), we have
+
+  \[
+    \frac{(x' - h)^2}{a^2} - \frac{(y' - k)^2}{b^2} = 1,
+  \]
+
+  where $b^2 = c^2 - a^2$. We can reverse all these steps to show that:
+
+\begin{important}
+The graph of the equation
+
+\[
+  \frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1
+\]
+
+is a hyperbola with center $(h, k)$, vertices $(h \pm a, k)$, and foci $(h \pm c, k)$, where $c^2 = a^2 + b^2$. This is the \textbf{standard form} of an equation whose graph is a hyperbola that opens horizontally.
+\end{important}
+\end{problemparts}
+\end{solution}
+
+You shouldn't need to memorize that the vertices of the graph of
+
+\[
+  \frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1
+\]
+
+are $(h \pm a, k)$. The vertices are the points closest to the center of the hyperbola. These points occur when the negative term of the left side of the equation is 0. When this happens, we have $\frac{(x - h)^2}{a^2} = 1$, so $x - h = \pm a,$
+which tells us that the two resulting points on the graph are $a$ to the left and right from the center. If the negative term of our equation is nonzero, then $y \neq k$, and the fraction $\frac{(x-h)^2}{a^2}$ is greater than 1, which means that $x$ is more than $a$ from $h$. Therefore, $(x, y)$ is both horizontally and vertically farther from the center than the points we found by letting $y = k$, so the points that result from letting the negative term equal 0 are the vertices of the hyperbola.
+
+\begin{solution}{conics-hyperbola-asymptotes}[{
+\begin{problemparts}
+  \item Graph the equation $\frac{x^2}{9} - \frac{y^2}{4} = 1$ by finding several points on the graph.
+  \item Graph the equations $\frac{x}{3} = \frac{y}{2}$ and $\frac{x}{3} = -\frac{y}{2}$.
+  \item Is it possible for your graphs in parts (a) and (b) to meet?
+  \item What happens to these graphs as $x$ gets very large? Why?
+  \item How can you use the graphs of $\frac{x-h}{a} = \frac{y-k}{b}$ and $\frac{x-h}{a} = -\frac{y-k}{b}$ to help you graph the hyperbola $\frac{(x-h)^2}{a^2} - \frac{(y-k)^2}{b^2} = 1$?
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item Below is our table and our graph. Note that because the equation only has $x^2$ and $y^2$ and no other variable expressions, if the point $(x, y)$ is on the graph, then so are $(x, -y), (-x, y),$ and $(-x, -y)$. So, aside from first row (the vertices of the hyperbola), each row in the table gives us four points on the hyperbola. (Several of the $y$-coordinates are approximations.)
+
+\ConicFigure[.65\linewidth]{\begin{tabular}{r|r}
+    $x$ & $y$\\ \hline
+    $\pm3$ & $0$\\
+    $\pm4$ & $\pm1.76$\\
+    $\pm5$ & $\pm2.67$\\
+    $\pm6$ & $\pm3.46$\\
+    $\pm7$ & $\pm4.22$\\
+    $\pm8$ & $\pm4.94$\\
+    $\pm9$ & $\pm5.66$
+  \end{tabular}\qquad\raisebox{-.5\height}{\ConicHyperPlot{0}{0}{3}{2}{0}{0}{9.5}}}
+
+  \item \ConicBeside[.29\linewidth]{\ConicHyperPlot{0}{0}{3}{2}{0}{1}{9.5}}{%
+We add the graphs of the lines to the graph of our hyperbola, and the result is shown at right.
+
+  The lines appear to "frame" the hyperbola. It looks like the hyperbola gets closer and closer to the lines, but doesn't intersect them.}
+  \item If the hyperbola intersects the graph of $\frac{x}{3} = \frac{y}{2}$, then it must be at a point $(x, y)$ that satisfies the system of equations
+
+  \[
+    \frac{x^2}{9} - \frac{y^2}{4} = 1,
+  \]
+
+  \[
+    \frac{x}{3} = \frac{y}{2}.
+  \]
+
+  But squaring the second equation gives us $\frac{x^2}{9} = \frac{y^2}{4}$, and rearranging this gives $\frac{x^2}{9} - \frac{y^2}{4} = 0$. This equation and the first equation in our system above, $\frac{x^2}{9} - \frac{y^2}{4} = 1$, cannot both be true, so the hyperbola cannot intersect the graph of $\frac{x}{3} = \frac{y}{2}$. Similarly, it cannot intersect the graph of $\frac{x}{3} = -\frac{y}{2}$.
+  \item We investigate what happens as $x$ gets larger by finding points on the upper portion of the right branch and on the graph of $\frac{x}{3} = \frac{y}{2}$ for larger and larger values of $x$. Below is a table showing the $y$-coordinates (rounded to the nearest hundredth) of points on the hyperbola and the line for various values of $x$. We see that the $y$-coordinates get closer and closer to each other.
+
+{
+\centering\small
+\begin{tabular}{r|c|c}
+    $x$ & \shortstack{$y$ on the\\hyperbola} & \shortstack{$y$ on the\\line}\\ \hline
+    6 & 3.46 & 4\\
+    10 & 6.36 & 6.67\\
+    20 & 13.18 & 13.33\\
+    50 & 33.27 & 33.33\\
+    100 & 66.64 & 66.67
+  \end{tabular}
+\par}
+
+  Let's take a look at why the $y$-coordinates get closer and closer to each other. We'll focus on why the line $\frac{x}{3} = \frac{y}{2}$ approaches the upper half of the right branch of the hyperbola when $x$ is large. Solving for $y$ in $\frac{x}{3} = \frac{y}{2}$ gives $y = \frac{2x}{3}$. Solving for $y^2$ in $\frac{x^2}{9} - \frac{y^2}{4} = 1$ gives $y^2 = 4(\frac{x^2}{9} - 1)$. We take the positive square root because we are interested in the upper half of the right branch, and we have $y = 2\sqrt{\frac{x^2}{9} - 1}$.
+
+  Intuitively, we can see that as $x$ gets very large, the value of $\frac{x^2}{9} - 1$ is (relatively speaking) very close to $\frac{x^2}{9}$, which makes $y = 2\sqrt{\frac{x^2}{9} - 1}$ very close to $y = 2\sqrt{\frac{x^2}{9}} = \frac{2x}{3}$. We can be a little more precise with our explanation by noting that if $x > 0$, we have
+
+  \[
+    y = 2\sqrt{\frac{x^2}{9} - 1} = 2\sqrt{\left(\frac{x^2}{9}\right)\left(1 - \frac{9}{x^2}\right)} = \frac{2x}{3}\sqrt{1 - \frac{9}{x^2}}.
+  \]
+
+  As $x$ gets large, the value of $\frac{9}{x^2}$ gets closer and closer to 0, so $1 - \frac{9}{x^2}$ gets closer and closer to 1. This means that $y$ gets closer and closer to $2x/3$, as we saw in our table.
+
+  We call a line an \textbf{asymptote} of a graph if the graph gets closer and closer to, but does not intersect, the line as $x$ and/or $y$ gets far from 0. As we have just seen, the lines $\frac{x}{3} = \frac{y}{2}$ and $\frac{x}{3} = -\frac{y}{2}$ are asymptotes of the hyperbola $\frac{x^2}{9} - \frac{y^2}{4} = 1$.
+
+  Similarly, we can show that:
+
+  \begin{important}
+  The lines $\frac{x - h}{a} = \pm \frac{y - k}{b}$ are asymptotes of the graph of
+
+  \[
+    \frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1.
+  \]
+
+  \end{important}
+  \item Suppose we wish to graph the equation $\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1$. We know that the graph is a hyperbola with center $(h, k)$ and vertices $(h \pm a, k)$, but this just gives us two points on the hyperbola. To get a quick sketch of the hyperbola, we can draw the asymptotes of the hyperbola first, then use the asymptotes as a guide to fill out the hyperbola.
+
+  The asymptotes of the hyperbola are $\frac{x - h}{a} = \pm \frac{y - k}{b}$. Multiplying both sides by $b$ gives the equation $y - k = \pm \frac{b}{a}(x - h)$. Therefore, the asymptotes are the lines through $(h, k)$ with slopes $b/a$ and $-b/a$.
+  One quick way to graph these asymptotes is to make a rectangle centered at $(h, k)$ with vertical sides of length $2b$ and horizontal sides of length $2a$. The midpoints of the vertical sides then are the vertices of the hyperbola, and the asymptotes of the hyperbola contain the diagonals of the rectangle. The result is shown below, with the sides of the rectangle dashed and asymptotes drawn with thin lines.
+
+\ConicFigure[.56\linewidth]{\ConicHyperRectangle{0}}
+
+
+\end{problemparts}
+\end{solution}
+
+If we add the graph of $\frac{(x - h)^2}{a^2} + \frac{(y - k)^2}{b^2} = 1$ to the graph we just made of $\frac{(x - h)^2}{a^2} - \frac{(y - k)^2}{b^2} = 1$ (including the rectangle we made to plot the asymptotes), we have a visual sense for how these equations are related:
+
+\ConicFigure[.56\linewidth]{\ConicHyperRectangle{1}}
+
+\begin{solution}{conics-hyperbola-shapes}[{
+\begin{problemparts}
+  \item Graph the hyperbola $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$ for various values of $a$ and $b$. How do the values of $a$ and $b$ affect the graph?
+  \item What happens if the $y$ term is positive and the $x$ term negative? For example, what is the graph of $\frac{y^2}{9} - \frac{x^2}{4} = 1$?
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item In our first three hyperbolas below, we keep $b$ fixed and vary $a$. In the second three hyperbolas, we keep $a$ fixed and vary $b$. We use the asymptotes of each hyperbola as described in the last part of the previous problem to quickly generate the graphs.
+
+  \noindent\ConicHyperPanel{1}{2}\hfill\ConicHyperPanel{3}{2}\hfill\ConicHyperPanel{6}{2}\par
+  \noindent\ConicHyperPanel{3}{1}\hfill\ConicHyperPanel{3}{2}\hfill\ConicHyperPanel{3}{6}\par
+
+  First, we notice that increasing $a$ moves the branches farther apart. This makes sense because the vertices of a hyperbola are $2a$ apart. We also notice that decreasing $a$ or increasing $b$ makes the hyperbola "open more widely." Examining the asymptotes explains why. Decreasing $a$ or increasing $b$ makes the slopes of the asymptotes, $\frac{b}{a}$ and $-\frac{b}{a}$, farther from 0. In other words, the asymptotes are "steeper," thereby making the hyperbola open wider. So, as $\frac{b}{a}$ increases, the hyperbola opens wider, and as $\frac{b}{a}$ decreases, the hyperbola opens more narrowly.
+
+  \begin{sidenote}
+  Just as with ellipses, we define the \textbf{eccentricity} of a hyperbola as the ratio of the distance between the foci to the distance between the vertices. Because $c^2 = a^2 + b^2$, we have
+  \[
+    \frac{c}{a} = \frac{\sqrt{a^2 + b^2}}{a} = \sqrt{1 + \frac{b^2}{a^2}} = \sqrt{1 + \left(\frac{b}{a}\right)^2}
+  \]
+
+  So, the "wider" a hyperbola is (meaning $\frac{b}{a}$ is large), the more eccentric it is.
+  \end{sidenote}
+  \item \ConicBeside[.24\linewidth]{\ConicHyperPlot{0}{0}{3}{2}{90}{0}{8.2}}{%
+We've seen that having $y$ squared instead of $x$ squared in a parabola means the parabola opens horizontally rather than vertically. Similarly, when the $y$ term has the larger denominator in the standard form equation of an ellipse, then the foci are on a vertical line, rather than on a horizontal line. So, we're not surprised to find that the graph of $\frac{y^2}{9} - \frac{x^2}{4} = 1$ is a hyperbola that opens up and down rather than left and right. The graph is shown at right.
+
+  We can also find the graph of $\frac{y^2}{9} - \frac{x^2}{4} = 1$ by noting that for each point $(a, b)$ on this graph, there is a point $(b, a)$ on the graph of $\frac{x^2}{9} - \frac{y^2}{4} = 1$, and vice versa. We've seen something like this before! Back on page 48, we noted that the points $(a, b)$ and $(b, a)$ are reflections of each other about the line $y = x$. Therefore, the graph of $\frac{y^2}{9} - \frac{x^2}{4} = 1$ is the image of the graph of $\frac{x^2}{9} - \frac{y^2}{4} = 1$ when reflected over the line $y = x$.}
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+The standard form of an equation whose graph is a hyperbola that opens vertically is
+
+\[
+  \frac{(y - k)^2}{a^2} - \frac{(x - h)^2}{b^2} = 1.
+\]
+
+The center of the hyperbola is $(h, k)$, its vertices are $(h, k \pm a)$, and its foci are $(h, k \pm c)$, where $c^2 = a^2 + b^2$. The asymptotes of the hyperbola are $y - k = \pm \frac{a}{b}(x - h)$.
+\end{important}
+
+\begin{important}
+Don't worry too much about memorizing all these various forms and formulas. It's more important to understand how we derive them, and how we apply them once we have found them. You can usually look them up when you need them.
+\end{important}
+
+\begin{solution}{conics-hyperbola-centers}[{
+Find the center and vertices of the graph of each equation given below, then graph the equation.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item \[
+    \frac{(y + 1)^2}{9} - \frac{(x - 2)^2}{16} = 1
+  \]
+  \item $4y^2 - x^2 + 16y + 6x = -23$
+\end{problemparts}
+\end{multicols}
+}]
+\leavevmode
+\begin{problemparts}
+  \item What's wrong with this start:
+
+  \begin{bogussolution}
+  We have $h = 2, k = -1, a = 4$, and $b = 3$. So, the center is $(2, -1)$. The $y$ term is positive, so the branches of the hyperbola open vertically. So, the vertices are $(2, -1 \pm 4)$, which are $(2, 3)$ and $(2, -5)$.
+  \end{bogussolution}
+
+  The problem with this start is that the standard form of a hyperbola that opens up and down is
+  \[
+    \frac{(y - k)^2}{a^2} - \frac{(x - h)^2}{b^2} = 1.
+  \]
+   So, we have $a = 3$, not $a = 4$. We could have caught our mistake by checking our work:
+  \begin{important}
+  You can easily check if you have the vertices of a hyperbola correct. They must satisfy the equation of the hyperbola.
+  \end{important}
+
+  This shows yet another reason you shouldn't simply memorize formulas without thinking about them. If you don't have a formula quite right, and don't understand it, you won't notice you've made a mistake.
+
+  Returning to the problem, we know the hyperbola opens upward and downward, and the center is $(2, -1)$. Rather than relying on our formulas, we note that the negative term is 0 for $x = 2$, which gives us $(y + 1)^2/9 = 1$. From this, we find that our vertices are 3 above and below the center, at $(2, 2)$ and $(2, -4)$.
+
+  We draw our asymptotes, $y + 1 = \pm \frac{3}{4}(x - 2)$, and then we use these and our vertices to graph the hyperbola, as shown below.
+\ConicFigure[.27\linewidth]{\ConicHyperPlot{2}{-1}{3}{4}{90}{1}{9}}
+  \item We first complete the square in $x$ and $y$. Factoring 4 out of the $y$ terms and $-1$ out of the $x$ terms, we have $-1(x^2 - 6x) + 4(y^2 + 4y) = -23$. We complete the square by adding $(-1)(9)$ for $x$ and $4(4)$ for $y$, and we have
+
+  \[
+    -1(x^2 - 6x + 9) + 4(y^2 + 4y + 4) = -23 + (-1)(9) + (4)(4) = -16.
+  \]
+
+  Finally, we divide by $-16$ (make sure you see why we must divide by $-16$, not just 16) to give
+
+  \[
+    \frac{(x - 3)^2}{16} - \frac{(y + 2)^2}{4} = 1.
+  \]
+
+  The center of the hyperbola is $(3, -2)$. The negative term is 0 for $y = -2$, from which we find that the vertices are $(7, -2)$ and $(-1, -2)$.
+
+  As before, we graph the asymptotes, $y + 2 = \pm \frac{2}{4}(x - 3)$, and use these along with the vertices to graph the hyperbola, shown below.
+\ConicFigure[.26\linewidth]{\ConicHyperPlot{3}{-2}{4}{2}{0}{1}{10.3}}
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{conics-hyperbola-degenerate}[{
+Find the graphs of each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\frac{x^2}{4} - \frac{(y - 2)^2}{9} = 0$
+  \item $\frac{x^2}{4} - \frac{(y - 2)^2}{9} = -1$
+\end{problemparts}
+\end{multicols}
+}]
+\leavevmode
+\begin{problemparts}
+  \item \ConicBeside[.19\linewidth]{\ConicHyperDegenerate{0}}{%
+From the left side, it looks like the graph of the equation is a hyperbola. However, the right side is 0, not 1. We can add $\frac{(y - 2)^2}{9}$ to both sides to get $\frac{x^2}{4} = \frac{(y - 2)^2}{9}$. Taking the square root of both sides then gives us $\frac{x}{2} = \pm \frac{y - 2}{3}$. These two possibilities give us the equations $3x = 2(y - 2)$ and $3x = -2(y - 2)$. The graphs of these are the two lines shown at right.}
+
+  \ConicBeside[.19\linewidth]{\ConicHyperDegenerate{1}}{%
+The original equation is very close to an equation that we know has a hyperbola as its graph. So, we look for how this equation is related to that hyperbola. In our graph at right, we have graphed with dashed lines the hyperbola that is the graph of $\frac{x^2}{4} - \frac{(y-2)^2}{9} = 1$. From the graph, we quickly see the relationship—the lines that form the graph of $\frac{x^2}{4} - \frac{(y-2)^2}{9} = 0$ are the asymptotes of the graph of $\frac{x^2}{4} - \frac{(y-2)^2}{9} = 1$.
+
+  The graph of an equation such as $\frac{x^2}{4} - \frac{(y-2)^2}{9} = 0$ is considered a \textbf{degenerate hyperbola}.}
+  \item \ConicBeside[.19\linewidth]{\ConicHyperPlot{0}{2}{3}{2}{90}{0}{7.8}}{%
+Our first instinct might be to guess that the graph of this equation is not a hyperbola, just like the graph of the equation $\frac{x^2}{4} + \frac{(y-2)^2}{9} = -1$ is not an ellipse. However, multiplying the equation given in this part by $-1$ produces an equation that is in the standard form of a hyperbola:}
+  \[
+    \frac{(y-2)^2}{9} - \frac{x^2}{4} = 1.
+  \]
+
+  Graphing this equation produces the hyperbola at right. Algebraically speaking, while there are no real solutions to the equation $\frac{x^2}{4} + \frac{(y-2)^2}{9} = -1$, there are solutions to the equation $\frac{x^2}{4} - \frac{(y-2)^2}{9} = -1.$
+
+\end{problemparts}
+\end{solution}
+
+We now summarize what we've learned about the possible graphs that can be produced from an equation which is quadratic in $x$ and/or $y$:
+
+\begin{important}
+Graphs of equations of the form $Ax^2 + By^2 + Cx + Dy + E = 0$, where $A, B, C, D,$ and $E$ are constants such that not both $A$ and $B$ are zero, can be grouped into three categories:
+
+\AlgebraCalloutItem{One of $A$ or $B$ is 0. The graph is a parabola.}
+\AlgebraCalloutItem{$AB > 0$. In other words, $A$ and $B$ have the same sign. The graph is an ellipse (a circle if $A = B$), a point, or empty.}
+\AlgebraCalloutItem{$AB < 0$. The graph is either a hyperbola or a pair of lines.}
+\end{important}
+
+\emph{Editor’s note.} When $B=0$ and $A\ne0$, the parabola case requires $D\ne0$. When $A=0$ and $B\ne0$, it requires $C\ne0$.
+
+These are not the only equations that produce parabolas, ellipses, or hyperbolas as their graphs.
+
+\Problems
+
+\begin{problem}{conics-hyperbola-reciprocal}
+In this problem, we examine the graph of the equation $xy = 1$.
+\begin{problemparts}
+  \item Graph the equation. Does it look like a hyperbola?
+  \item What lines appear to be the asymptotes of the graph in part (a)?
+  \item Assuming the graph is a hyperbola, what are its vertices?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{conics-hyperbola-transform}
+Find the graph of the equation $(x-3)(y+1) = -4$.
+\end{problem}
+
+\begin{solution}{conics-hyperbola-reciprocal}[{
+In this problem, we examine the graph of the equation $xy = 1$
+\begin{problemparts}
+  \item Graph the equation. Does it look like a hyperbola?
+  \item What lines appear to be the asymptotes of the graph in part (a)?
+  \item Assuming the graph is a hyperbola, what are its vertices?
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item \ConicBeside[.25\linewidth]{\ConicReciprocal{1}{0}{0}{0}}{%
+We solve the equation for $y$ to find $y = \frac{1}{x}$. Choosing various values of $x$, we generate the graph at right.
+
+  The graph sure looks like a hyperbola, but this hyperbola doesn’t open horizontally or vertically. Instead, it appears to be the result of rotating a horizontally-opening hyperbola 45 degrees counterclockwise. In a later text in the Art of Problem Solving series we’ll study trigonometry, which we can use to prove that this graph is the result of rotating the graph of $\frac{x^2}{2} - \frac{y^2}{2} = 1$ forty-five degrees counterclockwise about the origin.}
+  \begin{important}
+  If $k$ is a nonzero constant, then the graph of the equation $xy = k$ is a hyperbola.
+  \end{important}
+  \item The graph appears to approach, but not intersect, either coordinate axis. Clearly, we can’t have $x = 0$ or $y = 0$ in the equation $xy = 1$, since this will give us $0 = 1$, which can never be true. So, the graph of $xy = 1$ does not intersect either axis. However, because we have $y = \frac{1}{x}$, as $x$ gets large, $y$ gets very close to 0. The same happens if $x$ is much less than 0. Therefore, the $x$-axis, which is the graph of $y = 0$, is an asymptote of the graph.
+
+  Similarly, when $y$ is very large, $x$ is close to 0. The graph of $xy = 1$ never intersects the $y$-axis, but approaches the $y$-axis as $y$ gets large. So, the $y$-axis is also an asymptote of the graph.
+
+  Note that the asymptotes of the graph are perpendicular. We call a hyperbola with perpendicular asymptotes a \textbf{rectangular hyperbola}.
+  \item For each point $(a, \frac{1}{a})$ on the graph of $xy = 1$, we see that the point $(\frac{1}{a}, a)$ is also on the graph. In other words, the graph $xy = 1$ is symmetric about the line $x = y$. The line that divides both branches into two symmetric pieces must pass through the vertices of the hyperbola, so the vertices of the hyperbola occur where $x = y$. Setting $x = y$ in $xy = 1$ gives us $y^2 = 1$, so $y = \pm 1$. Therefore, the vertices are $(1, 1)$ and $(-1, -1)$.
+\end{problemparts}
+\end{solution}
+
+\begin{algebraextra}
+For any set of five points in a plane such that no three of the points lie on the same line, there is a single conic section that passes through all five points.
+\end{algebraextra}
+
+\begin{solution}{conics-hyperbola-transform}
+\leavevmode
+\ConicBeside[.23\linewidth]{\ConicReciprocal{-4}{3}{-1}{0}}{%
+We suspect that the graph is a hyperbola, both because the equation is similar to the equation in the previous problem, and because the problem is in the "Hyperbola" section. To graph the equation, we solve for $y$ in terms of $x$. We know that we can't have $x = 3$, since this would give us $0 = -4$. So, we can divide both sides by $x - 3$, and then subtract 1, to find $y = -\frac{4}{x-3} - 1$. Choosing several values of $x$ and computing the corresponding $y$ gives us the graph at right, which sure looks like a hyperbola.}
+
+Let's take a look at how we can reason our way to the graph from the equation $(x - 3)(y + 1) = -4$ once we know the graph is a hyperbola. First, we could have seen that the lines $x = 3$ and $y = -1$ are asymptotes. If $x = 3$ or $y = -1$ in $(x - 3)(y + 1) = -4$, we will have $0 = -4$, which is impossible. Therefore, the graph doesn't intersect either $x = 3$ or $y = -1$. However, from $y = -\frac{4}{x-3} - 1$, we see that if $x$ is just above 3, but very close to 3, then $y$ is the negative of a large number. So, $x = 3$ is an asymptote of the graph. Since $\frac{4}{x-3}$ is very close to 0 when $x$ is far from 0, we see that $y = -\frac{4}{x-3} - 1$ approaches, but never equals, $-1$ when $x$ is far from 0. So, the line $y = -1$ is an asymptote as well. The asymptotes meet at $(3, -1)$, so this point is the center of the hyperbola.
+
+  \ConicBeside[.23\linewidth]{\ConicReciprocal{-4}{3}{-1}{1}}{%
+The asymptotes divide the Cartesian plane into four quarters. The branches of the hyperbola are in the upper left and lower right quarters, which we also could have reasoned from the equation $(x - 3)(y + 1) = -4$. If $x > 3$ and $y > -1$, then $(x - 3)(y + 1)$ is positive, so no points with $x > 3$ and $y > -1$ are on the graph of $(x - 3)(y + 1) = -4$. Similarly, we cannot have $x < 3$ and $y < -1$. Therefore, the hyperbola is in the upper left and lower right quarters formed by the asymptotes.}
+
+The vertices of the hyperbola are the intersections of the hyperbola and the line through $(3, -1)$ with slope $-1$. This line has equation $y + 1 = -(x - 3)$. Substituting this into $(x - 3)(y + 1) = -4$ gives us $-(x - 3)^2 = -4$, from which we have $x - 3 = \pm 2$. Therefore, $x$ equals 5 or 1, and our vertices are $(5, -3)$ and $(1, 1)$. We have our vertices and our asymptotes, and now we can use these as a guide to graph the hyperbola.
+
+The resemblance of the equation $(x - 3)(y + 1) = -4$ and its graph to the equation $xy = 1$ and its graph suggests we might have used our function transformation tools from Section 2.2 to find the graph of $(x - 3)(y + 1) = -4$ starting with the graph of $xy = 1$. To see how, we solve both equations for $y$, so that we have $y = \frac{1}{x}$ and $y = -\frac{4}{x-3} - 1$. Letting $f(x) = \frac{1}{x}$ and $g(x) = -\frac{4}{x-3} - 1$, we seek to relate $f(x)$ and $g(x)$. We do so in a series of transformations, as shown below.
+
+\begin{algebraextra}
+\ConicFigure[.31\linewidth]{\ConicReflectRay}
+
+When a ray reflects off a curve, it behaves as if it is being reflected by the line tangent to the curve at the point where the ray meets the curve. In the diagram, the incoming ray is parallel to the axis of symmetry of the parabola, and the reflection of the ray passes through the focus. This is not a coincidence! As shown in the various dotted rays, the reflection of every ray parallel to the axis of symmetry passes through the focus. This is why satellite dishes are parabolic. When we point our satellite dish so that its axis is pointed directly at the satellite, the rays coming from the satellite are all essentially parallel to the axis of the dish, so if we place the receiver for the satellite signals at the focus of the dish, all the rays will be focused on the receiver.
+\end{algebraextra}
+
+\begin{center}
+\begin{tabular}{r|l}
+Transformation & Effect on Graph\\ \hline
+$-f(x)=-\frac1x$ & Reflect graph of $f(x)$ over the $y$-axis\\[3pt]
+$-4f(x)=-\frac4x$ & Scale the graph of $-f(x)$ vertically by 4\\[3pt]
+$-4f(x-3)=-\frac4{x-3}$ & Shift the graph of $-4f(x)$ right 3 units\\[3pt]
+$-4f(x-3)-1=-\frac4{x-3}-1$ & Shift the graph of $-4f(x-3)$ down 1 unit
+\end{tabular}
+\end{center}
+
+Our final expression for $-4f(x - 3) - 1$ matches $g(x)$, so our final graph is the graph of $g$. The series of transformations is shown below:
+
+\par\noindent
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{1}{0}{0}{0}}\par
+  \small $f(x)=\dfrac1x$
+\end{minipage}\hfill
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{-1}{0}{0}{0}}\par
+  \small $-f(x)=-\dfrac1x$
+\end{minipage}\hfill
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{-4}{0}{0}{0}}\par
+  \small $-4f(x)=-\dfrac4x$
+\end{minipage}\hfill
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{-4}{3}{0}{0}}\par
+  \resizebox{\linewidth}{!}{$-4f(x-3)=-\dfrac4{x-3}$}
+\end{minipage}\hfill
+\begin{minipage}[t]{.185\linewidth}
+  \centering\AlgebraFitPlot{\linewidth}{\ConicReciprocal{-4}{3}{-1}{0}}\par
+  \small $g(x)=-\dfrac4{x-3}-1$
+\end{minipage}\par
+\end{solution}
+
+Similarly, we can show that if $t$ is a nonzero constant, then the graph of $(x - h)(y - k) = t$ is a hyperbola with center $(h, k)$.
+
+We have not yet seen all the forms of equations whose graphs are parabolas, ellipses, or hyperbolas. In a later text in the \emph{Art of Problem Solving} series, we’ll consider what happens when we include an $xy$ term along with $x^2$ and $y^2$ terms.
+
+\Exercises
+
+\begin{exercise}
+A hyperbola centered at the origin has one focus at $(-13, 0)$ and one vertex at $(5, 0)$. Find an equation whose graph is this hyperbola.
+\end{exercise}
+
+\begin{exercise}
+For each of the graphs below, find an equation whose graph is shown. Each graph is a hyperbola.
+
+{\centering\includegraphics[width=.84\linewidth]{figures/ch05/exercise-5-6-2.png}\par}
+{\small\textbf{Editor’s note.} Some details of the original scan are indistinct.\par}
+
+Note: The graph in (a) passes through $(6, 7)$ and the graph in (b) passes through $(0, 6)$.
+\end{exercise}
+
+\begin{exercise}
+Find the center, asymptotes, and vertices of the graph of each equation below, and then graph each equation.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $\frac{(x-3)^2}{9} - y^2 = 1$
+  \item $x^2 + 12x - 3y^2 + 18y + 21 = 0$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+If $a$ and $b$ are positive constants such that the graph of $\frac{(x-h)^2}{a^2} - \frac{(y-k)^2}{b^2} = 1$ is a rectangular hyperbola, then what is $a/b$?
+\end{exercise}
+
+\begin{exercise}
+Hyperbola $\mathcal{H}$ is the graph of the equation $\frac{(x-3)^2}{a^2} - \frac{y^2}{b^2} = 1$. One of the points of intersection of $\mathcal{H}$ and the line $y = ax$ has $x$-coordinate 0. Find the $x$-coordinates of the points of intersection of the line $y = bx$ and $\mathcal{H}$.
+\end{exercise}
+
+\begin{exercise}*
+Find the foci of the graph of $xy = 1$. \textbf{Hints:} 315
+\end{exercise}

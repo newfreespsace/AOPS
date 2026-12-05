@@ -1,0 +1,58 @@
+% Printed pages 74–75 (source PDF pages 93–94).
+A \textbf{complex number} is a number of the form $a+bi$, where $a$ and $b$ are real numbers and $i^2=-1$.
+
+\begin{definitions}
+For the complex number $a+bi$, where $a$ and $b$ are real, we have the following definitions:
+\AlgebraCalloutItem{We call $a$ the \textbf{real part} and $b$ the \textbf{imaginary part} of $a+bi$. We use the notation $\operatorname{Re}(z)$ and $\operatorname{Im}(z)$ to denote the real and imaginary parts of a complex number $z$. So, if $z=a+bi$, then we have $\operatorname{Re}(z)=a$ and $\operatorname{Im}(z)=b$.}
+\AlgebraCalloutItem{The \textbf{conjugate} of $a+bi$ is $a-bi$, and is denoted by $\overline{a+bi}$.}
+\AlgebraCalloutItem{The \textbf{magnitude} of $a+bi$ is defined as $\sqrt{a^2+b^2}$, and is denoted by $|a+bi|$.}
+\end{definitions}
+
+We add two complex numbers by adding their real parts and adding their imaginary parts:
+\[
+  (a+bi)+(c+di)=a+c+bi+di=(a+c)+(b+d)i.
+\]
+
+We multiply two complex numbers by using the distributive property and the fact that $i^2=-1$:
+\[
+  (a+bi)(c+di)=(ac-bd)+(ad+bc)i.
+\]
+
+For every complex number $z=a+bi$, the number $z\bar z=a^2+b^2$ is real. We can use this to write the ratio of two complex numbers as a single complex number:
+\[
+  \frac wz=\frac{w\bar z}{z\bar z}=\frac{w\bar z}{|z|^2}.
+\]
+{\small\textbf{Editor's note.} The displayed formula requires $z\ne0$.\par}
+
+If $a+bi=c+di$ where $a$, $b$, $c$, and $d$ are real numbers, then $a=c$ and $b=d$. In other words, complex numbers are equal if and only if both their real and imaginary parts are equal.
+
+\begin{concept}
+In general, if you are given a problem involving a complex number $z$, it may help to write $z$ in the form $a+bi$, and then express the problem in terms of $a$ and $b$.
+\end{concept}
+
+For any complex numbers $w$ and $z$, we have
+\begin{enumerate}[label=(\roman*),leftmargin=2.7em,itemsep=5pt plus 1pt]
+  \item $\overline{z+w}=\bar z+\bar w$.
+  \item $\overline{zw}=\bar z\cdot\bar w$.
+  \item $\overline{\bar z}=z$.
+  \item $z\bar z=|z|^2$.
+  \item $|zw|=|z||w|$.
+  \item $\operatorname{Re}(z)=\dfrac{z+\bar z}{2}$ and $\operatorname{Im}(z)=\dfrac{z-\bar z}{2i}$.
+\end{enumerate}
+
+\ChapterThreeGraphBeside[.36\linewidth]{\ChapterThreeCoordinates}{%
+A complex number can be represented as a point in the \textbf{complex plane}. Like the coordinate plane, the complex plane has two axes, the \textbf{real axis} for the real part, and the \textbf{imaginary axis} for the imaginary part. So, the complex number $x+yi$ corresponds to the point $(x,y)$ in the Cartesian coordinate plane. The figure at right shows the numbers $1+2i$, $-5-3i$, and $2-4i$ plotted in the complex plane. Just as we can graph equations in terms of two real variables on the Cartesian plane, we can graph equations in terms of a single complex variable on the complex plane.}
+
+The magnitude of a complex number has a geometric significance, as well. For any complex numbers $w$ and $z$, the expression $|z|$ equals the distance from $z$ to the origin in the complex plane, and the expression $|w-z|$ equals the distance between $w$ and $z$ in the complex plane.
+
+\par\Needspace{7\baselineskip}
+\SummaryTopic{Problem Solving Strategies}
+\begingroup
+\renewcommand{\AlgebraConceptLabel}{Concepts:}
+\begin{concept}
+\AlgebraCalloutItem{Factoring and other manipulations can make some calculations easier.}
+\AlgebraCalloutItem{Trying specific examples can be a good way to discover general relationships.}
+\AlgebraCalloutItem{Often, dealing with $|z|^2$ is nicer than dealing with $|z|$, since squaring $|z|$ gets rid of the square root sign in the definition of $|z|$.}
+\AlgebraCalloutItem{Many complex number concepts have a strong geometric significance as well as an algebraic one.}
+\end{concept}
+\endgroup

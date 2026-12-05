@@ -1,0 +1,339 @@
+% Printed pages 392–399 (source PDF pages 411–418).
+The AM-GM Inequality isn't the only inequality that Cauchy proved. He also developed a powerful inequality that still bears his name.
+
+\Problems
+
+\begin{problem}{ineq-20}
+Let $a, b, c,$ and $d$ be real numbers. Prove that $(a^2 + b^2)(c^2 + d^2) \geq (ac + bd)^2$. When does equality occur?
+\end{problem}
+
+\begin{problem}{ineq-21}
+Let $a_1, a_2, \ldots, a_n, b_1, b_2, \ldots, b_n$ be real numbers. In this problem, we find two proofs that
+
+\[
+  \left( a_1^2 + a_2^2 + \cdots + a_n^2 \right) \left( b_1^2 + b_2^2 + \cdots + b_n^2 \right) \geq \left( a_1 b_1 + a_2 b_2 + \cdots + a_n b_n \right)^2.
+\]
+
+We call this the Cauchy-Schwarz Inequality.
+\begin{problemparts}
+  \item Proof 1: Consider the expansion of both sides. What terms have no variables besides $a_1, a_2, b_1,$ and $b_2$?
+  \item Apply the inequality from the previous problem to the terms in part (a).
+  \item Use your observations in parts (a) and (b) to prove the Cauchy-Schwarz Inequality.
+  \item Proof 2: Consider the quadratic $f(x) = \left( a_1 x - b_1 \right)^2 + \left( a_2 x - b_2 \right)^2 + \cdots + \left( a_n x - b_n \right)^2$. What is the discriminant of this quadratic?
+  \item Why must the discriminant of $f(x)$ be nonpositive?
+  \item Find the equality condition of the Cauchy-Schwarz Inequality.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-22}
+Show that $a^2 + b^2 + c^2 \geq \frac{(a + b + c)^2}{3}$.
+\end{problem}
+
+\begin{problem}{ineq-23}
+Let $x, y,$ and $z$ be positive real numbers. Use the Cauchy-Schwarz Inequality to prove that
+
+\[
+  \left( x + y + z \right) \left( \frac{1}{x} + \frac{1}{y} + \frac{1}{z} \right) \geq 9.
+\]
+\end{problem}
+
+\begin{problem}{ineq-24}
+Let $a$ and $b$ be positive real numbers with $a + b = 1$. Prove that $\frac{a^2}{a + 1} + \frac{b^2}{b + 1} \geq \frac{1}{3}$. \ProblemSource{Hungary}
+\end{problem}
+
+\begin{problem}{ineq-25}
+If $a, b, c, x, y,$ and $z$ are nonzero real numbers and $a^2 + b^2 + c^2 = 25, x^2 + y^2 + z^2 = 36,$ and $ax + by + cz = 30,$ compute
+
+\[
+  \frac{a + b + c}{x + y + z}.
+\]
+
+\ProblemSource{ARML}
+\end{problem}
+
+\begin{solution}{ineq-20}
+\emph{Solution 1: Bash it out.} We start by working backwards. We expand both sides, which gives
+\[
+  a^2c^2+a^2d^2+b^2c^2+b^2d^2\ge a^2c^2+2abcd+b^2d^2.
+\]
+Simplifying this gives $a^2d^2+b^2c^2\ge2abcd$. What's wrong with this finish:
+
+\begin{bogussolution}
+Because $a^2d^2$ and $b^2c^2$ are positive, we can apply AM-GM to find
+\[
+  \frac{a^2d^2+b^2c^2}2\ge\sqrt{(a^2d^2)(b^2c^2)}=abcd.
+\]
+Multiplying both sides by 2 gives $a^2d^2+b^2c^2\ge2abcd$. Adding $a^2c^2+b^2d^2$ to both sides, and then factoring the result, gives the desired
+\[
+  (a^2+b^2)(c^2+d^2)\ge(ac+bd)^2.
+\]
+We have equality when we have equality in our application of AM-GM, which is when $a^2d^2=b^2c^2$.
+\end{bogussolution}
+
+We've overlooked one detail, and that is the fact that $a$, $b$, $c$, or $d$ might be negative, so $abcd$ might be negative above. Therefore, we must write $\sqrt{(a^2d^2)(b^2c^2)}=|abcd|$. We can still patch our proof with a little careful casework, or we can remember that 2-variable AM-GM has its roots in the Trivial Inequality. Subtracting $2abcd$ from both sides of $a^2d^2+b^2c^2\ge2abcd$ leads us to the following solution:
+
+\begin{inequalityproof}
+The Trivial Inequality gives us $(ad-bc)^2\ge0$. Expanding the left side and rearranging gives $a^2d^2+b^2c^2\ge2abcd$. Adding $a^2c^2+b^2d^2$ to both sides, and then factoring the result, gives the desired
+\[
+  (a^2+b^2)(c^2+d^2)\ge(ac+bd)^2.
+\]
+We have equality when we have equality in our initial application of the Trivial Inequality, which was $(ad-bc)^2\ge0$. Therefore, our equality condition is $ad=bc$.
+\end{inequalityproof}
+
+\emph{Solution 2: Recall a similar identity.} Back on page 340 of the original book, we proved the identity
+\[
+  (a^2+b^2)(c^2+d^2)=(ac+bd)^2+(ad-bc)^2.
+\]
+By the Trivial Inequality, we have $(ad-bc)^2\ge0$, so we have
+\[
+  (a^2+b^2)(c^2+d^2)-(ac+bd)^2=(ad-bc)^2\ge0,
+\]
+which means that
+\[
+  (a^2+b^2)(c^2+d^2)\ge(ac+bd)^2.
+\]
+Equality holds when $(ad-bc)^2=0$, which occurs if and only if $ad=bc$.
+\end{solution}
+
+Don't worry if you didn't remember the identity we used in our second solution. Our first solution shows that, when all else fails, some algebra and the Trivial Inequality will often do the trick.
+
+We were able to extend AM-GM to any number of variables. Can we do the same with the inequality we proved in Problem~\ref{prob:ineq-20}?
+
+\begin{solution}{ineq-21}[{Let $a_1,a_2,\ldots,a_n,b_1,b_2,\ldots,b_n$ be real numbers. Prove that
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]}]
+\emph{Solution 1: Extend our previous solution.} If we expand the products on both sides, we have terms of the form $a_i^2b_i^2$ on both sides. On the left, we also have all the possible terms $a_i^2b_j^2$ for which $i\ne j$ and $1\le i,j\le n$, which we'll write as $\displaystyle\sum_{i\ne j,\,1\le i,j\le n}a_i^2b_j^2$, and on the right, we also have all possible terms $2a_ib_ia_jb_j$ for which $1\le i<j\le n$, which we'll write as $\displaystyle\sum_{1\le i<j\le n}2a_ib_ia_jb_j$. We can therefore write the expansions as
+\[
+  \sum_{i=1}^n a_i^2b_i^2+
+  \sum_{i\ne j,\,1\le i,j\le n}a_i^2b_j^2
+  \ge
+  \sum_{i=1}^n a_i^2b_i^2+
+  \sum_{1\le i<j\le n}2a_ib_ia_jb_j.
+\]
+The first sum on the left matches the first sum on the right, so we don't have to worry about those. Next, rather than work with the remaining complicated summations, we look at one $2a_ib_ia_jb_j$ on the right and the corresponding $a_i^2b_j^2$ and $a_j^2b_i^2$ on the left. This is exactly the same problem we faced in Problem~\ref{prob:ineq-20}! The Trivial Inequality gives us
+\[
+  (a_ib_j-a_jb_i)^2\ge0.
+\]
+Expanding the left side and rearranging gives $a_i^2b_j^2+a_j^2b_i^2\ge2a_ib_ia_jb_j$. If we do this for all pairs $i$ and $j$ such that $1\le i<j\le n$ and $i\ne j$, and then add the results, we have
+\[
+  \sum_{i\ne j,\,1\le i,j\le n}a_i^2b_j^2
+  \ge \sum_{1\le i<j\le n}2a_ib_ia_jb_j.
+\]
+Adding $\displaystyle\sum_{i=1}^n a_i^2b_i^2$ to both sides gives
+\[
+  \sum_{i=1}^n a_i^2b_i^2+
+  \sum_{i\ne j,\,1\le i,j\le n}a_i^2b_j^2
+  \ge
+  \sum_{i=1}^n a_i^2b_i^2+
+  \sum_{1\le i<j\le n}2a_ib_ia_jb_j,
+\]
+which is our expansion above of the desired inequality. Factoring both sides gives
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]
+We have equality if and only if we have equality in all of our applications of the Trivial Inequality, which were the inequalities $(a_ib_j-a_jb_i)^2\ge0$, where $i\ne j$. In other words, for any $i$ and $j$ such that $i\ne j$, we must have $a_ib_j=a_jb_i$. If $b_i$ and $b_j$ are nonzero, we can rearrange this as $a_i/b_i=a_j/b_j$. Since this relationship must hold for any $i$ and $j$, the ratio $a_k/b_k$ must be constant for all $k$. There is however a subtlety to this equality condition. Some of the variables can equal 0. For example, equality occurs if $(a_1,a_2,a_3)=(0,2,3)$ and $(b_1,b_2,b_3)=(0,4,6)$. Also, equality occurs if either all the $a_i$ or all the $b_i$ are zero. So, to be completely accurate, equality occurs if and only if either all $a_i$ are 0, or there is a constant $t$ such that $b_i=ta_i$ for all $i$. (The case that all the $b_i$ are 0 is addressed by letting $t=0$.)
+
+\emph{Solution 2: Use the discriminant.} Discriminant? What discriminant? To see how we might think to use the discriminant, we let
+\begin{align*}
+  P&=a_1^2+a_2^2+\cdots+a_n^2,\\
+  Q&=a_1b_1+a_2b_2+\cdots+a_nb_n,\\
+  R&=b_1^2+b_2^2+\cdots+b_n^2.
+\end{align*}
+This allows us to write our desired inequality as simply $PR\ge Q^2$, or $Q^2-PR\le0$. A square minus a product less than or equal to zero; this might make us think of the discriminant of a quadratic that has no more than one real root. (Yes, this is a leap, but great insights come from such creative jumps.)
+
+But what quadratic might have such a discriminant? The coefficients of its quadratic term and constant term must be $a_1^2+a_2^2+\cdots+a_n^2$ and $b_1^2+b_2^2+\cdots+b_n^2$, so we can try to produce a suitable quadratic $f(x)$ by writing
+\[
+  f(x)=(a_1x-b_1)^2+(a_2x-b_2)^2+\cdots+(a_nx-b_n)^2.
+\]
+This gives us the appropriate quadratic and constant terms. But what about the linear term? When we expand each of the squares, we have
+\begin{align*}
+  f(x)={}&(a_1^2+a_2^2+\cdots+a_n^2)x^2\\
+    &-2(a_1b_1+a_2b_2+\cdots+a_nb_n)x+(b_1^2+b_2^2+\cdots+b_n^2).
+\end{align*}
+Now, we're in business. We have $f(x)=Px^2-2Qx+R$, and we wish to prove that $PR\ge Q^2$.
+
+Before we dive into using our quadratic, we have to address the possibility that $P=0$. If $P=a_1^2+a_2^2+\cdots+a_n^2=0$, then each $a_i$ must be equal to 0. Then we have $Q=0$, so the statement $PR\ge Q^2$ is obviously true. Otherwise, we have $P>0$, so $f(x)=Px^2-2Qx+R$ is a quadratic.
+
+We thought of building this quadratic by thinking about discriminants. To create an inequality from the discriminant, we must learn more about the roots of $f(x)$. Because $f(x)$ is a sum of squares, we have $f(x)\ge0$ for any real number $x$. Since $f(x)$ is never negative, it cannot have two distinct real roots. Therefore, its discriminant must be nonpositive. This gives us $(-2Q)^2-4PR\le0$, from which we have the desired $Q^2\le PR$, or $PR\ge Q^2$.
+
+Substituting back for $P$, $Q$, and $R$, we have the Cauchy-Schwarz Inequality:
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]
+We have equality if and only if the discriminant of our quadratic is 0. There are a couple ways this could happen. First, we might have all the $a_i$ or all the $b_i$ equal to 0. (If all the $a_i$ equal 0, then $f(x)$ isn't even a quadratic, but we clearly still have equality in the Cauchy-Schwarz Inequality.) Second, if some of the $a_i$ are nonzero, the discriminant of $f(x)$ is still 0 if $f(x)$ has a double root. Let's take another look at $f(x)$:
+\[
+  f(x)=(a_1x-b_1)^2+(a_2x-b_2)^2+\cdots+(a_nx-b_n)^2.
+\]
+Because $f(x)$ is a sum of squares, the Trivial Inequality tells us that $f(x)$ can never be negative. It can equal 0, but only if all of the squares equal 0 for the same value of $x$. In other words, we must have $(a_ix-b_i)^2=0$ for the same value of $x$ for all values of $i$. This means that there is some $x$ such that $b_i=a_ix$ for all $i$. In this case, this value of $x$ is the only value of $x$ such that $f(x)=0$. Since $f(x)$ is a quadratic, this means that this value of $x$ is a double root of the quadratic, so the discriminant of the quadratic equals 0, as desired.
+
+Therefore, the equality condition for the Cauchy-Schwarz Inequality is that either all the $a_i$ equal 0, or there exists a constant $t$ such that $b_i=ta_i$ for all $i$.
+\end{solution}
+
+\begin{important}
+The \textbf{Cauchy-Schwarz Inequality} states that for any two sequences of $n$ real numbers $a_1,a_2,\ldots,a_n$ and $b_1,b_2,\ldots,b_n$, we have
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]
+Equality occurs if and only if either $a_i=0$ for all $i$, or there exists a constant $t$ such that $b_i=ta_i$ for all $i$.
+\end{important}
+
+\begin{sidenote}
+The Cauchy-Schwarz Inequality is also sometimes called the Cauchy-Schwarz-Buniakowsky Inequality.
+\end{sidenote}
+
+Rather than writing Cauchy-Schwarz Inequality (or Cauchy-Schwarz-Buniakowsky Inequality) over and over, we will often simply refer to the inequality as “Cauchy.” For example, we might write, “By Cauchy, we have $(a^2+1)(b^2+1)\ge(a\cdot b+1\cdot1)^2$, so $(a^2+1)(b^2+1)\ge(ab+1)^2$.”
+
+\begin{sidenote}
+If you ever have trouble remembering which side of the Cauchy-Schwarz Inequality is the larger side and you don't have time to re-derive it, just compute a simple case. For example, let $a_1=1$, $a_2=2$, $b_1=3$, and $b_2=4$. Then, we have $(a_1^2+a_2^2)(b_1^2+b_2^2)=(5)(25)=125$, and $(a_1b_1+a_2b_2)^2=(3+8)^2=121$, so $(a_1^2+a_2^2)(b_1^2+b_2^2)$ is on the larger side.
+
+If you like to remember things with words, you can think of Cauchy as, “The product of the sum of the squares is greater than or equal to the square of the sum of the products.”
+
+Or perhaps you like symbols: $\prod\sum\mathord{\text{\qedsymbol}}\ge\mathord{\text{\qedsymbol}}\sum\prod$. (Remember, $\prod$ is the symbol we use for products and $\sum$ is the symbol for sums.)
+\end{sidenote}
+
+It should not be a surprise that the Cauchy-Schwarz Inequality is particularly useful for inequalities that involve sums of squares.
+
+\begin{solution}{ineq-22}
+We have a sum of squares on the greater side, and the square of a sum on the lesser side. This may be a job for Cauchy. We isolate the square of the sum by multiplying both sides by 3:
+\[
+  3(a^2+b^2+c^2)\ge(a+b+c)^2.
+\]
+To use Cauchy here, one of our sequences clearly must be $a,b,c$, since we have $a^2+b^2+c^2$ on the greater side. What is the other sequence? If we don't see it right away, we can let the other sequence be $x,y,z$, so that Cauchy gives us
+\[
+  (x^2+y^2+z^2)(a^2+b^2+c^2)\ge(xa+yb+zc)^2.
+\]
+Comparing this to our desired inequality, we see that if we let $x=y=z=1$, then we have the desired
+\[
+  3(a^2+b^2+c^2)\ge(a+b+c)^2.\qedhere
+\]
+\end{solution}
+
+\begin{concept}
+If an inequality involves a sum of squares or a product of two sums with the same number of terms, try using the Cauchy-Schwarz Inequality to prove it.
+\end{concept}
+
+We also saw another useful inequality manipulation in Problem~\ref{prob:ineq-22} when we let one of the sequences be $1,1,1$ in the Cauchy-Schwarz Inequality:
+
+\begin{concept}
+Some inequalities result from setting variables or even entire sequences of variables equal to carefully chosen constants, and then applying known inequalities to those variables or sequences.
+\end{concept}
+
+Just as sums of squares are a tip-off to consider Cauchy, so, too, are products of sums:
+
+\begin{solution}{ineq-23}[{Let $x$, $y$, and $z$ be positive real numbers. Show that $(x+y+z)\left(\dfrac1x+\dfrac1y+\dfrac1z\right)\ge9$.}]
+We tackled this once already in Problem~\ref{prob:ineq-17}, but Cauchy now offers us an even faster solution. The product of sums on the greater side is our clue to try Cauchy. We first write the Cauchy-Schwarz Inequality for three variables:
+\[
+  (a_1^2+a_2^2+a_3^2)(b_1^2+b_2^2+b_3^2)\ge(a_1b_1+a_2b_2+a_3b_3)^2.
+\]
+In the case of the desired inequality, we let $a_1=\sqrt x$, $a_2=\sqrt y$, $a_3=\sqrt z$, and $b_1=\frac1{\sqrt x}$, $b_2=\frac1{\sqrt y}$, $b_3=\frac1{\sqrt z}$ to get
+\begin{align*}
+  (x+y+z)\left(\frac1x+\frac1y+\frac1z\right)
+  &\ge \left(\sqrt x\cdot\frac1{\sqrt x}+\sqrt y\cdot\frac1{\sqrt y}
+          +\sqrt z\cdot\frac1{\sqrt z}\right)^2\\
+  &=(1+1+1)^2=9,
+\end{align*}
+which is the desired inequality.
+\end{solution}
+
+Problem~\ref{prob:ineq-23} is an example of how Cauchy can help deal with variables in denominators. While the product of sums was our first clue to use Cauchy, a more experienced problem-solver might see the denominators themselves as a clue to try Cauchy.
+
+\begin{solution}{ineq-24}
+The inconvenient denominators make the expression on the left side difficult to deal with. We just saw an example of the Cauchy-Schwarz Inequality eliminating denominators, so we try that here. However, in this problem, we aren't given a second sequence that eliminates the denominators for us. So, we introduce it. Specifically, we pair the denominator $a+1$ with another appearance of $a+1$, and likewise for $b+1$:
+\begin{align*}
+  [(a+1)+(b+1)]\left(\frac{a^2}{a+1}+\frac{b^2}{b+1}\right)
+  &\ge \left(\sqrt{a+1}\cdot\sqrt{\frac{a^2}{a+1}}
+     +\sqrt{b+1}\cdot\sqrt{\frac{b^2}{b+1}}\right)^2\\
+  &=(a+b)^2,
+\end{align*}
+so we have $\dfrac{a^2}{a+1}+\dfrac{b^2}{b+1}\ge\dfrac{(a+b)^2}{a+b+2}=\dfrac13$.
+\end{solution}
+
+\begin{concept}
+Cauchy can help us prove inequalities that have a sum of fractions on the greater side. To try using Cauchy on such an inequality, let the sum of the fractions be one sum of squares, and the sum of the denominators be the other sum of squares:
+\[
+  \left(\frac{x_1^2}{y_1^2}+\frac{x_2^2}{y_2^2}+\cdots+\frac{x_n^2}{y_n^2}\right)
+  (y_1^2+y_2^2+\cdots+y_n^2)\ge(x_1+x_2+\cdots+x_n)^2.
+\]
+This strategy should particularly come to mind when the numerators of the fractions are perfect squares.
+\end{concept}
+
+\begin{solution}{ineq-25}[{
+If $a, b, c, x, y,$ and $z$ are nonzero real numbers and $a^2 + b^2 + c^2 = 25, x^2 + y^2 + z^2 = 36,$ and $ax + by + cz = 30,$ compute
+
+\[
+  \frac{a + b + c}{x + y + z}.
+\]
+
+\ProblemSource{ARML}
+}]
+The given equations include two sums of squares, and a sum of products of the variables that are squared in the other two equations. These sums remind us of the Cauchy-Schwarz Inequality. Applying Cauchy, we get
+
+\[
+  (a^2 + b^2 + c^2) \left( x^2 + y^2 + z^2 \right) \geq (ax + by + cz)^2.
+\]
+
+But from the given equations, we have
+
+\[
+  (a^2 + b^2 + c^2) \left( x^2 + y^2 + z^2 \right) = 900 = (ax + by + cz)^2.
+\]
+
+Therefore, the information in the problem fits the case in which equality holds for the Cauchy-Schwarz Inequality. This tells us that the equality condition for the Cauchy-Schwarz Inequality must be met. Specifically, it means that for some real number $t$, we must have $a = tx, b = ty,$ and $c = tz$. Substituting into $ax + by + cz = 30,$ the left side becomes
+
+\[
+  ax + by + cz = tx^2 + ty^2 + tz^2 = t(x^2 + y^2 + z^2),
+\]
+
+so $t(x^2+y^2+z^2)=30$. Since $x^2+y^2+z^2=36$, we find that $t=5/6$. Finally, we note that
+
+\[
+  \frac{a + b + c}{x + y + z} = \frac{tx + ty + tz}{x + y + z} = t = \frac{5}{6}.
+\]
+
+\end{solution}
+
+\emph{Editor’s note.} The quotient in Problem~\ref{prob:ineq-25} requires $x+y+z\ne0$, a condition implicit in the question.
+
+\begin{concept}
+Some equations are really inequality problems in disguise. If an equation tells us that equality holds in some inequality, then we can use the equality condition of the inequality to solve the equation.
+\end{concept}
+
+\begin{sidenote}
+The Cauchy-Schwarz Inequality is a special case of the Hölder Inequality, which states that if $p$ and $q$ are positive numbers such that $\frac{1}{p} + \frac{1}{q} = 1$ then
+\[
+  x_1 y_1 + x_2 y_2 + \cdots + x_n y_n \leq \left( x_1^p + x_2^p + \cdots + x_n^p \right)^{\frac{1}{p}} \left( y_1^q + y_2^q + \cdots + y_n^q \right)^{\frac{1}{q}}
+\]
+
+for all nonnegative numbers $x_1, x_2, \ldots, x_n$ and $y_1, y_2, \ldots, y_n$. What happens when $p = q = 2$?
+\end{sidenote}
+
+\Exercises
+
+\begin{exercise}
+Show that $(a_1b_1+a_2b_2+\cdots+a_nb_n)\left(\dfrac{a_1}{b_1}+\dfrac{a_2}{b_2}+\cdots+\dfrac{a_n}{b_n}\right)\ge(a_1+a_2+\cdots+a_n)^2$, where $a_i,b_i>0$ for all $i$.
+\end{exercise}
+
+\begin{exercise}
+Use the Cauchy-Schwarz Inequality to prove that $a^2+b^2+c^2\ge ab+ac+bc$ for all positive $a$, $b$, and $c$.
+\end{exercise}
+
+\begin{exercise}
+Jane has just drawn 6 rectangles, and each rectangle has a different length and width. The sum of the squares of the lengths is 40 and the sum of the squares of the widths is 20. What is the largest possible value of the sum of the areas of the rectangles?
+\end{exercise}
+
+\begin{exercise}
+Suppose that $a$, $b$, $c$, and $d$ are positive. Prove that $2\sqrt{a+b+c+d}\ge\sqrt a+\sqrt b+\sqrt c+\sqrt d$. \textbf{Hints:} 8
+\end{exercise}
+
+\begin{exercise}
+Let $a$, $b$, $c$, and $d$ be positive real numbers. Show that $\dfrac1a+\dfrac1b+\dfrac4c+\dfrac{16}{d}\ge\dfrac{64}{a+b+c+d}$. \ProblemSource{Leningrad} \textbf{Hints:} 126
+\end{exercise}
+
+\begin{exercise}
+Let $x,y>0$. Find the maximum value of $\dfrac{(3x+4y)^2}{x^2+y^2}$.
+\end{exercise}

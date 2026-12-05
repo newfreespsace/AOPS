@@ -1,0 +1,84 @@
+% Printed pages 225–226 (source PDF pages 244–245).
+The value $r$ is a root of the polynomial $f(x)$ if $f(r) = 0$. Roots of polynomials are also sometimes called zeros of the polynomial. We say that a polynomial $d(x)$ evenly divides a polynomial $f(x)$ if the remainder is 0 when we divide $f(x)$ by $d(x)$. We then call $d(x)$ a factor of $f(x)$.
+
+\begin{important}
+The Factor Theorem states that the expression $x - a$, where $a$ is a constant, is a factor of the polynomial $p(x)$ if and only if $p(a) = 0$.
+\end{important}
+
+\begin{important}
+The Fundamental Theorem of Algebra states that every one-variable polynomial of degree $n$ has exactly $n$ complex roots.
+\end{important}
+
+\begin{important}
+Let the polynomial $f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0$ have roots $r_1, r_2, r_3, \ldots, r_n$. Then we can write $f(x)$ as
+
+\[
+  f(x) = a_n (x - r_1) (x - r_2) \cdots (x - r_n).
+\]
+
+\end{important}
+
+\begin{important}
+If we find that $a$ is a root of the polynomial $p(x)$, we can simplify our search for more roots of $p(x)$ by dividing $p(x)$ by $x - a$. Since $a$ is a root of $p(x)$, this division will leave no remainder, and we will have
+
+\[
+  p(x) = (x - a) q(x).
+\]
+
+We can then continue our search for roots of $p(x)$ by searching for roots of $q(x)$.
+\end{important}
+
+We discussed several methods for narrowing our search for rational roots of polynomials.
+
+\begin{important}
+Let $f(x)$ be the polynomial
+
+\[
+  f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0,
+\]
+
+where all the $a_i$ are integers and both $a_n$ and $a_0$ are nonzero. If $p$ and $q$ are relatively prime integers and $f(p/q) = 0$, then $p \mid a_0$ and $q \mid a_n$. We call this the \textbf{Rational Root Theorem}.
+\end{important}
+
+\begin{important}
+If $f(x)$ is a polynomial and $a$ and $b$ are real numbers such that $f(a)$ and $f(b)$ have different signs, then there is a root of $f(x)$ between $a$ and $b$.
+\end{important}
+
+\begin{important}
+If a polynomial has no constant term, then 0 is a root of the polynomial.
+\end{important}
+
+\begin{important}
+If the coefficients of a polynomial all have the same sign, then the polynomial has no positive roots. If the coefficients of a polynomial are nonzero and alternate in sign, then the polynomial has no negative roots.
+\end{important}
+
+We applied the Fundamental Theorem of Algebra to various questions about graphs of polynomials, and also used it to prove the Identity Theorem for polynomials:
+
+\begin{important}
+Let $p_1(x)$ and $p_2(x)$ be polynomials of degree at most $n$. If $p_1(x) = p_2(x)$ for $n + 1$ distinct values of $x$, then $p_1(x) = p_2(x)$ for all $x$.
+\end{important}
+
+One common application of the Identity Theorem is:
+
+\begin{important}
+If $f(x)$ is a polynomial such that
+
+\[
+  f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0,
+\]
+
+and there are at least $n + 1$ different values of $x$ for which $f(x) = 0$, then $f(x) = 0$ for all values of $x$. That is, $a_n = a_{n-1} = a_{n-2} = \cdots = a_0 = 0$.
+\end{important}
+
+\SummaryTopic{Problem Solving Strategies}
+
+\begin{concept}[Concepts:]
+\AlgebraCalloutItem{If all the coefficients of a polynomial you must factor are divisible by the same integer (other than 1), then factor that integer out so you can work with a simpler polynomial.}
+\AlgebraCalloutItem{If a strategy gives you some information about a problem, but doesn't completely solve it, then try that strategy again in a slightly different way.}
+\AlgebraCalloutItem{We often start our hunt for rational roots by evaluating $f(-1), f(0)$, and $f(1)$, because these are easy to compute and the results may tell us where to continue our search.}
+\AlgebraCalloutItem{To prove a general mathematical statement, it's often helpful to work out a specific example of that statement, then build your general proof by following your example.}
+\end{concept}
+
+\begin{algebraextra}
+French mathematician \textbf{Adrien-Marie Legendre} proved that no polynomial (and no ratio of polynomials) gives a prime number as output for every integer input.
+\end{algebraextra}

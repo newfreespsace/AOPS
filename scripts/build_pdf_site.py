@@ -28,22 +28,36 @@ def main():
     parser.add_argument("release_url")
     args = parser.parse_args()
 
-    pdfs = sorted(pdf for pdf in args.pdf_directory.glob("*.pdf") if pdf.is_file())
+    pdfs = {
+        pdf.stem: pdf for pdf in args.pdf_directory.glob("*.pdf") if pdf.is_file()
+    }
     if not pdfs or not args.release_tag:
         parser.error("A published release tag and at least one PDF are required.")
+
+    books = sorted(slug for slug in pdfs if not slug.endswith("-en"))
+    orphaned = sorted(slug for slug in pdfs if slug.endswith("-en") and slug[:-3] not in pdfs)
+    if orphaned:
+        parser.error(f"Missing Chinese PDF for: {', '.join(orphaned)}")
 
     book_links = []
     pdf_directory = args.site_directory / "pdf"
     pdf_directory.mkdir(parents=True, exist_ok=True)
-    for pdf in pdfs:
+    for pdf in pdfs.values():
         copyfile(pdf, pdf_directory / pdf.name)
-        title = escape(book_title(pdf.stem))
-        href = f"./pdf/{quote(pdf.name)}"
+
+    for slug in books:
+        title = escape(book_title(slug))
+        links = []
+        for edition, label, language in ((slug, "中文版", "zh-CN"), (f"{slug}-en", "English", "en")):
+            if edition in pdfs:
+                href = f"./pdf/{quote(pdfs[edition].name)}"
+                links.append(
+                    f'<a href="{href}" hreflang="{language}" '
+                    f'aria-label="{title} · {label}">{label}</a>'
+                )
         book_links.append(
-            f'<li><a href="{href}" aria-label="阅读 PDF：{title}">'
-            f'<span class="book-title">{title}</span>'
-            '<span class="book-action">阅读 PDF <span aria-hidden="true">↗</span></span>'
-            "</a></li>"
+            f'<li><span class="book-title">{title}</span>'
+            f'<div class="book-actions">{"".join(links)}</div></li>'
         )
 
     template = Template((ROOT / "site" / "index.html").read_text(encoding="utf-8"))

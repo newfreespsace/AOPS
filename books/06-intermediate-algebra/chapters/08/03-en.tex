@@ -1,0 +1,445 @@
+% Printed pages 244–253 (source PDF pages 263–272).
+We began our discussion of Vieta’s Formulas in Section 4.2 by examining the relationship between the coefficients of a quadratic and the sum and product of the roots of the quadratic. In this section, we extend Vieta’s Formulas to all polynomials.
+
+\begin{algebraextra}
+\textbf{François Vieta} was a French mathematician in the late 1500’s who once noted, “There is no problem that cannot be solved.” He was likely inspired in this belief by his many mathematical successes, which were in part due to his being one of the first Europeans to use letters to represent unknown quantities in his published mathematics.
+\end{algebraextra}
+
+\Problems
+
+\begin{problem}{polyroot-ii-16}
+Let $f(x) = x^3 - 4x^2 + 15x - 7$, and let $p, q,$ and $r$ be the roots of $f(x)$.
+\begin{problemparts}
+  \item Why must $f(x) = (x - p)(x - q)(x - r)?$
+  \item Expand $(x - p)(x - q)(x - r)$.
+  \item Compare the result in (b) to $f(x) = x^3 - 4x^2 + 15x - 7$ to find $p + q + r$.
+  \item Find $pq + qr + rp$.
+  \item Find $pqr$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-17}
+Let $f(x) = c(x - p)(x - q)(x - r),$ where $c, p, q,$ and $r$ are constants.
+\begin{problemparts}
+  \item What are the roots of $f(x)$?
+  \item Expand the given expression for $f(x)$.
+  \item Suppose we write $f(x)$ in the form $f(x) = a_3x^3 + a_2x^2 + a_1x + a_0.$ Use your expansion in part (b) to write each of $a_3, a_2, a_1,$ and $a_0$ in terms of $c, p, q,$ and $r$.
+  \item Why must $p + q + r = -a_2/a_3$?
+  \item What is the product of the roots of $f(x)$ in terms of the coefficients of $f(x)$?
+  \item Express $pq + qr + rp$ in terms of the coefficients of $f(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-18}
+Let $p, q, r,$ and $s$ be the roots of $f(x) = 3x^4 + 2x^3 - 7x^2 + 9x - 10.$ Find $pqr + pqs + prs + qrs$.
+\end{problem}
+
+\begin{problem}{polyroot-ii-19}
+Let $f(x) = a_nx^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2} + \cdots + a_1x + a_0,$ and let the roots of the polynomial $f(x)$ be $r_1, r_2, r_3, \ldots, r_n$.
+\begin{problemparts}
+  \item Why can we also write $f(x)$ as $f(x) = a_n(x - r_1)(x - r_2)(x - r_3) \cdots (x - r_n)$?
+  \item When we expand the product in (a), what terms have $x^{n-1}$ in them? What is the coefficient of $x^{n-1}$ in the full expansion?
+  \item When we expand the product in (a), what is the coefficient of $x^{n-2}$?
+  \item When we expand the product in (a), what is the coefficient of $x^{n-3}$?
+  \item When we expand the product in (a), what is the constant term?
+  \item How are the coefficients of a polynomial related to its roots?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-20}
+Let $r, s,$ and $t$ be the solutions to the equation $3x^3 - 4x^2 + 5x + 7 = 0$.
+\begin{problemparts}
+  \item Find $r + s + t$.
+  \item Find $r^2 + s^2 + t^2$.
+  \item Find $\frac{1}{r} + \frac{1}{s} + \frac{1}{t}$.
+
+\end{problemparts}
+\end{problem}
+
+\begin{algebraextra}
+Vieta was well-positioned in the French government in the late 1500s. He was a favorite of King Henry IV, and the King relied on Vieta for a variety of mathematical matters. Vieta was so successful in decoding the messages of Henry IV's enemy, King Philip II of Spain, that Philip complained to the Pope that black magic was being used.
+\end{algebraextra}
+
+\begin{problem}{polyroot-ii-21}
+One of the roots of $x^3 + ax + b = 0$ is $1 + 2i$, where $a$ and $b$ are real numbers.
+\begin{problemparts}
+  \item Find the other nonreal root of the polynomial above.
+  \item Find the sum of the roots of the polynomial above.
+  \item Find $a$ and $b$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polyroot-ii-22}
+Evaluate $(2 - r)(2 - s)(2 - t)$ if $r, s,$ and $t$ are the roots of $f(x) = 2x^3 - 4x^2 + 3x - 9$.
+\end{problem}
+
+\begin{problem}{polyroot-ii-23}
+The polynomial $f(x) = x^4 + 6x^3 + ax^2 - 54x + c$ has four real roots $r_1, r_2, r_3,$ and $r_4$ such that $r_1 + r_2 = 0$ and $r_4 - r_3 = 4$. Find $a$ and $c$.
+\end{problem}
+
+\begin{problem}{polyroot-ii-24}
+The roots $r_1, r_2,$ and $r_3$ of $x^3 - 2x^2 - 11x + a = 0$ satisfy $r_1 + 2r_2 + 3r_3 = 0$. Find all possible values of $a$.
+\end{problem}
+
+\begin{solution}{polyroot-ii-16}[{
+Let $p, q,$ and $r$ be the roots of $f(x) = x^3 - 4x^2 + 15x - 7$. Determine the values of $p + q + r,$ $pq + qr + rp,$ and $pqr$.
+}]
+By the Factor Theorem, since $p, q,$ and $r$ are the roots of $f(x),$ we have
+
+\[
+  f(x) = x^3 - 4x^2 + 15x - 7 = k(x - p)(x - q)(x - r)
+\]
+
+for some constant $k$. The coefficient of the $x^3$ term of the expansion on the right must be 1, so $k = 1$. Expanding the right side then gives
+
+\[
+  x^3 - 4x^2 + 15x - 7 = x^3 - (p + q + r)x^2 + (pq + qr + rp)x - pqr.
+\]
+
+Since these polynomials are the same, each coefficient on the right must match the corresponding coefficient on the left, so we have
+
+\begin{align*}
+  p + q + r &= 4,\\
+  pq + qr + rp &= 15,\\
+  pqr &= 7.
+\end{align*}
+
+\end{solution}
+
+For a set of variables $x_1, x_2, \ldots, x_n,$ let $s_k$ denote the sum of all products of the $x_i$ taken $k$ at a time. So for example, for two variables $x_1$ and $x_2,$ we have $s_1 = x_1 + x_2$ and $s_2 = x_1x_2$. For three variables $x_1, x_2,$ and $x_3,$ we have
+
+\begin{align*}
+  s_1 &= x_1 + x_2 + x_3,\\
+  s_2 &= x_1x_2 + x_2x_3 + x_3x_1,\\
+  s_3 &= x_1x_2x_3.
+\end{align*}
+
+The expressions $s_1, s_2, \ldots, s_n$ are known as the \textbf{elementary symmetric polynomials} in the variables $x_1, x_2, \ldots, x_n$. We will call them \textbf{symmetric sums} for short. Problem 8.16 suggests a general relationship between the coefficients and the symmetric sums of the roots of a cubic polynomial.
+
+\begin{solution}{polyroot-ii-17}[{
+Let $f(x) = a_3x^3 + a_2x^2 + a_1x + a_0$, and let $p, q,$ and $r$ be the roots of $f(x)$. Find the symmetric sums of $p, q,$ and $r$ in terms of only $a_0, a_1, a_2,$ and $a_3$.
+}]
+Because $p, q,$ and $r$ are the roots of $f(x)$, we have
+
+\[
+  a_3x^3 + a_2x^2 + a_1x + a_0 = a_3(x - p)(x - q)(x - r)
+\]
+
+for all $x$. The $a_3$ on the right side ensures that the coefficient of $x^3$ on the right side matches the coefficient of $x^3$ on the left.
+
+Expanding the right side, we have
+
+\[
+  a_3x^3 + a_2x^2 + a_1x + a_0 = a_3x^3 - (a_3p + a_3q + a_3r)x^2 + (a_3pq + a_3qr + a_3rp)x - a_3pqr.
+\]
+
+Because these two polynomials are identical, their coefficients must be the same. Therefore, we have
+
+\begin{align*}
+  a_3 &= a_3,\\
+  a_2 &= -a_3(p + q + r),\\
+  a_1 &= a_3(pq + qr + rp),\\
+  a_0 &= -a_3pqr.
+\end{align*}
+
+Isolating a symmetric sum of $p, q,$ and $r$ in each of the last three equations gives us
+
+\begin{align*}
+  p + q + r &= -\frac{a_2}{a_3},\\
+  pq + qr + rp &= \frac{a_1}{a_3},\\
+  pqr &= -\frac{a_0}{a_3}.
+\end{align*}
+
+\end{solution}
+
+These look a lot like the relationships we found between the roots and coefficients of a quadratic. Let’s see what happens when we consider a quartic.
+
+\begin{solution}{polyroot-ii-18}[{
+Let $p, q, r,$ and $s$ be the roots of $f(x) = 3x^4 + 2x^3 - 7x^2 + 9x - 10$. Find $pqr + pqs + prs + qrs.$
+}]
+We use our work on cubics as a guide. Because $p, q, r,$ and $s$ are the roots of $f(x)$, and the leading coefficient of $f(x)$ is 3, we can write
+
+\[
+  f(x) = 3(x - p)(x - q)(x - r)(x - s).
+\]
+
+Each term in the expansion of the right side consists of the product of 3 and one term from each of the four linear factors. We seek expressions like $pqr$ in this expansion. Such terms will occur when we take $x$ from one linear factor, and take the constant from each of the other three factors. There are 4 factors from which to choose the $x,$ and these generate all four linear terms in the expansion of $f(x)$. Therefore, the coefficient of $x$ in the expansion is
+
+\[
+  3(-pqr - pqs - prs - qrs).
+\]
+
+The coefficient of $x$ in $f(x)$ is 9, so we have $3(-pqr - pqs - prs - qrs) = 9$. Dividing by $-3$ gives us $pqr + pqs + prs + qrs = -3.$
+
+\end{solution}
+
+We've found some relationships between coefficients of a polynomial and symmetric sums of the roots of the polynomials for quadratic, cubic, and quartic polynomials. This suggests we can find similar relationships between the roots and coefficients of any polynomial. Let's try.
+
+\begin{solution}{polyroot-ii-19}[{
+Let $f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0$, and let the roots of $f(x)$ be $r_1, r_2, r_3, \ldots, r_n$. Find the symmetric sums of the roots of $f(x)$ in terms of the coefficients of $f(x)$.
+}]
+Since the leading coefficient of $f(x)$ is $a_n$, and the roots are $r_1, r_2, \ldots, r_n$, we can write
+
+\[
+  a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0 = a_n (x - r_1) (x - r_2) (x - r_3) \cdots (x - r_n).
+\]
+
+When tackling quadratics and cubics, we expanded the product on the right side and equated the resulting coefficients in the expansion to the corresponding coefficients on the left side. However, our product with $n$ binomials is pretty intimidating to expand. To form each term in the expansion, we choose one of the terms in each binomial, and then take the product of all the chosen terms and the leading constant, $a_n$. The full expansion consists of the sum of all the possible products we can thus form.
+
+Let's see what terms appear in the expansion of
+
+\[
+  a_n (x - r_1) (x - r_2) (x - r_3) \cdots (x - r_n).
+\]
+
+When we choose $x$ from each of the binomials, we form the term $a_n x^n$. What about the rest of the terms in the expansion? Suppose we choose $-r_1$ from the first binomial and $x$ from the remaining $n-1$ binomials. Then, we form the term $-a_n r_1 x^{n-1}$. Similarly, we can form terms by choosing each $-r_i$ in turn, and choosing $x$ from the remaining $n-1$ binomials. All these terms together give us
+
+\[
+  -a_n r_1 x^{n-1} - a_n r_2 x^{n-1} - a_n r_3 x^{n-1} - \cdots - a_n r_n x^{n-1} = -a_n (r_1 + r_2 + \cdots + r_n) x^{n-1} = -a_n s_1 x^{n-1},
+\]
+
+where $s_1$ is the symmetric sum of the roots taken one at a time.
+
+Perhaps you see where this is going. Let's see what happens when we choose $-r_i$ from two of the binomials. If we choose $-r_1$ and $-r_2$ from the first two binomials and $x$ from the other $n-2$ binomials, we form the term $a_n r_1 r_2 x^{n-2}$. Continuing in this way, we choose every possible combination of two $r_i$ along with $x$ from the remaining $n-2$ binomials to give
+
+\begin{align*}
+  &a_n r_1 r_2 x^{n-2}+a_n r_1 r_3 x^{n-2}+a_n r_1 r_4 x^{n-2}
+    +\cdots+a_n r_{n-1}r_n x^{n-2}\\
+  &\qquad=a_n(r_1r_2+r_1r_3+\cdots+r_{n-1}r_n)x^{n-2}
+    =a_n s_2 x^{n-2},
+\end{align*}
+
+where $s_2$ is the symmetric sum of the roots taken two at a time.
+
+Similarly, if we choose all possible combinations of $k$ of the $-r_i$ and choose $x$ from the other $n-k$ binomials, we form the term $(-1)^k a_n s_k x^{n-k}$, where $s_k$ is the sum of the roots taken $k$ at a time. We have $(-1)^k$ because in each term we form by choosing $k$ of the $-r_i$, we multiply $k$ terms of the form $-r_i$. So, if $k$ is even, this product equals the product of the $k$ chosen roots, but if $k$ is odd, the product is the opposite of the product of the chosen roots.
+
+So, when we expand $f(x) = a_n (x - r_1) (x - r_2) (x - r_3) \cdots (x - r_n)$, we have
+
+\[
+  f(x) = a_n x^n - a_n s_1 x^{n-1} + a_n s_2 x^{n-2} + \cdots + (-1)^k a_n s_k x^{n-k} + \cdots + (-1)^{n-1} a_n s_{n-1} x + (-1)^n a_n s_n.
+\]
+
+Equating the coefficient of each term to the corresponding coefficient in
+
+\[
+  f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0
+\]
+
+gives us our desired relationship between the roots and coefficients of a polynomial:
+
+\begin{important}
+Let $f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0$, and let the roots of $f(x)$ be $r_1, r_2, \ldots, r_n$. Then, we have
+
+\begin{align*}
+  s_1 &= r_1+r_2+r_3+\cdots+r_n &&= -\frac{a_{n-1}}{a_n},\\
+  s_2 &= r_1r_2+r_1r_3+r_1r_4+\cdots+r_{n-1}r_n &&= \frac{a_{n-2}}{a_n},\\
+  s_3 &= r_1r_2r_3+r_1r_2r_4+\cdots+r_{n-2}r_{n-1}r_n &&= -\frac{a_{n-3}}{a_n},\\
+      &\qquad\vdots\\
+  s_n &= r_1r_2r_3\cdots r_n &&= (-1)^n\frac{a_0}{a_n},
+\end{align*}
+
+where each $s_k$ is the symmetric sum of the roots of $f(x)$ taken $k$ at a time. We call these equations \textbf{Vieta’s Formulas}.
+\end{important}
+
+\end{solution}
+
+Let’s put Vieta’s Formulas to work.
+
+\begin{solution}{polyroot-ii-20}[{
+Let $r, s,$ and $t$ be the solutions to the equation $3x^3 - 4x^2 + 5x + 7 = 0$.
+\begin{problemparts}
+  \item Find $r + s + t$.
+  \item Find $r^2 + s^2 + t^2$.
+  \item Find $\frac{1}{r} + \frac{1}{s} + \frac{1}{t}$.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item By Vieta, we have $r + s + t = -(-4)/3 = 4/3$.
+  \item We already have $r + s + t$, and we know that squaring $r + s + t$ will give us $r^2, s^2,$ and $t^2,$ so we expand $(r + s + t)^2 = (4/3)^2$ to find
+
+  \[
+    r^2 + s^2 + t^2 + 2rs + 2st + 2tr = \frac{16}{9}.
+  \]
+
+  We can isolate the sum of the squares by subtracting $2(rs + st + tr)$ from both sides:
+
+  \[
+    r^2 + s^2 + t^2 = \frac{16}{9} - 2(rs + st + tr).
+  \]
+
+  We recognize $rs + st + tr$ as the symmetric sum of the roots taken two at a time. By Vieta, we have $rs + st + tr = 5/3,$ so $r^2 + s^2 + t^2 = \frac{16}{9} - 2 \cdot \frac{5}{3} = -\frac{14}{9}.$
+  \item Writing the fractions with a common denominator, we get a ratio of symmetric sums we can evaluate with Vieta’s Formulas:
+
+  \[
+    \frac{1}{r} + \frac{1}{s} + \frac{1}{t} = \frac{st + tr + rs}{rst} = \frac{\frac{5}{3}}{- \frac{7}{3}} = - \frac{5}{7}
+  \]
+
+\end{problemparts}
+\end{solution}
+
+A \textbf{symmetric expression} in multiple variables is an expression that is unchanged if any two of the variables are swapped. For example, $p^2 r^2 + r^2 q^2 + q^2 p^2$ is symmetric because swapping any two of the variables results in the same expression. The last two parts of Problem 8.20 are examples of writing symmetric expressions in terms of elementary symmetric polynomials (that is, symmetric sums).
+
+\begin{important}
+We can think of elementary symmetric polynomials as building blocks because any symmetric polynomial can be built from them.
+\end{important}
+
+You’ll have more practice building symmetric polynomials from symmetric sums as Exercises. Now, we use Vieta’s Formulas as a problem solving tool to tackle a few more challenging polynomial problems.
+
+\begin{solution}{polyroot-ii-21}[{
+One of the roots of $x^3 + ax + b = 0$ is $1 + 2i$, where $a$ and $b$ are real numbers. Find $a$ and $b$.
+}]
+Since the coefficients of the cubic are real, one of the other roots must be the conjugate of $1 + 2i$, which is $1 - 2i$. Letting the third root be $r$, Vieta’s Formulas give us $r + (1 + 2i) + (1 - 2i) = 0$, because the coefficient of $x^2$ in $x^3 + ax + b$ is $0$. Therefore, the third root must be $r = -[(1 + 2i) + (1 - 2i)] = -2$.
+
+Now, by Vieta, we know each of the following:
+
+\begin{align*}
+  a &= (-2)(1 + 2i) + (-2)(1 - 2i) + (1 + 2i)(1 - 2i) = 1,\\
+  b &= -(-2)(1 + 2i)(1 - 2i) = 10.
+\end{align*}
+
+So, the polynomial is $x^3 + x + 10$. (We could also have found the polynomial by finding the quadratic with $1 + 2i$ and $1 - 2i$ as roots, and then multiplying this quadratic by $x + 2$.)
+\end{solution}
+
+\begin{solution}{polyroot-ii-22}[{
+Evaluate $(2 - r)(2 - s)(2 - t)$ if $r, s,$ and $t$ are the roots of $f(x) = 2x^3 - 4x^2 + 3x - 9.$
+}]
+\emph{Solution 1: Vieta.} When we expand the desired expression, symmetric sums pop out:
+
+\begin{align*}
+  (2 - r)(2 - s)(2 - t) &= (4 - 2(r + s) + rs)(2 - t)\\
+  &= 4(2 - t) - 2(r + s)(2 - t) + rs(2 - t)\\
+  &= 8 - 4t - 4r + 2rt - 4s + 2st + 2rs - rst\\
+  &= 8 - 4(r + s + t) + 2(rt + st + rs) - rst.
+\end{align*}
+
+From Vieta’s Formulas, we have $r + s + t = -(-4)/2 = 2$, $rt + st + rs = 3/2$, and $rst = -(-9)/2 = 9/2$. Therefore, we have
+
+\[
+  (2 - r)(2 - s)(2 - t) = 8 - 4(r + s + t) + 2(rt + st + rs) - rst = 8 - 8 + 3 - \frac{9}{2} = - \frac{3}{2}.
+\]
+
+\emph{Solution 2: Recognize the desired expression.} The desired expression looks a lot like the factored form of the polynomial. Because the coefficient of the leading term of $f(x)$ is 2, we have
+
+\[
+  f(x) = 2x^3 - 4x^2 + 3x - 9 = 2(x - r)(x - s)(x - t),
+\]
+
+where $r, s,$ and $t$ are the roots of $f(x)$. Letting $x = 2$ gives us the desired expression on the far right, and we have
+
+\[
+  2(2 - r)(2 - s)(2 - t) = f(2) = 2 \cdot 2^3 - 4 \cdot 2^2 + 3 \cdot 2 - 9 = -3.
+\]
+
+Therefore, we have $(2-r)(2-s)(2-t)=-3/2$.
+\end{solution}
+
+In each of the previous two problems, we have suggested solutions or significant steps that don't require Vieta's Formulas, in addition to providing approaches that use Vieta's Formulas.
+
+\begin{warning}
+While Vieta's Formulas are often very useful, don't forget about the many other tools we have for working with polynomials.
+\end{warning}
+
+\begin{solution}{polyroot-ii-23}
+We have a problem involving the roots and coefficients of a polynomial, so we try using Vieta. We have information about the sum of two roots, so we start by focusing on the sum of all four roots. Vieta's Formulas tell us
+
+\[
+  r_1 + r_2 + r_3 + r_4 = -6.
+\]
+
+Since $r_1 + r_2 = 0,$ we have $r_3 + r_4 = -6.$ Adding this to $r_4 - r_3 = 4$ gives us $2r_4 = -2,$ so $r_4 = -1$ and $r_3 = -5.$ However, we don't know $r_1$ and $r_2,$ so how do we find $a$ and $c$?
+
+\begin{concept}
+When stuck on a problem, look for information you haven't used yet.
+\end{concept}
+
+We haven't used the fact that the coefficient of $x$ is $-54,$ so we focus on that. Vieta's Formulas give us
+
+\[
+  r_1r_2r_3 + r_1r_2r_4 + r_1r_3r_4 + r_2r_3r_4 = 54.
+\]
+
+Since $r_2 = -r_1,$ $r_4 = -1,$ and $r_3 = -5,$ we have
+
+\[
+  5r_1^2 + r_1^2 + 5r_1 - 5r_1 = 54,
+\]
+
+so $r_1^2 = 9,$ which means $r_1$ and $r_2$ are 3 and $-3.$ (It doesn't matter which is which.) Letting $r_1$ be 3 and $r_2$ be $-3,$ we can now use Vieta's Formulas to compute
+
+\[
+  a = r_1r_2 + r_1r_3 + r_1r_4 + r_2r_3 + r_2r_4 + r_3r_4 = -4
+\]
+
+and $c = r_1r_2r_3r_4 = -45.$ Note that we could have used a little clever factorization, together with the fact that $r_1 + r_2 = 0,$ to compute $a$ more quickly:
+
+\begin{align*}
+  a &= r_1r_2 + r_1r_3 + r_1r_4 + r_2r_3 + r_2r_4 + r_3r_4\\
+  &= r_1r_2 + r_1(r_3 + r_4) + r_2(r_3 + r_4) + r_3r_4\\
+  &= r_1r_2 + (r_1 + r_2)(r_3 + r_4) + r_3r_4 = -9 + (0)(-6) + 5 = -4.
+\end{align*}
+
+\end{solution}
+
+\begin{concept}
+Many problems can be solved by using Vieta’s Formulas in conjunction with given information about the roots or coefficients of polynomials.
+\end{concept}
+
+\begin{solution}{polyroot-ii-24}[{
+The roots $r_1, r_2$, and $r_3$ of $x^3 - 2x^2 - 11x + a = 0$ satisfy $r_1 + 2r_2 + 3r_3 = 0$. Find all possible values of $a$.
+}]
+Vieta’s Formulas give us several equations involving the roots of the polynomial. Combining these with $r_1 + 2r_2 + 3r_3 = 0$ gives us the system
+
+\begin{align*}
+  r_1 + 2r_2 + 3r_3 &= 0,\\
+  r_1 + r_2 + r_3 &= 2,\\
+  r_1r_2 + r_1r_3 + r_2r_3 &= -11,\\
+  r_1r_2r_3 &= -a.
+\end{align*}
+
+Yikes! Four equations, four variables, and only two of the equations are linear. Let’s try to solve the first three equations for $r_1, r_2$, and $r_3$, and then use the result to find $a$.
+
+Subtracting the second equation from the first eliminates $r_1$ and gives $r_2 + 2r_3 = -2$. So, we have $r_2 = -2 - 2r_3$. We can also write $r_1$ in terms of $r_3$ by subtracting twice the second equation from the first. This gives us $-r_1 + r_3 = -4$, so $r_1 = 4 + r_3$. Substituting these expressions for $r_1$ and $r_2$ into the third equation gives us an equation with only $r_3$,
+
+\[
+  (4 + r_3)(-2 - 2r_3) + (4 + r_3)(r_3) + (-2 - 2r_3)(r_3) = -11.
+\]
+
+Simplifying this equation gives us $3r_3^2 + 8r_3 - 3 = 0$. Factoring the quadratic gives $(r_3 + 3)(3r_3 - 1)$, so $r_3 = 1/3$ or $r_3 = -3$. When $r_3 = 1/3$, we have $r_1 = 13/3$, $r_2 = -8/3$ and $a = -r_1r_2r_3 = 104/27$. When $r_3 = -3$, we have $r_1 = 1$, $r_2 = 4$, and $a = -r_1r_2r_3 = 12$.
+\end{solution}
+
+The key step in solving the unusual system of equations we faced in Problem 8.24 was solving for $r_1$ and $r_2$ in terms of $r_3$. This allowed us to create an equation with one variable, which we could then solve for that variable.
+
+\begin{concept}
+One useful approach when solving a system of equations is to solve for all but one of the variables in terms of the remaining variable. Then, use substitution to create an equation involving only this final variable.
+\end{concept}
+
+\Exercises
+
+\begin{exercise}
+Find the product of the roots of $3x^3 - 7x^2 + 2x - 6 = 0$.
+\end{exercise}
+
+\begin{exercise}
+Let $p(x) = x^3 - 5x^2 + 12x - 19$ have roots $a, b$, and $c$. Find the value of $\frac{1}{ab} + \frac{1}{bc} + \frac{1}{ca}$.
+\end{exercise}
+
+\begin{exercise}
+If two factors of $x^3 - t_1x + t_2$ are $x + 2$ and $x - 1$, find the roots of $x^2 - t_1x + t_2$.
+\end{exercise}
+
+\begin{exercise}
+Let $a$ and $b$ be real numbers, such that one of the roots of $x^3 + ax^2 - 4x + b = 0$ is $1 + i$. Find the other two roots.
+\end{exercise}
+
+\begin{exercise}
+Find $(2 + r)(2 + s)(2 + t)(2 + u)$ if $r, s, t,$ and $u$ are the roots of $f(x) = 3x^4 - x^3 + 2x^2 + 7x + 2$.
+\end{exercise}
+
+\begin{exercise}
+Find the two values of $k$ for which $2x^3 - 9x^2 + 12x - k$ has a double root. \ProblemSource{ARML}
+\end{exercise}
+
+\begin{exercise}*
+For certain real values of $a, b, c,$ and $d,$ the equation $x^4 + ax^3 + bx^2 + cx + d = 0$ has four nonreal roots. The product of two of these roots is $13 + i$ and the sum of the other two roots is $3 + 4i$. Find $b$. \ProblemSource{AIME}
+\end{exercise}

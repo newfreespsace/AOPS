@@ -1,0 +1,186 @@
+% Printed pages 39–43 (source PDF pages 58–62).
+
+\label{sec:composition}
+
+Sometimes we want to hook two (or more) machines together, taking the output from one machine and putting it into another. When we connect functions together like this, we are performing a \textbf{composition} of the functions. For example, the expression $f(g(x))$ means we put our input $x$ into function $g$, and then take the output, $g(x)$, and put that into function $f$. A composition of functions is also sometimes indicated with the symbol $\circ$. For example, when we write $h = f \circ g$, we define the function $h$ such that $h(x) = f(g(x))$.
+
+
+\Problems
+
+\begin{problem}{chapter02-problem-13}
+Suppose $f(x) = 3x + 7$ and $g(x) = 2\sqrt{x - 3}$.
+\begin{problemparts}
+  \item Find $f(g(3))$ and $g(f(3))$.
+  \item Find $a$ if $f(g(a)) = 25$.
+  \item Is $g(f(-7))$ defined? Why or why not?
+  \item Suppose that $h = g \circ f$. What is the domain of $h$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-14}
+\begin{problemparts}
+  \item Let $h(x) = f(g(x))$, where $f$ and $g$ are functions, and suppose $h(x)$ is defined for all values of $x$ in the domain of $g$. Explain why the range of $g$ must be part of the domain of $f$.
+  \item Again, let $h(x) = f(g(x))$, where $f$ and $g$ are functions. Suppose every value in the range of $g$ is in the domain of $f$. Must the domain of $h$ be the same as the domain of $g$?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-15}
+Let $f(a) = a - 2$ and $F(a, b) = b^2 + a$.
+\begin{problemparts}
+  \item Compute $f(4)$.
+  \item Find $F(3, f(4))$. \ProblemSource{AHSME}
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-16}
+\begin{problemparts}
+  \item Let $f(x) = 3x - 1$. Find $f(f(x))$ and $f(f(f(x)))$.
+  \item Suppose $g(x) = ax + b$, where $a$ and $b$ are real constants. Find all possible pairs $(a, b)$ such that $g(g(x)) = 9x + 28$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-17}
+Let $f(x) = \sqrt{x}$ and $g(x) = x^2$. Is it true that $f(g(x))$ and $g(f(x))$ are the same function? Why or why not?
+
+\end{problem}
+
+\begin{solution}{chapter02-problem-13}
+\leavevmode
+\begin{problemparts}
+  \item We have $g(3) = 2\sqrt{3 - 3} = 0$, so $f(g(3)) = f(0) = 3(0) + 7 = 7$. Similarly, we have $f(3) = 3(3) + 7 = 16$, so $g(f(3)) = g(16) = 2\sqrt{16 - 3} = 2\sqrt{13}$. Notice that $f(g(3)) \neq g(f(3))$.
+
+\begin{warning}
+If $f(x)$ and $g(x)$ are functions, then the functions $f(g(x))$ and $g(f(x))$ are not necessarily the same function.
+\end{warning}
+  \item We have
+
+\[
+  f(g(a)) = f(2\sqrt{a - 3}) = 3(2\sqrt{a - 3}) + 7 = 6\sqrt{a - 3} + 7
+\]
+
+so $f(g(a)) = 25$ means
+
+\[
+  6\sqrt{a - 3} + 7 = 25.
+\]
+
+Subtracting 7 from both sides and then dividing both sides by 6 gives $\sqrt{a - 3} = 3$. Squaring both sides gives us $a - 3 = 9$, so $a = 12$. Checking our answer, we find $f(g(12)) = f(6) = 25$, as expected.
+  \item We have $f(-7) = 3(-7) + 7 = -14$, so $g(f(-7)) = g(-14)$. However, the value $-14$ is not in the domain of $g$. Since $g(-14)$ is not defined, $g(f(-7))$ is not defined.
+  \item Since $h(x) = g(f(x))$, in order for $x$ to be in the domain of $h$, both $f(x)$ and $g(f(x))$ must be defined. The domain of $f$ is all real numbers; however, as we saw in the previous part, $g(f(x))$ is not defined for all real values of $x$.
+
+In order for $g(f(x))$ to be defined, the value of $f(x)$ must be in the domain of $g$. The domain of $g$ is $[3, +\infty)$. Therefore, in order for $g(f(x))$ to be defined, we must have $f(x) \geq 3$. So, we must have $3x + 7 \geq 3$, which gives us $x \geq -4/3$. For all values of $x$ such that $x \geq -4/3$, the expression $g(f(x))$ is defined. For any value of $x$ less than $-4/3$, the expression $g(f(x))$ is not defined. Therefore, the domain of $h$ is $[-4/3, +\infty)$.
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{chapter02-problem-14}
+\leavevmode
+\begin{problemparts}
+  \item Since $h(x) = f(g(x))$ and $h(x)$ is defined for all values of $x$ in the domain of $g$, the expression $f(g(x))$ must be defined for all values of $x$ in the domain of $g$. Because $f(g(x))$ is defined, the value of $g(x)$ is in the domain of $f$. So, every number in the range of $g$ must be in the domain of $f$.
+  \item The expression $f(g(x))$ is not defined if $g(x)$ is not defined. Therefore, all values in the domain of $h$ must be in the domain of $g$. Conversely, if $x$ is in the domain of $g$, then $g(x)$ is defined. Furthermore, we are given that every value in the range of $g$ is in the domain of $f$, so $f(g(x))$ is defined for all $x$ in the domain of $g$. Therefore, every value in the domain of $g$ is in the domain of $h$. Since every value in the domain of $g$ is in the domain of $h$, and vice versa, we conclude that the domain of $h$ is the same as the domain of $g$.
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{chapter02-problem-15}[{If $f(a) = a - 2$ and $F(a, b) = b^2 + a$, find the value of $F(3, f(4))$. \ProblemSource{AHSME}
+}]
+We note that $f(4) = 4 - 2 = 2$, so
+
+\[
+  F(3, f(4)) = F(3, 2) = 2^2 + 3 = 7.
+\]
+
+\end{solution}
+
+Although the expression $F(3, f(4))$ looks a little intimidating, the process of evaluating it is just simple plug-and-chug arithmetic.
+
+\begin{warning}
+Don’t be intimidated by notation. Often the notation is a fancy way of representing very simple ideas.
+\end{warning}
+
+We’ll see the value of notation as we move to more complicated problems throughout this book. However, we’ll usually introduce notation with simple problems like Problem 2.15 so you can get used to the notation before using it on harder problems.
+
+
+\begin{solution}{chapter02-problem-16}
+\leavevmode
+\begin{problemparts}
+  \item We have
+
+\[
+  f(f(x)) = f(3x - 1) = 3(3x - 1) - 1 = 9x - 4.
+\]
+
+We can now use this result to find $f(f(f(x)))$:
+
+\[
+  f(f(f(x))) = f([f(f(x))]) = f(9x - 4) = 3(9x - 4) - 1 = 27x - 13.
+\]
+  \item In order to find $a$ and $b$, we first need an expression for $g(g(x))$. We have
+
+\[
+  g(g(x)) = g(ax + b) = a(ax + b) + b = a^2x + ab + b.
+\]
+
+So, our equation $g(g(x)) = 9x + 28$ is now $a^2x + ab + b = 9x + 28$. In order for this equation to be true for all values of $x$, the coefficient of $x$ on both sides must be the same and the constant terms on both sides must be the same. Therefore, we have the system of equations
+
+\[
+  a^2 = 9,
+\]
+
+
+\[
+  ab + b = 28.
+\]
+
+From $a^2 = 9$, we have $a = \pm 3$. Letting $a = 3$ in the second equation gives $b = 7$ and letting $a = -3$ in the second equation gives $b = -14$. So, our two possible pairs are $(a, b) = (3, 7)$ and $(a, b) = (-3, -14)$.
+\end{problemparts}
+\end{solution}
+
+We have a special notation for repeatedly feeding the output of a function back into the function itself. In this text, we write $f^2(x)$ to mean $f(f(x))$. Likewise, $f^n(x)$ refers to applying the function $f(x)$ exactly $n$ times; for example, $f^5(x) = f(f(f(f(f(x)))))$.
+
+\begin{warning}
+Some sources use $f^2(x)$ to mean $f(x) \cdot f(x)$ instead of $f(f(x))$. Likewise, $f^n(x)$ is sometimes used to denote $[f(x)]^n$. You’ll often have to determine by context whether $f^n(x)$ refers to a function applied $n$ times, or to a function raised to the $n^{th}$ power.
+\end{warning}
+
+
+\begin{solution}{chapter02-problem-17}
+At first glance, we might be tempted to reason as follows:
+
+\begin{bogussolution}
+We have $f(g(x)) = \sqrt{x^2} = x$ and $g(f(x)) = (\sqrt{x})^2 = x$, so $f(g(x))$ and $g(f(x))$ are the same.
+\end{bogussolution}
+
+This Bogus Solution contains two significant errors. First, the domain of $f$ is all nonnegative numbers, so the domain of $g(f(x))$ is all nonnegative numbers. However, because the domain of $g$ is all reals while the range of $g$ is all nonnegative numbers, the expression $f(g(x))$ is defined for all real $x$. Therefore, the domain of $f(g(x))$ is all real numbers. So, the two functions $g(f(x))$ and $f(g(x))$ have different domains, which means that the functions are not the same. For example, $g(f(-1))$ is undefined, but $f(g(-1)) = f(1) = 1$.
+
+The other error occurs when we write $\sqrt{x^2} = x$. This statement is only true if $x \ge 0$. If $x < 0$, then we have $\sqrt{x^2} = -x$. So, it is not true that $f(g(x)) = x$ for all $x$. If $x \ge 0$, then $f(g(x)) = x$, and if $x < 0$, then $f(g(x)) = -x$. We can capture both of these by writing $f(g(x)) = |x|$.
+
+\end{solution}
+
+\Exercises
+
+\begin{exercise}[chapter02-ex-2.3.1]
+Check the answer to part (b) of Problem 2.16 by evaluating $g(g(x))$ for $g(x) = 3x + 7$ and for $g(x) = -3x - 14$.
+
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.3.2]
+Let $f(x) = x^2 - 2x$ and $g(x) = \sqrt{1-x}$.
+\begin{problemparts}
+  \item Find $f(g(x))$.
+  \item Find the domain of $f(g(x))$.
+  \item Is $g(f(-2))$ defined? Why or why not?
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.3.3]
+Are both $f(f^2(x))$ and $f^2(f(x))$ the same as $f^3(x)$?
+
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.3.4]
+Let $a$ be a constant, and let $f(x) = ax$. Find an expression for $f^n(x)$ in terms of $a$ and $n$, where $n$ is a positive integer.
+
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.3.5]
+Suppose $h, f,$ and $g$ are functions such that $h(x) = f(g(x))$. If $(3,0)$ is the only $x$-intercept of the graph of $g$, then can we determine the $x$-intercept or $y$-intercept of $h$?
+
+\end{exercise}

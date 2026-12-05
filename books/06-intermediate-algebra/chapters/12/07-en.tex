@@ -1,0 +1,56 @@
+% Printed pages 406–408 (source PDF pages 425–427).
+In this chapter, we covered many strategies for proving that certain inequalities are always true, or that these inequalities are true under specific conditions.
+
+Many inequalities can be proved by using basic inequality manipulations.
+\begin{warning}
+Pay special attention to whether or not the variables can be negative in inequalities you wish to prove. Some common inequality manipulations are only valid if the variables are always positive.
+\end{warning}
+
+Three powerful tools for proving inequalities are:
+\begin{itemize}
+ \item The \textbf{Trivial Inequality}. If $x$ is a real number, then $x^2\ge0$. Equality holds if and only if $x=0$.
+ \item The \textbf{AM-GM Inequality}. The arithmetic mean of any $n$ nonnegative numbers is greater than or equal to the geometric mean of the numbers. That is, if $a_1,a_2,\ldots,a_n$ are nonnegative, then
+ \[
+   \frac{a_1+a_2+\cdots+a_n}{n}\ge\sqrt[n]{a_1a_2\cdots a_n}.
+ \]
+ Equality holds if and only if all $a_i$ are equal.
+ \item The \textbf{Cauchy-Schwarz Inequality}. For any two sequences of $n$ real numbers $a_1,a_2,\ldots,a_n$ and $b_1,b_2,\ldots,b_n$, we have
+ \[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+   \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+ \]
+ Equality occurs if and only if either $a_i=0$ for all $i$, or there exists a constant $t$ such that $b_i=ta_i$ for all $i$.
+\end{itemize}
+
+We then used these strategies to solve maximization and minimization problems:
+\begin{important}
+Maximization and minimization problems are two-part problems. We must show that the maximum or minimum value is attainable, and that no better value (no higher for maximization, no lower for minimization) can be attained.
+\end{important}
+
+\SummaryTopic{Problem Solving Strategies}
+
+We encountered so many useful strategies in this chapter, that we split the concepts summary into inequality-specific strategies and general strategies.
+
+\begin{concept}
+Useful general strategies discussed in this chapter include:
+\AlgebraCalloutItem{When stuck on a problem, focus on why you are stuck, and try to find ways to remove that obstacle.}
+\AlgebraCalloutItem{If a problem is given in terms of gigantic numbers, it’s often useful to replace those numbers with variables.}
+\AlgebraCalloutItem{Dealing with reciprocals of complicated fractions is often nicer than dealing with the original fractions.}
+\AlgebraCalloutItem{Don’t treat every problem as if it is brand-new. Try to relate problems or parts of problems to other problems you already know how to do.}
+\AlgebraCalloutItem{When stuck on a problem involving quadratics, try completing the square.}
+\end{concept}
+
+\begin{concept}
+Useful inequality strategies discussed in this chapter include:
+\AlgebraCalloutItem{Keep your eye on the ball! Don’t just blindly manipulate inequalities—try to make sure you’re moving in the right direction.}
+\AlgebraCalloutItem{When possible, testing numbers that fit an inequality problem can help you get started with a solution.}
+\AlgebraCalloutItem{Working backwards is a very powerful method for proving inequalities.}
+\AlgebraCalloutItem{We can sometimes prove a complicated inequality by proving simpler inequalities that can be combined to give us the desired complicated one.}
+\AlgebraCalloutItem{Some equations can be solved by viewing them as the equality case of a nonstrict inequality. We can then use the equality condition of the inequality to find the solutions to the equation.}
+\AlgebraCalloutItem{When trying to prove an inequality involving nonnegative expressions that have a constant sum or product, consider using AM-GM.}
+\AlgebraCalloutItem{Focus on one side of an inequality and the other will often fall into place.}
+\AlgebraCalloutItem{It’s often necessary to manipulate a desired inequality into a form for which tools like AM-GM apply. Factor! Expand! Regroup terms!}
+\AlgebraCalloutItem{If an inequality involves a sum of squares or a product of two sums with the same number of terms, try using the Cauchy-Schwarz Inequality to prove it.}
+\AlgebraCalloutItem{Some inequalities result from setting variables or even entire sequences of variables equal to carefully chosen constants, and then applying known inequalities to those variables or sequences.}
+\AlgebraCalloutItem{Cauchy can help us prove inequalities that have a sum of fractions on the greater side. To try using Cauchy on such an inequality, let the sum of the fractions be one sum of squares, and the sum of the denominators be the other sum of squares.}
+\end{concept}

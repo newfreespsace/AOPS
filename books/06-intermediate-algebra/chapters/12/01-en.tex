@@ -1,0 +1,303 @@
+% Printed pages 371–378 (source PDF pages 390–397).
+We'll sometimes impose certain conditions on the variables in an inequality we wish to prove, and we'll occasionally use a shorthand for writing some of these conditions. For example, rather than writing, “$a>0$, $b>0$, and $c>0$,” we can write “$a,b,c>0$.” Similarly, we can write $0<w,x,y,z<1$ to indicate that $w$, $x$, $y$, and $z$ are all between 0 and 1.
+
+\Problems
+
+\begin{problem}{ineq-01}
+Suppose that $\dfrac ab>\dfrac cd$ and we wish to prove that $\dfrac{a+b}{b}>\dfrac{c+d}{d}$.
+\begin{problemparts}
+  \item Suppose we start with, “We multiply $\dfrac ab>\dfrac cd$ by $bd$ to get $ad>bc$.” Why is this invalid?
+  \item Prove that $\dfrac{a+b}{b}>\dfrac{c+d}{d}$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-02}
+In this problem, we show that if $a\ge b$ and $c\ge d$, then $ac+bd\ge ad+bc$.
+\begin{problemparts}
+  \item Move all the terms of $ac+bd\ge ad+bc$ to one side and factor the result.
+  \item Explain why the inequality you produced in part (a) must be true if $a\ge b$ and $c\ge d$.
+  \item In parts (a) and (b), we worked backwards to figure out why $ac+bd\ge ad+bc$. Write a complete solution forwards, starting with $a\ge b$ and $c\ge d$ and ending with $ac+bd\ge ad+bc$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-03}
+\begin{problemparts}
+  \item Find some positive numbers $a$, $b$, $c$, and $d$ such that $\dfrac ab<\dfrac cd<1$.
+  \item Arrange the quantities $\dfrac ba$, $\dfrac dc$, $\dfrac{bd}{ac}$, and 1 from greatest to least according to your values from part (a).
+  \item Show that the ordering found in part (b) is the same for all positive numbers $a$, $b$, $c$, and $d$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-04}
+In this problem, we will determine which is greater, $\dfrac{445721}{9902923}$ or $\dfrac{445725}{9902927}$.
+\begin{problemparts}
+  \item Prove that if $b>a>0$ and $x>0$, then $\dfrac ab<\dfrac{a+x}{b+x}$.
+  \item Without using a calculator or computer, determine which is greater, $\dfrac{445721}{9902923}$ or $\dfrac{445725}{9902927}$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-05}
+Let $0<x,y\le c$. Prove that $\dfrac{x+y}{1+\frac{xy}{c^2}}\le c$.
+\end{problem}
+
+\begin{problem}{ineq-06}
+Show that if $0<a<c$ and $0<b<d$, then $\dfrac{ab}{a+b}<\dfrac{cd}{c+d}$.
+\end{problem}
+
+\begin{solution}{ineq-01}[{Suppose that $\dfrac ab>\dfrac cd$. Show that $\dfrac{a+b}{b}>\dfrac{c+d}{d}$.}]
+What's wrong with this solution:
+
+\begin{bogussolution}
+Multiplying both sides of $\frac ab>\frac cd$ by $bd$ gives us $ad>bc$. Adding $bd$ to both sides gives us $ad+bd>bc+bd$. Factoring both sides gives $d(a+b)>b(c+d)$. Dividing both sides by $b$ gives $\frac db(a+b)>c+d$, and dividing both sides by $d$ gives the desired $\frac{a+b}{b}>\frac{c+d}{d}$.
+\end{bogussolution}
+
+Our first step, multiplying $\frac ab>\frac cd$ by $bd$ to get $ad>bc$, is only valid if $bd$ is positive. But we aren't guaranteed that this is the case; if $bd$ is negative, then multiplying $\frac ab>\frac cd$ by $bd$ produces $ad<bc$. Each of our divisions have similar difficulties, as well.
+
+\begin{warning}
+Pay special attention to whether or not the variables can be negative in inequalities you wish to prove. Some common inequality manipulations are only valid if the variables are positive.
+\end{warning}
+
+We could fix our Bogus Solution with some casework, but instead, let's look for manipulations that don't depend on the signs of the variables.
+
+Comparing the left side of the inequality we are given, $a/b$, to the left side of the inequality we want to prove, $(a+b)/b$, we see a very simple relationship:
+\[
+  \frac ab+1=\frac{a+b}{b}.
+\]
+So, we add 1 to both sides of $\frac ab>\frac cd$, which gives us $\frac ab+1>\frac cd+1$. Writing each side of the inequality with a common denominator gives the desired $\frac{a+b}{b}>\frac{c+d}{d}$.
+\end{solution}
+
+\begin{concept}
+Look for ways to manipulate one side of a given inequality to match the corresponding side of the desired inequality. Sometimes simple manipulations will be enough to prove the desired inequality.
+\end{concept}
+
+\begin{solution}{ineq-02}[{Show that if $a\ge b$ and $c\ge d$, then $ac+bd\ge ad+bc$.}]
+What's wrong with starting as follows:
+
+\begin{bogussolution}
+We need an $ac$ and a $bd$, so we start by multiplying $a\ge b$ by $c\ge d$ to get $ac\ge bd$.
+\end{bogussolution}
+
+This is bad for two reasons. First, it doesn't get us any closer to what we want to prove, since $ac\ge bd$ has $bd$ on the lesser side, but the desired inequality has $bd$ on the greater side. Even subtracting $bd$ from both sides doesn't help, since that gives $ac-bd\ge0$, which is quite different from the $ac+bd$ we want on the larger side.
+
+\begin{concept}
+Keep your eye on the ball! Don't just blindly manipulate inequalities---try to make sure you're moving in the right direction.
+\end{concept}
+
+Even worse than the fact that we're moving in the wrong direction is the fact that the step “multiplying $a\ge b$ by $c\ge d$ gives $ac\ge bd$” is just plain invalid. What if $a=2$, $b=-1$, $c=-3$, and $d=-4$? Then, we have $ac<bd$, not $ac\ge bd$.
+
+\begin{warning}
+If $a$, $b$, $c$, and $d$ can be any real numbers, then we cannot multiply $a\ge b$ by $c\ge d$ to get $ac\ge bd$. If $a$, $b$, $c$, and $d$ are positive, then this manipulation is valid.
+\end{warning}
+
+So, back to the drawing board. We might note that we need $ac$ on the larger side and $bc$ on the smaller, so we could try multiplying $a\ge b$ by $c$ to give $ac\ge bc$. But that's invalid too! Since $c$ might be negative, we can't say that $ac\ge bc$. Now, we seem stuck. There are two ways we might proceed from here:
+
+\emph{Solution 1: Focus on why we are stuck.} We are stuck because every time we try multiplying inequalities, we run into the problem of possibly multiplying by a negative number. So, we try to find a way to multiply inequalities such that we are guaranteed to multiply by a nonnegative number.
+
+\begin{concept}
+When stuck on a problem, focus on why you are stuck, and try to find ways to remove that obstacle.
+\end{concept}
+
+We can turn our given inequalities into ones involving nonnegative expressions by subtracting $b$ from $a\ge b$ and subtracting $d$ from $c\ge d$. This gives us $a-b\ge0$ and $c-d\ge0$. Aha! Nonnegative numbers. The product of nonnegative expressions $a-b$ and $c-d$ must be nonnegative, and it will produce all the products in our desired inequality. We therefore have $(a-b)(c-d)\ge0$. Expanding the left side gives $ac-ad-bc+bd\ge0$, and rearranging gives the desired $ac+bd\ge ad+bc$.
+
+\emph{Solution 2: Work backwards.} We're stuck going forwards, so we try manipulating the desired inequality to produce an inequality we know how to prove.
+
+\begin{concept}
+Working backwards is a very powerful method for proving inequalities.
+\end{concept}
+
+We start by moving everything to one side, which gives us $ac+bd-ad-bc\ge0$. We see pairs of terms we can factor, so we try factoring, which gives us $c(a-b)+d(b-a)\ge0$. Aha! We can factor some more. We have
+\[
+  c(a-b)+d(b-a)=c(a-b)-d(a-b)=(c-d)(a-b),
+\]
+so our desired inequality is now $(c-d)(a-b)\ge0$. Now, we see the path to a solution. The given inequalities $a\ge b$ and $c\ge d$ give us $a-b\ge0$ and $c-d\ge0$, and multiplying these gives us $(c-d)(a-b)\ge0$.
+
+This second solution is a combination of working backwards and forwards. As usual when we find a solution wholly or partially by working backwards, we finish by writing the whole solution forwards:
+\begin{inequalityproof}
+Since $a\ge b$ and $c\ge d$, we have $a-b\ge0$ and $c-d\ge0$. Therefore, we have $(a-b)(c-d)\ge0$. Expanding the product on the left gives $ac-ad-bc+bd$, and rearranging gives the desired $ac+bd\ge ad+bc$.
+\end{inequalityproof}
+\end{solution}
+
+\begin{solution}{ineq-03}[{Let $a$, $b$, $c$, and $d$ be positive numbers such that $\frac ab<\frac cd<1$. Arrange the four quantities $\frac ba$, $\frac dc$, $\frac{bd}{ac}$, and 1 from greatest to least, and show that the ordering is the same for all positive numbers $a$, $b$, $c$, and $d$.}]
+Before diving into manipulating the given inequalities, we might simply choose some positive numbers that fit the description of the problem. Since $\frac ab$ and $\frac cd$ must be less than 1, we must choose $a<b$ and $c<d$, and we must also choose the numbers so that $\frac ab<\frac cd$. Letting $a=1$, $b=2$, $c=3$, and $d=4$ works just fine.
+
+\begin{concept}
+When possible, testing numbers that fit an inequality problem can help you get started with a solution.
+\end{concept}
+
+For our choice of values for the variables, we have $\frac ba=2$, $\frac dc=\frac43$, and $\frac{bd}{ac}=\frac83$, so the order from greatest to least is $\frac{bd}{ac},\frac ba,\frac dc,1$.
+
+We now have a target. We'd like to prove that
+\[
+  \frac{bd}{ac}>\frac ba>\frac dc>1.
+\]
+We see that the last three terms in this inequality chain are reciprocals of the terms in the given inequality, so we wonder what happens when we take the reciprocal of both sides of an inequality.
+
+If $x$ and $y$ are positive and $x\ge y$, then dividing both sides by $xy$ gives $\frac1y\ge\frac1x$. So, when we take the reciprocal of both sides of an inequality (and both sides are positive), we reverse the direction of the inequality sign.
+
+Applying this fact to our given inequality, $\frac ab<\frac cd<1$, gives us
+\[
+  \frac ba>\frac dc>1.
+\]
+So, all we have left to prove is that $\frac{bd}{ac}>\frac ba$. We note that the left side of this inequality is $\frac dc$ times the right side. But we already know that $\frac dc>1$. Multiplying this by $\frac ba$ gives us $\frac{bd}{ac}>\frac ba$. Combining this with our earlier inequality chain gives us
+\[
+  \frac{bd}{ac}>\frac ba>\frac dc>1,
+\]
+as desired.
+\end{solution}
+
+Not all problems that involve inequality proofs say “Prove this inequality.”
+
+\begin{solution}{ineq-04}[{Without using a calculator or computer, determine which is greater, $\dfrac{445721}{9902923}$ or $\dfrac{445725}{9902927}$.}]
+We're certainly not interested in performing the long division. So, we look for clues in the fractions that will help us find a slicker solution. We notice that the numerator and denominator in the second fraction are each 4 larger than in the first fraction. So, we can recast our problem as comparing
+\[
+  \frac ab\qquad\text{to}\qquad\frac{a+4}{b+4},
+\]
+where $a=445721$ and $b=9902923$. Working with $a$ and $b$ will probably be a lot easier than working with those huge numbers.
+
+\begin{concept}
+If a problem is given in terms of gigantic numbers, it's often useful to replace those numbers with variables.
+\end{concept}
+
+In fact, we could even go further and replace 4 with $x$, so that we are comparing
+\[
+  \frac ab\qquad\text{to}\qquad\frac{a+x}{b+x}.
+\]
+We can experiment to get a sense for which is larger. For example, if we let $a=1$, $b=2$, and $x=3$, we have $a/b=1/2$ and $(a+x)/(b+x)=4/5$. So, we think we have
+\[
+  \frac ab<\frac{a+x}{b+x}.
+\]
+
+We're dealing with positive numbers in the original problem, so we let $a,b,x>0$. It's not clear how to get from $a,b,x>0$ to $a/b<(a+x)/(b+x)$, so we work backwards. Multiplying both sides of the desired inequality by $b(b+x)$ to get rid of the fractions gives
+\[
+  ab+ax<ab+bx.
+\]
+Rearranging this inequality gives us $(a-b)x<0$. This inequality is only true if $b>a$. However, for the two numbers we wish to compare, we do indeed have $b>a$.
+
+So, now we're ready to prove an inequality that we can use to solve our problem. If $b>a>0$ and $x>0$, then we have $(a-b)x<0$, so $ax<bx$. Adding $ab$ to both sides and factoring gives $a(b+x)<b(a+x)$. Dividing both sides by $b(b+x)$ gives
+\[
+  \frac ab<\frac{a+x}{b+x}.
+\]
+Letting $a=445721$, $b=9902923$, and $x=4$ gives us $\dfrac{445721}{9902923}<\dfrac{445725}{9902927}$.
+\end{solution}
+
+\begin{solution}{ineq-05}
+We don't have any clear starting point for working forwards from $0<x,y\le c$ to the desired inequality, so we'll have to try working backwards.
+
+We'd like to start by getting rid of all the ugly fractions in the desired inequality. Multiplying both sides by the denominator of the left side would be easiest, though we must first check that this expression is positive. Because $x$, $y$, and $c$ are positive, the expression $1+\frac{xy}{c^2}$ is positive, too. Therefore, multiplying both sides of the desired inequality by $1+\frac{xy}{c^2}$ does not change the direction of the inequality. This gives us
+\[
+  x+y\le c+\frac{xy}{c}.
+\]
+Similarly, since $c>0$, we can multiply both sides of this inequality by $c$ to get
+\[
+  (x+y)c\le c^2+xy.
+\]
+That's much nicer than the original inequality. We move all terms to the left side, which gives
+\[
+  -c^2+(x+y)c-xy\le0.
+\]
+We can view the left side as a quadratic in $c$. Multiplying the inequality by $-1$ (and reversing the direction of the inequality sign) gives
+\[
+  c^2-(x+y)c+xy\ge0,
+\]
+which makes the quadratic, and its factorization, much clearer. We now factor the left side, and we have
+\[
+  (c-x)(c-y)\ge0
+\]
+as the inequality we wish to prove. Since $c-x\ge0$ and $c-y\ge0$, this inequality is true.
+
+Now, we can walk backwards through our steps to write our proof:
+\begin{inequalityproof}
+Since $x,y\le c$, we have $c-x\ge0$ and $c-y\ge0$. Multiplying these two gives $(c-x)(c-y)\ge0$. Expanding the left side and rearranging gives $c^2+xy\ge c(x+y)$. Since $c>0$, dividing both sides by $c$ gives
+\[
+  c+\frac{xy}{c}\ge x+y.
+\]
+Factoring $c$ out of the left side gives
+\[
+  c\left(1+\frac{xy}{c^2}\right)\ge x+y.
+\]
+Since $x$, $y$, and $c$ are positive, the expression $1+\frac{xy}{c^2}$ is positive. So, we can divide both sides by this expression to give the desired
+\[
+  c\ge\frac{x+y}{1+\frac{xy}{c^2}}.
+\]
+\end{inequalityproof}
+\end{solution}
+
+\begin{solution}{ineq-06}
+We're definitely going to try working backwards.
+
+\emph{Solution 1:} Because $a+b$ and $c+d$ are positive, we can multiply both sides of the desired inequality by $(a+b)(c+d)$ to produce the equivalent inequality
+\[
+  abc+abd<acd+bcd.
+\]
+We can produce some of these terms from our given inequalities. Multiplying $b<d$ by $ac$ gives $abc<acd$ and multiplying $a<c$ by $bd$ gives $abd<bcd$. Adding $abc<acd$ and $abd<bcd$ gives
+\[
+  abc+abd<acd+bcd.
+\]
+We know how to finish from here; we retrace our initial “working backwards” steps. Factoring gives $ab(c+d)<cd(a+b)$ and dividing both sides by $(a+b)(c+d)$ gives $\frac{ab}{a+b}<\frac{cd}{c+d}$.
+
+\emph{Solution 2:} Multiplying by denominators is not the only way to deal with fractions. Sometimes, reciprocals of fractions are much nicer than the original fractions. (This is particularly true when the denominator of a fraction is a sum and the numerator is a product.)
+
+\begin{concept}
+Dealing with reciprocals of complicated fractions is often nicer than dealing with the original fractions.
+\end{concept}
+
+Taking the reciprocal of both sides of the desired inequality (and therefore reversing the direction of the inequality) gives us
+\[
+  \frac{a+b}{ab}>\frac{c+d}{cd}.
+\]
+Splitting both sides into the sum of two fractions, we have
+\[
+  \frac1b+\frac1a>\frac1d+\frac1c.
+\]
+Because we have $0<a<c$, we have $\frac1a>\frac1c$. Similarly, $0<b<d$ gives $\frac1b>\frac1d$. Adding these reciprocal inequalities puts us on track to walk backwards through our steps above:
+\begin{inequalityproof}
+Because we have $0<a<c$ and $0<b<d$, we have $\frac1a>\frac1c$ and $\frac1b>\frac1d$. Adding these gives
+\[
+  \frac1b+\frac1a>\frac1d+\frac1c.
+\]
+Writing each side with a common denominator, we have
+\[
+  \frac{a+b}{ab}>\frac{c+d}{cd}.
+\]
+Because $a,b,c,d>0$, we can take the reciprocal of both sides of this inequality to give
+\[
+  \frac{ab}{a+b}<\frac{cd}{c+d}.
+\]
+\end{inequalityproof}
+\end{solution}
+
+\begin{warning}
+Many of the manipulations we performed in our solution to Problem~\ref{prob:ineq-06} are valid only because the variables are all positive.
+\end{warning}
+
+\Exercises
+
+\begin{exercise}
+Let $x>y>0$ and $z\ne0$. In each of the parts below, determine whether or not the inequality \emph{always} holds. If it does, prove that it does. If it doesn’t, provide an example in which it fails.
+\begin{problemparts}
+  \item $x+z>z+y$
+  \item $(x+y)z>0$
+  \item $x-z>y-z$
+  \item $xz>yz$
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Let $-1<x<0$. Arrange $x$, $x^2$, and $x^3$ in order from least to greatest.
+\end{exercise}
+
+\begin{exercise}
+Show that if $0<x\le y\le c$, then $y-x\le c\left(1-\dfrac xy\right)$.
+\end{exercise}
+
+\begin{exercise}
+Suppose that $a$, $b$, $c$, and $d$ are positive real numbers such that $\dfrac ab\le\dfrac cd$. Show that $\dfrac a{a+b}\le\dfrac c{c+d}$.
+\end{exercise}
+
+\begin{exercise}
+Show that if $a,b,x,y$ are constants such that $a>b>0$, and $x>y>0$, then $\dfrac{a+y}{b+y}>\dfrac{a+x}{b+x}$.
+\end{exercise}
+
+\begin{exercise}*
+Let $0\le a\le b\le c$ and $a+b+c=1$. Show that $a^2+3b^2+5c^2\ge1$. \textbf{Hints:} 244
+\end{exercise}

@@ -1,0 +1,289 @@
+% Printed pages 261–268 (source PDF pages 280–287).
+In this section, we factor expressions by splitting them into groups of terms, factoring each group, and then discovering that the factored groups have factors in common.
+
+\Problems
+
+\begin{problem}{multi-01}
+\begin{problemparts}
+  \item Find a common factor of $x^3-x^2$ and $4x-4$.
+  \item Factor $x^3-x^2+4x-4$ completely into factors with real coefficients.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-02}
+In this problem, we find all ordered pairs of positive integers $(x,y)$ such that we have $6xy+4x+9y+6=253$.
+\begin{problemparts}
+  \item Factor $6xy+4x$.
+  \item Factor $9y+6$.
+  \item Factor $6xy+4x+9y+6$.
+  \item Use your factorization from part (c) together with possible factorizations of $253$ to solve the problem.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-03}
+Write each of the following expressions as the product of two binomials, plus (or minus) a constant. For example, we have $xy+x+y=(x+1)(y+1)-1$.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $ab+3a-5b$
+  \item $2mn+14m-3n$
+  \item $6x^2y^2-3x^2-2y^2$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{multi-04}
+Find all positive integers $m$ and $n$, where $n$ is odd, that satisfy $\dfrac1m+\dfrac4n=\dfrac1{12}$. \ProblemSource{Great Britain}
+\end{problem}
+
+\begin{problem}{multi-05}
+Factor $2x^5+x^4y-21x^3y^2+16x^2+8xy-168y^2$ as the product of linear and quadratic polynomials with real coefficients.
+\end{problem}
+
+\begin{problem}{multi-06}
+Factor $ab(c^2+d^2)+cd(a^2+b^2)$.
+\end{problem}
+
+\begin{problem}{multi-07}
+In this problem, we find all values of $x$ that satisfy
+\[
+  \frac{6}{\sqrt{x-8}-9}+\frac{1}{\sqrt{x-8}-4}
+  +\frac{7}{\sqrt{x-8}+4}+\frac{12}{\sqrt{x-8}+9}=0.
+\]
+\begin{problemparts}
+  \item Let $y=\sqrt{x-8}$. Solve the resulting equation for $y$.
+  \item Find all values of $x$ that satisfy the original equation. \ProblemSource{ARML}
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{multi-01}[Factor $x^3-x^2+4x-4$ completely into factors with real coefficients.]
+We note that $x^3-x^2=x^2(x-1)$ and $4x-4=4(x-1)$ share $x-1$ as a common factor. So, we have
+\[
+  x^3-x^2+4x-4=x^2(x-1)+4(x-1)=(x^2+4)(x-1).
+\]
+The roots of $x^2+4$ are imaginary, so we cannot factor it as the product of linear terms with real coefficients.\qedhere
+\end{solution}
+
+In Problem~\ref{prob:multi-01}, we applied the technique of \textbf{grouping} in order to factor $x^3-x^2+4x-4$. We looked for groups of terms that shared a common factor, factored those groups, and then factored the common factor, $x-1$, out of the two groups.
+
+\begin{solution}{multi-02}[Find all ordered pairs of positive integers $(x,y)$ such that $6xy+4x+9y+6=253$.]
+We could attempt trial and error, but that would take quite a while, and it would be hard to be sure that we found all the solutions. We’ve solved many equations with factorization, so we try factorization here. We start by factoring $2x$ out of our first two terms, which gives
+\[
+  2x(3y+2)+9y+6=253.
+\]
+We notice that factoring $3$ out of $9y+6$ also produces a factor of $3y+2$:
+\[
+  2x(3y+2)+3(3y+2)=253.
+\]
+So, we have
+\[
+  (2x+3)(3y+2)=253.
+\]
+We seek integer solutions $(x,y)$, so $2x+3$ and $3y+2$ must be integers. Since $x$ and $y$ must be positive, neither $2x+3$ nor $3y+2$ can equal $1$. So, the two factors can’t be $1$ and $253$. We find the prime factorization of $253$ to find other pairs of integers that multiply to $253$. Since $253=11\cdot23$, the values of $x$ and $y$ must satisfy either the system of equations $2x+3=11$, $3y+2=23$, or the system $2x+3=23$, $3y+2=11$. Solving these gives us the solutions $(x,y)=(4,7)$ and $(x,y)=(10,3)$.\qedhere
+\end{solution}
+
+We call equations for which we seek integer solutions \textbf{Diophantine equations}. Problem~\ref{prob:multi-02} highlights a powerful problem solving strategy for tackling Diophantine equations.
+
+\begin{concept}
+Factorization is a powerful tool for solving Diophantine equations. If we can write a Diophantine equation as a product of expressions that equal an integer, such as
+\[
+  (2x+3)(3y+2)=253,
+\]
+we can then use the divisors of the integer to find solutions to the equation.
+\end{concept}
+
+Our factorization of $6xy+4x+9y+6$ is an example of this factorization:
+
+\begin{important}
+\[
+  ap+aq+bp+bq=(a+b)(p+q).
+\]
+\end{important}
+
+This really isn’t something new; it’s just the reverse of expanding the product of binomials $(a+b)(p+q)$.
+
+This factorization is so useful that we sometimes “force” it into problems. For example, if Problem~\ref{prob:multi-02} had asked us to find all positive integer pairs such that $6xy+4x+9y=247$, we would add $6$ to both sides to give us $6xy+4x+9y+6=253$, because we could then factor the left side to give $(2x+3)(3y+2)=253$. We call this process \textbf{Simon’s Favorite Factoring Trick}.
+
+\begin{sidenote}
+Simon’s Favorite Factoring Trick is named after Art of Problem Solving Community member Simon Rubinstein-Salzedo, who described this clever manipulation as his favorite factoring trick when discussing the problem of finding all pairs of positive integers $(x,y)$ such that
+\[
+  \frac1x-\frac1y=\frac1{97}.
+\]
+See if you can solve the problem!
+\end{sidenote}
+
+\begin{solution}{multi-03}
+\leavevmode
+\begin{problemparts}
+  \item We guess that our product of binomials will be of the form $(a+m)(b+n)$ for some constants $m$ and $n$, because this product will include an $ab$ term in its expansion. Since we need a $3a$ term and a $-5b$ term in our expansion, we let $m=-5$ and $n=3$, which gives us
+  \[
+    (a-5)(b+3)=ab+3a-5b-15.
+  \]
+  Adding $15$ to both sides, we have $ab+3a-5b=(a-5)(b+3)+15$.
+  \item We know that a product of binomials of the form $(m+c)(n+d)$, where $c$ and $d$ are constants, won’t do, since this will produce an $mn$ term instead of a $2mn$ term. Instead, we try $(2m+c)(n+d)$, where we give $m$ a coefficient of $2$ rather than $n$ because the coefficient of $m$ in $2mn+14m-3n$ is even. In order to produce $14m$ and $-3n$ terms, we let $c=-3$ and $d=7$, and we have
+  \[
+    (2m-3)(n+7)=2mn+14m-3n-21.
+  \]
+  Adding $21$ to both sides, we have $2mn+14m-3n=(2m-3)(n+7)+21$.
+
+  We could also have found this result by using grouping. We start by factoring $2m$ out of the first two terms to give
+  \[
+    2m(n+7)-3n.
+  \]
+  We need a factor of $n+7$ in the second term of this expression in order to factor further. Adding $-3(7)$ gives us such a factor, but we also need to subtract $-3(7)$ to keep the value of expression unchanged. We have
+  \begin{align*}
+    2m(n+7)-3n &= 2m(n+7)-3n-3(7)-(-3(7))\\
+    &=2m(n+7)-3(n+7)+21=(2m-3)(n+7)+21.
+  \end{align*}
+  \item We factor $3x^2$ out of the first two terms to give $3x^2(2y^2-1)-2y^2$. Adding $+1-1$ will allow us to factor further:
+  \begin{align*}
+    3x^2(2y^2-1)-2y^2 &= 3x^2(2y^2-1)-2y^2+1-1\\
+    &=3x^2(2y^2-1)-1(2y^2-1)-1=(3x^2-1)(2y^2-1)-1.\qedhere
+  \end{align*}
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{multi-04}
+We start by getting rid of the fractions. Multiplying both sides by $12mn$ leaves us $12n+48m=mn$. Rearranging then gives us $mn-12n-48m=0$. We apply Simon’s Favorite Factoring Trick by adding $(12)(48)$ to both sides, which gives us $mn-12n-48m+(12)(48)=(12)(48)$. We can now factor the left side, to give $(m-12)(n-48)=576$.
+
+Before we go through listing all the divisors of $576$ (there are a lot of them!), we note that $n$ must be odd. Therefore, the quantity $n-48$ must be an \emph{odd} divisor of $576$. Moreover, since $m$ and $n$ are positive, we must have $\frac4n<\frac1{12}$, which means that $n>48$. This greatly limits our search. The prime factorization of $576$ is $2^6\cdot 3^2$, so all the odd divisors of $576$ are divisors of $3^2=9$. This means $n-48$ must divide $9$. We have three possibilities. First, $n-48=9$ and $m-12=576/9=64$, which gives us $(m,n)=(76,57)$. Second, $n-48=3$ and $m-12=576/3=192$, which gives us $(m,n)=(204,51)$. Third, $n-48=1$ and $m-12=576$, which gives us $(m,n)=(588,49)$.\qedhere
+\end{solution}
+
+\begin{solution}{multi-05}[Let $f(x,y)=2x^5+x^4y-21x^3y^2+16x^2+8xy-168y^2$. Factor $f(x,y)$ completely into linear and quadratic factors with real coefficients.]
+It’s not obvious how we might find an expression that evenly divides $f(x,y)$. We try to group terms with common factors to get us started. Looking for clues, we note that $\gcd(16,168)=8$, so we can factor $8$ out of the last three terms of $f(x,y)$:
+\[
+  16x^2+8xy-168y^2=8(2x^2+xy-21y^2).
+\]
+The factor $2x^2+xy-21y^2$ looks a lot like the first few terms of $f(x,y)$. Indeed, we note that
+\[
+  2x^5+x^4y-21x^3y^2=x^3(2x^2+xy-21y^2).
+\]
+So, we see that $16x^2+8xy-168y^2$ and $2x^5+x^4y-21x^3y^2$ have a common factor:
+\begin{align*}
+  2x^5+x^4y-21x^3y^2+16x^2+8xy-168y^2
+  &=x^3(2x^2+xy-21y^2)+8(2x^2+xy-21y^2)\\
+  &=(x^3+8)(2x^2+xy-21y^2).
+\end{align*}
+Next, we check if we can factor either $x^3+8$ or $2x^2+xy-21y^2$. We factor $2x^2+xy-21y^2$ as a quadratic to find $2x^2+xy-21y^2=(2x+7y)(x-3y)$. Using our tactics from Chapter 7, we find that $x+2$ is a factor of $x^3+8$, and we have $x^3+8=(x+2)(x^2-2x+4)$. The discriminant of $x^2-2x+4$ is negative, so we can’t factor $x^2-2x+4$ over the real numbers, and our factorization of $f(x,y)$ is:
+\begin{align*}
+  f(x,y)&=2x^5+x^4y-21x^3y^2+16x^2+8xy-168y^2\\
+        &=(x+2)(x^2-2x+4)(2x+7y)(x-3y).\qedhere
+\end{align*}
+\end{solution}
+
+\begin{solution}{multi-06}
+We begin by expanding the given expression to get
+\[
+  ab(c^2+d^2)+cd(a^2+b^2)=abc^2+abd^2+a^2cd+b^2cd.
+\]
+Looking for similarities between terms to guide us, we note a couple of partial factorizations not present in the original expression we expanded:
+\begin{align*}
+  abc^2+a^2cd&=ac(bc+ad),\\
+  abd^2+b^2cd&=bd(ad+bc).
+\end{align*}
+Both right sides include the factor $ad+bc$. Putting these equations together, we have factors of the original expression:
+\begin{align*}
+  ab(c^2+d^2)+cd(a^2+b^2)&=abc^2+abd^2+a^2cd+b^2cd\\
+    &=abc^2+a^2cd+abd^2+b^2cd\\
+    &=ac(bc+ad)+bd(ad+bc)=(ac+bd)(ad+bc).\qedhere
+\end{align*}
+\end{solution}
+
+\begin{solution}{multi-07}[Find all values of $x$ that satisfy
+\[
+  \frac{6}{\sqrt{x-8}-9}+\frac{1}{\sqrt{x-8}-4}
+  +\frac{7}{\sqrt{x-8}+4}+\frac{12}{\sqrt{x-8}+9}=0.
+\]
+\ProblemSource{ARML}]
+Let $y=\sqrt{x-8}$. Then the equation becomes
+\[
+  \frac{6}{y-9}+\frac{1}{y-4}+\frac{7}{y+4}+\frac{12}{y+9}=0,
+\]
+which is considerably less intimidating. We multiply both sides by all four denominators to find
+\begin{multline*}
+  6(y-4)(y+4)(y+9)+1(y-9)(y+4)(y+9)\\
+  {}+7(y-9)(y-4)(y+9)+12(y-9)(y-4)(y+4)=0.
+\end{multline*}
+Multiplying out all those products doesn’t look easy. Instead of diving into expanding all those products, we notice that many of the products have factors in common. Maybe we can use clever factorization to simplify the equation.
+
+\begin{concept}
+Look for ways to use factorization to avoid having to expand complicated products.
+\end{concept}
+
+We group the two terms with $(y-4)(y+4)$ as factors, since expanding this product gives us a binomial, $y^2-16$, instead of a 3-term quadratic. We find
+\begin{align*}
+  &6(y-4)(y+4)(y+9)+12(y-9)(y-4)(y+4)\\
+  &\qquad=(6(y+9)+12(y-9))(y-4)(y+4)
+     =18(y-3)(y^2-16).
+\end{align*}
+Grouping the two terms with $(y-9)(y+9)$ gives
+\begin{align*}
+  &1(y-9)(y+4)(y+9)+7(y-9)(y-4)(y+9)\\
+  &\qquad=(y+4+7(y-4))(y-9)(y+9)=8(y-3)(y^2-81).
+\end{align*}
+So, the left side of the equation we had after multiplying by the denominators can be simplified as:
+\begin{align*}
+  18(y-3)(y^2-16)+8(y-3)(y^2-81)&=(y-3)(18(y^2-16)+8(y^2-81))\\
+    &=(y-3)(2)(9(y^2-16)+4(y^2-81))\\
+    &=2(y-3)(13y^2-468)\\
+    &=2(y-3)(13)(y^2-36)\\
+    &=26(y-3)(y-6)(y+6).
+\end{align*}
+So, our equation now is $26(y-3)(y-6)(y+6)=0$. Our careful factorization spared us a lot of work.
+
+Now, we have $y=3$, $y=6$, and $y=-6$ as solutions. However, we must find $x$. Since $y=\sqrt{x-8}$, the solution $y=-6$ is extraneous, because a square root cannot be negative. The solution $y=3$ gives us $3=\sqrt{x-8}$, so $x=17$, and $y=6$ gives us $6=\sqrt{x-8}$, so $x=44$. Therefore, $17$ and $44$ are the only values of $x$ that satisfy the original equation.\qedhere
+\end{solution}
+
+In general, grouping can be very helpful on problems that allow us to rearrange an equation as a product of factors equal to $0$, and on Diophantine equations. However, it isn’t always successful. For example, suppose we must find all the solutions to the equation $x^3-4x^2+8x-32=-27$. We might think we have an opportunity to use grouping on the left side by noting that
+\[
+  x^3-4x^2+8x-32=x^2(x-4)+8(x-4)=(x^2+8)(x-4),
+\]
+so we have $(x^2+8)(x-4)=-27$. But now what? This isn’t a Diophantine equation, and we don’t have a product of factors equal to $0$. We might proceed with the factors of $27$, but this will only succeed if all the possible solutions are integers. Instead, we’re better off rearranging the equation as $x^3-4x^2+8x-5=0$ and using our usual techniques for finding the roots of polynomials.
+
+\begin{warning}
+There’s an old saying that “When all you have is a hammer, every problem looks like a nail.” Keep your problem solving toolbox well-stocked, so you won’t find yourself swinging a hammer when you really need a wrench. In other words, don’t get so attached to one strategy that you can’t let it go and try something else when it isn’t working.
+\end{warning}
+
+\Exercises
+
+\begin{exercise}
+Factor each of the following polynomials:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $xy+3x-4y-12$
+  \item $2ab-14a+5b-35$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Find all ordered pairs of integers $(x,y)$ such that $\dfrac1x+\dfrac1y=\dfrac17$.
+\end{exercise}
+
+\begin{exercise}
+Factor $x^3+2xy^2+5x^2+10y^2$ completely over the reals.
+\end{exercise}
+
+\begin{exercise}
+Find all ordered pairs of real numbers $(x,y)$ such that $4x^2y^2+36x^2=y^2+9$.
+\end{exercise}
+
+\begin{exercise}
+If $x$ and $y$ are positive integers and $x+y+xy=54$, then find $x+y$.
+\end{exercise}
+
+\begin{exercise}
+Find all real roots of $8-2y+4y^3-y^4$.
+\end{exercise}
+
+\begin{exercise}
+Factor $x^2y+xy^2+x^2+2xy+y^2+x+y$.
+\end{exercise}
+
+\begin{exercise}*
+Find all solutions to the system of equations
+\begin{align*}
+  xy+2x+3y&=4,\\
+  yz-y+2z&=5,\\
+  xz-x+3z&=33.
+\end{align*}
+\end{exercise}

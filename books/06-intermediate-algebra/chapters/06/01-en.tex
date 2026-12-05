@@ -1,0 +1,157 @@
+% Printed pages 163–166 (source PDF pages 182–185).
+In this section, we review polynomial addition, multiplication, and evaluation.
+
+\Problems
+
+\begin{problem}{polydiv-01}
+Let $f(x) = 2x^2 + 5x + 13$ and $g(x) = x^3 - 3x - 4$.
+\begin{problemparts}
+  \item Find $f(g(3))$.
+  \item Find $f(x) + g(x)$ and determine its degree.
+  \item For what value of the constant $c$ does the degree of $x \cdot f(x) + c \cdot g(x)$ equal 2?
+  \item Find $f(x)g(x)$ and determine its degree.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polydiv-02}
+Prove that if $f$ and $g$ are nonzero polynomials, then $\deg(f \cdot g) = (\deg f) + (\deg g)$.
+\end{problem}
+
+\begin{problem}{polydiv-03}
+\begin{problemparts}
+  \item Let $f(x) = 3x^3 - 4x^2 + ax - 11$ be a polynomial such that $f(1) = 2$. Find the value of $a$.
+  \item Suppose $(3x - 1)^7 = a_7x^7 + a_6x^6 + \cdots + a_0$ for constants $a_0, a_1, \ldots, a_7$. Find $a_7 + a_6 + \cdots + a_1 + a_0$. \ProblemSource{AHSME}
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polydiv-01}
+\leavevmode
+\begin{problemparts}
+  \item We have $g(3) = 3^3 - 3(3) - 4 = 14$, so $f(g(3)) = f(14) = 2(14)^2 + 5(14) + 13 = 475$.
+  \item We add the two polynomials the way we add any two expressions—we combine like terms:
+
+  \begin{align*}
+    f(x) + g(x) &= 2x^2 + 5x + 13 + x^3 - 3x - 4\\
+    &= x^3 + 2x^2 + (5x - 3x) + (13 - 4)\\
+    &= x^3 + 2x^2 + 2x + 9.
+  \end{align*}
+
+  Since $x^3$ is the highest power of $x$ in $f(x) + g(x)$, the degree of $f(x) + g(x)$ is 3.
+  \item We have
+
+  \begin{align*}
+    x \cdot f(x) + c \cdot g(x) &= 2x^3 + 5x^2 + 13x + cx^3 - 3cx - 4c\\
+    &= (2 + c)x^3 + 5x^2 + (13 - 3c)x - 4c.
+  \end{align*}
+
+  If the degree of this polynomial is 2, then there must be no $x^3$ term. So, we must have $2 + c = 0$,
+  which gives us $c = -2$. When $c = -2$, we have $x \cdot f(x) + c \cdot g(x) = 5x^2 + 19x + 8$, which does indeed have degree 2.
+  \item We can use the distributive property to multiply any two polynomials:
+
+  \begin{align*}
+  &(2x^2+5x+13)(x^3-3x-4)\\
+  &\quad=2x^2(x^3-3x-4)+5x(x^3-3x-4)+13(x^3-3x-4)\\
+  &\quad=(2x^5-6x^3-8x^2)+(5x^4-15x^2-20x)+(13x^3-39x-52)\tag{$\diamond$}\\
+  &\quad=2x^5+5x^4+7x^3-23x^2-59x-52.
+  \end{align*}
+
+  So, the degree of the product is 5.\qedhere
+\end{problemparts}
+\end{solution}
+
+We can also multiply two polynomials by "stacking" them, just as we do for long multiplication of numbers. Here's an example:
+
+\[
+\begin{array}{r@{\;}r@{\;}r@{\;}r@{\;}r@{\;}r@{\qquad}l}
+&&x^3&&-3x&-4\\
+&&\times&2x^2&+5x&+13\\ \cline{1-6}
+&&+13x^3&&-39x&-52&(\clubsuit)\\
+&+5x^4&&-15x^2&-20x&&(\clubsuit)\\
++2x^5&&-6x^3&-8x^2&&&(\clubsuit)\\ \cline{1-6}
+2x^5&+5x^4&+7x^3&-23x^2&-59x&-52
+\end{array}
+\]
+
+The lines marked $(\clubsuit)$ in our "stacked" multiplication result from multiplying $x^3 - 3x - 4$ by each term, in turn, of $2x^2 + 5x + 13$. In other words, we're just doing the distributive property. We can see this clearly by noticing that the polynomials in these lines are the same as the polynomials that appear in the line marked $(\diamond)$ in our distributive expansion above.
+
+Notice in our final part above that $\deg f = 2$, $\deg g = 3$, and $\deg(f \cdot g) = 2 + 3 = 5$. Is this just a coincidence?
+
+\begin{solution}{polydiv-02}
+Let $\deg f = n$ and $\deg g = m$. To relate the degrees of $f(x)$ and $g(x)$ to $f(x) \cdot g(x)$, we start by writing $f(x)$ and $g(x)$ in general form:
+
+\[
+  f(x) = a_n x^n + a_{n-1} x^{n-1} + a_{n-2} x^{n-2} + \cdots + a_1 x + a_0,
+\]
+
+\[
+  g(x) = b_m x^m + b_{m-1} x^{m-1} + b_{m-2} x^{m-2} + \cdots + b_1 x + b_0.
+\]
+
+Because the degree of $f(x)$ is $n$, we know that $a_n$ is nonzero. (Otherwise, $f(x)$ would have no $x^n$ term.) Similarly, we know that $b_m$ is nonzero because the degree of $g(x)$ is $m$. When we take the product $f(x) \cdot g(x)$, the highest power of $x$ will occur when we multiply the highest powers of $x$ in $f(x)$ and $g(x)$ to get $(a_n x^n)(b_m x^m) = a_n b_m x^{n+m}$. Because $a_n$ and $b_m$ are nonzero, we know that $a_n b_m \neq 0$, so the product $f(x) \cdot g(x)$ has a term with $x^{n+m}$. All other terms in $f(x) \cdot g(x)$ have a lower power of $x$. Since $x^{n+m}$ is the highest power of $x$ in $h(x)$, the degree of $h$ is $n + m$. Since the degree of $f$ is $n$ and the degree of $g$ is $m$, we see that
+
+\[
+  (\deg f) + (\deg g) = \deg h.
+\]
+
+This relationship holds even if $f(x)$ or $g(x)$ is just a nonzero constant, because the degree of a nonzero constant is 0. However, our rule above breaks if we try to define the degree of the polynomial 0. To see why, suppose $f(x) = 0$, $g(x) = x^2$, and $h(x) = f(x) \cdot g(x)$. Then, we have $h(x) = 0$. Our relationship above gives us
+
+\[
+  \deg f + 2 = \deg h,
+\]
+
+so we have $(\deg 0) + 2 = (\deg 0)$. There’s no value we can assign to $(\deg 0)$ to make this equation true, so we can’t define the degree of 0.
+
+\begin{warning}
+The degree of the polynomial 0 is undefined, though some mathematicians conventionally define the degree of 0 to be $-\infty$.
+\end{warning}
+\end{solution}
+
+\begin{solution}{polydiv-03}[{
+\begin{problemparts}
+  \item Let $f(x) = 3x^3 - 4x^2 + ax - 11$ be a polynomial such that $f(1) = 2$. Find the value of $a$.
+  \item Suppose $(3x - 1)^7 = a_7x^7 + a_6x^6 + \cdots + a_1 + a_0$ for constants $a_0, a_1, \cdots, a_7$. Find $a_7 + a_6 + \cdots + a_1 + a_0$. \ProblemSource{AHSME}
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item Substituting $x = 1$ into the polynomial, we have $f(1) = 3 - 4 + a - 11 = a - 12$. Since $f(1) = 2$, we have $a - 12 = 2$, so $a = 14$.
+  \item Multiplying out $(3x - 1)^7$ looks a little scary. However, a quick glance at part (a) gives us an idea. In part (a), we see that $f(1) = 3 - 4 + a - 11$. These numbers look familiar—they’re the coefficients of $f(x)$! This is no coincidence; when we let $x = 1$, each term is equal to the coefficient of that term. Returning to the problem in this part, we see that letting $x = 1$ gives us the expression $a_7 + a_6 + \cdots + a_1 + a_0$ on the right, and our equation then is
+
+  \[
+    (3 \cdot 1 - 1)^7 = a_7 + a_6 + \cdots + a_1 + a_0.
+  \]
+
+  Evaluating the left side gives us $a_7 + a_6 + \cdots + a_1 + a_0 = 2^7 = 128$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{concept}
+Substituting a value for the variable in a polynomial can give us useful information about the coefficients of the polynomial. In particular, letting the variable equal 1 gives the sum of the coefficients of the polynomial.
+\end{concept}
+
+Speaking of coefficients, we have a little more vocabulary before we continue. The term of a polynomial with the highest power of the variable is called the \textbf{leading term} and the coefficient of this term is the \textbf{leading coefficient}. If the leading coefficient of the polynomial is 1, then the polynomial is called a \textbf{monic polynomial}.
+
+\Exercises
+
+\begin{exercise}
+Let $g(x) = 2x^2 + 5x + 7$. If $h(x)$ is a polynomial such that $h(x) = [g(x) + 3][g(x) + 9]$, then what is the degree of $h(x)$?
+\end{exercise}
+
+\begin{exercise}
+Let $f(x) = x^4 + x^2 - 2$ and $g(x) = 2x^3 + 3x^2 + 4x + 5$.
+\begin{problemparts}
+  \item What is the degree of $f(x)$?
+  \item What is the degree of $g(x)$?
+  \item Find the degree of $f(g(x))$.
+  \item Find the degree of $f^4(x)$.
+  \item Find the sum of the coefficients in the expansion of $g(f(x))$.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+If $ax^3 + bx^2 + cx + d = (x^2 + 2x - 8)(x - 3) - (x - 2)(x^2 + 5x + 4)$ for all values of $x$, then what is the value of $a + b + c + d$?
+\end{exercise}
+
+\begin{exercise}
+Find the degree of $f(g(x))$ given that $f$ and $g$ are polynomials such that the degree of $f$ is $m$ and the degree of $g$ is $n$, where $m$ and $n$ are nonnegative integers.
+\end{exercise}

@@ -1,0 +1,105 @@
+% Printed pages 118–121 (source PDF pages 137–140).
+In Section 5.1, we learned the standard form for parabolas, but this is not the only useful tool for working with parabolas. In fact, you’ve already learned some other tools for dealing with parabolas.
+
+\Problems
+
+\begin{problem}{conics-parabola-other-intercept}
+A parabola has vertex $(4, 3)$ and its axis of symmetry parallel to the $y$-axis. If one $x$-intercept is $(1, 0)$, find the other $x$-intercept. \ProblemSource{CMO}
+\end{problem}
+
+\begin{problem}{conics-parabolic-arch}
+\ConicBeside[.26\linewidth]{\ConicArch{0}}{%
+A parabolic arch has a height of 20 feet and a span of 30 feet. How high is the arch 6 feet from its center?}
+\end{problem}
+
+\begin{problem}{conics-parabola-three-points}
+Parabola $\mathcal{P}$ has a vertical axis of symmetry and passes through the points $(4, 5), (-2, 11)$, and $(-4, 21)$. Find an equation whose graph is $\mathcal{P}$.
+\end{problem}
+
+\begin{solution}{conics-parabola-other-intercept}
+\emph{Solution 1: Find the equation.} The axis of symmetry is vertical, so the parabola is the graph of an equation of the form $y = a(x - h)^2 + k$. From the vertex, we have $h = 4$ and $k = 3$, so our equation is $y = a(x - 4)^2 + 3$. The parabola passes through the point $(1, 0)$, so we can find $a$ by plugging this point into our equation. This gives $0 = a(1 - 4)^2 + 3$, so $a = -\frac{1}{3}$ and our equation is $y = -\frac{1}{3}(x - 4)^2 + 3$.
+
+To find the $x$-intercepts of the graph, we let $y = 0$, which gives $0 = -\frac{1}{3}(x - 4)^2 + 3$. Subtracting 3, and then multiplying by $-3$, gives $(x - 4)^2 = 9$, so $x - 4 = \pm 3$. This gives us $x = 7$ and $x = 1$ as solutions, so $(7, 0)$ is the other $x$-intercept.
+
+Hmmm... The $x$-intercepts are $(1, 0)$ and $(7, 0)$, which are 3 to the left and 3 to the right, respectively, of the axis of symmetry $x = 4$. Aha! There’s a much faster solution!
+
+\emph{Solution 2: Forget the formulas, think about the problem.} The axis of symmetry of the parabola is the vertical line through the vertex. The vertex is $(4, 3)$, so the axis is $x = 4$. The point $(1, 0)$ is on the parabola, so its reflection over $x = 4$, which is $(7, 0)$, is also on the parabola.
+\end{solution}
+
+\begin{concept}
+Don’t depend too heavily on your formulas. A little thinking about a problem can go a long way.
+\end{concept}
+
+\begin{concept}
+Symmetry can be a very powerful problem-solving tool.
+\end{concept}
+
+\begin{solution}{conics-parabolic-arch}[{
+A parabolic arch has a height of 20 feet and a span (width at its base) of 30 feet. How high is the arch 6 feet from its center?
+}]
+\leavevmode
+\ConicBeside[.34\linewidth]{\ConicArch{1}}{%
+We know how to describe parabolas on the Cartesian plane with equations, so we create a model of the arch on the Cartesian plane. We have our choice of what point to choose as the origin when placing the arch on the Cartesian plane. We want to do so in a way that will make our algebra as simple as possible. Specifically, we want many of the points we know something about to have 0 as one or both of its coordinates. In order to make calculations simplest, we let the parabola be a downward opening parabola whose line of symmetry is the $y$-axis. We place its vertex at $(0, 20)$ so that its span is the distance between its $x$-intercepts, which are symmetric about the $y$-axis.
+
+Since the span is 30, these intercepts are $(15, 0)$ and $(-15, 0)$. We therefore seek the value of $c$ such that $(6, c)$ is on the parabola.}
+
+Here are a couple ways we can find the equation for our parabola:
+
+\emph{Method 1: Use standard form.} The parabola opens downward and has vertex $(0, 20)$, so its equation is $y = a(x - 0)^2 + 20$ for some negative value of $a$. Since the parabola passes through $(15, 0)$, we let $x = 15$ and $y = 0$ in this equation to find $a = -\frac{20}{225} = -\frac{4}{45}$.
+
+\emph{Method 2: Use the roots.} Since the $x$-intercepts of our graph are $(15, 0)$ and $(-15, 0)$, the roots of our desired quadratic are 15 and $-15$. Therefore, our quadratic is $y = a(x + 15)(x - 15)$ for some constant $a$. Since $(x, y) = (0, 20)$ must also satisfy this equation, we have $20 = a(0 - 15)(0 + 15)$, which gives $a = -\frac{4}{45}$, as before.
+
+Our equation for the parabola is therefore $y = -\frac{4}{45}x^2 + 20$. If $(6, c)$ is on the graph of this equation, we have
+
+\[
+  c = -\frac{4}{45} \cdot 6^2 + 20 = -\frac{16}{5} + 20 = \frac{84}{5}.
+\]
+
+So, the height of the arch 6 feet from its center is $\frac{84}{5} = 16.8$ feet.
+\end{solution}
+
+\begin{solution}{conics-parabola-three-points}[{
+Parabola $\mathcal{P}$ has a vertical axis of symmetry and passes through the points $(4, 5), (-2, 11),$ and $(-4, 21).$ Find an equation whose graph is $\mathcal{P}$.
+}]
+We might start by noting that because $\mathcal{P}$ has a vertical axis of symmetry, the desired equation has the form $y = a(x - h)^2 + k$. We can then use the three given points to produce the system of equations
+
+\begin{align*}
+  5 & = a(4 - h)^2 + k,\\
+  11 & = a(-2 - h)^2 + k,\\
+  21 & = a(-4 - h)^2 + k.
+\end{align*}
+
+At first glance this system of equations looks pretty scary. (But it's not impossible to solve; see if you can do so.) Fortunately, there's an easier way to approach the problem. Standard form is not the only form we know for a quadratic. We can also write the equation in the form $y = ax^2 + bx + c$. Plugging the three given points into this form gives a much simpler system:
+
+\begin{align*}
+  16a + 4b + c & = 5,\\
+  4a - 2b + c & = 11,\\
+  16a - 4b + c & = 21.
+\end{align*}
+
+Subtracting the last equation from the first gives $b = -2$. Subtracting the second from the first gives $12a + 6b = -6$. Letting $b = -2$ in this equation gives $a = \frac{1}{2}$. Finally, $c = 5 - 16a - 4b = 5$, so our desired equation is $y = \frac{1}{2}x^2 - 2x + 5$.
+\end{solution}
+
+A common thread in the three problems in this section is the importance of being flexible in your approach to problems. We used symmetry, roots of quadratics, standard form, and general form.
+
+\begin{concept}
+Don't get locked into one way of thinking about quadratics and parabolas.
+\end{concept}
+
+\Exercises
+
+\begin{exercise}
+Find an equation whose graph is a horizontally-opening parabola that passes through $(20, -3)$, $(12, 1)$, and $(33, 2)$.
+\end{exercise}
+
+\begin{exercise}
+A parabolic arch is 30 meters wide at its base. A fly sits on the arch 25 meters above a point on the ground that is 5 meters from one point where the arch touches the ground. How high is the center of the arch?
+\end{exercise}
+
+\begin{exercise}
+The graph of $y = x^2 + 2x - 2$ is reflected over the line $y = x$. How many points of intersections does the original graph have with its reflection?
+\end{exercise}
+
+\begin{exercise}
+If the graph of the equation $y = ax^2 + 6$ is tangent to the graph of $y = x$, then what is $a$? \ProblemSource{Mandelbrot} (A line is \textbf{tangent} to a parabola if it touches the parabola at one point, but is otherwise always "outside" the parabola.)
+\end{exercise}

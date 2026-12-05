@@ -1,0 +1,364 @@
+% Printed pages 358–365 (source PDF pages 377–384).
+If you are not familiar with combinations or the notation $\binom{n}{r}$, you may wish to review them in our \emph{Introduction to Counting \& Probability} text before studying this section.
+
+\begin{definitions}
+Let $n! = n \cdot (n-1) \cdot (n-2) \cdots 2 \cdot 1$, and define $0! = 1$. For any nonnegative integers $n$ and $r$ with $n \geq r$, let
+\[
+  \binom{n}{r} = \frac{n!}{r!(n-r)!}.
+\]
+\end{definitions}
+
+The numbers $\binom{n}{r}$ are sometimes called \textbf{binomial coefficients} for their relationship to the expansions of powers of binomials. That relationship is:
+
+\begin{important}
+The \textbf{Binomial Theorem} states that
+
+\[
+  (x + y)^n = \sum_{i=0}^{n} \binom{n}{n-i} x^{n-i} y^i.
+\]
+
+\end{important}
+
+\Problems
+
+\begin{problem}{ident-16}
+\begin{problemparts}
+  \item Use our definition of $\binom{n}{r}$ and some brute force to show that $\binom{n}{r} + \binom{n}{r+1} = \binom{n+1}{r+1}$.
+  \item Show that if
+
+  \[
+    \begin{aligned}
+      (x+y)^k&=\binom{k}{k}x^k+\binom{k}{k-1}x^{k-1}y+\binom{k}{k-2}x^{k-2}y^2\\
+        &\quad+\cdots+\binom{k}{2}x^2y^{k-2}+\binom{k}{1}xy^{k-1}+\binom{k}{0}y^k,
+    \end{aligned}
+  \]
+
+  then
+
+  \[
+    \begin{aligned}
+      (x+y)^{k+1}&=\binom{k+1}{k+1}x^{k+1}+\binom{k+1}{k}x^ky+\binom{k+1}{k-1}x^{k-1}y^2\\
+        &\quad+\cdots+\binom{k+1}{2}x^2y^{k-1}+\binom{k+1}{1}xy^k+\binom{k+1}{0}y^{k+1}.
+    \end{aligned}
+  \]
+  \item Prove the Binomial Theorem.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-17}
+Use the Binomial Theorem to expand each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $(x + y)^3$
+  \item $(x + y)^4$
+  \columnbreak
+  \item $(2z - 1)^5$
+  \item $(x^2 - x)^4$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{ident-18}
+Find the real solution to the equation $x^3 + 3x^2 + 3x = 3$. \ProblemSource{Mandelbrot}
+\end{problem}
+
+\begin{problem}{ident-19}
+In this problem, we find the remainder when $65^{20}$ is divided by 512.
+\begin{problemparts}
+  \item Consider the expansion of $(64 + 1)^{20}$, and notice that $512 = 2^9$. Which terms in the expansion are not divisible by 512?
+  \item Find the desired remainder.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-20}
+In the expansion of $(ax + b)^{2000}$, where $a$ and $b$ are relatively prime positive integers (meaning their greatest common divisor is 1), the coefficients of $x^2$ and $x^3$ are equal. Find $a$ and $b$. \ProblemSource{AIME}
+\end{problem}
+
+\begin{problem}{ident-21}
+Find the sum of all the roots, real and nonreal, of the equation
+
+\[
+  x^{2001} + \left(\frac{1}{2} - x\right)^{2001} = 0,
+\]
+
+given that there are no multiple roots. \ProblemSource{AIME}
+\end{problem}
+
+\begin{problem}{ident-22}
+\begin{problemparts}
+  \item Show that $0 < \sqrt{3} - \sqrt{2} < 1$.
+  \item Compute $(\sqrt{3} + \sqrt{2})^6 + (\sqrt{3} - \sqrt{2})^6$.
+  \item What is the smallest integer larger than $(\sqrt{3} + \sqrt{2})^6$? \ProblemSource{AHSME}
+\end{problemparts}
+\end{problem}
+
+
+\begin{solution}{ident-16}[{
+\begin{problemparts}
+ \item Show that $\dbinom nr+\dbinom n{r+1}=\dbinom{n+1}{r+1}$.
+ \item Show that
+ \begin{align*}
+  (x+y)^n&=\binom nn x^n+\binom n{n-1}x^{n-1}y+\binom n{n-2}x^{n-2}y^2\\
+   &\quad+\cdots+\binom n2x^2y^{n-2}+\binom n1xy^{n-1}+\binom n0y^n
+ \end{align*}
+ for all positive integers $n$.
+\end{problemparts}
+}]
+\begin{problemparts}
+ \item A little brute force goes a long way:
+ \begin{align*}
+ \binom nr+\binom n{r+1}
+  &=\frac{n!}{r!(n-r)!}+\frac{n!}{(r+1)!(n-r-1)!}\\
+  &=\frac{(r+1)n!}{(r+1)r!(n-r)!}+\frac{(n-r)n!}{(r+1)!(n-r)(n-r-1)!}\\
+  &=\frac{(r+1)n!+(n-r)n!}{(r+1)!(n-r)!}\\
+  &=\frac{(n+1)n!}{(r+1)!(n-r)!}=\frac{(n+1)!}{(r+1)!(n-r)!}\\
+  &=\binom{n+1}{r+1}.
+ \end{align*}
+ This useful identity is known as \textbf{Pascal’s Identity}.
+ \item We must prove a statement for all positive integers $n$, so we try using induction. For our base case, we must show $(x+y)^1=\binom11x^1+\binom10y^1$. Both sides of this equation equal $x+y$, so we have established the base case. Next, we let $n=k$, and we assume that
+ \begin{align*}
+  (x+y)^k&=\binom kk x^k+\binom k{k-1}x^{k-1}y+\binom k{k-2}x^{k-2}y^2\\
+          &\quad+\cdots+\binom k2x^2y^{k-2}+\binom k1xy^{k-1}+\binom k0y^k.
+ \end{align*}
+ Multiplying both sides by $x+y$ gives us
+ \begin{align*}
+ (x+y)^{k+1}&=(x+y)\left(\binom kkx^k+\binom k{k-1}x^{k-1}y+\cdots+\binom k1xy^{k-1}+\binom k0y^k\right)\\
+  &=x\left(\binom kkx^k+\binom k{k-1}x^{k-1}y+\cdots+\binom k0y^k\right)\\
+  &\quad+y\left(\binom kkx^k+\binom k{k-1}x^{k-1}y+\cdots+\binom k0y^k\right)\\
+  &=\binom kkx^{k+1}+\binom k{k-1}x^ky+\cdots+\binom k0xy^k\\
+  &\quad+\binom kkx^ky+\binom k{k-1}x^{k-1}y^2+\cdots+\binom k0y^{k+1}\\
+  &=\binom kkx^{k+1}+\left(\binom k{k-1}+\binom kk\right)x^ky
+     +\left(\binom k{k-2}+\binom k{k-1}\right)x^{k-1}y^2\\
+  &\quad+\cdots+\left(\binom k0+\binom k1\right)xy^k+\binom k0y^{k+1}.
+ \end{align*}
+ Since $\binom kk=\binom{k+1}{k+1}$ and $\binom k0=\binom{k+1}0$ because all four of these expressions equal 1, we have
+ \begin{align*}
+ (x+y)^{k+1}&=\binom{k+1}{k+1}x^{k+1}+\left(\binom k{k-1}+\binom kk\right)x^ky\\
+ &\quad+\left(\binom k{k-2}+\binom k{k-1}\right)x^{k-1}y^2
+ +\cdots+\left(\binom k0+\binom k1\right)x^1y^k+\binom{k+1}0y^{k+1}.
+ \end{align*}
+ For all the other terms, we apply Pascal’s Identity from part (a). For example, we have the equations $\binom k{k-1}+\binom kk=\binom{k+1}k$, and $\binom k{k-2}+\binom k{k-1}=\binom{k+1}{k-1}$, and so on down to $\binom k0+\binom k1=\binom{k+1}1$, which gives us the desired
+ \begin{align*}
+ (x+y)^{k+1}&=\binom{k+1}{k+1}x^{k+1}+\binom{k+1}kx^ky+\binom{k+1}{k-1}x^{k-1}y^2\\
+ &\quad+\cdots+\binom{k+1}2x^2y^{k-1}+\binom{k+1}1xy^k+\binom{k+1}0y^{k+1}.
+ \end{align*}
+ This completes our induction.
+\end{problemparts}
+\end{solution}
+
+As shown at the beginning of this section, we can write the Binomial Theorem more succinctly with summation notation:
+\begin{align*}
+ (x+y)^n&=\binom nnx^n+\binom n{n-1}x^{n-1}y+\binom n{n-2}x^{n-2}y^2\\
+ &\quad+\cdots+\binom n2x^2y^{n-2}+\binom n1xy^{n-1}+\binom n0y^n\\
+ &=\sum_{i=0}^n\binom n{n-i}x^{n-i}y^i.
+\end{align*}
+There are other ways we can express the Binomial Theorem. For example, because
+\[
+ \binom n{n-i}=\frac{n!}{(n-i)!(n-(n-i))!}=\frac{n!}{(n-i)!i!}=\binom ni,
+\]
+we can write it as $(x+y)^n=\displaystyle\sum_{i=0}^n\binom ni x^{n-i}y^i$.
+
+Let’s put the Binomial Theorem to work.
+
+\begin{solution}{ident-17}[{
+Expand each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+ \item $(x+y)^3$
+ \item $(x+y)^4$
+ \columnbreak
+ \item $(2z-1)^5$
+ \item $(x^2-x)^4$
+\end{problemparts}
+\end{multicols}
+}]
+\begin{problemparts}
+ \item $(x+y)^3=\binom33x^3+\binom32x^2y+\binom31xy^2+\binom30y^3=x^3+3x^2y+3xy^2+y^3$.
+ \item
+ \begin{align*}
+ (x+y)^4&=\binom44x^4+\binom43x^3y+\binom42x^2y^2+\binom41xy^3+\binom40y^4\\
+ &=x^4+4x^3y+6x^2y^2+4xy^3+y^4.
+ \end{align*}
+ \item We have
+ \begin{align*}
+ (2z-1)^5&=\binom55(2z)^5+\binom54(2z)^4(-1)+\binom53(2z)^3(-1)^2\\
+ &\quad+\binom52(2z)^2(-1)^3+\binom51(2z)(-1)^4+\binom50(-1)^5\\
+ &=32z^5-80z^4+80z^3-40z^2+10z-1.
+ \end{align*}
+ \item
+ \begin{align*}
+ (x^2-x)^4
+ &=\binom44(x^2)^4+\binom43(x^2)^3(-x)+\binom42(x^2)^2(-x)^2\\
+ &\quad+\binom41(x^2)(-x)^3+\binom40(-x)^4\\
+ &=x^8-4x^7+6x^6-4x^5+x^4.
+ \end{align*}
+\end{problemparts}
+Notice that we’re careful to keep our signs correct in parts (c) and (d).
+\end{solution}
+
+For the rest of this section, we apply the Binomial Theorem to more challenging algebra problems.
+
+\begin{solution}{ident-18}
+The left side looks a lot like the expansion of $(x + 1)^3$, which is $x^3 + 3x^2 + 3x + 1$. So, we add 1 to both sides of the equation, which gives us $x^3 + 3x^2 + 3x + 1 = 4$, so we have
+
+\[
+  (x + 1)^3 = 4.
+\]
+
+Taking the cube root of both sides of the equation, we get $x + 1 = \sqrt[3]{4}$, so $x = \sqrt[3]{4} - 1$ is the real root. (There are two nonreal numbers whose cube is 4; see if you can find them, and thereby find the other two solutions to the equation $x^3 + 3x^2 + 3x = 3$.)
+\end{solution}
+
+The key to our solution to Problem 11.18 was recognizing the resemblance between $x^3 + 3x^2 + 3x$ and the expansion of $(x + 1)^3$.
+
+\begin{concept}
+Keep an eye out for expressions that are expansions of powers of binomials, or are very similar to expansions of powers of binomials.
+\end{concept}
+
+\begin{solution}{ident-19}[{
+Find the remainder when $65^{20}$ is divided by 512.
+}]
+We surely don't want to evaluate $65^{20}$. We notice that 512 is an integer power of 2, namely $2^9 = 512$. Next, we see that 65 is very close to 64, which equals $2^6$. So, we consider the binomial expansion of $(64 + 1)^{20}$:
+
+\[
+  (64 + 1)^{20} = \binom{20}{20} 64^{20} + \binom{20}{19} 64^{19}(1) + \cdots + \binom{20}{2} (64^2)(1^{18}) + \binom{20}{1} (64^1)(1^{19}) + \binom{20}{0} 1^{20}.
+\]
+
+Because $64^2 = (2^6)^2 = 2^{12}$, we see that all but the last two terms of the expansion are divisible by $2^9$. Therefore, the remainder when $65^{20}$ is divided by 512 equals the remainder when the sum of these last two terms is divided by 512. The sum of these last two terms is
+
+\[
+  (20)(64) + 1 = 1280 + 1 = 1281.
+\]
+
+Since 1281 divided by 512 is 2 with a remainder of 257, our answer is 257.
+\end{solution}
+
+\begin{concept}
+Whenever faced with a problem that involves large powers of expressions or numbers, consider looking for a way to apply the Binomial Theorem.
+\end{concept}
+
+\begin{solution}{ident-20}[{
+In the expansion of $(ax + b)^{2000}$, where $a$ and $b$ are relatively prime positive integers, the coefficients of $x^2$ and $x^3$ are equal. Find $a$ and $b$. \ProblemSource{AIME}
+}]
+Using the Binomial Theorem, the first few terms of $(ax + b)^{2000}$ are
+
+\[
+  b^{2000} + \binom{2000}{1999} b^{1999} \cdot ax + \binom{2000}{1998} b^{1998} \cdot a^2 x^2 + \binom{2000}{1997} b^{1997} \cdot a^3 x^3 + \cdots.
+\]
+
+Since $\binom{2000}{1998} = \binom{2000}{2} = \frac{2000 \cdot 1999}{2 \cdot 1}$ and $\binom{2000}{1997} = \binom{2000}{3} = \frac{2000 \cdot 1999 \cdot 1998}{3 \cdot 2 \cdot 1}$, setting the coefficients of $x^2$ and $x^3$ equal gives us
+
+\[
+  \frac{2000 \cdot 1999}{2} b^{1998} a^2 = \frac{2000 \cdot 1999 \cdot 1998}{6} b^{1997} a^3,
+\]
+
+which simplifies to $3b^{1998} a^2 = 1998 b^{1997} a^3$. Dividing both sides by $3a^2 b^{1997}$ gives $b = 666a$, so $a$ divides $b$ evenly. Since the greatest common divisor of $a$ and $b$ is 1 and $a$ divides $b$, we must have $a = 1$, so $b = 666$.
+
+\end{solution}
+
+\begin{solution}{ident-21}[{
+Find the sum of all the roots, real and nonreal, of the equation
+
+\[
+  x^{2001} + \left(\frac{1}{2} - x\right)^{2001} = 0,
+\]
+
+given that there are no multiple roots. \ProblemSource{AIME}
+}]
+\emph{Solution 1:} We can use Vieta's Formulas to find the sum of the roots of a polynomial, so we expand $\left(\frac{1}{2} - x\right)^{2001}$ with the Binomial Theorem:
+
+\begin{align*}
+  \left(\frac12-x\right)^{2001}
+  &=
+  \left(\frac12\right)^{2001}+\binom{2001}{2000}\left(\frac12\right)^{2000}(-x)^1+\cdots\\
+  &\quad+\binom{2001}2\left(\frac12\right)^2(-x)^{1999}
+    +\binom{2001}1\left(\frac12\right)^1(-x)^{2000}+(-x)^{2001}.
+\end{align*}
+
+Since $\binom{2001}{2000} = \binom{2001}{1} = 2001$ and $\binom{2001}{2} = \frac{2001 \cdot 2000}{2 \cdot 1}$, we have
+
+\[
+  \left(\frac{1}{2} - x\right)^{2001} = \frac{1}{2^{2001}} - \frac{2001}{2^{2000}} x + \cdots - \frac{2001 \cdot 2000}{2 \cdot 2^2} x^{1999} + \frac{2001}{2} x^{2000} - x^{2001}.
+\]
+
+Adding $x^{2001}$ gives us
+
+\[
+  x^{2001} + \left(\frac{1}{2} - x\right)^{2001} = \frac{1}{2^{2001}} - \frac{2001}{2^{2000}} x + \cdots - \frac{2001 \cdot 2000}{2 \cdot 2^2} x^{1999} + \frac{2001}{2} x^{2000}.
+\]
+
+By Vieta's Formulas, the sum of the roots is $\frac{\frac{2001 \cdot 2000}{2 \cdot 2^2}}{\frac{2001}{2}} = 500.$
+\emph{Solution 2:} We focus on the expressions that are raised to the same power, $x$ and $(\frac{1}{2} - x)$. Noting that the average of $x$ and $\frac{1}{2} - x$ is $\frac{1}{4}$ allows us to make a clever substitution that simplifies the problem. Letting $y = x - \frac{1}{4}$, we have the equation
+
+\[
+  \left( \frac{1}{4} + y \right)^{2001} + \left( \frac{1}{4} - y \right)^{2001} = 0.
+\]
+
+The expansions of $\left( \frac{1}{4} + y \right)^{2001}$ and $\left( \frac{1}{4} - y \right)^{2001}$ are the same except that the signs of the terms with odd exponents are opposites. When the expansions are added, these terms with odd exponents cancel, leaving a degree 2000 polynomial that has only terms with even powers of $y$. Now when we apply Vieta's Formulas, the coefficient of $y^{1999}$ is 0, which means that the sum of the 2000 solutions for $y$ is 0. Since each value of $y$ is 1/4 less than a solution for $x$ in the original equation, the sum of the values of $x$ that satisfy the original equation is $2000\left( \frac{1}{4} \right) = 500.$
+
+\end{solution}
+
+Our second solution is a clever use of symmetry that makes applications of the Binomial Theorem and Vieta's Formulas much easier. In this solution, we make use of the fact that the terms with odd powers of $b$ in the expansions of $(a + b)^n$ and $(a - b)^n$ cancel each other out. This can be a very useful problem solving strategy.
+
+
+\begin{solution}{ident-22}[{
+What is the smallest integer larger than $(\sqrt3+\sqrt2)^6$? \ProblemSource{AHSME}
+}]
+When we expand $(\sqrt3+\sqrt2)^6$, we have terms with square roots still in them. We could work hard to estimate them, but, inspired by our second solution to the previous problem, we can also use a related binomial expansion to help us. Since $\sqrt2$ and $\sqrt3$ are both between 1 and 2, we know $0<\sqrt3-\sqrt2<1$, so $(\sqrt3-\sqrt2)^6<1$. Now, we note that
+\begin{align*}
+ (\sqrt3+\sqrt2)^6
+ &=\binom66(\sqrt3)^6+\binom65(\sqrt3)^5(\sqrt2)^1
+   +\binom64(\sqrt3)^4(\sqrt2)^2+\binom63(\sqrt3)^3(\sqrt2)^3\\
+ &\quad+\binom62(\sqrt3)^2(\sqrt2)^4+\binom61(\sqrt3)^1(\sqrt2)^5+\binom60(\sqrt2)^6,
+\end{align*}
+and
+\begin{align*}
+ (\sqrt3-\sqrt2)^6
+ &=\binom66(\sqrt3)^6-\binom65(\sqrt3)^5(\sqrt2)^1
+   +\binom64(\sqrt3)^4(\sqrt2)^2-\binom63(\sqrt3)^3(\sqrt2)^3\\
+ &\quad+\binom62(\sqrt3)^2(\sqrt2)^4-\binom61(\sqrt3)^1(\sqrt2)^5+\binom60(\sqrt2)^6.
+\end{align*}
+Adding these expansions rids us of those pesky square roots, leaving an integer to work with:
+\begin{align*}
+ (\sqrt3+\sqrt2)^6+(\sqrt3-\sqrt2)^6
+  &=2(3^3)+30(3^2)(2^1)+30(3^1)(2^2)+2(2^3)\\
+  &=54+540+360+16=970.
+\end{align*}
+So, we have $(\sqrt3+\sqrt2)^6=970-(\sqrt3-\sqrt2)^6$. Since $0<(\sqrt3-\sqrt2)^6<1$, we see that $969<(\sqrt3+\sqrt2)^6<970$, which means the smallest integer greater than $(\sqrt3+\sqrt2)^6$ is 970.
+\end{solution}
+
+\Exercises
+\begin{exercise}
+Expand each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+ \item $(1-x)^5$
+ \item $(2x^2+3y)^4$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Find the constant term in the expansion of $\left(x+\dfrac2{x^2}\right)^9$.
+\end{exercise}
+
+\begin{exercise}
+\begin{problemparts}
+ \item Without using a calculator, show that $31^{19}+33^{99}$ is divisible by 64.
+ \item[(b)\AlgebraDifficultyStar] Without using a calculator, show that $31^{19}+33^{99}$ is not divisible by 128.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+\begin{problemparts}
+ \item Calculate $\dbinom{10}0+\dbinom{10}1+\dbinom{10}2+\cdots+\dbinom{10}{10}$.
+ \item[(b)\AlgebraDifficultyStar] Find $\displaystyle\sum_{k=0}^{49}\binom{99}{2k}$. \textbf{Hints:} 326
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Let $n$ be a positive integer and $x\ge0$. Show that $(1+x)^n\ge1+nx$.
+\end{exercise}
+
+\begin{exercise}*
+Let $P$ be the product of the nonreal roots of $x^4-4x^3+6x^2-4x=2005$. Find $\lfloor P\rfloor$, where $\lfloor x\rfloor$ stands for the greatest integer that is less than or equal to $x$. \ProblemSource{AIME}
+\end{exercise}

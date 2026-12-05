@@ -1,0 +1,134 @@
+% Printed pages 99–102 (source PDF pages 118–121).
+\Problems
+
+\begin{problem}{quadratic-inequality-signs}
+\begin{problemparts}
+  \item Find all $x$ such that $(x - 2)(x - 3) \ge 0$.
+  \item Find all $t$ such that $2t^2 + 9t + 4 < 0$.
+  \item Find all $r$ such that $r^2 - 4r + 2 > 0$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-positive-by-squares}
+Let $p(x) = 2x^2 + 8x + 27$.
+\begin{problemparts}
+  \item Complete the square to write $p(x)$ in the form $a(x - h)^2 + k$, where $a, h,$ and $k$ are constants.
+  \item Use part (a) to determine all values of $x$ for which $p(x) > 0$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-rational-range}
+Let $f(x) = \frac{5x^2 - 4x + 8}{x^2 + 1}$, where the domain of $f$ is all real numbers. In this problem we find the range of $f$.
+\begin{problemparts}
+  \item For what real values of $k$ is there a real value of $x$ such that $f(x) = k$?
+  \item Find the range of $f(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{quadratic-inequality-signs}
+\leavevmode
+\begin{problemparts}
+  \item Both $x - 2$ and $x - 3$ are nonnegative for $x \ge 3$, so $(x - 2)(x - 3) \ge 0$ when $x \ge 3$. Similarly, both $x - 2$ and $x - 3$ are nonpositive for $x \le 2$, so $(x - 2)(x - 3) \ge 0$ when $x \le 2$. Therefore, all $x$ such that $x \le 2$ or $x \ge 3$ satisfy the inequality. In interval notation, our solution is $x \in (-\infty, 2] \cup [3, +\infty)$. Recall from page 28 that the " $\cup$ " in this statement means "or," so, "$x \in (-\infty, 2] \cup [3, +\infty)$" means $x$ is in the interval $(-\infty, 2]$ or the interval $[3, +\infty)$.
+
+  Note that we use " $]$" after the 2 and " $[$ " before the 3 to indicate that 2 and 3 are valid solutions.
+  \item Factoring the quadratic gives us $(2t + 1)(t + 4) < 0$. The product $(2t + 1)(t + 4)$ is only negative if $2t + 1$ and $t + 4$ have opposite signs. We have $2t + 1 > 0$ for $t > -1/2$ and $2t + 1 < 0$ for $t < -1/2$. Similarly, $t + 4 > 0$ for $t > -4$ and $t + 4 < 0$ for $t < -4$. We can capture this information in a table:
+  \[
+    \renewcommand{\arraystretch}{1.18}
+    \begin{array}{r|cc|c}
+      &t+4&2t+1&(t+4)(2t+1)\\ \hline
+      t>-\tfrac12&+&+&+\\
+      -4<t<-\tfrac12&+&-&-\\
+      t<-4&-&-&+
+    \end{array}
+  \]
+  Our table quickly shows us that $(2t + 1)(t + 4) < 0$ for $-4 < t < -1/2$. Notice that neither $t = -1/2$ nor $t = -4$ satisfy the inequality because the inequality is strict. In interval notation, our solution is $t \in (-4, -\frac{1}{2})$.
+  \item We can't easily factor this quadratic. However, we can use the quadratic formula to find that the roots of $r^2 - 4r + 2$ are $2 \pm \sqrt{2}$. So, we can write the inequality as
+
+  \[
+    \left( r - (2 + \sqrt{2}) \right) \left( r - (2 - \sqrt{2}) \right) > 0.
+  \]
+
+  Both of the factors on the left are positive if $r > 2 + \sqrt{2}$ and they are both negative if $r < 2 - \sqrt{2}$, so the inequality is satisfied if $r \in (-\infty, 2 - \sqrt{2}) \cup (2 + \sqrt{2}, +\infty)$. Notice that we use " $)$ " and " $($ " in the interval notation because $2 - \sqrt{2}$ and $2 + \sqrt{2}$ do not satisfy the strict inequality.
+
+  We also could have solved the problem by completing the square. We must add $(-4/2)^2 = 4$ to $r^2 - 4r$ to complete the square. Adding 4 to both sides of our original inequality gives us $r^2 - 4r + 4 + 2 > 4$, so we have $(r - 2)^2 > 2$. From this inequality, we see that we must have either $r - 2 > \sqrt{2}$ or $r - 2 < -\sqrt{2}$, which leads to the same solution as before.
+
+  \begin{concept}
+  Solving the same problem in two different ways is a great way to check your answer.
+  \end{concept}
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{quadratic-positive-by-squares}[{
+Let $p(x) = 2x^2 + 8x + 27$. Find all real values of $x$ such that $p(x) > 0$.
+}]
+We start by trying to find the roots of $p(x)$. Factoring doesn't work, and when we find the roots of $p(x)$, we see that the discriminant is $8^2 - 4(2)(27) = 8(8) - 8(27) = 8(-19)$, which is negative. So, the roots of $p(x)$ are not real. Now what?
+
+Completing the square worked when the roots were irrational. Let's try it on this quadratic, too.
+
+\begin{concept}
+Completing the square isn't just for finding roots of quadratics.
+\end{concept}
+
+We have $p(x) = 2(x^2 + 4x) + 27$. Completing the square gives us
+
+\[
+  p(x) = 2(x^2 + 4x) + 2(4) - 2(4) + 27 = 2(x + 2)^2 + 19.
+\]
+
+If $x$ is real, then $2(x + 2)^2$ is nonnegative. Therefore, $p(x)$ equals 19 plus some nonnegative number. In other words, $p(x)$ is positive for all real $x$.
+\end{solution}
+
+As an Exercise, you'll extend Problem 4.23 to show that:
+
+\begin{important}
+Suppose $f(x)$ is a quadratic with nonreal roots. If the coefficient of $x^2$ is positive, then $f(x) > 0$ for all $x$. If the coefficient of $x^2$ is negative, then $f(x) < 0$ for all $x$.
+\end{important}
+
+\begin{solution}{quadratic-rational-range}[{
+Let $f(x) = \frac{5x^2 - 4x + 8}{x^2 + 1}$, where the domain of $f$ is all real numbers. Find the range of $f$.
+}]
+If $k$ is in the range of $f$, then there must be some real value of $x$ for which $f(x) = k$. So, the equation
+
+\[
+  \frac{5x^2 - 4x + 8}{x^2 + 1} = k.
+\]
+
+must have a real solution for $x$. Multiplying this equation by $x^2 + 1$, and then rearranging, gives us
+
+\[
+  (k - 5)x^2 + 4x + (k - 8) = 0.
+\]
+
+There is at least one real solution $x$ when the discriminant is nonnegative. Therefore, we must have $4^2 - 4(k - 5)(k - 8) \ge 0$. Dividing both sides by 4 gives $4 - (k - 5)(k - 8) \ge 0$. Expanding and rearranging gives $-k^2 + 13k - 36 \ge 0$, so multiplying by $-1$ (and reversing the inequality sign) gives $k^2 - 13k + 36 \le 0$. Factoring the quadratic gives $(k - 4)(k - 9) \le 0$, and solving this inequality gives $k \in [4, 9]$. So, only for values of $k$ in this interval is there a value of $x$ such that $f(x) = k$. This means $[4, 9]$ is the range of $f$.
+{\small\textbf{Editor’s note.} The equation in $x$ becomes linear when $k=5$ and still has a real solution.\par}
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find all values of $t$ such that $t^2 - 13t \le -40.$
+\end{exercise}
+
+\begin{exercise}
+Find all real values of $x$ such that $-x^2 + 7x - 13 > 0.$
+\end{exercise}
+
+\begin{exercise}
+Let $f(x) = \frac{7x^2 - 4x + 4}{x^2 + 1}$, where the domain of $f$ is all real numbers. Find the range of $f.$
+\end{exercise}
+
+\begin{exercise}
+\begin{problemparts}
+  \item Let $f(x)$ be a quadratic with nonreal roots. Show that if the coefficient of $x^2$ in $f(x)$ is positive, then $f(x) > 0$ for all $x.$
+  \item Let $f(x)$ be a quadratic with nonreal roots. Show that if the coefficient of $x^2$ in $f(x)$ is negative, then $f(x) < 0$ for all $x.$
+  \item What if a quadratic $f(x)$ has a real double root? What then can we say about the possible values of $f(x)$?
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+If $x$ is real and $4y^2 + 4xy + x + 6 = 0$, then find the complete set of values of $x$ for which $y$ is real. \ProblemSource{AHSME} \textbf{Hints:} 269
+\end{exercise}
+
+\begin{exercise}
+Find all real values of $x$ such that $x^3 - 6x^2 + 9x > 0$.
+\end{exercise}

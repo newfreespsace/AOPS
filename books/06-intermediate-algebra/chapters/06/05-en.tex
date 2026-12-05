@@ -1,0 +1,52 @@
+% Printed pages 189–191 (source PDF pages 208–210).
+A polynomial in one variable is an expression or function of the form
+
+\[
+  a_nx^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2} + \cdots + a_1x + a_0,
+\]
+
+where $x$ is a variable and each $a_i$ is a constant. Each individual summand $a_ix^i$ is called a term, and each number $a_i$ is the coefficient of the corresponding $x^i.$ The degree of a polynomial is the greatest integer $n$ such that the coefficient $a_n$ is not equal to 0. (The degree of the polynomial 0 is undefined.)
+
+\begin{important}
+When the polynomial $f(x)$ is divided by the polynomial $d(x),$ the quotient $q(x)$ and remainder $r(x)$ are the polynomials such that
+
+\[
+  f(x) = q(x) \cdot d(x) + r(x)
+\]
+
+and either $r(x) = 0$ or $\deg r < \deg d.$
+\end{important}
+
+We covered a method for performing polynomial division that is a lot like "long division" of integers. We then also covered a shorthand, called synthetic division, for dividing a polynomial by a linear polynomial in which the linear term has coefficient 1. We can also use synthetic division even if the coefficient of the linear term of the divisor is not 1, by converting the division into a division in which this coefficient is 1.
+
+\begin{important}
+The Remainder Theorem states that when a polynomial $f(x)$ is divided by $x - a$, the remainder is $f(a)$.
+\end{important}
+
+\SummaryTopic{Things To Watch Out For!}
+
+\begin{itemize}
+  \item When dividing one polynomial by another, be careful not to overlook "missing" terms. These terms aren't really missing—their coefficients are 0. Include such terms in your long division by writing them with a coefficient of 0.
+  \item When we divide by $x - a$ using synthetic division, we put $a$ to the left of the division bracket, not $-a$. So, when we divide by $x + c$, we put $-c$ to the left of the division bracket, not $c$.
+  \item Synthetic division only works when the coefficient of the linear term in the divisor is 1.
+\end{itemize}
+
+\SummaryTopic{Problem Solving Strategies}
+
+\begin{concept}
+\AlgebraCalloutItem{Substituting a value for the variable in a polynomial can give us useful information about the coefficients of the polynomial. In particular, letting the variable equal 1 gives the sum of the coefficients of the polynomial.}
+\AlgebraCalloutItem{Just as you can check integer division with multiplication and addition, you can check polynomial division. If $f(x)$ divided by $d(x)$ gives a quotient of $q(x)$ and remainder of $r(x)$, we must have}
+
+\[
+  d(x) \cdot q(x) + r(x) = f(x).
+\]
+
+\AlgebraCalloutItem{Don't just memorize important theorems. Learn how to prove them. The methods used to prove important theorems can also be used to solve other problems to which it is not easy to directly apply these theorems.}
+\AlgebraCalloutItem{Suppose $q(x)$ and $r(x)$ are the quotient and remainder, respectively, when the polynomial $f(x)$ is divided by the polynomial $d(x)$. One powerful way to learn more about $r(x)$ is to express the division as}
+
+\[
+  f(x) = q(x) \cdot d(x) + r(x),
+\]
+
+and then eliminate the $q(x) \cdot d(x)$ term by choosing values of $x$ such that $d(x) = 0$. Combining this with the fact that $\deg r$ is no greater than $\deg d$ will often allow us to determine $r(x)$.
+\end{concept}

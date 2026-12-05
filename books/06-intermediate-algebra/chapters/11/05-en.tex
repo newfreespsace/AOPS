@@ -1,0 +1,64 @@
+% Printed pages 365–367 (source PDF pages 384–386).
+An \textbf{identity} is an equation that is true for all values of all variables for which the equation is defined. In this chapter, we discussed a few useful identities and covered several methods for proving specific identities.
+
+First, we discussed \textbf{brute force}, which is essentially expanding both sides of a proposed identity to see if the two sides match.
+
+Next, we worked with ratios. We proved a particularly useful pair of ratio manipulations:
+\begin{important}
+Suppose $a/b=c/d$. Then, for any constant $k$ for which $b+kd\ne0$, we have
+\[
+  \frac ab=\frac cd=\frac{a+kc}{b+kd}.
+\]
+For any constant $k$ for which $a-kb$ and $c-kd$ are nonzero, we have
+\[
+  \frac{a+kb}{a-kb}=\frac{c+kd}{c-kd}.
+\]
+\end{important}
+
+We then moved on to an extremely powerful tool, \textbf{mathematical induction}. While we primarily used induction to prove identities in this chapter, you will see it in many more contexts throughout your study of mathematics. To use induction to prove an identity holds for all positive integers $n$, we must perform two steps:
+\begin{enumerate}
+  \item \emph{The base case.} Show that the identity is true for $n=1$. This is usually pretty easy.
+  \item \emph{The inductive step.} Show that if the identity is true for $n=k$, then the identity holds for $n=k+1$.
+\end{enumerate}
+
+We used induction to prove several identities, including:
+\begin{important}
+The sum of the first $n$ positive integers is $n(n+1)/2$.
+\end{important}
+\begin{important}
+For all positive integers $n$, we have
+\[
+  1^3+2^3+3^3+\cdots+n^3=(1+2+3+\cdots+n)^2=\frac{n^2(n+1)^2}{4}.
+\]
+\end{important}
+
+Finally, we used induction to prove the \textbf{Binomial Theorem}:
+\begin{important}
+The \textbf{Binomial Theorem} states that
+\[
+  (x+y)^n=\sum_{i=0}^n\binom n{n-i}x^{n-i}y^i.
+\]
+\end{important}
+
+\SummaryTopic{Problem Solving Strategies}
+
+\begin{concept}
+\AlgebraCalloutItem{When performing complicated algebra, stay organized and write neatly.}
+\AlgebraCalloutItem{We can often relate symmetric expressions with identities.}
+\AlgebraCalloutItem{If it’s not immediately obvious how to solve a problem, don’t just sit and stare at it. Experiment!}
+\AlgebraCalloutItem{When asked to evaluate an expression involving large numbers, you can get a feel for the problem by evaluating similar expressions with small numbers.}
+\AlgebraCalloutItem{Because an identity must be true for all permissible values of the variables in the identity, we can test an identity we develop by substituting convenient values for the variables.}
+\end{concept}
+
+\begin{concept}
+\AlgebraCalloutItem{When given equal ratios, setting the ratios equal to a variable helps eliminate the fractions.}
+\AlgebraCalloutItem{Working backwards from a relationship you wish to prove is a powerful problem-solving method.}
+\AlgebraCalloutItem{If you must prove a mathematical statement for all positive integers, then you should probably consider trying induction.}
+\AlgebraCalloutItem{When faced with a complicated summation or product, work out the result for small numbers of terms and look for a pattern.}
+\AlgebraCalloutItem{Many problems, particularly those involving sequences or series, can be solved with the strategy:}
+\[
+  \text{Experiment}\ \longrightarrow\ \text{See Pattern}\ \longrightarrow\ \text{Prove Pattern with Induction}
+\]
+\AlgebraCalloutItem{Keep an eye out for expressions that are expansions of powers of binomials, or are very similar to expansions of powers of binomials.}
+\AlgebraCalloutItem{Whenever faced with a problem that involves large powers of expressions or numbers, consider looking for a way to apply the Binomial Theorem.}
+\end{concept}

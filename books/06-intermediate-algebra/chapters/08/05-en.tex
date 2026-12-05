@@ -1,0 +1,50 @@
+% Printed pages 256–257 (source PDF pages 275–276).
+\begin{important}
+Let $p(x)$ be a polynomial with real coefficients. If $z$ is a root of $p(x),$ then $\overline z$ is also a root of $p(x).$ In other words, the nonreal roots of $p(x)$ come in conjugate pairs.
+\end{important}
+
+\begin{important}
+If $b + c\sqrt{d},$ where $b, c,$ and $d$ are rational and $\sqrt{d}$ is irrational, is the root of a polynomial with rational coefficients, then $b - c\sqrt{d}$ is also a root of the polynomial.
+\end{important}
+
+\begin{important}
+We can sometimes prove a statement by showing that if we assume the statement is false, then an impossible conclusion results. We call this strategy \textbf{proof by contradiction} or \textbf{indirect proof}.
+\end{important}
+
+\begin{important}
+Let $f(x) = a_nx^n + a_{n-1}x^{n-1} + a_{n-2}x^{n-2} + \cdots + a_1x + a_0,$ and let the roots of $f(x)$ be $r_1, r_2, \ldots, r_n.$ Then, we have
+
+\begin{align*}
+  s_1 &= r_1+r_2+r_3+\cdots+r_n &&= -\frac{a_{n-1}}{a_n},\\
+  s_2 &= r_1r_2+r_1r_3+r_1r_4+\cdots+r_{n-1}r_n &&= \frac{a_{n-2}}{a_n},\\
+  s_3 &= r_1r_2r_3+r_1r_2r_4+\cdots+r_{n-2}r_{n-1}r_n &&= -\frac{a_{n-3}}{a_n},\\
+      &\qquad\vdots\\
+  s_n &= r_1r_2r_3\cdots r_n &&= (-1)^n\frac{a_0}{a_n},
+\end{align*}
+
+where each $s_k$ is the symmetric sum of the roots of $f(x)$ taken $k$ at a time. We call these equations \textbf{Vieta's Formulas}.
+\end{important}
+
+\begin{important}
+Vieta's Formulas are not the only way to use a polynomial to create equations in terms of the polynomial's roots. We can substitute the roots into the polynomial itself! Specifically, if $x = k$ is a root of $f(x),$ then $f(k) = 0.$
+\end{important}
+
+\SummaryTopic{Things To Watch Out For!}
+
+\begin{itemize}
+  \item Watch out for special cases.
+\item When you make a substitution to help with algebra, don’t forget what your variables stand for.
+\item When you solve a problem by working backwards, always write your solution forwards. This will help you catch flaws in your reasoning.
+\end{itemize}
+
+\SummaryTopic{Problem Solving Strategies}
+
+\begin{concept}[Concepts:]
+\AlgebraCalloutItem{When facing a new type of problem, comparing it to similar problems you have already solved can guide you to a solution.}
+\AlgebraCalloutItem{There’s nothing wrong with guessing! Guessing has a long and glorious tradition in math and science. Guessing, and then confirming that your guess is correct, is a perfectly valid way to solve problems.}
+\AlgebraCalloutItem{When in doubt, factor. Factoring often simplifies expressions.}
+\AlgebraCalloutItem{When stuck on a problem, look for information you haven’t used yet.}
+\AlgebraCalloutItem{Many problems can be solved by using Vieta’s Formulas in conjunction with given information about the roots or coefficients of polynomials.}
+\AlgebraCalloutItem{One useful approach when solving a system of equations is to solve for all but one of the variables in terms of the remaining variable. Then, use substitution to create an equation involving only this final variable.}
+\AlgebraCalloutItem{Focus on removing the main complication in difficult problems.}
+\end{concept}

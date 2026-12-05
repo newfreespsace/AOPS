@@ -1,0 +1,529 @@
+% Printed pages 268–277 (source PDF pages 287–296).
+\Problems
+
+\begin{problem}{multi-08}
+Use the Factor Theorem to find a factor of each of the following. Rewrite each as the product of a linear polynomial and another polynomial.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^3-1$
+  \item $x^4-1$
+  \item $x^5-1$
+  \item $x^n-1$, where $n$ is an integer with $n>1$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{multi-09}
+Factor $x^5-2^5$.
+\end{problem}
+
+\begin{problem}{multi-10}
+Let $f(x)=x^n-y^n$ for some constant $y$ and some integer $n$, where $n>1$.
+\begin{problemparts}
+  \item What is $f(y)$?
+  \item Factor $x^n-y^n$ into a product of two polynomial factors such that one factor is linear in $x$ and $y$ and the coefficient of $x$ in this factor is 1.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-11}
+\begin{problemparts}
+  \item Can you factor $x^2+y^2$ as the product of two linear expressions with real coefficients?
+  \item Factor $x^3+y^3$ as the product of two polynomials with nonzero degree.
+  \item Let $n$ be a positive integer. Factor $x^{2n+1}+y^{2n+1}$ as the product of two polynomials with nonzero degrees.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-12}
+In this problem, we show that $3^{50}+8^{50}$ is divisible by 73.
+\begin{problemparts}
+  \item Use the factorization of $x^5+y^5$ to explain why $3^5+8^5$ is divisible by 11.
+  \item Explain why $3^{50}+8^{50}$ is divisible by $3^{10}+8^{10}$.
+  \item Show that $3^{50}+8^{50}$ is divisible by 73.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-13}
+In this problem, we compute the number of ordered triples of integers $(x,y,z)$ with $1729<x,y,z<1999$ such that
+\[
+ x^2+xy+y^2=y^3-x^3\qquad\text{and}\qquad yz+1=y^2+z.
+\]
+\ProblemSource{ARML}
+\begin{problemparts}
+  \item Factor the right side of the first equation. How can you simplify the resulting equation?
+  \item Rearrange the second equation until you find an expression in the equation that you can factor. (This expression need not involve every term in the equation.)
+  \item There are several ways to accomplish part (b). Keep experimenting until you find a way to rewrite the second equation with a product of two factors on one side and 0 on the other.
+  \item Combine parts (a) and (c) to find restrictions on $x$, $y$, and $z$ that you can use to solve the problem.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-14}
+\begin{problemparts}
+  \item Find a positive integer $n$ such that $x^4+x^2+1$ is a factor of $x^n-1$.
+  \item Factor $x^n-1$ as a difference of squares for your choice of $n$ in part (a).
+  \item Factor the two factors produced in part (b).
+  \item Factor $x^4+x^2+1$ completely over the real numbers.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-15}
+In this problem, we factor
+\[
+f(x)=x^{10}+2x^9+3x^8+4x^7+5x^6+6x^5+5x^4+4x^3+3x^2+2x+1.
+\]
+\begin{problemparts}
+  \item Expand each of the following: $(x+1)^2$, $(x^2+x+1)^2$, $(x^3+x^2+x+1)^2$. Notice anything interesting?
+  \item Express $f(x)$ as the product of linear and quadratic expressions with real coefficients.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-16}
+Let $N=4^8+6^8+9^8$. In this problem, we find two 4-digit numbers whose product is $N$.
+\begin{problemparts}
+  \item What expression must be added to $x^2+xy+y^2$ to give a square of a binomial?
+  \item Why is $N+6^8$ a perfect square? (Note that $6=2\cdot3$.)
+  \item Write $N+6^8-6^8$ as the product of two 4-digit numbers.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{multi-17}
+In this problem, we evaluate
+\[
+ \frac{(10^4+324)(22^4+324)(34^4+324)(46^4+324)(58^4+324)}
+      {(4^4+324)(16^4+324)(28^4+324)(40^4+324)(52^4+324)}
+\]
+\emph{without a calculator}. \ProblemSource{AIME}
+\begin{problemparts}
+  \item Let $f(x)=x^4+324$. Find a function $g(x)$ such that $f(x)+g(x)$ is the square of a binomial.
+  \item Use part (a) to factor $x^4+324$ as the product of polynomials with integer coefficients.
+  \item Solve the problem.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{multi-08}[{
+Express each of the following as the product of a linear polynomial and another polynomial.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^3-1$
+  \item $x^4-1$
+  \item $x^5-1$
+  \item $x^n-1$, where $n$ is an integer with $n>1$
+\end{problemparts}
+\end{multicols}
+}]
+We see that $x=1$ is a root of each of the given polynomials. So, by the Factor Theorem, $x-1$ is a factor of each. We divide $x-1$ out of each to get another factor.
+\begin{problemparts}
+  \item $x^3-1=(x-1)(x^2+x+1)$.
+  \item $x^4-1=(x-1)(x^3+x^2+x+1)$.
+  \item $x^5-1=(x-1)(x^4+x^3+x^2+x+1)$.
+  \item Our first three parts suggest that $x^n-1=(x-1)(x^{n-1}+x^{n-2}+x^{n-3}+\cdots+x+1)$. We confirm this by expanding the product on the right side:
+  \begin{align*}
+    &(x-1)(x^{n-1}+x^{n-2}+\cdots+x+1)\\
+    &\quad =x(x^{n-1}+x^{n-2}+\cdots+x+1)-1(x^{n-1}+x^{n-2}+\cdots+x+1)\\
+    &\quad =x^n+x^{n-1}+\cdots+x^2+x-x^{n-1}-x^{n-2}-\cdots-x-1\\
+    &\quad =x^n-1.
+  \end{align*}
+\end{problemparts}
+\end{solution}
+
+Maybe the pattern we see in Problem 9.8 is just a quirk that happens when we subtract 1 from $x^n$. What if we try another constant? We might try factoring $x^3 - 2$ over the rational numbers, but quickly see that we get nowhere, since $x^3 - 2$ has no rational roots. But what if our constant is raised to the same power as $x$ is?
+
+\begin{solution}{multi-09}
+Let $f(x) = x^5 - 2^5$. Clearly, we have $f(2) = 0$, so $x - 2$ is a factor. We divide $x - 2$ into $x^5 - 2^5$ and find that
+
+\[
+  x^5 - 2^5 = (x - 2)(x^4 + 2x^3 + 4x^2 + 8x + 16) = (x - 2)(x^4 + 2^1x^3 + 2^2x^2 + 2^3x + 2^4).
+\]
+\end{solution}
+
+Now, we're ready to generalize our results from Problems 9.8 and 9.9.
+
+\begin{solution}{multi-10}[{
+Let $n$ be a positive integer. Factor $x^n-y^n$ into a product of two polynomial factors such that one factor is linear in $x$ and $y$ and the coefficient of $x$ in this factor is 1.
+}]
+We use the previous two problems as a guide. Suppose $f(x) = x^n - y^n$, where $y$ is a constant. We have $f(y) = y^n - y^n = 0$, so by the Factor Theorem, $x - y$ is a factor of $x^n - y^n$. Our work in Problem 9.9 strongly suggests that we then have
+
+\[
+  x^n - y^n = (x - y)\left(x^{n-1} + x^{n-2}y + x^{n-3}y^2 + \cdots + xy^{n-2} + y^{n-1}\right).
+\]
+
+As before, expanding the right side confirms this factorization:
+\begin{align*}
+ &(x-y)(x^{n-1}+x^{n-2}y+\cdots+xy^{n-2}+y^{n-1})\\
+ &\quad =x(x^{n-1}+x^{n-2}y+\cdots+xy^{n-2}+y^{n-1})
+           -y(x^{n-1}+x^{n-2}y+\cdots+xy^{n-2}+y^{n-1})\\
+ &\quad =x^n+x^{n-1}y+\cdots+x^2y^{n-2}+xy^{n-1}
+           -x^{n-1}y-x^{n-2}y^2-\cdots-xy^{n-1}-y^n\\
+ &\quad =x^n-y^n.
+\end{align*}
+\end{solution}
+
+\begin{important}
+\[
+ x^n-y^n=(x-y)(x^{n-1}+x^{n-2}y+x^{n-3}y^2+\cdots+xy^{n-2}+y^{n-1})
+\]
+\end{important}
+
+The most common instances of this factorization are the \textbf{difference of squares} ($n=2$) and \textbf{difference of cubes} ($n=3$) factorizations:
+\begin{align*}
+  x^2-y^2&=(x-y)(x+y),\\
+  x^3-y^3&=(x-y)(x^2+xy+y^2).
+\end{align*}
+
+What about sums of $n^{\text{th}}$ powers? If we try factoring $x^2 + 1$, we immediately get stuck. The roots of $x^2 + 1$ are nonreal, so we can't factor $x^2 + 1$ as a product of linear factors with real coefficients. However, if we look at $x^3 + 1$, we see that $-1$ is a root, so $x + 1$ is a factor of $x^3 + 1$. Similarly, $-1$ is a root of $x^5 + 1$, $x^7 + 1$, $x^9 + 1$, and so on. This gives us an idea:
+
+\begin{solution}{multi-11}[{
+Let $n$ be a positive integer. Factor $x^{2n+1}+y^{2n+1}$ as the product of a linear factor and another polynomial.
+}]
+Before jumping into factoring $x^{2n+1} + y^{2n+1}$, we try a few simple examples. First, we let $y = 1$, and try small values of $n$. Since $x = -1$ is a root of $x^{2n+1} + 1$ for every nonnegative integer $n$, we quickly find
+
+\[
+  x^3 + 1 = (x + 1)(x^2 - x + 1),
+\]
+
+\[
+  x^5 + 1 = (x + 1)(x^4 - x^3 + x^2 - x + 1),
+\]
+
+\[
+  x^7 + 1 = (x + 1)(x^6 - x^5 + x^4 - x^3 + x^2 - x + 1).
+\]
+
+Aha! We see a pattern, so we guess that
+
+\[
+  x^{2n+1} + 1 = (x + 1)(x^{2n} - x^{2n-1} + x^{2n-2} - \cdots + x^2 - x + 1).
+\]
+
+We can multiply the right side out to confirm it is true. Let's see what happens if $y$ is something more interesting than 1. If $x = -y$, then no matter what $y$ is, we have $x^{2n+1} + y^{2n+1} = 0$. Using this, we can quickly find a linear factor for each of our examples. Here's what we find:
+
+\[
+  x^3 + 3^3 = (x + 3)(x^2 - 3^1x + 3^2),
+\]
+
+\[
+  x^5 + 2^5 = (x + 2)(x^4 - 2^1x^3 + 2^2x^2 - 2^3x + 2^4),
+\]
+\[
+ x^7+2^7=(x+2)(x^6-2^1x^5+2^2x^4-2^3x^3+2^4x^2-2^5x+2^6).
+\]
+
+Our examples strongly suggest that
+\[
+ x^{2n+1}+y^{2n+1}=(x+y)(x^{2n}-x^{2n-1}y+x^{2n-2}y^2-\cdots+x^2y^{2n-2}-xy^{2n-1}+y^{2n}).
+\]
+As before, we expand the right side to confirm this factorization:
+\begin{align*}
+ &(x+y)(x^{2n}-x^{2n-1}y+x^{2n-2}y^2-\cdots+x^2y^{2n-2}-xy^{2n-1}+y^{2n})\\
+ &\quad =x(x^{2n}-x^{2n-1}y+x^{2n-2}y^2-\cdots+x^2y^{2n-2}-xy^{2n-1}+y^{2n})\\
+ &\qquad {}+y(x^{2n}-x^{2n-1}y+x^{2n-2}y^2-\cdots+x^2y^{2n-2}-xy^{2n-1}+y^{2n})\\
+ &\quad =x^{2n+1}-x^{2n}y+x^{2n-1}y^2-\cdots+x^3y^{2n-2}-x^2y^{2n-1}+xy^{2n}\\
+ &\qquad {}+x^{2n}y-x^{2n-1}y^2+\cdots-x^3y^{2n-2}+x^2y^{2n-1}-xy^{2n}+y^{2n+1}.
+\end{align*}
+
+All terms but the first and last cancel, and we are left with
+\begin{important}
+\[
+ \begin{aligned}
+ x^{2n+1}+y^{2n+1}=(x+y)(&x^{2n}-x^{2n-1}y+x^{2n-2}y^2-\cdots\\
+                         &{}+x^2y^{2n-2}-xy^{2n-1}+y^{2n})
+ \end{aligned}
+\]
+\end{important}
+\end{solution}
+
+The most common instance of this factorization is the \textbf{sum of cubes} factorization:
+
+\[
+  x^3 + y^3 = (x + y)(x^2 - xy + y^2).
+\]
+
+You might wonder why we focus on sums of odd powers. To see why we cannot factor $x^2 + y^2$ over the reals, notice that if $x^2 + y^2 = 0$, then $x^2 = -y^2$. Taking the square root of both sides gives $x = \pm iy$. In other words, if we view $x^2 + y^2$ as a polynomial in $x$, its roots are $iy$ and $-iy$, which means we can factor it as $x^2 + y^2 = (x + iy)(x - iy)$. That is, we can factor it over complex numbers, but not over real numbers.
+
+However, as we'll see in our next problem, we can sometimes still use our sum of powers factorization when the powers are even.
+
+\begin{solution}{multi-12}[{
+Show that $3^{50}+8^{50}$ is divisible by 73.
+}]
+We certainly aren't going to compute $3^{50} + 8^{50}$. Instead, we'll look for a way to factor it, hoping we can eventually write it as the product of 73 and an integer. We don't have a factorization for the sum of 50th powers, but any 50th power is also a 5th power and a 25th power. So, we factor $3^{50} + 8^{50}$ as a sum of 5th powers and as a sum of 25th powers:
+\begin{align*}
+ 3^{50}+8^{50}&=(3^{10})^5+(8^{10})^5\\
+   &=(3^{10}+8^{10})\bigl((3^{10})^4-(3^{10})^3(8^{10})+(3^{10})^2(8^{10})^2\\
+   &\hspace{8em}{}-(3^{10})(8^{10})^3+(8^{10})^4\bigr),\\
+ 3^{50}+8^{50}&=(3^2)^{25}+(8^2)^{25}\\
+   &=(3^2+8^2)\bigl((3^2)^{24}-(3^2)^{23}(8^2)+\cdots-(3^2)(8^2)^{23}+(8^2)^{24}\bigr).
+\end{align*}
+The first factorization requires more work to be useful (try factoring $3^{10} + 8^{10}$), but the second is immediately a winner, because $3^2 + 8^2 = 73$. Our second factorization tells us that $3^{50} + 8^{50}$ equals 73 times an integer, which means $3^{50} + 8^{50}$ is divisible by 73.
+\end{solution}
+
+\begin{concept}
+Factorization can be useful in number theory problems involving divisibility.
+\end{concept}
+
+Notice that we were able to apply our factorization for $x^{2n+1} + y^{2n+1}$ to a sum of even powers in Problem 9.12 because the even power, 50, is divisible by odd numbers besides 1 (namely, 5 and 25). So, we can view the $50^{\text{th}}$ powers as $5^{\text{th}}$ or $25^{\text{th}}$ powers and use the factorization of $x^{2n+1} + y^{2n+1}$.
+
+\begin{solution}{multi-13}[{
+Compute the number of ordered triples of integers $(x,y,z)$ with $1729<x,y,z<1999$ such that
+\[
+ x^2+xy+y^2=y^3-x^3\qquad\text{and}\qquad yz+1=y^2+z.
+\]
+\ProblemSource{ARML}
+}]
+We hope to simplify the system of equations, so we look for helpful factorizations or manipulations. We note that the right side of the first equation is a difference of cubes. Factoring the right side of $x^2 + xy + y^2 = y^3 - x^3$ gives us
+
+\[
+  x^2 + xy + y^2 = (y - x)(y^2 + xy + x^2).
+\]
+
+Since $x$ and $y$ are positive, the factor $x^2 + xy + y^2$ is nonzero. So, we can divide both sides of our equation by $x^2 + xy + y^2$ to find $1 = y - x$. Therefore, $y = x + 1.$
+Unfortunately, the relationship we discovered between $x$ and $y$ doesn't help us with the second equation. Neither side factors and nothing jumps out of the expressions on either side that seems helpful, so we move all the terms to one side of the equation to give ourselves another perspective:
+
+\[
+  y^2 - yz + z - 1 = 0.
+\]
+
+\begin{concept}
+Experiment with equations that you're unsure how to handle. Rearrange them and look for familiar expressions or forms. Don't just stare at them!
+\end{concept}
+
+We could factor $y$ out of the first two terms, but this doesn't help much. However, we also notice that we have a difference of squares, $y^2 - 1$. Factoring this gives us
+
+\[
+  (y + 1)(y - 1) - yz + z = 0.
+\]
+
+Factoring $z$ out of the last two terms gives $(y + 1)(y - 1) - z(y - 1) = 0$. Aha! We can factor out $y - 1$ to get
+
+\[
+  (y + 1 - z)(y - 1) = 0.
+\]
+
+Since $y > 1729$, we know that $y - 1$ is nonzero. Dividing by $y - 1$ gives us $y + 1 - z = 0$, so $y = z - 1.$
+
+From $y = x + 1$, we have $x = y - 1$, and $y = z - 1$ gives $z = y + 1$. So, for each possible value of $y$, the triple $(x, y, z) = (y - 1, y, y + 1)$ is the only possible solution to the system with that value of $y$. Since $1729 < x, y, z < 1999$, we must have $1730 < y < 1998$ in order to keep $x = y - 1$ and $z = y + 1$ in the permissible range of values. Since there are $1998-1730-1=267$ integers between 1730 and 1998, there are 267 triples of integers $(x, y, z)$ that are solutions to the given equations.
+\end{solution}
+
+\begin{solution}{multi-14}[{
+Factor $x^4+x^2+1$ over the real numbers.
+}]
+The expression we must factor has the form $y^2 + y + 1$ for $y = x^2$. We recognize $y^2 + y + 1$ as a factor of $y^3 - 1$. Since $y^3 - 1 = (y - 1)(y^2 + y + 1)$, we have $y^2 + y + 1 = (y^3 - 1)/(y - 1).$
+
+Letting $y = x^2$, we have
+
+\[
+  x^4 + x^2 + 1 = \frac{x^6 - 1}{x^2 - 1}.
+\]
+
+Now we factor the numerator, first using the difference of squares factorization, then both the sum and difference of cubes factorizations:
+
+\[
+  x^4 + x^2 + 1 = \frac{x^6 - 1}{x^2 - 1}
+  = \frac{(x^3+1)(x^3-1)}{x^2-1}
+  = \frac{(x+1)(x-1)(x^2+x+1)(x^2-x+1)}{x^2-1}.
+\]
+
+Since $x^2 - 1 = (x + 1)(x - 1)$, we have
+
+\[
+  x^4 + x^2 + 1 = (x^2 + x + 1)(x^2 - x + 1).
+\]
+
+Neither of the quadratics on the right side has real roots, so we cannot factor any further over the reals.
+\end{solution}
+
+In Chapter 10, we'll take another look at expressions like $1 + x^2 + x^4$ when we discuss geometric series.
+
+\begin{solution}{multi-15}[{
+Factor
+\[
+ f(x)=x^{10}+2x^9+3x^8+4x^7+5x^6+6x^5+5x^4+4x^3+3x^2+2x+1
+\]
+as the product of linear and quadratic expressions with real coefficients.
+}]
+Before tackling this tenth degree polynomial, we try to think of similar polynomials that we know how to deal with. We notice that the coefficients of the polynomial go up by 1 until they reach 6, then back down by 1 until they reach 1. The expansion $(x+1)^2=x^2+2x+1$ is similar in this regard: the coefficients go up to 2, then back down. So, does this give us any insight into, say, $x^4+2x^3+3x^2+2x+1$?
+
+Because the leading term of $x^4+2x^3+3x^2+2x+1$ is $x^4$, the constant term is 1, and all the coefficients are positive, we guess that
+
+\[
+  x^4+2x^3+3x^2+2x+1=(x^2+ax+1)(x^2+bx+1),
+\]
+
+for some constants $a$ and $b$. We need the coefficients of $x^3$ and of $x$ in the expansion of the right side both to be 2, so we try $a=b=1$. Sure enough, we find that
+
+\[
+  (x^2+x+1)^2=x^4+2x^3+3x^2+2x+1.
+\]
+
+Hmmm... Comparing this to our expansion of $(x+1)^2$, we start to see a pattern. We guess that $f(x)$ equals $(x^5+x^4+x^3+x^2+x+1)^2$. We expand
+
+\[
+  (x^5+x^4+x^3+x^2+x+1)(x^5+x^4+x^3+x^2+x+1)
+\]
+
+to check if it works. To expand this product, we must add every possible product of a term in the first factor and a term in the second. The expansion clearly has $x^{10}$ as its first term. There are two $x^9$ terms, $(x^5)(x^4)$ and $(x^4)(x^5)$. There are three $x^8$ terms, $(x^5)(x^3), (x^4)(x^4),$ and $(x^3)(x^5)$. Continuing in this manner, we find that
+
+\[
+  \begin{aligned}
+ &x^{10}+2x^9+3x^8+4x^7+5x^6+6x^5+5x^4+4x^3+3x^2+2x+1\\
+ &\qquad=(x^5+x^4+x^3+x^2+x+1)^2.
+ \end{aligned}
+\]
+
+We're not finished. We have to try to factor $x^5 + x^4 + x^3 + x^2 + x + 1$. We turn to our strategy from Problem 9.14. We recognize this polynomial as a factor of $x^6 - 1$, and we have
+
+\[
+  \begin{aligned}
+ x^5+x^4+x^3+x^2+x+1
+ &=\frac{x^6-1}{x-1}=\frac{(x^3-1)(x^3+1)}{x-1}\\
+ &=\frac{(x-1)(x^2+x+1)(x+1)(x^2-x+1)}{x-1}\\
+ &=(x+1)(x^2+x+1)(x^2-x+1).
+ \end{aligned}
+\]
+
+The quadratics in this final expression have nonreal roots, so we cannot factor any further. So, we finally have
+
+\[
+  f(x) = (x^5 + x^4 + x^3 + x^2 + x + 1)^2 = (x + 1)^2(x^2 + x + 1)^2(x^2 - x + 1)^2.
+\]
+\end{solution}
+
+Notice that we did a lot of guessing on the way to finding a solution. These weren't blind, lucky guesses; each was based on a few observations or patterns. Moreover, we confirmed each guess by working out our hunches to see if they were correct. This is not only a perfectly valid approach to problems, it's also an important problem solving strategy.
+
+\begin{concept}
+Don't be afraid to guess. A great many problems can be solved by looking for patterns or clues, guessing an answer, then showing that your guess is indeed the correct answer.
+\end{concept}
+
+\begin{solution}{multi-16}[{
+Find two 4-digit numbers whose product is $4^8+6^8+9^8$.
+}]
+None of our factorizations is immediately useful. We notice that the bases in the expression are $2^2$, $2\cdot3$, and $3^2$, so we write the expression in terms of 2s and 3s:
+\[
+ 4^8+6^8+9^8=(2^2)^8+(2\cdot3)^8+(3^2)^8=2^{16}+(2\cdot3)^8+3^{16}.
+\]
+
+This is very close to the expansion of $(2^8+3^8)^2$. If the middle term were $2(2\cdot3)^8$, then the expression would be the expansion of $(2^8+3^8)^2$. This gives us an idea. Let's “complete the square”:
+\begin{align*}
+ 2^{16}+(2\cdot3)^8+3^{16} &=2^{16}+(2\cdot3)^8+3^{16}+(2\cdot3)^8-(2\cdot3)^8\\
+ &=2^{16}+2(2\cdot3)^8+3^{16}-(2\cdot3)^8\\
+ &=(2^8+3^8)^2-(2\cdot3)^8.
+\end{align*}
+
+We have a difference of squares! Factoring it gives
+\begin{align*}
+ 4^8+6^8+9^8 &=(2^8+3^8)^2-(2\cdot3)^8\\
+ &=(2^8+3^8+(2\cdot3)^4)(2^8+3^8-(2\cdot3)^4)\\
+ &=8113\cdot5521.
+\end{align*}
+\end{solution}
+
+Problem 9.16 gives us both another method of completing the square, and another use for doing so.
+
+\begin{important}
+We can sometimes factor the sum of even powers of expressions by creating a difference of squares. We do so by adding and subtracting an appropriate perfect square so that the result is the square of a binomial minus the perfect square.
+\end{important}
+
+Here's another problem that illustrates this strategy:
+
+\begin{solution}{multi-17}[{
+Evaluate
+\[
+  \frac{(10^4 + 324)(22^4 + 324)(34^4 + 324)(46^4 + 324)(58^4 + 324)}{(4^4 + 324)(16^4 + 324)(28^4 + 324)(40^4 + 324)(52^4 + 324)}
+\]
+
+without a calculator. \ProblemSource{AIME}
+}]
+We can't cancel anything, but we do notice that each factor in the numerator and denominator has the form $n^4 + 324$. So, if we find a way to factor $n^4 + 324$, we may be able to use this factorization to do some canceling and simplify the fraction. Since $324 = 18^2$, we have $n^4 + 18^2$. This is a sum of squares, which gets us thinking about using our new "building a difference of squares" strategy.
+
+We seek a term we can add to $n^4 + 18^2$ to make the result the square of a binomial. This binomial must be $n^2 + 18$, since squaring this will give us both an $n^4$ term and an $18^2$ term. We find
+
+\[
+  (n^2 + 18)^2 = n^4 + 36n^2 + 18^2,
+\]
+
+so $n^4 + 18^2 = (n^2 + 18)^2 - 36n^2$. Success! We can factor the right side as a difference of squares, to find
+
+\[
+  n^4 + 18^2 = (n^2 + 18)^2 - 36n^2 = (n^2 - 6n + 18)(n^2 + 6n + 18).
+\]
+
+So, now our fraction is
+
+\[
+  \begin{gathered}
+\frac{
+(10^2-6\cdot10+18)(10^2+6\cdot10+18)
+(22^2-6\cdot22+18)(22^2+6\cdot22+18)
+}{
+(4^2-6\cdot4+18)(4^2+6\cdot4+18)
+(16^2-6\cdot16+18)(16^2+6\cdot16+18)
+}\\
+\qquad\times\,\cdots\,\times
+\frac{
+(58^2-6\cdot58+18)(58^2+6\cdot58+18)
+}{
+(52^2-6\cdot52+18)(52^2+6\cdot52+18)
+}.
+\end{gathered}
+\]
+
+We might think we're stuck again, but we notice that
+
+\[
+  10^2 - 6 \cdot 10 = (10 - 6)(10) = 4(10) = 4(4 + 6) = 4^2 + 6 \cdot 4,
+\]
+
+so the factors $(10^2 - 6 \cdot 10 + 18)$ and $(4^2 + 6 \cdot 4 + 18)$ are equal, and therefore cancel. Maybe it's a coincidence. Let's see if there's a factor in the denominator equal to $(10^2 + 6 \cdot 10 + 18)$. There is—the very next factor, $(16^2 - 6 \cdot 16 + 18)$, because
+
+\[
+  10^2 + 6 \cdot 10 = (10 + 6)(10) = (16)(10) = 16(16 - 6) = 16^2 - 6 \cdot 16.
+\]
+
+Doing a little more factorization reveals why these factors in the numerator match factors in the denominator. We write each factor of the form $n^2 - 6n + 18$ as $n(n - 6) + 18$ and each factor of the form $n^2 + 6n + 18$ as $n(n + 6) + 18$:
+
+\[
+  \frac{(10 \cdot 4 + 18)(10 \cdot 16 + 18)(22 \cdot 16 + 18)(22 \cdot 28 + 18) \cdots (58 \cdot 52 + 18)(58 \cdot 64 + 18)}{(4 \cdot (-2) + 18)(4 \cdot 10 + 18)(16 \cdot 10 + 18)(16 \cdot 22 + 18) \cdots (52 \cdot 46 + 18)(52 \cdot 58 + 18)}
+\]
+
+Now we see that everything cancels except the last term in the numerator and the first term in the denominator, and we have
+
+\[
+  \frac{58 \cdot 64 + 18}{4 \cdot (-2) + 18} = \frac{3730}{10} = 373.
+\]
+\end{solution}
+
+\begin{concept}
+Experimentation and searching for patterns are critical factoring skills.
+\end{concept}
+
+\Exercises
+
+\begin{exercise}
+Find all 6 roots of $f(x)=x^6-1$.
+\end{exercise}
+
+\begin{exercise}
+Compute all ordered pairs $(x,y)$ such that $xy+9=y^2$ and $xy+7=x^2$. \ProblemSource{ARML}
+\end{exercise}
+
+\begin{exercise}
+Show that $2^{27}+3^{27}$ is divisible by 35.
+\end{exercise}
+
+\begin{exercise}
+Let $x^3=8x+y$ and $y^3=x+8y$. If $|x|\ne |y|$, then find $x^2+y^2$.
+\end{exercise}
+
+\begin{exercise}
+Find $(a/c)^3$ if $\dfrac{1}{a+c}=\dfrac1a+\dfrac1c$. \ProblemSource{Mandelbrot}
+\end{exercise}
+
+\begin{exercise}
+Given that 7,999,999,999 has at most two prime factors, find its largest prime factor. \ProblemSource{HMMT} \textbf{Hints:} 347
+\end{exercise}
+
+\begin{exercise}
+Compute the real value of $x$ such that $(x^2+x+1)(x^6+x^3+1)=\dfrac{10}{x-1}$. \ProblemSource{ARML}
+\end{exercise}
+
+\begin{exercise}*
+* Show that $n^4-20n^2+4$ is composite for all integers $n$, where $n>4$. \ProblemSource{Crux Mathematicorum} \textbf{Hints:} 283
+\end{exercise}

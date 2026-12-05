@@ -1,0 +1,547 @@
+% Printed pages 166–176 (source PDF pages 185–195).
+\Problems
+
+\begin{problem}{polydiv-04}
+Suppose that $a, b,$ and $c$ are constants such that
+
+\[
+  (2x^2 + 3x + 7)(ax^2 + bx + c) = 2x^4 + 11x^3 + 9x^2 + 13x - 35.
+\]
+\begin{problemparts}
+  \item Use the coefficient of $x^4$ to find $a$.
+  \item Use the coefficient of $x^3$ to find $b$.
+  \item Find $c$. Check your answer by expanding the product on the left side using your values of $a, b,$ and $c$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{polydiv-05}
+In this problem we divide $x^3 + 7x^2 - x + 11$ by $x - 5$. Let $g_1(x) = \frac{x^3 + 7x^2 - x + 11}{x - 5}$, so $(x - 5)g_1(x) = x^3 + 7x^2 - x + 11$.
+\begin{problemparts}
+  \item Why must the highest degree term of $g_1(x)$ be $x^2$?
+  \item Let $g_1(x) = x^2 + g_2(x)$, so that we have
+
+  \[
+    \frac{x^3 + 7x^2 - x + 11}{x - 5} = x^2 + g_2(x).
+  \]
+
+  Find $(x - 5)g_2(x)$ by multiplying this equation by $x - 5$. Find the highest degree term of $g_2(x)$.
+  \item Let $g_2(x) = ax + g_3(x)$, where $ax$ is the highest degree term from part (b), so we have
+
+  \[
+    \frac{x^3 + 7x^2 - x + 11}{x - 5} = x^2 + ax + g_3(x).
+  \]
+
+  Find $g_3(x)$.
+  \item Combine the previous parts to write $\frac{x^3 + 7x^2 - x + 11}{x - 5} = q(x) + \frac{r}{x - 5}$, where $q(x)$ is a polynomial and $r$ is a constant.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polydiv-04}[{
+Find the constants $a, b, c$ such that
+
+\[
+  (2x^2 + 3x + 7)(ax^2 + bx + c) = 2x^4 + 11x^3 + 9x^2 + 13x - 35.
+\]
+}]
+The only way to produce an $x^4$ term when expanding the product on the left side is when multiplying $(2x^2)(ax^2) = 2ax^4$. This must equal the $2x^4$ on the right, so we must have $2a = 2$, which gives us $a = 1$. Now we seek the constants $b$ and $c$ such that
+
+\[
+  (2x^2 + 3x + 7)(x^2 + bx + c) = 2x^4 + 11x^3 + 9x^2 + 13x - 35.
+\]
+
+Looking at the $x^4$ term helped us find $a$, so let's take a look at the $x^3$ term. On the right, we have $11x^3$, and the only $x^3$ terms that will appear in the expansion on the left side are $(2x^2)(bx)$ and $(3x)(x^2)$. So, we must have
+
+\[
+  2bx^3 + 3x^3 = 11x^3.
+\]
+
+Therefore, we must have $2b + 3 = 11$, so $b = 4$. We could move on to $x^2$ to find $c$, or we can use a bit of a shortcut by noticing that the only constant term in the expansion of $(2x^2 + 3x + 7)(ax^2 + bx + c)$ is $7c$, so we must have $7c = -35$ to match the constant term of the given quartic polynomial. This gives us $c = -5$. Checking our answer, we find that
+
+\[
+  (2x^2 + 3x + 7)(x^2 + 4x - 5) = 2x^4 + 11x^3 + 9x^2 + 13x - 35.
+\]\hfill\qedsymbol
+\end{solution}
+
+This section is titled "Introduction to Polynomial Division," but the last problem is a multiplication problem. What does it have to do with division?
+
+One way to think of division is as the "reverse" of multiplication. In other words, when trying to evaluate the division $35/7$, we can ask ourselves, "By what must we multiply 7 to get 35?" Because $7 \times 5 = 35$, we know that $35/7 = 5$. In much the same way, because our work in Problem 6.4 tells us that
+
+\[
+  (2x^2 + 3x + 7)(x^2 + 4x - 5) = 2x^4 + 11x^3 + 9x^2 + 13x - 35,
+\]
+
+we know that
+
+\[
+  \frac{2x^4 + 11x^3 + 9x^2 + 13x - 35}{2x^2 + 3x + 7} = x^2 + 4x - 5.
+\]
+
+Let's try using this insight to perform a polynomial division.
+
+\begin{solution}{polydiv-05}[{
+Let $f(x) = x^3 + 7x^2 - x + 11$ and $d(x) = x - 5$. Find a polynomial $q(x)$ and a constant $r$ such that
+
+\[
+  \frac{f(x)}{d(x)} = q(x) + \frac{r}{d(x)}.
+\]
+}]
+Let
+
+\[
+  g_1(x) = \frac{x^3 + 7x^2 - x + 11}{x - 5}.
+\]
+
+We hope to write $g_1(x)$ in the form $q(x) + r/(x - 5)$, where $q(x)$ is a polynomial and $r$ is a constant. We multiply the equation by $x - 5$ to get rid of the denominator, and we have
+
+\[
+  (x - 5)g_1(x) = x^3 + 7x^2 - x + 11.
+\]
+
+This means we seek the expression that we must multiply $x-5$ by to get $x^3+7x^2-x+11$. The leading term on the right is $x^3$, so we know the leading term of $(x-5)g_1(x)$ must also be $x^3$. So, we let $g_1(x) = x^2 + g_2(x)$ for some expression $g_2(x)$, since this makes the leading term of $(x-5)(x^2 + g_2(x))$ be $x^3$. So, now we have
+
+\[
+  (x-5)(x^2 + g_2(x)) = x^3 + 7x^2 - x + 11.
+\]
+
+Expanding the product on the left gives
+
+\[
+  (x-5)x^2 + (x-5)g_2(x) = x^3 + 7x^2 - x + 11.
+\]
+
+Subtracting $(x-5)x^2$ from both sides gives us
+
+\[
+  (x-5)g_2(x) = x^3 + 7x^2 - x + 11 - (x-5)x^2 = 12x^2 - x + 11.
+\]
+
+We need a $12x^2$ term in the expansion of $(x-5)g_2(x)$ to match the $12x^2$ term in $12x^2 - x + 11$, so we let $g_2(x) = 12x + g_3(x)$, which gives us
+
+\[
+  (x-5)(12x + g_3(x)) = 12x^2 - x + 11.
+\]
+
+Expanding the product on the left gives
+
+\[
+  (x-5)(12x) + (x-5)g_3(x) = 12x^2 - x + 11,
+\]
+
+so we have
+
+\[
+  (x-5)g_3(x) = 12x^2 - x + 11 - (x-5)(12x) = 59x + 11.
+\]
+
+We need a $59x$ term in the expansion of $(x-5)g_3(x)$ to match the $59x$ on the right, so we let $g_3(x) = 59 + g_4(x)$, which gives us
+
+\[
+  (x-5)(59 + g_4(x)) = 59x + 11.
+\]
+
+Expanding the left side gives us
+
+\[
+  59(x-5) + (x-5)g_4(x) = 59x + 11.
+\]
+
+Simplifying this equation, we have
+
+\[
+  (x-5)g_4(x) = 306.
+\]
+
+Uh-oh. Clearly $g_4(x)$ isn't a polynomial. Did we make a mistake?
+
+No! Dividing this equation by $x-5$ gives us
+
+\[
+  g_4(x) = \frac{306}{x-5}.
+\]
+
+If we look back through our steps, we have
+
+\begin{align*}
+  g_1(x) &= x^2 + g_2(x)\\
+  &= x^2 + 12x + g_3(x)\\
+  &= x^2 + 12x + 59 + g_4(x)\\
+  &= x^2 + 12x + 59 + \frac{306}{x-5}.
+\end{align*}
+
+\[
+  \frac{x^3 + 7x^2 - x + 11}{x - 5} = x^2 + 12x + 59 + \frac{306}{x - 5},
+\tag{$\spadesuit$}
+\]
+
+which means our desired $q(x)$ and $r$ are $q(x) = x^2 + 12x + 59$ and $r = 306$.\qedhere
+\end{solution}
+
+When we divide one integer into another, we have a quotient and a remainder. For example, 233 divided by 5 gives a quotient of 46 and a remainder of 3:
+
+\[
+  \frac{233}{5} = 46 + \frac{3}{5}.
+\]
+
+Multiplying this equation by the divisor, we see that we can also express our division in terms of multiplication and addition:
+
+\[
+  233 = 5 \times 46 + 3.
+\]
+
+The remainder of a division is always less than the divisor (the number we are dividing by).
+
+In general, we can express the fact that $n$ divided by $d$ gives a quotient $q$ with remainder $r$ (where $0 \leq r < d$) as
+
+\[
+  \frac{n}{d} = q + \frac{r}{d}.
+\]
+
+Multiplying both sides by $d$ gives us
+
+\[
+  n = qd + r.
+\]
+
+So, when dividing an integer $n$ by another integer $d$, we seek the integers $q$ and $r$ such that $n = qd + r$ and $0 \leq r < d$.
+
+Dividing polynomials is essentially the same game. When we divide the polynomial $f(x)$ by the polynomial $d(x)$, we seek polynomials $q(x)$ and $r(x)$ such that
+
+\[
+  \frac{f(x)}{d(x)} = q(x) + \frac{r(x)}{d(x)}.
+\]
+
+Multiplying both sides by $d(x)$ gives us
+
+\[
+  f(x) = q(x) \cdot d(x) + r(x).
+\]
+
+When dividing one integer into another, the remainder must be less than the divisor. For polynomials, our measure of the "size" of a polynomial is its degree. When dividing the polynomial $d(x)$ into $f(x)$, the remainder must either be 0, or the degree of the remainder must be less than the degree of the divisor.
+
+\begin{important}
+When the polynomial $f(x)$ is divided by the polynomial $d(x)$, the quotient $q(x)$ and remainder $r(x)$ are the polynomials such that
+
+\[
+  f(x) = q(x) \cdot d(x) + r(x)
+\]
+
+and either $r(x) = 0$ or $\deg r < \deg d$.
+\end{important}
+
+If the remainder is 0 when the polynomial $f(x)$ is divided by the polynomial $d(x)$, then we say that $f(x)$ is \textbf{divisible} by $d(x)$. Again, this is just like division of integers: if the remainder is 0 when the integer $n$ is divided by an integer $d$, then $n$ is \textbf{divisible} by $d$.
+We've already seen a couple examples of polynomial division. In Problem 6.4, we found that
+
+\[
+  \frac{2x^4 + 11x^3 + 9x^2 + 13x - 35}{2x^2 + 3x + 7} = x^2 + 4x - 5,
+\]
+
+so the quotient when $2x^4 + 11x^3 + 9x^2 + 13x - 35$ is divided by $2x^2 + 3x + 7$ is $x^2 + 4x - 5$, and the remainder is 0. Therefore, $2x^4 + 11x^3 + 9x^2 + 13x - 35$ is divisible by $2x^2 + 3x + 7$.
+
+In Problem 6.5, we found that
+
+\[
+  \frac{x^3 + 7x^2 - x + 11}{x - 5} = x^2 + 12x + 59 + \frac{306}{x - 5}.
+\]
+
+The quotient is $x^2 + 12x + 59$ and the remainder is 306.
+
+\begin{warning}
+The remainder is 306, not $306/(x - 5)$, just as the remainder when 33 is divided by 5 is 3, not $3/5$.
+\end{warning}
+
+Multiplying Equation $(\spadesuit)$ by $x - 5$ gives us
+
+\[
+  x^3 + 7x^2 - x + 11 = (x - 5)(x^2 + 12x + 59) + 306.
+\]
+
+We can check our work by expanding the product on the right side:
+
+\[
+  \begin{aligned}
+(x - 5)(x^2 + 12x + 59) + 306 &= x(x^2 + 12x + 59) - 5(x^2 + 12x + 59) + 306 \\
+&= x^3 + 12x^2 + 59x - 5x^2 - 60x - 295 + 306 \\
+&= x^3 + 7x^2 - x + 11.
+\end{aligned}
+\]
+
+This matches our original $f(x)$, so our quotient and remainder are correct.
+
+\begin{concept}
+Just as you can check integer division with multiplication and addition, you can check polynomial division. If $f(x)$ divided by $d(x)$ gives a quotient of $q(x)$ and remainder of $r(x)$, we must have
+\[
+  d(x) \cdot q(x) + r(x) = f(x).
+\]
+\end{concept}
+
+You may have found a somewhat faster solution to Problem 6.5 on your own. However, we can use our solution above to build a method of long division for polynomials that is very much like the long division we perform to divide one integer into another. We'll now walk through our solution to Problem 6.5 again, and develop our long division method as we go.
+
+Our initial set-up is just like integer long division; this is shown at right. When we are finished, line (6.1) will contain the quotient. On line (6.2), we place the polynomial we are dividing inside the division bracket and we place the divisor on the left.
+
+\[
+\PolyDivisionSteps{0}{&&&&&(6.1)}
+\]
+
+Our first step in our solution to Problem 6.5 was to find the highest degree term of $g_1(x)$ such that
+
+\[
+  (x - 5)g_1(x) = x^3 + 7x^2 - x + 11.
+\]
+
+Since $x$ times the highest degree term of $g_1(x)$ must equal $x^3$, the highest degree term of $g_1(x)$ is $x^3/x = x^2$. This is the leading term of our quotient.
+
+In our long division, we find the leading term of our quotient by dividing the leading term of the divisor $(x - 5)$ into the leading term of $x^3 + 7x^2 - x + 11$. We place the resulting $x^2$ in line (6.1) as the leading term of our quotient.
+
+\[
+\PolyDivisionSteps{1}{&x^2&&&&(6.1)}
+\]
+
+Next in our solution to Problem 6.5, we write $g_1(x) = x^2 + g_2(x)$, so $(x - 5)(x^2 + g_2(x)) = x^3 + 7x^2 - x + 11$. Expanding the left side gives us $(x - 5)x^2 + (x - 5)g_2(x) = x^3 + 7x^2 - x + 11$. Rearranging this gives us
+\[(x-5)g_2(x)=x^3+7x^2-x+11-(x-5)x^2=12x^2-x+11.\qquad(\spadesuit)\]
+
+So, $(x - 5)g_2(x)$ gives us what's left when $(x - 5)x^2$ is subtracted from $x^3 + 7x^2 - x + 11$.
+
+In our long division, we multiply the quotient term we just found $(x^2)$ by the divisor $(x - 5)$, and subtract this product from $x^3 + 7x^2 - x + 11$ on line (6.3). The subtraction is exactly the same as the subtraction on line $(\spadesuit)$. Notice that the resulting difference, $12x^2 - x + 11$, on line (6.4) is the same as the final right side on line $(\spadesuit)$ above.
+
+\[
+\PolyDivisionSteps{2}{&x^2&&&&(6.1)}
+\]
+
+Now, we simply repeat the process, finding the highest degree term of $g_2(x)$ using our equation
+
+\[
+  (x - 5)g_2(x) = 12x^2 - x + 11.
+\]
+
+Notice that we are essentially just dividing $x - 5$ into $12x^2 - x + 11$ in this step. The highest degree term of $g_2(x)$ times $x$ gives us $12x^2$, so the highest degree term of $g_2(x)$ is $12x^2/x = 12x$.
+
+In our long division, we are also now dividing $x - 5$ into the polynomial $12x^2 - x + 11$ on line (6.4). We find the next term of the quotient by dividing the leading term of the divisor $x - 5$ into the leading term of our difference $12x^2 - x + 11$ on line (6.4). This gives us $12x^2/x = 12x$, which we place as our next term of the quotient in line (6.1).
+\[
+\PolyDivisionSteps{3}{&x^2&+12x&&&(6.1)}
+\]
+
+\begin{algebraextra}
+\emph{The Universe is a grand book which cannot be read until one first learns to comprehend the language and become familiar with the characters in which it is composed. It is written in the language of mathematics.}
+\hfill\textup{--- Galileo Galilei}
+\end{algebraextra}
+
+Next up in our solution to Problem 6.5, we write $g_2(x) = 12x + g_3(x)$, so we have
+
+\[
+  (x - 5)(12x + g_3(x)) = 12x^2 - x + 11
+\]
+
+As before, we expand the left side to get $(x - 5)(12x) + (x - 5)g_3(x) = 12x^2 - x + 11$. Rearranging then gives
+
+\[
+  (x - 5)g_3(x) = 12x^2 - x + 11 - (x - 5)(12x) = 59x + 11. \qquad (\clubsuit)
+\]
+
+So, $(x - 5)g_3(x)$ gives us what's left when $(x - 5)(12x)$ is subtracted from $12x^2 - x + 11.$
+
+Now back to our long division. We multiply the quotient term we just found $(12x)$ by the divisor $(x - 5)$, and subtract this product from $12x^2 - x + 11$ on line (6.4). The subtraction is exactly the same as the subtraction on line $(\clubsuit)$. Notice that the resulting difference on line (6.6), $59x + 11$, is the same as the final right side on line $(\clubsuit)$ above. This step should look very familiar. It's essentially the same process that produced line (6.4).
+
+\[
+\PolyDivisionSteps{4}{&x^2&+12x&&&(6.1)}
+\]
+
+You know what's coming next. Our equation $(x - 5)g_3(x) = 59x + 11$ tells us that the highest degree term of $g_3(x)$ is $59x/x = 59$. So, we have $g_3(x) = 59 + g_4(x)$, and $(x - 5)(59 + g_4(x)) = 59x + 11$. Expanding the left side and rearranging gives
+
+\[
+  (x - 5)g_4 = 59x + 11 - (x - 5)(59) = 306
+\]
+
+We can't divide anymore, so 306 is our remainder and our quotient is $x^2 + 12x + 59.$
+
+We continue with our long division by dividing $x - 5$ into $59x + 11$ on line (6.6). This tells us the next term of our quotient is $59x/x = 59$, which we place on line (6.1). We then subtract the product of this term and the divisor $(59(x - 5))$ on line (6.7), which gives us a difference of 306 on line (6.8). We can't divide any further, because the leading term of the divisor doesn't divide into the leading term of line (6.8). So, line (6.1) gives us our quotient and line (6.8) gives us our remainder, and we have
+
+\[
+  \frac{x^3+7x-x+11}{x-5} = x^2 + 12x + 59 + \frac{306}{x - 5}.
+\]
+
+{\small\textbf{Editor’s note.} The numerator in the source should contain $7x^2$, as in the earlier display.\par}
+
+\[
+\PolyDivisionSteps{5}{&x^2&+12x&+59&&(6.1)}
+\]
+
+Now, it's your turn to try long division. Don't be intimidated by more complicated divisors such as $2x - 1$ or $x^2 - 3x + 5$. The long division process for these works exactly the same way it did above for $x - 5$. At each step, we are dividing the divisor into a polynomial. We divide the leading term of the polynomial by the leading term of our divisor to get the next term in the quotient. Then, we subtract the product of this next term and the divisor from the polynomial. This gives us a new polynomial to divide by the divisor in our next step.
+
+\Problems
+
+\begin{problem}{polydiv-06}
+Find the quotient and remainder when $x + 6$ is divided into $3x^2 + 3x - 7$.
+\end{problem}
+
+\begin{problem}{polydiv-07}
+Steve divided $2x - 1$ into $6x^4 - 7x^3 + 22x^2 - 24x - 13$ and came up with a quotient of $6x^3 - x^2 + 21x - 3$ and a remainder of $-16$. Looking at his answer, he immediately knew he had made a mistake. How could he quickly tell he made a mistake, and what are the correct quotient and remainder?
+\end{problem}
+
+\begin{problem}{polydiv-08}
+Steve’s at it again. He divides $x^2 - 3x + 5$ into $x^4 - 3x^3 + 7x - 1$, and gets a quotient of $x$ with a remainder of $2x - 1$. Again, he immediately realizes he has made a mistake. How could he quickly tell he made a mistake, and what are the correct quotient and remainder?
+\end{problem}
+
+\begin{problem}{polydiv-09}
+In this problem we explore why the quotient and remainder are unique when one polynomial is divided into another. Suppose we are dividing the polynomial $d(x)$ into $f(x)$. Let $q_1(x)$ and $r_1(x)$ be polynomials such that either $r_1(x) = 0$ or $\deg r_1 < \deg d$, and
+
+\[
+  f(x) = d(x) \cdot q_1(x) + r_1(x).
+\]
+
+Let $q_2(x)$ and $r_2(x)$ also be polynomials such that either $r_2(x) = 0$ or $\deg r_2 < \deg d$, and
+
+\[
+  f(x) = d(x) \cdot q_2(x) + r_2(x).
+\]
+
+We will show that $q_2(x)$ and $q_1(x)$ must be the same, and that $r_2(x)$ and $r_1(x)$ must be the same.
+\begin{problemparts}
+  \item Eliminate $f(x)$ from our two equations by subtracting the second from the first.
+  \item Rearrange the equation in part (a) by putting the remainders on the right side and the other terms on the left side.
+  \item Compare the degrees of both sides of the equation from part (b) to explain why $q_1(x)$ and $q_2(x)$ must be the same, and $r_1(x)$ and $r_2(x)$ must be the same.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{polydiv-06}
+We divide the leading term of $x + 6$ into the leading term of $3x^2 + 3x - 7$ to get the first term of our quotient, $3x^2/x = 3x$. We place this term on line (6.6.1), and then place the product of this term and the divisor on line (6.6.3). We then subtract this product on line (6.6.3) from $3x^2 + 3x - 7$ to get line (6.6.4). Then, we divide the leading term of $x + 6$ into the leading term on line (6.6.4), which gives us the next term of our quotient, $-15$. We place this term on line (6.6.1), then subtract the product of this term and $x + 6$ from line (6.6.4). The degree of the difference (line (6.6.6)) is less than the degree of $x + 6$, so we can’t divide anymore.
+
+\[
+\PolyDivisionSix
+\]
+
+The quotient is $3x - 15$ and the remainder is 83. Checking our answer, we have
+
+\[
+  (3x - 15)(x + 6) + 83 = 3x^2 + 3x - 90 + 83 = 3x^2 + 3x - 7,
+\]
+
+as expected.\qedhere
+\end{solution}
+
+\begin{solution}{polydiv-07}
+If Steve’s answer is correct, then we must have
+
+\[
+  6x^4 - 7x^3 + 22x^2 - 24x - 13 = (6x^3 - x^2 + 21x - 3)(2x - 1) - 16.
+\]
+
+We don’t have to multiply out the entire right side to see that the two sides are not the same. The leading term of the right side is clearly $12x^4$, which doesn’t match the leading term on the left. So, Steve made a mistake. Let’s figure out what the answer should have been. (As an extra challenge, see if you can figure out how Steve made his mistake.)
+
+As before, we form our quotient by dividing the leading term of the divisor into the leading terms of each of the polynomials on lines (6.7.2), (6.7.4), (6.7.6), and (6.7.8). On lines (6.7.3), (6.7.5), (6.7.7), and (6.7.9), we subtract the product of the divisor and each successive term of the quotient, thereby creating the next polynomial into which we divide $2x - 1$. The degree of the polynomial we produce on line (6.7.10) is less than the degree of the divisor, so we can’t divide any further (and line (6.7.10) is our remainder).
+
+\[
+\PolyDivisionSeven
+\]
+
+So, the quotient is $3x^3 - 2x^2 + 10x - 7$ and the remainder is $-20$. We can check this in the usual way:
+
+\[
+  \begin{aligned}
+(2x - 1)(3x^3 - 2x^2 + 10x - 7) - 20 &= 2x(3x^3 - 2x^2 + 10x - 7) - 1(3x^3 - 2x^2 + 10x - 7) - 20 \\
+&= 6x^4 - 4x^3 + 20x^2 - 14x - 3x^3 + 2x^2 - 10x + 7 - 20 \\
+&= 6x^4 - 7x^3 + 22x^2 - 24x - 13.
+\end{aligned}
+\]
+
+This matches the original polynomial we are dividing into on line (6.7.2), so our quotient and remainder are correct.\qedhere
+\end{solution}
+
+\begin{solution}{polydiv-08}
+If Steve is correct, then we must have $x^4 - 3x^3 + 7x - 1 = (x^2 - 3x + 5)(x) + 2x - 1$, but the degree of the right side is not the same as the degree of the left side. Therefore, the two sides cannot be the same.
+
+We’ll have to fix Steve’s mistake. Before we get started with our division, we notice that the polynomial we are dividing has no $x^2$ term. (Hmmm…. Maybe that’s what Steve overlooked.)
+\begin{warning}
+When dividing one polynomial by another, be careful not to overlook "missing" terms. These terms aren't really missing—their coefficients are 0. Include such terms in your long division by writing them with a coefficient of 0.
+\end{warning}
+
+Even though our divisor is not linear, we can use long division just as we have done before. To find the first term of our quotient, we divide the leading term of the divisor into the leading term of the polynomial on line (6.8.2). This gives us $x^4/x^2 = x^2$ as the first term of the quotient, and we place this term on line (6.8.1). We then subtract the product $x^2(x^2 - 3x + 5)$ on line (6.8.3). Notice that both the $x^4$ and $x^3$ terms are eliminated. So, when we divide the leading term of the divisor into the leading term of the difference on line (6.8.4), the next term of our quotient is a constant term, $-5x^2/x^2 = -5$, not a linear term. We then subtract $(-5)(x^2 - 3x + 5)$ on line (6.8.5). The resulting difference on line (6.8.6) has a smaller degree than the divisor, so we can't divide anymore.
+
+\[
+\PolyDivisionEight
+\]
+
+The quotient is $x^2 - 5$ and the remainder is $-8x + 24$. As before, we check our work:
+
+\begin{align*}
+  (x^2 - 3x + 5)(x^2 - 5) - 8x + 24 &= (x^2 - 3x + 5)(x^2) + (x^2 - 3x + 5)(-5) - 8x + 24\\
+  &= x^4 - 3x^3 + 5x^2 - 5x^2 + 15x - 25 - 8x + 24\\
+  &= x^4 - 3x^3 + 7x - 1.
+\end{align*}\hfill\qedsymbol
+\end{solution}
+
+Throughout this section, we have assumed that it is always possible to find a quotient, $q(x)$, and remainder, $r(x)$, such that $f(x) = q(x) \cdot d(x) + r(x)$ and either $\deg r < \deg d$ or $r(x) = 0$. Our long division process makes it intuitively obvious why this is true, but we won't go through all the details proving this fact. We will, however, prove that there's not more than one possible quotient and remainder for each polynomial division.
+
+\begin{solution}{polydiv-09}[{
+Show that for any two polynomials $f(x)$ and $d(x)$, where $d(x) \neq 0$, there is not more than one pair of polynomials $q(x)$ and $r(x)$ such that $f(x) = q(x) \cdot d(x) + r(x)$, and either $r(x) = 0$ or $\deg r < \deg d$.
+}]
+Suppose we have
+
+\[
+  f(x) = q_1(x) \cdot d(x) + r_1(x)
+\]
+
+and
+
+\[
+  f(x) = q_2(x) \cdot d(x) + r_2(x),
+\]
+
+where $\deg r_1 < \deg d$ (or $r_1(x) = 0$) and $\deg r_2 < \deg d$ (or $r_2(x) = 0$).
+
+Our two equations have a lot of different polynomials in them. We can at least eliminate $f(x)$ by subtracting the second equation from the first. This gives us
+
+\[
+  0 = q_1(x) \cdot d(x) - q_2(x) \cdot d(x) + r_1(x) - r_2(x).
+\]
+
+We bring the two terms with $d(x)$ to the left and factor $d(x)$ out of both terms to give
+
+\[
+  d(x)(q_2(x) - q_1(x)) = r_1(x) - r_2(x).
+\]
+
+The left side of this equation either is 0 or has degree at least $\deg d$. However, because the degree of a remainder cannot equal or exceed that of the divisor, the degrees of $r_1(x)$ and $r_2(x)$ cannot equal or exceed $\deg d$, which means that $\deg(r_1 - r_2) < \deg d$ or $r_1(x) - r_2(x) = 0$. Therefore, the right side of the equation either is 0 or has degree less than $\deg d$. Combining this with our observation about the degree of the left side, we see that the only way the two sides are equal for all $x$ is if both sides are 0.
+
+Since $r_1(x) - r_2(x) = 0$, we have $r_1(x) = r_2(x)$. Since $d(x)(q_2(x) - q_1(x)) = 0$ and $d(x)$ is a nonzero polynomial, we must have $q_2(x) - q_1(x) = 0$, so $q_2(x) = q_1(x)$ for all $x$. (This glosses over the possibility that $q_2(x) = q_1(x)$ for all $x$ except where $d(x) = 0$. That this is impossible is a consequence of the Identity Theorem, which we study in Section 7.6.)
+
+We have therefore shown that for any two polynomials $f(x)$ and $d(x)$, there cannot be more than one pair of polynomials $q(x)$ and $r(x)$ such that either $r(x) = 0$ or $\deg r < \deg d$, and
+
+\[
+  f(x) = q(x) \cdot d(x) + r(x).
+\]
+
+Note that we've only proved that there is no more than one pair of polynomials $q(x)$ and $r(x)$ that satisfy these conditions. We haven't proved that these polynomials $q(x)$ and $r(x)$ must always exist, though our process for polynomial division described earlier in this section gives us some intuition for why they must exist.
+\end{solution}
+
+\begin{important}
+The quotient and remainder in polynomial division are unique. In other words, for any two polynomials $f(x)$ and $d(x)$, there's exactly one pair of polynomials $q(x)$ and $r(x)$ such that either $r(x) = 0$ or $\deg r < \deg d$, and
+
+\[
+  f(x) = q(x) \cdot d(x) + r(x).
+\]
+
+\end{important}
+
+\Exercises
+
+\begin{exercise}
+Find the quotient and remainder for each of the following polynomial divisions:
+\begin{problemparts}
+  \item $x^2 - 19x + 17$ divided by $x + 7$
+  \item $3x^4 + 13x^2 - 9x + 122$ divided by $x^2 + x + 4$
+  \item $4x^3 + 2x - 1$ divided by $2x + 3$
+  \item $19x^5$ divided by $x - 1$
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Find a constant $c$ such that there is no remainder when $x^3 + cx^2 + 4x - 21$ is divided by $x - 3$.
+\end{exercise}
+
+\begin{exercise}
+Find $a$ if the remainder is a constant when $x^3 + 3x^2 + ax + 13$ is divided by $x^2 + 3x - 2$.
+\end{exercise}
+
+\begin{exercise}
+Teresa divides $3x^4 + 2x^3 - 7x^2 + 4x - 1$ by $x + 2$ and gets a quotient of $3x^3 - 4x^2 + x + 2$ and a remainder of 5. How can Teresa quickly realize that she made a mistake without performing the division again, and without multiplying $x + 2$ by her quotient?
+\end{exercise}

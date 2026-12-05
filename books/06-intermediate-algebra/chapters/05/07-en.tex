@@ -1,0 +1,69 @@
+% Printed pages 156–158 (source PDF pages 175–177).
+In this chapter, we saw how to find equations whose graphs fit geometric definitions of certain curves. The process we used to find these equations and understand them is far more important than the equations themselves, or the many related facts we discovered. Many areas of study require building mathematical models. The process for doing so is often very similar to what we did in this chapter: build equations that depend on certain constants (like our $h, k,$ and $a$ for parabolas, for example), then try different values of those constants to see how they affect your model.
+
+A \textbf{locus} is a set of points that satisfy certain given conditions. We covered four special loci in this chapter:
+
+\begin{itemize}
+\item \textbf{Parabola:} The locus of points in a plane equidistant from a given line (the directrix) and a point (the focus) not on the line. The line through the focus that is perpendicular to the directrix is the axis of symmetry, which divides the parabola into two pieces that are mirror images of each other. The axis intersects the parabola at the vertex of the parabola.
+
+The standard form of a vertically-opening parabola is $y = a(x-h)^2 + k$, where $a \neq 0$. The graph of this equation has vertex $(h, k)$ and axis $x = h$.
+
+The standard form of a horizontally-opening parabola is $x = a(y-k)^2 + h$, where $a \neq 0$. The graph of this equation has vertex $(h, k)$ and axis $y = k$.
+
+\item \textbf{Circle:} The locus of points in a plane a specified distance (the radius) from a given point (the center).
+
+The standard form of a circle is $(x-h)^2 + (y-k)^2 = r^2$, where $r > 0$. The graph of this equation has center $(h, k)$ and radius $r$.
+
+\item \textbf{Ellipse:} The locus of points $P$ in a plane such that $PF_1 + PF_2$ is a given constant, where $F_1$ and $F_2$ are two points in the plane. The points $F_1$ and $F_2$ are the foci (plural of focus) of the ellipse, and the midpoint of $\overline{F_1F_2}$ is the center of the ellipse. The chord (a line segment with both endpoints on the ellipse) that passes through both foci is the major axis of the ellipse, and the chord through the center that is perpendicular to the major axis is the minor axis.
+
+The standard form for an ellipse is $\frac{(x-h)^2}{a^2} + \frac{(y-k)^2}{b^2} = 1$. The center is $(h, k)$. The axes have lengths $2a$ and $2b$. If $a > b$, then the major axis is horizontal; if $a < b$, then the major axis is vertical. (If $a = b$, then the graph is a circle.) The distance between the foci can be found with the relationship:
+
+\[
+  \text{(major axis length)}^2 = \text{(minor axis length)}^2 + \text{(distance between foci)}^2.
+\]
+
+\item \textbf{Hyperbola:} The locus of points $P$ in a plane such that $|PF_1 - PF_2|$ is a given constant, where $F_1$ and $F_2$ are two points in the plane called the \textbf{foci} of the hyperbola. The line connecting the foci meets the hyperbola at two points called the \textbf{vertices} of the hyperbola.
+
+The standard form for a horizontally-opening hyperbola is $\frac{(x-h)^2}{a^2} - \frac{(y-k)^2}{b^2} = 1$. The center is $(h, k)$, the vertices are $(h \pm a, k)$, and the foci are $(h \pm c, k)$, where $c^2 = a^2 + b^2$. The \textbf{asymptotes} (lines the graph approaches, but never intersects) of the hyperbola are $\frac{x-h}{a} = \pm \frac{y-k}{b}$.
+
+The standard form for a vertically-opening hyperbola is $\frac{(y-k)^2}{a^2} - \frac{(x-h)^2}{b^2} = 1$. The center is $(h, k)$, the vertices are $(h, k \pm a)$, and the foci are $(h, k \pm c)$, where $c^2 = a^2 + b^2$. The asymptotes of the hyperbola are $\frac{y-k}{a} = \pm \frac{x-h}{b}$.
+
+\end{itemize}
+
+Collectively, these curves are known as \textbf{conic sections}.
+
+\begin{important}
+Don’t waste time memorizing all the formulas we discussed in this chapter. The formulas themselves are not terribly important—you can usually look them up when you need them. It’s far more important to understand how we derived the formulas and how to use them.
+\end{important}
+
+\begin{important}
+Graphs of equations of the form $Ax^2 + By^2 + Cx + Dy + E = 0$, where $A$, $B$, $C$, $D$, and $E$ are constants such that not both $A$ and $B$ are zero, can be grouped into three categories:
+
+\AlgebraCalloutItem{One of $A$ or $B$ is 0. The graph is a parabola.}
+\AlgebraCalloutItem{$AB > 0$. In other words, $A$ and $B$ have the same sign. The graph is an ellipse (a circle if $A = B$), a point, or empty.}
+\AlgebraCalloutItem{$AB < 0$. The graph is either a hyperbola or a pair of lines.}
+\end{important}
+
+\emph{Editor’s note.} For the parabola in the first case, the variable with no quadratic term must have a nonzero linear coefficient.
+
+We used our understanding of parabolas and completing the square to learn how to find the maximum or minimum of a quadratic expression.
+
+\begin{important}
+Let $f(x) = ax^2 + bx + c$, where $a, b$, and $c$ are constants.
+
+\AlgebraCalloutItem{If $a > 0$, then the \textbf{minimum} value of $f(x)$ is $c - \frac{b^2}{4a}$, which occurs when $x = -\frac{b}{2a}$.}
+\AlgebraCalloutItem{If $a < 0$, then the \textbf{maximum} value of $f(x)$ is $c - \frac{b^2}{4a}$, which occurs when $x = -\frac{b}{2a}$.}
+\end{important}
+
+\SummaryTopic{Problem Solving Strategies}
+
+\begin{concept}[Concepts:]
+\AlgebraCalloutItem{Don’t depend too heavily on your formulas. A little thinking about a problem can go a long way.}
+\AlgebraCalloutItem{Symmetry can be a very powerful problem-solving tool.}
+\AlgebraCalloutItem{Don’t get locked into one way of thinking about quadratics and parabolas.}
+\AlgebraCalloutItem{To find the minimum or maximum value of a quadratic, complete the square in the quadratic.}
+\AlgebraCalloutItem{If a problem is difficult to understand, take extra time reading and re-reading the problem until you are sure you understand what the problem is. You don’t want to spend a lot of time working on the wrong problem!}
+\AlgebraCalloutItem{Be alert for equations you know how to graph easily. Sometimes geometry can be used to solve algebra problems.}
+\AlgebraCalloutItem{Keep your eye on the ball! Don’t forget what you’re looking for in a problem—you don’t always have to solve for every variable in a problem to solve the problem itself.}
+\AlgebraCalloutItem{When faced with a new problem that’s very similar to a problem you know how to do, use your solution to the known problem as a guide for the new problem.}
+\end{concept}

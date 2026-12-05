@@ -6,7 +6,7 @@
 
 ## 项目目录与新增书籍
 
-以下为双语构建启用后的目录约定。现有各册的 `main.tex` 和 `chapters/` 继续用于中文书稿。
+各册按章集中存放中英文正文。每种语言各用一个 LaTeX 入口编译。
 
 ```text
 latex/
@@ -25,11 +25,19 @@ latex/
         ├── main-en.tex                英文版 LaTeX 入口
         ├── frontmatter/               中文前置部分
         ├── frontmatter-en/            英文前置部分
-        ├── chapters/                  中文正文，按两位章号分目录
-        ├── chapters-en/               英文正文，与中文正文采用相同的相对路径
+        ├── chapters/                  中英文正文，按两位章号分目录
         ├── figures/                   本册两版共用的插图和 TikZ 源码
         └── build/                     main.pdf、main-en.pdf 及各自的辅助文件
 ```
+
+同一章的两种语言文件放在 `chapters/NN/`。`NN` 为两位章号，`SS` 为两位节序。中文版使用原文件名，英文版在 `.tex` 前加 `-en`。
+
+| 内容 | 中文 | 英文 |
+| --- | --- | --- |
+| 章标题、节标题及各节入口 | `chapter.tex` | `chapter-en.tex` |
+| 章导言 | `00-introduction.tex` | `00-introduction-en.tex` |
+| 第 `SS` 节 | `SS.tex` | `SS-en.tex` |
+| 复习题与挑战题 | `chapter-end.tex` | `chapter-end-en.tex` |
 
 | 系列编号 | 书籍 | 入口 |
 | --- | --- | --- |
@@ -38,21 +46,21 @@ latex/
 
 新增同系列书籍时，在 `books/` 下用「两位系列编号-小写英文书名」创建目录，书名中的词用连字符分隔。把原书 PDF 以原文件名放入本册 `source/`，按该版本的目录和实际页序建立 `PAGE_INDEX.md`。按原书目录建立两版的入口和章、节文件，各自设置书名及前后置部分。书末材料增多时，可分别放入 `backmatter/` 和 `backmatter-en/`。
 
-各册的两个入口通过 `\input{../../shared/book-preamble}` 加载共用模板。`chapters/`、`chapters-en/`、`figures/` 等路径以本册目录为起点。书稿内容、专用插图和本册排版调整留在本册，适用于各册的版式调整放入 `shared/`。
+各册的两个入口通过 `\input{../../shared/book-preamble}` 加载共用模板。`main.tex` 引用各章的 `chapter.tex`，`main-en.tex` 引用各章的 `chapter-en.tex`。章入口中的 `\input` 和 `\AlgebraSection` 引用同一语言的文件。`chapters/`、`figures/` 等路径以本册目录为起点。书稿内容、专用插图和本册排版调整留在本册，适用于各册的版式调整放入 `shared/`。
 
-使用 UTF-8 和 XeLaTeX。项目根目录的 `latexmkrc` 提供共用样式的搜索路径，`-cd` 让 XeLaTeX 从选定的单册目录读取章节和插图。双语全册构建接通前，可在项目根目录用现有命令编译第 06 册的中文稿。
+使用 UTF-8 和 XeLaTeX。项目根目录的 `latexmkrc` 提供共用样式的搜索路径，`-cd` 让 XeLaTeX 从选定的单册目录读取章节和插图。在项目根目录编译第 06 册的中英文稿可用下列命令。
 
 ```sh
-latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
+python3 scripts/build_english_excerpt.py
 ```
 
-如果已经进入本册目录，执行 `latexmk -r ../../latexmkrc -xelatex -outdir=build main.tex`。中文书稿位于所选册的 `build/main.pdf`。
+如果已经进入本册目录，执行 `latexmk -r ../../latexmkrc -xelatex -outdir=build main.tex main-en.tex`。中英文书稿分别位于本册的 `build/main.pdf` 和 `build/main-en.pdf`。
 
 ## 英文录入与中文翻译流程
 
 1. **定位原文。** 先确认目标书籍，在本册 `source/PAGE_INDEX.md` 查指定章、节的 PDF 文件页序，再用本地工具读取相关页。单节从起始页读到下一节标题处，并核对同页衔接。回查提示或术语时用索引内的书末条目。扫描文字可先用本地 OCR，公式、题图和辨认不清的文字用局部放大图核对。PDF 文件页序从 1 开始，印刷页码和 PDF 文件页序的换算以各册索引为准。
-2. **校对并保存英文原文。** 将识别出的英文录入 `chapters-en/` 的 LaTeX 文件，逐项对照原书校正识别错误，在文件注释中记录对应的印刷页码与 PDF 页序。保留原文措辞、段落、强调、公式、题图、编号、题源和提示。原书疑误按原样录入，需要说明时另列编者注。
-3. **翻译并写入对应章节。** 由 ChatGPT 模型根据校对后的英文原文直接翻译，禁用外部翻译接口和在线 OCR 服务。两版各自在正文目录下用 `NN/00-introduction.tex` 写章导言、`NN/SS.tex` 写小节、`NN/chapter-end.tex` 写复习题和挑战题。`NN/chapter.tex` 管理章名、节标题和文件入口，章前引言可通过 `\AlgebraChapter` 的可选参数排版。两版 LaTeX 源文件与编译所得 PDF 为交付物，省略独立 Markdown 译文及专供 Markdown 使用的图片导出。
+2. **校对并保存英文原文。** 扫描 PDF 用于识别和校对。将可编辑的英文段落和 LaTeX 公式保存到 `chapters/NN/` 对应的 `-en.tex` 文件。逐项对照原书校正识别错误，在文件注释中记录对应的印刷页码与 PDF 页序。保留原文措辞、段落、强调、公式、题图、编号、题源和提示。原书疑误按原样录入，需要说明时另列编者注。
+3. **翻译并写入同一章目录。** 由 ChatGPT 模型根据校对后的英文原文直接翻译，禁用外部翻译接口和在线 OCR 服务。例如，把 `chapters/02/01-en.tex` 对应的译文写入 `chapters/02/01.tex`，并在两版章入口中登记各自的节标题和文件路径。章前引言可通过 `\AlgebraChapter` 的可选参数排版。两版 LaTeX 源文件与编译所得 PDF 为交付物，省略独立 Markdown 译文及专供 Markdown 使用的图片导出。
 4. **核对并编译两版。** 对照原书核对英文和中文，确认本次处理的章、节或题组两版内容齐全，题号、公式和插图对应。全册构建后查看两版受影响的 PDF 页。同类版式问题在共用样式中修正，随后用已有题框或图例在两版复查。
 
 第 05、06 册及后续各册采用同一套约定。已有中文内容按章或节回补英文，按册记录哪些章、节和题组已对照校核。首次双语发布前，补齐本次发布范围内英文原文和中文译文，并核对实际正文覆盖范围。
@@ -65,9 +73,9 @@ latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 
 ## 双语构建和发布
 
-- 本地与 GitHub Actions 使用同一套全册构建逻辑。一次构建同一册的 `main.tex` 和 `main-en.tex`，分别生成 `build/main.pdf` 与 `build/main-en.pdf`，两版的日志、目录和引用辅助文件各自独立。章、节预览可按正在编辑的语言单独运行。
+- 本地和 GitHub Actions 使用 `scripts/build_pdfs.py` 自动发现并构建 `books/` 下的书册。新增书册随两版入口 `main.tex` 和 `main-en.tex` 一起加入构建，分别生成 `build/main.pdf` 与 `build/main-en.pdf`。第 05 册现有的中文入口可继续单独发布，加入英文入口后也按双语流程发布。中文版可用章、节预览任务，英文版可从 `main-en.tex` 编译查看。
 - GitHub Release 以同一提交构建两个版本，同一版本标签同时发布。中文版沿用 `<书册目录名>.pdf`，英文版用 `<书册目录名>-en.pdf`。任一版本编译失败、缺少产物或两版的正文覆盖范围不一致时，该批次停止发布。
-- GitHub Pages 使用与 Release 相同的 PDF 产物。书目按册展示，在同一书目下提供「中文版」和「English」两个入口。中文 PDF 沿用现有访问地址。双语构建及发布接通后，在 `README.md` 更新实际命令、输出和阅读地址。
+- GitHub Pages 使用与 Release 相同的 PDF 产物。书目按册展示，在同一书目下提供已发布的语言入口「中文版」和「English」。中文 PDF 沿用现有访问地址。构建命令、输出和阅读地址见 `README.md`。
 
 ## 教材翻译规范
 

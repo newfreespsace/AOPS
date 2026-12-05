@@ -1,0 +1,277 @@
+% Printed pages 79–84 (source PDF pages 98–103).
+When we expand the product of two linear expressions, such as
+
+\[
+  (x - 2)(x - 3) = x^2 - 5x + 6,
+\]
+
+the result is a quadratic. When we reverse this process, writing a quadratic as the product of two linear terms, we say we \textbf{factor} the quadratic.
+
+\Problems
+
+\begin{problem}{quadratic-monic-equations}
+Find the solutions to each of the following equations.
+\begin{problemparts}
+  \item $x^2 - 5x + 6 = 0$
+  \item $x^2 + x - 20 = 0$
+  \item $r^4 - 13r^2 + 36 = 0$
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-divisible-roots}
+The quadratic $x^2-12x-540$ has two integer roots. In this problem, we find those roots.
+\begin{problemparts}
+  \item How can we tell from the coefficients of the quadratic that both roots are divisible by 6?
+  \item Find the roots of the quadratic.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-nonmonic-equations}
+Find the solutions to each of the following equations:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $3t^2 + 11t + 10 = 0$
+  \item $2x^2 - 7x = 15$
+  \columnbreak
+  \item $36y^2 - 25 = 0$
+  \item $9t^2 - 2t + 5 = 25 - 90t$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+
+\begin{problem}{quadratic-factor-ratio}
+\begin{problemparts}
+  \item Factor the expression $6x^2 + x - 15$.
+  \item Find all possible values of the ratio of $x$ to $y$ if $x$ and $y$ are nonzero numbers that satisfy the equation $6x^2 + xy = 15y^2$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{quadratic-integer-powers}
+How many integers $x$ satisfy the equation $(x^2 - x - 1)^{x+2} = 1$? \ProblemSource{AHSME}
+\end{problem}
+
+We start by factoring quadratics in which the coefficient of the quadratic term is 1.
+
+\begin{solution}{quadratic-monic-equations}[{
+Find the solutions to each of the following equations.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2 - 5x + 6 = 0$
+  \item $x^2 + x - 20 = 0$
+  \columnbreak
+  \item $r^4 - 13r^2 + 36 = 0$
+\end{problemparts}
+\end{multicols}
+}]
+We know that the product $(x + p)(x + q)$ will give us an $x^2$ term when expanded, so we guess that the quadratics in parts (a) and (b) can be factored in this form. Expanding this product gives
+
+\[
+  (x + p)(x + q) = x^2 + px + qx + pq = x^2 + (p + q)x + pq.
+\]
+
+To factor each quadratic, we must find the appropriate $p$ and $q$.
+\leavevmode
+\begin{problemparts}
+  \item From the coefficient of $x$, we have $p + q = -5$. The constant term tells us that $pq = 6$. Because $pq$ is positive, the numbers $p$ and $q$ have the same sign. Because $p + q$ is negative, we know that they are both negative. Now we just try different pairs of $p$ and $q$ that multiply to 6, looking for a pair that add to $-5$. We find that if $p$ and $q$ are $-2$ and $-3$, then $p + q = -5$ and $pq = 6$, so
+
+  \[
+    x^2 - 5x + 6 = (x - 2)(x - 3).
+  \]
+
+  Therefore, our equation is $(x - 2)(x - 3) = 0$, so our solutions are $x = 2$ and $x = 3$.
+  \item Here, we have $p + q = 1$ and $pq = -20$. Because $pq$ is negative, $p$ and $q$ have opposite signs. Trying different pairs of numbers that multiply to $-20$, we find that 5 and $-4$ satisfy both equations. (We might have tried this first, since $p + q = 1$ tells us that $p$ and $q$ are not far apart in magnitude.) So, we have $(x + 5)(x - 4) = 0$, which gives us $x = -5$ and $x = 4$ as solutions.
+  \item This equation isn't a quadratic, but we can still factor it as one. If we don't see how at first, we can let $z = r^2$, which makes our equation $z^2 - 13z + 36 = 0$.
+
+  \begin{concept}
+  Some equations can be turned into quadratic equations with a substitution.
+  \end{concept}
+
+  Factoring the left side gives $(z - 4)(z - 9) = 0$, from which we have $z = 4$ or $z = 9$. Since $z = r^2$, we have $r^2 = 4$ or $r^2 = 9$. From $r^2 = 4$, we have $r = 2$ and $r = -2$, and $r^2 = 9$ gives us $r = 3$ and $r = -3$ as solutions.
+\end{problemparts}
+\end{solution}
+
+Let's try a slightly harder quadratic.
+
+\begin{solution}{quadratic-divisible-roots}[{
+Find the roots of $f(x) = x^2 - 12x - 540$.
+}]
+Suppose $f(x) = (x + p)(x + q)$. As before, we have $pq = -540$ and $p + q = -12$. We could start searching through all the pairs of numbers that multiply to $-540$, but that might take quite a while.
+
+Instead, we first notice that 12 and 540 are both even. If $x$ is odd, then $x^2$ is odd while both $-12x$ and $-540$ are even, so the expression $x^2 - 12x - 540$ is odd. This tells us that the quadratic cannot equal 0 if $x$ is odd. So, if the quadratic has integer roots, they must be even.
+
+Next, we notice that 12 and 540 are both divisible by 3. Therefore, the last two terms of $x^2 - 12x - 540$ are always divisible by 3 if $x$ is an integer. So, $f(x)$ can only equal 0 for an integer value of $x$ if $x$ is divisible by 3, since otherwise $x^2 - 12x - 540$ will not be divisible by 3. This tells us that both roots are divisible by 3.
+
+Now, because an integer that is divisible by 2 and by 3 must also be divisible by 6, we know that both roots are divisible by 6 if they are integers. If $f(x) = (x + p)(x + q)$, then the roots are $-p$ and $-q$. So, if the roots are integers, then both $p$ and $q$ must be divisible by 6. Therefore, we let $p = 6p_1$ and $q = 6q_1$, and we have $(6p_1)(6q_1) = -540$ and $6p_1 + 6q_1 = -12$. Simplifying these gives us $p_1q_1 = -15$ and $p_1 + q_1 = -2$. These are much easier to handle than our original equations! We quickly find that $p_1$ and $q_1$ are $-5$ and $3$, so $p$ and $q$ are $6 \cdot (-5) = -30$ and $6 \cdot 3 = 18$. This gives us
+
+\[
+  x^2 - 12x - 540 = (x - 30)(x + 18),
+\]
+
+so the roots of $f(x)$ are $x = 30$ and $x = -18$.
+\end{solution}
+
+\$\$
+
+\begin{concept}
+Using a little number theory can help factor quadratics.
+\end{concept}
+
+Let's try some quadratics in which the coefficient of the quadratic term is not 1.
+
+\begin{solution}{quadratic-nonmonic-equations}[{
+Find the solutions to each of the following equations:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $3t^2 + 11t + 10 = 0$
+  \item $2x^2 - 7x = 15$
+  \columnbreak
+  \item $36y^2 - 25 = 0$
+  \item $9t^2 - 2t + 5 = 25 - 90t$
+\end{problemparts}
+\end{multicols}
+}]
+\leavevmode
+\begin{problemparts}
+  \item Because the quadratic term is $3t^2$, we know that $(t + p)(t + q)$ won't do, since this will produce a $t^2$ term instead of a $3t^2$ term. Instead, we try $(3t + p)(t + q)$, since this will produce a $3t^2$ term. Expanding this product gives
+
+  \[
+    (3t + p)(t + q) = 3t^2 + (p + 3q)t + pq.
+  \]
+
+  So, we seek $p$ and $q$ such that $p + 3q = 11$ and $pq = 10$. Therefore, $p$ and $q$ are both positive. Trying different pairs of numbers that multiply to 10, we find $p = 5$ and $q = 2$. (Notice that it does matter which is $p$ and which is $q$.) We therefore have $(3t + 5)(t + 2) = 0$, so we must have $3t + 5 = 0$ or $t + 2 = 0$. Solving these two equations gives the solutions $t = -5/3$ and $t = -2$.
+  \item First, we move all terms to the left, which gives $2x^2 - 7x - 15 = 0$. We guess that the quadratic factors as $(2x + p)(x + q)$. Expanding this product gives $2x^2 + (p + 2q)x + pq$, so we seek $p$ and $q$ such that $p + 2q = -7$ and $pq = -15$. We know that $p$ and $q$ have opposite signs, and we find that $p = 3$ and $q = -5$ satisfy both equations. So, we have $2x^2 - 7x - 15 = (2x + 3)(x - 5)$. This gives us $x = -3/2$ and $x = 5$ as solutions to the original equation.
+  \item We can solve this equation without factoring. Adding 25 to both sides gives $36y^2 = 25$, then taking the square root of both sides gives $6y = \pm 5$. Therefore, our solutions are $y = \pm 5/6$.
+
+  We also can use the difference of squares factorization, $a^2 - b^2 = (a - b)(a + b)$, to note that $36y^2 - 25 = (6y - 5)(6y + 5)$.
+
+  \begin{important}
+
+  \[
+    a^2 - b^2 = (a - b)(a + b)
+  \]
+
+  \end{important}
+
+  We'll use the difference of squares factorization often throughout this book.
+  \item Putting all terms on the same side gives us $9t^2 + 88t - 20 = 0$. We would like to factor this as $(At + B)(Ct + D)$. Expanding this product and comparing the result to our quadratic gives us
+
+  \[
+    AC = 9,
+  \]
+
+  \[
+    AD + BC = 88,
+  \]
+
+  \[
+    BD = -20.
+  \]
+
+  From $AC = 9$, we see that $A$ and $C$ are factors of 9, and from $BD = -20$, we know that $B$ and $D$ are factors of 20. Next, we consider the middle equation. Because 88 is much larger than 9 and 20, we know that we must choose large factors of 9 to pair with large factors of 20 when assigning values of $A, B, C,$ and $D$. In other words, $AD + BC$ is pretty large, so we need both $A$ and $D$ (or both $B$ and $C$) to be pretty large.
+
+  For example, if we let $A = 3, C = 3, B = -4$ and $D = 5$, then $AD + BC = 3$, which is way too small. If we instead let $A = 9$ and $D = 10$, we have $C = 1$ and $B = -2$, so $AD + BC = 88$. This gives
+
+  \[
+    9t^2 + 88t - 20 = (9t - 2)(t + 10),
+  \]
+
+  which means the solutions are $t = 2/9$ and $t = -10$.
+  Factoring quadratics is just a number game in which we use the signs, the divisors, and the magnitudes of the coefficients of the quadratic to find the quadratic's factors.
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{quadratic-factor-ratio}[{
+Find all possible values of the ratio of $x$ to $y$ if $x$ and $y$ are nonzero numbers such that $6x^2 + xy = 15y^2$
+}]
+What's wrong with this solution:
+
+\begin{bogussolution}
+Subtracting $10xy$ from both sides of the equation gives us $6x^2 - 9xy = -10xy + 15y^2$. We can then factor both sides as
+
+\[
+  3x(2x - 3y) = -5y(2x - 3y).
+\]
+
+Dividing both sides by $2x - 3y$, we get $3x = -5y$, so $x/y = -5/3$.
+\end{bogussolution}
+
+While this solution begins with a nice, clever step to allow us to factor, dividing that factor out might involve division by 0, so we lose a possible solution. Here are two valid solutions:
+
+Solution 1: Keep your eye on the ball. We seek the ratio of $x$ to $y$, so we let $r = x/y$, which means $x = ry$. The given equation then is
+
+\[
+  6(ry)^2 + (ry)y = 15y^2.
+\]
+
+Since $y$ is nonzero, we can divide by $y^2$, which gives $6r^2 + r = 15$. Rearranging and factoring this equation gives us $(3r + 5)(2r - 3) = 0$, so $r = -5/3$ or $r = 3/2$.
+
+Solution 2: It's a quadratic; factor it. Subtracting $15y^2$ from both sides gives $6x^2 + xy - 15y^2 = 0$. Even though there are two variables, the expression $6x^2 + xy - 15y^2$ is still a quadratic expression. We can view this as a quadratic with $x$ as the variable and $y$ as a constant. However, if we don't see at first how to factor it, we can look at a simpler, related problem.
+
+\begin{concept}
+When facing a problem you don't know how to do, try relating it to a problem you know how to do.
+\end{concept}
+
+Letting $y = 1$ gives $6x^2 + x - 15$, which we can factor as $(2x - 3)(3x + 5)$.
+
+Returning to $6x^2 + xy - 15y^2$, we see that $6x^2 + x - 15$ is the same as $6x^2 + xy - 15y^2$, but with the $y$'s removed. So maybe the factorization of $6x^2 + xy - 15y^2$ is the factorization of $6x^2 + x - 15$, but with the $y$'s "put back in." Let's try it:
+
+\[
+  (2x - 3y)(3x + 5y) = 2x(3x + 5y) - 3y(3x + 5y) = 6x^2 + xy - 15y^2.
+\]
+
+Success! We have $6x^2 + xy - 15y^2 = (2x - 3y)(3x + 5y)$. Solving $(2x - 3y)(3x + 5y) = 0$ gives us $x/y = 3/2$ and $x/y = -5/3$, as before.
+\end{solution}
+
+Here is an example of how factoring can help solve more complicated equations.
+
+\begin{solution}{quadratic-integer-powers}[{
+How many integers $x$ satisfy the equation $(x^2 - x - 1)^{x+2} = 1$? \ProblemSource{AHSME}
+}]
+If $a$ and $b$ are integers such that $a^b = 1$, then at least one of the following must be true:
+
+- $b = 0$ and $a \neq 0$. Any nonzero number raised to the $0^{th}$ power equals 1. So, if $x + 2 = 0$ and $x^2 - x - 1$ is nonzero, then $x$ is a solution to the equation. Solving $x + 2 = 0$ gives us $x = -2$, for which $x^2 - x - 1 = 5$. So, $x = -2$ is a solution.
+
+- $a = 1$. We note that 1 raised to any power is 1. If $x^2 - x - 1 = 1$, then rearranging and factoring gives $(x - 2)(x + 1) = 0$, so $x = 2$ and $x = -1$ are solutions since any power of 1 is equal to 1.
+
+- $a = -1$ and $b$ is even. If $x^2 - x - 1 = -1$, rearranging and factoring gives $x(x - 1) = 0$, so $x = 0$ and $x = 1$ need to be considered. When $x = 0$, we have $(x^2 - x - 1)^{x+2} = (-1)^2 = 1$, so $x = 0$ is a solution. When $x = 1$, we have $(x^2 - x - 1)^{x+2} = (-1)^3 = -1$, so $x = 1$ is not a solution.
+
+In total, there are 4 integer solutions: $-2, -1, 0,$ and $2$.
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Factor and find the roots of each of the following quadratics:
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x^2 + 19x + 90$
+  \item $2y^2 - 15y + 18$
+  \columnbreak
+  \item $6a^2 + 13a - 8$
+  \item $7x^2 + 296x - 215$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Find the solutions to each of the following equations:
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $3x^4 + 26 = 19x^2$
+  \item $x + \frac{679}{x} = 104$
+  \item $\sqrt{x^2 + x - 7} = \sqrt{x - 3}$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Find all possible values of $a/b$ if $a^2 + 4b^2 = 4ab$.
+\end{exercise}
+
+\begin{exercise}
+Fix the Bogus Solution to Problem 4.4 by rearranging the equation $3x(2x - 3y) = -5y(2x - 3y)$ into an equation that's easy to factor.
+\end{exercise}
+
+\begin{exercise}
+Find the solutions to $(x^4 - 11x^3 + 24x^2) - (4x^2 - 44x + 96) = 0$.
+\end{exercise}

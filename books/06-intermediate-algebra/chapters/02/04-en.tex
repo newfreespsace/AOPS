@@ -1,0 +1,274 @@
+% Printed pages 43–49 (source PDF pages 62–68).
+
+\label{sec:inverse-functions}
+
+\begingroup
+
+\input{figures/ch02/plots}
+
+You're probably very familiar with using Control-Z when typing on a computer: that's the “undo” command for many applications. Being able to “undo” the work of a function can be extremely useful. The machine that “undoes” the work of a function $f$ is called the \textbf{inverse function} of $f$.
+
+\begin{definitions}
+Function $g$ is the inverse of function $f$ if and only if
+\[
+  \begin{aligned}
+    g(f(x))&=x &&\text{for all values of }x\text{ in the domain of }f,\text{ and}\\
+    f(g(x))&=x &&\text{for all values of }x\text{ in the domain of }g.
+  \end{aligned}
+\]
+\end{definitions}
+
+From our definition, we see that if $g$ is the inverse function of $f$, then $f$ is the inverse function of $g$.
+
+We often write the inverse of $f$ as $f^{-1}$.
+
+\begin{warning}
+When working with functions, $f^{-1}$ does not mean $\frac{1}{f}$! The expression $f^{-1}$ is a special notation that denotes the inverse of the function $f$.
+\end{warning}
+
+
+\Problems
+
+\begin{problem}{chapter02-problem-18}
+In this problem we find the inverse of the function $f(x) = 3x - 5$.
+\begin{problemparts}
+  \item Let $g$ be the inverse of $f$, so that we have $f(g(x)) = x$ and $g(f(x)) = x$. Which of these equations is easier to use to find $g(x)$?
+  \item Use the definition of $f$ to solve the equation $f(y) = x$ for $y$.
+  \item What is $g(x)$?
+  \item Check your answer by confirming that $g(f(x)) = x$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-19}
+Let $f(x) = \frac{-5 - x}{3 - 2x}$.
+\begin{problemparts}
+  \item Find $f^{-1}(7)$, without finding $f^{-1}(x)$.
+  \item Find $f^{-1}(x)$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-20}
+\begin{problemparts}
+  \item Does the function $g(x) = 2x^2 - 9$ have an inverse? If it does, find it. If it doesn't, explain why it doesn't.
+  \item Does the function $h(x) = 3\sqrt{2x + 1}$ have an inverse? If it does, find it. If it doesn't, explain why it doesn't. (Be careful on this part!)
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-21}
+\begin{problemparts}
+  \item Explain how to determine from the graph of a function whether or not the function has an inverse.
+  \item How are the graph of a function and the graph of its inverse related?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{chapter02-problem-22}
+Suppose functions $f$ and $g$ both have an inverse. Show that if $h = f \circ g$, then the inverse of $h$ is $g^{-1} \circ f^{-1}$.
+
+\end{problem}
+
+\begin{solution}{chapter02-problem-18}[{Find the inverse of the function $f(x) = 3x - 5$.
+}]
+Suppose $g$ is the inverse of $f$. Then, we must have
+
+\[
+  g(f(x)) = f(g(x)) = x.
+\]
+
+The equation $f(g(x)) = x$ is more helpful, because we know $f(x)$. So, we can put $g(x)$ into $f(x)$, which gives us $f(g(x)) = 3g(x) - 5$. Therefore, we must have $3g(x) - 5 = x$.
+
+\begin{important}
+Just as we can sometimes solve an equation for a variable by isolating the variable, we can sometimes solve an equation for a function by isolating that function.
+\end{important}
+
+We isolate $g(x)$ by adding 5 to both sides, then dividing by 3. This gives us $g(x) = \frac{x+5}{3}$. We can check our
+
+work by confirming that $f(g(x)) = g(f(x)) = x$. Therefore, we have $f^{-1}(x) = \frac{x+5}{3}$.
+
+\end{solution}
+
+Note that we found the inverse of $f$ by solving the equation $f(g(x)) = x$ for $g(x)$. Make sure you see why this produces a function $g$ that is the inverse of $f$.
+
+\begin{important}
+If $f$ has an inverse $g$, then we can often find that inverse by solving the equation $f(g(x)) = x$ for $g(x)$.
+\end{important}
+
+If you find the idea of "solving for a function" confusing, you can instead let $y = g(x)$ and solve for $y$. For example, when $f(x) = 3x - 5$, we can solve for $y$ in $f(y) = x$ to find the inverse of $f$. Since $f(y) = x$, we have $3y - 5 = x$. Solving for $y$ gives $y = \frac{x+5}{3}$, so the inverse of $f$ is $f^{-1}(x) = \frac{x+5}{3}$.
+
+
+\begin{solution}{chapter02-problem-19}
+\leavevmode
+\begin{problemparts}
+  \item Suppose $y = f^{-1}(7)$. Because $f^{-1}$ is the inverse of $f$, we have $f(f^{-1}(x)) = x$ for all values of $x$. Specifically, we have $f(f^{-1}(7)) = 7$, so because $y = f^{-1}(7)$, we have $f(y) = 7$. We also could have deduced $f(y) = 7$ by noting that $y = f^{-1}(7)$ means that the $y$ is the input to $f$ that produces 7 as an output.
+
+\begin{important}
+If function $f$ has an inverse, then $f(a) = b$ means that $f^{-1}(b) = a$, and vice versa.
+\end{important}
+
+Since $f(y) = 7$, we have
+
+\[
+  \frac{-5 - y}{3 - 2y} = 7.
+\]
+
+Multiplying both sides by $3 - 2y$ gives $-5 - y = 7(3 - 2y)$. Solving this equation gives us $y = 2$. Therefore, $f^{-1}(7) = 2$.
+  \item As we just learned, we can find the inverse of $f$ by solving the equation $f(y) = x$ in terms of $x$. Using our definition of $f$, the equation $f(y) = x$ becomes
+
+\[
+  \frac{-5 - y}{3 - 2y} = x.
+\]
+
+Multiplying both sides by $3 - 2y$ gives $-5 - y = x(3 - 2y)$. Isolating the terms with $y$ on the left side gives $2xy - y = 3x + 5$, so $y(2x - 1) = 3x + 5$. Dividing by $2x - 1$ gives
+
+\[
+  f^{-1}(x) = y = \frac{3x + 5}{2x - 1}.
+\]
+
+With this, we can check our answer to the first part by directly evaluating $f^{-1}(7) = 2$.
+\end{problemparts}
+\end{solution}
+
+We say that a function is invertible if it has an inverse. As you might have guessed, not all functions are invertible.
+
+
+\begin{solution}{chapter02-problem-20}
+\leavevmode
+\begin{problemparts}
+  \item Both $g(1)$ and $g(-1)$ equal $-7$. If $g$ has an inverse, should this inverse return 1 or $-1$ when $-7$ is input? We can't tell! Therefore, $g$ is not reversible; it does not have an inverse.
+
+\begin{important}
+If a function gives the same output for two different inputs, then the function does not have an inverse.
+\end{important}
+
+On the other hand, if a function never gives the same output for two different inputs, then the function is reversible—we can tell from the output of the function what input produced that output.
+
+\begin{important}
+If there are no two different inputs to a function that produce the same output, then the function has an inverse.
+\end{important}
+  \item We start by looking for two different inputs to $h$ that give the same output. After inputting a few values to $h$, we notice that as we input higher and higher values of $x$, we get higher and higher values of $h(x)$. This makes us think that $h$ might indeed have an inverse, since it seems impossible to find two different inputs that give the same output. So, we try to find the inverse of $h$ by solving the equation $h(y) = x$ for $y$. This gives us the equation
+
+\[
+  3\sqrt{2y + 1} = x.
+\]
+
+Squaring both sides gives us $9(2y + 1) = x^2$. Solving for $y$ gives
+
+\[
+  y = \frac{x^2}{18} - \frac{1}{2}.
+\]
+
+This isn't the end of the story, however. Recall our definition of inverse functions. Functions $f$ and $h$ are inverse functions of each other if and only if
+
+\[
+  \begin{aligned}
+    h(f(x))&=x &&\text{for all values of }x\text{ in the domain of }f,\text{ and}\\
+    f(h(x))&=x &&\text{for all values of }x\text{ in the domain of }h.
+  \end{aligned}
+\]
+
+We let $f(x) = \frac{x^2}{18} - \frac{1}{2}$. Our work above suggests that this is the inverse of $h$. However, if $f$ is the inverse of $h$, then $h$ is the inverse of $f$. So, we should have $h(f(x)) = x$ for all $x$ in the domain of $f$. Unfortunately, we have $f(-3) = 0$, but $h(f(-3)) = h(0) = 3$, so we don't have $h(f(x)) = x$ when $x = -3$. The problem here is that the function $f(x) = \frac{x^2}{18} - \frac{1}{2}$ does not have an inverse. We can see this quickly by noting that $f(3) = f(-3) = 0$. So, where did we go wrong?
+
+Let's evaluate $h(f(x))$ and see if it really does equal $x$. Maybe this will shed some light on where we went wrong. We have
+
+\[
+  h(f(x)) = 3\sqrt{2f(x) + 1} = 3\sqrt{\frac{x^2}{9} - 1 + 1} = 3\sqrt{\frac{x^2}{9}} = \sqrt{x^2}.
+\]
+
+Here, we have to be careful.
+
+\begin{warning}
+We only have $\sqrt{x^2} = x$ if $x$ is nonnegative.
+\end{warning}
+
+Now, we've found our problem. We only have $h(f(x)) = x$ if $\sqrt{x^2} = x$. This only occurs if $x$ is nonnegative. So, if we restrict the domain of $f$ to nonnegative numbers, then we have $h(f(x)) = x$ for all values of $x$ in the domain of $f$. We can quickly confirm that $f(h(x)) = x$ for all $x$ in the domain of $h$ as well. So, the inverse of $h$ is $h^{-1}(x) = \frac{x^2}{18} - \frac{1}{2}$, where the function $h^{-1}$ is only defined for nonnegative values of $x$.
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{chapter02-problem-21}
+\leavevmode
+\begin{problemparts}
+  \item A function has an inverse if and only if it is reversible. That is, a function has an inverse if we can tell from the output of the function what the input was. If $f$ has an inverse, then when we graph $y = f(x)$, there can be no two points on the graph with the same $y$-coordinate. If there were, then we would have two different inputs (the $x$-coordinates of points on the graph) that provide the same output (the common $y$-coordinate) for the function, so it couldn't have an inverse. "No two points on the graph have the same $y$-coordinate" means the same thing as "No horizontal line intersects the graph in more than one point." Therefore, we have a horizontal line test for whether or not a function has an inverse:
+
+\begin{important}
+A function has an inverse if and only if there does not exist a horizontal line that passes through more than one point on the graph of the function.
+\end{important}
+  \item Suppose the point $(a, b)$ is on the graph of $y = f(x)$. Then, we have $f(a) = b$, so $f^{-1}(b) = a$. Because $f^{-1}(b) = a$, the point $(b, a)$ is on the graph of $y = f^{-1}(x)$. Therefore, if $(a, b)$ is on the graph of a function, then $(b, a)$ is on the graph of its inverse.
+
+\begin{algebraextra}
+I've missed more than 9000 shots in my career. I've lost almost 300 games. 26 times, I've been trusted to take the game winning shot and missed. I've failed over and over again in my life. And that is why I succeed. --- Michael Jordan
+\end{algebraextra}
+\end{problemparts}
+\end{solution}
+
+\ChapterTwoGraphBeside[.31\linewidth]{inverse-reflection}{%
+The fact that the points on the graph of $y = f^{-1}(x)$ can be found by reversing the coordinates of the points on the graph of $y = f(x)$ has a geometric interpretation. We just learned that if $(a, b)$ is on the graph of $y = f(x)$, then $(b, a)$ is on the graph of $y = f^{-1}(x)$. In the graph at right, we have plotted the points $(5, 6), (6, -3),$ and $(-7, 1)$. We have also plotted the points that result when the coordinates of these three points are reversed. We see that the new points are the result of reflecting the old points over the line $y = x$. The graph of $y = x$ is the dashed line in the diagram at right.
+}
+
+In general, reversing the coordinates of a point has the same effect as reflecting the point over the graph of $y = x$. To prove this, we let point $P$ be $(a, b)$ and $Q$ be $(b, a)$. The slope of $\overline{PQ}$ is $-1$, so $\overline{PQ}$ is perpendicular to the graph of $y = x$. Furthermore, the midpoint of $\overline{PQ}$ is $\left(\frac{a+b}{2},\frac{a+b}{2}\right)$, which is on the graph of $y = x$. So, the graph of $y = x$ is the perpendicular bisector of $\overline{PQ}$, which means that $P$ and $Q$ are images of each other upon reflection over the graph of $y = x$. So, each point on the graph of $y = f^{-1}(x)$ is the mirror image of a point on the graph of $y = f(x)$ when reflected over the line $y = x$ (and vice versa). Therefore, the entire graph of $y = f^{-1}(x)$ is the mirror image of the graph of $y = f(x)$ when reflected over the line $x = y$.
+
+\begin{important}
+If the function $f$ has an inverse $f^{-1}$, then the graph of $y = f^{-1}(x)$ is the reflection of the graph of $y = f(x)$ over the line $x = y$.
+\end{important}
+
+
+\begin{solution}{chapter02-problem-22}
+Let $t = g^{-1} \circ f^{-1}$. To show that $t$ is the inverse of $h$, we must show that $h(t(x)) = x$ and $t(h(x)) = x$. We'll start with $h(t(x))$. Using our definitions of $h$ and $t$, we have
+
+\[
+  h(t(x)) = f(g(g^{-1}(f^{-1}(x))))
+\]
+.
+
+That looks pretty scary! But seeing both $g$ and $g^{-1}$ right next to each other reminds us that $g(g^{-1}(x)) = x$ for all values of $x$. In other words, the output of $g \circ g^{-1}$ is always the same as the input. So, when we put $f^{-1}(x)$ into $g \circ g^{-1}$, we get $f^{-1}(x)$ out, which means
+
+\[
+  g(g^{-1}(f^{-1}(x))) = f^{-1}(x).
+\]
+
+So, using this in our expression for $h(t(x))$ above, we have
+
+\[
+  h(t(x)) = f(g(g^{-1}(f^{-1}(x)))) = f(f^{-1}(x)).
+\]
+
+Because $f^{-1}$ is the inverse of $f$, we have $f(f^{-1}(x)) = x$, so $h(t(x)) = x$.
+
+We can do essentially the same thing for $t(h(x))$. We start with
+
+\[
+  t(h(x)) = g^{-1}(f^{-1}(f(g(x)))).
+\]
+
+Because $f$ is the inverse of $f^{-1}$, we have $f^{-1}(f(g(x))) = g(x)$, so $t(h(x)) = g^{-1}(f^{-1}(f(g(x))) = g^{-1}(g(x)) = x$, as desired. Because $h(t(x)) = t(h(x)) = x$ when $h = f \circ g$ and $t = g^{-1} \circ f^{-1}$, the function $g^{-1} \circ f^{-1}$ is the inverse of $f \circ g$.
+
+\end{solution}
+
+\Exercises
+
+\begin{exercise}[chapter02-ex-2.4.1]
+If $f(x) = \frac{x-1}{x-2}$, what is the value of $f^{-1}(3)$?
+
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.4.2]
+Determine whether or not each of the following functions has an inverse. If the function has an inverse, find it.
+\begin{problemparts}
+  \item $f(x) = 2x - 7$
+  \item $f(x) = \frac{1}{2x+3}$
+  \item $f(x) = \sqrt{2-x}$
+  \item $f(x) = |5-x|$
+  \item $f(x) = \sqrt{4-x} + \sqrt{x-2}$
+  \item \AlgebraDifficultyStar{}$f(x) = x^2 - 6x + 3$, where $x \geq 4$
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.4.3]
+Describe all ordered pairs $(a, b)$ such that the inverse of $f(x) = ax + b$ satisfies $f(x) = f^{-1}(x)$ for all $x$.
+
+\end{exercise}
+
+\begin{exercise}[chapter02-ex-2.4.4]
+Let $g(x) = \frac{ax+b}{cx+d}$, where $a, b, c,$ and $d$ are positive and $ad \neq bc$. Which of $\frac{a}{b}, \frac{a}{c},$ and $\frac{a}{d}$ cannot be in the domain of $g^{-1}$? \textbf{Hints:} 336
+
+\end{exercise}
+
+\endgroup

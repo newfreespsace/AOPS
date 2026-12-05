@@ -1,0 +1,165 @@
+% Printed pages 61–65 (source PDF pages 80–84).
+\ChapterThreeGraphBeside[.36\linewidth]{\ChapterThreeCoordinates}{%
+A complex number can be represented as a point in the \textbf{complex plane}. Like the coordinate plane, the complex plane has two axes, a horizontal \textbf{real axis} for the real part, and a vertical \textbf{imaginary axis} for the imaginary part. So, plotting the complex number $x+yi$ on the complex plane is the same as plotting the point $(x,y)$ in the Cartesian coordinate plane. The figure at right shows the numbers $1+2i$, $-5-3i$, and $2-4i$ plotted in the complex plane.
+
+Just as the point $(0,0)$ is called the origin on the Cartesian plane, the point that represents $0$ on the complex plane is also called the \textbf{origin of the complex plane}.}
+
+The real axis of the complex plane is labeled Re and the imaginary axis is labeled Im. Similarly, we can use $\operatorname{Re}(z)$ to refer to the real part of the complex number $z$, and use $\operatorname{Im}(z)$ to refer to the imaginary part of $z$. So, for example $\operatorname{Re}(2-4i)=2$ and $\operatorname{Im}(2-4i)=-4$. Some sources use $\mathfrak{R}(z)$ and $\mathfrak{I}(z)$ in place of $\operatorname{Re}(z)$ and $\operatorname{Im}(z)$.
+
+\Problems
+
+\begin{problem}{complex-plane-reflections}
+\begin{problemparts}
+  \item Let $w=2+3i$. Plot $w$, $\bar w$, and $-w$ on the complex plane.
+  \item For any complex number $z$, how is $z$ related to $\bar z$ on the complex plane? How is $z$ related to $-z$ on the complex plane?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-plane-parallelogram}
+\begin{problemparts}
+  \item Let $w=2+4i$ and $z=3-2i$. Plot $w$, $z$, and $w+z$ on the complex plane. Connect the origin to $w$, then connect $w$ to $w+z$, then connect $w+z$ to $z$, then connect $z$ to the origin. Notice anything interesting?
+  \item Suppose $w$ and $z$ are nonzero complex numbers such that $w/z$ is not a real constant. (In other words, there is no real number $a$ such that $w=az$.) Connect the origin to $w$, then connect $w$ to $w+z$, then connect $w+z$ to $z$, then connect $z$ to the origin. What type of quadrilateral must result? Why?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-plane-origin-distance}
+\begin{problemparts}
+  \item What is the distance between $3+4i$ and the origin in the complex plane?
+  \item What is the distance between $a+bi$ and the origin in the complex plane?
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-plane-point-distance}
+Let $|a+bi|=\sqrt{a^2+b^2}$.
+\begin{problemparts}
+  \item Evaluate $|5-12i|$ and $|3-3i|$.
+  \item Suppose $w=3-5i$ and $z=-2+7i$. Find $|w-z|$. Find the distance between $w$ and $z$ on the complex plane. Notice anything interesting?
+  \item For any complex numbers $w$ and $z$, how is $|w-z|$ related to the distance between $w$ and $z$ on the complex plane?
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{complex-plane-reflections}[For any complex number $z$, how is $z$ related to $\bar z$ on the complex plane? How is $z$ related to $-z$ on the complex plane?]
+We start by experimenting with a specific value of $z$.
+
+\begin{concept}
+Trying specific examples can be a good way to discover general relationships.
+\end{concept}
+
+\ChapterThreeGraphBeside[.36\linewidth]{\ChapterThreeReflections}{%
+Suppose $z=2+3i$. Then, we have $\bar z=2-3i$ and $-z=-2-3i$. We see that $\bar z$ is the reflection of $z$ over the real axis and $-z$ is the reflection of $\bar z$ over the imaginary axis. Is this just a coincidence?
+
+To see if this is true in general, we let $z=a+bi$. Then, we have $\bar z=a-bi$ and $-z=-a-bi$. So, $z$ and $\bar z$ have the same real part and opposite imaginary parts. Therefore, $z$ and $\bar z$ are reflections of each other over the real axis. Similarly, $\bar z$ and $-z$ have the same imaginary part, but opposite real parts, so $\bar z$ and $-z$ are reflections of each other over the imaginary axis.}
+
+But how are $z$ and $-z$ related? Because $z=a+bi$ and $-z=-a-bi$, $z$ and $-z$ are in exactly opposite directions from the origin. We also see that $z$ and $-z$ are the same distance from the origin. Therefore, $-z$ is a $180^\circ$ rotation of $z$ around the origin on the complex plane. (Note: We sometimes refer to a $180^\circ$ rotation of a point $A$ around a point $P$ as a “reflection of point $A$ through point $P$.”)\qedhere
+\end{solution}
+
+\begin{important}
+For every complex number $z$, we have
+\AlgebraCalloutItem{The point $-z$ is a $180^\circ$ rotation of point $z$ about the origin.}
+\AlgebraCalloutItem{The points $z$ and $\bar z$ are reflections of each other over the real axis.}
+\AlgebraCalloutItem{The points $\bar z$ and $-z$ are reflections of each other over the imaginary axis.}
+\end{important}
+
+Don't memorize these relationships! If you understand why they are true, they should become obvious to you.
+
+\begin{solution}{complex-plane-parallelogram}[%
+Suppose $w$ and $z$ are nonzero complex numbers such that $w/z$ is not a real constant. (In other words, there is no real number $a$ such that $w=az$.) Connect the origin to $w$, then connect $w$ to $w+z$, then connect $w+z$ to $z$, then connect $z$ to the origin. What type of quadrilateral must result? Why?]
+\leavevmode\par
+\ChapterThreeGraphBeside[.40\linewidth]{\ChapterThreeAddition}{%
+Again, we start with an example. Suppose $w=2+4i$ and $z=3-2i$, so $w+z=5+2i$. In the diagram at right, we connect the points as suggested. We appear to have a parallelogram.
+
+To see if this is always the case, we let $w=a+bi$ and $z=c+di$. So, we have $w+z=(a+c)+(b+d)i$. If $a\ne0$, then the slope between $w$ and the origin is $b/a$, as is the slope between $w+z$ and $z$. If $a=0$, then both of these lines are vertical lines. In either case, these two sides of our quadrilateral are parallel.}
+Similarly, the slopes of the other two sides are either both equal to $d/c$ or they are both undefined (when both sides are vertical). So, these two sides are parallel as well. Therefore, both pairs of opposite sides of the quadrilateral are parallel, which means the quadrilateral is a parallelogram.\qedhere
+\end{solution}
+
+\begin{solution}{complex-plane-origin-distance}
+\leavevmode
+\begin{problemparts}
+  \item \ChapterThreeGraphBeside*[.25\linewidth]{\ChapterThreeOriginDistance}{%
+    Finding the distance between $3+4i$ and the origin on the complex plane is the same as finding the distance between $(3,4)$ and $(0,0)$ on the Cartesian plane. We can use the distance formula, or build a right triangle as shown at right, to find that the desired distance is $\sqrt{(3-0)^2+(4-0)^2}=5$.}
+  \item The distance between $a+bi$ and $0$ on the complex plane is the same as the distance between $(a,b)$ and $(0,0)$ on the Cartesian plane. So, the desired distance is $\sqrt{a^2+b^2}$.\qedhere
+\end{problemparts}
+\end{solution}
+
+Just as we use $|x|$ to denote the distance between a real number $x$ and $0$ on the number line, we use $|z|$ to represent the distance between $z$ and the origin on the complex plane. We call $|z|$ the \textbf{magnitude} of $z$.
+
+\begin{important}
+The magnitude of $z$, denoted by $|z|$, equals the distance from $z$ to the origin on the complex plane. If $z=a+bi$, we have
+\[
+  |z|=\sqrt{a^2+b^2}.
+\]
+\end{important}
+
+\begin{solution}{complex-plane-point-distance}[
+\begin{problemparts}
+  \item Evaluate $|5-12i|$ and $|3-3i|$.
+  \item Suppose $w=3-5i$ and $z=-2+7i$. Find $|w-z|$. Find the distance between $w$ and $z$ on the complex plane. Notice anything interesting?
+  \item For any complex numbers $w$ and $z$, how is $|w-z|$ related to the distance between $w$ and $z$ on the complex plane?
+\end{problemparts}]
+\leavevmode
+\begin{problemparts}
+  \item We have $|5-12i|=\sqrt{5^2+(-12)^2}=13$ and $|3-3i|=\sqrt{3^2+(-3)^2}=3\sqrt2$.
+  \item \ChapterThreeGraphBeside*[.32\linewidth]{\ChapterThreePointDistance}{%
+    We have $w-z=5-12i$, and in the previous part we found that $|5-12i|=13$. We plot the two points in the diagram at right. We see that the horizontal distance between them is $5$ and the vertical distance between them is $12$, so the segment connecting the two points is the hypotenuse of a right triangle with legs of lengths $5$ and $12$. Therefore, the Pythagorean Theorem tells us that the distance between $w$ and $z$ on the complex plane is $\sqrt{5^2+12^2}=13$.
+
+    Notice that the distance between $w$ and $z$ equals $|w-z|$. Is this a coincidence?}
+  \item No, it's not a coincidence. Suppose $w=a+bi$ and $z=c+di$. Finding the distance between $w$ and $z$ in the complex plane is the same as finding the distance between $(a,b)$ and $(c,d)$ on the Cartesian plane. So, the distance between $w$ and $z$ is $\sqrt{(a-c)^2+(b-d)^2}$.
+
+    Because $w-z=(a+bi)-(c+di)=(a-c)+(b-d)i$, we have
+    \[
+      |w-z|=\sqrt{(a-c)^2+(b-d)^2}.
+    \]
+    This tells us that:
+    \begin{important}
+    The distance between complex numbers $w$ and $z$ on the complex plane is $|w-z|$.
+    \end{important}
+\end{problemparts}
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Plot each of the following in the complex plane:
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $4+7i$
+  \item $-6-2i$
+  \item $(3+i)(-2+5i)$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Find the magnitude of each of the following complex numbers:
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $24-7i$
+  \item $2+2\sqrt3i$
+  \item $(1+2i)(2+i)$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Let $w=3+5i$ and $z=12+2i$. Find the area of the convex quadrilateral in the complex plane that has vertices $w$, $z$, $\bar w$, and $\bar z$.
+\end{exercise}
+
+\begin{exercise}
+Find the distance between the points $4+7i$ and $-3-17i$ in the complex plane.
+\end{exercise}
+
+\begin{exercise}
+Show that the midpoint of the segment connecting $z_1$ and $z_2$ on the complex plane is $(z_1+z_2)/2$.
+\end{exercise}
+
+\begin{exercise}
+\begin{problemparts}
+  \item Find the magnitude of $\dfrac{1+2i}{2+i}$.
+  \item Find the magnitude of $\dfrac{6+11i}{11+6i}$. (You can use a calculator for this part.)
+  \item Notice anything interesting? Can you generalize your observations from the first two parts?
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}*
+Four complex numbers lie at the vertices of a square in the complex plane. Three of the numbers are $1+2i$, $-2+i$ and $-1-2i$. What is the fourth number? \ProblemSource{AMC 12}
+\end{exercise}

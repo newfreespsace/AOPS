@@ -1,0 +1,283 @@
+% Printed pages 343–348 (source PDF pages 362–367).
+In this section, we explore some very handy manipulations involving ratios.
+
+\Problems
+
+\begin{problem}{ident-05}
+Let $\frac{a}{b} = \frac{c}{d}$.
+\begin{problemparts}
+  \item Let $\frac{a}{b} = k$. Use this to show that $\frac{a}{b} = \frac{c}{d} = \frac{a+c}{b+d} = \frac{a-c}{b-d}$ for those values of $b$ and $d$ for which the denominators are nonzero.
+  \item Show that $\frac{a+b}{a-b} = \frac{c+d}{c-d}$ if $a \neq b$ and $c \neq d$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-06}
+Find the numerical value of $k$ for which $\frac{7}{x+y} = \frac{k}{x+z} = \frac{11}{z-y}$ for all $x, y,$ and $z$ such that the denominators of the fractions are nonzero. \ProblemSource{ARML}
+\end{problem}
+
+\begin{problem}{ident-07}
+In this problem, we show that if $\frac{x+y}{a^2+b^2} = \frac{y+z}{b^2+c^2} = \frac{x+z}{a^2+c^2}$ and $abc \neq 0$, then we have $\frac{x}{a^2} = \frac{y}{b^2} = \frac{z}{c^2}$.
+\begin{problemparts}
+  \item Show that $\frac{x+y}{a^2+b^2} = \frac{x+y+z}{a^2+b^2+c^2}$.
+  \item Show that $\frac{x}{a^2} = \frac{y}{b^2} = \frac{z}{c^2}$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-08}
+If $\frac{a}{b} = \frac{c}{d}$, and we have $\frac{a}{b} > 1$ and $b > d > 0$, show that $a^2 + d^2 > b^2 + c^2$.
+
+\end{problem}
+
+\begin{solution}{ident-05}[{
+Let $\dfrac ab=\dfrac cd$.
+\begin{problemparts}
+  \item Show that $\dfrac ab=\dfrac cd=\dfrac{a+c}{b+d}=\dfrac{a-c}{b-d}$ for those values of $b$ and $d$ for which the denominators are nonzero.
+  \item Show that $\dfrac{a+b}{a-b}=\dfrac{c+d}{c-d}$ if $a\ne b$ and $c\ne d$.
+\end{problemparts}
+}]
+\leavevmode
+\begin{problemparts}
+  \item \emph{Solution 1: Set the given equal ratios equal to a variable.} We'd like to get rid of the fractions. One way to do so is to let
+
+  \[
+    k = \frac{a}{b} = \frac{c}{d}.
+  \]
+
+  This gives us $a = bk$ and $c = dk$, so we have
+
+  \[
+    \frac{a+c}{b+d} = \frac{bk+dk}{b+d} = \frac{k(b+d)}{b+d} = k
+  \]
+
+  and
+
+  \[
+    \frac{a-c}{b-d} = \frac{bk-dk}{b-d} = \frac{k(b-d)}{b-d} = k.
+  \]
+
+  Therefore, we have
+
+  \[
+    \frac{a}{b} = \frac{c}{d} = \frac{a+c}{b+d} = \frac{a-c}{b-d}.
+  \]
+
+  \begin{concept}
+  When given equal ratios, setting the ratios equal to a variable helps eliminate the fractions.
+  \end{concept}
+
+  \emph{Solution 2: Brute force.} We also could have used brute force to show that $(a+c)/(b+d)=a/b$. It’s not so clear how to start with $a/b=c/d$ and prove $(a+c)/(b+d)=a/b$, so we instead work backwards. We start with $(a+c)/(b+d)=a/b$ and try to work from here to an equation we know to be true.
+
+  We start by multiplying both sides of this equation by $b(b+d)$ to get rid of the fractions. This gives us $b(a+c) = a(b+d)$, so $ab+bc=ab+ad$, which means $bc=ad$. Dividing both sides of this by $bd$ gives us $c/d=a/b$, which we know to be true. This gives us a path to prove $(a+c)/(b+d) = a/b$ starting from $a/b=c/d$. We simply reverse our "working backwards" steps:
+
+  \begin{identityproof}
+  We multiply $a/b=c/d$ by $bd$ to give $ad=bc$. Adding $ab$ to both sides gives the equation $ad+ab=bc+ab$. Factoring gives $a(b+d) = b(a+c)$. Because $b$ and $b+d$ are nonzero, we can divide both sides by $b(b+d)$ to give the desired
+
+  \[
+    \frac{a}{b} = \frac{a+c}{b+d}.
+  \]
+
+  \end{identityproof}
+
+  We can tackle $a/b = (a-c)/(b-d)$ in much the same way.
+
+  Our key step in finding this brute force solution was working backwards.
+
+  \begin{concept}
+  Working backwards from a relationship you wish to prove is a powerful problem-solving method.
+  \end{concept}
+
+  \begin{warning}
+  If you do work backwards to find a solution, make sure you write your solution "forwards" as we've done in the Proof box above. This will make your work easier to read, and help you catch any mistakes you might have made.
+  \end{warning}
+
+  Also, some steps are not reversible. For example, it's true that if $x = y$, then $x^2 = y^2$. But we can't reverse this and say that "If $x^2 = y^2$, then $x = y$." The step going from $x = y$ to $x^2 = y^2$ is not reversible; if we know that $x^2 = y^2$, we cannot deduce that $x = y$ because it's possible that $x = -y$ instead. (Look back to Problem 8.27 on page 254 to see an example in which writing our solution forwards saves us from a subtle error that might occur when we work backwards.)
+  \item \emph{Solution 1: Set the ratios equal to $k$.} Letting $a/b = c/d = k$ as before, we have $a = bk$ and $c = dk$, so
+
+  \[
+    \frac{a + b}{a - b} = \frac{bk + b}{bk - b} = \frac{k + 1}{k - 1}
+  \]
+
+  and
+
+  \[
+    \frac{c + d}{c - d} = \frac{dk + d}{dk - d} = \frac{k + 1}{k - 1},
+  \]
+
+  so $(a + b)/(a - b) = (c + d)/(c - d)$.
+
+  \emph{Solution 2: Clever manipulation.} We wish to prove an equation involving $a + b$ and $c + d$. Adding 1 to $a/b = c/d$ gives us
+
+  \[
+    \frac{a + b}{b} = \frac{c + d}{d}.
+  \]
+
+  Similarly, we need $a - b$ and $c - d$, so we subtract 1 from $a/b = c/d$, which gives
+
+  \[
+    \frac{a - b}{b} = \frac{c - d}{d}.
+  \]
+
+  Dividing $\frac{a + b}{b} = \frac{c + d}{d}$ by $\frac{a - b}{b} = \frac{c - d}{d}$ gives us the desired $\frac{a + b}{a - b} = \frac{c + d}{c - d}$.
+\end{problemparts}
+\end{solution}
+
+This problem gives us examples of the following useful ratio manipulations:
+
+  \begin{important}
+  Suppose $a/b = c/d$. Then, for any constant $k$ for which $b + kd \neq 0$, we have
+
+  \[
+    \frac{a}{b} = \frac{c}{d} = \frac{a + kc}{b + kd}.
+  \]
+
+  For any constant $k$ for which $a - kb$ and $c - kd$ are nonzero, we have
+
+  \[
+    \frac{a + kb}{a - kb} = \frac{c + kd}{c - kd}.
+  \]
+
+  \end{important}
+
+You'll have a chance to prove these as Exercises. We can also extend the fact that $\frac{a}{b} = \frac{c}{d}$ implies $\frac{a + c}{b + d}$ to any number of equal ratios:
+
+  \begin{important}
+  If $\frac{x_1}{y_1} = \frac{x_2}{y_2} = \cdots = \frac{x_n}{y_n}$ and $y_1 + y_2 + \cdots + y_n \neq 0$, then
+
+  \[
+    \frac{x_1}{y_1} = \frac{x_2}{y_2} = \cdots = \frac{x_n}{y_n} = \frac{x_1 + x_2 + \cdots + x_n}{y_1 + y_2 + \cdots + y_n}.
+  \]
+
+  \end{important}
+
+  You'll have a chance to prove this as an Exercise.
+
+Using these relationships allows us to combine equal ratios to produce other ratio equations. Let's take a look at how.
+
+\begin{solution}{ident-06}
+We notice that the sum of the denominators of the left and right fractions is the denominator of the middle fraction. So, we can use the result of the previous problem to determine that
+
+\[
+  \frac{7}{x+y} = \frac{11}{z-y} = \frac{7+11}{x+y+z-y} = \frac{18}{x+z}.
+\]
+
+Therefore, we have $k = 18$.
+\end{solution}
+
+\begin{solution}{ident-07}[{
+Show that if $\frac{x+y}{a^2+b^2} = \frac{y+z}{b^2+c^2} = \frac{x+z}{a^2+c^2}$ and $abc \neq 0,$ then $\frac{x}{a^2} = \frac{y}{b^2} = \frac{z}{c^2}.$
+}]
+Brute-forcing this doesn't look like much fun. Let's try applying the identities we just learned. Because
+
+\[
+  \frac{x+y}{a^2+b^2} = \frac{y+z}{b^2+c^2},
+\]
+
+we can apply the relationship we just proved to find
+
+\[
+  \frac{x+y}{a^2+b^2} = \frac{y+z}{b^2+c^2} = \frac{(x+y) + (y+z)}{(a^2+b^2) + (b^2+c^2)} = \frac{x+2y+z}{a^2+2b^2+c^2}.
+\]
+
+Hmmm\ldots. These ratios also equal $(x+z)/(a^2+c^2)$, so we have
+\begin{align*}
+ \frac{x+y}{a^2+b^2}
+  &=\frac{y+z}{b^2+c^2}=\frac{x+z}{a^2+c^2}=\frac{x+2y+z}{a^2+2b^2+c^2}\\
+  &=\frac{(x+z)+(x+2y+z)}{(a^2+c^2)+(a^2+2b^2+c^2)}
+    =\frac{2x+2y+2z}{2a^2+2b^2+2c^2}.
+\end{align*}
+
+So, we have
+
+\[
+  \frac{x + y}{a^2 + b^2} = \frac{y + z}{b^2 + c^2} = \frac{x + z}{a^2 + c^2} = \frac{x + y + z}{a^2 + b^2 + c^2}.
+\]
+
+In part (a) of Problem 11.5, we showed that if $\frac{p}{q} = \frac{r}{s}$, then we have $\frac{p}{q} = \frac{r}{s} = \frac{p-r}{q-s}$. Applying this to the first and last equal ratios in our equality chain above, we have
+
+\[
+  \frac{x + y + z}{a^2 + b^2 + c^2} = \frac{x + y}{a^2 + b^2} = \frac{x + y + z - (x + y)}{a^2 + b^2 + c^2 - (a^2 + b^2)} = \frac{z}{c^2}.
+\]
+
+Similarly, we can show that $\frac{x + y + z}{a^2 + b^2 + c^2}$ equals both $\frac{x}{a^2}$ and $\frac{y}{b^2}$, so $\frac{x + y + z}{a^2 + b^2 + c^2} = \frac{x}{a^2} = \frac{y}{b^2} = \frac{z}{c^2}$.
+\end{solution}
+
+We can also use our ratio manipulation tactics on inequalities.
+
+\begin{solution}{ident-08}[{
+If $\frac{a}{b} = \frac{c}{d}$, and we have $\frac{a}{b} > 1$ and $b > d > 0$, show that $a^2 + d^2 > b^2 + c^2$.
+}]
+We try letting $k = a/b = c/d$, as before. This gives us $a = bk$ and $c = dk$. Now, we work backwards from the inequality we wish to prove. Letting $a = bk$ and $c = dk$ in $a^2 + d^2 > b^2 + c^2$, we must now show that $b^2k^2 + d^2 > b^2 + d^2k^2$. We subtract $b^2$ and $d^2$ to give
+\[
+ b^2k^2-b^2>d^2k^2-d^2.
+\]
+
+Factoring then gives us $b^2(k^2 - 1) > d^2(k^2 - 1)$ to prove. We're told that $b > d > 0$, so $b^2 > d^2$. (Make sure you see why it's important that $b$ and $d$ are positive for this step!) We also are given that $a/b > 1$, so $k > 1$. This means that $k^2 - 1$ is positive, so multiplying $b^2 > d^2$ by $k^2 - 1$ gives us the desired $b^2(k^2 - 1) > d^2(k^2 - 1)$.
+
+Our work above is not a great way to \emph{write} a solution, but it is a great way to \emph{find} a solution. Specifically, we worked backwards from $a^2 + d^2 > b^2 + c^2$ to produce an inequality, $b^2(k^2 - 1) > d^2(k^2 - 1)$, that we know how to prove from the given information. So, we figured out how to solve the problem using a combination of working forwards and working backwards. As our last step, we write our solution entirely forwards, starting from the given information and ending at the desired inequality.
+
+\begin{identityproof}
+Let $k = a/b = c/d$. Because $a/b > 1$, we have $k > 1$, so $k^2 - 1 > 0$. Because $b > d > 0$, we have $b^2 > d^2$. Multiplying this inequality by $k^2 - 1$ gives $b^2(k^2 - 1) > d^2(k^2 - 1)$. Since $k = a/b = c/d$, we have
+
+\[
+  b^2(k^2 - 1) = b^2 \left( \frac{a^2}{b^2} - 1 \right) = a^2 - b^2.
+\]
+
+Similarly, we have $d^2(k^2 - 1) = c^2 - d^2$, so our inequality is now $a^2 - b^2 > c^2 - d^2$. Adding $b^2 + d^2$ to both sides gives the desired $a^2 + d^2 > b^2 + c^2$.
+\end{identityproof}
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Suppose that $\dfrac ab=\dfrac cd$.
+\begin{problemparts}
+  \item Show that $\dfrac ab=\dfrac cd=\dfrac{a+kc}{b+kd}$ for any constant $k$ such that $b+kd\ne0$.
+  \item Show that $\dfrac{a+kb}{a-kb}=\dfrac{c+kd}{c-kd}$ for any constant $k$ such that $a-kb$ and $c-kd$ are nonzero.
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+Show that if $\dfrac{x_1}{y_1}=\dfrac{x_2}{y_2}=\cdots=\dfrac{x_n}{y_n}$ and $y_1+y_2+\cdots+y_n\ne0$, then
+
+\[
+  \frac{x_1}{y_1}=\frac{x_2}{y_2}=\cdots=\frac{x_n}{y_n}=\frac{x_1+x_2+\cdots+x_n}{y_1+y_2+\cdots+y_n}.
+\]
+\end{exercise}
+
+\begin{exercise}
+If $\dfrac{a}{x+y-z}=\dfrac{b}{x-y+z}=\dfrac{c}{-x+y+z}$ and $x+y+z\ne0$, must all three fractions equal $\dfrac{a+b+c}{x+y+z}$?
+\end{exercise}
+
+\begin{exercise}
+Show that if $\dfrac{x+y}{x-y}=\dfrac{c^2+d^2}{c^2-d^2}$ and $yd\ne0$, then $\dfrac xy=\dfrac{c^2}{d^2}$.
+\end{exercise}
+
+\begin{exercise}
+Let $\dfrac xy=\dfrac yz$.
+\begin{multicols}{2}
+\begin{problemparts}
+  \item Show that $\dfrac{x^2+y^2}{y^2+z^2}=\dfrac{y^2}{z^2}$.
+  \item[(b)\AlgebraDifficultyStar] Show that $\dfrac{x^2+xy+y^2}{z^2+yz+y^2}=\dfrac xz$.
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}*
+If $a$, $b$, $c$ are nonzero real numbers such that
+
+\[
+  \frac{a+b-c}{c}=\frac{a-b+c}{b}=\frac{-a+b+c}{a},
+\]
+
+and
+
+\[
+  x=\frac{(a+b)(b+c)(c+a)}{abc},
+\]
+
+and $x<0$, then find $x$. \ProblemSource{AHSME} \textbf{Hints:} 89, 199
+\end{exercise}
+
+\begin{exercise}*
+Suppose that $x_i>0$ for $1\le i\le6$, and that $\dfrac{x_1}{x_2}<\dfrac{x_3}{x_4}<\dfrac{x_5}{x_6}$. Show that $\dfrac{x_1}{x_2}<\dfrac{x_1+x_3+x_5}{x_2+x_4+x_6}<\dfrac{x_5}{x_6}$. \textbf{Hints:} 351
+\end{exercise}

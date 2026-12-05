@@ -53,7 +53,8 @@ jobs:
               fontconfig \
               fonts-noto-cjk \
               fonts-texgyre \
-              fonts-texgyre-math
+              fonts-texgyre-math \
+              python3
 
             fc-cache -f
 
@@ -68,55 +69,7 @@ jobs:
             echo "========== Chinese fonts =========="
             fc-list :lang=zh family | sort -u
 
-            # 查找所有书籍入口
-            mkdir -p dist
-
-            shopt -s nullglob
-            entries=(books/*/main.tex)
-
-            if (( ${#entries[@]} == 0 )); then
-              echo "::error::No LaTeX entry files found"
-              exit 1
-            fi
-
-            # 逐本编译书籍
-            for entry in "${entries[@]}"; do
-              book_dir="${entry%/main.tex}"
-              book_name="${book_dir##*/}"
-
-              echo "::group::Compiling $book_name"
-              echo "Entry file: $entry"
-              echo "Book directory: $book_dir"
-
-              if ! latexmk -cd -xelatex \
-                -interaction=nonstopmode \
-                -file-line-error \
-                -halt-on-error \
-                -outdir=build "$entry"; then
-
-                echo "::error::Compilation failed: $book_name"
-
-                if [ -f "$book_dir/build/main.log" ]; then
-                  echo "========== LaTeX error log =========="
-                  tail -n 150 "$book_dir/build/main.log"
-                  echo "====================================="
-                fi
-
-                echo "::endgroup::"
-                exit 1
-              fi
-
-              if [ ! -f "$book_dir/build/main.pdf" ]; then
-                echo "::error::PDF not generated: $book_name"
-                echo "::endgroup::"
-                exit 1
-              fi
-
-              cp "$book_dir/build/main.pdf" "dist/$book_name.pdf"
-
-              echo "Successfully compiled: $book_name.pdf"
-              echo "::endgroup::"
-            done
+            python3 scripts/build_pdfs.py dist
 
             echo "========== Generated PDFs =========="
             ls -lh dist/
@@ -283,7 +236,7 @@ jobs:
             --generate-notes
 
   pages:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main'
 
     needs: release
     runs-on: ubuntu-24.04

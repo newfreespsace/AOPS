@@ -1,0 +1,241 @@
+% Printed pages 65–70 (source PDF pages 84–89).
+\Problems
+
+\begin{problem}{complex-conjugate-operations}
+Let $z$ and $w$ be complex numbers.
+\begin{problemparts}
+  \item Let $z=a+bi$ and $w=c+di$, where $a$, $b$, $c$, and $d$ are real. Show that $\overline{z+w}=\bar z+\bar w$.
+  \item Show that $\overline{zw}=\bar z\cdot\bar w$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-conjugate-identities}
+\begin{problemparts}
+  \item Show that $\overline{\bar z}=z$ for all complex numbers $z$.
+  \item Show that $\bar z=z$ if and only if $z$ is real.
+  \item Show that $\bar z=-z$ if and only if $z$ is imaginary.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-modulus-identities}
+\begin{problemparts}
+  \item Prove that $z\bar z=|z|^2$ for all complex numbers $z$.
+  \item Prove that $|zw|=|z||w|$ for all complex numbers $z$ and $w$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-conjugate-equation}
+Solve the equation $z+2\bar z=6-4i$ for $z$.
+\end{problem}
+
+\begin{problem}{complex-square-roots}
+In this problem, we find all complex numbers $z$ such that $z^2=21-20i$.
+\begin{problemparts}
+  \item Let $z=a+bi$ in the given equation. Find a system of equations involving $a$ and $b$.
+  \item Solve for $b$ in terms of $a$ in one of the equations, and substitute the expression you found for $b$ into the other equation.
+  \item Solve the equation you formed in part (b) for all possible values of $a$. \textbf{Hints:} 90
+  \item Find all complex numbers $z$ such that $z^2=21-20i$.
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{complex-modulus-equation}
+In this problem, we find $|z|$ if the complex number $z$ satisfies $z+|z|=2+8i$.
+\begin{problemparts}
+  \item Let $r=|z|$. Express $z$ in terms of $r$.
+  \item What is the real part of $z$? What is the imaginary part of $z$? Find $|z|$.
+  \item Solve the problem again by letting $z=a+bi$.
+\end{problemparts}
+\ProblemSource{AHSME}
+\end{problem}
+
+\begin{solution}{complex-conjugate-operations}[
+Let $z$ and $w$ be complex numbers.
+\begin{problemparts}
+  \item Show that $\overline{z+w}=\bar z+\bar w$.
+  \item Show that $\overline{zw}=\bar z\cdot\bar w$.
+\end{problemparts}]
+Let $z=a+bi$ and $w=c+di$, where $a$, $b$, $c$, and $d$ are real numbers.
+\begin{problemparts}
+  \item Since $z+w=a+bi+c+di=(a+c)+(b+d)i$, the conjugate of $z+w$ is
+  \[
+    \overline{z+w}=\overline{(a+c)+(b+d)i}=(a+c)-(b+d)i.
+  \]
+  Similarly, the conjugate of $z$ is $\bar z=a-bi$, and the conjugate of $w$ is $\bar w=c-di$, and their sum is $a-bi+c-di=(a+c)-(b+d)i$. So, we have $\overline{z+w}=\bar z+\bar w$.
+  \item We have
+  \[
+    zw=(a+bi)(c+di)=ac+adi+bci+bdi^2=(ac-bd)+(ad+bc)i,
+  \]
+  so the conjugate of $zw$ is $\overline{zw}=(ac-bd)-(ad+bc)i$. Also, we have
+  \[
+    \bar z\cdot\bar w=(a-bi)(c-di)=ac-adi-bci+bdi^2=(ac-bd)-(ad+bc)i,
+  \]
+  so $\overline{zw}=\bar z\cdot\bar w$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+For any complex numbers $w$ and $z$, we have $\overline{w+z}=\bar w+\bar z$ and $\overline{wz}=\bar w\cdot\bar z$.
+\end{important}
+
+We'll be seeing these two very important relationships again when we study nonreal roots of polynomials in Section~8.2.
+
+\begin{solution}{complex-conjugate-identities}
+Let $z=a+bi$, where $a$ and $b$ are real numbers.
+\begin{problemparts}
+  \item Since $\bar z=a-bi$, we have $\overline{\bar z}=\overline{a-bi}=a+bi=z$.
+  \item Since $\bar z=a-bi$, the equation $\bar z=z$ becomes $a-bi=a+bi$. Subtracting $a$ from both sides gives $-bi=bi$. Therefore, we have $2bi=0$, so $b=0$. This gives us $z=a+bi=a+0i=a$, so $z$ is real. This shows that $\bar z=z$ \emph{only if} $z$ is real.
+
+  We're not finished with our proof! We have only shown that \emph{when} $\bar z=z$, then $z$ is real. (In other words, we have $\bar z=z$ \emph{only if} $z$ is real.) We have not shown that the equation $\bar z=z$ is true for all real numbers. (That is, that $\bar z=z$ \emph{if} $z$ is real.)
+
+  To show that $\bar z=z$ whenever $z$ is real, we let $z=a$, where $a$ is a real number. We then have $\bar z=\bar a=a$, so $\bar z=z$ \emph{if} $z$ is real.
+
+  \begin{important}
+  Suppose $A$ and $B$ are two mathematical statements. The statement “$A$ if and only if $B$” means both of the following:
+  \AlgebraCalloutItem{If $A$ is true, then $B$ is also true.}
+  \AlgebraCalloutItem{If $B$ is true, then $A$ is also true.}
+  \end{important}
+  Therefore, as we just saw, proving an “if and only if” statement requires proving two statements, not just one.
+  \item Since $\bar z=a-bi$, the equation $\bar z=-z$ becomes $a-bi=-a-bi$. Adding $bi$ to both sides gives $a=-a$, so $a=0$. Therefore, we have $z=a+bi=bi$, so $z$ is imaginary. This shows that $\bar z=-z$ \emph{only if} $z$ is imaginary.
+
+  As with part (b), this is an “if and only if” statement. We must also show that $\bar z=-z$ \emph{if} $z$ is imaginary. Letting $z=bi$, we have $\bar z=\overline{bi}=-bi=-z$, as desired.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{complex-modulus-identities}
+Let $z=a+bi$ and $w=c+di$ for real numbers $a$, $b$, $c$, and $d$.
+\begin{problemparts}
+  \item Since $\bar z=a-bi$, we have
+  \[
+    z\bar z=(a+bi)(a-bi)=a^2+b^2=\bigl(\sqrt{a^2+b^2}\bigr)^2=|a+bi|^2=|z|^2.
+  \]
+
+  \begin{algebraextra}
+  In 1806, bookkeeper Jean-Robert Argand published his concept of a geometric interpretation of complex numbers. Since he wasn't a professional mathematician, he used his knowledge of the bookselling industry to get his work out. A copy of his work reached the mathematician Legendre, who sent a copy to François Français, yet neither could figure out who the author was---apparently Argand had left out his name!
+
+  François Français passed away, and his brother Jacques Français discovered Argand's book among his deceased brother's papers. Jacques Français then published a work in 1813 featuring a geometric representation of complex numbers, but instead of claiming that concept as his own, he mentioned in his paper that the idea was from some anonymous mathematician's work, and so Argand came forward and his work was recognized. For this reason, some now call the complex plane the \textbf{Argand plane}, and call graphs of complex number relationships on this plane \textbf{Argand diagrams}.
+  \end{algebraextra}
+
+  \item First, we note that $zw=(a+bi)(c+di)=ac-bd+(ad+bc)i$. So, we have
+  \[
+    |zw|=|ac-bd+(ad+bc)i|.
+  \]
+  Next, we use the fact that $|r+si|=\sqrt{r^2+s^2}$ for any real numbers $r$ and $s$. Here, we have $r=ac-bd$ and $s=ad+bc$. So, we have:
+  \begin{align*}
+    |zw| &= |ac-bd+(ad+bc)i|=\sqrt{(ac-bd)^2+(ad+bc)^2}\\
+         &= \sqrt{a^2c^2-2abcd+b^2d^2+a^2d^2+2abcd+b^2c^2}\\
+         &= \sqrt{a^2c^2+a^2d^2+b^2c^2+b^2d^2}\\
+         &= \sqrt{a^2(c^2+d^2)+b^2(c^2+d^2)}\\
+         &= \sqrt{(a^2+b^2)(c^2+d^2)}\\
+         &= \sqrt{a^2+b^2}\sqrt{c^2+d^2}\\
+         &= |a+bi||c+di|=|z||w|.
+  \end{align*}
+  We could also have used part (a) together with a little cleverness to solve part (b):
+  \[
+    |zw|^2=(zw)(\overline{zw})=zw\bar z\cdot\bar w=(z\bar z)(w\bar w)=|z|^2|w|^2.
+  \]
+  Since all the magnitudes are nonnegative numbers, we have $|zw|=|z||w|$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+For any complex numbers $z$ and $w$, we have $z\bar z=|z|^2$ and $|zw|=|z||w|$.
+\end{important}
+
+\begin{solution}{complex-conjugate-equation}[Solve $z+2\bar z=6-4i$ for $z$.]
+Letting $z=a+bi$, for some real numbers $a$ and $b$, the given equation becomes $(a+bi)+2(a-bi)=6-4i$. Simplifying the left side gives $3a-bi=6-4i$. Since two complex numbers are equal if and only if their real parts are equal and their imaginary parts are equal, we have $3a=6$ and $-b=-4$. Solving these two equations gives $a=2$ and $b=4$, so $z=a+bi=2+4i$.\qedhere
+\end{solution}
+
+\begin{solution}{complex-square-roots}[Find all complex numbers $z$ such that $z^2=21-20i$.]
+We might start by taking the square root of both sides, so that
+\[
+  z=\pm\sqrt{21-20i}.
+\]
+But what does $\sqrt{21-20i}$ really mean? The real-valued function $f(x)=\sqrt{x}$ is only defined for $x\ge0$; if $x\ge0$, then $\sqrt{x}$ is the nonnegative number whose square is $x$. Unfortunately, this doesn't help us define the square root of a nonreal number. Instead of trying to define $\sqrt{21-20i}$, let's look for complex numbers whose square is $21-20i$.
+
+Let $z=a+bi$, so we have $(a+bi)^2=21-20i$. Expanding the left side gives
+\[
+  a^2-b^2+2abi=21-20i.
+\]
+Since $a$ and $b$ are real, we can equate the real parts of both sides to get $a^2-b^2=21$, and equate the imaginary parts to find $2ab=-20$. Solving $2ab=-20$ for $b$ gives $b=-10/a$. Substituting this into $a^2-b^2=21$ gives
+\[
+  a^2-\frac{100}{a^2}=21.
+\]
+Multiplying this by $a^2$ gives us $a^4-21a^2-100=0$. Letting $c=a^2$ in this equation yields the quadratic equation $c^2-21c-100=0$, which has roots $25$ and $-4$. However, $a$ is real and $a^2=c$, so $c$ cannot be $-4$.
+
+Therefore, we have $c=a^2=25$, so $a=\pm5$. Since $b=-10/a$ we have $b=-2$ when $a=5$, and $b=2$ when $a=-5$. So, the two possible values of $z$ are $\pm(5-2i)$.\qedhere
+\end{solution}
+
+Having found the two complex numbers whose squares equal $21-20i$, we can see some of the difficulty that arises from defining $\sqrt{21-20i}$. Which of the values $5-2i$ or $-5+2i$ should we take to be the square root? We can't simply call one “positive” and one “negative.”
+
+Due to these difficulties, we try to avoid using expressions like $\sqrt{21-20i}$, and instead think of the “numbers whose square is $21-20i$.” We may sometimes refer to these two numbers as “the square roots” of $21-20i$, and may even refer to one or the other as “a square root” of $21-20i$. But we generally won't choose one or the other to equal $\sqrt{21-20i}$ the way we choose $5$ to equal $\sqrt{25}$.
+
+We have these same difficulties when trying to define $\sqrt{-81}$. For example, which of $9i$ or $-9i$ is “the” square root of $-81$? However, as we saw in Problem~\ref{prob:complex-square-equation}, we may occasionally stumble on expressions like $\sqrt{-81}$ when solving equations like $z^2=-81$. When this happens, the square root should always be preceded by $\pm$, as in $z=\pm\sqrt{-81}$. In other words, we are referring to both “square roots” of $-81$; that is, we are considering both numbers whose squares are $-81$.
+
+\begin{solution}{complex-modulus-equation}[The complex number $z$ satisfies $z+|z|=2+8i$. What is $|z|$? \ProblemSource{AHSME}]
+\textit{Solution 1: Keep your eye on the ball.} We want $|z|$, and our equation involves $|z|$, so we let $|z|=r$. Then, we have $z=2+8i-|z|=(2-r)+8i$. Written this way, we can see that the complex number $z$ has real part $2-r$ and imaginary part $8$. Therefore, we have
+\[
+  |z|^2=(2-r)^2+8^2=r^2-4r+68.
+\]
+\begin{concept}
+Often, dealing with $|z|^2$ is nicer than dealing with $|z|$, since squaring $|z|$ gets rid of the square root sign in the definition of $|z|$.
+\end{concept}
+We also have $|z|^2=r^2$, and combining this with our equation above gives $r^2=r^2-4r+68$. Solving this equation gives us $r=17$, so $|z|=17$.
+
+\textit{Solution 2:} Let $z=a+bi$. Then, the given equation is
+\[
+  a+bi+\sqrt{a^2+b^2}=2+8i.
+\]
+The only imaginary term on the left is $bi$, so we have $b=8$. Equating the real terms of both sides then gives $a+\sqrt{a^2+64}=2$. Isolating the radical gives $\sqrt{a^2+64}=2-a$ and squaring both sides gives $a^2+64=4-4a+a^2$. Solving this equation gives us $a=-15$. Because we squared the equation $\sqrt{a^2+64}=2-a$, we must check if the solution is extraneous. It isn't, so $|z|=|-15+8i|=17$.\qedhere
+\end{solution}
+
+\Exercises
+
+\begin{exercise}
+Find $|(10+24i)(8-6i)|$ without finding the product $(10+24i)(8-6i)$.
+\end{exercise}
+
+\begin{exercise}
+Show that $|z|=|\bar z|$.
+\end{exercise}
+
+\begin{exercise}
+Solve $3z+4\bar z=12-5i$ for $z$.
+\end{exercise}
+
+\begin{exercise}
+Solve each of the following equations:
+\begin{multicols}{3}
+\begin{problemparts}
+  \item $z^2=2i$
+  \item $z^2=-5+12i$
+  \item $z^2=24-10i$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+Let $z=3+4i$ and $w=5-12i$. Evaluate the following expressions:
+\begin{multicols}{4}
+\begin{problemparts}
+  \item $\left|\dfrac1z\right|$
+  \item $\dfrac1{|z|}$
+  \item $\left|\dfrac zw\right|$
+  \item $\dfrac{|z|}{|w|}$
+\end{problemparts}
+\end{multicols}
+Compare your answers in parts (a) and (b), and compare your answers in parts (c) and (d). Notice anything interesting? (You should!) Prove that your observations will hold for any nonzero complex numbers.
+\end{exercise}
+
+\begin{exercise}
+Find all complex numbers $z$ such that $z/\bar z$ is
+\begin{multicols}{2}
+\begin{problemparts}
+  \item a real number.
+  \item an imaginary number.
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}*
+Two solutions of $x^4-3x^3+5x^2-27x-36=0$ are pure imaginary numbers. Find these two solutions. \ProblemSource{ARML} \textbf{Hints:} 213
+\end{exercise}
