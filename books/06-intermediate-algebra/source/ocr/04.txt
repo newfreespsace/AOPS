@@ -1,0 +1,1457 @@
+Chapter 4: Quadratics
+Local OCR transcription for reference.
+
+--- Printed page 79 | Source PDF page 98 ---
+
+wquainted, too, with matters mathematical,
+derstand equations, both the simple and quadratical. — Gilbert & Sullivan
+
+CHAPTER }
+
+Quadratics
+
+An expression of the form
+ax? + bx +c,
+
+where a, b, and care constants and a # 0, is called a quadratic. The solutions to the equation ax*+bx+c = 0
+are called the roots of the quadratic. The roots are also sometimes called zeros of the quadratic. The ax*
+term of ax? + bx +c is called the quadratic term, the bx term is the linear term, and c is the constant term.
+In this chapter, we review techniques for manipulating and solving quadratic equations.
+
+4.1 Factoring Quadratics
+
+When we expand the product of two linear expressions, such as
+(x — 2)(x - 3) =x? -5x+6,
+
+the result is a quadratic. When we reverse this process, writing a quadratic as the product of two linear
+terms, we say we factor the quadratic.
+
+‘oe
+
+— -
+Problem 4.1: Find the solutions to each of the following equations.
+(a) x*-5x+6=0
+
+79
+
+--- Printed page 80 | Source PDF page 99 ---
+
+CHAPTER 4. QUADRATICS
+
+Problem 4.2: The quadratic 2 = 12x = 840 has two integer roots. In this problem, we find those roots.
+
+(a) How can we tell from the coefficients of the quadratic that both roots are divisible by 6?
+
+(b) Find the roots of the quadratic. 7
+Problem 4.3: Find the solutions to each of the following equations:
+
+(a) 3P41114+10=0 (c) 36y?-25=0
+
+(b) 2x2 - 7x = 15 (d) 9 -21+5= 25-901
+
+Problem 4.4: .
+
+(a) Factor the expression 6x* + x — 15.
+| (b) Find all possible values of the ratio of x to y if x and y are nonzero numbers that satisfy the
+| equation 6x° + xy = 15y",
+
+| Problem 4.5: How many integers x satisfy the equation (x7 — x -1)**? = 1? (Source: AHSME)
+
+We start by factoring quadratics in which the coefficient of the quadratic term is 1.
+
+Problem 4.1: Find the solutions to each of the following equations.
+(a) x -5r+6=0 (c) r-13r +36=0
+(b) x°+x-20=0
+
+Solution for Problem 4.1: We know that the product (x + p)(x + q) will give us an x? term when expanded,
+so we guess that the quadratics in parts (a) and (b) can be factored in this form. Expanding this product
+gives
+
+(x + p)(x + q) = 27 + px t qutpq =x + (ptq)x + pa.
+
+To factor each quadratic, we must find the appropriate p and q.
+
+(a) From the coefficient of x, we have p + q = —5. The constant term tells us that pq = 6. Because pq is
+positive, the numbers p and q have the same sign. Because p + q is negative, we know that they
+are both negative. Now we just try different pairs of p and q that multiply to 6, looking for a pair
+that add to —5. We find that if p and q are —2 and —3, then p + q = —5 and pq = 6, so
+
+x? -5x +6 = (x -2)(x- 3).
+
+Therefore, our equation is (x — 2)(x — 3) = 0, so our solutions are x = 2 and x = 3.
+
+(b) Here, we have p +q = 1 and pq = -20. Because pq is negative, p and q have opposite signs. Trying
+different pairs of numbers that multiply to -20, we find that 5 and —4 satisfy both equations. (We
+might have tried this first, since p + q = 1 tells us that p and q are not far apart in magnitude.) So,
+we have (x + 5)(x — 4) = 0, which gives us x = -5 and x = 4 as solutions.
+
+(c) This equation isn’t a quadratic, but we can still factor it as one. If we don’t see how at first, we can
+Jet z = 7°, which makes our equation z? - 13z + 36 = 0,
+
+80
+
+--- Printed page 81 | Source PDF page 100 ---
+
+4.1. FACTORING QUADRATICS
+
+Concept: Some equations can be turned into quadratic equations witha substitution.
+
+OF
+
+Factoring the left side gives (z — 4)(z — 9) = 0, from which we have z = 4 or z = 9. Since z = r*, we
+have r? = 4 or? = 9, From r? = 4, we have r = 2 and r = -2, and r = 9 gives us r = 3andr = -3
+as solutions.
+
+Let’s try a slightly harder quadratic.
+Problem 4.2: Find the roots of f(x) = x2 - 12x — 540. | _j
+Tt Aa: _ gst ee sags at Sa
+
+FS RS LR OLS ESR
+
+Solution for Problem 4.2: Suppose f(x) = (x+p)(x+q). As before, we have pq = —540 and p+q = -12. We
+could start searching through all the pairs of numbers that multiply to —540, but that might take quite a
+while.
+
+Instead, we first notice that 12 and 540 are both even. If x is odd, then x* is odd while both —12x and
+-540 are even, so the expression x? — 12x — 540 is odd. This tells us that the quadratic cannot equal 0 if x
+is odd. So, if the quadratic has integer roots, they must be even.
+
+Next, we notice that 12 and 540 are both divisible by 3. Therefore, the last two terms of x? — 12x —540
+are always divisible by 3 if x is an integer. So, f(x) can only equal 0 for an integer value of x if x is
+divisible by 3, since otherwise x* — 12x — 540 will not be divisible by 3. This tells us that both roots are
+divisible by 3.
+
+Now, because an integer that is divisible by 2 and by 3 must also be divisible by 6, we know that both
+roots are divisible by 6 if they are integers. If f(x) = (x + p)(x + q), then the roots are —p and —q. So, if the
+roots are integers, then both p and q must be divisible by 6. Therefore, we let p = 6p; and q = 69), and
+we have (6p;)(691) = —540 and 6p; + 6q; = —12. Simplifying these gives us pig, = —15 and p; + q, = —2.
+These are much easier to handle than our original equations! We quickly find that p; and q; are —5 and
+3, so p and q are 6 - (-5) = —30 and 6 - 3 = 18. This gives us
+
+x? — 12x — 540 = (x — 30)(x + 18),
+so the roots of f(x) are x = 30 and x = -18. O
+
+| Concept: Using a little number theory can help factor quadratics.
+
+Let’s try some quadratics in which the coefficient of the quadratic term is not 1.
+
+Problem 4,3; Find the solutions to each of the following equations:
+(a) 3° +111+10=0 (c) 36y7-25=0
+(b) 2x? — 7x = 15 (d) 9 -2t+5=25-90¢
+
+21h SONAR Rp tags = —
+
+81
+
+--- Printed page 82 | Source PDF page 101 ---
+
+CHAPTER 4. QUADRATICS
+
+Solution for Problem 4.3:
+
+(a)
+
+(b)
+
+(c)
+
+Because the quadratic term is 312, we know that (t + p)(t + q) won't do, since this will produce
+a {2 term instead of a 3/2 term. Instead, we try (3! + p)(t + q), since this will produce a 3f? term.
+Expanding this product gives
+
+(3t + p)(t +4) = 3f? + (p + 3q)t + pa.
+
+So, we seek p and q such that p + 3q = 11 and pq = 10. Therefore, p and q are both positive. Trying
+different pairs of numbers that multiply to 10, we find p = 5 and q = 2. (Notice that it does matter
+which is p and which is q.) We therefore have (3t + 5)(t + 2) = 0, so we must have 3t + 5 = 0 or
+{ +2 = 0. Solving these two equations gives the solutions t = —5/3 and t = 2.
+
+First, we move all terms to the left, which gives 2x* - 7x — 15 = 0. We guess that the quadratic
+factors as (2x + p)(x + 9). Expanding this product gives 2x? + (p + 2q)x + pq, so we seek p and q
+such that p + 2q = —7 and pq = -15. We know that p and q have opposite signs, and we find that
+p =3and q = —5 satisfy both equations. So, we have 2x? — 7x - 15 = (2x + 3)(x — 5). This gives us
+x = -3/2 and x = 5 as solutions to the original equation.
+
+We can solve this equation without factoring. Adding 25 to both sides gives 36y* = 25, then taking
+the square root of both sides gives 6y = +5. Therefore, our solutions are y = +5/6.
+
+We also can use the difference of squares factorization, a? — b? = (a—b)(a + b), to note that
+36y* — 25 = (6y — 5)(6y + 5).
+‘Important:
+
+VY a? —b? = (a— b)(a + b)
+; j
+
+We'll use the difference of squares factorization often throughout this book.
+
+Putting all terms on the same side gives us 9f7 + 88t - 20 = 0. We would like to factor this as
+(At + B)(Ct + D). Expanding this product and comparing the result to our quadratic gives us
+
+AC =9,
+AD + BC = 88,
+BD = -20.
+
+From AC = 9, we see that A and C are factors of 9, and from BD = —20, we know that B and D are
+factors of 20, Next, we consider the middle equation. Because 88 is much larger than 9 and 20, we
+know that we must choose large factors of 9 to pair with large factors of 20 when assigning values
+
+of A, B,C, and D, In other words, AD + BC is pretty large, so we need both A and D (or both B
+and C) to be pretty large.
+
+For example, if we let A = 3,C = 3, B = -4 and D = 5, then AD + BC = 3, which is way too
+small, Jf we instead Jet A = 9 and D = 10, we have C = 1 and B = -2, so AD + BC = 88. This gives
+
+94? + BBt — 20 = (9t — 2)(t + 10),
+
+which means the solutions are t = 2/9 and t = -10,
+
+82
+
+--- Printed page 83 | Source PDF page 102 ---
+
+4.1. FACTORING QUADRATICS
+
+Concept: Factoring quadratics is just a number game in which we use the signs, the
+(= ~~ divisors, and the magnitudes of the coefficients of the quadratic to find the
+quadratic’s factors.
+
+Problem 4.4: Find all possible values of the ratio of x to y if x and y are nonzero numbers such that §
+6x + xy = 15° i
+
+Solution for Problem 4.4: What's wrong with this solution:
+Bogus Solution: Subtracting 10xy from both sides of the equation gives us 6x2-9xy =
+—10xy + 15y*. We can then factor both sides as
+
+3x(2x — 3y) = —5y(2x — 3y).
+Dividing both sides by 2x — 3y, we get 3x = —5y, so x/y = -5/3.
+
+While this solution begins with a nice, clever step to allow us to factor, dividing that factor out might
+involve division by 0, so we lose a possible solution. Here are two valid solutions:
+
+Solution 1: Keep your eye on the ball. We seek the ratio of x to y, so we let r = x/y, which means x = ry.
+The given equation then is
+6(ry)* + (ry)y = 15y?.
+Since y is nonzero, we can divide by y, which gives 6r2+r = 15. Rearranging and factoring this equation
+gives us (3r + 5)(2r — 3) = 0, sor = -5/3 orr = 3/2.
+
+Solution 2: It’s a quadratic; factor it. Subtracting 15y” from both sides gives 6x? + xy — 15y? = 0. Even
+though there are two variables, the expression 6x? + xy — 15y’ is still a quadratic expression. We can
+view this as a quadratic with x as the variable and y as a constant. However, if we don’t see at first how
+to factor it, we can look at a simpler, related problem.
+
+Concept: When facing a problem you don’t know how to do, try relating it to a’
+OQ=ss problem you know how to do.
+
+Letting y = 1 gives 6x* + x — 15, which we can factor as (2x — 3)(3x + 5).
+
+Returning to 6x* + xy ~ 15y’, we see that 6x? + x — 15 is the same as 6x? + xy — 15y?, but with the y’s
+removed, So maybe the factorization of 6x* + xy — 15y? is the factorization of 6x2 + x — 15, but with the
+y's “put back in,” Let’s try it:
+
+(2x ~ 3y)(3x + 5y) = 2x(3x + Sy) — 3y(3x + Sy) = 6x? + xy - 15”.
+
+Success! We have 6x + xy — 15y? = (2x ~ 3y)(3x + 5y). Solving (2x ~ 3y)(3x + Sy) = 0 gives us x/y = 3/2
+and x/y = —5/3, as before, O
+
+Here is an example of how factoring can help solve more complicated equations.
+
+83
+
+--- Printed page 84 | Source PDF page 103 ---
+
+CHAPTER 4. QUADRATICS
+
+“Problem 45: How many integers x satisfy the equation (x? = x= 1)**? = 1? (Source: AHSME)
+NR RNR ED DALE ATE LIED LEI AL LIE SELEN LOA LED E
+
+PEL RESET Ee eS AD
+
+Solution for Problem 4.5: Ifa and b are integers such that a’ = 1, then at least one of the following must
+be true:
+
+e b= Oanda + 0. Any nonzero number raised to the 0" power equals 1. So, ifx+2 =O and x?-x-1
+is nonzero, then x is a solution to the equation. Solving x + 2 = 0 gives us x = -2, for which
+yY=x-1=5.So,x=~-2isa solution.
+
+© @ = 1. We note that 1 raised to any power is 1. If x*-x—1 = 1, then rearranging and factoring
+gives (x -—2)(x+ 1) =0,sox= 2 and x = -1 are solutions since any power of 1 is equal to 1.
+
+© a= ~-1and bis even, If x? - x-1=-1, rearranging and factoring gives x(x - 1) = 0, so x = 0 and
+x = 1 need to be considered. When x = 0, we have (x2 -x- 1)**? = (-1)* = 1, so x = Oisa solution.
+When x = 1, we have (x? - x - 1)**? = (-1)3 = -1, so x = 1 is not a solution.
+
+In total, there are 4 integer solutions: —2, -1, 0, and 2. 0
+
+ort
+at i ~
+ay
+
+4.1.1 Factor and find the roots of each of the following quadratics:
+
+(a) 2° +19x+90 (c) 6a*+13a-8
+(bo) 2y'- 15y +18 (d) 7x? + 296x - 215
+41.2 Find the solutions to each of the following equations:
+(a) 3x4 +26= 19%? (o) +7 = 104 a Woe
+
+4.1.3 Pind all possible values of a/b if a* + 4b? = 4ab,
+
+414 Fix the Bogus Solution to Problem 4.4 by rearranging the equation 3x(2x — 3y) = —5y(2x — 3y) into
+an equation that’s easy to factor.
+
+4.1.5 Find the solutions to (x* ~ 1123 + 24x”) - (4x? - 44x + 96) = 0,
+
+4.2 Relating Roots and Coefficients
+
+While factoring quadratics in which the coefficient of the quadratic term is 1, you might have noticed
+
+an interesting relationship between the roots of a quadratic and its coefficients, If not, find the roots of
+x? ~7x + 10 and see if you can find the relationship,
+
+In this section, we explore this relationship in more detail,
+
+84
+
+--- Printed page 85 | Source PDF page 104 ---
+
+4.2, RELATING ROOTS AND COEFFICIENTS
+
+Problem 4.6: Suppose the roots of the quadratic ax? + bx + c are rand s.
+
+(a) Why must we have ax* + bx + ¢ = a(x — r)(x — 5) for all values of x?
+(b) Express r +s in terms of only a and b,
+
+(c) Express rs in terms of only a and c,
+
+Problem 4.7: Find the sum and the product of the roots of each of the following quadratic equations:
+(a) x°-13x+36=0 (b) -—2006x? = 2007x + 1977
+
+Problem 4.8: Let and s be the roots of x* — px + q = 0. In this problem, we find r? + s? in terms of p
+
+and q.
+(a) Find equations relating r and s to p and gq.
+
+(b) Express r° +s? in terms of r+ s and rs.
+
+(c) Find r* +s? in terms of p and q. (Source: AHSME)
+
+Problem 4.9: Find real numbers a and b if a + 2i and b — 5i are the roots of x? + (-4 + 3i)x + (13 +i) = 0.
+
+Problem 4.10: The sum of the zeros, the product of the zeros, and the sum of the coefficients of the
+function f(x) = ax? + bx +c are equal. Show that all three of these quantities must equal a. (Source:
+
+AMC 12)
+
+Problem 4.6: Express the sum and product of the roots of the quadratic ax? + bx+cin terms of a, b,
+and c. |
+
+Solution for Problem 4.6: In order to look for a relationship between the roots and the coefficients of a
+general quadratic, we write the quadratic using its roots. Suppose the roots are r and s. Then, the
+product (x — r)(x — s) will give us a quadratic with roots r and s. However, to produce the quadratic
+ax’ + bx +c, we must have a as the coefficient of the quadratic term. So, we multiply (x — r)(x — s) by a,
+and we have
+
+ax? + bx +c = a(x —r)(x -s). (4.1)
+Expanding the right side of Equation (4.1), we have
+
+ax? + bx +c =ax* -a(r+ s)x + ars. (4.2)
+
+These two quadratics are the same for all values of x, so the corresponding coefficients of the two
+quadratics must be the same. Equating the coefficients of each power of x, we get
+
+a=a,
+b= -a(r +s),
+c= ars.
+
+85
+
+--- Printed page 86 | Source PDF page 105 ---
+
+CHAPTER 4. QUADRATICS —
+
+While the first of these equations is true by design (we chose to multiply (x — r(x —s) by a in order to
+imatch the coefficients of the x? term in Equation (4.2)), the other two equations tell an interesting story.
+
+Isolating the sum and product of rand sin these equations, we have
+
+b a
+r+ese-- and rs=-.
+a a
+
+Ih other words, the sum of the roots of ax? + bx + c is -b/a, and the product of those roots is c/a. 0
+
+These relationships between the roots and coefficients of a quadratic are called Vieta’s Formulas.
+
+a —
+
+Important: If rand s are the roots of the quadratic ax? + bx +c, then
+
+V eid all and rs= 5, |
+
+When using these formulas, we will often simply write, “By Vieta....” For example, by Vieta, we
+
+know that the sum of the roots of x? - 4x + 3 is —(—4)/1 = 4.
+‘each of the following quadratic equations: |
+
+Problem 4.7: Find the sum and the product of the roots of
+(b) -2006x" = 2007x + 1977
+
+(a) x*-13x+36=0
+
+Solution for Problem 4.7:
+(a) We can factor this quadratic as (x - 4)(x — 9) = 0, so the roots are 4 and 9. Or, we could have used
+Vieta to find that the sum of the roots is -(-13)/1 = 13 and the product of the roots is 36/1 = 36.
+
+(b) Factoring doesn’t look like much fun on this problem, so let’s try Vieta. What's wrong with this
+
+solution:
+Bogus Solution: We havea = -2006, b = 2007, and c = 1977, so the sum of the roots is
+
+dp —b/a = 2007/2006 and the product of the roots is c/a = -1977/2006. |
+
+The problem here is that Vieta’s Formulas are for quadratics in the form ax* + bx + c. So, we have
+to move all terms to one side of the equation before proceeding with Vieta. Reorganizing the
+terms on one side of the equation gives us 2006x? + 2007x + 1977 = 0. So, the sum of the roots is
+
+~ 2007/2006 and their product is 1977/2006.
+
+We can also use Vieta to find other relationships between the roots and the coefficients of a quadratic.
+
+ee 4.8: If rand 5 are the roots of x* ~ px + q = 0, then find r deat (in terms of p and 4). (Source:
+SME)
+
+Solution for Problem 4.8: While it’s not immediately obvious how to express ? +s? in terms of p and 4,
+we can use Vieta to relate r and § to p and q;
+
+r+s=p,
+rs = 4,
+
+86
+
+--- Printed page 87 | Source PDF page 106 ---
+
+4.2. RELATING ROOTS AND COEFFICIENTS
+
+Our goal is to find an expression for r? + s?. But Vieta’s Formulas don’t directly provide us with
+any expressions involving squares of the roots. However, we can get an equation involving r? + s? by
+squaring both sides of r +s = p. This gives us 1? + 2rs + s* = p*. Now, subtracting 2rs from both sides
+gives us what we want:
+
+r+ 52 = p? — 2rs = p* — 24.
+
+0
+
+We call a two-variable expression symmetric if it remains the same when the variables are swapped.
+For example, 1? +s* is symmetric because swapping the variables gives s?+ r2, which is the same as r2 +52.
+But r + 2s is not symmetric because swapping the variables gives s + 2r, which is different from r + 2s.
+As shown in Problem 4.8, we can use r + s and rs to evaluate more complicated symmetric expressions
+inr and s.
+
+Concept: Symmetric expressions involving the roots of a quadratic are a clue to try
+O==3 _ using Vieta’s Formulas.
+
+Problem 4.9: Find real numbers a and b if a+ 2i and b — 5iare the roots of 22 + (-4+3i)x + (13+) = 0.
+
+ETS
+
+Solution for Problem 4.9: Nothing in our proof of Vieta’s Formulas prevents the roots or the coefficients
+of the quadratic from being nonreal. So, we can use Vieta for quadratics in which the roots and/or the
+coefficients are not real. By Vieta, the sum of the roots of the given quadratic is —(-4 + 3i)/1 = 4 — 3i, so
+
+4-3i=a+2i+b-5i=(a+b)—-3i,
+and the product of the roots is (13 + i)/1 = 13 +i, so
+13 +i = (a + 2i)(b — 5i) = ab — 5ai + 2bi — 107 = (ab + 10) + (-5a + 2b)i.
+
+Equating real parts of (a+b)—3i = 4-3i givesatb = 4. Equating the real parts of (ab+10)+(—5a+2b)i = 13+i
+gives ab + 10 = 13, and equating the imaginary parts gives —5a + 2b = 1.
+
+Solving the system of linear equations a + b = 4 and —5a + 2b = 1 gives us a = 1 and b = 3, which is
+consistent with the equation ab + 10 = 13. Therefore, we have a = 1 and b = 3. 0
+
+"Problem 4.10: The sum of the zeros, the product of the zeros, and the sum of the coefficients of the
+function f(x) = ax* + bx +c are equal. Show that all three of these quantities must equal a. (Source:
+
+‘AMC 12)
+RI eT RIS RRR
+
+Solution for Problem 4,10; By Vieta, the sum of the zeros is —b/a and their product is c/a. So, we can write
+the given information as
+
+U
+ok = sat bt+e,
+aoa
+From the first two parts of this equation chain, we see that —b = c, Therefore, we haveath+c = a+b—b = a,
+so the sum of the coefficients, and therefore the sum and product of the zeros, equals a, O
+
+87
+
+--- Printed page 88 | Source PDF page 107 ---
+
+CHAPTER 4. QUADRATICS
+
+ty '
++)
+
+4.2.1 Find the sum and product of the roots of each of the following quadratic equations:
+(a) 22-5x4+7=0 (c) 12x? + 13x + 14 = 15x? + 16x + 17
+(b) 2x7 =7x +120
+4.2.2 Find the product of the roots of the equation (x — 1)(x — 2) + (x — 3)(x — 4) + (x - 5)(x - 6) = 0.
+
+4.2.3. One root of the equation a(b - c)x? + b(c — a)x + c(a — b) = 0 is x = 1. Find the other root in terms
+of a, b, and c. (Source: AHSME)
+
+4.2.4 Let p(x) = 2x7 + 7x +c, where c ¢ 0. If r; and r2 are the roots of p(x), then find the value of + + Z
+in terms of c.
+
+4.2.5 Let mand n be the roots of ax2 + bx +c = 0. Prove that if m? + n? = 1, then 2ac = b? - a?.
+
+4.2.6 Back on page 85, we made the claim that if two quadratics are the same for all values of the
+variable, then the corresponding coefficients of the two quadratics are the same. In other words, if
+ax’ + bx +c = dx? + ex + f for all x, then we must have a = d, b = e, and c = f. However, we didn’t prove
+this fact! Remedy that oversight now by proving it yourself.
+
+4.3 Completing the Square
+
+Not all quadratics can be factored easily. For example, try factoring x* + 6x — 1. However, we can still
+find the roots of such quadratics using a process called completing the square. When we complete the
+square of a quadratic ax? + bx +c, we write it in the form
+
+a(x - hy +k,
+
+for some constants a, h, and k, In this section, we review how to complete the square, and how to use
+completing the square to solve quadratic equations,
+
+Problem 4.11; Expand each of the following squares of binomials;
+(a) (x44)? (b), (4-5)?
+
+Problem 4.12; Suppune h is. a constant, In terms of k, what constant must be added to x? +kx to produce
+4 quadratic that is the square of a binomial?
+
+Problem 4.13; Complete the square in each of the following quadratics by writing each in the form
+a(x + py + q, where a, p, and q are constants.
+
+(a) x? 4+8x+2 (b) 6x? - 1By 7
+
+88
+
+--- Printed page 89 | Source PDF page 108 ---
+
+4.3. COMPLETING THE SQUARE
+
+Problem 4.14: For each of the equations below, add a constant to both sides such that the left side
+becomes the square of a binomial. Then, solve the equation.
+
+(a) MP -4t=18
+(b) 4y° + 24y = -37
+
+Problem 4.15: Find a formula for the roots of the quadratic equation ax? + bx + c, where a, b, and c are
+constants and a # 0. Test your formula on the quadratic x? — 5x + 6 = 0. Does your formula give the
+correct roots?
+
+Problem 4.16: Find the solutions of each of the following equations:
+(a) x°+4x+7=0
+(b) 3x? = 10x + 24
+(c)* x° -(11-2i)x+23-117=0
+
+Problem 4.17: Two numbers sum to 6 and have product -19. Find the two numbers.
+
+Problem 4.18: Suppose f(x) = x+Vx and g(x) = x+1/4. In this problem, we evaluate ¢(f(9(f(g(/(7)))))).
+(a) Express g(f(x)) as the square of a binomial.
+
+(b) Use your answer to part (a) to find 9(f(2(f(g(f(7)))))) quickly.
+
+| Problem 4.11: Expand each of the following squares of binomials:
+| (a) (e+ 4y (b) (4t-5)
+
+Solution for Problem 4.11:
+
+(a) We have (x +4)(x +4) =x? +4x+4x4+4? =x? +8x+16.
+
+(b) We have (4t — 5)(4t — 5) = (4t)? — 5(4t) — 5(4t) + (-5)? = 16t? — 40¢ + 25.
+0
+
+Problem 4.11 gives us two examples of the expansion of the square of a binomial. In general, we
+have
+(a +b)? =a? + ab +ab +b =a? + 2ab +b.
+
+peroareemeneine-epan —— a )
+(a+b)? =a* + 2ab+0?
+
+| Problem 4.12: Suppose k is a constant. In terms of k, what constant must be added to x + kx to
+produce a quadratic that is the square of a binomial?
+
+89
+
+--- Printed page 90 | Source PDF page 109 ---
+
+CHAPTER 4. QUADRATICS
+
+Solution for Problem 4.12: We have x? + 2xb + b? = (x +b)’, We can turn the 2xb into kx by letting b = k/2,
+which gives us
+2 2
+k
++t (5) = (s+) ‘
+So, if we add (k/2)? to x7 + kx, we produce a quadratic that is the square of a binomial. 0
+
+Important: Adding the square of half the coefficient of the linear term to a quadratic
+| Y of the form x? + kx produces a quadratic that is the square of a binomial.
+
+Let’s see how we use this to complete the square.
+
+“Problem 4.13: Complete the square in each of the following quadratics by writing each in the form
+a(x + p)? +g, where a, p, and g are constants.
+(a) x°+8x+2
+(b) —6x* - 18x -7
+
+Solution for Problem 4.13:
+
+(a) We must add (8/2)? = 16 to x” + 8x in order to produce a quadratic that is the square of a binomial.
+However, when we add 16 to an expression, we must also subtract 16, so that our new expression
+is still equivalent to the original x” + 8x + 2. This gives us
+
++ 8x4+2 =x +8x4+16-164+2= (x44)? -14.
+
+(b) Let f(x) = -6x? - 18x - 7. We know what to do when the coefficient of x? is 1, so we factor —6 out
+of the first two terms, to give
+
+f(x) = 6x7 -— 18x — 7 = -6(x7 + 3x) -7.
+
+To complete the square in x* + 3x, we must add (3/2)? = 9/4 to the quadratic. However, if we just
+add 9/4 to f(x), we have
+
+fx) + ; = -6(y? +31) -7 +2.
+This doesn’t give us a square of a binomial inside the parentheses. In order to get the 9/4 inside
+
+the parentheses, we instead add —6(9/4) to f(x):
+
+f(x) + (-6)(2) = ~6(0* + 3x) -7+ (-6)(2) = -6(22 +3" + 2) -7,
+
+Subtracting (-6)(9/4) from both sides of f(x) + (-6)
+
+ero
+
+)= ~6 (x? + 3x + +) -7 gives
+
+90
+
+--- Printed page 91 | Source PDF page 110 ---
+
+4.3, COMPLETING THE SQUARE
+
+Note that this is the same as starting with f(x) = —6(x? + 3x) - 7, and then both adding and
+subtracting (-6)(9/4) to the right side:
+
+Fx) = —6(x2 + 3x) — 7 = -6(x? + 3x) + (-6) () - (-6) (7) -7
+
+9\ 27
+— wih (a2 | eo
+= 6(x +3r+a)+5 7
+3\* 13
+=~6(x+5) +7:
+
+We can check our answer by expanding our final result. This gives us
+
+3\7_ 13 9, 13
+-6(r +5) + 5 = -6(x? +34 5) + > = 6x" - 18 yp
+
+which is indeed our original quadratic.
+
+Now that we know how to complete the square, let’s use our new tool to solve a couple equations.
+
+Problem 4.14: For each of the equations below, add a constant to both sides such that the left side
+becomes the square of a binomial. Then, solve the equation.
+
+| @) f -4t=18 (b) 4y? +24y = -37
+Solution for Problem 4.14:
+(a) We add (-4/2)? = 4 to both sides of our original equation to produce the square of a binomial on
+the left side:
+
+P-4t+4=184+4.
+
+As planned, the left side is now the square of a binomial, so we have (t — 2)? = 22. Taking the
+square root of both sides, we have t - 2 = + 22, so our solutions are t = 2 + V22.
+
+(b) We factor 4 out of the left side, which gives us 4(y? + 6y) = -37. Now, we want the quadratic on
+the left side to be the square of a binomial. We recognize that (y + 3)? = y? + 6y + 9, so we need to
+add 9 inside the parentheses on the left. To do so, we add 4(9) to both sides, which gives us
+
+4(y? + 6y) + 4(9) = 4(y? + 6y + 9)
+on the left and -37 + 4(9) = —1 on the right. Factoring the quadratic then gives us
+4(y +3)? = -1.
+
+Taking the square root of both sides of this equation gives us 2(y + 3) = +i. Dividing by 2 gives us
+y +3 = +4, so our solutions are y=-3+ a
+
+We could also have divided by 4 in our first step, to get y? + 6y = —%. See if you can finish the
+problem from here,
+
+91
+
+--- Printed page 92 | Source PDF page 111 ---
+
+CHAPTER 4. QUADRATICS
+
+Since we can complete the square for any quadratic, we can complete the square of a general quadratic
+to produce a formula that will give us the roots of any quadratic.
+
+Problem 4.15: Find a formula for the roots of the quadratic equation ax? + bx +c, where a, b, and c
+
+are constants and a # 0.
+
+Solution for Problem 4.15: Since a # 0, we can divide the whole equation by a to make the coefficient of x”
+
+equal to 1:
+
+2,5. ¢
+
+x+-x+-=0.
+aq a
+
+2 2
+_ ({b b
+This lets us use the result of Problem 4.12. We complete the square by adding ( ! ") = (2) to both
+
+2
+b (bY .c_(by
+
+Bec er Le ty hav wt),
+ause . a =(x ys , we now have A
+
+Writing the terms on the right with a common denominator gives us
+
+sides:
+
+2
+c_[{b
+-=(—]. i f
+7 ( 5] We then isolate the square o:
+
+the binomial:
+
+so we have
+
+ea DY Beda
+2a} 4g *
+Then we take the square root of both sides, and remember the +:
+- 2
+ea x b2 dac _ Nb fac _ , Vb? ~ 4ac
+2a 4q2 V4a2 2a
+Subtracting b/2a from both sides gives us our desired formula:
+
+—b + Vb? — 4ac
+x= a
+
+WARNING! — In one of our steps above, we replace V4a? with 2a. However, it is not|
+¥ true that V4q? = 2a ifa < 0,50 we can’t write V4a2 = 2a for alla. Why,
+
+is it OK for us to do so above? |
+
+While we can’t write V4a? = 2a for alla, we can write + V4a> = +2a,,
+because + V4n? means “take both numbers that, when squared, give)
+
+20" t i
+us 40°,” These two numbers can be depicted as +2a whether or not ais,
+positive or negative,
+
+92
+
+--- Printed page 93 | Source PDF page 112 ---
+
+4.3. COMPLETING THE SQUARE
+
+Important: The quadratic formula states that the solutions to the quadratic equation
+V ax’ + bx +¢=0
+
+are
+
+—b + Vb? = 4ac
+Jaa wills
+
+Before we use the quadratic formula to solve a bunch of problems, we should test it on a quadratic
+we know how to solve.
+
+Concept: Using sample cases to test a formula you derive is a good way to check
+
+-O= = soyour formula. |
+
+We'll try x? -5x +6 = 0. We know we can factor the quadratic to get (x —2)(x— 3) = 0, so the solutions
+are x = 2 and x = 3. Let’s see what the quadratic formula gives us. In this case, a = 1, b = —5, andc = 6,
+
+so
+p= EVP = 4) _ 5+ V25-24 _ 541
+
+2(1) 2 2
+Therefore, our solutions are x = (5 + 1)/2 = 3 and x = (5 — 1)/2 = 2, as expected.
+
+Let's try it on quadratics we can’t factor easily.
+
+Problem 4.16: Find the roots of each of the following: /
+(a) 2x7+4x+7=0 (b) 3x? =10x+24
+
+(ct x2 -(11-2)x+23-111=0 |
+
+Solution for Problem 4.16:
+(a) Applying the quadratic formula, the roots of x? + 4x + 7 are
+
+4+ VP -4(1(7) _ 44-12-44 VI2QV-1_ -44 2 V3)(i) _ ga. vals
+5 = 5} = 2 — 5} =-Z+1 .
+
+(b) We first move all the terms to one side so we can apply the quadratic formula correctly. This gives
+us 3x* — 10x - 24 = 0. So, applying the quadratic formula gives
+ce 1) # yv(—10)? - 4(3)(-24) _ 10+ V388_ 104297 _ 5+ V97
+~ 2(3) “6 6 ~~ FF *
+
+We can check this quickly by noticing that Vieta tells us that the sum of the roots of 3x? — 10x — 24
+is 10/3 and the product of the roots is -24/3 = -8. Adding and multiplying the roots we found,
+
+we have
+5+ V97 | 5- v97 _ 10
+3 3 3°
+(22302) (2-0?) - Bo =
+3 3°) 9
+
+93
+
+--- Printed page 94 | Source PDF page 113 ---
+
+CHAPTER 4. QUADRATICS
+
+(c) Nothing in our proof of the quadratic formula assumes that the coefficients are real, so we can use
+the quadratic formula when the coefficients are nonreal. Applying the quadratic formula gives us
+
+(11 -2i) + yl — 2/4023 11) _ 11-21 + V7 - 447-92 444i _ 11-2145
+
+2 2 2
+Therefore, the roots are
+~ 31 11-2i-5 5
+11 ote a8 and > =3-i.
+
+We can check our work by confirming that the sum of the roots is 1] — 2 and their product is
+23 — 11i, as required by Vieta.
+
+o
+‘Problem 4.17: Two numbers sum to 6 and have product -19. Find the two numbers.
+
+Solution for Problem 4.17: Solution 1: Make a system of equations. Let r and s be the numbers. We then have
+++s = 6and rs = —19. Solving the first equation for r gives r = 6 — s. Substituting this into the second
+equation gives (6 — s)s = —19. Rearranging this equation gives s* - 6s — 19 = 0. The quadratic formula
+then gives us
+
+_ ~(-6) + V6 = 40)H19) 6 VB6+76 6 +4 V7 _
+= iM ar cana =3+2V7.
+
+Ifs=3+2-7, thenr =6-s=3-2V7. Ifs=3-2-7, thenr=6-s =3+2v7. In both cases, the two
+numbers are 3 — 2-V7 and 3 +2 v7.
+
+Solution 2: Use Vieta. We know the sum and the product of two numbers. This reminds us of Vieta’s
+Formulas. Suppose the numbers are the roots of the quadratic x” + bx +c = 0. Then, —b is the sum of the
+
+numbers and c is their product. Therefore, we must have b = -6 and c = —19, so the numbers are the
+roots of the quadratic x* — 6x - 19 = 0. Applying the quadratic formula gives us the same answers as in
+
+our first solution. 0
+
+Our second solution shows us a useful way to apply Vieta’s Formulas:
+
+Concept: When we have information about the sum and the product of two numbers, |
+_O= 38 wecaniet the numbers be the roots of a quadratic and use Vieta to construct.
+a quadratic whose roots are the numbers.
+
+= rc —
+
+Problem 4.38: Suppose f(x) = x + ¥x and g(x) =x + 1/4, Evaluate e(f(e(f(¢(f(7)))))).
+
+Solution for Problem 4.18: We might try just plugging 7 into f(x) and grinding out the answer. Our first
+step gives us f(7) = 7+ v7. Next, we have g(f(7)) =7+ V7 + i = 2 + V7, Sticking that into f(x) doesn’t
+look like fun, Let's take a step back and look for another approach.
+
+We're repeatedly sticking the output of f into g, so let’s look at g(f(x)):
+
+8Uf(x)) = x + Vx + ;
+
+94
+
+--- Printed page 95 | Source PDF page 114 ---
+
+\3. COMPLETING THE SQUARE
+
+If we don’t see how to simplify this right away, we can try a few values of x to see if anything interesting
+happens. We choose perfect squares to avoid radicals in our results:
+
+gf) = 2,
+(f(a) ==
+g(f(9)) = =
+
+Why do we keep getting perfect squares divided by 4 as our results? This makes us wonder if g(f(x)) is
+itself the square of an expression.
+
+‘Important: Not | only must you know how to create a perfect square of a binomial,
+Vv you must know how to recognize one when you see one.
+
+We have (vz) = x, (1/2)? = 1/4, and 2(V)(1/2) = VX, so
+
+1 1\
+g(f(x)) =x+ vx+ ri = (ve+ 5) ,
+Aha! Suppose we let h(x) = g(f(x)). Our problem is to evaluate
+
+S(f(a(F(s(f(™)))) = s(F(a(FA(7))) = g(F(A(H(7)) = h(n(h(7))).
+
+2
+We have h(7) = (v7 + 5) . We don’t expand the square, though, because our next step is to evaluate
+h(h(7)): :
+i7)) = (Vit) + 5) «
+
+Using our expression for h(7) from above, we have h(7) = V7 + 3, 80
+nn(7)) = (Vit) + 3) =( (v7+1)..
+
+Therefore, we have h(h(h(7))) = (vatnem) + 5 iy =(W7+ 3) =743V7.0
+
+cers Eg
+4.3.1 Complete the square for each of the following quadratics:
+
+(a) x? +8x (c) 227+20z+3
+(b) y-6y+1 (d) 9x2 +4x+4
+
+95
+
+--- Printed page 96 | Source PDF page 115 ---
+
+CHAPTER 4. QUADRATICS
+
+4.3.2 Find all real solutions to each of the following quadratic equations:
+(a) x7+8x=12 (c) 227 +20z+3=-30
+(b) y-6y+1=-4 (d) 9x?+$x+4=2
+
+4.3.3 What positive number is 8 more than its reciprocal?
+4.3.4 Let g(x) = —7ax? + 3a?x + 13 for some constant a. If g(3) = —59, find all possible values of a.
+4.3.5 Find the roots of each of the following quadratic equations:
+
+(a) 2x? +17x = -21 (c) 27+42+5=0
+(b) y-16y+51=0 (d)* -V5x? — (8V5 + 10)x + (20V5 + 40) = 0
+
+4.3.6 Let 9(t) = 2# — 8V5t + 25. Find all values of t such that g(t) = -13.
+4.3.7. Find all z such that z* — (3 — 8i)z — (14 + 121) = 0.
+
+4.4 The Discriminant
+
+Problem 4.19: Without finding the roots, determine whether the roots of each of the following quadratics
+are nonreal, irrational, or rational. Also, determine the number of distinct roots each quadratic has.
+“ (a) x? -4x+20=0 (c) rP-r-462=0
+
+(b) 2x?-3x-7=0 (ad) -§+4t-8=0
+
+The quadratic formula gives us a quick way to determine the nature of the roots of a quadratic with
+real coefficients without even determining the roots of the quadratic. To see how, we note that the roots of
+
+ax? + bx +c are
+—b Vb? -4ac
+
+«<a * ta
+So, if a, b, and c are real, these roots are nonreal if and only if b* — 4ac < 0. Moreover, the + tells us
+that these roots form a conjugate pair, since —b/2a is the real part of each root and the + tells us that the
+imaginary parts of the roots are opposites.
+
+If the coefficients are real and b* — 4ac = 0, then both roots equal —£. We say that such a quadratic
+
+has a double root at x = — 4, and it has only one distinct root. Finally, if b? — 4ac > 0, then the quadratic
+has two different real roots.
+
+If the coefficients are rational, we can go a step further. If b? — 4ac is the square of a rational number,
+
+then both roots are rational, since each equals the sum or difference of two rational numbers divided by
+another rational number. Otherwise, the roots are both irrational.
+
+96
+
+--- Printed page 97 | Source PDF page 116 ---
+
+4.4. THE DISCRIMINANT
+
+Important: The discriminant of the quadratic ax* + by + ¢ is b? — 4ac. When a, b, and c
+VY are real, we can use the discriminant to determine the nature of the roots
+of the quadratic:
+
+e If b? — dac > 0, the roots of the quadratic are real.
+e If b — dac < 0, the roots of the quadratic are a nonreal conjugate
+pair.
+
+Furthermore, if b? — 4ac = 0, then the quadratic has a double root.
+
+If the coefficients of the quadratic are rational, then the roots of the.
+quadratic are rational if and only if b* — 4ac is the square of a rational
+number.
+
+Problem 4.19: | Without finding the roots, determine whether the roots of each of the following
+
+quadratics are nonreal, irrational, or rational. Also, determine the number of distinct roots the
+quadratic has.
+
+(a) 2x7-4x+20=0 (c) P-r-462=0
+(b) 2x?-3x-7=0 (d) -$+4t-8=0
+
+Solution for Problem 4.19:
+
+(a) The discriminant is (—4)? — 4(1)(20) = —64, so the two distinct roots are not real.
+
+(b) The discriminant is (-3)? —4(2)(-7) = 65, which is positive but not the square of a rational number.
+So, the roots are two distinct irrational numbers.
+
+(c) The discriminant is (-1)* — 4(1)(-462) = 1849 = 43?, which is the square of a rational number. The
+coefficients of the quadratic are rational, so the roots are two different rational numbers.
+
+(d) The discriminant is (4)? — 4 (-4) (-8) = 0, so this quadratic has one distinct root. The coefficients
+of the quadratic are rational, so the double root is rational.
+0
+
+Problem 4.20: oo 7
+(a) Find the quadratic with real coefficients and quadratic term x? that has 3 + 2i as a root.
+
+(b) Find the quadratic with rational coefficients and quadratic term x that has -3 +2 V7 as a root.
+
+Problem 4,21; In this problem, we find all pairs of real numbers (x, y) such that there is at least one
+real number ¢ for which y = 2tx - P
+
+(a) Treat x and y as constants, and write the equation as a quadratic with f as the variable. Find the
+discriminant of the quadratic in terms of x and y.
+
+(b) Use the discriminant from part (a) to describe all pairs of real numbers (x, y) such that the
+
+quadratic has real roots. For all of these pairs, is it true that the equation y =
+one real solution f?
+
+2tx — f has at least
+
+—_—_—.
+
+--- Printed page 98 | Source PDF page 117 ---
+
+CHAPTER 4. QUADRATICS
+
+Problem 4.20: 5
+(a) Find the quadratic with real coefficients and quadratic term x° that has 3 + 2: as a root.
+
+(b) Find the quadratic with rational coefficients and quadratic term x that has -3 + 2 V7 asa root. .
+
+SE “che
+
+Solution for Problem 4.20:
+
+(a) Since the roots are nonreal but the coefficients are real, the roots form a conjugate pair. Therefore,
+the other root is 3+2) = 3-2i. To find the quadratic, we note that the sum of the roots is
+3 + 2i +3 —2i = 6 and the product of the roots is (3 + 2i)(3 — 2i) = 13. Using Vieta’s Formulas, we
+now see that the quadratic is x” — 6x + 13.
+
+(b) The roots of ax? + bx +c are
+
+=}. b? — 4ac
+2a 2a
+
+If a, b, and c are rational, the only way a square root can be part of a root is from the second term.
+The + before that term tells us that if -3 +2 V7 is one root of a quadratic with rational coefficients,
+then -3 — 2 V7 is the other root. To build the quadratic, we again use Vieta. The sum of the roots
+
+is 6 and their product is (-3 + 2 V7)(-3 - 2 V7) = -19, so the quadratic is x* + 6x — 19.
+
+x=
+
+Oo
+
+‘Problem 4.21: Find all pairs of real numbers (3
+which y = 2tx - #.
+
+ry) such that there is at least one real number t for]
+
+“elite EO
+
+Solution for Probiem 4.21: We wish to know when we can find real values of t that satisfy the equation,
+so we view the given equation as a quadratic equation in t,
+
+P —2xt+y=0.
+
+The coefficient of t is —2x and the “constant term” of the quadratic (i.e., the term without f) is y. If tis
+real, the discriminant of the quadratic must be nonnegative, so we must have
+
+(-2x)? — 4(1)(y) 2 0.
+
+Simplifying this inequality gives us x2 > y. Therefore, if the ordered pair (x, y) satisfies x° > y, then there
+is at Jeast one real solution t to the equation y = 2x - #. 0
+
+The hardest part of Problem 4.21 was figuring out where to start. The subsequent algebraic manip-
+ulation in the problem was pretty straightforward. What helped us get started was focusing on just one
+of the three variables in the given equation. Our goal was to find the circumstances under which real
+
+values of t exist, so we rewrote the equation as a quadratic in the variable t. This allowed us to use the
+discriminant to answer the question,
+
+Concept: If an equation with multiple variables is quadratic in one of the variables,
+then viewing the equation as a quadratic in that variable allows us to use
+al] our quadratic equation tools on the problem
+
+98
+
+--- Printed page 99 | Source PDF page 118 ---
+
+4.5. QUADRATIC INEQUALITIES
+
+4.4.1 One of the roots of a quadratic with real coefficients is 6 + /-V5. Find the other root.
+4.4.2 Find all a such that ax? — 5x +9 = 0 has only one distinct root.
+
+4.4.3 Is it possible for a quadratic with real coefficients to have a double root that is nonreal? Why or
+why not?
+
+4.4.4 In part (c) of Problem 4.16, we found the roots of the quadratic to be 3 — i and 8 - i. Why is it
+possible for the quadratic to have roots that are not a conjugate pair?
+
+4.4.5 It is given that one root of 2x? + rx + s = 0, with r and s real numbers, is 3 + 2i. Find s. (Source:
+AHSME)
+
+4.4.6 Find the real values of K for which the equation x = K?(x — 1)(x — 2) has real roots.
+
+4.5 Quadratic Inequalities
+
+Problem 4.22:
+(a) Find all x such that (x — 2)(x — 3) > 0.
+
+(b) Find all t such that 2/7 + 94 +4 <0.
+(c) Find all r such that r? — 4r +2 > 0.
+
+Problem 4.23: Let p(x) = 2x? + 8x + 27.
+(a) Complete the square to write p(x) in the form a(x — h)? + k, where a, h, and k are constants.
+
+(b) Use part (a) to determine all values of x for which p(x) > 0.
+
+5x? -4v +8
+
+Problem 4.24: Let f(x) = 5
+x? +
+
+find the range of f.
+(a) For what real values of k is there a real value of x such that f(x) = k?
+
+(b) Find the range of f(x).
+
+, where the domain of f is all real numbers. In this problem we
+
+Problem 4.22:
+(a) Find all x such that (x — 2)(x — 3) 2 0.
+
+(b) Find all t such that 24? + 9t+4 <0.
+(c) Find all r such that r2 — 47 +2 > 0.
+RS ee es
+
+ee es
+
+--- Printed page 100 | Source PDF page 119 ---
+
+CHAPTER 4. QUADRATICS
+
+Solution for Problem 4.22:
+
+(a) Both x — 2 and x — 3 are nonnegative for x > 3, so (x = 2)(x — 3) 2 0 when x > 3. Similarly, both
+x — 2 and x — 3 are nonpositive for x < 2, so (x — 2)(x — 3) 2 0 when x < 2. Therefore, al] x such
+that x < 2 or x > 3 satisfy the inequality. In interval notation, our solution is x € (-09,2] U[3, +00),
+Recall from page 28 that the “U” in this statement means “or,” so, “x € (—o0, 2] U [3, +00)" means
+
+x is in the interval (—co, 2] or the interval [3, +0),
+
+Note that we use “]” after the 2 and “[” before the 3 to indicate that 2 and 3 are valid solutions.
+
+(b) Factoring the quadratic gives us (2t+1)(t+4) < 0. |t+4 2t+1 | (t+ 4)(2t+))
+The product (2+ 1)(t+4) is only negative if 2t+1
+and t +4 have opposite signs. We have 2t + 1 > 0
+for f > -1/2and 2t+1 <Ofort <-1/2. Similarly, -4<t<-}) + = - -
+t+4 > Ofort > —4and t+4 <0 fort < —4, Wecan HeSg
+capture this information in a table, as shown on
+the right. Our table quickly shows us that (2t + 1)(t + 4) < 0 for -4 < t < -1/2. Notice that neither
+t = —1/2 nor t = —4 satisfy the inequality because the inequality is strict. In interval notation, our
+solution is t € (—4, -4).
+
+t>-}| + + +
+
+- - +
+
+(c) We can’t easily factor this quadratic. However, we can use the quadratic formula to find that the
+roots of r2 — 4r +2 are 2 + V2. So, we can write the inequality as
+
+(r- (2 + V2) (r- (2 - ¥2)) > 0.
+
+Both of the factors on the ieft are positive if r > 2+ ¥2 and they are both negative if r < 2 - v2, so
+the inequality is satisfied if r € (—00,2 — V2) U (2 + V2, +00). Notice that we use “)” and “(” in the
+interval notation because 2 — V2 and 2 + V2 do not satisfy the strict inequality.
+
+We also could have solved the problem by completing the square. We must add (—4/2)* = 4
+to r? — 4r to complete the square. Adding 4 to both sides of our original inequality gives us
+Pr —4r+4+2> 4,s0 we have (r — 2)? > 2. From this inequality, we see that we must have either
+r-2>Vlorr-2< -y2, which leads to the same solution as before.
+
+Concept: Solving the same problem in two different ways is a great way to check |
+_O= = -syour answer.
+
+a
+
+Problem 4.23: Let p(x) = 2x7 + 8x + 27. Find all real values of x such that p(x) > 0.
+
+Solution for Problem 4.23: We start by trying to find the roots of p(x). Factoring doesn’t work, and when
+we find the roots of p(x), we see that the discriminant is 8? — 4(2)(27) = 8(8) — 8(27) = 8(—19), which is
+negative. So, the roots of p(x) are not real. Now what?
+
+Completing the square worked when the roots were irrational. Let's try it on this quadratic, too.
+
+Concept; Completing the square isn’t just for finding roots of quadratics.
+
+O=ss
+
+106
+
+--- Printed page 101 | Source PDF page 120 ---
+
+4.5. QUADRATIC INEQUALITIES
+
+We have p(x) = 2(x* + 4x) + 27. Completing the square gives us
+
+p(x) = 2(x2 + 4x) + 2(4) — 2(4) + 27 = 2(x + 2)? +19.
+If x is real, then 2(x + 2)? is nonnegative. Therefore, p(x) equals 19 plus some nonnegative number. In
+other words, p(x) is positive for all real x. 0
+
+As an Exercise, you'll extend Problem 4.23 to show that:
+
+Important: Suppose f(x) is a quadratic with nonreal roots. If the coefficient of x is
+positive, then f(x) > 0 for all x. If the coefficient of x° is negative, then
+
+f(x) < 0 for all x.
+
+Problem 4.24: Let f(x) = ase where the domain of f is all real numbers. Find the range
+of f.
+
+Solution for Problem 4.24: If k is in the range of f, then there must be some real value of x for which
+f(x) =k. So, the equation
+
+x+1
+must have a real solution for x. Multiplying this equation by x? + 1, and then rearranging, gives us
+(k —5)x* + 4x + (k- 8) =0.
+There is at least one real solution x when the discriminant is nonnegative. Therefore, we must have
+4? — A(k —5)(k — 8) > 0. Dividing both sides by 4 gives 4 — (k — 5)(k — 8) > 0. Expanding and rearranging
+gives -° + 13k — 36 > 0, so multiplying by —1 (and reversing the inequality sign) gives k? — 13k + 36 < 0.
+
+Factoring the quadratic gives (k — 4)(k—9) < 0, and solving this inequality gives us k € [4,9]. So, only for
+values of k in this interval is there a value of x such that f(x) = k. This means [4,9] is the range of f. 0
+
+| _ENercives
+4.5.1 Find all values of t such that t? — 13 < —40.
+4.5.2 Find all real values of x such that —x? + 7x — 13 > 0.
+4.5.3. Let f(x) = 2<;4%*4, where the domain of f is all real numbers. Find the range of f.
+4.54
+
+(a) Let f(x) be a quadratic with nonreal roots. Show that if the coefficient of x? in f(x) is positive, then
+f(x) > 0 for all x.
+
+(b) Let f(x) be a quadratic with nonreal roots. Show that if the coefficient of x in f(x) is negative,
+then f(x) < 0 for all x.
+
+(c) What if a quadratic f(x) has a real double root? What then can we sa 1e possible values
+of f(x)?
+
+101
+
+--- Printed page 102 | Source PDF page 121 ---
+
+CHAPTER 4. QUADRATICS
+
+4.5.5 If xis real and 4y? + 4xy +x + 6 = 0, then find the complete set of values of x for which yis m
+(Source: AHSME) Hints: 269
+
+4.5.6 Find all real values of x such that x° — 6x? + 9x > 0.
+
+4.6 Summary
+
+An expression of the form ax2 + bx +c, where a, b, and c are constants and a # 0, is called a quadratic.
+The solutions to the equation ax* + bx + c = 0 are called the roots or zeros of the quadratic.
+
+There are two common methods for finding the roots of quadratics. First, we can sometimes easily
+factor the quadratic by writing it as the product of two linear expressions. Setting each of the linear
+expressions equal to zero gives us the roots. Second, the quadratic formula tells us that the roots of
+
+ax? + bx +c=Oare
+—b + Vb? — 4ac
+25 2a ,
+
+We prove the quadratic formula by completing the square, which means writing a quadratic ex-
+pression ax? + bx + c in the form a(x + p)* + q for some constants 4, p, and q.
+
+Important: The discriminant of the quadratic ax* + bx +c 1s b? —4ac. When a, b, and c
+VY are real, we can use the discriminant to determine the nature of the roots
+of the quadratic:
+
+e If b* — 4ac > 0, the roots of the quadratic are real.
+
+If b? — 4ac < 0, the roots of the quadratic are a nonreal conjugate
+pair.
+
+Furthermore, if b> — 4ac = 0, then the quadratic has a double root.
+If the coefficients of the quadratic are rational, then the roots of the
+
+quadratic are rational if and only if b* — 4ac is the square of a rational
+number.
+
+Important: Vieta’s Formulas for a quadratic tell us that if r and s are the roots of the
+Y quadratic ax* + bx +c, then
+
+c
+
+r+s=-- and r= -.
+
+a 4a
+
+We can solve many quadratic inequalities by factoring the quadratic, then determining for what
+
+values of the variable each factor is positive or negative. If f(x) is a quadratic that does not have real
+roots, then either f(x) > 0 for all x or f(x) < 0 for all x.
+
+102
+
+--- Printed page 103 | Source PDF page 122 ---
+
+REVIEW PROBLEMS
+
+Problem Solving Strategies
+
+Concepts: ¢ Some equations can be turned into quadratic equations with a sub-
+O=s stitution.
+¢ Using a little number theory can greatly help factor quadratics.
+
+e When facing a problem you don’t know how to do, try relating it to
+a problem you know how to do.
+
+e We call a two-variable expression symmetric if it remains the same
+when the variables are swapped. Symmetric expressions involving
+the roots of a quadratic are a clue to try using Vieta’s Formulas.
+
+e Using sample cases to test a formula you derive is a good way to
+check your formula.
+
+e When we have information about the sum and the product of two
+numbers, we can let the numbers be the roots of a quadratic and use
+Vieta to construct a quadratic whose roots are the numbers.
+
+e If an equation with multiple variables is quadratic in one of the
+variables, then viewing the equation as a quadratic in that variable
+allows us to use all our quadratic equation tools on the problem.
+
+e Solving the same problem in two different ways is a great way to
+check your answer.
+
+4.25 Find all the solutions of the following equations:
+(a) x2412x+27=0 (b) x°-6x+1=0 (c) 2y-5y+2=0 (d) 3x2+15x=7
+4.26 Let f(x) = a?x? + 3ax +3 and f(2) = 2. Find all possible values of the constant a.
+4.27 Find the value of x if x is positive and x — 1 is the reciprocal of x + }.
+4.28 The sum of the squares of the roots of the equation x? + 2hx = 3 is 10. Find |h|. (Source: AHSME)
+
+4.29 Solve each of the following equations:
+
+(a) V6a2 +5a+21 = 14 (b) V4x2 + 20x + 25 =2x+5
+
+4.30 Let f bea function for which f(x/3) = x? +x+1. Find the sum of all values of z for which f(3z) = 7.
+(Source: AMC 12)
+
+--- Printed page 104 | Source PDF page 123 ---
+
+CHAPTER 4. QUADRATICS
+
+4.31 What is the domain of the function f(x) = Ss ?
+
++a
+
+4.32 Letaand b be the roots of the equation x2 — mx + 2 = 0. Suppose that a + } and b + } are the roots
+of the equation x? — px + q = 0. What is q? (Source: AMC 10)
+
+4.33
+
+One of the roots of x? — ax + 2a + 3 = 0 is 3 times the other. Find all possible values of a.
+4.34 Find all x such that 6x + 5x < 4. (Source: AHSME)
+
+4.35 Find all values of k such that x? + kx + 27 = 0 has two distinct real solutions for x.
+
+4.36 Find all possible values of x/y if x and y are nonzero real numbers such that x* = xy + 12y’.
+
+4.37 Find x if y= >& and x + y = 2. (Source: AHSME)
+
+4.38 The Bolts charge $50 for each ticket, and they sell 20,000 tickets per game. For each dollar they
+raise their prices, they will sell 100 fewer tickets. For what values of k can the Bolts increase ticket prices
+by $k and have more than $1,000,000 in revenue per game?
+
+4.39 Find all x such that x? + 50x — 2079 > 0.
+4.40 Let P(x) be a quadratic polynomial such that P(0) = -1, P(1) = 9, and P(2) = 25. Find P(—1).
+4.41 Find all real solutions to (x2 — 5x + 5)" 920 = 1,
+4.42 Find all solutions to the system of equations,
+x? + yz = 39,
+
+X— yz = -33,
+y+z=13.
+
+4.43 Find the roots of *+ (a—~)x-1 = 0 in terms of a.
+
+} Challenge Problems _
+
+444 If vos = "1 has solutions for x such that each solution is the negative of the other, then find m
+
+in terms of a and b. (Source: AHSME)
+
+4.45 Find constants a and b such that b — a is as small as possible, and the entire graph of the equation
+y = (1 - x*)/(1 + x*) lies within a < y <b.
+
+4.46 Let tbe a real number such that |t| < 2. Show that both roots of the quadratic 22 +tz+1=Ohave
+magnitude 1.
+
+; b b
+4.47 Prove that if = = cs then a and b can’t both be real numbers. Hints: 191
+
+4.48 Find the positive difference between the roots of x? — px + Es! = 0. Hints: 133
+
+--- Printed page 105 | Source PDF page 124 ---
+
+CHALLENGE PROBLEMS
+
+4.49 Find all ordered pairs (x, y) that satisfy both x? — xy = 6 and xy + y? = 4.
+
+4.50 A quadratic expression is monic if the coefficient of its quadratic term is 1. Let f(x), g(x), and h(x)
+be monic quadratics such that the sum of the roots of f(x) is a, the sum of the roots of g(x) is b, and the
+sum of the roots of /i(x) is c. Find the sum of the solutions to f(x) + g(x) + h(x) = 0 in terms of a, b, and c.
+4,51 Letaandb be nonzero real numbers such that a? + b* + 2a + 1 = 2ab + 2b. Find the value of aot
+Hints: 34
+
+4.52 Leta bea constant such that the roots of ax? - 6x + 12 = 0 are r and s. Find the value of : +. * in
+terms of a.
+4.53 Find the sum of the real roots of (2 + (2 + (2 + (2 + x)*)?)?)? = 15129.
+
+4.54 Prove that if a quadratic has real coefficients such that the sum of the coefficients is 0, then the
+quadratic has real roots. Hints: 208
+
+4.55 Find all ordered pairs (r,s) that satisfy both s? -— 1 = 4r? + 4r and 4r? + s? = 1 + 3rs.
+
+4.56 Prove that if (r + 1)(s + 1) = 13, then there is some constant c such that 7 and s are roots of the
+quadratic equation x? — cx + (12 - c) = 0. Hints: 303
+
+4.57. Find all real solutions (x, y) of the system x? + y = 12 = y* + x. (Source: HMMT) Hints: 160
+
+4.58 Letaand bbe real numbers such that 0 <a < band a* + b? = 6ab. Find a Hints: 264
+
+4.59 Find all ordered pairs (x, y) that satisfy x + y = ; and 2x*y? - 13xy + 18 = 0. (Source: CEMC)
+Hints: 292
+4.60 Find all the values of m for which the zeros of 2x2 — mx — 8 differ by m — 1. (Source: HMMT)
+
+=a x= b_ ob +2
+b a  x-a x-b
+4.62x Solve the following system of equations in real numbers:
+
+4.61x Find all x such that ‘
+
+, Where a and b are constants.
+
+2x1 = x2 - 23,
+4x. =x +7,
+6x3 = x5 + 14,
+8x4 = x4 + 23,
+10x5 = x} + 34.
+
+(Source: Austria) Hints: 177
+
+105

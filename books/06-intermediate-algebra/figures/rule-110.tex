@@ -1,0 +1,58 @@
+\tikzset{rule 110 outline/.style={draw=AlgebraDark,line width=.35pt}}
+
+% 分别指定网格行数、已填色的行数和格内标记。
+\newcommand{\RuleOneTenGrid}[3]{%
+  \par\smallskip
+  {\centering
+  \begin{tikzpicture}[x=.035\linewidth,y=.035\linewidth,step=.035\linewidth]
+    \foreach \row/\columns in {
+      0/{13},1/{12,13},2/{11,12,13},3/{10,11,13},4/{9,10,11,12,13},
+      5/{8,9,13},6/{7,8,9,12,13},7/{6,7,9,11,12,13},
+      8/{5,6,7,8,9,10,11,13},9/{4,5,11,12,13}}{%
+      \ifnum\row<#2\relax
+        \foreach \column in \columns
+          \fill[AlgebraDark] (\column,{-\row}) rectangle ++(1,-1);
+      \fi
+    }
+    \draw[rule 110 outline] (0,{-#1}) grid (25,0);
+    #3%
+  \end{tikzpicture}\par}%
+  \smallskip
+}
+
+% 八个三元胞组合。参数为 1 时，补画下一代对应的元胞。
+\newcommand{\RuleOneTenCases}[1]{%
+  \par\smallskip
+  {\centering
+  \begin{tikzpicture}[x=.035\linewidth,y=.035\linewidth,step=.035\linewidth]
+    \foreach \letter/\panel/\leftbit/\middlebit/\rightbit/\result in {
+      A/0/1/1/1/0,B/1/1/1/0/1,C/2/1/0/1/1,D/3/1/0/0/0,
+      E/4/0/1/1/1,F/5/0/1/0/1,G/6/0/0/1/1,H/7/0/0/0/0}{%
+      \begin{scope}[shift={({3.45*\panel},0)}]
+        \draw[rule 110 outline] (0,0) rectangle (3.25,3.3);
+        \node[font=\small] at (1.625,2.86) {\letter};
+        \foreach \bit [count=\column from 0] in {\leftbit,\middlebit,\rightbit}{%
+          \ifnum\bit=1\relax
+            \fill[AlgebraDark] ({.125+\column},1.35) rectangle ++(1,1);
+          \fi
+        }
+        \draw[rule 110 outline,shift={(.125,1.35)}] (0,0) grid (3,1);
+        \ifnum#1=1\relax
+          \ifnum\result=1\relax
+            \fill[AlgebraDark] (1.125,.35) rectangle ++(1,1);
+          \fi
+          \draw[rule 110 outline] (1.125,.35) rectangle ++(1,1);
+        \fi
+      \end{scope}
+    }
+  \end{tikzpicture}\par}%
+  \smallskip
+}
+
+% 标出第一代黑格正下方及其左右相邻的三个元胞。
+\newcommand{\RuleOneTenLabeledGrid}{%
+  \RuleOneTenGrid{2}{1}{%
+    \foreach \celllabel in {1,2,3}
+      \node[font=\small,inner sep=0pt] at ({11.5+\celllabel},-1.5) {(\celllabel)};
+  }%
+}

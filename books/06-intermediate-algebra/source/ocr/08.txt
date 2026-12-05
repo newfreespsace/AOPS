@@ -1,0 +1,1693 @@
+Chapter 8: Polynomial Roots Part II
+Local OCR transcription for reference.
+
+--- Printed page 230 | Source PDF page 249 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART I
+
+CHAPTER ]
+
+Polynomial Roots Part II
+
+We continue our investigation of roots of polynomials by considering polynomials with roots that are
+not rational numbers. We'll consider both irrational roots and nonreal roots. We then will explore a
+useful relationship between the roots and the coefficients of a polynomial.
+
+8.1 Irrational Roots
+
+The Pythagoreans, an ancient Greek society of mathematicians and philosophers headed by the great
+
+mathematician Pythagoras, believed that “all is number.” However, as we shall see, they were missing
+a few numbers.
+
+The Pythagoreans started with the numbers we now know as the positive integers:
+1,2,3/4, 0,06.
+
+They didn’t accept zero as a number, nor did they use what we now call negative numbers. They did,
+however, use ratios of positive integers, such as
+
+Nowadays, we use the term rational numbers to describe ratios of integers, including 0 and negative
+
+ratios. Just as we use R to refer to the real numbers and C for the set of complex numbers, we use Z te
+refer to the set of all integers and Q for the set of rational numbers.
+
+At first, the Pythagoreans believed that every number could be expressed as the ratio of two positive
+integers. Then, one of them made a startling discovery. The (
+
+sreek Hippasus proved that the square
+root of 2 could not be written as a ratio of two positive integers
+
+230
+
+--- Printed page 231 | Source PDF page 250 ---
+
+8.1. IRRATIONAL ROOTS
+
+We use the term irrational number to describe a real number that is not rational; that is, an irrational
+number cannot be written as the ratio of two integers. According to legend, Hippasus made his discovery
+while at sea and was rewarded by being thrown overboard. But his fate didn’t change the fact that there
+are, indeed, irrational numbers. And the discovery of new numbers didn’t stop there. Centuries later,
+mathematicians of various cultures would introduce 0, negative numbers, and nonreal numbers.
+
+We'll start this section with a proof that Y2 is irrational, but don’t worry, we won't throw you
+overboard if you're able to prove it yourself!
+
+Problem 8.1: In this problem, we prove that V2 cannot be written as a ratio of two positive integers.
+
+(a) Suppose that V2 = p/q, where pand q are positive integers that have no common factors. Square
+this equation and use the resulting equation to prove that p must be even.
+
+(b) Part (a) tells us that p = 2r for some positive integer r. Substitute this into your equation in (a)
+and use the result to prove that q is even.
+
+(c) Westarted by assuming that V2 = p/q, where p and q are positive integers that have no common
+factors. Why do your conclusions in parts (a) and (b) show that this is impossible?
+
+Problem 8.2:
+(a) Prove that the ratio of two rational numbers must be rational.
+
+(b) Prove that if Vd is irrational, and b and c are rational numbers such that b + c Vd = 0, then we
+must have b = c = 0.
+
+Problem 8.3: If b, c, and d are rational and Vd is irrational, then let b + c Vd = b—c Va. So, for example,
+we have -2 +3 V2 = -2 -3 V2 and 4-5 V3 = 4+5 V3.
+For the following parts, let t; = b; + c; Vd, where bj, c;, and d are rational and V@ is irrational.
+(a) Show that t; +f = th +b,
+(b) Show that tito = th - fo.
+(c) Show that if f(x) is a polynomial with rational coefficients such that f; is a root of F(x), then tis
+also a root of f(x).
+
+Problem 8.1: Show that 2 is irrational. j
+EL RESIS + SP a Ss abe
+
+Solution for Problem 8.1: We show that V2 cannot be written as the ratio of two positive numbers by
+using proof by contradiction. To do so, we start by assuming that V2 is rational, and then show that this
+assumption leads to an impossible conclusion. Assuming V2 is rational, it can be written as a fraction
+p/q, where p and g are integers and p/q is in lowest terms. So, we have
+
+V2 =F.
+q
+
+231
+
+--- Printed page 232 | Source PDF page 251 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART I!
+
+We square both sides to get 2 = p?/q?, so 2? = p®. Since p and q are integers, this means that p is even.
+So, we have p = 2r, for some integer r. Substituting this into 2q” = p? gives 29? = (2r)* = 4r*. Dividing
+both sides of 29? = 4r by 2 gives us q = 2r°. So, now we see that q is even, too! However, we assumed
+that p/q is in lowest terms, so p and q can’t both be divisible by 2.
+
+Because our assumption (that V2 can be written as a ratio of positive integers in lowest terms) leads
+to the impossible conclusion that the ratio is also not in lowest terms, we must conclude that our original
+
+assumption is wrong. Specifically, we conclude that y2 cannot be written as a ratio of integers. 0
+
+Important: We can sometimes prove a statement by showing that if we assume the
+Vv statement is false, then an impossible conclusion results. We call this
+strategy proof by contradiction or indirect proof.
+
+Essentially the same argument that we used in Problem 8.1 can be used to show that if d is a positive
+integer that is not a perfect square, then Vi is irrational.
+
+‘Problem 8.2:
+(a) Prove that the ratio of two rational numbers must be rational.
+
+(b) Prove that if Vi is irrational, and b, c, and d are rational numbers such that b + c Vd = 0, then
+we must have b = c = 0.
+
+EE BIE
+
+Solution for Problem 8.2:
+
+(a) Let p and q be two nonzero rational numbers. Because p and q are rational, we have p = m/n and
+q =1/s for some integers m,n, r, and s. Therefore, we have
+
+Since m,n, r, and s are integers, both ms and rn are integers. So, we can write the ratio p/q as the
+ratio of two integers, which means p/q is rational.
+
+(b) Ifb+c Vd =0, then we havec Vd = -b. From here, there are two possibilities. First, we could have
+c = 0, which makes b = 0, too. Second, if c # 0, then b # 0 also, and dividing our equation by c
+gives Vd = -b/c. This means that we can express Vd as the ratio of two nonzero rational numbers,
+—b and c. From part (a), we know that the ratio of these two rational numbers is also rational. But
+
+this means Vd is equal to a rational number, which we are given is not true. So, we conclude that
+we cannot have c # 0, which leaves b = c = 0) as the only possibility.
+
+Important: Jf Vdis irrational, and b and ¢ are rational numbers such that b+c¢ Vd = 0,
+
+VY thenb=c=0.
+
+Back in Section 3.1, we introduced a special notation for complex conjugates. Specifically, we let
+a + bi =a—bi. We'll now introduce a similar notation for numbers like 1 + 2 V3. If b, c, and d are rational!
+
+232 =
+
+--- Printed page 233 | Source PDF page 252 ---
+
+8.1. IRRATIONAL ROOTS
+
+and Vd is irrational, then we let b +c Vd = b—c Va. So, for example, we have —2 + 3 V2 = -2-3 v2 and
+4-5 y3 = 4+5 V3. We call b —c Vd the radical conjugate of b + ¢ Vd.
+
+The notation b +c Vd is not standard. There isn’t a standard notation for radical conjugates the way
+there is for complex conjugates. However, this new terminology and notation will help us with our next
+proof.
+
+Problem 8.3: Let f, = b, + ¢; Vd, where b,, c,, and d are rational and V4 is irrational.
+(a) Show that ty + 2 = th + fe,
+(b) Show that thf = ty «tp.
+
+(c) Show that if /(x) is a polynomial with rational coefficients such that t; is a root of f(x), then ty
+is also a root of f(x).
+
+Solution for Problem 8.3:
+
+(a) We have fy + f2 = (b; +c Vd) + (bz + cy Vd) = (by +b) + (C1 +€2) Vd, So ty + te = (by +2) —(, +€2) Vd.
+Because t; = by —c,Vd and tz = b2 — co Vd, we have
+
+ty + tp = by — 01 Vd + by — co Vd = (by + ba) - (C1 +0)Vd=h +h.
+(b) We have
+
+tata = (by + cr Va) (bo + co Vad) = (bybe + crcrd) + ((bice + bre) Vad) = (bibs + cread) — ((bice + bei) V4)
+
+and ty « ty = (by — ¢) Va)(by — cp Va) = (by bz + cy¢2d) — ((brc2 + bac) Vd), so tite = th - te.
+(c) Let f(x) = anx" + a,-1x"") +--+ + ax + a9. Applying parts (a) and (b) gives us
+F (ti) = an(ty)” + dn_a(ty)"? +--+ + ar(tr) + ao
+= An(ty) + An-(t') ne a a(t) + ag
+
+= Ant] + dnt} + +++ + ati +40
+
+= Ant + yf) +++ + ath + a0
+= f(t).
+
+If ty is a root of f(x), we have f(ti) = 0, so f(ti) = f(t) = 0 = 0, which means t is also a root of
+f(x). —_
+
+Important: If b+c vd, where b, c, and d are rational and Vd is irrational, is the root
+of a polynomial with rational coefficients, then b — c Vd is also a root of
+the polynomial.
+
+233
+
+--- Printed page 234 | Source PDF page 253 ---
+
+CHAPTER 8, POLYNOMIAL ROOTS PART II
+
+| WARNINGI! “The notation b q ¢ vd = b ~ Vi is not standard! We only introduced
+: ¥ it here to be able to write our solution to Problem 8.3 more simply. We
+
+won't use this notation again in this book. Su
+
+)_Proviems ia
+Problem 8.4: Let f(x) = x3 = x - 2.
+
+(a) Show that f(x) has no rational roots.
+(6) Show that f(x) has at least one irratonal root. _]
+
+Problem 8.5: Find a polynomial with rational coefficients that has 2 ~ V3 and 3 + 2 V5 as roots.
+
+Problem 8.6: Find a polynomial with rational coefficients that has V3 + V7 as a root. |
+
+Problem 8.7: Let g(x) = 4x4 - 16x + 15.
+(a) Find all roots of g(x).
+(b) Factor ¢(x) completely into factors with rational coefficients.
+{c) Factor g(x) completely into factors with real coefficients.
+
+Problem 8.8: Let r = ¥2+ V3.
+(a) Show that ris a root of x‘ - ir +i =0.
+(b) Prove that ris wrratonal.
+
+Problem 8.9: Prove that 45 + 4 is irrational.
+
+Problem 8.4: Show that fn) = x’ ~ x~2has at least one irrational root. j
+
+Solution for Problem 8.4: We have f(0) = -2 and f(2) = 4, so there is a root between 0 and 2. By the
+Rational Root Theorem, the only possible rational root of f(x) between 0 and 2 is 1. However, we have
+f(1) = -2, so 1 is not a root. Therefore, there is an irrational root between 0 and 2. 0
+
+‘Problem 8.5: Find a polynomial with rational coefficients that has 2 - V3 and3+2V5as roots
+
+Solution for Problem 8.5: Let f(x) be our desired polynomial, Because 2— 3 is a root and f(x) has rational
+coefficients, we know that 2 + V3 is also a root. Similarly, because 3 + 2 V5 is a root of f(x), so is 3-2 V5.
+We can now guess that
+
+f(r) = (x- (2- ¥3)) (x ~ (2+ ¥3)) (x - 8-2-V5))(x- (3+ 2.V5))
+
+will work. We'll look at a couple ways to multiply this out without getting lost in a forest of square
+
+234
+
+--- Printed page 235 | Source PDF page 254 ---
+
+8.1. IRRATIONAL ROOTS
+
+roots. Both involve taking advantage of the radical conjugates.
+
+First, we might note that because 2 - V3 and 2 + V3 are radical conjugates, their sum and their
+product are integers, namely (2 — V3) + (2 + V3) = 4 and (2 - V3)(2 + V3) = 1. So, by Vieta’s Formulas, the
+monic quadratic with these numbers as roots is x? — 4x + 1, which is nice because it has no radicals in its
+
+coefficients. Similarly, we have (3 + 2 V5) + (3 — 2 V5) = 6 and (3 + 2 ¥5)(3 — 2 ¥5) = 9 — 20 = -11, so the
+product of the second two factors in our expression for f(x) is x? - 6x — 11, Therefore, the polynomial
+
+F(x) = (x? = 4x + 1)? = 6x — 11) = x4 — 10x? + 14x? + 38x - 11
+
+has rational coefficients and has 2 — V3 and 3 + 2 V5 as roots.
+
+Another way we can use the radical conjugates is to rewrite the product (x — (2 — V3))(x - (2 + V3))
+as a factored difference of squares, and then expand the product:
+
+(x - (2- V3))(x- 2 + V3) = (@e- 2) + V3) ((x- 2) - V3) = (@- 2)? - (V3) = 4+.
+Similarly, we can multiply the other two factors of f(x) to find
+(x -— (8 - 2-V5)) (x - (3 +2 V5) = (x - 3) + 2-V5) ((x— 3) — 2. V5) = (x - 3)? - (2 V5) = x? - 6x - 11,
+so f(x) = (x? — 4x + 1)(x? — 6x — 11) = x4 — 10x? + 14x? + 38x — 11, as before. 0
+
+Problem 8.6: Find a polynomial with rational coefficients that has V3 + V7 as a root.
++ = at 2 LS EILEEN SS NT :
+
+Solution for Problem 8.6: Clearly, this can’t be the only root of the polynomial, since the polynomial must
+have rational coefficients. However, it’s not immediately clear what other numbers must be roots in
+order to create a polynomial with rational coefficients. So, we take an educated guess.
+
+Concept: ; ‘There's nothing wrong with guessing! Guessing has a long and glorious
+O==s _ tradition in math and science. Guessing, and then confirming that your
+guess is correct, is a perfectly valid way to solve problems.
+
+We know that if 0 + b yc, where b and ¢ are rational but yC is not, is a root of a polynomial with
+rational coefficients, then 0 — b yc is also a root. So, we guess that another root of our polynomial must
+
+be — V3 +7. The equation x? = 3 + V7 clearly has + v3 + V7 as solutions, so a quadratic with these
+two ugly numbers as roots is
+x? - (3+ V7).
+
+That's not so bad. But we still have one irrational coefficient. Writing x? — (3 + V7) as (x2 - 3) — V7, we
+see that can get rid of the square root by multiplying by (x* — 3) + V7, which gives us the polynomial
+
+(x2 -3- v7) (2-3 + V7) = @ - 3° - (v7) = x4 6x7 +2.
+
+Success! Notice that the other two roots of this polynomial are + V3 -v7.0
+
+235
+
+--- Printed page 236 | Source PDF page 255 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART II
+
+Problem 8.7: Let g(x) = 4x4 — 16.2 + 15,
+(a) Find all roots of g(a).
+(b) Factor g(x) completely into factors with rational coefficients.
+
+(c) Factor g(x) completely into factors with real coefficients.
+
+Solution for Problem 8.7:
+(a) We can factor g(x) as a quadratic by letting y = x°. This gives us
+4x4 — 16x? + 15 = 4y* -— 16y + 15 = (2y — 3)(2y — 5).
+Since y = x°, we have
+g(x) = (2x? - 3)(2x? — 5).
+ae roots of 2x — 3 and 2x? — 5 are the roots of g(x). Therefore, the roots of g(x) are + V6/2 and
++Vv10/2.
+
+(b) If g(x) has a factor of the form ax + b, where a and b are rational, then the rational number
+x = —b/a is a root of g(x). However, we have already found that g(x) has no rational roots.
+Therefore, g(x) does not have any linear factors with rational coefficients. So, our factorization
+above, g(x) = (2x* — 3)(2x* — 5), is the most we can factor g(x) such that all the factors have rational
+coefficients.
+
+(c) The roots of g(x) are +¥ and + %0, and the leading coefficient of g(x) is 4, so
+
+a= a(r+ 8)(r-S) $3 )( 0)
+
+2
+We also could have factored 2x” — 3 and 2x? — 5 in g(x) = (2x? —3)(2x? — 5) as differences of squares
+to find
+
+gtx) = (Br — VB) (2x + VB) (ve — V8) (Vix + V8).
+
+The advantage of our first factorization is that it is much easier to read the roots of g(x) than itis
+in the second factorization.
+
+2 2 Z
+
+o
+
+The final two parts of Problem 8.7 show that we can sometimes factor a polynomial into more factors
+if we allow irrational coefficients among the factors than we can if we only allow rational coefficients.
+
+When we factor a polynomial as completely as possible such that each factor has rational coefficients,
+we say we “factor the polynomial over the rational numbers.” Similarly, if we factor the polynomial
+as completely as possible such that each factor has real coefficients, we “factor the polynomial over
+the reals.” Likewise, we can “factor a polynomial over the integers” (meaning the factors have integet
+
+coefficients) or “factor a polynomial over the complex numbers” (meaning the factors have complex
+coefficients).
+
+The Rational Root Theorem also gives us another method to prove that a number is irrational.
+
+\Problem 8.8: Let r = V2 + V3. Prove that r is irrational. j
+
+—
+
+236
+
+--- Printed page 237 | Source PDF page 256 ---
+
+8.1. IRRATIONAL ROOTS
+
+Solution for Problem 8.8: In Problem 8.4, we deduced that a polynomial had an irrational root by first
+showing that it had a real root, then showing that it didn’t have any rational roots. This gives us an idea
+for the present problem. If we can find a polynomial f(x) with rational coefficients but no rational roots
+such that f(r) = 0, then we can deduce that r is irrational. Problem 8.6 gives us a guide for building a
+
+polynomial with V2 + V3 as a root.
+
+Let f(x) be a polynomial with rational coefficients and r as a root. We start by guessing that V2 — V3
+is also a root of f(x). Because (v2 + V3) + (v2 — V3) = 2 V2 and (v2 + V3)(v2 — V3) = -1, a quadratic
+with V2 + V3 and v2 — V3 as roots is
+
+x?-2 V2x-1.
+
+We can use the same tactic we used in our solution to Problem 8.6 to get rid of the square root. We
+write x2 — 2 V2x — 1 as x2 — 1-2 V2x. Multiplying by x? — 1+ 2 V2x will get rid of the radicals:
+
+(x? - 1-2 V2x) (x? - 1 +2 V2x) = (2? - 1)? - (2 Vax) = x4 - 107 +1.
+
+So, f(x) = x4 — 10x? + 1 has V2 + V3 as a root. By the Rational Root Theorem, the only possible rational
+roots of f(x) are 1 and —1. Since f(1) = —8 and f(—1) = —8, we know that f(x) has no rational roots.
+Therefore, all the real roots of f(x) are irrational. Since 2 + V3 is one of these roots, we know that it is
+
+irrational. 0
+
+Problem 8.9: Prove that ¥5 + ¥25 is irrational. J
+
+Solution for Problem 8.9: We'd like to take the same approach as in the previous problem. We let
+r= ¥5 +25, and we try to find a polynomial f(x) with integer coefficients and r as a root.
+
+We start off by guessing that f must have degree 3, because we expect we'll have to cube r to get rid
+of the cube roots. We can simplify our steps when cubing r by letting a = ¥5 and b = ¥25, sor =a+b.
+This makes the algebraic manipulation of cubing r a little easier:
+
+P = (a+ by = (a+ b)(a + b)* = (a + b)(a? + 2ab + b*) = a? + 3a*b + 3ab? +b.
+
+Because a? = 5 and b? = 25, we have
+r = 30 + 3a°b + 3ab’.
+
+We can factor 3a*b + 3ab” on the right to give r? = 30 + 3ab(a + b).
+
+Concept: When in doubt, factor. Factoring often simplifies expressions.
+
+OF
+
+But what can we do with 3ab(a + b)?
+
+WARNING!! When you make a substitution to help with algebra, don’t forget what
+v4 your variables stand for.
+
+237
+
+--- Printed page 238 | Source PDF page 257 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART II
+
+We have r = a+band ab = ¥125 = 5, so 3ab(a+b) = 15r, and we have r = 30+15r. Rearranging this gives
+
+P —15r—30 = 0, and we have our polynomial! The number r = V5 + ¥25 is a root of f(x) = x° - 15x-30
+because r - 15r — 30 = 0. Clearly, r is positive, so we only have to test f(x) for positive rational roots.
+We can quickly work through the possibilities given by the Rational Root Theorem (namely, the divisors
+
+of 30) and see that there are no positive rational roots of f(x). Therefore, the root V5 + 9/25 of f(x) is
+irrational. 0
+
+Sidenote: A real number that is not a root of any nonzero polynomial with rational
+
+} coefficients is called a transcendental number. For example, the number
+
+V2 is not transcendental, because it is a root of x? — 2. All transcendental
+
+numbers are irrational, because any rational number r is a root of the
+polynomial x — r.
+
+Naturally, we also have a name for a number that is a root of some
+nonzero polynomial with rational coefficients. Such a number is called an
+algebraic number. All rational numbers are algebraic, as are all square
+roots. (Of course, as we have seen in several problems in this section,
+rational numbers and square roots are not the only algebraic numbers!)
+
+One interesting fact about transcendental numbers is that, given a seg-
+ment of length 1, it is impossible to construct a segment of length k with
+straightedge and compass if k is transcendental. In 1882, mathematician
+Ferdinand von Lindemann used this fact to put to rest a problem that had
+baffled mathematicians for millennia. The problem, known as “squaring
+the circle,” was to construct a circle with area equal to the area of a given
+square. Performing this construction essentially requires being able to con-
+struct a segment of length 7 given a segment of length 1. Ferdinand von
+
+Lindemann proved that 7 is transcendental, thus putting this problem to,
+_festatlast.
+
+8.1.1 Find the roots of the polynomial x? — 7x? + 12x - 4.
+
+8.1.2 Find a monic quartic polynomial with rational coefficients such that 2—3 ¥2 and 1 — V3 are roots
+of the polynomial.
+
+8.1.3 Prove that ¥4 is irrational.
+814 Leth(x) = x4 -3x? +2.
+
+(a) Factor h(x) completely over the rational numbers.
+(b) Factor h(x) completely over the reals.
+
+8.1.5 Letp(x) bea polynomial with rational coefficients. Is it true that if p(4+ V7) = 0, then p(4— ¥7) = 2
+
+8.1.6* Find a polynomial with integer coefficients that has V V2 + V3 asa root. Hints: 153
+
+238
+
+--- Printed page 239 | Source PDF page 258 ---
+
+8.2. NONREAL ROOTS
+
+8.2. Nonreal Roots
+
+Problem 8.10: Find the roots of the following two polynomials:
+(a) f(x) =x -2r? +3v-18
+(b) g(x) = 2x4 - 8x - 3x? + 22 - 40
+
+Problem 8.11: Let p(x) = ayx" + ayy! + ++ +ayx + ag and q(x) = dmx” be polynomials with real
+coefficients, and recall that if z = c + di, where c and d are real, then Z = c — di.
+
+(a) Show that a2) = q(2) for all complex numbers z.
+(b) Show that ple) = p(2) for all complex numbers =.
+(c) Show that if p(=) = 0, then p(Z) = 0.
+
+Problem 8.12:
+(a) Find the monic quadratic with real coefficients that has 1 + i as a root.
+
+(b) Find the monic quadratic with real coefficients that has -1 +7 as a root.
+
+(c) Find the monic polynomial f(x) of minimal degree such that f(1 + i) = f(—1 + i) = 0 and all the
+coefficients of f(x) are real.
+
+Problem 8.13: Let f(x) = a,x" + a,-)x""! + --» + a9, where all the a; are real. In this problem, we show
+that if r is a nonreal double root of the polynomial f(x), then 7 is also a double root of f(x).
+
+(a) Let r =c+di. Find a quadratic g(x) with real coefficients (in terms of c and d) such that g(x)
+evenly divides f(x).
+
+(b) Show that when f(x) is divided by g(x), the quotient has real coefficients.
+
+(c) Show that? is a double root of f(x).
+
+Problem 8.14: Prove that a nonconstant polynomial with real coefficients can be factored into a product
+of linear and/or quadratic polynomials with real coefficients.
+
+Problem 8.15: Consider the equation c4z4 + ic3z? + c2z? + icjz + co = 0, where cp, C1, €2, €3, and cy are
+real constants.
+
+(a) Find a function h such that substituting z = h(x) into the polynomial above produces a fourth
+degree polynomial in x with real coefficients.
+
+(b) If z = a + bi is a solution to the original equation, where a and b are real, then what value of x
+solves your equation from part (a)?
+
+(c) What other value of x must be a solution to your equation from (a)?
+
+(d) Prove that z = -a + bi is a solution to the original equation.
+| (Source: AHSME)
+
+239
+
+--- Printed page 240 | Source PDF page 259 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART II
+
+Problem 8.10: Find the roots of the following two polynomials: }
+(a) f(x) = x3 - 2x? + 3x - 18
+(b) g(x) = 2x4 = Bx? ~ 3x? + 22x - 40
+OE hV9e,;,;
+Solution for Problem 8.10:
+
+(a) We first note that because the signs of the coefficients of f(x) alternate, there are no negative roots
+of f(x). Next, we use the Rational Root Theorem to hunt for roots by testing divisors of 18 to see
+if they are roots of f(x). We find that f(3) = 0 and
+
+f(x) = (x- 3)? +x + 6).
+We can’t factor x? +x +6 easily, so we turn to the quadratic formula to find that the roots of +x+6
+
+are
+-1+iV¥23
+x= ———..
+2
+So, the three roots of f(x) are 3 and == v23
+
+(b) We start by searching for rational roots. We find that x + 2 divides g(x) evenly and gives us
+g(x) = (x + 2)(2x? - 12x* + 21x - 20).
+
+We continue by searching for roots of 2x? - 12x? + 21x — 20. First, we note that there are no negative
+roots because the signs of the coefficients alternate (and none of them is 0). So, we test for positive
+roots and eventually find that x — 4 is a factor. Dividing 2x° — 12x + 21x — 20 by x — 4 gives us
+
+g(x) = (x + 2)(x — 4)(2x* - 4x + 5).
+As in part (a), we tackle the quadratic with the quadratic formula and find that its roots are
+
+_4#2iV6 _, , ive
+fj. -
+
+So, the four roots of g(x) are -2,4,1- 48, and 1+ 4.
+
+oO
+
+Hmmm.... For both polynomials in Problem 8.10, the nonreal roots come in conjugate pairs (in
+other words, if a + bi is a root, then so is a — bi). We’ve already seen that nonreal roots of a quadratic
+with real coefficients must form a conjugate pair. Let’s see if we can prove a similar statement for higher
+
+degree polynomials,
+
+As a reminder, we use Z to denote the conjugate of the complex number z.
+
+‘Problem 8.11: Let PAX) = Ay X" + Ag XT + + ax + a and q(x) = a,x" be polynomials with reai
+coefficients.
+| (a) Show that q(z) = (Z) for all complex numbers z.
+
+(b) Show that p(z) = p(@) for all complex numbers z.
+
+(c) Show that if p(z) = 0, then p(Z) = 0. }
+ESSE A a RR kn Rn eee A TT
+
+240
+
+--- Printed page 241 | Source PDF page 260 ---
+
+8.2. NONREAL ROOTS
+
+Solution for Problem 8.11:
+
+(a) In Chapter 3, we showed that for all complex numbers w and z, we have iz = i - Z. Using this
+relationship, along with the fact that @,,, is real, we see that
+
+Amz” = Am 2" = Amz,
+
+Now, we note that
+Maze gm =z. Z. gm 2-H ZZ... Za"
+——
+
+m 2's
+
+which gives us q(Z) = @mz™ = dm2™ = amZ" = q(2).
+(b) In Chapter 3, we showed that for all complex numbers w and z, we have w + z = #+2Z. Combining
+this with part (a), we have
+
+P(Z) = AnZ" + An—1Z2"-1 + «++ + az + a9
+
+= Ay2" + Ay_yZ"-1 +--+ z+
+
+1
+
+= AnZ" + AyiZ" +++ +ayZ+ AQ
+
+= p(),
+
+as desired.
+(c) From part (b), we have p(z) = p(2). So, if p(z) = 0, then we have p(Z) = p(z) =0=0.
+
+i)
+
+Important: Let p(x) bea polynomial with real coefficients. If z is a root of p(x), then
+VY Z is also a root of p(x). In other words, the nonreal roots of p(x) come in
+
+conjugate pairs.
+
+We can sometimes use this fact to build a polynomial given some, but not all, of its roots.
+
+Problem 8.12: Find the monic polynomial f(x) of minimal degree such that f(1 +i) = f(-1+i) =0
+and all the coefficients of f(x) are real.
+
+Solution for Problem 8.12: Nonreal roots of a polynomial with real coefficients come in conjugate pairs,
+so we know that 1 + i and —1 + i are all roots of f(x). So, the degree of f is at least four.
+
+Now, we could find the product of four linear factors whose roots are the four known roots of f(x).
+However, finding quadratics with the given roots is easier. The sum of 1 +i and 1—iis 2 and the product
+(1 + i)(1 — i) equals 2. So, Vieta’s Formulas tell us that a quadratic with roots 1 + i is
+
+x 2x +2.
+Similarly, we have (—1 + i) + (-1 - i) = -2 and (-1 + {)(-1 — i) = 2, so a quadratic with roots —1 + iis
+x + 2x +2.
+
+241
+
+--- Printed page 242 | Source PDF page 261 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART II
+
+The product of these quadratics contains all the known roots of f(x). Multiplying these quadratics gives
+us
+
+(x2 — 2x + 2)(x? + 2x + 2) = x4 +4,
+which is of degree four, so f(x) = x4 + 4 is the desired polynomial. 0
+
+For all the polynomials with real coefficients that we've factored so far, we’ve been able to write
+the polynomial as the product of linear and quadratic factors with real coefficients. In our next two
+problems, we prove that we can do so with all polynomials that have real coefficients.
+
+Problem 8.13: Let f(x) = yx" +a, yx"! +--+ ay, where all the a; are real. Show that if r is a nonreal H
+double root of the polynomial f(x), then 7 is also a double root of f(x).
+
+Solution for Problem 8.13: Let r = c + di be a root of f(x), where d # 0 because r is nonreal. Because
+the coefficients of f(x) are real, F = c — di must also be a root of f(x), and we have r # 7 because d # 0.
+Therefore, both x — r and x —7 are factors of f(x), which means there is some polynomial q(x) such that
+
+F(x) = & — Ne — rq).
+
+Writing (x — r)(x — 7) in terms of c and d, and we have .
+
+(x—r(x-7A) =? -(r+Ax+r-T=xr-2cx+C +d’,
+
+so we have
+f(x) = (x? — 2ex +c? + d*)q(x).
+
+In other words, q(x) is the quotient when f(x) is divided by a particular quadratic with real coefficients.
+
+This means all of the coefficients of q(x) are real. (Consider our process in Section 6.2 for polynomial
+division to see why.)
+
+We know that r is a double root of f(x), so x — r must appear twice as a factor in the factorization of
+f(x). We only have one factor of x — r so far in f(x) = (x — r)(x — 7)q(x), so q(x) must contribute another
+factor of x — r. Therefore, r is a root of q(x). Since all the coefficients of q(x) are real but r is nonreal, we
+
+know that 7 is also a root of q(x). Therefore, x — 7 is a factor of q(x), which means that 7 is a double root
+of f(x). 0
+
+Problem 8.14: Prove that a nonconstant polynomial with real coefficients can be factored into a4
+product of linear and/or quadratic polynomials with real coefficients.
+
+a
+
+Solution for Problem 8.14: Let p(x) be a polynomial of degree n, for some positive integer n, such that all
+
+the coefficients of p(x) are real. By the Fundamental Theorem of Algebra, p has exactly n complex roots.
+Let these roots be 1, 12, ..., 1, 80 We have
+
+p(x) = e(x — 1)(x — 72) +++ (x -— Tn), (8.1)
+for some nonzero real constant c.
+
+When 7; is real, the expression x — r; is a linear factor with real coefficients. Otherwise, r; is nonreal,
+so 7; is also a root of p(x), because the coefficients of p(x) are real. This means that (x — 77) is also one ol
+
+242
+
+--- Printed page 243 | Source PDF page 262 ---
+
+8.2. NONREAL ROOTS
+
+the linear factors of p in Equation (8.1). Letting rj = a + bi, we have 7, = a ~ bi, and
+
+(x = ri(x = 7) = x? = (rj + FX + 7
+= x* — 2ax +a? + b?.
+
+Since 2a and a? + b* are real, this quadratic has only real coefficients. So, it appears we can pair the linear
+factors of p(x) that don’t have real coefficients to create quadratic factors that do have real coefficients.
+
+We can’t yet simply deduce that all the linear factors with nonreal roots can be paired off this way!
+For example, suppose f(x) has (x + i)? and (x — i) among its factors. Then, from our work above, we can
+pair off either x + i with the x — i to produce a quadratic with real coefficients. But we can’t pair off both
+x +i factors with the same x — i factor; once we pair off x + i and x — i, we'll have one x +i “left over.” So,
+it’s not enough to simply note that for every factor x — r; with r; nonreal, there is a factor x — 7;. We have
+to be careful about multiplicity.
+
+WARNING!! — Watch out for special cases.
+*
+
+This is where our work in Problem 8.13 comes into play. We showed there that if a polynomial with
+real coefficients has a double root that is nonreal, then the conjugate of the root is also a double root.
+Similarly, we can show that if a nonreal root of a polynomial with real coefficients has multiplicity k
+(that is, it appears k times among the roots), then the conjugate of the nonreal root also has multiplicity
+k. So, we can pair off linear factors with nonreal roots and not have any extra factors with nonreal roots
+“left over.”
+
+We're still not quite finished, because at this point, we’ve only explained that p(x) can be written as
+the product of some nonzero constant, linear expressions with real coefficients, and quadratics with real
+coefficients. We still have to deal with the constant. Fortunately, that’s easy. We can either include it in
+one of our linear expressions by writing c(x — rj) = cx — cr; for any one of the real roots, or we can include
+it similarly in one of the quadratics.
+
+So, every polynomial with real coefficients can be written as the product of linear and quadratic
+expressions with real coefficients. 0
+
+Problem 8.15: Suppose z = a + bi is a solution of the polynomial equation
+
+c4z? + ic3z? + C22" + icjZ+ Co = 0,
+
+where Co, C1, C2, C3, C4, a, and b are real constants. Prove that —a + bi is also a solution. (Source:
+AHSME)
+
+Solution for Problem 8.15: Let g(z) = c4z4 + ic3z* + c22” + icyz + cy. The coefficients of g(z) are not all
+real, so we can’t deduce that the nonreal roots come in conjugate pairs. We don’t know much about
+roots of polynomials with nonreal coefficients, so we'd like to relate g(z) to a polynomial in which all the
+coefficients are real. If we had such a polynomial, we'd at least then know that its nonreal roots come in
+conjugate pairs.
+
+We notice that the imaginary coefficients are of the odd powers of z, so if we let z = 21, the resulting
+
+243
+
+--- Printed page 244 | Source PDF page 263 ---
+
+CHAPTER 8, POLYNOMIAL ROOTS PART II F —
+
+coefficients of x are real:
+(xi) = c4x4 + cgx? = 02x? - Cx + C0.
+
+Aha! Now, we've related g(z) to a polynomial with real coefficients. We let
+f(x) = g(xi) = cyxt + cgx° - 02x? - 1x + C0
+
+and investigate the roots of f(x). We are given that g(a + bi) = 0. Because f(x) = g(xi), we therefore
+know that f(x) is 0 when xi = a + bi. Solving for x gives us x = (a + bi)/i = b — ai, and we have
+f(b - ai) = g((b - aii) = g(a + bi) = 0. Since f(b - ai) = 0 and f(x) has real coefficients, we know that
+
+b-ai = b +aiis also a root of f(x). Now, because g(xi) = f(x) = 0 when x = b + ai, we see that g(z) =0
+when z = (b + ai)i = —a + bi, as desired. 0
+
+| EAcrcives >
+
+8.2.1 Find all roots of g(x) = 2x3 + 5x? + 15x + 18.
+
+8.2.2 Find all roots of f(t) = 2f4 — 23¢7 + 27t — 36.
+
+8.2.3 Let g(x) be a polynomial with real coefficients such that ¢(2 + i) = g(3 + i) = 0, and degg < 4.
+Other than 2 + i and 3 + i, find all possible roots of g.
+
+8.2.4 Prove that a fourth degree polynomial with a real root and real coefficients must have another
+(not necessarily distinct) real root.
+
+8.2.5 Use the roots of x4 + 4 we found in Problem 8.12 to find the four fourth roots of —1. In other
+words, find the four numbers whose fourth power equals —1.
+
+8.2.6x A polynomial of degree four with leading coefficient 1 and integer coefficients has two real
+zeros, both of which are integers. Which of the following can also be a zero of the polynomial?
+
+1+iVil 1+i 14 1+ivi3
+9. , 2 ‘9 7 2’ 2 s
+
+(Source: AMC 12) Hints: 101
+8.2.7x Find all values of x such that x4 + 5x? + 4x +5 = 0. Hints: 112
+
+8.3. Vieta’s Formulas
+
+We began our discussion of Vieta’s Formulas in Section 4.2 by examining the relationship between the
+coefficients of a quadratic and the sum and product of the roots of the quadratic. In this section, we
+
+extend Vieta’s Formulas to all polynomials.
+
+Extra! Francois Vieta was a French mathematician in the late 1500’s who once noted, “There
+ee is no problem that cannot be solved.” He was likely inspired in this belief by his many
+mathematical successes, which were in part due to his being one of the first Europeans
+
+to use letters to represent unknown quantities in his published mathematics.
+
+244
+
+--- Printed page 245 | Source PDF page 264 ---
+
+8.3. VIETA'S FORMULAS
+
+Problems
+
+Problem 8.16: Let f(x) = x3 — 4x? + 15x - 7, and let p, q, and r be the roots of f(x).
+(a) Why must f(x) = (x — p)(x - q)(x - r)?
+(b) Expand (x - p)(x - q(x = r).
+(c) Compare the result in (b) to f(x) = x3 - 4x7 + 15x -7 to find p +q +r.
+(d) Find pq + qr + rp.
+(e) Find pqr.
+
+Problem 8.17: Let f(x) = c(x — p)(x — q)(x — r), where c, p, q, and r are constants.
+(a) What are the roots of f(x)?
+(b) Expand the given expression for f(x).
+
+(c) Suppose we write f(x) in the form f(x) = a3x* + a2x? + a,x + ay. Use your expansion in part (b)
+to write each of a3, a2, a1, and ag in terms of c, p, q, and r.
+
+(d) Why must p + q + r = —a2/a3?
+(e) What is the product of the roots of f(x) in terms of the coefficients of f(x)?
+(f) Express pq + qr + rp in terms of the coefficients of f(x).
+
+Problem 8.18: Let p, q, r, and s be the roots of f(x) = 3x4 + 2x9 — 7x? + 9x -— 10. Find pqr + pqs + prs + qrs.
+
+Problem 8.19: Let f(x) = a,x" + a@y,—yx""! + aj,_2x"-2 + +++ +.a,x +40, and let the roots of the polynomial
+f(x) be ry, r2, 73, ..., Tn.
+(a) Why can we also write f(x) as f(x) = an(x — 71)(x — r2)(x — 173) -+ +(x - Tn)?
+
+(b) When we expand the product in (a), what terms have x""! in them? What is the coefficient of
+x"! in the full expansion?
+
+(c) When we expand the product in (a), what is the coefficient of x"-2?
+(d) When we expand the product in (a), what is the coefficient of x”~3?
+(e) When we expand the product in (a), what is the constant term?
+
+(f) How are the coefficients of a polynomial related to its roots?
+
+Problem 8.20: Let r, s, and t be the solutions to the equation 3x° — 4x? + 5x +7 = 0.
+(a) Findr+s+t.
+(b) Find r? + s? + #2.
+
+(c) Find} +141.
+
+Extra! Vieta was well-positioned in the French government in the late 1500s. He was a favorite
+«<= of King Henry IV, and the King relied on Vieta for a variety of mathematical matters.
+Vieta was so successful in decoding the messages of Henry IV’s enemy, King Philip II of
+
+Spain, that Philip complained to the Pope that black magic was being used.
+
+245
+
+--- Printed page 246 | Source PDF page 265 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART |!
+
+Problem 8.21: One of the roots of x° + ax + b = 0 is 1 + 2i, where a and b are real numbers.
+(a) Find the other nonreal root of the polynomial above.
+(b) Find the sum of the roots of the polynomial above.
+(c) Finda and b.
+
+Problem 8.22: Evaluate (2 - r)(2 - s)(2- #) ifr, s, and t are the roots of f(x) = 2x° — 4x? + 3x - 9.
+
+Problem 8.23: The polynomial f(x) = x4 + 6x3 + ax? - 54x + c has four real roots rj, r2,1r3, and r4 such
+that r) + r2 = O and ry -— r3 = 4. Finda andc.
+
+Problem 8.24: The roots r), r2, and ry of 3 - 2x? - 11x +a = 0 satisfy r) + 2r2 + 3rg = 0. Find all possible
+values of a.
+
+Problem 8.16: Let p, g, and rbe the roots of f(x) = x - 4x? + 15x-7. Determine the values of p + qtr,
+pq + qr + rp, and par.
+
+Solution for Problem 8.16: By the Factor Theorem, since p,q, and r are the roots of f(x), we have
+f(x) =? - 4? + 15x -7 = k(x — p)(x - q)(x-1)
+for some constant k. The coefficient of the x° term of the expansion on the right must be 1, so k = 1.
+Expanding the right side then gives
+x - 4° + 15x-7= 2 - (pq +r)x? + (pq + qr + rp)x — par.
+
+Since these polynomials are the same, each coefficient on the right must match the corresponding
+coefficient on the left, so we have
+
+pt+qt+r=4,
+p4+qr+rp=15,
+pqr = 7.
+
+o
+
+For a set of variables i a let 5, denote the sum of all products of the x; taken k at a time. So
+for example, for two variables x; and x2, we have $1 = x; + x2 and 82 = x1x2. For three variables x}, x2,
+and x3, we have
+
+9 =X +22 4+ X3,
+$2 = X4Xq + X2%X4 + X3%1,
+$3 = X4%X2%X3.
+
+The expressions 51, 52, +++, Sy are known as the elementary symmetric polynomials in the variables
+Xi; Xd) 0< +7 Xn: We will call them symmetric sums for short. Problem 8.16 suggests a general relationship
+between the coefficients and the symmetric sums of the roots of a cubic polynomial.
+
+246
+
+--- Printed page 247 | Source PDF page 266 ---
+
+8.3. VIETA’S FORMULAS
+
+Problem 8.17: Let f(x) = ayx + apx* + a,x + ap, and let p, q, and r be the roots of f(x). Find the
+symmetric sums of p, q, and r in terms of only ag, @),02, and a3.
+
+Solution for Problem 8.17: Because p, q, and r are the roots of f(x), we have
+3x? + ax? + ayx + ag = a3(x — p)(x — q)(x- 1)
+
+for all x, The a3 on the right side ensures that the coefficient of x° on the right side matches the coefficient
+of x° on the left.
+
+Expanding the right side, we have
+a3x° + agx" + ay x + a9 = a3x° — (agp + a3q + agr)x? + (a3pq + asgr + agrp)x — agpqr.
+Because these two polynomials are identical, their coefficients must be the same. Therefore, we have
+
+a3 = 43,
+
+42 = -a3(p+q+r),
+a = 03(pq + qr +rp),
+ap = —a3pqr.
+
+Isolating a symmetric sum of p, q, and r in each of the last three equations gives us
+
+p+gtr=—4,
+a3
+pq+qr+mp=",
+43
+
+cg
+
+pqr = >
+
+o
+
+These look a lot like the relationships we found between the roots and coefficients of a quadratic.
+Let’s see what happens when we consider a quartic.
+
+‘Problem 8.18: Let p,q, r, and s be the roots of f(x) = 3x4 + 2x? — 7x? + 9x—10. Find par + pqs + prs + qrs. |
+
+Solution for Problem 8.18: We use our work on cubics as a guide. Because p, q, r, and s are the roots of
+f(x), and the leading coefficient of f(x) is 3, we can write
+
+f(x) = 3(x — p)(x — q)(x — r)(x - 5).
+
+Each term in the expansion of the right side consists of the product of 3 and one term from each of the
+four linear factors. We seek expressions like pqr in this expansion. Such terms will occur when we take
+x from one linear factor, and take the constant from each of the other three factors. There are 4 factors
+from which to choose the x, and these generate all four linear terms in the expansion of f(x). Therefore,
+the coefficient of x in the expansion is
+
+3(—pqr — pas — prs — qrs).
+
+247
+
+--- Printed page 248 | Source PDF page 267 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART I!
+
+The coefficient of x in f(x) is 9, so we have 3(-—pqr — pqs — prs — qrs) = 9. Dividing by -3 gives us
+par + pas + prs + qrs = -3. 0
+
+We've found some relationships between coefficients of a polynomial and symmetric sums of the
+roots of the polynomials for quadratic, cubic, and quartic polynomials. This suggests we can find similar
+relationships between the roots and coefficients of any polynomial. Let's try.
+
+Problem 8.19: Let f(x) = @px" + dyx""! + @y_ax"? +++ + a1X + do, and let the roots of f(x) ber, 12,
+3, ..«, Mn. Find the symmetric sums of the roots of f(x) in terms of the coefficients of f(x).
+
+Solution for Problem 8.19: Since the leading coefficient of f(x) is @,, and the roots are r1,r2,-..,Tn, we can
+
+write
+Oy X" + Bp) + dyaX™ > + ++ +ayX + Ag = An(X — MYX — 12)(X — 13) ++ (X= Tn)
+
+When tackling quadratics and cubics, we expanded the product on the right side and equated the
+resulting coefficients in the expansion to the corresponding coefficients on the left side. However, our
+product with n binomials is pretty intimidating to expand. To form each term in the expansion, we
+choose one of the terms in each binomial, and then take the product of all the chosen terms and the
+leading constant, a,. The full expansion consists of the sum of all the possible products we can thus
+
+form.
+Let's see what terms appear in the expansion of
+Gn(x — 71)(X — 72)(x — 73) +++ (x — Tn).
+
+When we choose x from each of the binomials, we form the term a,x". What about the rest of the
+terms in the expansion? Suppose we choose —r; from the first binomial and x from the remaining # —1
+binomials. Then, we form the term —ay,r,x""!. Similarly, we can form terms by choosing each —r; in turn,
+and choosing x from the remaining n — 1 binomials. All these terms together give us
+
+yt x") = agryx — agrgx") — -+ + — ay t yx) = ay (ty + 12 + 20° + Tn) = —anyx"),
+where s; is the symmetric sum of the roots taken one at a time.
+
+Perhaps you see where this is going. Let’s see what happens when we choose —r; from two of the
+binomials. If we choose -r; and —r2 from the first two binomials and x from the other n — 2 binomials,
+we form the term a,7;7ox"~2, Continuing in this way, we choose every possible combination of two r;
+along with x from the remaining n ~ 2 binomials to give
+
+=) io = ae - i
+Ont V2X"* + ayryr3x"* + dyryryx 2 + ++ + Ant n-1tnX" 2 = an (ryF2 + 13 + °° + nT n)X" ? = anSox™,
+where s is the symmetric sum of the roots taken two at a time.
+
+Similarly, if we choose al] possible combinations of k of the —r; and choose x from the other n -<
+binomials, we form the term (—1)‘ans,x""", where 5, is the sum of the roots taken k at a time. We have
+(-1 because in each term we form by choosing k of the —r;, we multiply k terms of the form —r;. So, ifk
+is even, this product equals the product of the k chosen roots, but if k is odd, the product is the opposite
+of the product of the chosen roots.
+
+So, when we expand f(x) = a,(x — 14)(x - r2)(x — 13)-+- (x — T_), we have
+
+F(X) = yx" — aysyx") + yx"? +++ + (—1)\a,s,x"-* Tecey (-1)"" anSn1% + (—1)"anSn.-
+
+248
+
+--- Printed page 249 | Source PDF page 268 ---
+
+8.3. VIETA’S FORMULAS
+
+Equating the coefficient of each term to the corresponding coefficient in
+F(X) = yx" + ay gx! + aya? ++ + aX + ag
+
+gives us our desired relationship between the roots and coefficients of a polynomial:
+
+important: Let f(x) = a,x" + a@,—yx""! + ayox"? + +a) + ao, and let the roots ot
+F(x) be ry, r2, ..., ry. Then, we have
+
+_ An-1
+
+$, = | oy i oh = ,
+An
+
+_ An-2
+
+82 = rata trniretoo + %n-iln = —
+n
+
+_ An-3
+
+$3 ="yrarg + ryrarg tees + Un-2%n-1n = a”
+n
+
+a
+
+Sn = ryrar3-° + tn aii,
+An
+
+where each s; is the symmetric sum of the roots of f(x) taken k at a time.
+We call these equations Vieta’s Formulas.
+
+Let’s put Vieta’s Formulas to work.
+
+Problem 8.20: Let r,s, and t be the solutions to the equation 3x° — 4x? + 5x +7 =0.
+(a) Findr+s+t.
+(b) Find r- +524 #?.
+(c) Find +++.
+
+Solution for Problem 8.20:
+
+(a) By Vieta, we haver+s +t = —(—4)/3 = 4/3.
+(b) We already have r + s + t, and we know that squaring r + s + t will give us r, s?, and f, so we
+expand (r + s + t)? = (4/3)? to find
+
+P+ s+ P+ 205-4 2st + 2tr = 2.
+
+We can isolate the sum of the squares by subtracting 2(rs + st + tr) from both sides:
+
+P+st+ P=? 20s +st-+ 1)
+
+We recognize rs + st + tr as the symmetric sum of the roots taken two at a time. By Vieta, we have
+r+st+tr=5/3,sor+s?+P = -2.3=-¥.
+
+249
+
+--- Printed page 250 | Source PDF page 269 ---
+
+CHAPTER 8, POLYNOMIAL ROOTS PART II
+
+(c) Writing the fractions with a common denominator, we get a ratio of symmetric sums we can
+evaluate with Vieta’s Formulas:
+
+1 1 ,1_st+tr+n_ 3 _ 5
+ros t ost -— 7
+
+oO
+
+A symmetric expression in multiple variables is an expression that is unchanged if any two of the
+variables are swapped. For example, p*r? + 1°q? + q’p” is symmetric because swapping any two of the
+variables results in the same expression. The last two parts of Problem 8.20 are examples of writing
+
+symmetric expressions in terms of elementary symmetric polynomials (that is, symmetric sums).
+
+Important: We can think of elementary symmetric polynomials as building blocks
+VY because any symmetric polynomial can be built from them.
+
+You’ll have more practice building symmetric polynomials from symmetric sums as Exercises. Now,
+we use Vieta’s Formulas as a problem solving tool to tackle a few more challenging polynomial problems.
+
+Problem 8.21: One of the roots of 3 +ax+ fiz 0 is i + 2i, where a and b are real numbers. Find a
+and b. sinus P|
+: PRSERAES
+
+Solution for Problem 8.21: Since the coefficients of the cubic are real, one of the other roots must be the
+conjugate of 1+2i, which is 1—-2i. Letting the third root be r, Vieta’s Formulas give us r+(1+2i)+(1—2i) = 0,
+because the coefficient of x7 in x3 + ax 1 bis 0. Therefore, the third root must be r = —[(1+21)+(1-2)] = -2
+
+Now, by Vieta, we know each of the following:
+a = (—2)(1 + 2i) + (—2)(1 — 21) + (1 + 2i)(1 - 2) = 1,
+b = —(—2)(1 + 2i)(1 — 2i) = 10.
+
+So, the polynomial is x3 + x + 10. (We could also have found the polynomial by finding the quadratic
+with 1 + 2i and 1 — 2i as roots, and then multiplying this quadratic by x + 2.)
+
+Problem 8.22: Evaluate (2 — r)(2 - s)(2 — t) if r,s, and t are the roots of f(x) = 2x° — 4x? + 3x-9. }
+
+Solution for Problem 8.22: Solution 1: Vieta. When we expand the desired expression, symmetric sums
+Pop out:
+(2 — r)(2 —s)(2 - t) = (4-2(r +s) + rs)(2 —t)
+= 4(2 — t) — 2(r + s)(2—t) + rs(2—t)
+= 8 — 4t — 4r + 2rt — 4s + 2st + 2rs — rst
+=8-A(r+s+t) +2(rt +st+rs) —rst.
+
+From Vieta’s Formulas, we have r +s +t = —(—4)/2 = 2, rt+st+rs = 3/2, and rst = —(-9)/2 = 9/2
+Therefore, we have
+
+9 3
+2 — 2 ~ s\2—t) = B- Air +8 +t) + Art + st + 15) — rst = B- 843-5 =—5.
+
+250
+
+--- Printed page 251 | Source PDF page 270 ---
+
+8.3. VIETA’S FORMULAS
+
+Solution 2: Recognize the desired expression, The desired expression looks a lot like the factored form
+of the polynomial. Because the coefficient of the leading term of f(x) is 2, we have
+
+f(x) = 2x? = 4x? + 3x — 9 = 2(x - r)(x - 5)(x - £),
+
+where r,s, and ¢ are the roots of f(x). Letting x = 2 gives us the desired expression on the far right, and
+we have
+
+2(2 — r)(2-s)(2-#) = f(2) = 2-22 -4-27+3-2-9=-3.
+Therefore, we have (2 - r)(2 -s)(2 - t) = -3/2. o
+
+In each of the previous two problems, we have suggested solutions or significant steps that don’t
+require Vieta’s Formulas, in addition to providing approaches that use Vieta’s Formulas.
+WARNING!! While Vieta’s Formulas are often very useful, don’t forget about the
+= many other tools we have for working with polynomials. |
+
+Creel ee
+
+Problem 8.23: The polynomial f(x) = x + 6x3 + ax2 — 54x +chas four real roots rj, 2, 73, and rq such
+ithat r; + r2 = Oand ry — 13 = 4. Finda and c.
+
+Solution for Problem 8.23: We have a problem involving the roots and coefficients of a polynomial, so we
+try using Vieta. We have information about the sum of two roots, so we start by focusing on the sum of
+all four roots. Vieta’s Formulas tell us
+
+ht+r2+1r34+174 =—-6.
+
+Since r; + 72 = 0, we have r3 + ry = —6. Adding this to rq — r3 = 4 gives us 2r4 = -2, so rg = -1 and
+73 = —5. However, we don’t know r; and r2, so how do we find a and c?
+
+Concept: When stuck on a problem, look for information you haven't used yet.
+
+| O=s |
+
+We haven't used the fact that the coefficient of x is -54, so we focus on that. Vieta’s Formulas give us
+ry f213 + 14 arq + 117374 + Tersr4 = 54.
+Since r2 = -11, 74 = —1, and r3 = —5, we have
+57} +17 +5r — 5; = 54,
+
+so 5 = 9, which means 1; and rz are 3 and —3. (It doesn’t matter which is which.) Letting r; be 3 and r2
+be -3, we can now use Vieta’s Formulas to compute
+
+A ="12 +173 +1114 + Pars + Ter, + 13r4 = —4
+and ¢ = r1r2r3r4 = 45. Note that we could have used a little clever factorization, together with the fact
+that r; + r2 = 0, to compute a more quickly:
+A =12 +113 + 1104 + Y2r3 + Y2V4 + 134
+= 102 + 14 (13 + 14) + r2(r3 + 14) + 1314
+=o + (ry + r2)(r3 + 74) + 13r4 = —9 + (0)(-6) + 5 = —4.
+
+251
+
+--- Printed page 252 | Source PDF page 271 ---
+
+™~
+
+CHAPTER 8. POLYNOMIAL ROOTS PART! mca
+
+—— Sane arey i Vieta’s Formulas in co Th trae
+: an be solved by using ia NjUNction
+‘Concept: Many probe atin about the rots o coefcint of polynomial
+
+—
+
+3r3 = 0, Find a
+
+ES Te aoe a ee ae . -
+| Problem 8.24: The roots ry, 2, and r3 of 8 - 2x? - Lix+a = 0 satisfy ry + 2r +
+
+| possible values of a.
+
+give us several equations involving the roots of the Polyno,
+
+Solution for Problem 8.24: Vieta's Formulas
+0 gives us the system
+
+mial. Combining these with r; + 2r2 + 3r3 =
+1 + 212 + 373 = 0,
+nt t3 = 2,
+rr + rts + rr3 = —11,
+rors = —a.
+
+Yikes! Four equations, four variables, and only two of the equations are linear. Let's try to solve the first
+three equations for 7, 72, and r3, and then use the result to find a.
+
+Subtracting the second equation from the first eliminates r; and gives rz + 2r3 = —2. So, we have
+12 = —2 —2r3. We can also write r; in terms of r3 by subtracting twice the second equation from the first,
+This gives us —r, + 73 = —4, sor; = 4413. Substituting these expressions for 7; and 12 into the third
+equation gives us an equation with only r3,
+(4 + 1r3)(—2 — 2rs) + (4 + 73)(r3) + (-2 — 2r3)(r3) = -11.
+
+Simplifying this equation gives us 3r3 + 8r3 — 3 = 0. Factoring the quadratic gives (r3 + 3)(3r3 - 1), s0
+r3 = 1/3 or r3 = —3. When r3 = 1/3, we have 7; = 13/3, ro = —8/3 and a = —ryr2r3 = 104/27. When
+13 = —3, we have r; = 1,72 = 4, and a = —rnrer3 = 12. 0
+
+The key step in solving the unusual system of equations we faced in Problem 8.24 was solving for
+1, and r2 in terms of r3. This allowed us to create an equation with one variable, which we could then
+solve for that variable.
+
+Concept: One useful approach when solving a system of equations is to solve for
+Ors all but one of the variables in terms of the remaining variable. Then, us¢
+substitution to create an equation involving only this final variable.
+
+oi
+sf
+8.3.1 Find the product of the roots of 3x - 7x7 + 2x - 6 = 0,
+8.3.2 Let p(x) = x° — 5x’ + 12x - 19 have roots a, b, and c. Find the value of 4 + 7 +o.
+a c 86a
+
+8.3.3 If two factors of x? ~ tx + tp are xx +2 and x- 1, find the roots of x? — tyx + te.
+«og the
+8.3.4 Letaand bbe real numbers, such that one of the roots of x3 + ax? - 4x + b = Ois 1+! Find
+
+other two roots.
+
+252
+
+--- Printed page 253 | Source PDF page 272 ---
+
+8.4. USING ROOTS TO MAKE EQUATIONS
+
+8.3.5 Find (2 + 1r)(2 +s)(2 + t)(2 + u) ifr, s, t, and u are the roots of f(x) = 3x4 — x3 + 2x2 + 7x +2.
+8.3.6 Find the two values of k for which 2x9 — 9x? + 12x - k has a double root. (Source: ARML)
+
+8.3.7% For certain real values of a, b, c, and d, the equation x4 + ax + bx? + cx + d = 0 has four nonreal
+roots. The product of two of these roots is 13 + i and the sum of the other two roots is 3 + 4i. Find b.
+(Source: AIME)
+
+8.4 Using Roots to Make Equations
+
+Vieta’s Formulas are not the only way to relate roots of a polynomial to the coefficients of the polynomial.
+An even more straightforward way is to note that if r is a root of f, then f(r) = 0.
+
+Problem 8.25: Let r be a root of x2 — x +7.
+
+(a) Show that P =r —7r.
+(b) Find the value of r? + 6r+ 7.
+
+Problem 8.26: In this problem, we find the sum of the 20" powers of the roots of z29 — 19z + 2.
+(a) Suppose rj is a root of the polynomial. Write an equation in terms of rj.
+
+(b) Solve the equation in part (a) for 72°.
+(c) Use part (b) as inspiration to find an expression for the sum of the 20'" powers of the roots.
+
+(d) Use your expression in (c) and the original polynomial to evaluate the sum.
+
+Problem 8.27: Let a, b, c be the roots of x° + 3x? — 24x +1 = 0. All three roots are real. Prove that
+4a + Vb+ Ye =0.
+(a) Find a polynomial f(a) such that Ya = f(a). Hints: 41, 69
+
+(b) Use part (a) to show that a + Vb + Ve = 0.
+
+Problem 8.25: Let ? be a root of x2 -.x +7, Find the value ofr? + 6r4.71. . bd j
+
+Solution for Problem 8.25: We could find the possible values of r, and then evaluate the given expression
+for each of them. But that would take a lot of time. Instead, we note that r being a root of x* — x +7
+means that r? — r + 7 = 0, and then relate this equation to the expression r? + 6r + 7.
+
+Solution 1; From r? — r + 7 = 0, we have r? = r — 7, so we can substitute r — 7 for r2 until we reduce
+r + 6r + 7 to an equivalent linear or constant expression:
+
+P+ortn=r(P)+6rtn=rr-7)+6r+n=P—rtn=(r-7)-r+n=n-7,
+
+So, we have r? + 6r +m = m —7, Notice that all our steps hold for any r that satisfies r? - r+ 7 = 0. In
+
+253
+
+--- Printed page 254 | Source PDF page 273 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART II
+
+other words, we have r3 + 6r +m = 7 — 7 no matter which root of x* = x + 7 we take to be r.
+
+Solution 2: Looking for a way to relate r? — r +7 = 0 to the cubic expression we're trying to evaluate,
+we multiply our equation by r to produce an r°, which gives us pr —r2+7r = 0. Therefore, we have
+B=P-7r,sor+6r+n =r-—r+n, We know that r?-r =-7,s0 we have? +6r+n =P -r+n=1-7.
+
+Qo
+
+‘Important: ~ Vieta’s Formulas: are not the only way to use a polynomial to create
+Y equations in terms of the polynomial’s roots. We can substitute the roots |
+into the polynomial itself! Specifically, if x = k is a root of f(x), then.
+
+Solution for Problem 8.26: Let the roots be 71, r2, ..., 729. We seek
+0
+720 4 7304 2 +--+ 159
+We can use Vieta to evaluate the symmetric sums of the roots, but expressing the sum of the 20"" powers
+of the roots in terms of these symmetric sums is daunting. So, we look for another approach.
+Because r; is a root of z29 - 19z +2, we have
+79-197, +2 =0.
+We're interested in adding the 20 powers of the roots so we solve this equation for r?° to find that
+
+730 = 19r, - 2. Aha! We can do the same for every root. Adding the resulting equations to get the sum
+of the 20" powers gives us
+
+PO PO 4 eee 20 = 19(ry + 1 +++ + 129) — 2(20).
+
+By Vieta, the sum of the roots of 2””-19z+2.s0, so the sum of the 20" powers of the roots is -2(20) = —40.
+oO
+
+Problem 8.27: Leta, b,c be the roots of x° + 3x7 - 24x +1 = 0, and all dee roots are real. — that
+<a + Vb + Vc = 0.
+
+Solution for Problem 8.27: What's wrong with this solution:
+
+‘Bogus Solution: We start by working backwards, hoping to produce an equation we |
+pia know how to prove is true. We isolate Ya to get Va = —Vb- Ve.
+Cubing both sides and rearranging gives
+
+a+b+c=-3Vic -3Vbe2 = 3 Vbc(- Vb - Yo),
+
+Aha! We recognize that - Vb - ¥¢ = Va from above, and we have
+a+b+c = 3Vabe, Turning to our polynomial, we use Vieta to see that
+a+b+c=-~3and abc = ~1, 80 we do indeed havea+b+c= 3 Vabe.
+
+Then, reversing our steps above, we find that Va + Vb + Ve =0,as
+desired,
+
+254
+
+--- Printed page 255 | Source PDF page 274 ---
+
+8.4. USING ROOTS TO MAKE EQUATIONS
+
+The error in this argument is a subtle one, and had we written our proof forwards, we would have
+found it.
+
+WARNING! — When you solve a problem by working backwards, always write your |
+ s solution forwards. This will help you catch flaws in your reasoning. |
+
+Here, when we write our solution forwards, we see that we cannot go from a +b + c = 3 Vabc to
+atb+c=3Vbc(-Vb- Yo),
+
+because we haven't shown that ~/a = -Vb- Vc. So, our steps are not reversible! We'll have to find
+another way.
+
+The main complication in this problem is the cube roots. It would be nice if we could get rid of them.
+
+Concept: Focus on removing the main complication in difficult problems.
+|
+J
+
+We get rid of cube roots by cubing, so we look for cubes in the problem. We first might rewrite the
+polynomial equation as x° = —3x? + 24x — 1, but this doesn’t seem to help. Then, we notice that the
+polynomial itself is almost a cube. Specifically, the polynomial equals (x + 1)? — 27x, and 27 itself is a
+cube! So, now our equation is (x + 1)? — 27x = 0, and we have a path to our solution. Adding 27x to both
+sides, and then dividing by 27, gives
+
+_ («+133
+
+a a
+
+We know that a, b, and ¢ are solutions to this equation, so we have a = oxy Taking the cube root of
+both sides gives
+
+,
+
+3/(at+1)> _a+1
+~ 3
+
+Va = 7
+
+and likewise for b and c. No more cube roots! We now have
+
+a+ Vorye= tet PRE cet = ea.
+
+Using Vieta, we have a + b + c = —3, so we have the desired (a + Vb + V¥ce=0.0
+
+8.4.1 Lett bea root of f(x) = x° — x +2. Evaluate f° — f? + 4t.
+8.4.2 Letr bea root of x* + 7x + 17 = 0, Compute each of the following:
+
+(a) (r+3)(r+4).
+
+(b) (r—2)(r +9).
+(c)* (r—1)(r + 2)(r + 8)(r + 5). Hints: 84
+
+255
+
+--- Printed page 256 | Source PDF page 275 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART |!
+
+8.4.34 Find the sum of the 20" powers of the roots of 220 — 1927 +2 = 0. Hints: 52
+
+8.4.4% Leta, b, c, and d be four distinct real numbers such that a and b are the roots of the equation
+12 — 3x - Bd = 0, and cand d are the roots of the equation x? - 3ax ~ 8b = 0. Finda +b +c +d. (Source:
+
+Costa Rica)
+
+8.5 Summary
+
+‘Important: “Let p(x) bea polynomial with real coefficients. If z is a root of p(x), then
+| Z is also a root of p(x). In other words, the nonreal roots of p(x) come in|
+conjugate pairs. 7 a |
+
+Important: Ifb+ ceva, where b, c, and d are rational and Vi is irrational, is the root
+Vv of a polynomial with rational coefficients, then b - c Vd is also a root of
+the polynomial. _ on ff
+
+‘Important: ‘We can sometimes prove a statement by showing that if we assume the
+WW statement is false, then an impossible conclusion results. We call this|
+strategy proof by contradiction or indirect proof. |
+
+Important: Let f(x) = ayx" + @y—yx""! + ay_2x""? + +++ + a,x + ag, and let the roots of
+WW f(x) ber, 12, .... Tn. Then, we have
+wi = Mn-1 |
+5) = 6 Vi Me oC: i ie OE = -—, |
+An
+= _ An-2
+52= Nlatnyratntates+tyity = ——s
+An
+| = An-3
+| §3 = Nara + Nyrarg te +t n-20p-1tn = ,
+| An
+a
+| $y = Nang Ty =(-1)',
+| ‘n
+| where each 5; is the symmetric sum of the roots of f(x) taken k at a time.
+
+We cal] these equations Vieta’s Formulas,
+
+Important: Vieta’s Formulas are not the only way to use a polynomial to create.
+
+| NW equations in terms of the polynomial’s roots, We can substitute the roots |
+into the polynomial itself! Specifically, if x = k is a root of f(x), then:
+|
+
+fk) =0.
+
+256
+
+--- Printed page 257 | Source PDF page 276 ---
+
+REVIEW PROBLEMS
+
+Things To Watch Out For!
+
+e Watch out for special cases.
+e When you make a substitution to help with algebra, don’t forget what your variables stand for.
+
+e When you solve a problem by working backwards, always write your solution forwards. This will
+help you catch flaws in your reasoning.
+
+Problem Solving Strategies
+
+Concepts: e When facing a new type of problem, comparing it to similar problems
+
+you have already solved can guide you to a solution.
+
+| e There’s nothing wrong with guessing! Guessing has a long and glo-
+
+rious tradition in math and science. Guessing, and then confirming
+that your guess is correct, is a perfectly valid way to solve problems.
+
+e When in doubt, factor. Factoring often simplifies expressions.
+
+e When stuck ona problem, look for information you haven’t used yet.
+
+| e Many problems can be solved by using Vieta’s Formulas in con-
+| junction with given information about the roots or coefficients of
+| polynomials.
+| ¢ One useful approach when solving a system of equations is to solve |
+| for all but one of the variables in terms of the remaining variable.
+Then, use substitution to create an equation involving only this final |
+| variable.
+| ¢ Focus on removing the main complication in difficult problems.
+
+|
+
+8.28 Find the roots of each of the following polynomials:
+(a) f(r) =2° +7 -4r-21 (b) g(s) =s9 +85 + 24
+
+REVIEW PROBLEMS
+
+8.29 One of the roots of x4 + 9x? + 48x? + 78x — 136 = 0 is -3 + 5i, Find the other three roots.
+
+257
+
+--- Printed page 258 | Source PDF page 277 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART I!
+
+8.30 Let f(x) bea polynomial with degree 6 and rational coefficients. The polynomial has five distinct
+roots: 1,2-7,24+i7,1-i,and1+i.
+
+(a) Explain why the polynomial must have a double root.
+
+(b) Which root is the double root?
+8.31 Let, =a+biand r =a -—bi, where a and bare nonzero real numbers. Find the minimum degree
+of a polynomial with real coefficients and roots ri and roi.
+
+8.32 One root of x3 — 11x? + 29x -7 = 0 is 2 + V3. Find the other two roots.
+
+8.33 Find the monic polynomial with minimal degree and integer coefficients such that 3 — 2iV5 and
+3 - 1 are roots of the polynomial.
+8.34 Prove that if c is a positive integer that is not a perfect square, then ¢ is irrational.
+
+8.35 Prove that y2 - V2 is not rational.
+8.36 Factor 8 - 2y + 4y’ - y4 completely
+
+(a) over the integers.
+(b) over the reals.
+(c)* over the complex numbers.
+
+8.37 Let p(x) be a cubic polynomial with real coefficients.
+
+(a) Use the graph of p(x) to give an intuitive explanation for why p(x) must have at least one real root.
+
+(b) Find an algebraic proof that p(x) has at least one real root using the tools we developed in this
+chapter. Hints: 170
+
+8.38 Let f(x) be a polynomial with rational coefficients.
+
+(a) If V2 is a root of f(x), must ~ V2 also be a root of f(x)?
+(b) If ¥2is a root of f(x), must - 42 also be a root of f(x)?
+
+8.39 Let g(x) = x4 ~ 5x° + 2x? + 7x ~ 11, and let the roots of g(x) be p, q, r, and s. Find the following:
+
+(a) par + pqs + prs + qrs (c) pr+g+r+s?
+(b) t,1,1,1 2 2.
+grates (d) p'qrs + pq?rs + pqr?s + pars
+
+8.40 What is the sum of the reciprocals of the roots of the equation om +1+ La 0? (Source; AMC
+x
+
+10)
+
+8.41 Ifa + bi are complex roots of the equation x° + qx +r =0, whe
+b # 0, then find q in terms of a and b, (Source: AHSME) ST eS
+
+~ "aaa polynomial p(x) has leading coefficient 1, all real coefficients, and p(3-2i) = 0. Ifp(0) = -5%
+p(x).
+
+258
+
+--- Printed page 259 | Source PDF page 278 ---
+
+CHALLENGE PROBLEMS
+
+8.43 The equation x3 — 4x? + 5x—1,9 = 0 has real roots r, s, and ¢. Find the length of an interior diagonal
+of a box with sides r, s, and t. (Source: Mandelbrot)
+
+8.44 Let x be a real number such that x7 + 4x = 8. Determine the value of x” + 64x”. (Source: HMMT)
+
+ll
+
+8.45 Letrbea root of x? — 2x + 3. Find the value of r4 — 4°? + 2r? + 4r +3.
+
+Challenge Problems
+
+8.46 Let f(x) = x" + a,x"! + agx"-2 + 4x +7, where a; and a2 are constant. Prove that the sum of the
+squares of the roots of f(x) is the same for all integers n > 4.
+
+8.47 Find the polynomial P of smallest degree with rational coefficients and leading coefficient 1 such
+that P(¥/49 + ¥/7) = 4. (Source: NYSML) Hints: 62
+
+8.48 Find all roots of the polynomial iy® — 8y* — 22iy + 21. Hints: 43
+
+8.49 Let x; and x2 be the roots of the equation x? — (a + d)x + (ad — bc) = 0. Show that a and <a are the
+roots of the equation
+
+y’ - (a +d? + 3abe + 3bed)y + (ad — bc)? = 0.
+(Source: Hungary)
+
+8.50 Let r1, 1r2, r3 be the 3 zeroes of the cubic polynomial x? —x-1=0. Then, the expression
+1y(r2 — 13)* + r2(r3 — 41)* + 73(11 — 12)?
+equals a rational number. Find this number. (Source: ARML)
+
+8.51 Let f(x) be a polynomial with rational coefficients. If 2 is a root of f(x), must — ¥2 also be a root
+of f(x)?
+
+8.52 Determine (r+ s)(s + t)(t +1) if r, s, and t are the three real roots of the polynomial x° + 9x? — 9x - 8,
+(Source: Mandelbrot) Hints: 147
+
+8.53 Show that if the roots of x? + ax + b are rational numbers m,n, and p, with m # 0, then the roots of
+mx? + nx + pare also rational. Hints: 172
+
+8.54 Let p, q, and r be the distinct roots of x° - x? +x - 2 = 0. Find p? + q? + °. (Source: AHSME)
+Hints: 28
+
+8.55 Let bea positive integer. Prove that
+
+2 2 2
+non n n n n ~
+tl ee ae © Gal vale as a
+
+ny
+2 n 1-2 1:3 (n-1)n '
+
+nt
+
+where each term consists of (-1)**t!n' divided by a product of k of positive integers from 1 to n, and all
+possible such terms are included in the sum. (Source: Mandelbrot) Hints: 167, 148
+
+259
+
+--- Printed page 260 | Source PDF page 279 ---
+
+CHAPTER 8. POLYNOMIAL ROOTS PART II
+
+8.56 Consider all lines that meet the graph of y = 2x4 + 7x3 + 3x — 5 in four distinct points, (x1, 1),
+
+‘4, v4). Show that
+(x2, V2), (x3, Vs), and (4, Va) Show xt $%3 +X4
+
+4
+is independent of the line and find its value. (Source: Putnam)
+8.57 Let f(x) = anx” + @y-1x"") + ++» + a,x + ao, and let t, be the sum of the kt powers of the roots of
+f(x). Prove that if k 2 1, then ant, + @n—1th-1 + Qn-2tk-2 ++ °* + dotk—n = 0. Hints: 149
+
+l+a 1+f 1+y ; _s
+8.58 Ifa, B,y are the roots of x¥—x-1 = 0, compute 1-4 1- F tT y (Source: Canada) Hints: 179
+
+8.59% Find the remainder when x°! + x“ + 2x” + x6 + 3 is divided by x? + 1.
+
+8.60* Let a, b, cbe the roots of x9 - 9x2 + 11x-1 = 0, and let s = ya + Vb + Ve. Find s4 — 18s? — 8s,
+(Source: HMMT)
+
+8.61% Let a; and a? be the roots of the quadratic x? - 5x - 2 = 0, and let B;, Bz, and 3 be the roots of
+the cubic x? — 3x - 1 = 0. Compute (a; + Bi)(a1 + B2)(a1 + B3)(a2 + B1)(a2 + B2)(a2 + B3). (Source: WOOT)
+Hints: 164, 105
+
+8.62% Let f(x) be a polynomial in x of degree greater than 1. Define gi(x) by g;(x) = f(x), and
+Sk+1(x) = f(ge(x)). Let m% be the average of the roots of g,. Determine rgg if rig = 89. (Source:
+Mathematical Mayhem) Hints: 273
+
+8.63% Let a be a root of the cubic x° - 21x + 35 = 0. Prove that a2 + 2a — 14 is a root of the cubic.
+Hints: 74,7
+
+Extra! Descartes’ Rule of Signs is one more tool that helps us search for polynomial roots.
+<< To use it, we order the nonzero coefficients of f(x) from the coefficient of the highest
+degree term to the coefficient of the lowest degree term. We similarly order the nonzero
+coefficients of f(-x). Let the number of sign changes in the list for f(x) be i and the
+
+number of sign changes in the list for {(-x) be j. Descartes’ Rule of Signs then tells us
+the following:
+
+* The number of positive roots of f(x) is i - 2k for some nonnegative integer k.
+
+* The number of negative roots of f(x) is j - 2k for some nonnegative integer k,
+
+So, for example, let f(x) = 3x° - 2x? - x +1. There are two sign changes when reading
+the coefficients from the highest degree term to the lowest, so there are either 2 positive
+roots or 0 positive roots, (That is, we cannot have exactly 1,3, 4, or5 Positive roots.) Since
+J(-x) = -3x° - 2x7 +x +1, there is only one sign change when we read the coefficients of
+f(-x) from the highest degree term to the lowest. Therefore, there is exactly 1 negative
+root. Combining our possibilities for the numbers of positive and negative roots with
+the fact that 0 is not a root of f(x), we see that we can have at most 3 real roots. Since
+deg f = 5, the polynomial has 5 roots, so there must be at least 2 nonreal roots.
+
+260

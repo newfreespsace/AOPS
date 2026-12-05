@@ -1,0 +1,2387 @@
+Chapter 12: Inequalities
+Local OCR transcription for reference.
+
+--- Printed page 371 | Source PDF page 390 ---
+
+j j j ar ly
+tuch the better. Inequality is the only bearable thing; the monotony of equality can ont
+
+ead us to boredom. -— Francis Picabia
+
+CHAPTER ]
+
+Inequalities
+
+So far in this book, much of our work has involved solving equations or inequalities by finding those
+specific values of variables that make these equations or inequalities true. We have also proved some
+equations are always true; we called these identities. In this chapter, we turn to proving that certain
+
+inequalities are always true.
+
+12.1 Manipulating Inequalities
+
+We'll sometimes impose certain conditions on the variables in an inequality we wish to prove, and we'll
+occasionally use a shorthand for writing some of these conditions. For example, rather than writing,
+“a>0,b>0,and c > 0,” we can write “a,b,c > 0.” Similarly, we can write 0 < w,x,y,z < 1 to indicate
+that w, x, y, and z are all between 0 and 1.
+
+—
+
+a+b ct+d
+
+1
+Problem 12.1: Suppose that , > F and we wish to prove that poorer
+t t
+
+(a) Suppose we start with, “We multiply : > ; by bd to get ad > bc.” Why is this invalid?
+t
+
+(b) Prove that gt? Oat a
+b d
+
+Problem 12.2; In this pre blem, we show that if a > band c > d, then ac + bd > ad + be
+(a) Move all the terms of ac + bd > ad + bc to one side and factor the result
+(b) Explain why the inequality you produced in part (a) must be true ifa > bandc2d
+
+(c) In parts (a) and (b), we worked backwards to figure out why ac + bd > ad + bc. Write a complete
+solution forwards, starting witha > b and c 2 d and ending with ac + bd > ad + bi
+
+--- Printed page 372 | Source PDF page 391 ---
+
+CHAPTER 12. INEQUALITIES
+
+Problem 12.3:
+(a) Find some positive numbers a, b,c, and d such that { < § <1.
+
+(b) Arrange the quantities ?, #, &, and 1 from greatest to least according to your values from part (a).
+(c)_ Show that the ordering found in part (b) is the same for all positive numbers a, b, c, and d.
+
+—
+
+445721 - 445725
+9902923 — 9902927°
+
+Problem 12.4; In this problem, we will determine which is greater,
+
+(a) Prove that if b > @>(Qandx>0, then 2 < 27%,
+
+b b+x
+; a, 445721 445725
+(b) Without using a calculator or computer, determine which is greater, 9902923 ©" 9902027'
+
++
+Problem 12.5: Let0<x,y<c. Prove tat ay Sé
++
+
+d
+Problem 12.6: iene that a eceand 0 <eed then Aen an,
+a+b ct+d
+
+d
+Problem 12.1: Suppose that ; > -. Show that “* >
+
+Solution for Problem 12.1: What's wrong with this solution:
+
+| Bogus Solution: Multiplying both sides of ¢ > § by bd gives us ad > bc. Adding bd |
+pia to both sides gives us ad + bd > bc + bd. Factoring both sides gives |
+d(a + b) > b(c + d). Dividing both sides by b gives $(a + b) > c +d,
+and dividing both sides by d gives the desired 442 > 4.
+
+Our first step, multiplying ¢ > § by bd to get ad > bc, is only valid if bd is positive. But we aren't
+guaranteed that this is the case; if bd is negative, then multiplying § > § by bd produces ad < bc. Each of
+our divisions have similar difficulties, as well.
+
+WARNING! Pay special attention to whether or not the variables can be negative
+
+> in inequalities you wish to prove. Some common inequality manipu-
+; lations are only valid if the variables are positive.
+
+We could fix our Bogus Solution with some casework, but instead, let’s look for manipulations that
+
+don’t depend on the signs of the variables,
+
+Comparing the left side of the inequality we are given, a/b, to the left side of the inequality we want
+to prove, (a + b)/b, we see a very simple relationship:
+
+a+b
++1=—
+,
+
+rs
+
+372
+
+--- Printed page 373 | Source PDF page 392 ---
+
+12.1. MANIPULATING INEQUALITIES
+
+So, we add 1 to both sides of § > 5, which gives us f +1> 45+ 1. Writing each side of the inequality
+with a common denominator gives the desired wt > ced 0
+
+Concept: Look for ways to manipulate one side of a given inequality to match the
+Ose corresponding side of the desired inequality. Sometimes simple manipu-
+lations will be enough to prove the desired inequality.
+
+Problem 12.2: Show that if @ > band c > d, then ac + bd > ad + be. j
+
+Solution for Problem 12.2: What's wrong with starting as follows:
+
+Bogus Solution: We need an ac and a bd, so we start by multiplying a 2 b by c > d to
+
+dp get ac > bd.
+
+This is bad for two reasons. First, it doesn’t get us any closer to what we want to prove, since ac > bd
+has bd on the lesser side, but the desired inequality has bd on the greater side. Even subtracting bd from
+both sides doesn’t help, since that gives ac — bd > 0, which is quite different from the ac + bd we want on
+the larger side.
+
+Concept: Keep your eye on the ball! Don’t just blindly manipulate inequalities—try
+C= to make sure you’re moving in the right direction.
+
+Even worse than the fact that we’re moving in the wrong direction is the fact that the step “multiplying
+a > bbyc > d gives ac > bd” is just plain invalid. What if a = 2, b = —1, c = —3, and d = —4? Then, we
+have ac < bd, not ac > bd.
+
+WARNING!! If a, b, c, and d can be any real numbers, then we cannot multiply
+“< a > bbyc >d to get ac > bd. Ifa, b, c, and d are positive, then this
+manipulation is valid.
+
+So, back to the drawing board. We might note that we need ac on the larger side and bc on the
+smaller, so we could try multiplying a > b by c to give ac > bc. But that’s invalid too! Since c might be
+negative, we can’t say that ac > bc. Now, we seem stuck. There are two ways we might proceed from
+here:
+
+Solution 1: Focus on why we are stuck. We are stuck because every time we try multiplying inequalities,
+we run into the problem of possibly multiplying by a negative number. So, we try to find a way to
+multiply inequalities such that we are guaranteed to multiply by a nonnegative number.
+
+Concept: When stuck on a problem, focus on why you are stuck, and try to find
+O=s ways to remove that obstacle.
+
+373
+
+--- Printed page 374 | Source PDF page 393 ---
+
+CHAPTER 12. INEQUALITIES
+
+We can turn our given inequalities into ones involving nonnegative expressions by subtracting b from
+a > band subtracting d from c > d. This gives us a—b 2 0 and c—d > 0. Aha! Nonnegative numbers.
+The product of nonnegative expressions a — b and c - d must be nonnegative, and it will produce all the
+products in our desired inequality. We therefore have (a — b)(c - d) 2 0. Expanding the left side gives
+ac — ad — be + bd > 0, and rearranging gives the desired ac + bd 2 ad + be.
+
+Solution 2: Work backwards. We're stuck going forwards, so we try manipulating the desired inequality
+to produce an inequality we know how to prove.
+
+Concept! Working backwards is a very powerful method for proving inequalities.
+
+O=s=
+
+We start by moving everything to one side, which gives us ac + bd — ad — bc > 0. We see pairs of terms
+we can factor, so we try factoring, which gives us c(a — b) + d(b —a) > 0. Aha! We can factor some more.
+We have
+
+c(a — b) + d(b — a) = c(a — b) - d(a— b) = (c- d)(a— b),
+so our desired inequality is now (c — d)(a — b) 2 0. Now, we see the path to a solution. The given
+inequalities a > band c > d give usa—b > 0and c—d > 0, and multiplying these gives us (c—4)(a—b) > 0
+
+This second solution is a combination of working backwards and forwards. As usual when we find
+a solution wholly or partially by working backwards, we finish by writing the whole solution forwards:
+
+Proof: Since a > b and c > d, we havea—b > Oandc-d20. Therefore, we have (a — b)(c - d) 2 0.
+Z_ Expanding the product on the left gives ac — ad — be + bd, and rearranging gives the desired
+ac + bd > ad + be.
+
+o
+
+‘Problem 12.3: Leta, b,c, and d be positive numbers such that q < g a1. Arrange the four quantities
+
+bE ¢, and 1 from greatest to least, and show that the ordering is the same for all positive numbers
+
+a,b,c, andd
+
+i ae
+
+Solution for Problem 12.3; Before diving into manipulating the given inequalities, we might simply
+choose some positive numbers that fit the description of the problem. Since § and § must be less than
+
+1, we must choose a < b and c < d, and we must also choose the numbers so that § < §. Letting a= 1
+b=2,c =3,and d = 4 works just fine.
+
+Concept: When possible, testing numbers that fit an inequality problem can help
+you get started with a solution.
+
+For our choice of values for the variables, we have + = 2, 4 = 4, and & = $, so the order from greatest
+to least is ba b, q i
+
+We now have a target. We'd like to prove that
+a
+ac
+
+= >
+
+~~
+orm
+
+> 1.
+
+374
+
+--- Printed page 375 | Source PDF page 394 ---
+
+12.1. MANIPULATING INEQUALITIES
+
+We see that the last three terms in this inequality chain are reciprocals of the terms in the given inequality,
+So we wonder what happens when we take the reciprocal of both sides of an inequality.
+
+If x and y are positive and x > y, then dividing both sides by ry gives } 1 > 1. So, when we take the
+Teciprocal of both sides of an inequality (and both sides are positive), we feverse the direction of the
+inequality sign.
+
+Applying this fact to our given inequality, # < § < 1, gives us
+
+bid
+
+->-o>ol.
+aoe
+
+So, all we have left to prove is that % > 4. We note that the left side of this inequality is 4 times the right
+side. But we already know that 4 > 1. Multiplying this by 2 gives us # > 4 . Combining this with our
+earlier inequality chain gives us
+
+as desired. 0
+Not all problems that involve inequality proofs say “Prove this inequality.”
+445721
+
+Problem 124: Without using a calculator or computer, determine which is greater, 9902923
+
+Solution for Problem 12.4: We're certainly not interested in performing the long division. So, we look
+for clues in the fractions that will help us find a slicker solution. We notice that the numerator and
+denominator in the second fraction are each 4 larger than in the first fraction. So, we can recast our
+
+problem as comparing
+a a+4
+
+6 bea
+
+where a = 445721 and b = 9902923. Working with a and b will probably be a lot easier than working
+with those huge numbers.
+
+Concept: If a problem is given in terms of gigantic numbers, it’s often useful to
+O==5 replace those numbers with variables.
+
+in fact, we could even go further and replace 4 with x, so that we are comparing
+a a+x
+
+pb Ob ex’
+
+We can experiment to get a sense for which is larger. For example, if we let a = 1, b = 2, and x = 3, we
+have a/b = 1/2 and (a + x)/(b + x) = 4/5. So, we think we have
+
++X
+
++
+
+=
+
+<
+
+|
+
+ris
+a
+cad
+
+375
+
+--- Printed page 376 | Source PDF page 395 ---
+
+CHAPTER 12. INEQUALITIES
+
+problem, so we let a,b,x > 0. It’s not clear how to
+
+We're dealing with positive numbers in the original
+bas hulethcteagute 7 desired
+
+get from a, b,x > 0 to a/b < (a + x)/(b + x), so we work backwards. Multiplying both sides of the
+inequality by b(b + x) to get rid of the fractions gives
+
+ab + ax < ab + bx.
+
+Rearranging this inequality gives us (a - b)x < 0. This inequality is only true if b > a. However, for the
+two numbers we wish to compare, we do indeed have b > a.
+
+So, now we're ready to prove an inequality that we can use to solve our problem. If b > a > 0 and
+x > 0, then we have (a—b)x < 0, so ax < by. Adding ab to both sides and factoring gives a(b + x) < b{a+1).
+
+Dividing both sides by b(b + x) gives ‘
+x
+
+<—.
+b+x
+
+sea = 445701, b= 9902923, and v= 4 gives us MOZ21 < 445725,
+eee” pand x = 4 gives US So™093 < 9902927"
+
+id
+a
+
+x+
+Problem 12.5: Let 0 < x,y <c. Prove that i 2, <c.
++
+
+P)
+
+Rg
+
+Solution for Problem 12.5: We don’t have any clear starting point for working forwards from 0 < x,y <¢
+to the desired inequality, so we'll have to try working backwards.
+
+We'd like to start by getting rid of all the ugly fractions in the desired inequality. Multiplying both
+sides by the denominator of the left side would be easiest, though we must first check that this expression
+is positive. Because x, y, and c are positive, the expression 1 + + is positive, too. Therefore, multiplying
+both sides of the desired inequality by 1 + ‘ does not change the direction of the inequality. This gives
+
+us
+xy
+rt+ysc+—.
+c
+
+Similarly, since c > 0, we can multiply both sides of this inequality by c to get
+(x+y)c< c+ xy.
+That’s much nicer than the original inequality. We move all terms to the left side, which gives
+-? +(x+y)ce-xy <0.
+
+We can view the left side as a quadratic in c. Multiplying the inequality by -1 (and reversing the
+direction of the inequality sign) gives ——a
+
+~(x+ y+ xy 20,
+which makes the quadratic, and its factorization, much clearer. We now factor the left side, and we have
+(c~ x)(c - y) 20
+
+as the inequality we wish to prove. Since c — x > 0 and c — y 2 0, this inequality is true.
+Now, we can walk backwards through our steps to write our proof:
+
+376 ae
+
+--- Printed page 377 | Source PDF page 396 ---
+
+12.1. MANIPULATING INEQUALITIES
+
+Proof: Since x, y < c, we have c - x 2 0 and c - y 2 0. Multiplying these two gives (c — x)(e - y) 2 0.
+4 Expanding the left side and rearranging gives c? + ry > c(x + y). Since c > 0, dividing both
+sides by c gives
+xy
+c+ rg 2x+y.
+
+Factoring c out of the left side gives
+
+x
+c (1 + =) 2XxX+y.
+Since x, y, and c are positive, the expression 1 + + is positive. So, we can divide both sides by
+this expression to give the desired
+cp aty
+
+1+
+
+6
+
+Problem 12.6: Show that if 0 <a <cand0<b<d, then 2. < —@_.
+a+b c+d
+
+Solution for Problem 12.6: We're definitely going to try working backwards.
+
+Solution 1: Because a + b and c + d are positive, we can multiply both sides of the desired inequality
+by (a+ 5)(c + d) to produce the equivalent inequality
+abc + abd < acd + bcd.
+
+We can produce some of these terms from our given inequalities. Multiplying b < d by ac gives
+abc < acd and multiplying a < c by bd gives abd < bed. Adding abe < acd and abd < bed gives
+
+abc + abd < acd + bcd.
+
+We know how to finish from here; we retrace our initial “working backwards” steps. Factoring gives
+abc + d) < cd(a + b) and dividing both sides by (a + b)(c + d) gives 4 < &.
+
+Solution 2: Multiplying by denominators is not the only way to deal with fractions. Sometimes,
+reciprocals of fractions are much nicer than the original fractions. (This is particularly true when the
+denominator of a fraction is a sum and the numerator is a product.)
+
+Concept: Dealing with reciprocals of complicated fractions is often nicer than dealing
+C=s8 with the original fractions.
+
+Taking the reciprocal of both sides of the desired inequality (and therefore reversing the direction of the
+
+i li ives us
+ameiiid a+b ctd
+
+“ab” cd
+Splitting both sides into the sum of two fractions, we have
+
+be dc
+
+377
+
+--- Printed page 378 | Source PDF page 397 ---
+
+CHAPTER 12. INEQUALITIES
+
+Because we have 0 < a < c, we have } > 1. Similarly, 0 < b < d gives } > > }. Adding these reciprocal
+inequalities puts us on track to walk backwards through our steps above:
+
+Proof: Because we have 0 <a <cand0 <b <d,we have } >} and } > }. Adding these gives
+
+¥
+
+Peisil
+bade
+
+Wniting each side with a common denominator, we have
+
+a+b ctd
+
+“ab ~ cd
+Because a,b, c,d > 0, we can take the reciprocal of both sides of this inequality to give
+
+ab é cd
+a+b ct+d
+
+_WARNING!! Many of the manipulations we performed i in our solution to 5 Pink
+3 lem 12.6 are valid only because the variables are all positive. _
+
+L
+
+txercises
+
+1211 Letx > y > 0andz #0. In each of the parts below, determine whether or not the inequality
+always holds. If it does, prove that it does. If it doesn’t, provide an example in which it fails.
+
+(a) x+z>z+y (c) x-z>y-z
+(b) (x+y)z>0 (d) xz>yz
+
+121.2 Let-1<x <0. Arrange x, x’, and x° in order from least to greatest.
+121.3 Show that if0 <x<y<c, then y-x<c(1-4).
+
+12.14 Suppose that a, b, ,¢, and d are positive real numbers such that > < 5. Show that —“— < —F
+at+y atx
+
+bey b+x
+12.16% Let0<a<b<canda+b+c=1. Show that a + 3b? + 5c? > 1. Hints; 244
+
+12.1.5 Show that if a,b, x, y are constants such that a > b > 0, and x > y > 0, then ——
+
+12.2 The Trivial Inequality
+
+Already throughout this book, we have used the fact that the square of any real number is nonnegative
+This fact is so simple, you might even consider it trivial.
+
+378
+
+--- Printed page 379 | Source PDF page 398 ---
+
+12.2. THE TRIVIAL INEQUALITY
+
+Important: The Trivial Inequality states that if x is a real number, then x 2 0.
+V Equality holds if and only if x = 0.
+
+The second sentence above seems rather simple, but, in fact, it’s very important. We call the condition
+under which equality holds in a nonstrict inequality the equality condition of the inequality. Don t
+overlook the equality conditions of inequalities—we’ll see that they can be very helpful in solving
+problems.
+
+We've already seen in our discussion of finding maxima or minima of quadratic functions that this
+Trivial Inequality is not so trivial. But it’s useful for much more than just quadratics; it’s the foundation
+of many of the inequalities we will study throughout the rest of this chapter and in Chapter 18.
+
+[_Froviens
+
+xt
+Problem 12.7: Show that > 2 for all real numbers x.
+Vx2 +1
+a: 1 1_ 4
+Problem 12.8: In this problem, we prove that if x and y are positive, then x? ° 2 rey
+
+_ (a) Manipulate the desired inequality to produce an inequality that is equivalent to the Trivial
+Inequality.
+| (6) Reverse your steps in part (a) to prove the desired inequality.
+
+Problem 12.9:
+
+_ (a) Prove that a? + b? > 2ab for all real numbers a and b. When does equality occur?
+
+| (b) Prove that a? + b* + c? > ab + ac + be for all real numbers a, b, and c. When does equality occur?
+(c) Prove that a* + b+ + ct > abc(a + b +c) for all real numbers a, b, and c.
+
+Problem 12.10: Let a and b be positive real numbers. Show that - + 3 2 - +:
+
+Tle
+
+Problem 12.11: In this problem, we find all ordered pairs of real numbers (x, y) such that we have
+(42° + 4x + 3)’ — 6y + 13) =8.
+
+(a) Complete the square in both quadratics.
+(b) Solve the problem.
+
+242
+Problem 12.7: Show that lied > 2 for all real numbers x.
+Vx? +1
+
+Solution for Problem 12.7: As usual, we start by working backwards. We multiply by Vx? + 1 to get rid
+of the fractions, and we have x2 + 2 > 2 V2 + 1. Because x* > 0 for all real x, we know that both sides of
+
+379
+
+--- Printed page 380 | Source PDF page 399 ---
+
+CHAPTER 12. INEQUALITIES
+
+x242>2Vx24 are positive. So, we can square both sides to give
+xt 4 4x2 442 4(x? + 1).
+Rearranging this inequality gives us simply x* 2 0, which by the Trivial Inequality is always true.
+
+Now we have our path to a solution:
+
+Proof: Because x is a real number, the Trivial Inequality gives us (x2)? > 0, so x4 2 0. Adding 4x’ +4
+UZ __ to both sides gives
+xt + 4x2 +4 > 4(x? +1),
+so we have (x2 +2)? > 4(x2 +1). Because x* > 0, we know that both x? +2 and x +1 are positive.
+So, we can take the square root of both sides of (x? + 2)? 2 4(x? + 1) to give 24+22>2V2e4+L
+Dividing both sides by Vx? + 1 gives the desired
+
+#42
+
+22
+Vx2 +1
+
+for.all real numbers x.
+
+0
+
+While the Trivial Inequality is stated in terms of one variable, it’s a powerful tool for multivariable
+
+Problem 12.8: Prove that if x and y are positive, then 2 + J > i
+x oy x+y |
+
+Solution for Problem 12.8: Again, we work backwards. Because x and y are positive, multiplying both
+sides of the desired inequality by xy(x + y) to get rid of the fractions gives us
+
+y(x + y) + x(x + y) > Ary.
+
+Rearranging this gives us x* — 2xy + y* > 0. Factoring the left side gives us (x — y)? > 0, which is true by
+the Trivial Inequality. So, now we can write our solution forwards:
+
+Froof; The Tavsal Inequality gives us (x ~ y)* > 0. Expanding the left side gives x7 - 2xy + y* > 0.
+4 Adding 4xy to both sides gives x? + xy + y + xy > 4xy. Factoring on the left side gives
+x(x + ¥) + yx + y) 2 Axy. Since x and y are positive, we can divide both sides by-xy(x + y) to
+give the desired
+1 4
++~>——
+y x+y
+
+be eed
+
+Oo
+
+For many of the problems in the rest of this chapter, we will no
+after discovering solutions by working backwards. After each such
+book and re-creating the forwards solution on your own.
+
+t be writing “forwards” solutions
+problem, you should try closing the
+
+380
+
+--- Printed page 381 | Source PDF page 400 ---
+
+12.2. THE TRIVIAL INEQUALITY
+
+Problem 12.9:
+(a) Prove that a? + b? > 2ab for all real numbers a and b. When does equality occur?
+
+(b) Prove that a? + b? + c > ab + ac + be for all real numbers a, b, and c. When does equality occur?
+(c) Prove that a4 + bt + ct > abc(a + b +c) for all real numbers a, b, and c.
+
+Solution for Problem 12.9:
+
+(a) Rearranging the desired inequality gives a? — 2ab + b? > 0. We recognize that a? — 2ab +b = (a—b)’,
+so the given inequality is just an instance of the Trivial Inequality. Equality occurs if and only if
+(a — b)? = 0, which is equivalent to a = b.
+
+(b) Rearranging the desired inequality gives
+a? +b? +c? —ab—ac-be 20.
+
+The expression on the left side is not a square, nor can we easily factor it. However, individual
+
+parts of the expression look familiar. The terms a’, b?, and ab should remind us of the inequality
+we just derived, a? + b? > 2ab.
+
+Concept: Don’t treat every problem as if it is brand-new. Try to relate problems or
+C= == siparts of problems to other problems that you already know how to do.
+
+Notice that a? + b? + c? — ab — ac — bc is symmetric, so it may help to write inequalities of the form
+a* + b? > 2ab for all three pairs of variables:
+
+a? + b* > 2ab,
+a* +c? > 2ac,
+b? +c > 2be.
+
+Adding these inequalities gives us twice our desired sum of squares on the greater side:
+2a + 2b* + 2c? > 2ab + 2ac + 2be.
+
+Aha! Dividing by 2, we get the desired inequality, a? + b? + c? > ab + ac + bc.
+
+For equality to occur, we must have equality in each of the three inequalities we added, and
+this occurs if and only if a = b =c.
+
+‘Concept: We can sometimes prove a complicated inequality by proving simpler
+©=s5 inequalities that can be combined to give us the desired complicated one.
+
+(c) We just proved an inequality that involved a sum of squares. The sum a* + b* + c* is a sum of
+squares, too. Letting x = a”, y = b*, and z = c? in
+
+ery +2 raxy+ yz (12.1)
+
+gives us
+ats bt +c! > ath + bc? + a’. (12.2)
+
+--- Printed page 382 | Source PDF page 401 ---
+
+CHAPTER 12. INEQUALITIES
+
+We're not quite there, but if we can show that the right side of (12.2) is at least abc(a + b + c), we'll
+have our desired inequality. The right side of (12.2) is also a sum of three squares. We let x = ab,
+y = be, and z = ca in (12.1), and we have
+
+ab? + bc? + Pa? > abc + abc? + a°be.
+Success! Factoring the right side of this inequality gives us
+wb? + bc? + ca? > abc(a +b +0). (12.3)
+Combining inequalities (12.2) and (12.3) gives us a* + b4 + c4 > a2b? + bc? + c2a? > abc(a + b +0).
+Oo
+
+Our solutions to parts (b) and (c) show how we can build on inequalities we have already proved in
+order to prove more complicated inequalities. First, in part (b), we recognized that the greater side of
+the desired inequality was similar to that of the inequality in part (a). Moreover, the lesser side of the
+desired inequality was also similar to the lesser side in the inequality of part (a). So, we added three
+applications of part (a) to prove the desired inequality in part (b).
+
+Concept: Once we have proved an inequality, it becomes a tool to prove other.
+C= ss _ inequalities, just like we can use proven identities to find new identities.
+
+In going from part (b) to part (c), we first recognized that the desired greater side in (c) had the
+same form as the greater side in (b)—they were both sums of three squares. So, we applied part (b) to
+a* + b* ++. Notice that we used a little wishful thinking here; we hadn’t even thought about the lesser
+side yet.
+
+‘Concept: “Ins more complicated inequality problems, we often just focus on one side
+C= 3 sof the desired inequality, hoping to be able to manipulate it into or compare
+it to something that we can show is greater than the lesser side. -
+
+In other words, if we want to show that P > R, we sometimes first find an expression Q such that
+
+we can prove P > Q. Then, we try to show that Q > R, so we can deduce that P > Q > R. Above,
+
+we did this by showing that a4 + b4 + ct > a*b? + b’c? + 2a? and a2b? + bc? + c2a? > abc(a + b +0), So
+a ++ > abclat+b+c).
+
+Sidenote: An old legend has it that a man once willed his herd of camels to his three
+S children, giving the oldest 1/2 of the herd to the oldest, 1/3 to the middle
+child, and 1/9 to the youngest child. Unfortunately, the herd only had
+17 camels, so the children did not know how to divide the camels among
+them. They asked their wise uncle what to do. He responded, “I will give
+you a magic camel to help you divide the herd. But after you divide the
+herd, you must return the camel.”
+When they added the magic camel to the herd, the herd then had 18
+camels. The oldest then took 1/2 the herd, 9 camels. The middle child took
+1/3 of the herd, 6 camels. And the youngest took 1/9 of the herd, 2 camels.
+
+Together, then, they took 9 + 6 + 2 = 17 camels, and returned the 18", the
+magic camel, to their wise uncle.
+
+382
+
+--- Printed page 383 | Source PDF page 402 ---
+
+12.2. THE TRIVIAL INEQUALITY
+
+Our intermediary expression a2b? + bc? + c2a? is a magic camel—it doesn’t exist in the problem when
+we start, and it’s not there in the final result. But it’s a crucial step from the beginning to the end.
+
+Concept: Be on the lookout for magic camels.
+
+Problem 12.10: Let @ and b be positive real numbers. Show that 5 +
+
+Solution for Problem 12.10: First, we get rid of the fractions by multiplying by a7b?, which gives
+a +b? > ab + ab’.
+
+Now, we move all the terms to one side and try to factor. This gives us a? — ab — ab? + b? > 0. Factoring
+# out of the first two terms on the left and b? out of the last two terms gives
+
+@ -a@b—al? +b = a(a—b) + P(-a +b) = a2(a - b) — (a —b) = (a2 - Pa —- b) = (a — b> (a + B).
+
+So, our inequality now is (a — b)*(a + b) > 0. We now have a path to a solution.
+
+Since a > 0 and b > 0, we have a+b > 0. The Trivial Inequality gives us (a — b)? > 0. Multiplying
+these two gives (a — b)?(a + b) > 0, and working backwards through our steps above gives us the desired
+inequality. 0
+
+Concept: Many inequality problems are essentially manipulation and factorization
+
+C= problems.
+
+Problem 12.11: Find all ordered pairs of real numbers (x, y) such that (4x? + 4x + 3)( ¥ — 6y + 13) = 8. j
+
+Solution for Problem 12.11: We certainly aren’t interested in expanding the product of those quadratics,
+so we look for other ways to work with the quadratics.
+
+Concept: When stuck ona problem involving quadratics, try completing the square.
+
+O==5
+
+We complete the square in the two quadratics, because we know plenty about perfect squares. The
+resulting equation is
+((2x + 1)? + 2((y - 3 + 4) =8.
+
+The Trivial Inequality tells us that (2x + 1)? > 0 and (y - 3° 2 0, so we have
+
+(2x +1 +222,
+(y-37 +424.
+
+383
+
+--- Printed page 384 | Source PDF page 403 ---
+
+CHAPTER 12. INEQUALITIES
+
+The product of these inequalities looks a lot like our equation:
+((2x +1)? + 2)((y - 3)? +4) 2 8. (12.4)
+
+This inequality holds for all real x and y. In order for equality to hold, we must have equality in both
+of the inequalities we multiplied together to produce line (12.4). In other words, equality only holds if
+(2x +1)? = (y-3)? = 0, Therefore, we have ((2x + 1)? +2)((y-3)? +4) = 8 if and only if (x, y) = (-4,3). 0
+
+Concept: Some equations can be solved by viewing them as the equality case of a
+| CO=s3 _ nonstrict inequality. We can then use the equality condition of the inequal-
+ity to find the solutions to the equation.
+
+) _Exerivs = ihe
+12.2.1 Show that x2 +x +1 > 3x for all real x.
+
+12.2.2 Show that (a? + 1)(b? + 1) > (ab + 1)* for all real a and b.
+12.2.3 We wish to show that if a > b, then @ + a2b > b? + ab?.
+
+(a) What is wrong with this solution: “Because a > b, we have a? > b?. Multiplying both-sides by a+)
+gives a + ab > b +ab?, soa’ + a’b > b+ ab’, as desired.”
+
+(b) Prove that ifa > b, then a’ + a*b > b° + ab’. When does equality hold?
+12.24 Show that for all nonzero x, y,andz, wehavex’+y°+z°+4+ 4+ 22(% +24 2), Hints: 186
+
+a ise that if a and b are nonnegative real numbers, then (a” + b”)(a? + b*) > (a° + b)(a* +b’).
+
+12.2.6x Prove that r +y° +22 > xy - xz + 2yz for all real numbers x, y, and z. Hints: 189
+
+12.3 AM-GM Inequality with Two Variables
+
+While the Trivial Inequality is the most fundamental of the inequalities we will study, there are many
+
+others that are powerful problem solving tools. As we'll see, the Trivial Inequality is a key tool in
+proving many of these other inequalities.
+
+__ The first new inequality we will explore is the Arithmetic Mean-Geometric Mean Inequality, which
+is usually more succinctly called the AM-GM Inequality.
+
+Definition: The arithmetic mean (AM) of the nonnegative numbers 4, 42,
+
+4 +2+°-'+Ay,
+n
+
+and the geometric mean (GM) of these numbers is
+
+aja '*°An.
+
+--- Printed page 385 | Source PDF page 404 ---
+
+12.3. AM-GM INEQUALITY WITH TWO VARIABLES
+
+You probably already know the arithmetic mean of a group of numbers as the average of the numbers.
+
+We'll start by comparing the arithmetic mean and geometric mean of pairs of nonnegative numbers.
+
+a ~
+
+b
+Problem 12.12: Show that = > Vab for all a, b > 0. For what values of a and b are the two sides
+equal?
+
+Problem 12.13: Let x and y be positive real numbers.
+(a) Find the geometric mean of * and *.
+
+(b) Show that 4 + } > 2. When does equality occur?
+
+3
+Problem 12.14: Show that if x, y > 0, then MM + uy z=.
+my UY
+
+Problem 12.15: Show that if x, y, and z are nonnegative, then xy + yz + zx > x Jy + y Vax + = yXV.
+
+Problem 12.16: Show that (x + y)(y + z)(z + x) > 8xyz for all nonnegative numbers x, y, and z.
+
+Problem 12.12: Show that
+a+b
+> > Vab
+
+for all a, b > 0. For what values of a and b are the two sides equal?
+
+Solution for Problem 12.12: Working backwards, we start by multiplying both sides by 2 to give
+
+a+b2>2Vab. Because a,b > 0, we can square both sides to give (a + b)? > 4ab. Expanding the left side
+and rearranging gives a” — 2ab + b* > 0. Factoring then gives (a — b)? > 0, which is true by the Trivial
+Inequality. We can now walk backwards through our steps to write our proof:
+
+Proof: Let a,b > 0. The Trivial Inequality gives us (a - b)* = 0, and expanding the left side gives
+Va’ ~2ab + b 2 0. Adding 4ab to both sides gives a” + 2ab + b” > 4ab, so we have (a +b)” > 4ab.
+Because both sides are positive, we can take the square root of both sides to give a + b > 2 Vab.
+
+Dividing both sides by 2 gives us (a + b)/2 > Vab.
+
+We only have equality in our first step, (a - b)* > 0, ifa = b. Otherwise, the left side is strictly larger than
+the right. If we have a = b, we have (a + b)/2 = Vab, so equality holds in (a + b)/2 > Vab if and only if
+4=b.0
+
+We have now proved the AM-GM Inequality for two variables:
+
+--- Printed page 386 | Source PDF page 405 ---
+
+CHAPTER 12. INEQUALITIES
+
+Important: The arithmetic mean of two nonnegative numbers is greater than or
+Y equal to the geometric mean of the numbers. The two means are equal
+if and only if the two numbers are equal. In other words, if a and b are)
+
+nonnegative, then
+
+and equality holds if and only if a = b.
+
+Don’t overlook the equality condition of the AM-GM Inequality. The sentence, “The two means are
+equal if and only if the two numbers are equal,” not only tells us that the two means are the same if the
+two numbers are equal, but it also tells us that the two numbers must be equal if the two means are the
+
+same.
+
+Let’s try AM-GM on some problems.
+
+Problem 12.13: Let x and y be positive real numbers. Show that , me! > 2. When does equality
+
+x
+
+occur?
+
+Solution for Problem 12.13: Because x and y are positive, so are x/y and y/x. So, we can apply in the
+AM-GM Inequality to find
+2 V y x
+
+Multiplying the far left side and the far right side by 2, we get
+*42>2.
+y x
+
+Equality occurs if and only if ¥ = ¢. Cross-multiplying gives x = y*. So, because x and y are positive,
+equality occurs if and only if x = y. 0
+
+One of our biggest clues to try AM-GM in Problem 12.13 is the fact that y and 4 have a constant
+
+product. This means that if we apply AM-GM to these quantities, we will have a constant on the lesser
+side of the inequality, just as our desired inequality has.
+
+Similarly, if we have nonnegative expressions with a constant sum, we can apply AM-GM to produce
+an inequality in which the larger side is constant.
+
+‘Concept: When trying to prove an inequality involving nonnegative expressions
+Os that have a constant sum or product, consider using AM-GM
+
+Problem 12.14: Show that if x, y > 0, then a + 4 >
+
+ev ¥
+
+<|x
+
+Solution for Problem 12.14: We have a sum on the greater side and a product on the lesser side. This
+
+386
+
+--- Printed page 387 | Source PDF page 406 ---
+
+12.3. AM-GM INEQUALITY WITH TWO VARIABLES
+
+looks like a job for AM-GM. Applying AM-GM to 4 and cd gives
+
+aos ()(2)
+
+Multiplying both sides by 2 and simplifying the right side gives the desired = = is 2. Oo
+
+xy
+Problem 12.15: Show that if x, y, and z are nonnegative, then xy + yz + zx > x yz + y Vzx +z yXV. j
+
+Solution for Problem 12.15: We're not sure where to start, but we see sums of expressions, so we try
+AM-GM. What's wrong with the following start:
+
+Bogus Solution: We try applying AM-GM to the sum x ./yz + y vx. This gives us
+
+pia
+i > (x V¥ANy Vzx).
+
+Not only is the expression on the right a mess, but the result is an inequality in which x 7 is on the
+greater side, not the lesser side.
+
+WARNING!! _ If you want to show that A > B, then inequalities like C > AorB>D
+
+“ are not going to help you. You need to work with inequalities in which
+A is on the greater side or B is on the lesser side.
+
+The -/¥z term is a big clue how to use AM-GM, particularly because the square root is on the lesser side
+of the inequality. We produce the square roots by applying AM-GM to each pair of x, y, and z:
+z+x
+
+—— > Vzx.
+5
+
+Multiplying these by z, x, and y, respectively, gives us all the terms we want on the lesser side:
+
+x+y
+
+Zz 2 ayy,
+
+Aha! This gives us the terms we want on the greater side, too!
+
+387
+
+--- Printed page 388 | Source PDF page 407 ---
+
+CHAPTER 12. INEQUALITIES
+
+Concept: Focus on one side of an inequality and the other will often fall into place.
+
+O=-
+
+Adding all three of these inequalities gives the desired xy + yz + zx 2 x Jyz+y Vzx +z yxy. 0
+Addition is not the only way we can combine inequalities.
+
+Problem 12.16: Show that (x + y)(y + 2\(z +Xx)> Bxyz for all nonnegative numbers x, y, and 2.
+
+Solution for Problem 12.16: We have a product of sums on the greater side of the inequality. Sums on
+
+the greater side—that sounds like AM-GM. Let's try it! We use AM-GM to produce each sum on the
+desired left side, which gives us
+x+y
+2 ‘
+2 ay
+
++
+z+x,
+Z
+
+We want the product of these sums, so we multiply all three inequalities to get
+
+(x + yy M z)(z + x) ‘, (eye.
+
+We have »/x*y*z* = xyz because x, y,z > 0, so multiplying both sides by 8 gives the desired i :
+(x+ yy + z)(z + x) 2 Bxyz. 0 inequality
+
+| Exercises >
+
+12.3.1 Show that the sum of any positive number and its reciprocal is no less than 2.
+
+12.3.2 Show that a® + b* > 2a°b* for all positive real numbers a and b.
+12.3.3 Leta, b,c, and d be nonnegative real numbers. Show that (ab + cd)(ac + bd) > 4abed.
+
+12.3.4 Show that if x,y > 0, then yxti+ Vy++2>2V2.
+
+12.3.5 Let x and y be positive real numbers such that x + y = 1. Show that (1 + )(1 +4 1)> 2 9. (Source:
+CMO)
+
+12.3.6 Use AM-GM to show that x+2 > 2 for all real x.
+
++1
+
+12.3.7x Show that for all nonnegative a, b, c, and d, we have ae beeee > Vabed. Hints: 254
+
+Extra! The beginning of knowledge 1s the discovery of something we do not understand.
+~ Frank Herbert
+
+o2 ee
+
+388
+
+--- Printed page 389 | Source PDF page 408 ---
+
+12.4. AM-GM WITH MORE VARIABLES
+
+12.4 AM-GM with More Variables
+
+We've seen that AM-GM with two variables is basically just a routine application of the Trivial Inequality.
+If that were all there were to AM-GM, it probably wouldn’t even have its own name. But having seen
+that AM-GM holds for two variables, we should wonder if it holds for more variables.
+
+The AM-GM Inequality does, indeed, hold for more variables.
+
+Important: The AM-GM Inequality tells us that the arithmetic mean of any n non-
+VY negative numbers is greater than or equal to the geometric mean of the
+numbers. That is, if a1, a2, ..., ay are nonnegative, then
+
+> VYajaz «an.
+
+Equality holds if and only if all a; are equal.
+
+a) +42 +++Ay
+n
+
+The proof is very intricate (and beautiful!). We'll give you a chance to prove the general AM-GM
+Inequality as a series of Challenge Problems. Through this series of problems, you'll walk in the footsteps
+of the great mathematician Augustin Louis Cauchy.
+
+Sidenote: The French mathematician and engineer Augustin Louis Cauchy was one
+S of the most prolific mathematicians of the 1800s. He made numerous
+contributions relating to inequalities, one of which bears his name. He also
+made important contributions to number theory, geometry, calculus, and
+even physics. It’s hard to go very far in math and science without reading
+about his many accomplishments. However, the name Cauchy would
+probably be more well-known were it not for Cauchy's abrasiveness and
+the many contentious rifts he had with other mathematicians of his day.
+
+Fortunately, using AM-GM for any number of variables is a lot easier than proving it works! Try it
+and see.
+
+Proviens ig
+
+Problem 12.17: Let x, y, and z be positive real numbers. Show that
+
+we yra(t+i+i)es
+
+n+1
+rie
+(a) Take the n' root of both sides. Why does the result make us think of the AM-GM Inequality?
+|_(b) Solve the problem.
+
+n
+Problem 12.18: In this problem, we show that ( ) > n! for all positive integers n > 2.
+
+389
+
+--- Printed page 390 | Source PDF page 409 ---
+
+CHAPTER 12. INEQUALITIES
+
+Problem 12.19: Prove that for all nonnegative real numbers x, y, 2, we have
+(1 + y?) + (1+ 22) + 2°(1 + 27) 2 Oxyz.
+When does equality occur?
+ae 1,1,1 }
+Problem 12.17: Let x, y, and z be positive real numbers. Show that (x + y + Z) re + 7 7 : 2 9.
+
+Solution for Problem 12.17: We have two sums on the greater side, so we apply AM-GM to both. We find
+
+Multiplying these inequalities, we have
+
+ce+yta(t+ytd) 5
+
+ry 5
+
+Multiplying both sides by 9 gives the desired result. 0
+
+n
+Problem 12.18: Prove that (+) > n! for all positive integers n > 2.
+
+Solution for Problem 12.18: First, we take the n“ root of both sides to get
+
+nat > il
+
+We now have an n'* root of a product of n numbers on the lesser side, which is a strong indication to
+use the AM-GM Inequality. So, we apply AM-GM to the n numbers 1, 2, . .., 1, which gives
+
+(Note that this is a strict inequality, since the numbers 1, 2, ..., n are not all equal, and therefore, they
+do not satisfy the equality condition of AM-GM.) Writing the left side in closed form gives us
+
+1+2+--4¢n “ n4+1
+n ~ n 2
+
+,
+
+so we have "$1 > Vn. Raising both sides to the n'* power gives the desired result. 0
+
+390
+
+--- Printed page 391 | Source PDF page 410 ---
+
+12.4. AM-GM WITH MORE VARIABLES
+
+Problem 12.19: Prove that for all nonnegative real numbers x, y, z, we have
+
+Pil+y)+ (1 +22) +2°(1 +27) 2 bxyz,
+
+When does equality occur?
+
+Solution for Problem 12.19; We have a sum on the greater side and a product on the lesser, which suggests
+using the AM-GM Inequality. However, when we apply AM-GM to the three added terms on the left,
+their geometric mean is a very messy expression. Going the other direction, we could view xyz as the
+geometric mean of x°, y°, and z?, but that doesn’t seem to help much, either.
+
+Concept: It’s often necessary to manipulate a desired inequality into a form for
+©==== ~~ which tools like AM-GM apply. Factor! Expand! Regroup terms!
+
+Here, the 6 is a big clue. Expanding all the terms on the left gives us 6 terms:
+Cerys y t yz? +2? +272? > bxyz.
+
+The larger side is now the sum of six terms, and the smaller is a product, so the inequality is a natural
+candidate for AM-GM. All six terms are nonnegative, so by the AM-GM Inequality, we have
+
+et xty ty? + yz? +27 +27x?
+
+yty = > Afx2 by? yP- ye? - 22 - 22x?
+
+= tfibye26
+= xyz.
+Multiplying both sides by 6 gives the desired x? + x7y* + y? + y*z? + 2? +z7x? > 6xyz.
+
+We must also determine when equality occurs. Equality occurs if and only if x? = xy? = y? = yz? =
+z = z*x2. Since x, y, and z are nonnegative and x? = y* = 2, we get x = y =z. Then x = x4, sox = Oor
+x= 1. Therefore, equality occurs only for (x, y,z) = (0,0,0) and (x, y,z) = (1,1,1). o
+
+12.4.1 Leta, b,c > 0. Show that a2b + ab? + ac + ac? + b*c + bc? > babe.
+
+12.4.2 Show that if a, b, and c are positive, then ; + ; + : > 3.
+
+12.4.3 Find the minimum value of xy + ; + ; for positive real numbers x and y.
+
+12.4.4 Show that, for all positive real numbers p, q, r, 5, we have
+(p? + p+ 1)(q? +4 + 1)? +1 + Is? +s +1) > Blpqrs.
+
+a2+a a3 +a an +a a,+a
+2454 Show that 27%, S274 ,...4,5550,32=
+; 4a a2 An-1 an
+Hints: 210
+
+2 2n for all positive reals a), a2, ..., dy.
+
+12.4.6x Ifa > b> 0, find the minimum value of a +
+
+1
+. Hints: 345
+G@-bb Hints: 34
+
+391
+
+--- Printed page 392 | Source PDF page 411 ---
+
+CHAPTER 12. INEQUALITIES
+
+12.5 The Cauchy-Schwarz Inequality
+
+The AM-GM Inequality isn’t the only inequality that Cauchy proved. He also developed a powerful
+inequality that still bears his name.
+
+Problem 12.20: Let a, b, c, and d be real numbers. Prove that (a? + b?)(c? + d*) > (ac + bd)?. When does
+equality occur?
+
+Problem 12.21: Let a1, a2, ..., ap, b1, b, ..., bn be real numbers. In this problem, we find two proofs
+that
+
+(a> +03 +++» +a2)(bF + 3 +--+ + BR) > (aiby + arb +--+ + Onbn)?.
+We call this the Cauchy-Schwarz Inequality.
+
+(a) Proof 1: Consider the expansion of both sides. What terms have no variables besides a), 42, by,
+and b>?
+
+(b) Apply the inequality from the previous problem to the terms in part (a).
+{c) Use your observations in parts (a) and (b) to prove the Cauchy-Schwarz Inequality.
+
+(d) Proof 2: Consider the quadratic f(x) = (a,x — bi)? + (a2x — bz)? + +++ + (anx — by)?.. What is the
+discriminant of this quadratic?
+
+(e) Why must the discriminant of f(x) be nonpositive?
+(f) Find the equality condition of the Cauchy-Schwarz Inequality.
+
+2
+Problem 12.22: Show that a? + b? + 2 > (a+b+c)
+
+Problem 12.23: Let x, y, and z be positive real numbers. Use the Cauchy-Schwarz Inequality to prove |
+that
+w+ y+(2 dlp z}>a
+
+xX y z
+
+— a
+Problem 12.24: Let a and b be positive real numbers with a + b = 1. Prove that = —~+—— 2
+
+:
+ar 3
+(Source: Hungary)
+
+Problem 12.25: If a, b, c, x, y, and z are nonzero real numbers and a? + b? + 2 = 25,2 +2 +22 =%6,
+and ax + by + cz = 30, compute
+
+a+bt+c |
+x+y+z
+
+(Source: ARML)
+
+Just as we did with AM-GM, we start with the 2-variable version of the Cauchy-Schwarz Inequality.
+
+392
+
+--- Printed page 393 | Source PDF page 412 ---
+
+12.5. THE CAUCHY-SCHWARZ INEQUALITY
+
+Problem 12.20: Let a, b, c, and d be real numbers. Prove that (a2 + b2)(c2 + d2) > (ac + bd)?. When
+does equality occur?
+
+Solution for Problem 12.20: Solution 1; Bash it out. We start by working backwards. We expand both
+sides, which gives
+
+we? + ad? + Bc? + Bd? > ac? + 2abed + Wd?
+Simplifying this gives a’d? + b*c? > 2abed. What's wrong with this finish:
+
+Bogus Solution: Because a’d and bc? are positive, we can apply AM-GM to find
+pis ad? + PC?
+a ahi (a2d?)(b2c2) = abcd.
+
+Multiplying both sides by 2 gives ad? + bc? > 2abed. Adding
+a’c? + b*d? to both sides, and then factoring the result, gives the
+
+desired
+(a? + b)(c? +d?) > (ac + bd)?.
+
+We have equality when we have equality in our application of AM-
+GM, which is when a2d? = b?c?.
+
+We've overlooked one detail, and that is the fact that a, b, c, or d might be negative, so abcd might be
+
+negative above. Therefore, we must write +/(a2d”)(bc2) = |abcd|. We can still patch our proof with a little
+careful casework, or we can remember that 2-variable AM-GM has its roots in the Trivial Inequality.
+
+Subtracting 2abcd from both sides of ad? + b*c? > 2abcd leads us to the following solution:
+
+Proof: The Trivial Inequality gives us (ad - bc)’ > 0. Expanding the left side and rearranging gives
+Vis a?d? + bc? > 2abed. Adding a*c? + bd? to both sides, and then factoring the result, gives the
+
+desired
+
+(a? + b)(c? +d’) > (ac + bd)’.
+We have equality when we have equality in our initial application of the Trivial Inequality,
+which was (ad — bc)* > 0. Therefore, our equality condition is ad = be.
+Solution 2: Recall a similar identity. Back on page 340, we proved the identity
+(a? + b)(c? +d’) = (ac + bd)? + (ad — be)’.
+By the Trivial Inequality, we have (ad — bc)* 2 0, so we have
+(a? + b?)(c? + d) - (ac + bd) = (ad - be)* > 0,
+
+which means that
+
+(a + b*)(c? + d?) > (ac + bd)’.
+Equality holds when (ad — bc)? = 0, which occurs if and only if ad = be. 0
+
+393
+
+--- Printed page 394 | Source PDF page 413 ---
+
+CHAPTER 12. INEQUALITIES
+
+Don’t worry if you didn’t remember the identity we used in our second solution. Our first solution
+shows that, when all else fails, some algebra and the Trivial Inequality will often do the trick.
+
+We were able to extend AM-GM to any number of variables. Can we do the same with the inequality
+we proved in Problem 12.20?
+
+Problem 12.21: Let aj, a,...,@y, b, bz, ..., by be real numbers. Prove that
+
+(a2 + ah 4s 4 a2 )(b2 + OB + + + BR) > (arby + abe + 2+ + aby)?
+
+Solution for Problem 12.21: Solution 1: Extend our previous solution. If we expand the products on both
+sides, we have terms of the form a?b? on both sides. On the left, we also have all the possible terms a/b”
+
+for which i # j and 1 < i,j < n, which we'll write as y; arbi, and on the right, we also have all
+i#j,1Si,jsn
+possible terms 2a;bja jb; for which 1 < i < j < n, which we'll write as y 2a;bja;b;. We can therefore
+Isi<jsn
+write the expansions as
+
+n
+
+yao 4 bi ab; > y arb; + a 2ajbjajb;.
+
+i=l 1#j,1si,jsn i=1 lsi<jsn
+
+The first sum on the left matches the first sum on the right, so we don’t have to worry about those. Next,
+rather than work with the remaining complicated summations, we look at one 2a;bja jbj on the right and
+the corresponding a?b? and a?b? on the left. This is exactly the same problem we faced in Problem 12.20!
+The Trivial Inequality gives us
+
+(a;b; — a;b;)? > 0.
+Expanding the left side and rearranging gives ab + ab? > 2a;biajbj. If we do this for all pairs i and i
+such that 1 <i < j < nandi # j, and then add the results, we have
+
+y arb; 2 y. 2ajbjajbj.
+
+i#},1si,j<n 1si<jsn
+
+n
+Adding ) a’b? to both sides gives
+=]
+
+i=]
+
+i=] i#j,1si,jsn lsi<jsn
+
+t
+
+which is our expansion above of the desired inequality. Factoring both sides gives
+(a’ +a te + ay(b +B +++ + BB) > (ayby + aby += + Andy).
+
+We have equality if and only if we have equality in all of our applications of the Trivial Inequality, which
+were the inequalities (a;b; —a;bj)’ > 0, where i ¢ j. In other words, for any i and j such that i # j, we must
+have ajbj = ajb;. If bj and b; are nonzero, we can rearrange this as a;/b; = aj/b). Since this relationship
+must hold for any i and j, the ratio a/b, must be constant for all k. There is however a subtlety to this
+
+394
+
+--- Printed page 395 | Source PDF page 414 ---
+
+12.5. THE CAUCHY-SCHWARZ INEQUALITY
+
+equality condition. Some of the variables can equal 0. For example, equality occurs if (a),a2,@3) = (0, 2,3)
+and (bj, bz, b3) = (0,4,6). Also, equality occurs if either all the a; or all the b; are zero. So, to be completely
+accurate, equality occurs if and only if either all a; are 0, or there is a constant f such that b; = ta; for all i.
+(The case that all the b; are 0 is addressed by letting t = 0.)
+
+Solution 2: Use the discriminant, Discriminant? What discriminant? To see how we might think to
+use the discriminant, we let
+
+= At aint 2
+P=ayt+a,t+--+ +a,
+
+Q = ayby + agb2 +++ + Anby,
+R= +h +--+ bh.
+
+This allows us to write our desired inequality as simply PR > Q?, or Q? - PR < 0. A square minus a
+product less than or equal to zero; this might make us think of the discriminant of a quadratic that has
+no more than one real root. (Yes, this is a leap, but great insights come from such creative jumps.)
+
+But what quadratic might have such a discriminant? The coefficients of its quadratic term and
+constant term must be a? + a3 +---+a2 and b? + b} +--+}, s0 we can try to produce a suitable quadratic
+f(x) by writing
+
+F(x) = (ax — by)? + (ax — be)? +++ + (nx — Bn)
+
+This gives us the appropriate quadratic and constant terms. But what about the linear term? When we
+expand each of the squares, we have
+
+f(x) = (a2 + ab +++ + a2)x? — 2(ayby + aghy + +++ + Anby)x + (2 +03 + --- + Bf).
+
+Now, we're in business. We have f(x) = Px? - 2Qx + R, and we wish to prove that PR > Q?.
+
+Before we dive into using our quadratic, we have to address the possibility that P = 0. If P =
+a +a +--»+a2 = 0, then each a; must be equal to 0. Then we have Q = 0, so the statement PR > Q is
+obviously true. Otherwise, we have P > 0, so f(x) = Px? — 2Qx + R is a quadratic.
+
+We thought of building this quadratic by thinking about discriminants. To create an inequality from
+the discriminant, we must learn more about the roots of f(x). Because f(x) is a sum of squares, we
+have f(x) > 0 for any real number x. Since f(x) is never negative, it cannot have two distinct real roots.
+Therefore, its discriminant must be nonpositive. This gives us (-2Q)* — 4PR < 0, from which we have
+the desired Q* < PR, or PR > Q?.
+
+Substituting back for P,Q, and R, we have the Cauchy-Schwarz Inequality:
+
+(a3 + a3 +++ + a2)(E + DS + +++ + OR) > (ayby + agbz +++ + Qudn)’.
+
+We have equality if and only if the discriminant of our quadratic is 0. There are a couple ways this
+could happen. First, we might have all the a; or all the b; equal to 0. (If all the a; equal 0, then f(x) isn’t
+even a quadratic, but we clearly still have equality in the Cauchy-Schwarz Inequality.) Second, if some
+of the a; are nonzero, the discriminant of f(x) is still 0 if f(x) has a double root. Let’s take another look
+at f(x):
+
+F(x) = (ayx — by)? + (aax — by)? + +++ + (nx — bn)?
+
+395
+
+--- Printed page 396 | Source PDF page 415 ---
+
+CHAPTER 12. INEQUALITIES
+
+Because f(x) is a sum of squares, the Trivial Inequality tells us that f(x) can never be negative. It can
+equal 0, but only if all of the squares equal 0 for the same value of x. In other words, we must have
+(a;x - b;)? = 0 for the same value of x for all values of i, This means that there is some x such that bj = aix
+for all i. In this case, this value of x is the only value of x such that f(x) = 0. Since f(x) isa quadratic, this
+means that this value of x is a double root of the quadratic, so the discriminant of the quadratic equals
+
+0, as desired.
+
+Therefore, the equality condition for the Cauchy-Schwarz Inequality is that either all the aj equal 0,
+or there exists a constant t such that b; = ta; for all i. 0
+
+Important: The Cauchy-Schwarz Inequality states that for any two sequences of n
+VY real numbers a1, a2, ..., a and by, bz, ..., bn, We have
+
+(a2 + a + a2)(UR + BB +o + BR) > Cardy + aghe +--+ + Andy)”.
+
+Equality occurs if and only if either a; = 0 for all i, or there exists a
+__ constant f such that bj = ta; for all 7.
+
+| Sidenote: The Cauchy-Schwarz Inequality is also sometimes called the Cauchy-
+S Schwarz-Buniakowsky Inequality.
+
+Rather than writing Cauchy-Schwarz Inequality (or Cauchy-Schwarz-Buniakowsky Inequality) over
+and over, we will often simply refer to the inequality as “Cauchy.” From example, we might write, “By
+Cauchy, we have (a? + 1)(0 + 1) > (a@-b+1-1), so (a? + 1)(b? + 1) > (ab + 1)*.”
+
+| Sidenote: If you ever have trouble remembering which side of the Cauchy-Schwarz
+| S Inequality is the larger side and you don’t have time to re-derive it, just
+compute a simple case. For example, let a; = 1, a2 = 2, b} = 3, and by = 4.
+Then, we have (a? +.a3)(b? + b2) = (5)(25) = 125, and (a,b; +azb2)* = (3+ 8) =
+121, so (ai + a3)(b? + b5) is on the larger side.
+
+If you like to remember things with words, you can think of Cauchy
+| as, “The product of the sum of the squares is greater than or equal to the
+square of the sum of the products.”
+
+Or perhaps you like symbols: [] )0 > OL]. (Remember, J] is the
+| symbol we use for products and J is the symbol for sums.)
+
+It should not be a surprise that the Cauchy-Schwarz Inequality is particularly useful for inequalities
+that involve sums of squares.
+
+Problem 12.22: Show that a? + F +c? > a+ ~ oP
+
+Solution for P roblem 12.22: We have a sum of squares on the greater side, and the square of a sum on the
+lesser side. This may be a job for Cauchy. We isolate the square of the sum by multiplying both sides
+
+396
+
+--- Printed page 397 | Source PDF page 416 ---
+
+12.5. THE CAUCHY-SCHWARZ INEQUALITY
+
+by 3:
+3(a? +b? + c2) > (a+b +c).
+
+To use Cauchy here, one of our sequences clearly must be a, b, c, since we have a? + b? + 2 on the greater
+
+side. What is the other sequence? If we don’t see it right away, we can let the other sequence be x, y, 2,
+so that Cauchy gives us
+
+(x? + y? + 22)(a? + b? + c2) > (xa + yb + zc).
+Comparing this to our desired inequality, we see that if we let x = y = z = 1, then we have the desired
+
+3(a? +B + c*) > (a+b +c).
+
+Concept: If an inequality involves a sum of squares or a product of two sums with
+
+O=s the same number of terms, try using the Cauchy-Schwarz Inequality to
+prove it.
+
+We also saw another useful inequality manipulation in Problem 12.22 when we let one of the
+sequences be 1, 1, 1 in the Cauchy-Schwarz Inequality:
+
+Concept: Some inequalities result from setting variables or even entire sequences of
+O= == -svariables equal to carefully chosen constants, and then applying known
+inequalities to those variables or sequences.
+
+Just as sums of squares are a tip-off to consider Cauchy, so, too, are products of sums:
+
+Problem 12.23: Let x, y, and z be positive real numbers. Show that (x + y + Z) (; + , + :] 29. |
+
+Solution for Problem 12.23: We tackled this once already in Problem 12.17, but Cauchy now offers us an
+even faster solution. The product of sums on the greater side is our clue to try Cauchy. We first write
+the Cauchy-Schwarz Inequality for three variables:
+
+(ah + a + ah) (bf +15 + 12) > (orbs + aba + asbn)?
+ins hea cen of a ceaiontl inequality, we let a; = vx, a2 = VV, 43 = vz, and b; = en = fr bs = + to
+get
+
+=(1+1+1) =9,
+which is the desired inequality. 0
+
+Problem 12.23 is an example of how Cauchy can help deal with variables in denominators. While
+the product of sums was our first clue to use Cauchy, a more experienced problem-solver might see the
+denominators themselves as a clue to try Cauchy.
+
+397
+
+--- Printed page 398 | Source PDF page 417 ---
+
+CHAPTER 12. INEQUALITIES
+
+Problem 12.24; Let a and b be positive real numbers witha +b = 1. Prove that
+
+2 2
+
+a+1 b+]
+
+wi
+
+(Source: Hungary)
+
+Solution for Problem 12.24: The inconvenient denominators make the expression on the left side difficult
+to deal with. We just saw an example of the Cauchy-Schwarz Inequality eliminating penemane~
+so we try that here. However, in this problem, we aren’t given a second sequence that eliminates
+
+denominators for us. So, we introduce it. Specifically, we pair the denominator a + 1 with another
+
+appearance of a + 1, and likewise for b + 1:
+
+2
+2 lo? le |
+
+= (a+by,
+
+2
+so we have - a > (a+b) oO
+
+1
+"wtl b+1 a+b+2 3°
+
+‘Concept: ~ Cauchy can help us prove inequalities that have a sum of fractions on the
+
+CO == - greater side. To try using Cauchy on such an inequality, let the sum of the
+fractions be one sum of squares, and the sum of the denominators be the
+
+other sum of squares:
+
+[BoB B)uede tweeter otal
+
+This strategy should particularly come to mind when the numerators of
+the fractions are perfect squares.
+
+Problem 12.25: If a, b, c, x, y, and z are nonzero real numbers and a? + b? + c? = 25, x? + y° +22 = 36, |
+
+and ax + by + cz = 30, compute
+a+b+c
+
+X+y+zZ
+
+(Source: ARML) ;
+ee |
+
+Solution for Problem 12.25: The given equations include two sums of squares, and a sum of products of
+the variables that are squared in the other two equations. These sums remind us of the Cauchy-Schwarz
+
+Inequality. Applying Cauchy, we get
+(a? + + 2x? + y? + 2%) > (ax + by + cz)’.
+
+But from the given equations, we have
+(a? + 0 + *\(x? + ¥? + 2*) = 900 = (ax + by + cz)’.
+
+398
+
+--- Printed page 399 | Source PDF page 418 ---
+
+12.5. THE CAUCHY-SCHWARZ INEQUALITY
+
+Therefore, the information in the problem fits the case in which equality holds for the Cauchy-Schwarz
+Inequality. This tells us that the equality condition for the Cauchy-Schwarz Inequality must be met.
+
+Specifically, it means that for some real number t, we must have a = tx, b = ty, and c = tz. Substituting
+into ax + by + cz = 30, the left side becomes
+
+ax + by +cz = tr? + ty? + tz? = Hx? +? +24),
+so (x? + y? + 2*) = 30. Since x? + y? + 2? = 36, we find that t = 5/6. Finally, we note that
+
+atb+c  ix+tyt+tz
+X+y+z  x+y+z
+
+)
+={=-.,
+6
+
+Concept: Some equations are really inequality problems in disguise. If an equation
+C=se _ tells us that equality holds in some inequality, then we can use the equality
+condition of the inequality to solve the equation.
+
+Sidenote: The Cauchy-Schwarz Inequality is a special case of the Hélder Inequality,
+a which states that if p and q are positive numbers such that } + + = 1 then
+
+1 1
+XqY1 + X2Y2 + °° + XnYn < (P+ G+ 42) (yi + yh t---+ yh)’
+
+for all nonnegative numbers x1, x2, ..., Xn and yj, y2,.-., Yn. What happens
+when p = q = 2?
+
+12.5.1 Show that (ab, # agba +--+ dyby) (FE + FE + FA) & (ay ban +--+ a where ab > 0 for
+1 n
+all i.
+
+12.5.2 Use the Cauchy-Schwarz Inequality to prove that a” + b* + c? > ab + ac + bc for all positive a, b,
+and c.
+
+12.5.3 Jane has just drawn 6 rectangles, and each rectangle has a different length and width. The sum
+of the squares of the lengths is 40 and the sum of the squares of the widths is 20. What is the largest
+possible value of the sum of the areas of the rectangles?
+
+12.5.4 Suppose that a, b, c, and d are positive. Prove that 2 Va+b+c+d> Vat Vb+ ye+ Va. Hints: 8
+
+1 1 4 16 64
+12.5.5 Leta, b, c, and d be positive real numbers. Show that atp tet a anbscng Source:
+
+. boc d ~~ atbec+d
+Leningrad) Hints: 126
+
+(3x + 4y)?
+e+y -
+
+125.6 Let x, y > 0. Find the maximum value of
+
+--- Printed page 400 | Source PDF page 419 ---
+
+CHAPTER 12. INEQUALITIES
+
+12.6 Maxima and Minima
+
+In this section, we use our inequality tools to find the minimum or maximum value of various expres
+sions.
+
+Important: Maximization and minimization problems are two-part problems. We
+VY must show that the maximum or minimum value is attainable, and that
+no better value (no higher for maximization, no lower for minimization)
+
+can be attained.
+
+We sometimes refer to maximization or minimization problems as optimization problems.
+
+ Froviem: ie
+
+Problem 12.26: Suppose that a+b <c+d+3andc—b < 3. Find the maximum possible value of a - 4.
+
+Problem 12.27: Let x° + 3xy + y* = 60, where x and y are real. In this problem, we determine the
+maximum possible value of xy. (Source: CEMC)
+
+(a) Isolate xy in the equation, and then maximize the expression that xy equals.
+
+(b) Confirm that your maximum value in part (a) can be attained. If it cannot, return to part (a),
+and find a different way to isolate xy.
+
+Problem 12.28: Let B be a rectangle with perimeter 36. In this problem, we find the largest possible |
+area of 8.
+
+(a) Use one of the inequalities in this chapter to relate the perimeter and the area of the rectangle.
+
+(b) Use your inequality from part (a) to maximize the area of the rectangle. What must be true of
+the rectangle if it has this maximum area?
+
+Problem 12.29: BigBox Company is making big rectangular cardboard boxes. They don’t want to use|
+any more cardboard than they have to. A customer requests boxes that have a volume of 1000 cubic
+inches,
+
+(a) Suppose the customer wants each box to have a top, a bottom, and all four sides. Show that
+
+the BigBox Company should make boxes that are cubes in order to minimize the amount of
+cardboard they have to use.
+
+(b) Suppose the customer wants each box to have a bottom and all four sides, but no top. What
+
+dimensions should BigBox Company use to minimize the amount of cardboard they use on each
+box?
+
+2
+Problem 12.30: For x > 0, let f(x) = ae Find the minimum possible value of f(x).
+
+Extra! Which facts are likely to reappear? The simple facts. How to recognize them? Choose those that
+_-_-m seem simple.
+
+~ Robert M. Pirsig
+
+400
+
+--- Printed page 401 | Source PDF page 420 ---
+
+12.6. MAXIMA AND MINIMA
+
+Problem 12.31: Let x), X2,..., %) be a sequence of integers such that
+(i) -1 <x; <2, fori =1,2,3,...,n,
+(ii) x) + Xp + -°+ +X_ = 19, and
+
+(iii) 2? +33 +--+ +29 = 99.
+
+|Find the minimal and maximal possible values of x} + x3 + +++ + 4). (Source: AHSME)
+
+Problem 12.26: Suppose that a+b <c+d+3andc-b <3. Find the maximum possible value of
+a-d.
+Solution for Problem 12.26: What's wrong with the following:
+
+Bogus Solution: If equality holds in our inequalities, we have c - b = 3anda+b=
+dp c+d+3. Solving for c in the first equation gives us c = b + 3, and
+substituting this in the second equation gives usa+b = b+3+d+3.
+Simplifying this equation gives us a —d = 6, so the maximum value
+
+of a -d is 6.
+
+As we'll see, the numerical answer is correct, but we haven’t proved that a —d cannot possibly equal
+'WARNING!! We can’t be sure we have the maximum or minimum value of an |
+“< expression until we show that no better value can be achieved.
+
+—
+
+|
+
+We want to maximize a — d, so we want to find an inequality of the form
+a—d < some number.
+
+If we also show that a — d can equal this number, then we have found the maximum of a — d.
+
+Since we want a — d on the lesser side of an inequality, we subtract b and d from both sides of
+a+b<c+d+3togeta—d<c-—b+3, Wealso know thatc —b < 3, so we have
+
+a-d<c-b+3<3+3=6.
+
+Therefore, we have a ~d < 6, We now want to show that it is possible to have a- d = 6. Our Bogus
+Solution above shows us how. We choose values such that equality holds in all the inequalities. For
+example, if (4,b,c,d) = (6,2,5,0), then both inequalities are satisfied and a-d = 6. 0
+
+‘Problem 12.27: If x* + 3xy + y= 60, where x and y are real, then determine the maximum possible
+value of xy. (Source: CEMC)
+
+Solution for Problem 12.27: Here’s another common error in maximization and minimization problems:
+
+401
+
+--- Printed page 402 | Source PDF page 421 ---
+
+CHAPTER 12. INEQUALITIES
+
+Bogus Solution: We recognize the left side as xy +(x+ 1)”, so we have xy+(x+ yP = 60.
+ee Isolating xy gives xy = 60 - (x + y)’. By the Trivial Inequality, we
+have (x + y)? > 0, so 60 — (x + y)’ < 60. Therefore, we have xy < 60,
+
+which means the maximum possible value of xy is 60.
+
+What we haven't done in this Bogus Solution is shown that the value 60 can be achieved. We only
+have xy = 60 if 60 - (x + y)? = 60. That is, we achieve our maximum when (x + y)? = 0. We have
+(x + y? = 0 if and only if x = —y. But if x = -y, then we have —x* = 60, so x* = —60. There are no real
+solutions to this equation! So, we see that we cannot have xy = 60.
+
+WARNING!! To show that an expression has a specific maximum value, there are |
+: two steps:
+
+1. Show that the expression cannot be greater than this value.
+2. Show that the expression can be equal to this value.
+
+Both steps are necessary! Similarly, if we wish to show that an expres-
+sion has a minimum value, we show both that the expression cannot
+be less than this value, and that the expression can equal this value.
+
+Back to the drawing board. We might next try to isolate xy directly, and we find that
+riy
+
+xy = 20- 3 = 3°
+Here, we have x* > 0 and y* > 0, so xy < 20. But once again, showing that this value can be attained
+stymies us. We only have xy = 20 in our equation if x2/3 = y*/3 = 0. But in this case, we have x = y = 0,
+so xy = 0, not 20.
+
+Each of our false leads has failed us when we looked at the equality condition of the Trivial Inequality.
+In the first failed solution, the equality condition had x = —y, which failed. The second failed solution
+offered x = 0 and y = 0 as the equality condition for the Trivial Inequality. That’s a clear loser. What
+might a successful equality condition be? Due to symmetry, a reasonable guess is x = y. So, we think
+about what Trivial Inequality application has x = y as the equality condition. This leads us to (x — y)?.
+
+The Trivial Inequality gives us (x - yy 20. Expanding the left side gives x? — 2xy + y* > 0. Adding
+5xy to both sides of this inequality to match the left side of the given equation yields x + 3xy + y* > Sry.
+Because x” + 3xy + y* = 60, we have 60 > 5xy, 80 12 2 xy. We've been fooled before, so we check our
+equality condition again. Here, the equality condition is x = y. Substituting this in our given equation
+gives us 5y” = 60, so y* = 12. If y? = 12 and x = y, we have xy = y* = 12, so 12 is the maximum. 0
+
+Problem 12.28: Let B be a rectangle with perimeter 36. Find the largest possible area of B.
+a -a
+
+Solution for Problem 12.28: Here’s a common mistake in geometric optimization problems:
+
+Bogus Solution: The maximum area occurs when the rectangle is a square. Since the
+pia perimeter 1s 36, each side has length 9, so the area is 9 = 81.
+
+—s — Slew —_
+
+402
+
+--- Printed page 403 | Source PDF page 422 ---
+
+12.6. MAXIMA AND MINIMA
+
+The answer is correct, but we've skipped the most important step: we haven't proved the statement
+“The maximum area occurs when the rectangle is a square.”
+
+To do so, we let the side lengths of the rectangle be x and y. From the information about the perimeter,
+we have 2x + 2y = 36, so x + y = 18. We wish to maximize the area, which is xy. We have an inequality
+that relates x + y and xy. The AM-GM Inequality gives us
+
+x+y
+
+> vy:
+
+Since x + y = 18, we have xy < 9. Squaring both sides gives xy < 81. This shows that the area of the
+rectangle cannot be greater than 81. To show that it can possibly equal 81, we note that the equality
+condition of AM-GM gives us x = y, which describes the case in which the rectangle is a square with
+perimeter 36 and area 81. 0
+
+With Problem 12.28 as a guide, we're ready to tackle a tougher geometric problem.
+
+Problem 12.29: BigBox Company is making big rectangular cardboard boxes. They don’t want to
+use any more cardboard than they have to. A customer requests boxes that have a volume of 1000
+
+(a)
+
+Suppose the customer wants each box to have a top, a bottom, and all four sides. Show that
+the BigBox Company should make boxes that are cubes in order to minimize the amount of
+cardboard they have to use.
+
+(6) Suppose the customer wants each box to have a bottom and all four sides, but no top. What
+
+dimensions should BigBox Company use to minimize the amount of cardboard they use on
+each box?
+
+Solution for Problem 12.29: We let the dimensions of the box be x, y, and z. The volume of the box is
+
+xyz =
+
+{a)
+
+(b)
+
+1000.
+
+We wish to minimize the surface area of the box, which equals 2(xy + yz + zx). This means we want
+xy + yz + zx on the greater side of an inequality. A sum on the greater side of an inequality—this
+is a job for AM-GM. Applying AM-GM to the nonnegative quantities xy, yz, and zx gives
+
+ete > Vixy)(yz\(zx) = 3[y2y22?,
+
+We have xyz = 1000, so {/x2y?z2 = 100. Multiplying our inequality above by 6 therefore gives
+xy + yz + 2x) > 6 4/x7y2z? = 600. The equality condition of AM-GM tells us that this surface area
+occurs when xy = yz = zx. From xy = yz, we have x = z, and from yz = zx, we have y = x. So, our
+minimum surface area occurs when x = y = z, which means that BigBox Company should make
+cubes. If we have x = y = z = 10, then we do indeed have a box with volume 1000 in? and surface
+area 600 in?.
+
+The results of Problem 12.28 and part (a) of this problem are intuitively obvious. However, if
+BigBox Company must make boxes without tops, then the answer is not so intuitively obvious,
+They could go ahead and still make cubes of volume 1000 in*®. Without the top, such a cubical box
+would have surface area 500 in?. But can they do better?
+
+--- Printed page 404 | Source PDF page 423 ---
+
+CHAPTER 12. INEQUALITIES
+
+Let x be the “height” of the box, so that y and z are the dimensions of the top and bottom. So,
+the surface area of the box is 2xy + 2xz + yz. Again, we have a sum that we must minimize, so we
+
+try AM-GM:
+= r SY > Vy x2\(y2) = 4f4x?y2? = 100 V4.
+
+Multiplying by 3 gives us 2xry + 2xz + yz 2 300 V4. Since 300 V4 = 476.2, this does indeed suggest
+we can make a box with less than 500 square inches of cardboard. To find out how to build the
+boxes, we use the equality condition of AM-GM, which gives us 2xy = 2xz = yz. From 2xy = 212,
+we have y = z. From 2xz = yz, we have y = 2x. Therefore, we must have 2x = y = z. So, the
+dimensions of the bottom must each be twice the height of the box.
+
+To find out what these dimensions are exactly, we let y = 2x and z = 2x in xyz = 1000 to find
+4x5 = 1000, so x = 250. This gives us x = 5 V2, so y = z = 10/2. A topless box whose bottom is
+a square with side length 10 V2 inches and whose sides have height 5 V2 inches does indeed have
+volume 1000 in? and surface area 300 V4, so our minimum surface area is 300 V4 in2.
+
+So far, all of our optimization problems have involved expressions with more than one variable.
+We can also sometimes optimize one-variable functions using the inequalities we have studied in this
+chapter. We've already seen examples of this when we studied quadratic optimization in Section 5.3.
+
+e+]
+Problem 12.30: For x > 0, let f(x) = - J Find the minimum possible value of f(x).
+
+Solution for Problem 12.30: As written, it’s not clear how we can minimize f(x). So, we look for other
+ways in which we can write f(x). We can rewrite the function as a sum of two expressions, one with the
+variable in the numerator, and one with the variable in the denominator:
+
+_x 16
+fe)=3+5-
+
+We do so because this produces two expressions whose product is a constant. This suggests we can use
+AM-GM to compare f(x) to a constant. (Note that we can only use AM-GM because x > 0, so both 3 and
+
+3x are positive.) AM-GM gives us
+ith, fx 16 _ fie _4
+2 “V3 3x V9 3
+
+Multiplying by 2 gives us f(x) > 8/3. We have equality when x/3 = 16/(3x). Solving this tion (and
+remembering that we must have x > 0) gives us x = 4. We confirm that _
+
+4 +16
+
+f=
+
+so the minimum value 8/3 can be achieved. 0
+
+«3
+=3)
+
+We finish our study of maximization and minimization with a problem that doesn’t quite fit the
+mold of any of the inequalities we have studied in this chapter.
+
+404
+
+--- Printed page 405 | Source PDF page 424 ---
+
+12.6. MAXIMA AND MINIMA
+
+Problem 12.31: Let x}, x2,..., X» be a sequence of integers such that
+(i) -1 $x; $ 2, fori =1,2,3,...,n,
+(ii) x) + x2 +--- +X, = 19, and
+
+(iii) x3 + + +32 = 99,
+
+2
+
+Find the minimal and maximal possible values of x} + x} + --- + x}. (Source: AHSME)
+
+Solution for Problem 12.31: The sum of squares suggests Cauchy, but before we go too far with Cauchy,
+we note the odd restrictions on the x;. First, all the x; must be integers. Second, each must be —1, 0, 1,
+or 2. This doesn’t fit the restrictions of any of our inequalities from this chapter. Furthermore, it looks
+pretty difficult to express the sum of the cubes of the x; in terms of the sum of the x; and the sum of the
+squares of the x;. So, we need to try something different than just applying our toolbox of inequalities.
+
+We focus on the most unusual restriction, which is that each x; is either —1, 0, 1, or 2.
+
+Concept: When stuck on an unusual problem, try focusing on what makes the
+
+O== problem unusual.
+
+We can use this idea to recast the problem by counting the number of x; that equal each of —1, 0, 1, or
+2. We let a, b, c, and d denote the number of appearances among the x; of —1, 0, 1, and 2, respectively.
+Now, we have 4 variables instead of n variables. Writing our two given equations in terms of a, b, c, and
+d gives
+
+-a+c+2d=19,
+a+c+4d=99.
+
+We want the minimum and maximum values of (—1)?a + 0°b + 13c + 23d = -a + c + 8d. From the first of
+our two linear equations above, we have a = c + 2d — 19, so the expression we want to maximize and
+minimize is —a + c + 8d = —c - 2d + 19 + c + 8d = 19 + 6d. Now, our task is simply to find the minimum
+and maximum possible values of d.
+
+The only restrictions we have on d are the two linear equations in our system above. We must choose
+d such that both a and c are nonnegative integers. So, we solve the linear equations for a and c in terms of
+a. Subtracting the first equation from the second gives 2a + 2d = 80, so a = 40 —d. Adding the equations
+gives 2c + 6d = 118, so c = 59 — 3d. For a to be nonnegative, we therefore must have d < 40. For c to be
+nonnegative, we must have d < ¥ = 194. Since d is an integer, this means d < 19.
+
+Now, we're ready to maximize and minimize 19 + 6d. We know that d must be a nonnegative integer,
+so the smallest we can allow d to be is 0, which gives us 19 + 6d = 19. To show that this case is possible,
+we note that it gives usa = 40—d = 40 andc = 59—3d = 59, so the x; must have 40 —1s and 59 ls. If we let
+these be all the x;, then the sum of the x; is indeed 19 and the sum of their squares is 40(—1)? + 59(1)? = 99
+
+To maximize 19 + 6d, we must have d as large as possible. Above, we found that d < 19 and
+d < 40. Clearly, the former is more restrictive. So, we let d = 19, which gives us a = 40 —d = 21 and
+¢ = 59~3d = 2. If the x; consist of 21 —1s, 2 1s, and 19 2s, then the sum of the x; is 21(—1) + 2(1) + 19(2) =
+
+405
+
+--- Printed page 406 | Source PDF page 425 ---
+
+CHAPTER 12. INEQUALITIES
+
+and the sum of their squares is 21(-1)? + 2(1)? + 19(2)? = 99, as required. So, the maximum value of
+19 + 6d = 19 + 6(19) = 133 can be achieved.
+
+To summarize, the minimum is 19 and the maximum is 133. 0
+
+Because the Trivial Inequality, AM-GM, and Cauchy can be used to solve so many problems, some
+people fall into the trap of forgetting the rest of their problem solving toolbox when faced with an
+inequality problem.
+
+WARNING!! Not all optimization and inequality problems are straightforward ap-
+i plications of the inequalities we have studied in this chapter. Don’t
+forget all your basic problem solving skills when faced with an op-
+
+timization or inequality problem. The Trivial Inequality, AM-GM,
+
+and Cauchy are nice tools, but they won't solve every problem. Be
+
+ready to use all your problem solving strategies: experiment, recast
+
+the problem in different forms, focus on what makes the problem un-
+
+usual, compare the problem to others you know how to do, and so
+
+on.
+
+12.6.1 A box contains chips, each of which is red, white, or blue. The number of blue chips is at least
+half the number of white chips, and at most one third the number of red chips. The number of chips that
+are white or blue is at least 55. What is the minimum possible number of red chips? (Source: AHSME)
+
+12.6.2 Ifa-7=b+3=c-9=d + 22, which of a, b,c, and d is largest?
+
+12.6.3 What is the largest possible volume of a rectangular box whose diagonal length is 12? Prove
+that your answer is correct.
+
+12.64 Find the minimum value of a for x > 1. (Source: AHSME)
+
+12.6.5* Find the minimum value of yx? + y? if 5x + 12y = 60. (Source: AHSME)
+
+12.7 Summary
+
+In this chapter, we covered many strategies for proving that certain inequalities are always true, or that
+these inequalities are true under specific conditions.
+Many inequalities can be proved by using basic inequality manipulations.
+WARNING!! Pay special attention to whether or not the variables can be negative
+
++ in inequalities you wish to prove. Some common inequality manipu-
+lations are only valid if the variables are always positive.
+
+Three powerful tools for proving inequalities are:
+
+406
+
+--- Printed page 407 | Source PDF page 426 ---
+
+12.7. SUMMARY
+
+e The Trivial Inequality. If x is a real number, then x? > 0. Equality holds if and only if x = 0.
+
+¢ The AM-GM Inequality. The arithmetic mean of any n nonnegative numbers is greater than or
+equal to the geometric mean of the numbers. That is, if a), a2, ..., ay are nonnegative, then
+
+2 VYayaz~=* ay.
+
+a +a2+°-+ay
+n
+
+Equality holds if and only if all a; are equal.
+
+e The Cauchy-Schwarz Inequality. For any two sequences of n real numbers a}, a2, ..., an and by,
+b>, ..., by, we have
+
+(aj + a3 +++ +.a2)(b? + BB + --- +b?) > (ayby + azbz +--+ + anbn).
+Equality occurs if and only if either a; = 0 for all i, or there exists a constant t such that b; = ta; for
+all i.
+
+We then used these strategies to solve maximization and minimization problems:
+
+‘Important: Maximization and minimization problems are two-part problems. We
+VY must show that the maximum or minimum value is attainable, and that |
+no better value (no higher for maximization, no lower for minimization) |
+can be attained.
+
+Problem Solving Strategies
+
+We encountered so many useful strategies in this chapter, that we split the concepts summary into
+inequality-specific strategies and general strategies.
+
+‘Concepts: Useful general strategies discussed in this chapter include:
+
+¢ When stuck on a problem, focus on why you are stuck, and try to
+find ways to remove that obstacle.
+
+¢ If a problem is given in terms of gigantic numbers, it’s often useful
+to replace those numbers with variables.
+
+¢ Dealing with reciprocals of complicated fractions is often nicer thar.
+dealing with the original fractions.
+
+¢ Don’t treat every problem as if it is brand-new. Try to relate problems
+or parts of problems to other problems you already know how to do.
+
+¢ When stuck on a probiem involving quaaratics, try compieting the
+square.
+
+407
+
+--- Printed page 408 | Source PDF page 427 ---
+
+CHAPTER 12. INEQUALITIES
+
+Concepts: Useful inequality strategies discussed in this chapter include:
+
+O=s
+
+e Keep your eye on the ball! Don’t just blindly manipulate
+inequalities—try to make sure you're moving in the right direction.
+
+e When possible, testing numbers that fit an inequality problem can
+help you get started with a solution.
+
+e Working backwards is a very powerful method for proving inequal-
+ites.
+
+e We can sometimes prove a complicated inequality by proving sim-
+pler inequalities that can be combined to give us the desired compli-
+
+|
+cated one.
+
+e Some equations can be solved by viewing them as the equality case.
+of a nonstrict inequality. We can then use the equality condition of
+the inequality to find the solutions to the equation. |
+
+e When trying to prove an inequality involving nonnegative expres-
+sions that have a constant sum or product, consider using AM-GM.
+
+e Focus on one side of an inequality and the other will often fall into.
+| place. |
+
+e It’s often necessary to manipulate a desired inequality into a form
+for which tools like AM-GM apply. Factor! Expand! Regroup terms!
+
+¢ If an inequality involves a sum of squares or a product of two sums
+with the same number of terms, try using the Cauchy-Schwarz In-
+equality to prove it.
+
+* Some inequalities result from setting variables or even entire se-
+| quences of variables equal to carefully chosen constants, and then
+applying known inequalities to those variables or sequences.
+
+* Cauchy can help us prove inequalities that have a sum of fractions
+| on the greater side. To try using Cauchy on such an inequality, let
+the sum of the fractions be one sum of squares, and the sum of the
+
+denominators be the other sum of squares.
+
+=
+hh
+
+REVIEW PROBLEMS be
+
+12.32 Letx > y > Oand z #0. Determine whether each of the following inequalities always holds. If it
+does, then prove that it always holds. If it doesn’t, then give an example for which it doesn’t hold.
+
+(a) x2? > yd? o) +>4
+Z v4
+
+408
+
+--- Printed page 409 | Source PDF page 428 ---
+
+REVIEW PROBLEMS
+
+a-b
+12.34 Show that if x <a < 0, then x? > ax > a, (Source: AHSME)
+12.35
+
+12.33 Show that if 0 < b < @ < 1, then we must have > 1,
+
+Show that if x - y > xand x + y < y, then both x and y must be negative. (Source: AHSME)
+12.36 Show that if a+b > 0 then a? +b? > a2b + ab’.
+
+12.37 If sty < ahs < dy, Compute the number of possible integer values of £. (Source: ARML)
+
+12.38 Lets = x+y and p = xy for real numbers x and y. Show that s? > 4p.
+12.39 Leta, b, and c be nonnegative real numbers. Prove that ab + b2c + c2a > 3abc.
+
+antl 4 nb"
+12.40 Let n bea positive integer, and let a, b > 0. Show that ———_——. > ab”.
+
+n+1
+
+1241 Leta, b, c and d be integers with a < 2b, b < 3c, and c < 4d. If d < 100, find the largest possible
+value for a. (Source: AHSME)
+
+1242 Leta, b, c, and d be positive numbers such that $ < §. Show that ¢ < #5 < §.
+
+12.43 A student attempted to compute the average, A, of x, y and z by computing the average of x and
+y, and then computing the average of that result with z. The student's final result was B. If x < y < z, is
+either A or B necessarily larger? (Source: AHSME)
+
+1244 Determine the minimum value of the sum g+ite, where a, b, and c are positive real
+numbers. (Source: Mandelbrot)
+
+1245 A three-dimensional box has a surface area of 96 cm*. What is the maximum volume of the box?
+
+4x? + 8x +13
+6(1 + x)
+
+1247 Incounting n colored balls, some red and some black, it was found that 49 of the first 50 counted
+were red. Thereafter, the balls were counted in groups of 8, and 7 balls in each of these groups were red.
+Find the maximum possible value of n if 90% or more of the balls counted were red. (Source: AHSME)
+
+1248 A dealer bought n radios for d dollars total (where d is a positive integer). He sold two radios to
+@ community bazaar at half their cost. The rest he sold at a profit of $8 on each radio sold. If the overall
+profit was $72, find the least possible value of n. (Source: AHSME)
+
+1249 Leta+b+c+d=1. Prove thata? +P +c+# >}.
+
+12.50 A gambler played the following game with a friend. The gambler bet half the moncy in his
+pocket on the toss of a coin; he won on heads and lost on tails. The coin was tossed and the money
+handed over. The game was repeated, each time for half the money held by the gambler. At the end,
+
+the number of times the gambler lost was equal to the number of times he won. Did he gain, lose, or
+break even?
+
+1246 Forx >0, find the minimum value of . (Source: AHSME)
+
+12.51 What's the smallest possible value of k + m +n if k, m, and n are positive integers such that
+t+te4lcy?
+n
+
+12.52 Show that for all real numbers a,b, c,d we have (a? — b?)(c? - d) < (ac — bd)’.
+
+409
+
+--- Printed page 410 | Source PDF page 429 ---
+
+CHAPTER 12. INEQUALITIES
+
+e+P+e_ @ +h +03
+12.53 Show that for all positive numbers a, b, c, we have P4+P+O 2 a+b
+
+12.54 Let P, A, G, and Q be points on a line, in that order, with PG = a and GQ = b. Let A be be the
+midpoint of PQ. Construct a semicircle with diameter PQ, and let M be a point on the semicircle such
+that MG is perpendicular to PQ.
+
+(a) Compute AM and GM in terms of a and b.
+(b) Find a geometric proof of the 2-variable AM-GM Inequality.
+
+12.55 Let x, y, and =be real numbers such that x7 + y? +2? = 1. Find the maximum value of 3x+4y+ 122.
+
+Hl Challenge Problems >
+
+12.56 Prove that the inequality 3a* — 4a°b + b+ > 0 holds for all real numbers a and b. Hints: 338
+
+12.57 Let x, y, and z be positive real numbers such that xy’z* = 108. What is the minimum value of
+x+y+2? Hints: 355, 296
+
+12.58 Leta;,a2,...,@, > 0, and a4a2-++a, = 1. Show that (1 + a1)(1 + a2)-++(1 + ay) > 2”.
+12.59 Find all ordered triples (x, y,z) such that 3x” + y? +z? = 2x(y +z).
+12.60 Find all ordered triples ot real numbers (4, b,c) that satisty the system of equations
+
+a + 10b = -34,
+b+ 4c = 17,
+c* + 8a = -28.
+
+12.61 Show that a + ab + # > 0 for all real numbers a and b. When does equality occur? Hints: 14
+
+12.62 Find the ordered pair of real numbers (x, y) that satisfies the equation below, and demonstrate
+that it is unique:
+
++
+
+= 42-9 yx - yy.
+
+418
+le
+
+(Source: USAMTS) Hints: 215
+
+12.63 Show that for all positive x, y, and z, we have e+e + yitz + ute 2>x+ytz.
+
+x+y y+z Z+X
+12.64 The sum of the following seven numbers is exactly 19: a, = 2.56, a2 = 2.61, a3 = 2.65, ag = 2.71,
+a5 = 2.79, ag = 2.82, a7 = 2.86. It is desired to replace each a; by an integer approximation Aj, 1 <i <7,
+so that the sum of the A/’s is also 19, and so that M, the maximum of the “errors” |A; — jl, is as small as
+possible. For this minimum M, what is 100M? (Source: AIME)
+
+410
+
+--- Printed page 411 | Source PDF page 430 ---
+
+CHALLENGE PROBLEMS
+
+12.65 Show that for all positive real numbers x # 1 and nonnegative integers n, we have
+
+antl =, |
+
+ytd — yn
+
+> 2n+1.
+Hints: 338
+12.66 Let0 <x < 4. Find the maximum value of x°(4 - x). Hints: 257
+12.67 Show that if a+b +c = 3, then ab + be + ca < 3. Hints: 282
+12.68 Arrange the following products in increasing order from left to right:
+1000! = (400!)(400!)(200!) = (500!)(500!) — (600!)(300!)(100!) —_ (700!)(300!).
+(Source: ARML)
+
+12.69 Show that for all positive integers n with n > 2, we have
+
+ay u treet
+no ont 2n-1
+
+> n(2"/* — 1),
+Hints: 145, 4, 279
+
+— yt! _
+Jax <1=* pints: 338, 289
+
+n+1 n
+1271 Let S be a list of positive integers—not necessarily distinct—in which the number 68 appears.
+The average (arithmetic mean) of the numbers in S is 56. However, if 68 is removed, the average of
+
+the remaining numbers drops to 55. What is the largest number that can appear in $? (Source: AIME)
+Hints: 152
+
+1270 Let0 <x < land let m bea positive integer. Prove that
+
+12.72 Leta,b,c, be positive real numbers. Prove that (1 + t) (1 + | (1 + ‘) > 2(I + aytee) Hints: 11
+
+12.73x Ata wedding reception, n guests have assembled into m groups to converse. (The groups are
+not necessarily equal sized.) The host is preparing m square cakes, each with an ornate ribbon adorning
+its perimeter, to serve the m groups. No guest is allowed to have more than 25 cm? of cake. Prove that no
+more than 20 ¥mn cm of ribbon is needed to embellish the m cakes. (Source: Mandelbrot) Hints: 233, 32
+
+12.74 Find all values of k such that 36x* + 25y? > kxy for all real values of x and y. Hints: 27
+
+12.75% Prove that for all real numbers a, b, x, and y, we have Va? + b? + yx? + y? > y(a- x)? + (b- yf.
+Hints: 341
+
+12.76 Show that for positive numbers a,b,c, we have abc(a + b +c) < be? + ca? + ab’. Hints: 281
+12.77% Given that a,b,c,d,e are real numbers such that
+
+atb+c+d+e=8,
++P +e+P +e =16,
+determine the maximum value of e. (Source: USAMO) Hints: 81, 107, 216
+2.78% Prove that if x; > 0 for all i then
+(4 12? oo + 219) 4 98 + 099) > (+ +--+ + x37 +--+ + 2%),
+
+Source: Mandelbrot) Hints: 230, 309
+
+411
+
+--- Printed page 412 | Source PDF page 431 ---
+
+CHAPTER 12. INEQUALITIES
+
+12.79% Suppose that a, b, and c are positive numbers and ab + be + ca = 1/3. Show that
+
+a b * c . 1
+—be+] ) Rocat1 G@-ab+1~ atbtc’
+
+Hints: 311, 176
+12.80* Leta, b, and c be positive real numbers such that abc = 1. Prove that
+
+— a 7
+@(b+c) B(atc) (a+b) 2
+
+(Source: IMO) Hints: 226, 221
+
+In the following problems, we prove the general AM-GM Inequality. You can use AM-GM for two
+variables in the following problems, but you cannot use any other AM-GM inequalities until you prove
+them.
+
+12.81 Prove that soe > +/mxyz for all nonnegative numbers w, x, y, and z. Under what conditions
+are the two sides equal?
+
+12.82 Prove that the arithmetic mean of any 2” nonnegative numbers, where n > 1, is greater than
+or equal to the geometric mean of those numbers. Under what conditions are these two means equal?
+Hints: 340
+
+a+b+e
+
+12.83x Show that if a, b, and c are nonnegative, then > Vabc. When does equality hold?
+
+Hints: 16, 5
+
+12.64% Show that the arithmetic mean of any n nonnegative numbers, where n > 1, is greater than or
+equal to the geometric mean of those numbers. Under what conditions does equality hold? Hints: 19, 72
+
+Extra! Here are a few more special inequalities:
+
+¢ Chebyshev’s Inequality. If a, > a2 >--- > a, and by > bo > --- > by, then
+“Sane [Sa][S9]
+
+i=]
+
+* Schur’s Inequality. If x, y, and z are nonnegative real numbers and is positive,
+then
+
+x(x ~ y\(x ~ z) + y'(y — zy - x) + 2'(z - xz - y) > 0.
+
+¢ Minkowski’s Inequality. If p > 1 and the sequences {aj} and {bj consist of positive
+numbers, then
+
+412

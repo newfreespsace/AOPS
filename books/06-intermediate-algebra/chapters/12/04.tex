@@ -1,3 +1,130 @@
-% 12.4 AM-GM with More Variables
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 389–391 页（PDF 第 408–410 页）。
+我们已经看到，二元均值不等式基本上就是平方非负性的一个直接应用。假如均值不等式到此为止，它或许连个专门的名字都没有。不过，既然它对两个变量成立，我们自然要问，它能否推广到更多变量？
 
+均值不等式确实适用于更多变量。
+
+\begin{important}
+\textbf{均值不等式}指出，任意 $n$ 个非负数的算术平均数大于或等于它们的几何平均数。也就是说，若 $a_1,a_2,\ldots,a_n$ 为非负数，则
+\[
+  \frac{a_1+a_2+\cdots+a_n}{n}\ge\sqrt[n]{a_1a_2\cdots a_n}.
+\]
+等号成立当且仅当所有 $a_i$ 都相等。
+\end{important}
+
+这个证明相当精巧，也很漂亮！在章末的一系列挑战题中，你将有机会亲自证明一般形式的均值不等式。做这些题，就是沿着伟大数学家奥古斯坦·路易·柯西的思路走一遍。
+
+\begin{sidenote}
+法国数学家兼工程师奥古斯坦·路易·柯西是 19 世纪最多产的数学家之一。他在不等式方面作出了许多贡献，其中一条不等式以他命名。他也对数论、几何、微积分乃至物理学作出了重要贡献。只要继续学习数学和科学，就很难不读到他的许多成就。柯西性情尖锐，与同时代的许多数学家发生过激烈争执，否则他的名字或许会更广为人知。
+\end{sidenote}
+
+好在，应用多元均值不等式比证明它容易得多！试试就知道了。
+
+\Problems
+\begin{problem}{ineq-17}
+设 $x,y,z$ 为正实数。证明
+\[
+  (x+y+z)\left(\frac1x+\frac1y+\frac1z\right)\ge9.
+\]
+\end{problem}
+
+\begin{problem}{ineq-18}
+本题要证明对所有整数 $n\ge2$，都有 $\left(\dfrac{n+1}2\right)^n>n!$。
+\begin{problemparts}
+  \item 两边开 $n$ 次方。为什么所得的式子会让人想到均值不等式？
+  \item 解这道题。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-19}
+证明对所有非负实数 $x,y,z$，都有
+\[
+  x^2(1+y^2)+y^2(1+z^2)+z^2(1+x^2)\ge6xyz.
+\]
+何时等号成立？
+\end{problem}
+
+\begin{solution}{ineq-17}[设 $x,y,z$ 为正实数。证明 $(x+y+z)\left(\dfrac1x+\dfrac1y+\dfrac1z\right)\ge9$。]
+较大的一边有两个和，所以分别应用均值不等式：
+\begin{align*}
+  \frac{x+y+z}3&\ge\sqrt[3]{xyz},\\
+  \frac{\frac1x+\frac1y+\frac1z}{3}&\ge\sqrt[3]{\frac1{xyz}}.
+\end{align*}
+将两个不等式相乘，得
+\[
+  \frac{(x+y+z)(\frac1x+\frac1y+\frac1z)}9
+  \ge\frac{\sqrt[3]{xyz}}{\sqrt[3]{xyz}}=1.
+\]
+两边同乘 $9$，就得到所求结论。\qedhere
+\end{solution}
+
+\begin{solution}{ineq-18}[证明对所有整数 $n\ge2$，都有 $\left(\dfrac{n+1}2\right)^n>n!$。]
+先将两边开 $n$ 次方，得到
+\[
+  \frac{n+1}2>\sqrt[n]{n!}.
+\]
+较小的一边是 $n$ 个数的乘积的 $n$ 次方根，这提示我们用均值不等式。对 $1,2,\ldots,n$ 这 $n$ 个数应用均值不等式，得到
+\[
+  \frac{1+2+\cdots+n}{n}>\sqrt[n]{1\cdot2\cdots n}=\sqrt[n]{n!}.
+\]
+（这是严格不等式，因为 $1,2,\ldots,n$ 并不全相等，所以不满足均值不等式的等号成立条件。）将左边化成不含省略号的式子，得
+\[
+  \frac{1+2+\cdots+n}{n}=\frac{n(n+1)/2}{n}=\frac{n+1}2.
+\]
+所以 $\frac{n+1}2>\sqrt[n]{n!}$。两边取 $n$ 次幂，即得所求。\qedhere
+\end{solution}
+
+\begin{solution}{ineq-19}
+较大的一边是和，较小的一边是积，这提示我们用均值不等式。然而，直接对左边的三个加项应用均值不等式，得到的几何平均数十分复杂。也可以从另一边入手，把 $xyz$ 看成 $x^3,y^3,z^3$ 的几何平均数，不过这样似乎也没什么帮助。
+
+\begin{concept}
+往往要先变形待证不等式，才能使用均值不等式这样的工具。试试因式分解、展开，或重新分组！
+\end{concept}
+
+这里的 $6$ 是个重要线索。把左边完全展开，恰好有 $6$ 项：
+\[
+  x^2+x^2y^2+y^2+y^2z^2+z^2+z^2x^2\ge6xyz.
+\]
+较大的一边现在是六项的和，较小的一边是乘积，因此正适合用均值不等式。六项都非负，所以由均值不等式，
+\begin{align*}
+  \frac{x^2+x^2y^2+y^2+y^2z^2+z^2+z^2x^2}{6}
+  &\ge\sqrt[6]{x^2\cdot x^2y^2\cdot y^2\cdot y^2z^2\cdot z^2\cdot z^2x^2}\\
+  &=\sqrt[6]{x^6y^6z^6}\\
+  &=xyz.
+\end{align*}
+两边同乘 $6$，便得到 $x^2+x^2y^2+y^2+y^2z^2+z^2+z^2x^2\ge6xyz$。
+
+还要找出何时等号成立。等号成立当且仅当 $x^2=x^2y^2=y^2=y^2z^2=z^2=z^2x^2$。因为 $x,y,z$ 都非负，且 $x^2=y^2=z^2$，故 $x=y=z$。再由 $x^2=x^4$ 得 $x=0$ 或 $x=1$。因此，等号只在 $(x,y,z)=(0,0,0)$ 或 $(1,1,1)$ 时成立。\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}
+设 $a,b,c\ge0$。证明 $a^2b+ab^2+a^2c+ac^2+b^2c+bc^2\ge6abc$。
+\end{exercise}
+
+\begin{exercise}
+证明若 $a,b,c$ 都为正，则 $\dfrac ab+\dfrac bc+\dfrac ca\ge3$。
+\end{exercise}
+
+\begin{exercise}
+求 $x,y$ 为正实数时 $xy+\dfrac2x+\dfrac4y$ 的最小值。
+\end{exercise}
+
+\begin{exercise}
+证明对任意正实数 $p,q,r,s$，都有
+\[
+  (p^2+p+1)(q^2+q+1)(r^2+r+1)(s^2+s+1)\ge81pqrs.
+\]
+\end{exercise}
+
+\begin{exercise}*
+证明对任意正实数 $a_1,a_2,\ldots,a_n$，都有
+\[
+  \frac{a_2+a_3}{a_1}+\frac{a_3+a_4}{a_2}+\cdots
+  +\frac{a_n+a_1}{a_{n-1}}+\frac{a_1+a_2}{a_n}\ge2n.
+\]
+\textbf{提示：}210
+\end{exercise}
+
+\begin{exercise}*
+已知 $a>b>0$，求 $a+\dfrac1{(a-b)b}$ 的最小值。\quad\textbf{提示：}345
+\end{exercise}

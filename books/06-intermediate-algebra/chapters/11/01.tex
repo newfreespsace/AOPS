@@ -1,3 +1,214 @@
-% 11.1 Brute Force
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 338–343 页（PDF 第 357–362 页）。
+要证明平方差恒等式 $x^2-y^2=(x-y)(x+y)$，直接展开右边即可：
+\[
+  (x-y)(x+y)=x(x+y)-y(x+y)=x^2+xy-xy-y^2=x^2-y^2.
+\]
+许多恒等式都可以照此证明，只是往往需要更繁复的代数运算。我们把这种方法叫作\textbf{直接展开法}。
 
+\Problems
+\begin{problem}{ident-01}
+证明 $(a+b+c)(a^2+b^2+c^2-ab-bc-ca)=a^3+b^3+c^3-3abc$。
+\end{problem}
+
+\begin{problem}{ident-02}
+\begin{problemparts}
+  \item 证明 $(a_1^2+a_2^2)(b_1^2+b_2^2)-(a_1b_1+a_2b_2)^2=(a_1b_2-a_2b_1)^2$。
+  \item 证明对任意实数 $a_1,a_2,b_1,b_2$，都有 $(a_1^2+a_2^2)(b_1^2+b_2^2)\ge(a_1b_1+a_2b_2)^2$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-03}
+\begin{problemparts}
+  \item 找出一个恒等式，把下列三个式子联系起来：
+  \[
+    x^2+y^2+z^2,\qquad \frac1{x^2}+\frac1{y^2}+\frac1{z^2},\qquad
+    \left(\frac xy+\frac yx\right)^2+\left(\frac yz+\frac zy\right)^2+\left(\frac zx+\frac xz\right)^2.
+  \]
+  \item 已知 $x^2+y^2+z^2=6$，且 $(\frac xy+\frac yx)^2+(\frac yz+\frac zy)^2+(\frac zx+\frac xz)^2=16.5$，求 $\frac1{x^2}+\frac1{y^2}+\frac1{z^2}$。\ProblemSource{Duke Math Meet}
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-04}
+本题要求不用计算器求出 $\sqrt{50\cdot51\cdot52\cdot53+1}$。\ProblemSource{MATHCOUNTS}
+\begin{problemparts}
+  \item 先试一试。计算 $\sqrt{1\cdot2\cdot3\cdot4+1}$、$\sqrt{2\cdot3\cdot4\cdot5+1}$、$\sqrt{3\cdot4\cdot5\cdot6+1}$ 和 $\sqrt{4\cdot5\cdot6\cdot7+1}$。你能猜出本题的答案吗？
+  \item 令 $x=50$，将所求的式子用 $x$ 表示。把被开方的式子记为 $f(x)$。$\deg f$ 是多少？
+  \item 若存在多项式 $g(x)$ 使 $(g(x))^2=f(x)$，那么 $\deg g$ 是多少？
+  \item 不用计算器求 $\sqrt{50\cdot51\cdot52\cdot53+1}$。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{ident-01}
+展开得
+\begin{align*}
+ &(a+b+c)(a^2+b^2+c^2-ab-bc-ca)\\
+ &\quad=a(a^2+b^2+c^2-ab-bc-ca)\\
+ &\qquad+b(a^2+b^2+c^2-ab-bc-ca)\\
+ &\qquad+c(a^2+b^2+c^2-ab-bc-ca)\\
+ &\quad=a^3+ab^2+ac^2-a^2b-abc-a^2c\\
+ &\qquad+a^2b+b^3+bc^2-ab^2-b^2c-abc\\
+ &\qquad+a^2c+b^2c+c^3-abc-bc^2-ac^2\\
+ &\quad=a^3+b^3+c^3-3abc.
+\end{align*}
+务必看清其余各项是怎样抵消的。\qedhere
+\end{solution}
+
+问题~\ref{prob:ident-01} 用不到什么特殊的技巧，只要仔细进行代数变形即可。
+
+\begin{concept}
+进行复杂的代数运算时，步骤要有条理，书写要整齐。
+\end{concept}
+
+\begin{solution}{ident-02}
+\begin{problemparts}
+  \item 我们有
+  \begin{align*}
+    &(a_1^2+a_2^2)(b_1^2+b_2^2)-(a_1b_1+a_2b_2)^2\\
+    &\quad=a_1^2b_1^2+a_1^2b_2^2+a_2^2b_1^2+a_2^2b_2^2-a_1^2b_1^2-2a_1a_2b_1b_2-a_2^2b_2^2\\
+    &\quad=a_1^2b_2^2-2a_1a_2b_1b_2+a_2^2b_1^2\\
+    &\quad=(a_1b_2-a_2b_1)^2.
+  \end{align*}
+  这再次说明，能认出二项式的完全平方很有用。
+  \item 由 (a) 的恒等式可知
+  \[
+    (a_1^2+a_2^2)(b_1^2+b_2^2)-(a_1b_1+a_2b_2)^2=(a_1b_2-a_2b_1)^2.
+  \]
+  因为 $a_1b_2-a_2b_1$ 是实数，故 $(a_1b_2-a_2b_1)^2\ge0$。结合上式得
+  \[
+    (a_1^2+a_2^2)(b_1^2+b_2^2)-(a_1b_1+a_2b_2)^2\ge0.
+  \]
+  两边加上 $(a_1b_1+a_2b_2)^2$，便得到所需的不等式
+  \[
+    (a_1^2+a_2^2)(b_1^2+b_2^2)\ge(a_1b_1+a_2b_2)^2.\qedhere
+  \]
+\end{problemparts}
+\end{solution}
+
+问题~\ref{prob:ident-02} (a) 中的恒等式是拉格朗日恒等式的一个特例。(b) 中的不等式是柯西–施瓦茨不等式的相应特例，我们将在第 12 章详细讨论。
+
+接下来两道题都要先找出恒等式，才能求出所给式子的值。
+
+\begin{solution}{ident-03}[已知 $x^2+y^2+z^2=6$，且 $(\frac xy+\frac yx)^2+(\frac yz+\frac zy)^2+(\frac zx+\frac xz)^2=16.5$，求 $\frac1{x^2}+\frac1{y^2}+\frac1{z^2}$。\ProblemSource{Duke Math Meet}]
+先展开第二个等式的左边，因为展开会产生平方和平方的倒数。得到
+\[
+  \frac{x^2}{y^2}+2+\frac{y^2}{x^2}+\frac{y^2}{z^2}+2+\frac{z^2}{y^2}
+  +\frac{z^2}{x^2}+2+\frac{x^2}{z^2}=16.5.
+\]
+我们希望把这个等式与第一个已知等式及所求的式子联系起来。左边看起来像是把第一个等式的左边 $x^2+y^2+z^2$ 与所求的 $\frac1{x^2}+\frac1{y^2}+\frac1{z^2}$ 相乘后得到的一部分。来看看这个乘积：
+\[
+  (x^2+y^2+z^2)\left(\frac1{x^2}+\frac1{y^2}+\frac1{z^2}\right)
+  =3+\frac{x^2}{y^2}+\frac{y^2}{x^2}+\frac{y^2}{z^2}+\frac{z^2}{y^2}+\frac{z^2}{x^2}+\frac{x^2}{z^2}.
+\]
+有了！这个恒等式里的许多式子我们都认识。已知 $x^2+y^2+z^2=6$，而右边等于 $3+10.5=13.5$。代入新的恒等式可得
+\[
+  6\left(\frac1{x^2}+\frac1{y^2}+\frac1{z^2}\right)=13.5,
+\]
+所以 $\frac1{x^2}+\frac1{y^2}+\frac1{z^2}=2.25$。\qedhere
+\end{solution}
+
+回想讨论韦达定理时，像 $x^2+y^2+z^2$ 和 $\frac1{x^2}+\frac1{y^2}+\frac1{z^2}$ 这样的式子称为\textbf{对称式}，因为互换其中任意两个变量，式子都不变。问题~\ref{prob:ident-03} 的解答体现了下面这一点。
+
+\begin{concept}
+我们常常可以用恒等式把对称式联系起来。
+\end{concept}
+
+从问题~\ref{prob:ident-03} 可以看出，有时需要临时推导出所用的恒等式。这些恒等式往往一眼看不出来，需要动手试一试，就像我们把 $x^2+y^2+z^2$ 与 $\frac1{x^2}+\frac1{y^2}+\frac1{z^2}$ 相乘那样。
+
+\begin{concept}
+一时看不出怎么做，就别光盯着题目看。动手试试！
+\end{concept}
+
+\begin{solution}{ident-04}[不用计算器求 $\sqrt{50\cdot51\cdot52\cdot53+1}$。\ProblemSource{MATHCOUNTS}]
+把这些数乘起来已经够麻烦了，再求平方根就更麻烦。我们找个巧一点的办法，先把问题简化，算几个数值较小的同类式子。
+
+\begin{concept}
+求一个含有大数的式子的值时，可以先计算用小数值构成的同类式子，摸一摸规律。
+\end{concept}
+
+算得
+\begin{align*}
+  \sqrt{0\cdot1\cdot2\cdot3+1}&=1,\\
+  \sqrt{1\cdot2\cdot3\cdot4+1}&=5,\\
+  \sqrt{2\cdot3\cdot4\cdot5+1}&=11,\\
+  \sqrt{3\cdot4\cdot5\cdot6+1}&=19.
+\end{align*}
+这里藏着一个规律。第二个结果比第一个大 $4$，第三个比第二个大 $6$，第四个比第三个大 $8$。可是，怎样证明这个规律一直成立呢？我们用 $x$ 替换 $\sqrt{50\cdot51\cdot52\cdot53+1}$ 中的 $50$，看看能否把所得式子的平方根求出来：
+\begin{align*}
+  &\sqrt{x(x+1)(x+2)(x+3)+1}\\
+  &\qquad=\sqrt{(x^2+x)(x^2+5x+6)+1}
+  =\sqrt{x^4+6x^3+11x^2+6x+1}.
+\end{align*}
+前面的几个例子使我们猜想，这个四次多项式是某个多项式的完全平方。若确实如此，那个多项式必为二次多项式。四次多项式的首项和末项是 $x^4$ 和 $1$，且系数全为正，因此猜测其平方根具有 $x^2+ax+1$ 的形式，其中 $a>0$。我们先看 $(x^2+ax+1)(x^2+ax+1)$ 展开后的 $x^3$ 项。它是 $2ax^3$，要等于 $6x^3$，就该取 $a=3$。检验得
+\[
+  (x^2+3x+1)^2=x^4+6x^3+11x^2+6x+1,
+\]
+所以
+\[
+  \sqrt{x(x+1)(x+2)(x+3)+1}=\sqrt{x^4+6x^3+11x^2+6x+1}=x^2+3x+1.
+\]
+令 $x=50$，得到 $\sqrt{50\cdot51\cdot52\cdot53+1}=50^2+3\cdot50+1=2651$。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}原文最后一条根式等式省略了取正的条件。对任意实数 $x$，根式等于 $|x^2+3x+1|$。取 $x=50$ 时，$x^2+3x+1$ 为正。\par}
+
+你也许在想，像下面这样的展开，能不能在脑子里完成，省去写满纸的中间步骤？
+\[
+  (x^2+y^2+z^2)\left(\frac1{x^2}+\frac1{y^2}+\frac1{z^2}\right)
+  =3+\frac{x^2}{y^2}+\frac{y^2}{x^2}+\frac{y^2}{z^2}+\frac{z^2}{y^2}+\frac{z^2}{x^2}+\frac{x^2}{z^2},
+\]
+以及
+\[
+  (x^2+3x+1)(x^2+3x+1)=x^4+6x^3+11x^2+6x+1.
+\]
+可以，不过得有条理。
+
+例如，再看看
+\[
+  (x^2+y^2+z^2)\left(\frac1{x^2}+\frac1{y^2}+\frac1{z^2}\right)
+  =3+\frac{x^2}{y^2}+\frac{y^2}{x^2}+\frac{y^2}{z^2}+\frac{z^2}{y^2}+\frac{z^2}{x^2}+\frac{x^2}{z^2}.
+\]
+展开左边时，相乘的两个式子各有 $3$ 项，所以展开式必有 $3\times3=9$ 项。每一项都是从 $x^2+y^2+z^2$ 和 $\frac1{x^2}+\frac1{y^2}+\frac1{z^2}$ 中各取一项相乘。因此，从 $x^2,y^2,z^2$ 里任选一个作分子，再任选一个作分母，得到的每个比值都在展开式里。其中三个比值等于 $1$，合起来便是右边的 $3$。其余的比值给出剩下的各项。令 $x=y=z=1$，可以迅速检验这个展开式。代入得 $(1+1+1)(1+1+1)=3+1+1+1+1+1+1$，确实成立。
+
+\begin{concept}
+恒等式必须对变量的所有允许取值都成立，因此可以选一些便于计算的数值代入，检验推导出的恒等式。
+\end{concept}
+
+展开 $(x^2+3x+1)(x^2+3x+1)$ 时，依次考虑各次幂对应的项。
+
+\begin{itemize}
+  \item $x^4$ 项只有一种来源，$(x^2)(x^2)=x^4$。
+  \item $x^3$ 项有两种来源，$(x^2)(3x)+(3x)(x^2)=6x^3$。
+  \item $x^2$ 项有三种来源，$(x^2)(1)+(3x)(3x)+(1)(x^2)=11x^2$。
+  \item $x$ 项有两种来源，$(3x)(1)+(1)(3x)=6x$。
+  \item 常数项只有一种来源，$(1)(1)=1$。
+\end{itemize}
+
+注意，在这五种情形中，我们一共列出了从两个式子各取一项所形成的 $9$ 个乘积。把五种情形合起来，得到
+\[
+  (x^2+3x+1)(x^2+3x+1)=x^4+6x^3+11x^2+6x+1.
+\]
+令 $x=1$，很快就能检验。左边为 $(5)(5)$，右边为 $1+6+11+6+1$，都等于 $25$，所以展开式通过了这次检验。
+
+\Exercises
+\begin{exercise}
+证明对任意 $a,b,c$，都有 $a^2(b-c)+b^2(c-a)+c^2(a-b)=bc(b-c)+ca(c-a)+ab(a-b)$。
+\end{exercise}
+
+\begin{exercise}
+证明对任意 $x,y$，都有 $2(x-y)^2-3x^2+3xy=(y-x)(x+2y)$。
+\end{exercise}
+
+\begin{exercise}
+观察下列等式：
+\begin{align*}
+  1^2+2^2+2^2&=3^2,\\
+  2^2+3^2+6^2&=7^2,\\
+  3^2+4^2+12^2&=13^2,\\
+  4^2+5^2+20^2&=21^2.
+\end{align*}
+根据这些例子写出一个一元恒等式，并加以证明。
+\end{exercise}
+
+\begin{exercise}
+若 $xyz=x+y+z=\dfrac1x+\dfrac1y+\dfrac1z=8$，求 $\left(x-\dfrac1y\right)\left(y-\dfrac1z\right)\left(z-\dfrac1x\right)$。
+\end{exercise}

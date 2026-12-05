@@ -1,11 +1,25 @@
-% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
-\AlgebraChapter{Identities, Manipulations, and Induction}
+\begingroup
+\AlgebraChineseLabels
+\tcbset{algebra box/.append style={unbreakable}}
+\input{figures/ch11/dominoes}
+\newenvironment{identityproof}{%
+  \begin{algebracallout}[width=\linewidth]{证明：}{%
+    \draw (7,-8) rectangle (14,-1);
+    \draw (8,-4.5) -- (10,-7) -- (15,0);
+  }%
+}{\end{algebracallout}}
+\input{figures/ch11/banner}
+\makeatletter
+\let\algebra@chaptergrid\IdentitiesBanner
+\makeatother
+\AlgebraChapter[][科学就是在相距最远的事物中发现相似和相同之处。\enspace\textup{——拉尔夫·沃尔多·爱默生}]{恒等式、代数变形与数学归纳法}
 \input{chapters/11/00-introduction}
 
-\AlgebraSection{Brute Force}{chapters/11/01}
-\AlgebraSection{Ratios}{chapters/11/02}
-\AlgebraSection{Induction}{chapters/11/03}
-\AlgebraSection{Binomial Theorem}{chapters/11/04}
-\AlgebraSection{Summary}{chapters/11/05}
+\AlgebraSection{直接展开法}{chapters/11/01}
+\AlgebraSection{比例变形}{chapters/11/02}
+\AlgebraSection{数学归纳法}{chapters/11/03}
+\AlgebraSection{二项式定理}{chapters/11/04}
+\AlgebraSection{小结}{chapters/11/05}
 
 \input{chapters/11/chapter-end}
+\endgroup

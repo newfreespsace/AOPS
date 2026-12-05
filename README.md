@@ -14,17 +14,29 @@ latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 
 第 05 册 *Introduction to Number Theory* 已有[编译入口](books/05-introduction-to-number-theory/main.tex)，可在开始翻译时按原书目录添加章、节。项目使用 TeX Live 中的 CTeX、Fandol 和 TeX Gyre 字体，可直接排版中文、英文和数学公式。
 
-## 预览当前章
+## 生成第 06 册英文原版对照稿
 
-在 VS Code 打开一个节文件或章内插图的 TikZ 源码，运行默认构建任务 **预览当前章**（macOS 上按 `⇧⌘B`）。从任务终端打开它给出的 PDF 路径。任务运行期间，保存本章或其插图会自动更新预览。切换章时，先用 **Tasks: Terminate Task** 停止当前任务，再从新章启动。
+对照稿收录已译的第 2–12 章和篇前的 Rule 110 说明。题名页、目录及 Rule 110 说明使用项目模板，说明里的网格和示意图由中英文版共用。正文保留英文原书的扫描页、公式、题图与印刷页码，叠加本地 OCR 文字层以便检索。OCR 原始文本按章保存在本册的 `source/ocr/`，供逐页校对和录入英文 LaTeX 时使用。
 
-也可以在项目根目录用 Python 3 编译一次。加 `--watch` 可在终端持续预览。
+本地准备 Python 3.11 或更新版本、`pypdf`、`pypdfium2`、带 `eng` 语言数据的 Tesseract，以及与中文稿相同的 XeLaTeX 环境。从项目根目录运行下列命令。
 
 ```sh
-python3 scripts/preview_chapter.py books/06-intermediate-algebra/chapters/03/04.tex
+python3 scripts/build_english_excerpt.py
 ```
 
-预览输出在本册的 `build/preview/03/preview.pdf`。章号按目录设置，起始页取上次全册编译的目录页码，没有对应记录时从第 1 页开始。需要核对全书目录、跨章引用或最终页码时，打开本册 `main.tex` 并在 VS Code 运行 **LaTeX Workshop: Build LaTeX project**，或使用上面的全册编译命令。
+输出为 [第 06 册 build/main-en.pdf](books/06-intermediate-algebra/build/main-en.pdf)。下次构建会重用同一原书 PDF 的 OCR 缓存。
+
+## 预览当前节或章
+
+在 VS Code 打开 `chapters/NN/SS.tex` 节文件，运行默认构建任务 **预览当前节**（macOS 上按 `⇧⌘B`）。编译成功后，PDF 会在系统默认的阅读器中打开。任务运行期间，保存该节或它用到的插图会重新生成 PDF。切换预览时，先用 **Tasks: Terminate Task** 停止当前任务，再从新文件启动。需要看章导言、章末题组或整章时，通过 **Tasks: Run Task** 选择 **预览当前章**，也可从本章的 TikZ 源码启动该任务。
+
+也可以在项目根目录用 Python 3 编译一次。加 `--watch` 会打开 PDF 并持续编译。
+
+```sh
+python3 scripts/preview_chapter.py --section books/06-intermediate-algebra/chapters/03/04.tex
+```
+
+单节预览输出在本册的 `build/preview/03/04/preview.pdf`，沿用节标题、题号和插图。省略 `--section` 可编译整章，输出到 `build/preview/03/preview.pdf`。起始页取上次全册编译的目录页码，没有对应记录时从第 1 页开始。跨节引用和页间衔接用按章预览核对。全书目录、跨章引用和最终页码用本册 `main.tex` 核对，可在 VS Code 运行 **LaTeX Workshop: Build LaTeX project**，或使用上面的全册编译命令。
 
 ## 在 GitHub 编译和发布
 

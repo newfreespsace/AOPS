@@ -1,3 +1,242 @@
-% 12.2 The Trivial Inequality
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 378–384 页（PDF 第 397–403 页）。
+本书前面已经多次用到一个事实，任意实数的平方都是非负数。这个事实简单得几乎不言而喻。
 
+\begin{important}
+\textbf{平方非负性}是指，若 $x$ 是实数，则 $x^2\ge0$。等号成立当且仅当 $x=0$。
+\end{important}
+
+上面第二句话看似简单，却很重要。我们把非严格不等式中使等号成立的条件叫作这个不等式的\textbf{等号成立条件}。别忽略它，后面会看到它对解题很有帮助。
+
+在讨论二次函数的最大值和最小值时，我们已经看出平方非负性颇有用处。它还远不只适用于二次式。本章余下部分和第 18 章要学的许多不等式，都以它为基础。
+
+\Problems
+\begin{problem}{ineq-07}
+证明对所有实数 $x$，都有 $\dfrac{x^2+2}{\sqrt{x^2+1}}\ge2$。
+\end{problem}
+
+\begin{problem}{ineq-08}
+本题要证明，若 $x,y$ 都为正，则 $\dfrac1x+\dfrac1y\ge\dfrac4{x+y}$。
+\begin{problemparts}
+  \item 变形待证不等式，得到一个等价的平方非负式。
+  \item 将 (a) 的步骤反过来，证明待证不等式。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-09}
+\begin{problemparts}
+  \item 证明对任意实数 $a,b$，都有 $a^2+b^2\ge2ab$。何时等号成立？
+  \item 证明对任意实数 $a,b,c$，都有 $a^2+b^2+c^2\ge ab+ac+bc$。何时等号成立？
+  \item 证明对任意实数 $a,b,c$，都有 $a^4+b^4+c^4\ge abc(a+b+c)$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-10}
+设 $a,b$ 为正实数。证明 $\dfrac{b}{a^2}+\dfrac{a}{b^2}\ge\dfrac1a+\dfrac1b$。
+\end{problem}
+
+\begin{problem}{ineq-11}
+本题要求出所有满足 $(4x^2+4x+3)(y^2-6y+13)=8$ 的实数有序对 $(x,y)$。
+\begin{problemparts}
+  \item 对两个二次式分别配方。
+  \item 解这道题。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{ineq-07}
+照例先倒推。两边同乘 $\sqrt{x^2+1}$ 去掉分母，得 $x^2+2\ge2\sqrt{x^2+1}$。对所有实数 $x$，都有 $x^2\ge0$，所以上式两边均为正。两边平方，得
+\[
+  x^4+4x^2+4\ge4(x^2+1).
+\]
+移项得 $x^4\ge0$。由平方非负性，这总是成立的。
+
+现在可以写出证明。
+
+\begin{inequalityproof}
+因为 $x$ 是实数，由平方非负性，$(x^2)^2\ge0$，即 $x^4\ge0$。两边加上 $4x^2+4$，得
+\[
+  x^4+4x^2+4\ge4(x^2+1),
+\]
+即 $(x^2+2)^2\ge4(x^2+1)$。因为 $x^2\ge0$，所以 $x^2+2$ 和 $x^2+1$ 都为正。将 $(x^2+2)^2\ge4(x^2+1)$ 两边开平方，得 $x^2+2\ge2\sqrt{x^2+1}$。两边同除以 $\sqrt{x^2+1}$，便得到
+\[
+  \frac{x^2+2}{\sqrt{x^2+1}}\ge2,
+\]
+对所有实数 $x$ 都成立。
+\end{inequalityproof}
+\end{solution}
+
+虽然平方非负性用一个变量表述，但用来处理多变量不等式也很有力。
+
+\begin{solution}{ineq-08}[证明若 $x,y$ 都为正，则 $\dfrac1x+\dfrac1y\ge\dfrac4{x+y}$。]
+还是倒推。因为 $x,y$ 为正，待证不等式两边同乘 $xy(x+y)$ 去掉分母，得
+\[
+  y(x+y)+x(x+y)\ge4xy.
+\]
+化简得 $x^2-2xy+y^2\ge0$。将左边因式分解，得到 $(x-y)^2\ge0$，由平方非负性可知它成立。现在可以按正向写解答。
+
+\begin{inequalityproof}
+由平方非负性，$(x-y)^2\ge0$。展开左边，得 $x^2-2xy+y^2\ge0$。两边加 $4xy$，得 $x^2+xy+y^2+xy\ge4xy$。提取左边的公因式，得到 $x(x+y)+y(x+y)\ge4xy$。因为 $x,y$ 为正，可以将两边同除以 $xy(x+y)$，得到
+\[
+  \frac1x+\frac1y\ge\frac4{x+y}.
+\]
+\end{inequalityproof}
+\end{solution}
+
+在本章余下的许多题目里，我们用倒推找到解法后，就不再给出正向解答了。每做完一道这样的题，你都应该试着合上书，自己写出正向解答。
+
+\begin{solution}{ineq-09}
+\begin{problemparts}
+  \item 将待证不等式移项，得 $a^2-2ab+b^2\ge0$。认出 $a^2-2ab+b^2=(a-b)^2$，就知道原不等式是平方非负性的一个例子。等号成立当且仅当 $(a-b)^2=0$，也就是 $a=b$。
+  \item 将待证不等式移项，得
+  \[
+    a^2+b^2+c^2-ab-ac-bc\ge0.
+  \]
+  左边不是一个完全平方，也不容易因式分解。不过其中有些项看着眼熟。$a^2,b^2,ab$ 应该让你想起刚刚推出的不等式 $a^2+b^2\ge2ab$。
+
+  \begin{concept}
+  遇到一道题时，试着把整道题或其中一部分同已经会解的题联系起来。
+  \end{concept}
+
+  注意 $a^2+b^2+c^2-ab-ac-bc$ 是对称式。因此，不妨对变量的每一对都写出 $a^2+b^2\ge2ab$ 形式的不等式：
+  \begin{align*}
+    a^2+b^2&\ge2ab,\\
+    a^2+c^2&\ge2ac,\\
+    b^2+c^2&\ge2bc.
+  \end{align*}
+  将三个不等式相加，较大的一边便是我们想要的平方和的两倍：
+  \[
+    2a^2+2b^2+2c^2\ge2ab+2ac+2bc.
+  \]
+  两边除以 $2$，就得到所求的不等式 $a^2+b^2+c^2\ge ab+ac+bc$。
+
+  要取等号，相加的三个不等式必须同时取等号。这个条件等价于 $a=b=c$。
+
+  \begin{concept}
+  有时可以先证明几个较简单的不等式，再将它们组合起来，得到复杂的那个不等式。
+  \end{concept}
+  \item 我们刚证明了一个涉及平方和的不等式。$a^4+b^4+c^4$ 也是一个平方和。在
+  \begin{equation}\label{eq:ineq-three-squares}
+    x^2+y^2+z^2\ge xy+yz+zx
+  \end{equation}
+  中令 $x=a^2,y=b^2,z=c^2$，得
+  \begin{equation}\label{eq:ineq-fourth-powers}
+    a^4+b^4+c^4\ge a^2b^2+b^2c^2+c^2a^2.
+  \end{equation}
+  还差一步。如果能证明式~\eqref{eq:ineq-fourth-powers} 的右边不小于 $abc(a+b+c)$，就得到了所求不等式。式~\eqref{eq:ineq-fourth-powers} 的右边也是三个平方的和。在式~\eqref{eq:ineq-three-squares} 中令 $x=ab,y=bc,z=ca$，得到
+  \[
+    a^2b^2+b^2c^2+c^2a^2\ge ab^2c+abc^2+a^2bc.
+  \]
+  成功了！将右边因式分解，得
+  \begin{equation}\label{eq:ineq-square-products}
+    a^2b^2+b^2c^2+c^2a^2\ge abc(a+b+c).
+  \end{equation}
+  结合式~\eqref{eq:ineq-fourth-powers} 和式~\eqref{eq:ineq-square-products}，得到
+  $a^4+b^4+c^4\ge a^2b^2+b^2c^2+c^2a^2\ge abc(a+b+c)$。\qedhere
+\end{problemparts}
+\end{solution}
+
+(b) 和 (c) 的解答表明，可以在已经证明的不等式的基础上，证明更复杂的不等式。先看 (b)。我们发现，待证式较大的一边和 (a) 中不等式较大的一边相似，较小的一边也同样相似。于是将 (a) 的结论用三次，所得不等式相加，就证明了 (b)。
+
+\begin{concept}
+一个不等式一经证明，就成了证明其他不等式的工具，正如可以用已证恒等式寻找新的恒等式。
+\end{concept}
+
+从 (b) 到 (c)，我们先看出 (c) 的待证式与 (b) 的不等式较大的一边具有相同的形式，都是三个平方的和。于是对 $a^4+b^4+c^4$ 应用 (b)。注意，我们这里先试了一步，甚至还没考虑较小的一边。
+
+\begin{concept}
+处理较复杂的不等式时，常可以先盯住一边，设法把它化成某个式子或与某个式子比较，再证明那个式子不小于待证式较小的一边。
+\end{concept}
+
+换句话说，要证明 $P\ge R$，有时可以先找一个式子 $Q$，使我们能证明 $P\ge Q$，再试着证明 $Q\ge R$，这样就有 $P\ge Q\ge R$。上面就是先证明 $a^4+b^4+c^4\ge a^2b^2+b^2c^2+c^2a^2$，再证明 $a^2b^2+b^2c^2+c^2a^2\ge abc(a+b+c)$，于是得到 $a^4+b^4+c^4\ge abc(a+b+c)$。
+
+\begin{sidenote}
+有个古老的传说。一名男子立下遗嘱，将一群骆驼留给三个孩子。老大分 $\frac12$，老二分 $\frac13$，老三分 $\frac19$。可骆驼只有 $17$ 头，孩子们不知道该怎么分，就去请教聪明的叔叔。叔叔说：「我借给你们一头神奇的骆驼，帮你们分。分完以后，得把它还给我。」
+
+加上这头神奇的骆驼，一共有 $18$ 头。老大取了其中的 $\frac12$，即 $9$ 头。老二取了 $\frac13$，即 $6$ 头。老三取了 $\frac19$，即 $2$ 头。三人一共取走 $9+6+2=17$ 头，把余下的第 $18$ 头，也就是那头神奇的骆驼，还给了聪明的叔叔。
+\end{sidenote}
+
+中间式 $a^2b^2+b^2c^2+c^2a^2$ 就是我们的「神奇骆驼」。它在题目和最后的结果中都没出现，却是从起点走到终点的关键一步。
+
+\begin{concept}
+留意这样的「神奇骆驼」。
+\end{concept}
+
+\begin{solution}{ineq-10}
+首先两边同乘 $a^2b^2$，消去分母，得
+\[
+  a^3+b^3\ge a^2b+ab^2.
+\]
+现在把所有项移到同一边，再试着因式分解。移项得 $a^3-a^2b-ab^2+b^3\ge0$。从左边的前两项提取 $a^2$，从后两项提取 $b^2$，得
+\begin{align*}
+  a^3-a^2b-ab^2+b^3
+  &=a^2(a-b)+b^2(-a+b)=a^2(a-b)-b^2(a-b)\\
+  &=(a^2-b^2)(a-b)=(a-b)^2(a+b).
+\end{align*}
+所以现在要证的是 $(a-b)^2(a+b)\ge0$。解题路线清楚了。
+
+由 $a>0$ 且 $b>0$ 知 $a+b>0$。由平方非负性，$(a-b)^2\ge0$。两式相乘得 $(a-b)^2(a+b)\ge0$，再将上面的步骤反过来，就得到待证不等式。\qedhere
+\end{solution}
+
+\begin{concept}
+许多不等式问题，实质上是代数变形和因式分解问题。
+\end{concept}
+
+\begin{solution}{ineq-11}[求所有满足 $(4x^2+4x+3)(y^2-6y+13)=8$ 的实数有序对 $(x,y)$。]
+我们当然不想展开两个二次式的乘积，先找找还有什么方法可以处理它们。
+
+\begin{concept}
+碰到含二次式的题目而无从下手时，试试配方。
+\end{concept}
+
+我们熟悉完全平方的性质，所以给两个二次式配方。所得方程为
+\[
+  \bigl((2x+1)^2+2\bigr)\bigl((y-3)^2+4\bigr)=8.
+\]
+由平方非负性，$(2x+1)^2\ge0$ 且 $(y-3)^2\ge0$，因此
+\begin{align*}
+  (2x+1)^2+2&\ge2,\\
+  (y-3)^2+4&\ge4.
+\end{align*}
+将这两个不等式相乘，得到一个很像原方程的不等式：
+\begin{equation}\label{eq:ineq-quadratic-product}
+  \bigl((2x+1)^2+2\bigr)\bigl((y-3)^2+4\bigr)\ge8.
+\end{equation}
+这个不等式对所有实数 $x,y$ 都成立。要使式~\eqref{eq:ineq-quadratic-product} 取等号，相乘的两个不等式都必须取等号。也就是说，只有当 $(2x+1)^2=(y-3)^2=0$ 时才取等号。因此，$\bigl((2x+1)^2+2\bigr)\bigl((y-3)^2+4\bigr)=8$ 当且仅当 $(x,y)=(-\frac12,3)$。\qedhere
+\end{solution}
+
+\begin{concept}
+有些方程可以视为某个非严格不等式取等号的情形。利用不等式的等号成立条件，就可以解出这个方程。
+\end{concept}
+
+\Exercises
+\begin{exercise}
+证明对任意实数 $x$，都有 $x^2+x+1\ge3x$。
+\end{exercise}
+
+\begin{exercise}
+证明对任意实数 $a,b$，都有 $(a^2+1)(b^2+1)\ge(ab+1)^2$。
+\end{exercise}
+
+\begin{exercise}
+我们要证明若 $a>b$，则 $a^3+a^2b\ge b^3+ab^2$。
+\begin{problemparts}
+  \item 下面的解答错在哪里？「由 $a>b$ 得 $a^2>b^2$。两边同乘 $a+b$，得 $a^3+a^2b>b^3+ab^2$。所以 $a^3+a^2b\ge b^3+ab^2$，正是所求。」
+  \item 证明若 $a>b$，则 $a^3+a^2b\ge b^3+ab^2$。何时等号成立？
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+证明对任意非零的 $x,y,z$，都有
+\[
+  x^2+y^2+z^2+\frac1{x^2}+\frac1{y^2}+\frac1{z^2}
+  \ge2\left(\frac xy+\frac yz+\frac zx\right).
+\]
+\textbf{提示：}186
+\end{exercise}
+
+\begin{exercise}*
+证明若 $a,b$ 为非负实数，则 $(a^7+b^7)(a^2+b^2)\ge(a^5+b^5)(a^4+b^4)$。\quad\textbf{提示：}212
+\end{exercise}
+
+\begin{exercise}*
+证明对任意实数 $x,y,z$，都有 $\dfrac{x^2}{4}+y^2+z^2\ge xy-xz+2yz$。\quad\textbf{提示：}189
+\end{exercise}

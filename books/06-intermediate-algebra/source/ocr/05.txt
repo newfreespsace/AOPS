@@ -1,0 +1,3294 @@
+Chapter 5: Conics
+Local OCR transcription for reference.
+
+--- Printed page 106 | Source PDF page 125 ---
+
+CUARTER 5. CONICS _ _ a
+
+T
+pt
+}
+|
+
+}-
+
+i
+
+-
+T
+
+i
+]
+
+CHAPTER 1
+
+Conics
+
+A locus is a collection of points that satisfy specific criteria. For example, the locus of points on the
+Cartesian plane that satisfy the equation x = y is a line, and the locus of points in a plane that are 2 units
+from a given point P is a circle with radius 2. In this chapter, we explore some special loci (“loci” is the
+plural of “locus”), and we discuss equations whose graphs on the Cartesian plane produce these loci.
+
+The loci we study in this chapter are collectively called conic sections, or conics for short. The
+diagrams below illustrate why. In each diagram, a plane intersects a pair of congruent cones that share
+a vertex and axis, but open in opposite directions.
+
+e
+
+If the plane is parallel to a line on the surface of the cones such that the line is not in the plane, then
+the intersection of the plane and the cones forms a shape called a parabola. If the plane is perpendicular
+to the axis, then we get a circle. If it intersects one cone in a closed curve, we have an ellipse. Finally,
+we produce a hyperbola when the plane intersects both cones as in the final diagram.
+
+Sidenote: What happens when the plane passes through the vertex of the cones?
+4
+
+106
+
+--- Printed page 107 | Source PDF page 126 ---
+
+5.1. PARABOLAS
+
+In this chapter, we'll learn definitions of the conic sections, and the important points, lines, and
+segments associated with each type of conic section. We'll use these definitions to create general
+formulas that can be used to solve specific problems, and we'll also learn how to use our definitions to
+tackle some problems without resorting to formulas.
+
+The many formulas we will prove are not very important, so you shouldn’t feel the need to memorize
+them all. You can usually just look them up when you need them.
+
+As stated in the introduction to this text on page iii, the details of this chapter are not as important as
+those presented in most of the other chapters of this book. The two main items you should learn from
+this chapter are the importance of using completing the square to work with quadratic expressions, and
+a qualitative understanding of equations whose graphs are conic sections.
+
+5.1 Parabolas
+
+Geometrically speaking, a parabola is the locus of points in a plane that are equidistant from a given line
+and a point not on the line. The line is called the directrix of the parabola and the point is the parabola’s
+focus.
+
+The solid curve at right is a parabola. The dashed horizontal line below
+the parabola is the parabola’s directrix and point F “inside” the parabola N,
+is its focus. The line through the focus perpendicular to the directrix is the
+parabola’s axis of symmetry. As the name indicates (and we’ll prove in
+the first problem below), a parabola is symmetric about its axisofsymme- = re £
+try. The point where the axis intersects the parabola is the vertex of the ~
+parabola. As shown at right, the vertex of an upward-opening parabola '
+with a horizontal directrix is the bottommost point of the parabola.
+
+-- --e---p
+>
+
+You may already know that the graph of a quadratic produces a parabola.
+In this section, we learn how our geometric definition of a parabola produces a quadratic equation.
+
+Problem 5.1: In the diagram, F is the focus of the parabola, P is on the
+parabola, f is the directrix, and Q is the foot of the altitude from P to ¢.
+Line k passes through the focus and is perpendicular to the directrix. In
+this problem, we prove that the parabola is symmetric about line k.
+
+Let P’ be the image of P upon reflection over the line k. Our goal is to
+show that P” is also on the parabola.
+
+| (a) Explain why PQ = PF.
+| (b) Explain why P’F = PF.
+
+(c) Explain why the distance from P’ to ¢ equals PQ.
+
+(d) Explain why P’ is on the parabola. Why does this mean that the parabola is symmetric about
+line k?
+
+--- Printed page 108 | Source PDF page 127 ---
+
+CHAPTER 5. CONICS
+
+Problem 5.2: Show that the vertex of a parabola is the midpoint of the segment that connects the focus
+of the parabola to the point where the parabola’s axis of symmetry intersects the parabola’s directrix
+
+Problem 5.3: Suppose a parabola on the Cartesian plane has focus (0, f) and vertex (0,0), where f > 0.
+(a) First, we show that the equation whose graph is this parabola can be written in the form y = 41",
+where a = 1/(4f).
+
+(i) Find the equation whose graph is the directrix of the parabola.
+
+| (ii) Suppose that (x, y) is a point on the parabola. In terms of x, y, and ft, how far is the point
+(x, y) from the focus? How far is the point from the directrix?
+
+(iii) Because (x, y) is on the parabola, what must be true about the two distances you found in
+part (ii)?
+
+(iv) Find an equation that must be satisfied by x and y. Show that your equation can be written
+in the form y = ax’, where a = 1/(4t). Does the same equation result if t < 0?
+
+(b) Leta be a nonzero constant. Find the focus and directrix of the graph of y = ax? in terms of a.
+| (c) Graph the equation y = ax’ for several values of a. How does the value of a affect the graph?
+
+'Problem 5.4:
+' (a) Find an equation whose graph is a parabola with vertex (0,0) and focus (0, 2).
+
+(b) Suppose we wish to find an equation whose graph is a parabola with vertex (—6,3) and focus
+(—6,5). How can we use our answer to part (a) to quickly find the desired equation?
+
+(c) Use the strategy trom part (b) and your final equation trom Problem 5.3 to find an equation
+whose graph is a parabola with vertex (h,k) and focus (i,k + f).
+
+(d) Find the vertex, focus, axis of symmetry, and directrix of the graph of y = a(x — h)* +k, where a,
+h, and k are constants, and a # 0.
+
+| Problem 5.5: Graph the equations y = (x + 2)? +3. and x = (y + 2) +3.
+
+‘Problem 5.6:
+(a) A parabola has vertex (—2,5) and directrix y = §. Find an equation whose graph is this parabola,
+
+and graph the parabola.
+(b) Find an equation whose graph is a parabola with vertex (4,—-1) and focus (0,—1), and graph the
+parabola.
+
+Problem 5.7:
+(a) Find the vertex and axis of symmetry of the graph of 7 - 8y + x = 2.
+
+(b) Find the vertex and axis of symmetry of the graph of 2x7 + 14x - y = 1.
+
+Problem 5.1: Prove that a parabola is symmetnic about the line through its focus that is perpendicular
+to its directrix. In other words, show why this line earns the name “axis of symmetry.’
+
+= t S
+
+108
+
+--- Printed page 109 | Source PDF page 128 ---
+
+5.1. PARABOLAS
+
+Solution for Problem 5.1: We let € be the directrix, F be the focus, P be a point
+on the parabola, and k be the line through F perpendicular to f. To show
+that k is a line of symmetry of the parabola, we consider the reflection of P
+over k, which we call point P’. We wish to show that P’ is on the parabola.
+
+To show that P’ is on the parabola, we must show that it is just as
+far from ¢ as it is from F. Since P is on the parabola, we already know
+that PF = PQ, where Q is the foot of the altitude from P to ¢ (so PQ is the
+distance from P to é). Because P’ is the image of P upon reflection over k, and F is its own image upon
+this reflection, we have P’F = PF. Meanwhile, because PQ is parallel to k, the image of PQ, which is
+PQ’, is parallel to both k and PQ. Since PQ 1 ¢ and PQ || P’Q’, we know that P’O’ 1 ¢ as well. This
+means that P’Q’ is the distance from P’ to €. Since P’Q’ is the image of PQ upon reflection over k, we
+have P’Q’ = PQ. Finally, because PF = PQ, PF = P’F, and PQ = P’Q', we have P’F = P’Q’. So, P’ is
+equidistant from F and from ¢, which means that P’ is on the parabola. Therefore, the image of each
+point on the parabola upon reflection over k is also on the parabola, which means that k is a line of
+symmetry of the parabola.
+
+This is why the line through the focus of a parabola that is perpendicular to the directrix is called
+the axis of symmetry. 0
+
+Problem 5.2: Show that the vertex of a parabola is the midpoint of the segment that connects the |
+focus of the parabola to the point where the parabola’s axis of symmetry intersects the parabola’s
+
+MawaneuERSES a < Pucaiens en SRS ET Rec SI Ut RS ST SS ERE Te ae + CEE tee
+
+Solution for Problem 5.2: Let V be the point where the axis intersects the
+parabola, and let Z be the point where the axis meet the directrix. Because
+the axis is perpendicular to the directrix, VZ is perpendicular to the directrix.
+Therefore, VZ is the distance between the vertex and the directrix. Since V
+is on the parabola, it is equidistant from the focus and the directrix. Letting
+the focus be F, we therefore have VF = VZ. Because F, V, and Z are different
+points on the same line such that VF = VZ, point V is the midpoint of FZ,
+as desired. 0
+
+o> --@--—b
+
+ry
+'
+'
+'
+'
+
+1
+in
+'
+,
+
+~~
+>
+
+Problem 5.3: Suppose a parabola on the Cartesian plane has focus (0, f) and vertex (0,0), where t # 0.
+
+(a) Let (x, y) be a point on the parabola. Find an equation that must be satisfied by x and y. Show
+that your equation can be written in the form y = ax”, where a = 1/(4¢). .
+
+(b) Let a be a nonzero constant. Find the vertex, focus, and directrix of the graph of y = ax? in |
+terms of a.
+(c) Graph the equation y = ax? for several values of a. How does the value of a affect the graph?
+
+4
+
+Solution for Problem 5,3:
+
+(a) We'll first tackle the case in which t > 0. The axis of symmetry of a parabola passes through the
+vertex and the focus. Since the vertex and focus are both on the y-axis, the axis of symmetry of
+this parabola is vertical. The axis of symmetry and directrix of a parabola are perpendicular, so
+the directrix, which we'll call , is horizontal. Moreover, the vertex of a parabola is equidistant
+
+109
+
+--- Printed page 110 | Source PDF page 129 ---
+
+CHAPTER 5. CONICS
+
+(b)
+
+from the focus and the directrix. So, because the vertex is t below the focus, the directrix is t below
+the vertex. This means that the directrix is the graph of y = +t.
+
+Let point P be on the parabola, where P = (x, y). Let the y
+focus be point F and the directrix be line . By the definition
+of a parabola, the length of PF equals the distance from P (x,y)
+
+to ¢. We let Q be the foot of the altitude from P to ¢, so PQ
+is the distance from P to €. Qh.
+
+The distance formula gives us PF = y(x - 0)? + (y - fy.
+
+P and F cannot be on opposite sides of ¢, since this ‘vould
+force PF to be greater than the distance from P to ¢. Therefore, P is above ¢, as shown, so y > ~!
+and the distance PQ is y -— (-t) = y +t. This distance must equal PF, so we have
+
+Vx-0F + (y-t? = y +t.
+
+We square both sides to get rid of the radical, and we have x + (y ~ f) = (y + #)’. Subtracting
+(y — t)? from both sides gives
+
+(x, —t)
+
+e=(ytt?=(y-1) = 4ty.
+Solving this equation for y gives y = 7x".
+
+If t < 0, then the focus is below the directrix, as shown (x, -t) y= -t
+at right. The distance from P = (x, y) to f is -t — y, but PF
+equals the same expression as before, so we have
+
+y(x- 0? + (yt? =-t-y.
+
+Because (-t — y)* = (y + #)’, squaring this equation leads
+to the same equation as the one we found for t > 0.
+
+We could have knocked off both cases at once by noting that in either case, the distance from P
+to ¢ is |y — (-t)|. This expression equals |y + #|, and it must equal PF, so we have
+
+yee - 0)? + (y-t? = ly + tl.
+
+Squaring both sides gives (x0)? +(y—t)? = (ly +t/)2. We have (|y+#\)* = (y+), because ((z))* = 2
+for all z, so (x - 0" + (y- t)? = (y + t)’, as before.
+
+We can reverse our steps in Problem 5.3 to show that the graph of any equation of the form
+y= $x, where ¢ is a nonzero constant, is a parabola with vertex (0,0), focus (0, t), and directrix
+y= *,
+
+We just found that a parabola with ‘om (0,0), focus (0,£), and directrix y = -t is the graph of
+the equation y= = 42°. If we leta = 4, then this equation is y = ax’. Solving a = % for ¢ in terms
+
+of a gives t = 4. The vertex is still just (0,0), but using this expression for t allows | us to write the
+focus as (0, ¢) al the directrix as y = —}.
+
+110
+
+--- Printed page 111 | Source PDF page 130 ---
+
+5.1. PARABOLAS
+
+0
+
+(c) Below are graphs of y = ax? fora = 5,a = 1/5, and a = -1/5.
+
+" , y
+
+y = 5x7
+y=2x7/5
+
+ad ¢ an
+
+* * \ y=-?/F
+| \
+
+These three graphs give us a good idea how the coefficient of x? affects the graph of the quadratic.
+The most striking difference is that the graph of y = —x*/5 opens downward, while our other
+two graphs open upward. This suggests that whenever the coefficient of x? is negative, the graph
+opens downward, and when this coefficient is positive, the graph opens upward.
+
+We can see why this is true by considering very large values of x. When x gets very large and
+y = x7/5, then y becomes a large positive number. When x gets very large and y = —x*/5, then y
+becomes much less than 0.
+
+The coefficient of x? also affects the width of the parabola. y = 5x y=x
+The graph of y = 5x* is much narrower than that of y = x, Ny
+which is narrower than that of y = x2/5. To see this effect
+more clearly, consider the graphs of y = 5x”, y = x’, and
+y = x*/5 all on the same Cartesian plane at right.
+
+Another feature we note from these graphs is that we have
+an algebraic explanation for why a parabola is symmetric y= 2/5
+about its axis. Focusing on the graph of y = x”, we see that
+for every point (x, x*) on the graph with x # 0, there is a point
+(-x,x?) also on the graph. The point (—x, x*) is the reflection ‘
+of the point (x, x*) over the y-axis, so the parabola is symmetric about the y-axis, which is its axis
+
+of symmetry.
+
+>
+
+x
+
+Problem 5.4:
+
+~
+
+(a) Find an equation whose graph is a parabola with vertex (0,0) and focus (0, 2).
+
+(b) Suppose we wish to find an equation whose graph is a parabola with vertex (—6,3) and focus
+(—6,5). How can we use our answer to part (a) to quickly find the desired equation?
+
+(c) Use the strategy from part (b) and your final equation from Problem 5.3 to find an equation
+whose graph is a parabola with vertex (h,k) and focus (h, k + f).
+
+(d) Find the vertex, focus, axis of symmetry, and directrix of the graph of y = a(x — h)? + k, where
+a, h, and k are constants
+
+114
+
+--- Printed page 112 | Source PDF page 131 ---
+
+CHAPTER 5. CONICS
+
+Solution for Problem 5.4:
+
+(a)
+
+(b)
+
+A parabola with vertex (0,0) and focus (0, +) is the graph of the equation y = ax*. Therefore, to
+
+find an equation whose graph is a parabola with vertex (0,0) and focus (0,2), we must find the
+
+value of a such that 2 = 2. Solving this equation gives us a = 1, so the parabola is the graph of
+= 1,2
+
+y= gr.
+
+Let P be the parabola with vertex (—6,3) and focus (~6, 5). The vertex of P is 2 units below the
+focus, just as in part (a). But the vertex of P is not the origin, so it appears at first that we cannot
+
+use what we know about the graphs of equations of the form y = ax.
+
+However, if we shift the parabola with vertex (0,0) and focus (0,2) left 6 units and up 3 units,
+we get a parabola with vertex (—6,3) and focus (—6,5). Mathematically speaking, this “shift” is
+a translation. But is the result of this translation the only parabola with vertex (—6,3) and focus
+(—6, 5)?
+
+To answer this question, we note that once we know the vertex and the focus of a parabola, we
+can find the directrix of the parabola. Moreover, there is only one possible parabola with a given
+focus and directrix. Combining these observations tells us that there is only one possible parabola
+with a given focus and vertex. Therefore, there is only one parabola with vertex (—6, 3) and focus
+(-6,5), so the result of our translation is the parabola P we seek.
+
+Now, we're ready to find the equation that has P as its graph. P is the result of translating the
+parabola in part (a) left 6 units and up 3 units. Therefore, for every point (x, y) on the graph of
+y = dx, there is a point (x’, y’) on P where (x’, y’) = (x — 6, y + 3). For example, the vertex of P is
+(0 - 6,0 + 3) = (-6,3).
+
+Paraboia F is graphed as a solid curve at right, and the graph
+of y = 4x” is dashed. Notice that every point on P is 6 units to
+the left and 3 units above a corresponding point on the dashed
+parabola.
+
+We can now use the relationship (x’, y’) = (x — 6, y +3) to find
+an equation whose graph is P. For any point (x’, y’) on P, we
+must have x’ = x — 6 and y = y + 3, where (x,y) is a point on the graph of y = 42°. We solve
+x =x-6and y’ = y+3 for xand y, respectively, to find x = x’ +6 and y = y’ — 3. Since (x, y) must
+satisfy y = }x*, we substitute our expressions for x and y to get an equation relating x’ and y’:
+
+yf ~3= 50’ +6).
+
+Therefore, P consists of every point (x’, y’) that satisfies y’ — 3 = B(x’ + 6)*. In other words, P is
+the graph of the equation y — 3 = }(x + 6).
+We can test our equation by confirming that the vertex satisfies the equation. Indeed, when
+
+x = ~6 and y = 3, both sides of the equation equal 0. This check doesn’t mean our equation is
+
+definitely correct; there are infinitely many equations whose graphs pass through (—-6, 3). However,
+quick checks like this help us catch errors.
+
+You may have noticed that our using a translation to produce the equation y - 3 = hx +6)
+from the equation y = 4x" is a lot like our discussion of transforming functions in Section 2.2. Its
+
+112
+
+--- Printed page 113 | Source PDF page 132 ---
+
+5.1. PARABOLAS
+
+not only “a lot like” transforming functions; it’s exactly the same! If we let f(x) = }x?, then the
+parabola in part (a) is the graph of f. In part (b), we must shift this graph to the left 6 units and
+up 3. Our work in Section 2.2 tells us that the result is the graph of y = f(x + 6) + 3, which is
+y= $(x +6)? +3, ory-3= hiv +6),
+
+(c) Let P be the parabola with vertex (h, k) and focus (h,k + t). We follow the same steps as in part (b)
+to find an equation whose graph is P.
+
+The graph of the equation y = tx? is a parabola with vertex (0,0) and focus (0,t). So, the
+
+vertex and focus of P are li to right and k above the vertex and focus, respectively, of the graph of
+
+= }x°. Therefore, P is the result of shifting the graph of y = }x? right h units and up k units.
+
+In other words, for every point (x,y) on the graph of y = x”, there is a point (x’, y’) on P where
+
+(x’, y’) = (x +h, y+k). This means P consists of all points (x’, y’) such that x” = x+h and y’ = y +k.
+
+Solving these equations for x and y, respectively, gives x = x’ -h and y = y’ —k. Because (x, y)
+must satisfy the equation y = +x”, we can substitute our expressions for x and y to find
+
+si _1 ft _ Jy\2
+y k= ae hy.
+
+As before, we can get rid of the prime symbols and write that P is the graph of the equation
+y—k = $(x-h)?. We can also write this equation as y = f(x -h)? +k.
+
+(d) We just learned that the graph of the equation y = 4,(x—h)* + k is a parabola with vertex (h,k) and
+focus (h,k + #). If we let a = t then the equation becomes y = a(x — h)* +k. The vertex is still (h, k),
+and we can solve a = + for t to find that the focus is (h,k + 4).
+
+Because the focus has the same x-coordinate as the vertex, the axis of symmetry is the vertical
+line through the vertex, which is x = h. Since the axis of symmetry is vertical, the directrix is
+horizontal. The y-coordinate of the vertex is k, the y-coordinate of the focus is k+ 4, and the vertex
+is equidistant from the focus and directrix, so the directrix must be the line y = k — i.
+
+Important: The standard form of an equation whose graph is a parabola that opens
+VY vertically (upward or downward) is
+
+y=a(x-h) +k,
+
+where a, h, and k are constants with a # 0. If the a > 0, then the parabola
+opens upward, and if a < 0, then the parabola opens downward, The
+vertex of the parabola is (h,k) and the axis of symmetry is x = h.
+
+The power of this standard form is that every equation whose graph is a parabola that opens upward or
+downward can be written in this form. Once we have the equation in this form, we can easily determine
+the vertex and axis of symmetry of the parabola as described above. We can also note that the focus of
+
+such a parabola is (h,k + i) and the directrix is y= k- }.
+
+Now, let’s graph a couple particular parabolas.
+
+Problem 5.5: Graph the empiation y=(x+2)+ 3 and x = (y + 2y+3
+
+5 Ey PAL 2S So a oa nk aa aE Ratt a mp st z att man lhe e ~ i
+
+--- Printed page 114 | Source PDF page 133 ---
+
+CHAPTER 5. CONICS
+
+Solution for Problem 5.5: From our work in Problem 5.4, we recognize y = (x + 2)? +3 y
+as an equation that is in the standard form of an equation whose graph is an upward-
+opening parabola. Since (x + 2)* is nonnegative for all real x, the smallest possible
+value of (x + 2)? + 3 occurs when (x + 2)? = 0, which is when x = —2. When x = -2,
+
+we have y = 3, so the bottommost point of the parabola, which is the vertex of the
+parabola, is (-2, 3). :
+
+We find more points on the graph by choosing various values of x and find the corresponding values
+of y. We thereby produce the graph at right above.
+
+Lf At first glance, the equation x = (y + 2)? + 3 resembles the standard form we
+discussed in Problem 5.4. However, in this equation, the y term is squared, rather
+than the x term. We can get a sense for the graph the same way we found the graph
+of y = (x + 2)? +3. First, we note that (y + 2)* is nonnegative for all real y, and is
+zero for y = —2. Therefore, (y + 2)? + 3 is minimized when y = —2, which makes
+x = 3. For all other values of y, the value of x is greater than 3, which means that
+(x, y) = (3, -2) is the leftmost point of the graph.
+
+Choosing more values of y and computing the corresponding values of x, we produce the graph at
+
+left above. As expected, the graph is a parabola with vertex (3, —2), but its axis of symmetry is horizontal
+rather than vertical. 0
+
+Using similar methods to those we used in Problem 5.4, we can show that the graph of any equation
+of the form x = a(y — k)? + his a horizontally-opening parabola:
+
+. Important: The standard form of an equation whose graph is a parabola that opens|
+V? horizontally (rightward or leftward) is
+
+x =a(y—k) +h,
+
+where a, h, and k are constants with a # 0. If a > 0, then the parabola,
+opens rightward and if a < 0, it opens leftward. The vertex of the
+parabola is (h,k) and the axis of symmetry is y = k.
+
+We can also show that the graph of x = a(y — k)? +h has focus (h + ik) and directrix x =h—- i.
+
+Combining our observations about the graphs of equations of the form y = a(x — h)? +k ana
+x = a(y — k)* +h, where a, h, and k are constants with a # 0, we have the following:
+
+Important: Suppose we have an equation of the form Ax? + By? + Cx + Dy + E = 0,
+Y where A, B, C, D, E are constants such that one of A or B is zero and the
+other 1s nonzero. The graph of the equation is a parabola. If A # 0, then
+
+the parabola opens upward or downward. If B # 0, then the parabola
+opens leftward or nghtward.
+
+An equation does not have to be in the form described above in order to have a graph that is a
+parabola. Specifically, if the axis of symmetry of a parabola on the Cartesian plane is not horizontal of
+
+114
+
+--- Printed page 115 | Source PDF page 134 ---
+
+5.1. PARABOLAS
+
+vertical, then the equation whose graph is this parabola does not fit either of the standard forms we
+discuss in this section. We need more advanced mathematical tools to study these parabolas thoroughly,
+so we'll focus on vertically-opening and horizontally-opening parabolas in this text.
+
+Problem 5.6:
+
+(a) Aparabola has vertex (—2, 5) and directrix y = $. Find an equation whose graph is this parabola,
+and graph the parabola.
+(b) Find an equation whose graph is a parabola with vertex (4, —1) and focus (0,1), and graph the
+parabola.
+Solution for Problem 5.6:
+
+(a) Because the vertex is } above the directrix, the focus is 3 above the vertex, at (-2, #). Therefore,
+any point (x, y) on the parabola is equidistant from (—2, 13) (the focus) and y = us (the directrix), so
+
+we have
+ay 7
+2 ae sone
+yl +( =] Y- 5:
+
+Squaring both sides and rearranging gives
+
+Solving for y in terms of x gives y = }(x + 2)? +5.
+
+We could also have used the standard form of the equation of a parabola to find the desired
+equation. Specifically, we know that since the directrix is a horizontal line, the equation must be
+of the form
+
+y =a(x—h)? +k.
+
+Furthermore, since the vertex is (—2,5) and the vertex must be (h,k), we have h = —2 and k = 5.
+Now all we have to do is find a. For that, we use the directrix. The directrix must have the form
+y =k—. Since we are given that the directrix is y = § and we found above that k = 5, we must
+have 5 - 2 = 4. Therefore, a = }, so our equation is
+
+y= F(+2) +5
+
+To graph the parabola, we start with the vertex (—2,5). Since x is squared y
+and a is positive, the parabola opens upward. We then choose values of x
+greater than —2 and find the corresponding values of y to graph the right side
+of the parabola. The left side is the reflection of the right side over the axis of
+
+symmetry x = —2, and we have the graph shown at right.
+x
+
+(b) The focus and vertex are on the same horizontal line, so the axis of symmetry is horizontal.
+Therefore, the directrix is vertical. Since the focus is 4 to the left of the vertex, the directrix must
+
+be 4 to the right of the vertex, which means the directrix is the graph of x = 8,
+
+115
+
+--- Printed page 116 | Source PDF page 135 ---
+
+CHAPTER 5. CONICS
+
+Because the parabola has focus (0,1) and directrix x = 8, every point (x, y) on the parabola
+
+must satisfy
+Yor - 07 + (y +1? =8-*x,
+
+We have 8 — x on the right rather than x — 8 because the fact that the focus is to the left of the
+directrix tells us that every point on the parabola is to the left of the directrix. Therefore, if (x, y) is
+on the parabola, we have x < 8, and the distance from this point to the directrix is 8 - x.
+
+Squaring both sides of this equation gives us x? + (y + 1)* = x? - 16x + 64, and solving for x
+gives us x = -}(y+1)? +4.
+
+As in part (a), we could also have used our understanding of the standard form of .
+
+a parabola. The vertex (4, —1) is 4 units to the right of the focus (0, —1), so the parabola {
+
+opens leftward, and its equation has the form x = a(y — k)? +h. From the vertex, we ‘
+
+have h = 4 and k = -1. From the x-coordinate of the focus we have h + 2 = 0, from
+
+which we find + = -h = —4,so a = — +. Therefore, our equation is <—- :
+/
+
+-_1 2
+x= yt) +4.
+
+To graph this equation, we again start with the vertex (4, —1). We then choose values
+of y (because we have x in terms of y in our equation above) and find corresponding
+values of x to produce the graph shown at right.
+
+Oo
+
+In Problem 5.6, we showed two methods to get the equation for each parabola to highlight what's
+important in this chapter. In each case, using our standard form looks easier. This shows the power of
+understanding how to use standard forms of equations, and why we bother developing them. However,
+our other approach, starting from the geometric definition of a parabola, shows that even when we don't
+know or remember our formulas, all is not lost. We can start from the fundamentals and follow the
+footsteps of the work we did when deriving the standard form.
+
+Problem 5.7:
+(a) Find the vertex and axis of symmetry of the graph of y” — 8y + x = 2.
+
+(b) Find the vertex and axis of symmetry of the graph of 2x? + 14x - y = 1.
+
+(amare Set —
+
+Solution for Problem 5.7:
+
+(a) First, we note that y is squared, not x. So, the parabola opens left or right. If we write the equation
+in the form x = a(y —k)* +h, we can easily identify the vertex and axis.
+
+We start by solving for x to find x = —y” + 8y+ 2. We then complete the square on the nght side.
+To do so, we first factor —1 out of the first two terms, to get x = —1(y* — 8y) + 2. We then complete
+the square by adding (—1)(16) — (—1)(16) (which equals 0) to the right side to give
+
+x = -(y? — By) + (-1)(16) — (-1)(16) + 2 = -1(y? - By + 16) + 18 = -1(y- 4)" + 18.
+
+What's wrong with this next step:
+
+116
+
+--- Printed page 117 | Source PDF page 136 ---
+
+5.1. PARABOLAS
+
+(b)
+
+Bogus Solution: We have a = —1,h = 4, and k = 18, so the vertex is (4, 18).
+
+We see our mistake immediately if we check to see if the point (4, 18) satisfies the original equation.
+The vertex is on the parabola, so this point should satisfy the equation. However, when we
+substitute (x, y) = (4,18) in the left side of the equation y? — 8y + x = 2, we have ? - By + x =
+18? — 8(18) + 4 = 184, so clearly something is wrong.
+
+We overlooked which variable is squared. Our equation in standard form is x = -1(y-4)? + 18.
+Since y is squared, the parabola opens horizontally. We can read off the correct answer by
+comparing x = —1(y — 4)? + 18 to the standard form we found earlier, x = —1(y — k)? +h. We then
+have a = -1,h = 18, and k = 4, so the vertex is (18, 4) and the axis is y = 4.
+
+We can also simply think about the equation to determine the axis and vertex. We can see that
+the parabola opens leftward by noting that as y gets much larger than 0 or much smaller than 0,
+the corresponding value of x is much less than 0. Since x = -1(y - 4)? + 18 and -1(y - 4)? < 0 for
+all real y, the rightmost point on the parabola occurs when y = 4. This makes our squared term 0,
+and gives x = 18, so our vertex is (18,4). The axis of symmetry is the horizontal line through the
+vertex (because the parabola opens horizontally), so the axis is y = 4.
+
+We again start by isolating the non-squared variable, to get y = 2x” + 14x — 1, then we complete
+the square to get
+y=2(x+ a
+2) 2
+
+This fits our standard form, y = a(x — h)* + k, of a parabola that opens vertically. What’s wrong
+with this next step:
+
+Bogus Solution: We therefore have a = 2,h = q and k = -2, so the vertex is (Z, -2).
+
+pis
+
+We see our error by putting the supposed vertex into our equation in standard form. We quickly
+see it doesn’t work, because the expression 2(x + 3)? isn’t 0 when x = 3 (so y  —3+ when x = 3).
+
+This time, we made a sign error. Notice that in our standard form, we have (x —h), not (x +h).
+
+So, for our equation y = 2(x + zy - 2 we have h = -{, noth = 3. We also have k = -#, so the
+
+vertex is (-3 -4) and the axis is x = -3.
+
+WARNING!! _ Be very wary of sign errors when working with parabolas (or other
+“ conic sections). One quick way to check for mistakes when working
+with parabolas is to plug the point that you think is the vertex into
+your equation. If the resulting equation isn’t true, then you've made
+a mistake somewhere.
+
+We could have avoided the sign error by thinking about the equation rather than reaching
+
+for our formulas right away. Since y = 2(x + zy - 2 and 2(x+ zy is always nonnegative, the
+
+9
+bottommost point on the graph will occur when 2(x + 3) = 0, which gives us x = -3, so y = —¥.
+
+Therefore, the vertex is ( -5, -4), The axis of symmetry is the vertical line through the vertex,
+which is x = -7.5
+
+117
+
+--- Printed page 118 | Source PDF page 137 ---
+
+CHAPTER 5. CONICS
+
+5.1.1 Find an equation whose graph is a parabola with directrix y = —1 and vertex (1, 3).
+§.1.2
+
+(a) What is the directrix of a parabola with focus (3,5) and vertex (2,5)?
+(b) What is the directrix of a parabola with focus (3,7) and vertex (2,5)? Hints: 250
+
+5.1.3 Find the vertex and axis of symmetry of the parabolas that result from graphing the following
+equations. Draw the graph of each.
+
+(a) y= 4f(r-3P +2 (b) x=5y?-20y+23
+
+5.1.4 For each of the following parts, find an equation whose graph is a parabola with the given
+properties.
+
+(a) The focus is (2,2) and the directrix is x = 4.
+
+(b) The vertex is (4,6), the axis of symmetry is horizontal, and the parabola passes through (—2, 2).
+
+5.1.5* The latus rectum of a parabola is a line segment passing through
+the focus of the parabola such that the segment is parallel to the directrix
+
+Latus rectum
+and has both endpoints on the parabola, as shown in the diagram. Show \ focus 4
+that the latus rectum of the graph of the equation y = a(x—h)? +k witha > 0
+
+has length 1/a. Hints: 327
+
+5.2 Problem Solving With Parabolas
+
+In Section 5.1, we learned the standard form for parabolas, but this is not the only useful tool for working
+with parabolas. In fact, you’ve already learned some other tools for dealing with parabolas.
+
+Problem 5.8: A parabola has vertex (4,3) and its axis of symmetry parallel to the y-axis. If one
+x-intercept is (1,0), find the other x-intercept. (Source: CMO)
+
+Problem 5.9; A parabolic arch has a height of 20 feet and a span of 30 feet.
+How high is the arch 6 tect from its center?
+
+--- Printed page 119 | Source PDF page 138 ---
+
+5.2. PROBLEM SOLVING WITH PARABOLAS
+
+Problem 5.10: Parabola P has a vertical axis of symmetry and passes through the points (4,5), (—2, 11),
+and (~4,21). Find an equation whose graph is P.
+
+EF
+
+x-intercept is (1,0), find the other x- a (Source: CMe)
+
+St: TSS Se a a ee eae
+
+Problem 5.8: A parabola has vertex (4,3) and its axis of symmetry parallel to the y-axis. If “|
+
+Solution for Problem 5.8: Solution 1: Find the equation. The axis of symmetry is vertical, so the parabola is
+the graph of an equation of the form y = a(x — )? + k. From the vertex, we have | = 4 and k = 3, so our
+equation is y = a(x — 4)? + 3. The parabola passes through the point (1,0), so we can find a by plugging
+this point into our equation. This gives 0 = a(1-4)? +3, soa = —4 and our equation is y = —}(x-4)? +3.
+
+To find the x-intercepts of the graph, we let y = 0, which gives 0 = —}(x - 4)? +3. Subtracting 3, and
+then multiplying by -3, gives (x - 4)? = 9, so x — 4 = +3. This gives us x = 7 and x = 1 as solutions, so
+(7,0) is the other x-intercept.
+
+Hmmm. ... The x-intercepts are (1,0) and (7,0), which are 3 to the left and 3 to the right, respectively,
+of the axis of symmetry x = 4. Aha! There’s a much faster solution!
+
+Solution 2: Forget the formulas, think about the problem. The axis of symmetry of the parabola is the
+vertical line through the vertex. The vertex is (4, 3), so the axis is x = 4. The point (1, 0) is on the parabola,
+So its reflection over x = 4, which is (7,0), is also on the parabola. 0
+
+Concept: Don’t depend too heavily on your formulas. A little thinking about a
+C= siproblem can goa long way.
+
+| Concept: Symmetry can bea very powerful problem-solving tool.
+
+Problem 5.9: A parabolic arch has a height of 20 feet and a span (width at its base) of 30 feet. How
+high is the arch 6 feet from its center?
+Perea sy a oi ee Fo nasietet ae ae *
+
+Solution for Problem 5.9: We know how to describe parabolas on
+the Cartesian plane with equations, so we create a model of the = +
+arch on the Cartesian plane. We have our choice of what point
+to choose as the origin when placing the arch on the Cartesian
+plane. We want to do so in a way that will make our algebra as 9
+simple as possible. Specifically, we want many of the points we
+know something about to have 0 as one or both of its coordinates.
+In order to make calculations simplest, we let the parabola be |
+a downward opening parabola whose line of symmetry is the (-15, 0) (0,0)! 6 (15,0)
+y-axis. We place its vertex at (0,20) so that its span is the distance
+between its x-intercepts, which are symmetric about the y-axis.
+
+:(0, 20)
+
+8
+]
+
+--- Printed page 120 | Source PDF page 139 ---
+
+CHAPTER 5. CONICS
+
+Since the span is 30, these intercepts are (15,0) and (—15,0). We therefore seek the value of c such that
+(6,c) is on the parabola.
+
+Here are a couple ways we can find the equation for our parabola:
+
+Method 1: Use standard form. The parabola opens downward and has vertex (0, 20), so its equation is
+y = a(x — 0)? + 20 for some negative value of a. Since the parabola passes through (15,0), we let x = 15
+and y = 0 in this equation to find a = - 22 = -4.
+
+Method 2: Use the roots. Since the x-intercepts of our graph are (15,0) and (—15,0), the roots of our
+desired quadratic are 15 and —15. Therefore, our quadratic is y = a(x + 15)(x — 15) for some constant 4.
+Since (x, y) = (0,20) must also satisfy this equation, we have 20 = a(0 — 15)(0 + 15), which gives a = -4,
+as before.
+
+Our equation for the parabola is therefore y = — 7x" + 20. If (6,c) is on the graph of this equation,
+we have x 16 84
+
+ay =- =_—_.
+c= 8 +20 5 +20 5
+
+So, the height of the arch 6 feet from its center is # = 16.8 feet. 0
+
+Problem 5.10: Parabola P has a vertical axis of symmetry and passes through the points (4,5),
+(-2, 11), and (—4, 21). Find an equation whose graph is P.
+0 ee EME SP. .
+
+Solution for Problem 5.10: We might start by noting that because P has a vertical axis of symmetry, the
+desired equation has the form y = a(x — h)? +k. We can then use the three given points to produce the
+system of equations
+
+5 =a(4—h) +k,
+11 = a(-2-h)’ +k,
+21 = a(-4—h)* +k.
+At first glance this system of equations looks pretty scary. (But it’s not impossible to solve; see if you
+can do so.) Fortunately, there’s an easier way to approach the problem. Standard form is not the only
+
+form we know for a quadratic. We can also write the equation in the form y = ax* + bx +c. Plugging the
+three given points into this form gives a much simpler system:
+
+16a+4b+c=5,
+4a-—2b+c=11,
+16a —4b+c¢ = 21.
+
+Subtracting the last equation from the first gives b = —2. Subtracting the second from the first gives
+12a + 6b = -6. Letting b = —2 in this equation gives a = 7 Finally, c = 5 — 16a — 4b = 5, so our desired
+equation is y = $x* ~2x+5. 0
+
+A common thread in the three problems in this section is the importance of being flexible in your
+approach to problems. We used symmetry, roots of quadratics, standard form, and general form.
+
+Concept: Don’t get locked into one way of thinking about quadratics and parabolas
+
+Os
+
+120
+
+--- Printed page 121 | Source PDF page 140 ---
+
+5.3. MAXIMA AND MINIMA OF QUADRATICS
+
+5.2.1 Find an equation whose graph is a horizontally-opening, parabola that passes through (20, ~3),
+(12,1), and (33, 2).
+
+5.2.2 A parabolic arch is 30 meters wide at its base. A fly sits on the arch 25 meters above a point on
+the ground that is 5 meters from one point where the arch touches the ground, How high is the center
+of the arch?
+
+5.2.3 The graph of y = x* + 2x — 2 is reflected over the line y = x. How many points of intersections
+does the original graph have with its reflection?
+
+5.2.4 If the graph of the equation y = ax? + 6 is tangent to the graph of y = x, then what is a? (Source:
+Mandelbrot) (A line is tangent to a parabola if it touches the parabola at one point, but is otherwise
+always “outside” the parabola.)
+
+5.3. Maxima and Minima of Quadratics
+
+Problem 5.11: Let f(x) = x2 + 6x + 5.
+(a) Graph f.
+
+(b) Find the smallest possible value of f(x) if x is a real number.
+
+(c) How is the value of x for which f(x) is minimized related to the roots of f(x)?
+
+Problem 5.12: Let f(x) = ax* + bx +c, where a, b, and c are real numbers and a > 0. In terms of a,b
+and/or c, find the real value of x that makes f(x) as small as possible. What happens if a is negative?
+
+’
+
+Problem 5.13: Let k be a real number. Find the minimum possible distance between k(1 + 3/) and 27 in|
+the complex plane.
+
+Problem 5.14: Greg can bicycle at 20 miles per hour on pavement and 10 miles per hour on gravel.
+Greg is building a rectangular track with one side paved and three sides gravel. Greg would like to
+build the track so that it takes him 3 hours to ride all the way around the track. In this problem, we
+find how long the paved side should be if he wishes his track to enclose as large an area as possible.
+(We assume the track itself has negligible width.)
+
+(a) Let the dimensions of the track be x and y, where the paved side has length x. Use Greg’s speed
+on pavement and gravel to find an equation for x and y, and find an expression in terms of x
+that we wish to maximize.
+
+| (b) Determine how long the paved side should be if he wishes his track to enclose as large an area
+as possible,
+
+4
+
+121
+
+--- Printed page 122 | Source PDF page 141 ---
+
+CHAPTER 5. CONICS
+
+Problem 5.15: Let f(x) = Vax? + by. For how many real values of a is there at least one positive value
+of b for which the domain of f and the range f are the same? (Source: AMC 12)
+
+Problem 5.11: Let f(x) =x + 6x +5.
+(a) Graph f.
+(>) Find the smallest possible value of f(x) if x is a real number.
+(c) How is the value of x for which f(x) is minimized related to the roots of f(x)?
+
+Solution for Problem 5.11:
+
+(a) Since f(x) is a quadratic, its graph is a parabola. We complete the square to
+give f(x) = (x + 3)? — 4, and we see that the graph of f is an upward-opening
+parabola with vertex (—3, —4), as shown at right.
+
+(b) Our graph gives the answer right away. The smallest value of f(x) corresponds
+to the y-coordinate of the lowest point on the graph of f. This lowest point is
+the vertex, (—3, —4), so the smallest possible value of f(x) is —4, which occurs
+when x = —3.
+
+Algebraically speaking, we can see that —4 is the smallest possible value of f(x) after we
+have completed the square to find f(x) = (x + 3)? - 4. Since (x +3)? > 0 for all real x, we have
+(x + 3)? —4 > —4, which means f(x) > —4. We also have f(-3) = —4, so —4 is indeed the minimum
+of f(x).
+
+(c) Factoring gives us f(x) = (x + 1)(x + 5), so the roots of f(x) are -1 and -5. The value of x that
+minimizes f(x) is the average of these roots. Our graphical approach to finding the minimum
+explains why. The vertex of a parabola is on the axis of symmetry. The parabola’s x-intercepts,
+whose x-coordinates are the roots of f(x), are symmetric about the axis of symmetry. So, the
+x-coordinate of the vertex is the average of the roots of f(x).
+
+|
+By thinking about the graph of a parabola, we have now learned how to find the minimum or
+maximum of a quadratic expression:
+
+Concept: ‘Jo find the minimum or maximum value of a quadratic, complete the
+O=s square in the quadratic,
+
+We can use this tactic to generalize our solution to Problem 5.11.
+
+Problem 5.12: Let f(x) = ax’ + bx +c, where a, b, and ¢ are real numbers and a > 0. In terms of a, 5,
+
+and/or c, find the rea) value of x that makes f(x) as small as possible. What happens if 4 is negative?
+Tete matteo 3 + ramen Rate a  : ~
+
+Solution for Problem 5.12: As we often do with generalizations, we use the solution to a specific case
+as our guide. In Problem 5.11, we completed the square, so we do the same here. Rather than walk
+
+122
+
+--- Printed page 123 | Source PDF page 142 ---
+
+5.3. MAXIMA AND MINIMA OF QUADRATICS
+
+through all the steps again, we recall that we completed the square for ax? + bx + ¢ when proving the
+quadratic formula back on page 92, and we found
+
+2
+fea) =afx+ 5) ren Fe
+
+The graph of f is an upward-opening parabola with vertex (-£,c - F). Therefore, its lowest point
+has y-coordinate c — F which occurs when x = -#, which means that the minimum value of f(x) is
+
+F(-B)=¢-&
+
+If a is negative, the parabola opens downwards, so (-£,c = ¥) is the highest point on the parabola.
+Therefore, f (-£ =c- e is the maximum value of f(x). 0
+
+Important: Let f(x) = ax? + bx + c, where a, b, and c are constants.
+e If a > 0, then the minimum value of f(x) is c - i which occurs
+
+when x = -£.
+
+e Ifa < 0, then the maximum value of f(x) is c — E which occurs
+when x = -#.
+
+You don’t have to memorize these formulas. As we have seen, we simply complete the square in a
+quadratic to find its minimum or maximum.
+
+Notice that this result also verifies our observation in Problem 5.11 that the value of x that minimizes
+f(x) = ax? + bx +c is the average of the roots of f(x). Vieta’s Formulas tell us that the sum of the roots of
+
+f(x) is -4, so the average of the roots is -£. Furthermore, this relationship holds even when the roots
+are nonreal.
+
+Problem 5.13: Let k be a real number. Find the minimum possible distance between k(1 + 3i) and 2i
+in the complex plane.
+eee ee We is TRESS c
+
+Solution for Problem 5.13: As discussed in Section 3.2, the distance between 2i and the point k(1 + 3i) in
+the complex plane is
+
+\k(1 + 3i) — 2i] = |k + (3k — 2)i] = Vk? + (3k - 2).
+To minimize yk? + (3k - 2)?, we must minimize k? + (3k — 2). This is just a quadratic, which we know
+how to minimize. Expanding the square and combining like terms gives
+B+ (3k - 2)? =P + 9 - 12k +4 = 10K — 12k +4,
+We could complete the square, but instead we use the result of Problem 5.12 to note that this quadratic
+is minimized when k = —(-12)/(2- 10) = 3/5. Therefore, the minimum value of the quadratic is
+2
+10(3) -12 (3) +4 = 2, which means the minimum distance from k(1 + 3i) to 2i is ¥2/5 = v10/5. 0
+
+123
+
+--- Printed page 124 | Source PDF page 143 ---
+
+CHAPTER 5. CONICS
+
+Problem 5.14: Greg can bicycle at 20 miles per hour on pavement and 10 miles per hour on gravel.
+Greg is building a rectangular track with one side paved and three sides gravel. Greg would like to
+build the track so that it takes him 3 hours to ride all the way around the track. How long should
+
+the paved side be if he wishes his track to enclose as large an area as possible? (You can assume the
+track itself has negligible width.)
+
+RIE RNT SS, TENG a: OT CT a I a I OO OEE ERE LEEDS DELLE LEE TEBE So
+
+Solution for Problem 5.14: We start as we usually do with word problems—we turn the words into math.
+Let the dimensions of the rectangular track be x and y miles, where one of the x-mile sides is paved.
+
+Therefore, we wish to maximize xy. Of course, we need more information about x and y to maximize
+xy.
+
+We turn to the only other information we have, the fact that it should take Greg 3 hours to ride all
+the way around the track. Because Greg rides 20 miles per hour on paved road, he can complete the
+paved side in + hours. Similarly, he can cover the other three sides in sete hours. So, we must have
+
+35 + ey = 3. Multiplying both sides by 20 to get rid of fractions, then rearranging, gives 3x + 4y = 60.
+
+We now wish to maximize xy given that 3x + 4y = 60. Specifically, we want to find the value of
+x that gives us this maximum, so we solve 3x + 4y = 60 for y in terms of x, which gives y = 15- 3r.
+Substituting this into our area expression gives
+
+3 3
+xy= x(15 - 3] = <a + 15x.
+We complete the square to find
+3 _ 37; _ ay , 3 _ 8 2
+ye +15x=—5 (x? - 20x) = “7 (x7 - 20x + 100) + 5 (100) = F(x - 10)? +75.
+
+The expression —}(x — 10)? + 75 is maximized when x = 10. (Alternatively, we could have simply noted
+that the maximum of —3x? + 15x occurs when x = ae = —15/(2(-3/4)) = 10.)
+
+Therefore, Greg should make the paved side 10 miles long. 0
+
+Problem 5.15: Let f(x) = Vax? + bx. For how many real values of a is there at least one positive value
+of b for which the domain of f and the range f are the same? (Source: AMC 12)
+
+. Ne Sea pia a | Se
+
+Solution for Problem 5.15: First, we take a little time to understand exactly what the question is asking,
+
+Concept: If a problem is difficult to understand, take extra time reading and re-
+O=<3 reading the problem until you are sure you understand what the problem
+1s. You don’t want to spend a lot of time working on the wrong problem!
+
+Our problem requires us to count the values of a for which we can find a b that makes the domain
+and range of f the same. We start our search for such a and b by finding the domain and range of / 0
+terms of a and b.
+
+There are no negative numbers in the range of f because Vax? + bx cannot be negative. For the
+domain of f, we must have ax? + bx 2 0 in order for f to be defined. We solved some quadral
+
+124
+
+--- Printed page 125 | Source PDF page 144 ---
+
+5.3. MAXIMA AND MINIMA OF QUADRATICS
+
+inequalities in Section 4.5 by factoring and considering the signs of the factors. Trying the same here,
+we get x(ax + b) > 0. Solutions to this inequality are in the domain of f. In the problem, we are told
+
+that b must be positive. However, we don’t know if a is positive, negative, or 0. So, we have 3 cases to
+consider:
+
+* Case 1; a > 0. We know that there cannot be negative numbers in the range of f, so we check if
+there are negative numbers in the domain of f whena > 0. Ifa and b are positive, then the solution
+to the inequality x(ax + b) > 0 is x € (-00, —£] U[0, +00). If you don’t see this right away, note that if
+a > 0, then the graph of g(x) = x(ax + b) is an upward-opening parabola. Since g(x) has roots x = 0
+and x = ~£, the graph of g is below the y-axis for 0 < x < -4, and above or on the y-axis otherwise.
+Therefore, there are negative numbers in the domain of f.
+
+Since there are no negative numbers in the range of f, but there are negative numbers in the
+domain if a > 0, there are no positive values of a that satisfy the problem.
+
+¢ Case 2: a = 0. In this case, our inequality becomes bx > 0, which is true for all x > 0. Therefore, if
+a = 0, the domain of f is all nonnegative numbers. Because f(x) = Vbx when a = 0, the range of
+f is also all nonnegative numbers when b > 0. We see this by noting that for any nonnegative y,
+setting x = y?/b gives Vbx = y, so y is in the range of f. Therefore, a = 0 satisfies the problem.
+
+e Case 3: a < 0. When a < 0 and b > 0, then the solution to the inequality x(ax + b) > 0 is x € [0,-4].
+(Note that a < 0 and b > 0, so —£ is positive.) We can visualize the solution to this inequality with
+graphing. If a < 0, then the graph of g(x) = x(ax + b) is a downward-opening parabola. Since g(x)
+has roots x = 0 and x = ~2, the graph of g is above or on the y-axis for 0 < x < -, and below the
+y-axis otherwise.
+
+The domain of f when a < 0 is therefore (0, -4]. Next, we focus on the range of f. We first
+note that the smallest possible value of f(x) is 0, which we attain at both x = 0 and x = —b/a. But
+what is the largest possible value of f? To find the maximum value of f, we must first maximize
+ax* + bx. Now, we're in familiar territory. The maximum of this expression occurs when x = -£.
+So, if a < 0, the maximum of f(x) is
+
+This must match the maximum value of our domain, 2, so we have ar = -!, Rearranging
+
+this equation gives a = -2 y—a. Squaring both sides gives a = —4a, from which we find a = 0 or
+a = ~4. We have therefore found another value of a, namely a = —4, for which the domain and
+range of f are the same for some positive value of b.
+
+Combining all our cases, we have 2 values of a for which there exists a positive value of b such that
+the domain and range of f(x) = Vax + bx are the same. 0
+
+5.3.1 Find the largest possible value of f(x) = —2x? + 6x +9.
+
+125
+
+--- Printed page 126 | Source PDF page 145 ---
+
+CHAPTER 5. CONICS
+
+5.3.2 A farmer is going to fence his field by first forming a rectangle with his fence, then cutting this
+rectangle into three congruent rectangles with two additional fences, where these additional fences must
+be parallel to each other. He has 80 yards of fence. What is the maximum area, in square yards, of field
+
+that he can enclose in this manner?
+
+5.3.3 Suppose that p and q are constants such that the smallest possible value of x? + px +q is 0. Express
+q in terms of p.
+
+5.3.4 Suppose the temperature of each point (x, y) in the plane is given by the function x? + y* —4x + 6y.
+Find the coldest point in the plane and determine its temperature.
+
+5.3.5* A table is to be constructed by gluing together 68 1 x 1 x 1 wooden cubes. All four legs and the
+rectangular top will be formed by the cubes. The four legs must be the same length and need to be one
+cube thick, and the top is one cube thick, as well. What is the maximum possible volume of the space
+between the table’s top and the floor, excluding the space taken up by the table’s legs? Hints: 3
+
+5.4 Circles
+
+The locus of points in a plane that are a fixed distance from a given point in that plane is called a circle.
+The fixed distance is the radius of the circle, and the given point is the center of the circle.
+
+You're probably already familiar with representing circles in the Cartesian plane with equations. In
+this chapter, we review this material and apply it to a couple more challenging problems.
+
+= een terns<----
+Problem 5.16: Show that the circle with center (h,k) and radius r, where r > 0, is the graph of the|
+equation (x —h)? +(y-kP =r 5
+
+Problem 5.17: Find the distance from (5,7) to the nearest point on the graph of 2x° + 4x + 2y" - 8y = 6.|
+
+Problem 5.18: Let x and y be real numbers satisfying the equation x° - 4x + y° +3 = 0. Find the |
+maximum and minimum values of x* + y°. (Source: NYSML)
+
+=
+
+Problem 5.19: A car travels due east at $ mile per minute on a long, straight road. At the same time,
+
+a circwar storm, whose radius is 51 miles, moves southeast at + mile per minute. At time ¢ = 0, the|
+center of the storm is 110 miles due north of the car. At time t = t; minutes, the car enters the storm|
+circle, and at time f = fz minutes, the car leaves the storm circle. Find (ty + t2)/2. (Source: AIME)|
+Hints: 346
+
+Problem 5.16; Show that the circle with center (h,k) and radius r, where r > 0, is the graph ot the}
+
+equation (x - hy? +(y-kP =r’
+anemeesnen ee a ee ee = ,
+
+Gen
+
+Solution for Problem 5.16: Suppose that the point (x, y) is on the circle with center (/,k) and radius '
+
+126
+
+--- Printed page 127 | Source PDF page 146 ---
+
+5.4, CIRCLES
+
+Then, the distance between (x, y) and (1,k) is r, so the distance formula gives us
+
+yer -h? +(y-k? =r.
+
+Conversely, any point (x, y) that satisfies this equation is r away from (h,k), which means that (x, y) is on
+the circle with center (i,k) and radius r. Because (x - h)* + (y — k)? is nonnegative, the equation above is
+equivalent to
+
+(x -h)? + (y-k? = 7.
+
+The graph of this equation is a circle with center (h,k) and radius r. 0
+
+Important: The standard form of an equation whose graph is a circle with center
+
+VY (h,k) and radius r is
+(x —h)? + (y-k? =r.
+
+Problem 5.17: Find the distance from (5,7) to the nearest point on the graph of 2x? +4x+2y? —8y = 6.
+
+Solution for Problem 5.17: We begin by finding the graph of the given equation. ¥
+We first divide by 2 to make the coefficients of x* and y” equal to 1. This gives xX
+x? + 2x + y* — 4y = 3. We complete the square in x and in y by adding both 1
+and 4 to both sides. This gives us x7 + 2x+1+y? —4y+4=3+4+1+4,s0 c+},
+(x +1) + (y-2% =8. * if x
+
+The graph of this equation is a circle with center (-1,2) and radius V8 = 2 Y2. The circle is shown in the
+graph at right. The center of the circle is labeled C, and the point (5,7) is labeled X.
+
+The nearest point on the circle to X is the point where CX intersects the circle. To see why, we let
+CX intersect the circle at Y, and let Z be some other point on the circle. The Triangle Inequality tells us
+that CZ + XZ > CX. We also have CX = XY + CY and CY = CZ (because both are radii of the circle), so
+CZ + XZ > CX becomes CY + XZ > XY + CY. This means that XZ > XY, so Y is closer to X than any
+other point on the circle is.
+
+Because CY is a radius of the circle, we have CY = 2 Y2. The distance formula gives us
+
+CX = ¥(5 +1)? + (7-2) = V6l,
+
+so XY = CX-CY = V61-2¥2.0
+‘Problem 5.18: Let x and y be real numbers satisfying the equation x° - 4x + y° +3 = 0. Find the
+maximum and minimum values of x* + y*. (Source: NYSML)
+
+Solution for Problem 5.18: Let k = x? + y?. We now seek an expression in terms of k that we can maximize
+and minimize. We might at this point substitute k for x? + y* in the given equation, but before we do so,
+we recognize the form of the two equations x? + y = k and x? — 4x + y? +3 = 0. The graphs of these two
+equations are circles; maybe we can solve this problem with geometry instead of algebra.
+
+127
+
+--- Printed page 128 | Source PDF page 147 ---
+
+CHAPTER 5. CONICS
+
+The graph of x? + y? = k isa circle with center (0,0) and radius vk. Completing y
+the square in xand rearranging the equation x?—4x+y?+3 = 0 gives (x2)? +? = 1. f
+The graph of this equation is a circle with center (2,0) and radius 1. We'll call this er “pos ‘,
+circle C, and its graph is the solid circle shown at right. Every point (x, y) that A LX...
+satisfies x° - 4x + y? +3 = 0 must be on this circle. If we also have x? + y? = k, then ‘. NA x
+the point (x, y) must be on the circle with center (0,0) and radius vk. ae ee
+
+So, to find the largest and smallest possible values of k, we must simply find
+the largest and smallest circles centered at the origin that intersect circle C. The largest is shown as a
+dashed circle, and has radius 3. The smallest is shown as a dotted circle, and has radius 1. Since the
+
+radius in each case equals Vk, the largest possible value of k is 9 and the smallest possible value is 1. 0
+
+Concept: Be alert for equations you know how to graph easily. Sometimes | geometry ;
+C= canbe used to solve algebra problems.
+
+the same time,
+
+Problem 5.19: A car travels due east at 3 mile per minute ona long, straight road. At
+a arcular storm, whose radius is 51 miles, moves southeast at # mile per minute. At time f = 0, the
+
+center of the storm 1s 110 miles due north of the car. At time f = f; minutes, the car enters the storm
+arcle, and at time t = t> minutes, the car leaves the storm circle. Find (fy, + t2)/2. (Source: AIME)
+
+ere etree eS I SSE PHT ee ee: ae se
+Solution for Problem 5.19: We have a long, wordy problem, so we first try to turn all these words into
+equations and expressions we can manipulate. We set the problem up on the Cartesian plane, since this
+will give us a way to model the location of the car and the storm at any time ft. We let the car start at the
+origin. Because it travels due east at $ mile per minute, its location is ( zt, 0) after t minutes.
+The storm is a little harder to work with. At time t = 0, the center of the storm is 110 miles north of
+the car, at (0,110). Because the storm moves southeast at i v2 mile per minute, its center moves south }
+
+mile and east 4 mile each minute. Therefore, the center of the storm at time f is ($,110- 5). The radius of
+the storm is always 51, so the equation whose graph represents the storm’s boundary on the Cartesian
+
+plane is
+
+The values of t at which the car enters and leaves the storm correspond to the values of t at which the
+point representing the car is on the circle representing the storm. So, we seek the values of t such that
+(3,0) satisfies the equation for our storm. Setting x = $f and y = 0 in our storm equation gives us
+
+Simplifying the left side gives us
+
+2t ty if_ #f # 5P
+(5-5) +(-110+ 5) = 5g + 7 ~ 10t+ 110? = = -r108 + 110%,
+so our equation is 4 — 110¢ + 110? = 512. Solving that doesn’t look like much fun. Before we dive into
+the quadratic formula, we reread the problem and notice that all we want is the average of the solutions
+
+to this equation, not the solutions themselves.
+
+128
+
+--- Printed page 129 | Source PDF page 148 ---
+
+5.5. ELLIPSES
+
+Concept: Keep your eye on the ball! Don’t forget what you‘re looking for in a
+y y B ) 8
+O==3 ~~ problem—you don’t always have to solve for every variable in a problem
+
+to solve the problem itself.
+
+The average of the solutions to this quadratic is half the sum of the quadratic’s roots. Vieta’s Formulas
+give us this sum quickly: —(—110)/(5/18) = 396. Half this sum is our desired average, 198. 0
+
+5.4.1 Find the center and the radius of the graph of 4x + 4y? + 12x + 16y +9 = 0.
+5.4.2 Find an equation whose graph is a circle that has a diameter with endpoints (3, 2) and (7, —4).
+
+5.4.3 A chord of a circle is a line segment whose endpoints are on the circle. Find the length of the
+common chord of the two circles whose equations are x? + y* = 4 and x° + y* - 6x +2 = 0. (Source:
+CEMC)
+
+5.4.4 Square ABCD has sides of length 4, and M is the midpoint of CD. A circle with radius 2 and
+center M intersects a circle with radius 4 and center A at points P and D. What is the distance from P to
+
+AD? (Source: AMC)
+
+5.5 Ellipses
+
+Suppose we have points F; and F2 ina plane. For any positive By
+constant k greater than the distance FF, the locus of all points P
+in the plane such that PF; + PF2 equals k is called an ellipse, an
+example of which is shown at right. The points F; and Fp are the
+foci of the ellipse. (“Foci” is the plural of focus.) The midpoint of
+the segment connecting the foci is the center of the ellipse.
+
+ie Ay
+
+A line segment with its endpoints on the ellipse is called a chord
+of the ellipse. The chord that passes through both foci is the major Bo
+axis of the ellipse, while the chord through the center that is perpendicular to the major axis is called
+the minor axis. So, in the given diagram, A\A2 is the major axis and By Bp is the minor axis of the ellipse
+above. These axes meet at the center, point C.
+
+Sidenote: You can make your own ellipse with two pins, a string, and a pencil. Push
+SS your pins into a piece of paper on a hard surface. These are the foci of
+your ellipse. Make sure that your string is at least twice as long as the
+
+distance between the pins. Tie the ends of the string together so that you
+
+now have a loop. Place your loop around both pins. Finally, make your
+
+ellipse: hook your pencil inside the loop, pull the loop taut against the pins
+
+and pencil, then, keeping the string taut and pencil perpendicular to the
+
+paper throughout, trace the entire boundary you can reach with the pencil
+
+Why does this process produce an ellipse?
+
+129
+
+--- Printed page 130 | Source PDF page 149 ---
+
+CHAPTER 5. CONICS . -
+
+PL Proviems
+Problem 5.20: Suppose the ellipse & has foci F) = (c,0) and F2 = (—c,0) for some positive c, Moreover,
+suppose that for every point P on & we have PF; + PF; = 2a for some nonzero constant 4 such that
+a>c.
+(a) Why must we have a > c?
+(b) In terms of @ and/or c, find the coordinates of the points on the x-axis that are on &, and Prove
+that PF, + PF, equals the length of the major axis of & for any point P on &.
+(c) Suppose & passes through the point (0,b), where b > 0. Find b in terms of a and c.
+| (d) Suppose P = (x,y) is on & Use the equation PF, + PF = 2a to show that & is the graph of the
+equation
+
+= h
+
+it) fa
+SIS.
+
++ ,
+'
+(This part requires a considerable amount of algebraic manipulation to get rid of square root
+symbols; don’t give up too quickly!)
+
+xi
+
+| Problem 5.21: Consider the graph of the equation — + BR =i.
+a2 bp
+
+(a) What happens to the graph if a = b?
+(b) In which of the three graphs below is a/b largest? The smallest?
+
+y
+
+“
+A [ae ee |
+
+| (c) What happens if a < b?
+
+' Problem 5.22: Suppose that ellipse & has (h,k) as its center, (h + c,k) as a focus, and a major axis of!
+length 2a. Show that € is the graph of the equation
+
+(x-hy | (y-kP
++ =
+a be
+
+1
+
+where b? = a? ~ c?.
+
+| Problem 5,23: Let C be the center of an ellipse, A, and A2 be the endpoints of the ellipse’s major axis
+|B, and Bz be the endpoints of its minor axis, and F, and F> be its foci.
+
+(a) Why must BF; = Bi F2? Why must By F, + By F2 = A, A2?
+(b) Show that BF; equals half the length of the major axis of the ellipse.
+
+| t) Find an equation that relates the distance between the foci to the lengths of the axes of the ellipse
+
+130
+
+--- Printed page 131 | Source PDF page 150 ---
+
+5.5. ELLIPSES
+
+Problem 5.24: Graph each of the ellipses described below, and tind an equation that produces the
+given graph. Then, find the center, foci, and the lengths of both axes of each ellipse.
+
+(a) The center is (4, —2), the major axis is horizontal with length 6, and (4, -3) is one endpoint of the
+minor axis.
+
+(b) The foci are (—3, —1) and (—3, 3), and the ellipse passes through (—5, 1).
+
+Problem 5.25: Find the center, foci, and the lengths of both axes of the graph of each of the equations
+below, and then graph each equation.
+
+112 2
+(x= IP + 7P
+
+is 35 1 (b) x7 +4? + 6x + 16y + 24 =0
+
+(a)
+
+Problem 5.26: What is the graph of each of the following equations:
+
+(a) *,¥2 =0 (b) 9x2 + 4y? - 16y +52 =0
+Problem 5.27: The graphics program we used to write this book doesn’t have y
+
+a command to graph an ellipse. It does, however, have a command to graph
+a circle given its center and radius. It also allows the user to scale a graph
+horizontally or vertically. (When we “scale a graph horizontally,” we multiply aa ~~"
+the x-coordinate of every point on the graph by some fixed constant.) In this a ed x
+problem, we figure out how to use this program to produce the ellipse at mght,
+and explain why this process does indeed produce the correct ellipse.
+
+(a) Draw a circle on the Cartesian plane that you can scale horizontally by a factor of 2 to produce
+the shown ellipse. What is the equation whose graph is your circle?
+
+(b) Suppose that (x, y) is on the circle you produced in part (a). What point must be on the graph
+produced by scaling your part (a) graph horizontally by a factor of 2?
+
+(c) Find the equation whose graph results from scaling the circle in part (a) horizontally by a factor
+of 2.
+
+(d) Does this process of scaling a circle horizontally produce an ellipse?
+
+(e) Take a guess at a formula for the area of an ellipse with axes of lengths 2a and 2b.
+
+Problem 5.20: Suppose the ellipse € has foci F, = (c,0) and F> = (~c, 0) for some positive c. Moreover,
+‘suppose that for every point P on €, we have PF, + PF2 = 2a for some nonzero constant a such that
+a > c. Find the equation whose graph is this ellipse.
+
+Solution for Problem 5.20: We start by wondering why we must have a > c. The Triangle Inequality tells
+us that PF; + PF2 > F\F2, where equality holds if and only if P is on F)F2. Since PF; + PF; = 2a and
+F\F2 = 2c, we must have a > c, with equality if and only if P is on FF. Therefore, if a < c, then there are
+no points P that satisfy PF; + PF2 = 2a; and if a = c, then only points on FiFo satisfy PF, + PFz = 2a (and
+
+31
+
+--- Printed page 132 | Source PDF page 151 ---
+
+CHAPTER 5. CONICS
+
+our locus of points such that PF, + PF; = 2a is a line segment). So, we must have a > c to produce an
+ellipse as our locus.
+
+To find the equation whose graph is this ellipse, we first y
+find a few points on the ellipse. We aim first at the easy points:
+the points where the ellipse intersects the axes. Let Ay = (x1,0)
+
+be a point where & intersects the x-axis. Because A; is on the By
+
+ellipse, we have A;F; + AyF = 2a. We know that A; is not on /_|
+
+F,F2, since the sum of the distances from any point on FiF> to —_— A2 A;
+the endpoints of this segment is 2c, not 2a. So, suppose x; > c, F, Fy =
+so A; is to the right of F;. Then, we have A;F, = x; - ¢ and
+
+Aj, F2 = x; + ¢, so A, F, + Ay F2 = 2x). Since this must equal 2a, Bo
+
+we have x; = a, which means A; = (a,0). Similarly, the other
+point where & intersects the x-axis is Ay = (—a,0). Therefore, the
+length of the major axis is 2a, and this length equals the constant
+sum PF; + PF? for points P on the ellipse.
+
+‘Important: If P is onan ellipse with foci F, and F2, then PF, + PF» equals the length
+VV of the major axis of the ellipse.
+
+Next, suppose that B; = (0,b), with b > 0, is a point where & intersects the y-axis. Then, since
+F; = (c,0) and F, = (-c,0), we have
+
+By Fy + ByFo = Vb? + c2 + Vb? + c2 = 2 Vb2 + ¢2.
+
+Because B; is on the ellipse, this sum must equal 22, which gives us Vb? + c? = a. Squaring both sides of
+this and rearranging the result gives us b* = a* —c?. Similarly, the point B7 = (0,—b), where b? = a2-
+and b > 0, is on €. So, the minor axis has length 2b.
+
+We now have the endpoints of both axes. Let's try to find an equation whose graph is the whole
+ellipse. Let P = (x, y) be a point on the ellipse. From PF, + PF; = 2a, we have
+
+\e- oP + 2+ ort oF + y? = 2a.
+
+Unfortunately, we have no choice but to square this equation to get rid of the radicals. Instead of
+Squaring right away, we first move one of the radicals to the right to get
+
+Ja-oP + = 24- Vixt cP + 2.
+
+This allows us to square the equation without having to multiply the two radical expressions. Squaring
+this equation gives (x ~c)* + y* = 4a” ~ 4a V(x +c)? + y? + (x +0)? + y*. The y? terms cancel, and we can
+isolate the remaining square root to find
+
+da f(x + cP + y? = da? + (x +0)? ~ (x0)? = da? + Axe.
+
+132
+
+--- Printed page 133 | Source PDF page 152 ---
+
+5.5. ELLIPSES
+
+Dividing by 4 gives usa y(x +c) + y? = a? +.xc, Squaring again gives a2(x +c)? +a2y? = a4 + 2a2xe + x7c?.
+Expanding the square on the left gives
+
+ax? + 2n?xe + arc? + a?y? = a4 + Qarxe + x°c*.
+The 2a?xc terms cancel. We then move the x? and y? terms to the left and the other terms to the right to
+
+give
+(a? = c?)x? + ay? = a4 — ac?
+
+Aha! We recognize a? — c? = b? on the left. We find b? again on the right when we factor a? out:
+at — ac? = a?(a? - c*) = a?b?. Now, our equation is b?x? + a*y? = a?b*. Dividing by ab? gives us the
+surprisingly simple
+
+2 ¥
+
+We can reverse the steps above to show that:
+
+Important: The graph of the equation - + e = 1, where a > b > 0, is an ellipse with
+major axis of length 2a, minor axis of length 2b, and foci (c,0) and (—c, 0),
+
+where c = Va? — b?.
+
+The endpoints of the horizontal axis of the graph of 4 - fa = lare (a,0) and (—a,0). To get a sense for
+
+why, we note that in the equation S + a = 1, both 5 and ¥ are squares, so they are both nonnegative.
+Since their sum is 1 and both are nonnegative, each must be no greater than 1. We can only have - =1
+
+if & = 0, so we only have x = a or x = —a if y = 0. Moreover, we cannot have x* > a2, so x can be no
+farther from 0 than a is. Therefore, (a,0) and (—a,0) are the most extreme points horizontally from the
+center. Similarly, (0, b) and (0,—b) are the most extreme points vertically from the center.
+
+With this in mind, we can now get a feel for this equation by thinking about what happens as we
+vary a and b,
+
+2
+Problem 5.21: Consider the graph of the equation 3 + r =1.
+| (a) What happens to the graph if a = b?
+| (b) In which of the three graphs below is a/b largest? The smallest?
+y y !
+
+y
+
+x “TT: Sen
+
+(c) What happens if a < b?
+Pine - oe
+
+~ 433
+
+--- Printed page 134 | Source PDF page 153 ---
+
+CHAPTER 5. CONICS
+
+Solution for Problem 5.21;
+
+(a)
+
+(b)
+
+(c)
+
+Ifa = b, then we can rewrite the equation as x” + y’ = a. The graph of this equation is a circle with
+center (0,0) and radius a. But how can this be? We're studying ellipses, not circles.
+
+Important: Circles are ellipses.
+
+V
+
+But if circles are ellipses, what are the foci of a circle? We know that the foci of an ellipse that is
+the graph of the equation S + y = ]are the points (c,0) and (~c,0), where c = Va2 — b?. But when
+a = b, we have c = 0, which puts both of our foci at the center of the circle, (0,0).
+
+Now, we see why a circle can be considered an ellipse. If we let the foci F, and F of an ellipse
+be the same point, which we'll call O, then our condition that “PF, + PF is constant” becomes
+“2PO is constant.” In other words, every point on the ellipse is the same distance from O, which
+means the ellipse is a circle.
+
+We know we have a circle when a = b. To analyze the shape of the ellipses that result as we choose
+values of a that are larger than b, we consider the endpoints of the axes of the ellipses.
+
+y y y
+
+—_LIy ln ee ie,
+ae ee ee ee
+
+q
+
+The endpoints of the major axis of the ellipse are (a,0) and (—a,0), while the endpoints of the
+minor axis of the ellipse are (0,b) and (0,—b). As we saw in part (a), when a = b, we have a circle.
+If a/b is slightly greater than 1, then the ratio of the length of the major axis to the length of the
+munor axis is slightly greater than 1. This means the ellipse is almost a circle, as in the ellipse at
+left above. Increasing the ratio a/b increases the ratio of the major axis to the minor axis. The
+larger this ratio is, the more “stretched” the resulting ellipse is. So, the ellipse at right above has
+the largest ratio a/b and the one at left above has the smallest ratio a/b.
+
+Sidenote: Eccentricity is one measure of how “stretched” an ellipse is. The eccentric-|
+ity of an ellipse is defined as the ratio of the distance between the ellipse’s|
+foci to the length of its major axis. So, the eccentricity of a circle is 0, and
+the greater the eccentricity of an ellipse, the more “stretched” the ellipse is,
+
+Now that we've tackled what happens if a = b and as a gets greater and y
+greater than b, we wonder what happens if a < b. We start by finding a few
+
+points on the resulting graph when a < b. The easiest, as usual, are those ()
+on the coordinate axes. As before, (a,0) and (-a,0) are on the graph, as are
+
+(0,b) and (0,-b). However, this time, we have a < b. In other words, the
+major axis is vertical, not horizontal! So, the graph is still an ellipse, but the
+foci and major axis are on the y-axis, not the x-axis. At right, we have the
+graph of an ellipse in which the major axis is vertical.
+
+134
+
+--- Printed page 135 | Source PDF page 154 ---
+
+5.5. ELLIPSES
+
+We have just discovered that the major axis of the graph of an equation of the form 4 + is =1
+is horizontal when a > b and vertical when b > a. We don’t need to memorize this. As described in
+Problem 5.21, we can simply think about where the endpoints of the axes are to see when the major axis
+is vertical and when it is horizontal.
+
+We now have a pretty good handle on ellipses centered at the origin. Of course, not all ellipses are
+centered at the origin.
+
+Problem 5.22: Suppose that ellipse & has (h,k) as its center, (h + ¢,k) as a focus, and a major axis of
+length 2a. Show that & is the graph of the equation
+
+_ py2 _ p)2
+(x —h) rae k) af
+
+where b? = a? — ¢?.
+
+Solution for Problem 5.22: Back in Section 5.1, we started with a parabola with its vertex at the origin, and
+then translated the parabola so that its vertex was at (h,k). We use a similar strategy here.
+
+In Problem 5.20, we found that an ellipse with foci (c,0) and (-c,0) and major axis of length 2a is the
+graph of the equation
+2
+ate
+
+where a > b > 0 and b? = a? ~c’. Let this ellipse be D. The origin is the center of this ellipse, since it is
+the midpoint of the major and minor axes.
+
+Because (h,k) is the center of & and (h + c,k) is one focus of &, the other focus is c to the left of the
+center, at (i — c,k). So, the center and the foci of & result from translating the center and foci of D right h
+units and up k units. Furthermore, the major axes of the two ellipses are equal in length, so we suspect
+that € is the result of translating D right h units and up k units. :
+
+To show this is the case, we let F; and F> be the y
+foci of D and F’ and F’, be the foci of &. We also let Futethged
+P = (x,y) be on D and let P’ = (x + h,y +k), so P” g
+is the result of translating P right h units and up k
+units. We wish to show that P’ is on &. P = (x,y)
+
+__Since Pis on D, we have PF, +PF2 = 2a. Because IN
+
+P’F, is a translation of PF,, we have P’F, = PF,. eo
+Similarly, we have P’F’, = PF2, so P’F! + P'F, = x we
+PF, + PF2 = 2a, which means that P’ is on ellipse
+
+&. Conversely, every point on & is the result of
+
+translating some point on D right h units and up k
+units.
+
+So, for every point (x, y) on the graph of S + a = 1, there is a point (x’, y’) on the graph of &, where
+
+(x’, y') = (x +h, y +k). We therefore have x = x’ — hand y = y’ —k, where (x, y) is on D and (x’, y’) is on
+
+135
+
+--- Printed page 136 | Source PDF page 155 ---
+
+CHAPTER 5. CONICS
+
+&. Substituting these into our equation for D tells us that & consists of all points (x’, y’) such that
+
+(nye (y =k? |
+ai + ne 1.
+
+Therefore, we have:
+
+Important: The standard form of an equation whose graph is an ellipse with a
+VY horizontal major axis is
+
+(x — hy? . (y-k? _
+a b
+
+where a > b > 0. The center of the ellipse is (i,k), its major axis has
+
+length 2a, its minor axis has length 2b, and its foci are (h + c,k), where
+
+1,
+
+c= Vaz -B?. oe ee ee
+
+Note that we don’t have to memorize the expressions for the lengths of the axes of the graph of
+
+(xh?  (y-k?
+a a
+
+is
+
+Since the major axis is horizontal, its endpoints have y = k, just like the center. This leaves us = =1
+so (x —h) = a”, which means x — h = +a. This tells us that the endpoints of the major axis are a to the
+left and right of the center, so the major axis has length 2a. In other words, thinking about the values of
+x and y that make each fraction equal 1 tells us the lengths of the axes. 0
+
+In much the same way, we can show that for an ellipse with a vertical major axis, we have:
+
+Important: The standard form of an equation whose graph is an ellipse with a
+
+VY vertical major axis is
+
+(x-hy (y-k?
+a + Be as
+
+,
+
+where b > a > 0. The center of the ellipse is (h,k), its major axis has
+length 2b, its minor axis has length 2a, and its foci are (h,k + c), where
+
+c= Vb - 9,
+
+Make sure you see that there’s nothing really new here. This is basically the same information
+that we learned in Problem 5.22. You shouldn’t memorize all this information. Even the relationship
+between c (the distance from each focus and the center) and the lengths of the axes has a nice geometric
+relationship that prevents us from having to memorize a formula for a, b, and c.
+
+Probiem 5.23; Show that in an ellipse, the distance between an endpoint of the minor axis to ell
+focus equals half the length of the major axis, Use this to find an equation that relates the distance
+
+between the foci to the lengths of the axes.
+
+oe
+
+136
+
+--- Printed page 137 | Source PDF page 156 ---
+
+5.5. ELLIPSES
+
+Solution for Problem 5.23; We start with a diagram at right. Let C be
+the center of the ellipse, A} and A> be the endpoints of the major
+axis, B; and B2 be the endpoints of the minor axis, and F; and F2
+be the foci. We wish to relate B,F, to A;A2, the length of the major
+
+4A |
+axis, so we note that B,F) + B, Fy = A,A2 because B; is on the ellipse. aa ¢ Fy A
+
+All we have to do now is take care of B;F2. Our diagram suggests
+that B,F, = B, F2. To see that this is the case, we note that CF; = CF
+because the center of the ellipse is the midpoint of the segment
+connecting the foci. Since we also have B,C 1 F)F, we can apply
+the Pythagorean Theorem to triangles AB,CF; and AB, CF» to see that
+
+Bp
+
+ByFy = V(CFi)? + (CBy)? = ¥(CF2)? + (CBi)? = BiFo.
+We also could have determined this by noting that the two right triangles are congruent.
+
+Combining BF, = ByF2 and ByF, + ByF2 = A\A2 gives us 2B,F, = A,Az2, so BF, = A,A2/2. The
+Pythagorean Theorem applied to AB,CF, gives us (B;F)* = (CB,)* + (CF,)*. Substituting BF; = A,A2/2
+into this gives (A;A2/2)* = (CB,)* + (CF;)*. Multiplying by 4 gives us
+
+(A, A2)* = 4(CB,)? + 4(CF1)* = (2CB,)* + (2CF;)*.
+
+Since C is the midpoint of B,Bz, we have 2CB, = B,Bo. Similarly, we have 2CF, = F,F2, so the equation
+(AA2)? = (2CB,)? + (2CF,)* gives us (A,A2)* = (B1B2)* + (FiF2)*. This means we have
+
+(major axis length)* = (minor axis length)? + (distance between foci).
+
+This problem revealed a couple useful facts about ellipses:
+
+Important: Let B be an » endpoint of the minor axis of an ellipse, F be a focus of the
+Vv ellipse, and C be the center of an ellipse. Then, ABFC is a right triangle,
+BC equals half the length of the minor axis, and BF equals half the length
+of the major axis. Therefore, the length of the major axis, the length of
+the minor axis, and the distance between the foci can be related by the
+Pythagorean Theorem:
+
+(major axis length)” = (minor axis length)? + (distance between foci)*.
+
+As with our other formulas, this one doesn’t need to be memorized. Once you understand it, you
+can produce it whenever you need it.
+
+To recap, we’re now able to relate many notable parts of the graph of an ellipse with horizontal and
+vertical axes to the equation that produced the graph. We first put the equation in the form
+
+(x-hy?  (y-h?
+a * b2
+
+The center is (i,k), since this point makes both fractions 0. The endpoints of the horizontal axis are those
+points that make the first fraction 1 and the second 0, and the endpoints of the vertical axis make the
+
+=1.
+
+\>
+
+--- Printed page 138 | Source PDF page 157 ---
+
+CHAPTER 5. CONICS “
+
+first fraction 0 and the second 1. Finally, we can find the distance from the foci to the center with the
+relationship we just discovered with the Pythagorean Theorem.
+If the axes of an ellipse are not horizontal and vertical, then the equation that produces the ellipse
+
+cannot be written in the standard form w-nf 4 Wh? = 1, We will learn how to handle such ellipses ina
+later text in the Art of Problem Solving series.
+
+We'll now get a little practice working with specific ellipses.
+
+Problem 5.24: Graph each of the ellipses described below, and find an equation that produces the
+given graph. Then, find the center, foci, and the lengths of both axes of each ellipse.
+(a) The center is (4,-2), the major axis is horizontal with length 6, and (4, —3) is one endpoint ot
+
+the minor axis.
+(b) The foci are (—3,-1) and (-3,3), and the ellipse passes thro
+
+ugh (-5, 1).
+lie ee
+
+Solution for Problem 5.24:
+
+(a) We start with a sketch of the graph. Because the major axis is horizontal
+with length 6, its endpoints are 3 to the left and to the right of the center, at
+(1,-2) and (7, -2), as shown. Since the given endpoint of the minor axis is 1
+unit below the center, the other endpoint is 1 unit above the center, at (4, -1)
+
+To find the equation whose graphis this ellipse, we start with the standard
+form
+(-h?  (y-kP | 1
+
+ed
+
+a b
+From the center (4,—2), we know that our numerators on the left are (x — 4)? and (y + 2). From
+the lengths of the axes, the denominator of the x term is (6/2)? = 9 and the denominator of the y
+
+term is (2/2)? = 1. (The x term has the larger denominator because the major axis is horizontal.)
+
+ta
+
+Finally, we can find the distance between the foci with the relationship
+(major axis length)* = (minor axis length)? + (distance between foci)’,
+
+from which we find that the foci are 4 V2 apart. The major axis is horizontal, so the foci are 2 V2
+to the left and to the right of the center, at (4 + 2 V2, -2) and (4 - 2 V2, -2).
+
+(b) We start with a sketch of the ellipse. At first, we only know one point on ‘
+the ellipse, so we'll have to see what information about the ellipse we can
+get from the foci. The foci of this ellipse are on the same vertical line, so the
+major axis is vertical. The center is the midpoint of the segment connecting i
+the foci, which is (~3,1). Aha! This point is 2 units to the right of the given
+point on the ellipse (—5,1). From this, we know that the minor axis has
+length 2-2 = 4. The minor axis is horizontal and the center is (-3, 1), so the
+equation whose graph is the ellipse is
+
+(x+3% | (y-1)
+
++ ——_ =
+
+2 Be
+
+wih
+aT
+fee)
+
+--- Printed page 139 | Source PDF page 158 ---
+
+5.5. ELLIPSES
+
+0
+
+Problem 5.25: Graph each of the equations below, then find the center, foci, and the lengths of both
+
+axes of the graph.
+_1)2 2
+(a) w v2 “i (o) x2 +4y? + 6x + 16y +24=0
+
+for some value of b. (We know the denominator of the first fraction is (4/2)? because the minor
+axis is horizontal with length 4. We can even check our work at this point by noting that (-5, 1)
+satisfies this equation.) To find the denominator of the second fraction, we have to find the length
+
+of the major axis. Since
+(major axis length)? = (minor axis length)? + (distance between foci)’,
+
+the length of the major axis is 4 V2. Therefore, the denominator of the (y- 1) term in the equation
+is (4 V2/2)? = 8, and our equation is
+(x+3)P , y- iy
+4 8
+Now that we have the length of the major axis, we see that the endpoints of the major axis are
+(-3,1+ 2 V2) and (-3, 1-2 V2). Using 2 V2 ~ 2.8, we can locate these endpoints on the Cartesian
+plane and produce the graph shown.
+
+1.
+
+Solution for Problem 5.25:
+
+(a)
+
+(b)
+
+First, we note that the denominator of the y term is larger than that of ,
+the x term, so the major axis is vertical. The numerators are both zero ¢
+for (x, y) = (1,-7), so this point is the center of the ellipse. The endpoints
+
+of the major axis are directly above and below the center, so they occur -
+when x = 1, which leaves us 7? =1,soy+7 = + V25. This tells us that
+the endpoints of the major axis are ¥25 above and below the center, so
+the major axis has length 2 ¥25 = 10. Similarly, the minor axis has length
+2V16 = 8.
+
+Using the relationship among the distance between the foci and the
+lengths of the axes, we find that the foci are ¥100 — 64 = 6 apart, so they
+are 3 from the center. Because the major axis is vertical, the foci are 3 above and 3 below the center,
+at (1,—10) and (1, —4). Using the center and the lengths of the axes, we can produce the graph at
+
+right.
+The equation has both an x and a y? term, but the coefficients of these two terms are different. So,
+we know the graph of the equation isn’t a circle, since the coefficients of x* and y? are the same
+in the general form of an equation whose graph is a circle. Therefore, we suspect the graph is an
+ellipse, so we try to write the equation in the standard form of an equation whose graph is an
+ellipse.
+
+We start by completing the square. We first group the x terms and the y terms, and move the
+constant to the other side. This gives us
+
+x? + 6x + 4y’ + 16y = -24.
+
+--- Printed page 140 | Source PDF page 159 ---
+
+CHAPTER 5. CONICS
+
+Oo
+
+Problem 5.26: What is the graph of each of the following equations:
+
+| (a)
+
+Adding 9 to both sides completes the square in x. Factoring 4 out of each of the y terms gives
+4(y* + 4y), so we must add 4: 4 to both sides to complete the square in y:
+
+x4 6x4+944(y? + 4y +4) = -24 +9 + 4(4).
+
+Therefore, our equation is (x + 3)? + 4(y + 2)? = 1. Uh-oh. Where are the denominators on the left
+side? We can view the denominator of the (x + 3)? term as 1, but what about the 4(y +2)? term; do
+we let that denominator be 1 also? But then what do we do with the 4?
+
+We move the 4 to the denominator of the 4(y + 2)? term by writing y
+this term with a denominator of }. This makes our equation
+
+(x+3P | (y+2? _ ;
+| * ia =" :
+
+We know how to deal with this equation. The center is (-3,-2). Cc)
+The major axis is horizontal because the denominator of the x term is
+
+greater than that of the y term. The length of the major axis is 2 V1 =2
+and the length of the minor axisis2 [3 = 1. The foci are y1- j= #£
+
+units horizontally from the center, so the foci are (—3 + 4 —2) and
+
+(-3- s, —2). Finally, we can produce the graph shown at right.
+
+spi. eS SD SSIS aS
+
+zy 2)
+
+0 (b) 9x7 + 4y? - 16y +52 =0
+
+4 9
+
+Solution for Problem 5.26:
+
+(a)
+
+A quick glance at the left side might make us suspect that the graph of this equation is an ellipse.
+However, the right side is 0, not 1. Because the numerators of the terms on the left are squares,
+both terms are nonnegative for all real x and y. Therefore, we can only have 0 on the left side if
+both terms equal 0, which happens only when (x, y) = (0,2). So, the graph of this equation consists
+of this single point.
+
+The 9x* and 4y” terms suggest that the graph is an ellipse, so we try to write the equation in the
+
+standard form for an ellipse. Completing the square in y and moving the constant to the right
+gives 9x? + 4(y ~ 2)? = -36. Then, we divide by 36 to get
+
+x (y-2/
+
+d 9
+
+=-1,
+
+As in part (a), the two terms on the left must be nonnegative, so their sum cannot be negative.
+Therefore, no ordered pair (x,y) of real numbers satisfies this equation. Hence, the graph of
+
+this equation is empty—there are no points on the Cartesian plane whose coordinates satisfy the
+equation.()
+
+140
+
+--- Printed page 141 | Source PDF page 160 ---
+
+5.5. ELLIPSES
+
+In part (b) of Problem 5.25, we rearranged an equation of the form Ax? + By? + Cx + Dy + E = 0,
+where A, B, C, D, and E are constants with AB > 0, into the standard form of an ellipse. However, in
+Problem 5.26, we see that not all such equations can be put in the standard form of an ellipse. Therefore,
+we see that:
+
+WARNINGI!! — Not every equation of the form Ax? + By? + Cx + Dy + E = 0, where
+y A,B, C, D, E are constants with AB > 0, has a graph that is an ellipse.
+The graph of the equation may be a point, or may be empty.
+
+In order to tell if the graph of an equation of this form is an ellipse, we try to write it in the standard
+
+form of an ellipse by making one side = + YW" and the other side constant. If the constant is
+positive, we can divide by it to produce our standard form, and the graph is an ellipse. If the constant
+
+is nonpositive, then the graph is not an ellipse.
+
+Sidenote: If the graph of Ax? + By? +Cx+Dy+E = 0, where A, B, C, D, E are constants
+S with AB > 0, is a point, the graph is sometimes referred to as a degenerate
+ellipse.
+
+Problem 5.27: The graphics program we used to write this book doesn’t have y
+a command to graph an ellipse. It does, however, have a command to graph
+a circle given its center and radius. It also allows the user to scale a graph
+horizontally or vertically. (When we “scale a graph horizontally,” we multiply |
+the x-coordinate of every point on the graph by a fixed constant.) How can we ‘Wiss
+use this program to produce the ellipse at right?
+
+\V
+
+ST TS OTE SE th HE
+
+Solution for Problem 5.27: We've already seen that a circle is a specific type of y
+ellipse. This wasn’t a surprise, because an ellipse looks like a circle that has been
+“stretched.” Our graphics program allows us to stretch a graph horizontally or
+vertically, so maybe we can simply stretch a circle into an ellipse. _ sf] Py
+
+Our desired ellipse has a horizontal major axis with length 8 and a vertical
+minor axis with length 4. So, we start with a circle with diameter 4 (shown at
+right), and we plan to scale it horizontally by a factor of 2 to make our ellipse.
+
+We have to show that this scaling does produce an ellipse, and not just some curve that looks a lot
+like an ellipse but isn’t quite an ellipse. To do this, we start with the equation whose graph is the circle,
+and consider the effect of the scaling on this equation. The equation of the circle is simply x7 + y2 = 4.
+But what does the scaling do?
+
+The scaling doubles the x-coordinate of every point on the graph. So, for every point (x, y) on the
+graph of x? + y’ = 4, there is a point (x’, y’) on the scaled graph such that (x’, y’) = (2x, y). From x’ = 2x,
+we have x = x’/2. Letting x = x’/2 and y = y' inx’ + y’ = 4 gives us (x’/2) + (y’)? = 4, which looks a lot
+
+141
+
+--- Printed page 142 | Source PDF page 161 ---
+
+CHAPTER 5. CONICS
+
+like an equation of an ellipse. Dividing by 4 then gives us
+16 4 ,
+
+Graphing this equation does indeed give us the desired ellipse with horizontal major axis of length 8
+and vertical minor axis of length 4. 0
+
+There's nothing special about scaling horizontally. If we similarly scale a circle in any direction, we
+produce an ellipse. With some more advanced geometric tools, we can show that if we scale a closed
+figure in some direction by a factor k, then the area of the scaled figure is k times the area of the original
+figure. As an Exercise, you'll use this fact to explain why we have the following:
+
+Important: The area of an ellipse with major axis of length 2a and minor axis of
+
+VY length 2b is abn.
+a
+
+5.5.1 Find an equation whose graph is the ellipse shown at right. y
+5.5.2 Find the foci, center, and lengths of the axes of the graph of the equation (|
+
+x° + 4’ + 8y = -3. Graph the equation.
+
+N
+
+5.5.3 Find the foci, the lengths of the major and minor axes, and the center ¢—S
+of the graph of the equation x” + 2y’ —12y+4x+2=0.
+
+5.5.4 An ellipse has foci at (0,0) and (14,0) and passes through the vertex of
+the parabola with equation y = x” — 10x + 37. Find the length of the major axis
+of this ellipse.
+
+5.5.5 Scaling a closed figure in some direction by a factor k produces a figure with area k times the area
+
+of the original figure. Use this fact to explain why the area of an ellipse with major axis of length 2a and
+minor axis of length 2b is abr.
+
+5.6 Hyperbolas
+
+Suppose we have points F and F2 in a plane. For any positive constant k, the *
+Jocus of all points P in the plane such that |PF; — PF2| = k is called a hyperbola, an . i
+example of which is shown at right. As you can see, unlike the other conic sections \
+we have studied, a hyperbola consists of two pieces, which are called branches of v7 cr
+the hyperbola.
+
+As with an ellipse, the points F; and F2 are the foci of the hyperbola. The line.
+connecting the foci meets the hyperbola at the vertices of the hyperbola (just as with a parabola, the
+vertex of each branch of a hyperbola is an “extreme” point of a branch of the hyperbola). The midpoint
+of the segment connecting a hyperbola’s vertices is the hyperbola’s center.
+
+142
+
+--- Printed page 143 | Source PDF page 162 ---
+
+5.6. HYPERBOLAS
+
+Problems Me
+
+Problem 5.28:
+(a) Let‘H bea hyperbola with foci F; = (c,0) and Fz = (—c,0) and vertices V; = (a,0) and V2 = (-a,0),
+where @ and c are positive constants with c > a. Show that if P is on the hyperbola, then
+
+|PF, — PF3| = 2a, Suppose that P is closer to F) than to F;, Then, how can we write the equation
+
+|PF, — PF2| = 2a without the absolute value signs?
+
+(b) Let P be (x, y). Show that if P is on ‘H, then % — © = 1, where b? = 2 - a2. Let‘H’ be a hyperbola
+with foci (4 + c,k) and vertices (h +a,k), where a, c,h, and k are positive constants and ¢ > a. Find
+an equation whose graph is ‘H’.
+
+2
+
+Problem 5.29: .
+(a) Graph the equation © - 4 = 1 by finding several points on the graph.
+(b) Graph the equations } = $ and } = —# on the same Cartesian plane as your graph in part (a).
+(c) Isit possible for your graphs in parts (a) and (b) to meet?
+
+(d) What happens to these graphs as x gets very large? Why?
+
+(e) How can you use the graphs of =4 = “* and #4 = —* to help you graph the hyperbola
+) Brap 3 “a r a P you grap’ ype
+
+FH 3
+
+Problem 5.30: ;
+(a) Graph the hyperbola 4 — e = 1 for various values of a and b. How do the values of a and b
+affect the graph?
+
+(b) What happens if the y term is positive and the x term is negative? For example, what is the
+graph of © - x =1?
+
+Problem 5.31: Find the center and vertices of the graph of each equation given below, and then graph
+the equation.
+
+(y+1)?  (x-2)? _
+or: 16
+(b) 4y? - x? + 16y + 6x = -23
+
+1
+
+Problem 5.32: Back in Problem 5.26, we looked at equations that produce “degenerate” ellipses. These
+equations almost exactly matched the standard form of an equation whose graph is an ellipse, except
+that the isolated constant term was 0 or negative rather than being 1. In this problem, we investigate
+corresponding equations that look like they have hyperbolas as their graphs. Find the graphs of each
+of the following:
+
+x (y-2/
+4 9
+x (y-2)
+4
+
+-—_—_—___
+
+b
+(b) .
+
+—_—_—_——__==== —"s
+
+a
+
+(a)
+
+LL ,
+143
+
+--- Printed page 144 | Source PDF page 163 ---
+
+CHAPTER 5. CONICS
+
+(a) Let H be a hyperbola with foci F; = (c,0) and Fy = (-c,0) and vertices V; = (a,0) and
+V2 = (-a,0), where @ and ¢ are positive constants with c > a. Find an equation whose graph is
+H
+
+(b) Let H’ be a hyperbola with foci (h + c,k) and vertices (h + a,k), where a, c, h, and k are positive
+
+constants. Find an equation whose graph is ‘H’.
+
+Problem 5.28: |
+
+Solution for Problem 5.28:
+
+(a) We start with the definition of a hyperbola. Suppose the point P = (x, y) is on the hyperbola. Then,
+the difference |PF; — PF2| is constant for all possible P. But what is this constant?
+
+We find this constant difference the same way we found the constant sum for an ellipse.
+
+Concept: When faced with a new problem that’s very similar to a problem you know
+C= =3 _ how to do, use your solution to the known problem as a guide for the new
+problem.
+
+We consider a specific point on the hyperbola, namely, vertex V;. Since V;F) = c—aand V;F2 = c+a,
+we have |V}F; — ViF2| = |(c — a) — (c + 4)| = |-2a| = 2a. Because V, is on the hyperbola and
+|V,F, — Vi F2| = 2a, we know that the constant difference |PF, — PF>| is 2a.
+
+To get rid of the absolute value, we'll first investigate points on the hyperbola that are closer to
+F, than to F. If P is closer to F2 than to F;, then we have PF, > PF. This means PF; — PF2 > 0,s0
+|PF, — PF2| = PF; — PF. Therefore, the equation |PF, — PF2| = 2a is PF, — PF; = 2a. We can use the
+distance formula to find PF; and PF2, so we now have an equation for our hyperbola:
+
+Ya-oP+y—Jix+or+¥ = 2a.
+This is very close to the initial equation we had on page 132 for an ellipse, which was
+
+Yoc~ oP + P+ sfx + oP +P = 20.
+
+The only difference between these two equations is the sign before the second radical. We have a
+situation very much like our ellipse equation, so we use the same strategy we used to simplify the
+ellipse equation. We first isolate one radical,
+
+Vix -ch+y* =2a+ ye +c? + y?,
+
+then square both sides, to get
+(x-o + ¥? = (20)? + 2(20)(J(x+ P+ )+ torr,
+Rearranging, we have
+
+4a f(x +cP + y? =(x-cP + y? - (x +0)? - ¥* - (20)?
+=x 2+? + y? - x2 - 2xc - 2 - y? - 40?
+= —4xc ~ 4a”,
+
+nl
+
+--- Printed page 145 | Source PDF page 164 ---
+
+5.6. HYPERBOLAS
+
+Dividing both sides by 4 and squaring again will get rid of the radical and give us
+a2((x +c)? + y?) = x2c? + 2xen? + a4
+
+Expanding the left side gives us a2x? + 2xca? + a2c? + a?y? = xc? + 2xca? +a‘. Bringing the x’s and
+y’s to one side and moving the constants to the other gives
+
+(7 - a’) - ay? = a (c? - a’).
+Dividing both sides by a?(c? — a”) gives us
+
+Finally, we let b? = c? — a, and we have - to 1.
+
+We've now shown that if P = (x, y) is on the hyperbola such that PF; > PF2, then (x, y) satisfies
+
+the equation » - a = 1. If Pis closer to F; than to Fr, we have PF, < PF2,s0 PF; — PF2 < 0. In this
+
+case, we have |PF; — PF2| = —(PF — PF2), so the equation |PF; — PF2| = 2a becomes PF; — PF = —2a.
+We can then work through essentially the same steps as above to find that (x, y) satisfies aS - 4 =1
+
+in this case, as well.
+
+(b) The center of the hyperbola in part (a) is (0,0) and the center of the hyperbola in this part is (h, k).
+Otherwise, the two hyperbolas are the same. That is, hyperbola ‘H’ in this part is the result of
+translating hyperbola H rightward h units and upward k units. So, for each point (x, y) on H,
+there is a point (x’, y’) on H’ such that (x’, y’) = (x +h, y +k). Therefore, we have x = x’ —h and
+y = y’ —k. Substituting these into our equation in part (a), we have
+
+@/-hP (y-kP |
+a Bo
+
+where b? = c? — a”. We can reverse all these steps to show that:
+
+1,
+
+‘Important: The graph of the equation
+
+V (x—hy? (yk?
+a b
+
+is a hyperbola with center (h, k), vertices (h+a,k), and foci (h +c, k), where
+c = a* +b’. This is the standard form of an equation whose graph is a
+hyperbola that opens horizontally.
+
+=1
+
+You shouldn’t need to memorize that the vertices of the graph of
+
+(x-hP _ (y-kP |
+a eo
+
+are ( + a,k). The vertices are the points closest to the center of the hyperbola. These points occur when
+
+the negative term of the left side of the equation is 0. When this happens, we have ow = 1,sox-h = +a,
+
+1
+
+145
+
+--- Printed page 146 | Source PDF page 165 ---
+
+CHAPTER 5. CONICS
+
+Which tells us that the two resulting points on the graph are a to the left = right from the center. If
+: x= ‘ ‘
+the negative term of our equation is nonzero, then y # k, and the fraction ote is greater than 1, ae
+means that x is more than a from ht. Therefore, (x, y) is both horizontally and vertically farther from the
+center than the points we found by letting y = k, so the points that result from letting the negative term
+
+equal 0 are the vertices of the hyperbola.
+Problem 5.29:
+
+(a) Graph the equation _ “ = 1 by finding several points on the graph.
+
+(b) Graph the equations } = $ and } = —$.
+(c) Is it possible for your graphs in parts (a) and (b) to meet?
+(d) What happens to these graphs as x gets very large? Why?
+
+(e) How can you use the graphs of 4 = ua and <4 = - to help you graph the hyperbola
+
+(xh (way? >
+a Bn ee
+
+ee
+Solution for Problem 5.29:
+
+(a) Below is our table and our graph. Note that because the equation only has x? and y* and no other
+variable expressions, if the point (x, y) is on the graph, then so are (x, —y), (—x, y), and (—x, —¥). So,
+aside from first row (the vertices of the hyperbola), each row in the table gives us four points on
+
+the hyperbola. (Several of the y-coordinates are approximations.)
+
+x y
+
++3 0
+
++4 | +1.76
+
++5 | +2.67 "Bi
+
++6 | +3.46 \
+
+y
+
+4
+
++7 | +4.22
++8 | +4.94
++9 | +5.66
+
+(b) We add the graphs of the lines to the graph of our hyperbola, and
+the result is shown at right.
+
+The lines appear to “frame” the hyperbola, It looks like the
+hyperbola gets closer and closer to the lines, but doesn’t intersect
+them.
+
+(c) If the hyperbola intersects the graph of 4 = 4, then it must be at a
+point (x, y) that satisfies the system of equations
+
+No
+
+re
+9
+
+u
+
+wir =|.
+ul
+Nis >
+
+146
+
+a
+NN.
+
+x:
+
+A
+
+aS
+‘,
+
+4
+aN
+
+--- Printed page 147 | Source PDF page 166 ---
+
+5.6. HYPERBOLAS
+
+(d)
+
+(e)
+
+But squaring the second equation gives us 5 = S and rearranging this gives 5 ~ = 0. This
+equation and the first equation in our system above, x - fa = 1, cannot both be true, so the
+hyperbola cannot intersect the graph of § = 4. Similarly, it cannot intersect the graph of f= -$,
+
+x_| Hyperbola’s y | Line’s y_
+
+We investigate what happens as x gets larger by finding points
+
+on the upper portion of the right branch and on the graph of 6 3.46 4
+;= ¥ for larger and larger values of x. At right is a table 10 6.36 6.67
+showing the y-coordinates (rounded to the nearest hundredth) 20 13.18 13.33
+of points on the hyperbola and the line for various values of 50 33.27 33.33
+100 66.64 66.67
+
+x. We see that the y-coordinates get closer and closer to each
+other.
+
+Let’s take a look at why the y-coordinates get closer and closer to each other. We'll focus on
+why the line } = } approaches the upper half of the right branch of the hyperbola when x is large.
+
+Solving for y in ¥ = 4 gives y = 3. Solving for y? in 5 — ¥ = 1 gives y? = 4(5 — 1). We take the
+
+positive square root because we are interested in the cries half of the right branch, and we have
+x2
+
+a we can see that as x gets very large, the value of 5 — lis (relatively speaking) very
+
+close to = 4, which makes y = 2 V5 — 1 very close to y = 2 \e=3 |. We can be a little more precise
+with our explanation by noting that if x > 0, we have
+
+As x gets large, the value of 3 gets closer and closer to 0, so 1 -— 3 gets closer and closer to 1. This
+means that y gets closer sande closer to 2x/3, as we saw in our table.
+
+We call a line an asymptote of a graph if the graph gets closer and closer to, but does not
+intersect, the line as x and/or y Bets far from 0. As we have just seen, the lines } = } and § = —4
+
+are asymptotes of the hyperbola > == rE = 1.
+
+Similarly, we can show that:
+
+-/ k
+Important: The lines Sry dl hie are asymptotes of the graph of
+
+NY) a b
+
+(x—h? _ (y-kP
+a b
+
+Suppose we wish to graph the equation er = im = 1. We know that the graph is a hyperbola
+
+with center (h,k) and vertices (h + a,k), but this just gives us two points on the hyperbola. To get
+a quick sketch of the hyperbola, we can draw the asymptotes of the hyperbola first, then use the
+asymptotes as a guide to fill out the irae
+
+The asymptotes of the hyperbola are =" = + a Multiplying both sides by b gives the equation
+y-k= +8 (x ~h). Therefore, the saymplokes are the lines through (h, k) with slopes b/a and —b/a.
+
+=1.
+
+147
+
+--- Printed page 148 | Source PDF page 167 ---
+
+CHAPTER 5, CONICS
+
+h,k) with vertical
+ick to these asymptotes is to make a rectangle centered at (1, k
+ieee 2b Oy tana cee of length 2a. The midpoints of the vertical sides i
+are the vertices of the hyperbola, and the asymptotes of the hyperbola contain the diagonals o
+the rectangle. The result is shown below, with the sides of the rectangle dashed and asymptotes
+drawn with thin lines.
+
+If we add the graph of 7 4 Wo" = 1 to the graph we just made of &" — 4s" = 1 (including the
+
+rectangle we made to plot the asymptotes), we have a visual sense for how these equations are related:
+
+Problem 5.30:
+
+(a) Graph the hyperbola ee £ = 1 for various values of a and b. How do the values of a and b
+affect the graph?
+
+(b) What happens if the y term is positive and the x term negative? kor example, what is the graph
+ee ene en a
+
+SA AE I Ri A SEN ER ec OR
+
+148
+
+--- Printed page 149 | Source PDF page 168 ---
+
+5.6. HYPERBOLAS
+
+Solution for Problem 5.30;
+
+(a) In our first three hyperbolas below, we keep b fixed and vary a. In the second three hyperbolas,
+
+we keep a fixed and vary b. We use the asymptotes of each hyperbola as described in the last part
+of the previous problem to quickly generate the graphs.
+
+r. a y
+\],
+}
+; r ¥ 2 ¥
+Figure 5.1: 7-- = =1 Figure 5.3: 2° - 7 =1
+a, y
+Seg :
+>< x ¢ >,
+* r , 4
+2 ¥ | ey | ry
+Figure 5.4: 7-1 1 Figure 5.5: 9-47 1 Figure 5.6: 97367 1
+
+First, we notice that increasing a moves the branches farther apart. This makes sense because
+the vertices of a hyperbola are 2a apart. We also notice that decreasing a or increasing b makes
+the hyperbola “open more widely.” Examining the a explains why. Decreasing a or
+increasing b makes the slopes of the asymptotes, 2 and —2, farther from 0. In other words, the
+asymptotes are “steeper,” thereby making the hyperbola open wider. So, as 4 increases, the
+hyperbola opens wider, and as £ decreases, the hyperbola opens more narrowly.
+
+Sidenote: Just as with ellipses, we define the eccentricity of a hyperbola as the ratio of
+S the distance between the foci to the distance between the vertices. Because
+c =a? +b’, we have
+
+c Ve +P | b (*)
+= = 1+ >= yl+l-
+
+a a- a
+
+So, the “wider” a hyperbola is (meaning ° is large), the more eccentric it is
+
+145
+
+--- Printed page 150 | Source PDF page 169 ---
+
+CHAPTER 5. CONICS
+
+(b) We've seen that having y squared instead of x squared in a parabola . 7» -
+
+means the parabola opens horizontally rather than vertically. Simi-
+larly, when the y term has the larger denominator in the standard form \ WA
+
+equation of an ellipse, then the foci are on a vertical line, rather than
+on a horizontal line. So, we're not surprised to find that the graph of  4_ —,
+s = x = 1 is a hyperbola that opens up and down rather than left and
+
+right. The graph is shown at right. J aN
+
+We can also find the graph of : - a = 1 by noting that for each point
+
+(a, b) on this graph, there is a point (b, a) on the graph of gE - ¥ = 1,and
+vice versa. We've seen something like this before! Back on page 48, we noted that the points (a,b)
+and (b,a) are reflections of each other about the line y = x. Therefore, the graph of ¥£ - xg = lis
+
+>
+
+the image of the graph of 5 — + = 1 when reflected over the line y = x.
+
+Important: The standard form of an equation whose graph is a hyperbola that opens
+
+Vv vertically is
+(y-kP  (x-hyP _
+
+a b
+The center of the hyperbola is (h,k), its vertices are (h,k + a), and its foci
+are (h,k + c), where c? = a* +b. The asymptotes of the hyperbola are
+y—k=+7(x—h).
+
+1.
+
+Important: Don’t worry too much about memorizing all these various forms and
+Y formulas. It’s more important to understand how we derive them, and
+how we apply them once we have found them. You can usually look
+
+them up when you need them.
+
+Problem 5.31: Find the center and vertices of the graph of each equation given below, then graph
+the equation.
+
+(y+1P  (x-2P ©
+
+(a) 9 16
+
+1 (b) 4y* — x* + 16y + 6x = -23
+
+EER ERP eS ra Oeste i
+
+Solution for Problem 5.31:
+(a) What's wrong with this start:
+
+Bogus Solution: We haveh = 2,k = -1,a = 4, and b = 3. So, the center is (2, —1). The
+pia y term is positive, so the branches of the hyperbola open vertically.
+So, the vertices are (2,~1 + 4), which are (2,3) and (2, —5)
+The problem with this start is that the standard form of a hyperbola that opens up and down is
+
+-k? —h
+we - a = 1. So, we have a = 3, not a = 4. We could have caught our mistake by checking
+our work:
+
+150
+
+--- Printed page 151 | Source PDF page 170 ---
+
+5.6. HYPERBOLAS
+
+(b)
+
+0
+
+Important: You can easily check if you have the vertices of a hyperbola correct. They
+V must satisfy the equation of the hyperbola.
+
+This shows yet another reason you shouldn't simply memorize y
+formulas without thinking about them. If you don’t have a formula *> . oe
+quite right, and don’t understand it, you won't notice you’ve made a ia ol al
+mistake. _ J ”
+Returning to the problem, we know the hyperbola opens upward ™ *
+and downward, and the center is (2,—1). Rather than relying on our FL see Sy
+formulas, we note that the negative term is 0 for x = 2, which gives uw“ ™
+us (y + 1)?/9 = 1. From this, we find that our vertices are 3 above and 4 ’ Pt
+
+below the center, at (2,2) and (2, —4).
+
+We draw our asymptotes, y + 1 = +3(x - 2), and then we use these and our vertices to graph
+the hyperbola, as shown at right above.
+
+We first complete the square in x and y. Factoring 4 out of the y 4
+
+terms and —1 out of the x terms, we have —1(x? — 6x) + 4(y? + 4y) =
+—23. We complete the square by adding (—1)(9) for x and 4(4) for
+
+y, and we have D> P<. C
+—1(x? - 6x + 9) + 4(y* + 4y + 4) = -23 + (-1)(9) + (4)(4) = -16. oe ~
+
+Finally, we divide by —16 (make sure you see why we must divide
+by —16, not just 16) to give
+
+”
+
+(x-3? (y+2)
+
+16 0«~—C
+The center of the hyperbola is (3, -2). The negative term is 0 for y = —2, from which we find that
+the vertices are (7,—2) and (—1,—2).
+As before, we graph the asymptotes, y + 2 = +3(x — 3), and use these along with the vertices to
+graph the hyperbola, shown above.
+
+=1.
+
+Problem 5.32: Find the graphs of each of the following:
+
+x (y-2P 2 (y-2}
+EE Al LAER EERIE Ss oe PLIST IRS Atm - DT SRR EEE A en nl 4
+Solution for Problem 5.32:
+
+(a) From the left side, it looks like the graph of the equation is a hyperbola. However,
+
+2)? > 9/2
+the right side is 0, not 1. We can add we to both sides to get 4 = er Taking
+
+the square root of both sides then gives us } = +0. These two possibilities give é
+us the equations 3x = 2(y— 2) and 3x = —2(y— 2). The graphs of these are the two
+lines shown at right. vores
+
+--- Printed page 152 | Source PDF page 171 ---
+
+CHAPTER 5. CONICS
+
+The original equation is very close to an equation that we know has a hyperbola y
+as its graph. So, we look for how this equation is related to that hyperbola. In our
+graph at right, we have graphed with dashed lines the hyperbola that is the graph
+
+of F - wor = 1. From the ‘graph, we quickly see the epiktionbrlipite lines that
+form the graph of x - 2 = (are the asymptotes of the graph of ‘> os -% woe =1. =,
+
+7
+
+ao
+
+The graph of an equation such as x ~ wy-2? = 0 is considered a degenerate
+
+y
+hyperbola.
+(b) Our first instinct might be to guess that the graph of this equation is not .
+a hyperbola, just like the graph of the equation 7 e+ war = —1 is not an
+ellipse. However, multiplying the equation given in this part bares —1 produces ; /
+an equation that is in the standard form of a hyperbola: T
+(y-2F P_,
+9 4 —
+Graphing this equation produces the hyperbola at ice Algebraically speak- / .
+ing, while there are no real solutions to the equation * roa er = -1,thereare_ ,°
+
+27
+solutions to the equation | x — vy = =-1.
+Oo
+
+We now summarize what we've learned about the possible graphs that can be produced from an
+equation which is quadratic in x andjot Fe
+
+Important: Graphs of equations ot the torm Ax? + By + Cx + Dy + E = 0, where A,
+
+V B, C, D, and E are constants such that not both A and B are zero, can be
+grouped into three categories:
+
+*® One of A or B is 0. The graph is a parabola.
+
+e AB > 0. In other words, A and B have the same sign. The graph is
+an ellipse (a circle if A = B), a point, or empty.
+
+* AB <0. The graph is either a hyperbola or a pair of lines.
+
+These are not the only equations that produce parabolas, ellipses, or hyperbolas as their graphs.
+
+| Problem 5.33: In this problem, we examine the graph of the equation xy = 1
+(a) Graph the equation. Does it look like a hyperbola?
+
+(b) What lines appear to be the asymptotes of the graph in part (a)?
+| (c) Assuming the graph is a hyperbola, what are its vertices?
+
+Problem 5.34: Find the graph of the equation (x ~ 3)(y + l) =
+
+152 = Samaee
+
+--- Printed page 153 | Source PDF page 172 ---
+
+5.6. HYPERBOLAS
+
+Problem 5.33: In this problem, we examine the graph of the equation ry = 1
+(a) Graph the equation. Does it look like a hyperbola?
+(b) What lines appear to be the asymptotes of the graph in part (a)?
+
+(c) Assuming the graph is a hyperbola, what are its vertices?
+5 AT ee me
+
+Solution for Problem 5.33:
+
+(a) We solve the equation for y to find y = 1, Choosing various values of y
+
+x, we generate the graph at right.
+
+4
+The graph sure looks like a hyperbola, but this hyperbola doesn’t
+open horizontally or vertically. Instead, it appears to be the result of \
+rotating a horizontally-opening hyperbola 45 degrees counterclock- = >.
+wise. In a later text in the Art of Problem Solving series we'll study
+trigonometry, which we can use to prove that this graph is the result
+
+of rotating the graph of x = ¥ = 1 forty-five degrees counterclockwise
+about the origin.
+
+‘Important: If k is a nonzero constant, then the graph of the equation xy = k is a
+VY hyperbola.
+
+(b) The graph appears to approach, but not intersect, either coordinate axis. Clearly, we can’t have
+x = Oor y = 0 in the equation xy = 1, since this will give us 0 = 1, which can never be true. So, the
+graph of xy = 1 does not intersect either axis. However, because we have y = 1 as x gets large, y
+gets very close to 0. The same happens if x is much less than 0. Therefore, the x-axis, which is the
+graph of y = 0, is an asymptote of the graph.
+
+Similarly, when y is very large, x is close to 0. The graph of xy = 1 never intersects the y-axis,
+but approaches the y-axis as y gets large. So, the y-axis is also an asymptote of the graph.
+
+Note that the asymptotes of the graph are perpendicular. We call a hyperbola with perpendic-
+ular asymptotes a rectangular hyperbola.
+
+(c) For each point (a, +) on the graph of xy = 1, we see that the point ( 1 a) is also on the graph. In other
+words, the graph xy = 1 is symmetric about the line x = y. The line that divides both branches
+into two symmetric pieces must pass through the vertices of the hyperbola, so the vertices of the
+hyperbola occur where x = y. Setting x = y in xy = 1 gives us y” = 1, so y = +1. Therefore, the
+vertices are (1,1) and (-1,-1).
+
+Oo
+Problem 5.34: Find the graph of the equation (x — 3)(y + 1) = —4. 4
+
+Extra! For any set of five points in a plane such that no three of the points lie on the same line,
+~~ mew there is a single conic section that passes through all five points.
+
+--- Printed page 154 | Source PDF page 173 ---
+
+CHAPTER 5. CONICS
+
+Solution for Problem 5.34: We suspect that the graph is a hyperbola, both because y
+the equation is similar to the equation in the previous problem, and because the
+problem is in the “Hyperbola” section. To graph the equation, we solve for y in
+
+terms of x. We know that we can’t have x = 3, since this would give us 0 = —4. /
+
+So, we can divide both sides by x — 3, and then subtract 1, to find y = ont -1 *x
+Choosing several values of x and computing the corresponding y gives us the
+
+graph at right, which sure looks like a hyperbola.
+
+. 1 ¥
+Let's take a look at how we can reason our way to the graph from the equation
+
+(x -—3)(y + 1) = —4 once we know the graph is a hyperbola. First, we could have seen that the lines x = 3
+and y = -1 are asymptotes. If x = 3 or y = —1 in (x — 3)(y + 1) = -4, we will have 0 = —4, which is
+impossible. Therefore, the graph doesn’t intersect either x = 3 or y = —1. However, from y = -~4, -1,
+we see that if x is just above 3, but very close to 3, then y is the negative of a large number. So, x = 3 is
+an asymptote of the graph. Since =4; is very close to 0 when x is far from 0, we see that y = --1
+approaches, but never equals, —1 when x is far from 0. So, the line y = —1 is an asymptote as well. The
+asymptotes meet at (3, —1), so this point is the center of the hyperbola.
+
+The asymptotes divide the Cartesian plane into four quarters. The branches y
+of the hyperbola are in the upper left and lower right quarters, which we also |
+could have reasoned from the equation (x — 3)(y + 1) = -4. Ifx > 3 and y > -1,
+then (x —3)(y + 1) is positive, so no points with x > 3 and y > -1 are on the graph
+of (x — 3)(y +1) = —4. Similarly, we cannot have x < 3 and y < -1. Therefore, the = = =e
+hyperbola is in the upper left and lower right quarters formed by the asymptotes. : {
+
+'
+
+The vertices of the hyperbola are the intersections of the hyperbola and {
+the line through (3,-1) with slope —1. This line has equation yt+1l=-(x-—3).
+Substituting this into (x—3)(y+1) = —4 gives us -(x—3)? = —4, from which we have x—3 = +2. Therefore,
+x equals 5 or 1, and our vertices are (5,—3) and (1,1). We have our vertices and our asymptotes, and
+now we can use these as a guide to graph the hyperbola.
+
+The resemblance of the equation (x—3)(y+1) = -4 and its graph to the equation xy = 1 and its graph
+suggests we might have used our function transformation tools from Section 2.2 to find the graph of
+(x — 3)(y + 1) = -4 starting with the graph of xy = 1. To see how, we solve both equations for y, so that
+
+we have y = } and y = -4, -1, Letting f(x) = 4 and g(x) = -~4; - 1, we seek to relate f(x) and g(x).
+We do so in a series of transformations, as shown on the following page.
+
+Extra! Whena ray reflects off a curve, it behaves as if it is being
+== reflected by the line tangent to the curve at the point where
+the ray meets the curve. In the diagram, the incoming ray
+
+is parallel to the axis of symmetry of the parabola, and the
+reflection of the ray passes through the focus. This is not
+
+a coincidence! As shown in the various dotted rays, the
+reflection of every ray parallel to the axis of symmetry passes through the focus. This
+
+is why Satellite dishes are parabolic. When we point our satellite dish so that its axus
+
+is pointed directly at the satellite, the rays coming from the satellite are all essentially
+
+parallel to the axis of the dish, so if we place the receiver for the satellite signals at the
+focus of the dish, all the rays will be focused on the receiver
+
+154
+
+--- Printed page 155 | Source PDF page 174 ---
+
+5.6. HYPERBOLAS
+
+_____ Transformation - Effect on Graph _
+~f(x) = -1 Reflect graph of f(x) over the y-axis
+4 f(x) =-4 Scale the graph of — f(x) vertically by 4
+-4f(x- 3) =-y Shift the graph of —4 f(x) right 3 units
+—4f(x-3)-1=- 4, -1| Shift the graph of -4 f(x - 3) down 1 unit
+
+Our final expression for —4 f(x — 3) — 1 matches g(x), so our final graph is the graph of g. The series of
+transformations is shown below:
+
+¥ y yu u Yy
+| 4 * a4 ig
+a Y
+Sp ee ee te HE.
+v 5 1 ‘ -
+f= -f(x) = -1 -4f(xy=-4 0 -4f(x-3)=-F gx) = - 4-1
+
+O
+
+Similarly, we can show that if t is a nonzero constant, then the graph of (x—h)(y—k) = t is a hyperbola
+with center (/1,k).
+
+We have not yet seen all the forms of equations whose graphs are parabolas, ellipses, or hyperbolas.
+In a later text in the Art of Problem Solving series, we'll consider what happens when we include an xy
+term along with x* and y’ terms.
+
+5.6.1 A hyperbola centered at the origin has one focus at (—13,0) and one vertex at (5,0). Find an
+equation whose graph is this hyperbola.
+
+5.6.2 For each of the graphs below, find an equation whose graph is shown. Each graph is a hyperbola.
+
+Y
+
+2
+
+[ —~
+a
+
+id i
+
+(a) “ea (b)
+
+im
+\ \
+
+4
+
+x
+
+Note: The graph in (a) passes through (6,7) and the graph in (b) passes through (0, 6).
+
+--- Printed page 156 | Source PDF page 175 ---
+
+CHAPTER 5. CONICS
+
+5.6.3 Find the center, asymptotes, and vertices of the graph of each equation below, and then graph
+each equation.
+
+(K-37 ay (b) x2 +12x-3y? + 18y +21 =0
+
+-hy —k)? :
+5.6.4 Ifaand bare positive constants such that the graph of aor - we = lisa rectangular hyperbola,
+then what is a/b?
+
+5.6.5 Hyperbola H is the graph of the equation 3 - x = 1. One of the points of intersection of
+and the line y = ax has x-coordinate 0. Find the x-coordinates of the points of intersection of the line
+
+y = brand H.
+5.6.6% Find the foci of the graph of xy = 1. Hints: 315
+
+5.7. Summary
+
+In this chapter, we saw how to find equations whose graphs fit geometric definitions of certain curves.
+The process we used to find these equations and understand them is far more important than the
+equations themselves, or the many related facts we discovered. Many areas of study require building
+mathematical models. The process for doing so is often very similar to what we did in this chapter:
+build equations that depend on certain constants (like our h, k, and a for parabolas, for example), then
+try different values of those constants to see how they affect your model.
+
+A locus is a set of points that satisfy certain given conditions. We covered four special joci in this
+chapter:
+
+* Parabola: The locus of points in a plane equidistant from a given line (the directrix) and a point
+(the focus) not on the line. The line through the focus that is perpendicular to the directrix is the
+axis of symmetry, which divides the parabola into two pieces that are mirror images of each other.
+The axis intersects the parabola at the vertex of the parabola.
+
+The standard form of a vertically-opening parabola is y = a(x — h)? +k, where a # 0. The graph
+of this equation has vertex (h,k) and axis x = h.
+
+The standard form of a horizontally-opening parabola is x = a(y — k)? +h, where a # 0. The
+graph of this equation has vertex (,k) and axis y = k.
+
+¢ Circle: The locus of points in a plane a specified distance (the radius) from a given point (the
+center).
+The standard form of a circle is (x — h)? + (y — k)’ = r?, where r > 0. The graph of this equation
+has center (h,k) and radius r.
+
+¢ Ellipse: The locus of points P in a plane such that PF; + PF is a given constant, where F, and F2
+are two points in the plane. The points F; and F2 are the foci (plural of focus) of the ellipse, and
+the midpoint of F;F2 is the center of the ellipse. The chord (a line segment with both endpoints
+on the ellipse) that passes through both foci is the major axis of the ellipse, and the chord through
+the center that is perpendicular to the major axis is the minor axis.
+
+156
+
+--- Printed page 157 | Source PDF page 176 ---
+
+5.7. SUMMARY
+
+The standard form for an ellipse is ene + woe = 1. The center is (/1,k). The axes have lengths
+2a and 2b. If a > b, then the major axis is horizontal; if a < b, then the major axis is vertical. (If
+a = b, then the graph is a circle.) The distance between the foci can be found with the relationship:
+
+(major axis length)? = (minor axis length)? + (distance between foci)’.
+
+e Hyperbola: The locus of points P ina plane such that |PF; — PF2| is a given constant, where F; and
+Fp are two points in the plane called the foci of the hyperbola. The line connecting the foci meets
+the hyperbola at two points called the vertices of the hyperbola.
+
+The standard form for a horizontally-opening hyperbola is a = wer = 1. The center is (/,k),
+the vertices are (i + a,k), and the foci are (h + c,k), where c? = a? + b?. The asymptotes (lines the
+graph approaches, but never intersects) of the hyperbola are ah +i
+
+The standard form for a vertically-opening hyperbola is wr - oor = 1. The center is (h,k),
+the vertices are (h,k + a), and the foci are (h,k + c), where c2 = a2 + b?. The asymptotes of the
+hyperbola are = +o.
+
+Collectively, these curves are known as conic sections.
+
+Important: Don’t waste time memorizing all the formulas we discussed in this chap-
+VY ter. The formulas themselves are not terribly important—you can usu-
+ally look them up when you need them. It’s far more important to
+
+understand how we derived the formulas and how to use them.
+
+Important: Graphs of equations of the form Ax? + By? + Cx + Dy +E =0, where A,
+Wi B, C, D, and E are constants such that not both A and B are zero, can be
+grouped into three categories:
+
+¢ One of A or B is 0. The graph is a parabola.
+
+° AB > 0. In other words, A and B have the same sign. The graph is
+an ellipse (a circle if A = B), a point, or empty.
+
+* AB <0. The graph is either a hyperbola or a pair of lines.
+
+We used our understanding of parabolas and completing the square to learn how to find the maxi-
+mum or minimum of a quadratic expression.
+
+Important: Let f(x) = ax? + bx + c, where a, b, and c are constants.
+
+¢ Ifa > 0, then the mmimum value of f(x) is c — a which occurs
+when x = -2.
+e Ifa < 0, then the maximum value of f(x) 1s c— ©, which occurs
+
+=—£
+when x = —5,.
+
+eI.
+
+157
+
+--- Printed page 158 | Source PDF page 177 ---
+
+CHAPTER 5. CONICS
+
+Problem Solving Strategies
+
+Concepts: e Don’t depend too heavily on your formulas. A little thinking about
+
+| O= a problem can go a long way.
+
+« Symmetry can be a very powerful problem-solving tool.
+
+e Don’t get locked into one way of thinking about quadratics and
+parabolas.
+
+e To find the minimum or maximum value of a quadratic, complete
+the square in the quadratic.
+
+e If a problem is difficult to understand, take extra time reading and
+re-reading the problem until you are sure you understand what the
+problem is. You don’t want to spend a lot of time working on the
+wrong problem!
+
+« Be alert for equations you know how to graph easily Sometimes
+geometry can be used to solve algebra problems.
+
+e Keep your eye on the ball! Don’t forget what you're looking for in
+a problem—you don’t always have to solve for every variable in a
+problem to solve the problem itself.
+
+e When faced with a new problem that’s very sumilar to a problem you
+know how to do, use your solution to the known problem as a guide
+for the new problem.
+
+ee —_ —
+
+?
+
+Review Prostems ik
+
+5.35 For each of the parts below, describe the graph of the equation with one of the following terms:
+parabola, circle, ellipse, hyperbola, point, line, two lines, empty.
+
+(a) x =-y+7x-3 (d) +4y+2x=0 (pg) x24 2x = +4y+3
+-3
+(b) oF Leg (e) 6x°+12x+6y> =18y —(h) x=
+4
+() r+ +18y=-81 (f) t= (i) x-4y?+8y=0
+
+5.36 Find the vertex and axis of symmetry of the graph of y = 4x” - 12x + 8.
+
+5.37 Find the vertex and axis of symmetry of the graph of x = iy - 4) - 1. Graph the equation.
+
+158
+
+--- Printed page 159 | Source PDF page 178 ---
+
+REVIEW PROBLEMS
+
+5.38 The vertex of the parabola x = 4y? + 6y + c lies on the y-axis. Find the value of c.
+5.39 Find an equation whose graph is a parabola with vertex (1,5) and focus (1,3).
+
+5.40 For each of the following, find an equation whose graph is shown in the diagram.
+
+(a) ". (c) "y
+* aa am x
+
+{ {
+
+(b) ‘, (d) if
+
+|) _ Sd
+Tx x
+
+an i
+‘ 1
+
+The hyperbola in part (d) passes through (—2, 1), (—2, -3), and (4, 3).
+
+5.41 For how many values of a is it true that the line y = x +a passes through the vertex of the parabola
+y = x* +a? (Source: AMC)
+
+5.42
+(a) Find the minimum value of p(y) = 2y? - 4y + 19.
+(b) Find the maximum value of 37 - 16r — r.
+(c) Find the minimum value of the function f(x) = x4 -— 3x? - 13.
+(d) Find the minimum value of x? + 4y? - 6x + 4y + 5.
+
+5.43 GetThere Airlines currently charges $200 per ticket, and sells 40,000 tickets. For every $10 they
+
+increase the ticket price, they sell 1000 fewer tickets. How much should they charge to maximize their
+revenue?
+
+5.44 Find the smallest possible value of the length of a diagonal of a rectangle with perimeter 36. (Note:
+You cannot simply assume the rectangle is a square; you must show that the shortest possible diagonal
+occurs when the rectangle is a square.)
+
+5.45 Find the area enclosed in the graph of x? + y = 16x + 32y.
+
+5.46 Find rif ris positive and the line whose equation is x + y = ris tangent to the circle whose equation
+is x* + y’ = r. (Source: AHSME)
+
+159
+
+--- Printed page 160 | Source PDF page 179 ---
+
+CHAPTER 5. CONICS
+
+5.47 The circumcircle of a triangle is the circle that passes through all three vertices of the triangle.
+Find an equation whose graph is the circumcircle of a triangle with vertices (~2,5), (-4, —3), and (0, ~3).
+
+5.48 Find an equation whose graph is an ellipse with axes parallel to the coordinate axes such that the
+endpoints of the axes of the ellipse are (0, 2), (3,6), (3, -2), and (6, 2).
+
+5.49 Graph each of the equations below, then find the foci, center, and lengths of the axes of each graph.
+
+(x-3)
+9
+
+5.50 Ellipse & has a horizontal major axis, one focus at (4,1), and one axis with an endpoint at (6,5).
+Find an equation whose graph is this ellipse.
+
++y=1 (b) 4x7 +? + 16x-6y = 11
+
+(a)
+
+5.51 Find the center, asymptotes, and vertices of the graphs of each equation below, then graph each
+equation.
+
+(a) x -4(y+1P=1 (b) 2?-y?+8x+6y=9
+
+5.52 Al begins on a vertex of the hyperbola oy - oy = 1. He walks in a straight line to the closest
+focus of this hyperbola, and then he moves to the farthest vertex. Find an expression, in terms of a, b,k,
+and h, for the total distance Al walked. oO
+
+5.53 One of the graphs of the following equations comes within 1 unit of the point (265,346). Which
+one?
+
+(a) y+x+4y+7=0 (c) x+y?+4y-17=0
+
+(b) 16x” - 96x - 94? - 544 = 81 (d) 25x? +9? - 36y -9
+
+(FT
+
+i) Challenge Problems
+
+i Sra
+
+5.54 Points A and B are on the parabola y = 4x? + 7x -1, and the origin of the Cartesian plane is the
+midpoint of AB. What is the length of AB? (Source: AMC)
+
+5.55 A latus rectum of an ellipse is a line segment with both endpoints on the ellipse that is parallel to
+the minor axis and passes through a focus of the ellipse. Find the length of a latus rectum of the graph
+
+of 5 + = 1 in terms of a and b.
+
+5.56 A parabola with equation y = ax’ + bx +c is reflected about the x-axis. The parabola and its
+
+reflection are translated horizontally five units in opposite directions to become the graphs of y = f(x)
+
+and y = g(x), respectively. Which of the following describes the graph of y = (f + g)(x)? a
+(A) a parabola tangent to the x-axis (D) anon-horizontal line
+
+(B) a parabola not tangent to the x-axis (E) the graph of a cubic function
+(C) a horizontal line
+
+(Source: AMC) Hints: 119
+
+160
+
+--- Printed page 161 | Source PDF page 180 ---
+
+CHALLENGE PROBLEMS
+
+3x? + 9x +17
+— : ARML
+3x2 + 9x +7 eos )
+
+5.58 Let f(x) = x? + 6x + 1, and let R denote the set of points (x, y) in the coordinate plane such that
+f(x) + f(y) < Oand f(x) — f(y) < 0. Find the area of R. (Source: AMC) Hints: 75
+
+5.59 A chord of a parabola is a segment with both endpoints on the parabola. Two parabolas have the
+same focus, namely the point (3, -28). Their directrixes are the x-axis and y-axis, respectively. Compute
+the slope of their common chord. (Source: NYSML) Hints: 209
+
+5.60 Find the largest value of x for which x? + y? = x + y has a solution, if x and y are real. (Source:
+ARML)
+
+5.61 P isa fixed point on the diameter AB of a circle. Prove that for any chord CD of the circle that is
+parallel to AB, we have PC? + PD? = PA? + PB. Hints: 58
+
+5.62 Let (2,3) be the vertex of a parabola whose equation is of the form y = ax? + bx +c. If the graph
+of the parabola has two x-intercepts with positive x-coordinates, compute the greatest possible integral
+value of k such that a = 45. (Source: ARML) Hints: 202
+
+5.57 If x is real, then compute the maximum value of
+
+5.63 An equilateral triangle is inscribed in the ellipse whose equation is x? + 4y* = 4. One vertex of the
+triangle is (0, 1), and one altitude is contained in the y-axis. Find the length of each side of the triangle.
+(Source: AIME)
+
+5.64 Given that x* + y* = 14x + 6y + 6, what is the largest possible value that 3x + 4y can have? (Source:
+AHSME)
+
+5.65 Three circles with radius 2 are drawn ina plane such that each circle is tangent to the other two. Let
+the centers of the circles be A, B, and C. Point X is on the circle with center C such that AX+ XB = AC+CB.
+Find the area of triangle AXB. (Source: USAMTS) Hints: 66
+
+5.66% Let f(x) = (x +3)’ + } for x > -3. Compute the shortest possible distance between a point on the
+graph of f and a point on the graph of f~!. (Source: ARML) Hints: 39, 36
+
+5.67 Determine the unique pair of real numbers (x, y) that satisfy the equation
+(4x? + 6x + 4)(4y? — 12y + 25) = 28.
+(Source: USAMTS)
+5.68* Find an equation whose graph is a parabola with vertex (1, 1) and focus (2,2).
+
+5.69*x Consider the two functions
+f(x) =x? + 2bx +1 and g(x) = 2a(x +b),
+
+where the constants a and b may be considered as a point (a, b) in an ab-plane. Let S be the set of such
+points (a,b) for which the graphs of y = f(x) and y = &(x) do NOT intersect (in the xy-plane). What is
+the area of S? (Source: AHSME) Hints: 357
+
+5.70% The graph of 2x? + xy + 3y? — 11x —20y + 40 = 0 is an ellipse in the first quadrant of the xy-plane.
+(This means that all points on the ellipse have nonnegative coordinates.) Let a and b be the maximum
+
+a minimum values of ¥ over all points (x, y) on the ellipse. What is the value of a +b? (Source: AMC)
+ints: 270
+
+161

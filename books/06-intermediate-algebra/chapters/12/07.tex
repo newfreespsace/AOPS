@@ -1,3 +1,59 @@
-% 12.7 Summary
-% 在下一行填写本章总结。可用 definitions 和 \SummaryTopic。
+% 原书第 406–408 页（PDF 第 425–427 页）。
+本章介绍了许多策略，用来证明某些不等式恒成立，或在给定条件下成立。
 
+许多不等式可以用基本的不等式变形来证明。
+
+\begin{warning}
+证明不等式时，要特别注意变量能不能取负值。有些常见的不等式变形只有在变量一直为正时才成立。
+\end{warning}
+
+下面是证明不等式的三个有力工具。
+
+\begin{itemize}
+  \item \textbf{平方非负性。}若 $x$ 是实数，则 $x^2\ge0$。等号成立当且仅当 $x=0$。
+  \item \textbf{均值不等式。}任意 $n$ 个非负数的算术平均数大于或等于它们的几何平均数。也就是说，若 $a_1,a_2,\ldots,a_n$ 均非负，则
+  \[
+    \frac{a_1+a_2+\cdots+a_n}{n}\ge\sqrt[n]{a_1a_2\cdots a_n}.
+  \]
+  等号成立当且仅当所有 $a_i$ 都相等。
+  \item \textbf{柯西–施瓦茨不等式。}对任意两列各含 $n$ 个实数的数列 $a_1,a_2,\ldots,a_n$ 和 $b_1,b_2,\ldots,b_n$，都有
+  \[
+    (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+    \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+  \]
+  等号成立当且仅当对所有 $i$ 均有 $a_i=0$，或存在常数 $t$，使对所有 $i$ 均有 $b_i=ta_i$。
+\end{itemize}
+
+随后我们用这些方法求最大值和最小值。
+
+\begin{important}
+求最大值或最小值需要完成两件事。先证明所求的值确实可以取到，还要证明无法取到更好的值，也就是求最大值时不能更大，求最小值时不能更小。
+\end{important}
+
+\SummaryTopic{解题策略}
+
+本章讨论的策略很多，这里分别回顾通用策略和适用于不等式的策略。
+
+\begin{concept}
+本章讲过的通用策略包括下面这些。
+\AlgebraCalloutItem{解题卡住时，先看看是什么挡住了你，再设法消除这个障碍。}
+\AlgebraCalloutItem{如果题目中出现很大的数，往往可以用变量代替它们。}
+\AlgebraCalloutItem{遇到复杂的分式，取倒数往往能让式子变得更好处理。}
+\AlgebraCalloutItem{遇到一道题时，试着把整道题或其中一部分同已经会解的题联系起来。}
+\AlgebraCalloutItem{碰到含二次式的题目而无从下手时，试试配方。}
+\end{concept}
+
+\begin{concept}
+本章讲过的不等式策略包括下面这些。
+\AlgebraCalloutItem{盯住目标！对不等式做变形时，要看看它是否让你更接近结论。}
+\AlgebraCalloutItem{有条件时，先试几个符合不等式题意的数，往往有助于找到解题的起点。}
+\AlgebraCalloutItem{从结论倒推是证明不等式的一种有力方法。}
+\AlgebraCalloutItem{有时可以先证明几个较简单的不等式，再将它们组合起来，得到复杂的那个不等式。}
+\AlgebraCalloutItem{有些方程可以视为某个非严格不等式取等号的情形。利用不等式的等号成立条件，就可以解出这个方程。}
+\AlgebraCalloutItem{要证明涉及和或积为常数的非负式子的不等式时，可以考虑用均值不等式。}
+\AlgebraCalloutItem{先盯住不等式的一边，另一边往往也就跟着出来了。}
+\AlgebraCalloutItem{往往要先变形待证不等式，才能使用均值不等式这样的工具。试试因式分解、展开，或重新分组！}
+\AlgebraCalloutItem{如果一个不等式含有平方和，或者含有两个项数相同的和式的乘积，可以试着用柯西–施瓦茨不等式来证明。}
+\AlgebraCalloutItem{有些不等式可以通过给变量，甚至给整列变量，赋予精心选取的常数，再对这些变量或数列应用已知不等式来得到。}
+\AlgebraCalloutItem{如果不等式较大的一边是分式的和，可以用柯西不等式来证明。尝试时，可把分式的和作为一个平方和，把所有分母的和作为另一个平方和。}
+\end{concept}

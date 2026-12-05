@@ -1,3 +1,421 @@
-% 11.3 Induction
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 348–358 页（PDF 第 367–377 页）。
+\textbf{数学归纳法}（通常简称为\textbf{归纳法}）是证明有关正整数的命题的主要方法之一。人们常用一排竖立的多米诺骨牌来打比方：
 
+\noindent\begin{minipage}{\linewidth}
+\InductionDominoes{0}{0}
+
+如果推倒第一块骨牌，
+
+\InductionDominoes{0}{1}
+
+而且每块骨牌倒下时都会推倒紧接着的下一块，
+
+\InductionDominoes{2}{1}
+
+那么最终所有骨牌都会倒下。
+
+\InductionDominoes{15}{0}
+\end{minipage}\par
+
+这就是数学归纳法的基本思想。每块「骨牌」都是一个依赖于 $n$ 的数学命题。第一块对应 $n=1$ 时的命题，第二块对应 $n=2$ 时的命题，依此类推。如果能证明第一个命题（$n=1$ 时）成立，又能证明每个命题都能推出下一个命题，那就能推倒所有骨牌，证明命题对所有 $n$ 都成立。
+
+现在这样说显然还有些抽象。我们先一步步完成一个简单的归纳证明，看看它如何起作用。数学归纳法是最常用的证明方法之一，应当熟练掌握。
+
+\Problems
+\begin{problem}{ident-09}
+本题要证明对所有正整数 $n$，都有恒等式 $1+2+2^2+2^3+\cdots+2^n=2^{n+1}-1$。
+\begin{problemparts}
+  \item 证明 $n=1$ 时恒等式成立。
+  \item 证明若 $1+2+4+\cdots+2^k=2^{k+1}-1$ 成立，则
+  \[
+    1+2+4+\cdots+2^k+2^{k+1}=2^{k+2}-1.
+  \]
+  \item 为什么由 (b) 和 (a) 可以推出 $1+2^1+2^2=2^3-1$？
+  \item 说明为什么由 (b) 和 (a) 可以得出，对任意正整数 $n$，都有 $1+2+4+\cdots+2^n=2^{n+1}-1$。
+\end{problemparts}
+\end{problem}
+
+先来看一个恒等式，你也许已经会用别的方法证明它。
+
+\begin{solution}{ident-09}[本题要证明对所有正整数 $n$，都有恒等式 $1+2+2^2+2^3+\cdots+2^n=2^{n+1}-1$。
+\begin{problemparts}
+  \item 证明 $n=1$ 时恒等式成立。
+  \item 证明若 $1+2+4+\cdots+2^k=2^{k+1}-1$ 成立，则
+  \[
+    1+2+4+\cdots+2^k+2^{k+1}=2^{k+2}-1.
+  \]
+  \item 为什么由 (b) 和 (a) 可以推出 $1+2^1+2^2=2^3-1$？
+  \item 说明为什么由 $1+2^1=2^2-1$ 和 (b) 可以得出，对任意正整数 $n$，都有 $1+2+4+\cdots+2^n=2^{n+1}-1$。
+\end{problemparts}]
+\begin{problemparts}
+  \item $n=1$ 时，$1+2^1=2^{1+1}-1$，所以恒等式成立。我们把这一步叫作归纳的\textbf{基础步骤}。
+  \item 假设 $n=k$ 时恒等式成立，即
+  \begin{equation}\label{eq:ident-powers-k}
+    1+2^1+2^2+\cdots+2^k=2^{k+1}-1.
+  \end{equation}
+  我们要证明
+  \begin{equation}\label{eq:ident-powers-next}
+    1+2+4+\cdots+2^k+2^{k+1}=2^{k+2}-1.
+  \end{equation}
+  只要在式~\eqref{eq:ident-powers-k} 两边加上 $2^{k+1}$，左边就与式~\eqref{eq:ident-powers-next} 的左边相同，得到
+  \[
+    1+2+4+\cdots+2^k+2^{k+1}=2^{k+1}-1+2^{k+1}.
+  \]
+  右边化简为 $2(2^{k+1})-1=2^{k+2}-1$，所以
+  \[
+    1+2+4+\cdots+2^k+2^{k+1}=2^{k+2}-1,
+  \]
+  正是所要证明的等式。
+  \item 我们已证明 $n=1$ 时恒等式成立，也证明了若恒等式对 $n=k$ 成立，就对 $n=k+1$ 成立。因此，由 $n=1$ 时成立可知 $n=2$ 时也成立，即 $1+2+2^2=2^3-1$。
+  \item 因为 $n=2$ 时成立，所以 $n=2+1=3$ 时也成立。因为 $n=3$ 时成立，所以 $n=4$ 时也成立。因为……你明白了吧？我们可以把这个推理一直做下去，从而证明
+  \[
+    1+2+2^2+2^3+\cdots+2^n=2^{n+1}-1
+  \]
+  对每个正整数 $n$ 都成立。\qedhere
+\end{problemparts}
+\end{solution}
+
+上面的解答是归纳证明的一个基本例子。证明有两个主要步骤：
+
+\begin{enumerate}
+  \item \emph{基础步骤。}证明恒等式对 $n=1$ 成立。这通常很容易。
+  \item \emph{归纳步骤。}证明若恒等式对 $n=k$ 成立，则对 $n=k+1$ 也成立。
+\end{enumerate}
+
+把基础步骤与归纳步骤结合起来，由 $n=1$ 时成立可知 $n=1+1=2$ 时成立。再由 $n=2$ 时成立，利用归纳步骤可推出 $n=2+1=3$ 时成立。依此类推。
+
+归纳步骤通常是用归纳法证明命题最难的部分。它从\textbf{归纳假设}开始，即假定命题对某个整数 $k$ 成立。英语中，归纳假设也叫 \emph{inductive hypothesis}。在问题~\ref{prob:ident-09} 中，归纳假设就是 $n=k$ 时的恒等式
+\[
+  1+2^1+2^2+\cdots+2^k=2^{k+1}-1.
+\]
+在归纳步骤中，我们用这个假设证明了 $n=k+1$ 时的恒等式
+\[
+  1+2+2^2+\cdots+2^k+2^{k+1}=2^{k+2}-1.
+\]
+再结合 $n=1$ 的基础步骤，就完成了归纳证明。
+
+用归纳法解答下面各题。每题都要清楚地指出基础步骤、归纳假设和归纳步骤。
+
+\Problems
+\begin{problem}{ident-10}
+证明前 $n$ 个正整数的和为 $\dfrac{n(n+1)}2$。
+\end{problem}
+
+\begin{problem}{ident-11}
+设 $n$ 为正整数，并令 $n!=n\cdot(n-1)\cdot(n-2)\cdots2\cdot1$。证明
+\[
+  1\cdot1!+2\cdot2!+3\cdot3!+\cdots+n\cdot n!=(n+1)!-1.
+\]
+\end{problem}
+
+\begin{problem}{ident-12}
+用归纳法，结合问题~\ref{prob:ident-10} 的恒等式，证明对所有正整数 $n$，都有
+\[
+  1^3+2^3+3^3+\cdots+n^3=(1+2+3+\cdots+n)^2.
+\]
+\end{problem}
+
+\begin{problem}{ident-13}
+证明对所有非负整数 $m,n$，都有
+\[
+  \frac{m!}{0!}+\frac{(m+1)!}{1!}+\frac{(m+2)!}{2!}+\cdots+\frac{(m+n)!}{n!}
+  =\frac{(m+n+1)!}{n!(m+1)}.
+\]
+（注意 $0!=1$。）
+\end{problem}
+
+\begin{problem}{ident-14}
+证明若 $n$ 是大于 $2$ 的正整数，则
+\[
+  \frac1{n+1}+\frac1{n+2}+\frac1{n+3}+\cdots+\frac1{2n}>\frac35.
+\]
+\end{problem}
+
+\begin{problem}{ident-15}
+求 $\displaystyle\prod_{n=1}^{\infty}\left(3-\sum_{k=0}^{2^n}2^{-k}\right)$ 的值。
+\end{problem}
+
+\begin{solution}{ident-10}
+我们要证明
+\[
+  1+2+3+\cdots+n=\frac{n(n+1)}2.
+\]
+基础步骤是 $1=\dfrac{1(1+1)}2$，等式确实成立。
+
+归纳步骤中，假设恒等式对 $n=k$ 成立，即假设
+\begin{equation}\label{eq:ident-sum-k}
+  1+2+3+\cdots+k=\frac{k(k+1)}2.
+\end{equation}
+现在要证明 $n=k+1$ 时恒等式也成立。这时恒等式为
+\begin{equation}\label{eq:ident-sum-next}
+  1+2+3+\cdots+k+(k+1)=\frac{(k+1)(k+2)}2.
+\end{equation}
+我们希望利用归纳假设，即式~\eqref{eq:ident-sum-k}，来证明式~\eqref{eq:ident-sum-next}。在式~\eqref{eq:ident-sum-k} 两边加上 $k+1$，得
+\begin{align*}
+  1+2+3+\cdots+k+(k+1)
+  &=\frac{k(k+1)}2+k+1\\
+  &=\frac{k^2+k}2+\frac{2k+2}2\\
+  &=\frac{k^2+3k+2}2\\
+  &=\frac{(k+1)(k+2)}2,
+\end{align*}
+这就证明了式~\eqref{eq:ident-sum-next}，也就是说若 $n=k$ 时恒等式成立，那么 $n=k+1$ 时也成立。我们也已证明 $n=1$ 时成立，于是完成了归纳，证明了恒等式对所有正整数都成立。\qedhere
+\end{solution}
+
+\begin{important}
+前 $n$ 个正整数的和为 $\dfrac{n(n+1)}2$。
+\end{important}
+
+书写归纳证明时，可以更简洁一些。例如，问题~\ref{prob:ident-10} 的解答可以写成下面这样。
+
+\begin{identityproof}
+用数学归纳法。基础步骤是 $1=\dfrac{1(1+1)}2$，等式成立。现在假设恒等式对 $n=k$ 成立，于是
+\[
+  1+2+3+\cdots+k=\frac{k(k+1)}2.
+\]
+在两边加上 $k+1$，得
+\begin{align*}
+  1+2+3+\cdots+k+(k+1)
+    &=\frac{k(k+1)}2+k+1=\frac{k^2+k}2+\frac{2k+2}2\\
+    &=\frac{k^2+3k+2}2=\frac{(k+1)(k+2)}2,
+\end{align*}
+所以 $n=k+1$ 时恒等式成立。这就完成了归纳步骤，所以恒等式对所有正整数 $n$ 都成立。
+\end{identityproof}
+
+\begin{solution}{ident-11}[设 $n$ 为正整数。证明 $1\cdot1!+2\cdot2!+3\cdot3!+\cdots+n\cdot n!=(n+1)!-1$。]
+下面的解答错在哪里？
+
+\begin{bogussolution}
+假设对某个正整数 $k$，有
+\[
+  1\cdot1!+2\cdot2!+3\cdot3!+\cdots+k\cdot k!=(k+1)!-1.
+\]
+利用这个归纳假设，得到
+\begin{align*}
+  &1\cdot1!+2\cdot2!+\cdots+k\cdot k!+(k+1)\cdot(k+1)!\\
+  &\quad=(k+1)!-1+(k+1)\cdot(k+1)!\\
+  &\quad=(k+2)\cdot(k+1)!-1\\
+  &\quad=(k+2)!-1.
+\end{align*}
+归纳步骤完成，所以归纳证明完成。
+\end{bogussolution}
+
+错误在于忘了基础步骤！如果归纳没有起点，证明「若 $n=k$ 时成立，则 $n=k+1$ 时成立」也无济于事。这就像要推倒一排多米诺骨牌，却没推倒第一块，骨牌也就倒不下去！
+
+好在基础步骤很容易。$n=1$ 时，$1\cdot1!=(1+1)!-1$，显然成立。把它和错误解法中的归纳步骤合起来，就得到了完整的归纳证明。\qedhere
+\end{solution}
+
+\begin{warning}
+用归纳法时别忘了基础步骤。
+\end{warning}
+
+注意，迄今用归纳法证明的每个恒等式都「对所有正整数」成立。看到这一条件，往往就可以考虑用归纳法。
+
+\begin{concept}
+数学家常用字母 $n$ 表示非负整数或正整数。因此，谈到证明题时，有时会听到人说「有 $n$ 就能用归纳法」。这句话有例外，不过，当要证明某个数学命题对所有正整数成立时，通常值得试试归纳法。
+\end{concept}
+
+\begin{solution}{ident-12}[证明对任意正整数 $n$，都有 $1^3+2^3+3^3+\cdots+n^3=(1+2+3+\cdots+n)^2$。]
+那么长的式子还要平方，着实吓人。好在我们已证明
+\[
+  1+2+3+\cdots+n=\frac{n(n+1)}2,
+\]
+所以待证恒等式可写成
+\begin{equation}\label{eq:ident-cubes}
+  1^3+2^3+3^3+\cdots+n^3=\frac{n^2(n+1)^2}{4}.
+\end{equation}
+先看基础步骤。$1^3=1^2(1+1)^2/4$ 显然成立。现在假设恒等式对 $n=k$ 成立，因此
+\[
+  1^3+2^3+3^3+\cdots+k^3=\frac{k^2(k+1)^2}{4}.
+\]
+两边加上 $(k+1)^3$，得
+\begin{align*}
+  &1^3+2^3+3^3+\cdots+k^3+(k+1)^3\\
+  &\quad=\frac{k^2(k+1)^2}4+(k+1)^3
+    =\frac{k^2(k+1)^2}4+\frac{4(k+1)(k+1)^2}4\\
+  &\quad=\frac{k^2(k+1)^2+(4k+4)(k+1)^2}4
+    =\frac{(k^2+4k+4)(k+1)^2}4\\
+  &\quad=\frac{(k+1)^2(k+2)^2}4
+    =\frac{(k+1)^2((k+1)+1)^2}4.
+\end{align*}
+这就是 $n=k+1$ 时的式~\eqref{eq:ident-cubes}，所以归纳完成。\qedhere
+\end{solution}
+
+\begin{important}
+对所有正整数 $n$，都有
+\[
+  1^3+2^3+3^3+\cdots+n^3=(1+2+3+\cdots+n)^2=\frac{n^2(n+1)^2}4.
+\]
+\end{important}
+
+到目前为止，我们用归纳法处理的题只有一个变量。归纳法也可以用来证明含有多个变量的恒等式。
+
+\begin{solution}{ident-13}
+这道题可以选择对哪个变量做归纳。待证恒等式中含 $n$ 的项较少，所以我们选 $n$。先处理基础步骤 $n=0$。当 $n=0$ 时，左边是 $\frac{m!}{0!}=m!$，右边是 $\frac{(m+1)!}{0!(m+1)}=m!$，所以恒等式成立。（注意，对任意 $m$，这个基础步骤都成立。）
+
+\begin{warning}
+本题要对所有非负整数证明恒等式，因此归纳必须从 $0$ 开始。
+\end{warning}
+
+接着假设恒等式对 $n=k$ 成立，即对所有非负整数 $m$，有
+\[
+  \frac{m!}{0!}+\frac{(m+1)!}{1!}+\frac{(m+2)!}{2!}+\cdots+\frac{(m+k)!}{k!}
+  =\frac{(m+k+1)!}{k!(m+1)}.
+\]
+要证明 $n=k+1$ 时恒等式成立，在两边加上 $\dfrac{(m+k+1)!}{(k+1)!}$：
+\begin{align*}
+ &\frac{m!}{0!}+\frac{(m+1)!}{1!}+\frac{(m+2)!}{2!}+\cdots+\frac{(m+k)!}{k!}
+    +\frac{(m+k+1)!}{(k+1)!}\\
+ &\quad=\frac{(m+k+1)!}{k!(m+1)}+\frac{(m+k+1)!}{(k+1)!}\\
+ &\quad=\frac{(k+1)(m+k+1)!}{(k+1)k!(m+1)}
+       +\frac{(m+1)(m+k+1)!}{(m+1)(k+1)!}\\
+ &\quad=\frac{(k+1)(m+k+1)!+(m+1)(m+k+1)!}{(k+1)!(m+1)}\\
+ &\quad=\frac{(m+k+2)(m+k+1)!}{(k+1)!(m+1)}\\
+ &\quad=\frac{(m+k+2)!}{(k+1)!(m+1)}.
+\end{align*}
+这就是 $n=k+1$ 时的恒等式，归纳完成。注意，归纳的每一步都适用于所有非负整数 $m$。因此，尽管要对所有非负整数 $m,n$ 证明命题，仍可把 $m$ 看作常数，只对 $n$ 做归纳。各个步骤都适用于 $m$ 的任意非负整数取值，所以归纳证明了对每个这样的 $m$，恒等式都对所有非负整数 $n$ 成立。\qedhere
+\end{solution}
+
+归纳法也可用于证明有关正整数的不等式。
+
+\begin{solution}{ident-14}
+下面的解答错在哪里？
+
+\begin{bogussolution}
+基础步骤取 $n=1$，得到左边是 $\frac12$。它不大于 $\frac35$，所以不等式不成立。
+\end{bogussolution}
+
+仔细读题。我们要对所有\emph{大于 $2$} 的整数 $n$ 证明不等式。因此，基础步骤应取 $n=3$，此时左边是
+\[
+  \frac14+\frac15+\frac16=\frac{15+12+10}{60}=\frac{37}{60},
+\]
+它确实大于 $3/5$，因为 $3/5=36/60$。
+
+接下来假设 $n=k$ 时不等式成立，即
+\begin{equation}\label{eq:ident-harmonic-k}
+  \frac1{k+1}+\frac1{k+2}+\frac1{k+3}+\cdots+\frac1{2k}>\frac35.
+\end{equation}
+我们要由此证明 $n=k+1$ 时不等式成立，即证明
+\begin{equation}\label{eq:ident-harmonic-next}
+  \frac1{k+2}+\frac1{k+3}+\frac1{k+4}+\cdots+\frac1{2k+2}>\frac35.
+\end{equation}
+要从式~\eqref{eq:ident-harmonic-k} 的左边得到式~\eqref{eq:ident-harmonic-next} 的左边，需要在式~\eqref{eq:ident-harmonic-k} 两边加上 $\frac1{2k+1}+\frac1{2k+2}-\frac1{k+1}$。得到
+\begin{align*}
+  \frac1{k+2}+\frac1{k+3}+\frac1{k+4}+\cdots+\frac1{2k+2}
+  &>\frac35+\frac1{2k+1}+\frac1{2k+2}-\frac1{k+1}\\
+  &=\frac35+\frac1{2k+1}+\frac1{2k+2}-\frac2{2k+2}\\
+  &=\frac35+\frac1{2k+1}-\frac1{2k+2}\\
+  &=\frac35+\frac{(2k+2)-(2k+1)}{(2k+1)(2k+2)}\\
+  &=\frac35+\frac1{(2k+1)(2k+2)}.
+\end{align*}
+因为 $\dfrac1{(2k+2)(2k+1)}>0$，所以
+\[
+  \frac1{k+2}+\frac1{k+3}+\frac1{k+4}+\cdots+\frac1{2k+2}
+  >\frac35+\frac1{(2k+2)(2k+1)}>\frac35,
+\]
+因此 $n=k+1$ 时不等式成立。这就完成了归纳。\qedhere
+\end{solution}
+
+\begin{solution}{ident-15}
+先算括号内的和。这是一个公比为 $2^{-1}$ 的等比级数：
+\[
+  \sum_{k=0}^{2^n}2^{-k}=\frac{1-2^{-(2^n+1)}}{1-2^{-1}}=2-2^{-2^n},
+\]
+所以
+\[
+  \prod_{n=1}^{\infty}\left(3-\sum_{k=0}^{2^n}2^{-k}\right)
+  =\prod_{n=1}^{\infty}\bigl[3-(2-2^{-2^n})\bigr]
+  =\prod_{n=1}^{\infty}(1+2^{-2^n}).
+\]
+接下来呢？我们可能会想这样做。
+
+\begin{bogussolution}
+把连乘积拆成两个连乘积：
+\[
+  \prod_{n=1}^{\infty}(1+2^{-2^n})
+  =\prod_{n=1}^{\infty}1\cdot\prod_{n=1}^{\infty}2^{-2^n}.
+\]
+第一个连乘积就是 $1$，所以只须考虑第二个。
+\end{bogussolution}
+
+在考虑第二个连乘积之前，希望你已注意到，每个因子都是和式时，不能这样拆开它们的乘积。例如，$(1+x)(1+y)(1+z)=1\cdot1\cdot1+xyz$ 一般\emph{不}成立。$(1+x)(1+y)(1+z)$ 展开后还有许多项。
+
+所以得另想办法。为猜出无穷连乘积的值，先看前几个因子的乘积。
+
+\begin{concept}
+碰到复杂的求和或连乘时，先计算项数较少时的结果，找找规律。
+\end{concept}
+
+只有一项时很容易，乘积就是 $1+2^{-2}$。
+
+有两项时，$(1+2^{-2})(1+2^{-4})=1+2^{-2}+2^{-4}+2^{-6}$。
+
+前三项的乘积是
+\begin{align*}
+  &(1+2^{-2})(1+2^{-4})(1+2^{-8})\\
+  &\quad=(1+2^{-2}+2^{-4}+2^{-6})(1+2^{-8})\\
+  &\quad=1(1+2^{-2}+2^{-4}+2^{-6})+2^{-8}(1+2^{-2}+2^{-4}+2^{-6})\\
+  &\quad=1+2^{-2}+2^{-4}+2^{-6}+2^{-8}+2^{-10}+2^{-12}+2^{-14}.
+\end{align*}
+有了！这些尝试表明，所求的乘积可能等于首项为 $1$、公比为 $\frac14$ 的无穷等比级数，还提示了证明方法。我们用前两项的乘积算出了前三项的乘积。同样，可以用前 $k$ 项的乘积来算前 $k+1$ 项的乘积。该用归纳法了！我们要证明
+\[
+  \prod_{n=1}^j(1+2^{-2^n})=1+2^{-2}+2^{-4}+\cdots+2^{-2^{j+1}+2}.
+\]
+基础步骤已经完成。归纳步骤中，假设
+\[
+  \prod_{n=1}^m(1+2^{-2^n})=1+2^{-2}+2^{-4}+\cdots+2^{-2^{m+1}+2}.
+\]
+将归纳假设两边同乘 $1+2^{-2^{m+1}}$，得
+\begin{align*}
+  &\prod_{n=1}^{m+1}(1+2^{-2^n})
+    =(1+2^{-2^{m+1}})(1+2^{-2}+2^{-4}+\cdots+2^{-2^{m+1}+2})\\
+  &\quad=1+2^{-2}+2^{-4}+\cdots+2^{-2^{m+1}+2}\\
+  &\qquad+2^{-2^{m+1}}(1+2^{-2}+2^{-4}+\cdots+2^{-2^{m+1}+2})\\
+  &\quad=1+2^{-2}+2^{-4}+\cdots+2^{-2^{m+1}+2}\\
+  &\qquad+2^{-2^{m+1}}+2^{-2^{m+1}-2}+2^{-2^{m+1}-4}+\cdots+2^{-2^{m+2}+2}.
+\end{align*}
+这就完成了归纳，证明了对所有正整数 $j$，都有
+\[
+  \prod_{n=1}^j(1+2^{-2^n})=1+2^{-2}+2^{-4}+\cdots+2^{-2^{j+1}+2}.
+\]
+所以无穷连乘积 $\prod_{n=1}^{\infty}(1+2^{-2^n})$ 等于首项为 $1$、公比为 $\frac14$ 的无穷等比级数。该级数的和为 $1/(1-\frac14)=\frac43$。\qedhere
+\end{solution}
+
+\begin{concept}
+许多问题，尤其是涉及数列或级数的问题，可以用下面的策略解决。
+\[
+  \text{动手尝试}\ \longrightarrow\ \text{发现规律}\ \longrightarrow\ \text{用归纳法证明规律}.
+\]
+\end{concept}
+
+\Exercises
+\begin{exercise}
+用归纳法证明下面各式对所有正整数 $n$ 都成立。
+\begin{problemparts}
+  \item $1+4+7+10+\cdots+(3n-2)=\dfrac{n(3n-1)}2$
+  \item $1^2+4^2+7^2+\cdots+(3n-2)^2=\dfrac{n(6n^2-3n-1)}2$
+  \item $2^2+5^2+8^2+\cdots+(3n-1)^2=\dfrac{n(6n^2+3n-1)}2$
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+第 $k$ 个三角形数为 $\dfrac{k(k+1)}2$。证明前 $n$ 个三角形数的和为 $\dfrac{n(n+1)(n+2)}6$。
+\end{exercise}
+
+\begin{exercise}
+用归纳法证明，对任意复数 $z$ 和所有正整数 $n$，都有 $|z^n|=|z|^n$。
+\end{exercise}
+
+\begin{exercise}
+用归纳法证明，对所有正整数 $n$，都有
+\[
+  \frac1{1\cdot3}+\frac1{3\cdot5}+\frac1{5\cdot7}+\cdots+\frac1{(2n-1)(2n+1)}=\frac{n}{2n+1}.
+\]
+\end{exercise}
+
+\begin{exercise}*
+证明若 $n$ 是正整数，则 $1+\dfrac1{\sqrt2}+\dfrac1{\sqrt3}+\cdots+\dfrac1{\sqrt n}<2\sqrt n$。
+\end{exercise}
+
+\begin{exercise}*
+数列 $x_1,x_2,x_3,\ldots$ 由 $x_1=2$ 及 $x_{k+1}=x_k^2-x_k+1$（$k\ge1$）定义。求 $\displaystyle\sum_{k=1}^{\infty}\frac1{x_k}$。\quad\textbf{提示：}144
+\end{exercise}

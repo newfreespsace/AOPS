@@ -1,3 +1,231 @@
-% 11.2 Ratios
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 343–348 页（PDF 第 362–367 页）。
+本节要探讨几种很方便的比例变形。
 
+\Problems
+\begin{problem}{ident-05}
+设 $\dfrac ab=\dfrac cd$。
+\begin{problemparts}
+  \item 令 $\dfrac ab=k$。利用这一点证明，在各分母均非零时，$\dfrac ab=\dfrac cd=\dfrac{a+c}{b+d}=\dfrac{a-c}{b-d}$。
+  \item 证明若 $a\ne b$ 且 $c\ne d$，则 $\dfrac{a+b}{a-b}=\dfrac{c+d}{c-d}$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-06}
+求 $k$ 的值，使得对所有使各分母非零的 $x,y,z$，都有 $\dfrac7{x+y}=\dfrac{k}{x+z}=\dfrac{11}{z-y}$。\ProblemSource{ARML}
+\end{problem}
+
+\begin{problem}{ident-07}
+本题要证明，若 $\dfrac{x+y}{a^2+b^2}=\dfrac{y+z}{b^2+c^2}=\dfrac{x+z}{a^2+c^2}$，且 $abc\ne0$，则 $\dfrac{x}{a^2}=\dfrac{y}{b^2}=\dfrac{z}{c^2}$。
+\begin{problemparts}
+  \item 证明 $\dfrac{x+y}{a^2+b^2}=\dfrac{x+y+z}{a^2+b^2+c^2}$。
+  \item 证明 $\dfrac{x}{a^2}=\dfrac{y}{b^2}=\dfrac{z}{c^2}$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ident-08}
+若 $\dfrac ab=\dfrac cd$，且 $\dfrac ab>1$、$b>d>0$，证明 $a^2+d^2>b^2+c^2$。
+\end{problem}
+
+\begin{solution}{ident-05}[设 $\dfrac ab=\dfrac cd$。
+\begin{problemparts}
+  \item 证明在各分母均非零时，$\dfrac ab=\dfrac cd=\dfrac{a+c}{b+d}=\dfrac{a-c}{b-d}$。
+  \item 证明若 $a\ne b$ 且 $c\ne d$，则 $\dfrac{a+b}{a-b}=\dfrac{c+d}{c-d}$。
+\end{problemparts}]
+\begin{problemparts}
+  \item \emph{解法一：把已知的相等比值设为同一个变量。}我们想去掉分式。一种办法是设
+  \[
+    k=\frac ab=\frac cd.
+  \]
+  于是 $a=bk$、$c=dk$，所以
+  \[
+    \frac{a+c}{b+d}=\frac{bk+dk}{b+d}=\frac{k(b+d)}{b+d}=k,
+    \qquad
+    \frac{a-c}{b-d}=\frac{bk-dk}{b-d}=\frac{k(b-d)}{b-d}=k.
+  \]
+  因此 $\dfrac ab=\dfrac cd=\dfrac{a+c}{b+d}=\dfrac{a-c}{b-d}$。
+  \begin{concept}
+  已知几个比值相等时，把这些比值设为同一个变量，有助于消去分式。
+  \end{concept}
+
+  \emph{解法二：直接运算。}也可以直接运算来证明 $(a+c)/(b+d)=a/b$。从 $a/b=c/d$ 出发，不大容易看出如何证明 $(a+c)/(b+d)=a/b$，所以我们从结论倒推。从 $(a+c)/(b+d)=a/b$ 出发，看看能否推得一个已知成立的等式。
+
+  先将 $(a+c)/(b+d)=a/b$ 两边同乘 $b(b+d)$，消去分母，得 $b(a+c)=a(b+d)$。于是 $ab+bc=ab+ad$，即 $bc=ad$。两边同除以 $bd$，就得到已知等式 $c/d=a/b$。这就找到了从 $a/b=c/d$ 证明 $(a+c)/(b+d)=a/b$ 的路线。只要把倒推的步骤反过来写即可。
+
+  \begin{identityproof}
+  将 $a/b=c/d$ 两边同乘 $bd$，得 $ad=bc$。两边加上 $ab$，得 $ad+ab=bc+ab$。因式分解得 $a(b+d)=b(a+c)$。由于 $b$ 和 $b+d$ 均非零，两边同除以 $b(b+d)$，即得
+  \[
+    \frac ab=\frac{a+c}{b+d}.
+  \]
+  \end{identityproof}
+
+  同样可以证明 $a/b=(a-c)/(b-d)$。找到这种直接解法的关键一步是从结论倒推。
+
+  \begin{concept}
+  从要证明的关系出发倒推，是一种有力的解题方法。
+  \end{concept}
+
+  \begin{warning}
+  如果是通过倒推找出解法，写证明时务必像上面证明框中那样正向书写。这会使证明更容易读，也便于发现可能的错误。
+  \end{warning}
+
+  还要注意，有些步骤不可逆。例如，$x=y$ 确实能推出 $x^2=y^2$，但不能反过来说 $x^2=y^2$ 就有 $x=y$。已知 $x^2=y^2$ 时，也可能有 $x=-y$。（回看原书第 254 页的问题 8.27，其中便有一个例子，说明正向写解答如何避免倒推时可能出现的细微错误。）
+
+  \item \emph{解法一：令比值等于 $k$。}和前面一样，令 $a/b=c/d=k$，得 $a=bk$、$c=dk$，因此
+  \[
+    \frac{a+b}{a-b}=\frac{bk+b}{bk-b}=\frac{k+1}{k-1},
+    \qquad
+    \frac{c+d}{c-d}=\frac{dk+d}{dk-d}=\frac{k+1}{k-1},
+  \]
+  所以 $(a+b)/(a-b)=(c+d)/(c-d)$。
+
+  \emph{解法二：巧妙变形。}要证明的等式含有 $a+b$ 和 $c+d$。将 $a/b=c/d$ 两边加 $1$，得
+  \[
+    \frac{a+b}{b}=\frac{c+d}{d}.
+  \]
+  同样还需要 $a-b$ 和 $c-d$，从 $a/b=c/d$ 两边减去 $1$，得
+  \[
+    \frac{a-b}{b}=\frac{c-d}{d}.
+  \]
+  用前一个等式的两边分别除以后一个等式的对应两边，便得到所求的 $\dfrac{a+b}{a-b}=\dfrac{c+d}{c-d}$。\qedhere
+\end{problemparts}
+\end{solution}
+
+上题给出了以下几种有用的比例变形的例子。
+
+\begin{important}
+设 $a/b=c/d$。对任意使 $b+kd\ne0$ 的常数 $k$，都有
+\[
+  \frac ab=\frac cd=\frac{a+kc}{b+kd}.
+\]
+对任意使 $a-kb$ 和 $c-kd$ 都非零的常数 $k$，都有
+\[
+  \frac{a+kb}{a-kb}=\frac{c+kd}{c-kd}.
+\]
+\end{important}
+
+你将在练习中证明这些关系。还可以把 $\frac ab=\frac cd$ 时比值等于 $\frac{a+c}{b+d}$ 的结论推广到任意多个相等的比值。
+
+\begin{important}
+若 $\frac{x_1}{y_1}=\frac{x_2}{y_2}=\cdots=\frac{x_n}{y_n}$，且 $y_1+y_2+\cdots+y_n\ne0$，则
+\[
+  \frac{x_1}{y_1}=\frac{x_2}{y_2}=\cdots=\frac{x_n}{y_n}
+  =\frac{x_1+x_2+\cdots+x_n}{y_1+y_2+\cdots+y_n}.
+\]
+\end{important}
+
+你也将在练习中证明这一点。利用这些关系，可以把相等的比值组合起来，得到新的比例式。下面来看看具体怎么做。
+
+\begin{solution}{ident-06}
+注意到左、右两个分式的分母相加，恰好是中间分式的分母。因此，应用上一题的结论可得
+\[
+  \frac7{x+y}=\frac{11}{z-y}=\frac{7+11}{x+y+z-y}=\frac{18}{x+z}.
+\]
+所以 $k=18$。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}原题的「对所有使各分母非零的 $x,y,z$」还须限定 $\frac7{x+y}=\frac{11}{z-y}$。在这一等式成立的前提下，$k=18$ 才使中间的比值等于两边的比值。\par}
+
+\begin{solution}{ident-07}[证明若 $\dfrac{x+y}{a^2+b^2}=\dfrac{y+z}{b^2+c^2}=\dfrac{x+z}{a^2+c^2}$，且 $abc\ne0$，则 $\dfrac{x}{a^2}=\dfrac{y}{b^2}=\dfrac{z}{c^2}$。]
+硬算起来似乎挺麻烦。试试刚学过的恒等式。因为
+\[
+  \frac{x+y}{a^2+b^2}=\frac{y+z}{b^2+c^2},
+\]
+根据刚证明的关系，可得
+\[
+  \frac{x+y}{a^2+b^2}=\frac{y+z}{b^2+c^2}
+  =\frac{(x+y)+(y+z)}{(a^2+b^2)+(b^2+c^2)}
+  =\frac{x+2y+z}{a^2+2b^2+c^2}.
+\]
+嗯……这些比值还等于 $(x+z)/(a^2+c^2)$，所以
+\begin{align*}
+  \frac{x+y}{a^2+b^2}
+   &=\frac{y+z}{b^2+c^2}=\frac{x+z}{a^2+c^2}=\frac{x+2y+z}{a^2+2b^2+c^2}\\
+   &=\frac{(x+z)+(x+2y+z)}{(a^2+c^2)+(a^2+2b^2+c^2)}
+    =\frac{2x+2y+2z}{2a^2+2b^2+2c^2}.
+\end{align*}
+于是
+\[
+  \frac{x+y}{a^2+b^2}=\frac{y+z}{b^2+c^2}=\frac{x+z}{a^2+c^2}
+  =\frac{x+y+z}{a^2+b^2+c^2}.
+\]
+在问题~\ref{prob:ident-05} (a) 中，我们证明了若 $\frac ab=\frac cd$，就有 $\frac{a-c}{b-d}=\frac ab$。对上面这串等式的首尾两个比值应用这一结论，得到
+\[
+  \frac{x+y+z}{a^2+b^2+c^2}
+  =\frac{x+y}{a^2+b^2}
+  =\frac{x+y+z-(x+y)}{a^2+b^2+c^2-(a^2+b^2)}
+  =\frac{z}{c^2}.
+\]
+同理可以证明，$\frac{x+y+z}{a^2+b^2+c^2}$ 也等于 $\frac{x}{a^2}$ 和 $\frac{y}{b^2}$。\qedhere
+\end{solution}
+
+处理不等式时也可以用这些比例变形技巧。
+
+\begin{solution}{ident-08}
+和前面一样，试着令 $k=a/b=c/d$。于是 $a=bk$、$c=dk$。接下来从待证的不等式倒推。把 $a=bk$ 和 $c=dk$ 代入 $a^2+d^2>b^2+c^2$，现在要证明 $b^2k^2+d^2>b^2+d^2k^2$。两边减去 $b^2$ 和 $d^2$，得
+\[
+  b^2k^2-b^2>d^2k^2-d^2.
+\]
+因式分解后，要证的是 $b^2(k^2-1)>d^2(k^2-1)$。已知 $b>d>0$，所以 $b^2>d^2$。（务必想清楚，为什么这一步需要 $b,d$ 都为正！）又已知 $a/b>1$，所以 $k>1$。于是 $k^2-1>0$，将 $b^2>d^2$ 两边同乘 $k^2-1$，便得到想要的 $b^2(k^2-1)>d^2(k^2-1)$。
+
+上面的过程很适合用来找解法。正式书写时，应从已知条件写起。具体来说，我们从 $a^2+d^2>b^2+c^2$ 倒推出 $b^2(k^2-1)>d^2(k^2-1)$，而这个不等式可以从已知条件证明。我们结合了正推和倒推来找解法。最后一步是把解答完全按正向写出来，从已知条件出发，以所需的不等式结束。
+
+\begin{identityproof}
+令 $k=a/b=c/d$。因为 $a/b>1$，所以 $k>1$，从而 $k^2-1>0$。由 $b>d>0$，得 $b^2>d^2$。两边同乘 $k^2-1$，得到 $b^2(k^2-1)>d^2(k^2-1)$。又因为 $k=a/b=c/d$，所以
+\[
+  b^2(k^2-1)=b^2\left(\frac{a^2}{b^2}-1\right)=a^2-b^2.
+\]
+同理 $d^2(k^2-1)=c^2-d^2$，于是所证不等式为 $a^2-b^2>c^2-d^2$。两边加上 $b^2+d^2$，得 $a^2+d^2>b^2+c^2$。
+\end{identityproof}
+\end{solution}
+
+\Exercises
+\begin{exercise}
+设 $\dfrac ab=\dfrac cd$。
+\begin{problemparts}
+  \item 证明对任意使 $b+kd\ne0$ 的常数 $k$，都有 $\dfrac ab=\dfrac cd=\dfrac{a+kc}{b+kd}$。
+  \item 证明对任意使 $a-kb$ 和 $c-kd$ 均非零的常数 $k$，都有 $\dfrac{a+kb}{a-kb}=\dfrac{c+kd}{c-kd}$。
+\end{problemparts}
+\end{exercise}
+
+\begin{exercise}
+证明若 $\dfrac{x_1}{y_1}=\dfrac{x_2}{y_2}=\cdots=\dfrac{x_n}{y_n}$，且 $y_1+y_2+\cdots+y_n\ne0$，则
+\[
+  \frac{x_1}{y_1}=\frac{x_2}{y_2}=\cdots=\frac{x_n}{y_n}
+  =\frac{x_1+x_2+\cdots+x_n}{y_1+y_2+\cdots+y_n}.
+\]
+\end{exercise}
+
+\begin{exercise}
+若 $\dfrac{a}{x+y-z}=\dfrac{b}{x-y+z}=\dfrac{c}{-x+y+z}$，且 $x+y+z\ne0$，这三个分式是否都一定等于 $\dfrac{a+b+c}{x+y+z}$？
+\end{exercise}
+
+\begin{exercise}
+证明若 $\dfrac{x+y}{x-y}=\dfrac{c^2+d^2}{c^2-d^2}$，且 $yd\ne0$，则 $\dfrac xy=\dfrac{c^2}{d^2}$。
+\end{exercise}
+
+\begin{exercise}
+设 $\dfrac xy=\dfrac yz$。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item 证明 $\dfrac{x^2+y^2}{y^2+z^2}=\dfrac{y^2}{z^2}$。
+  \item[(b)\AlgebraDifficultyStar] 证明 $\dfrac{x^2+xy+y^2}{z^2+yz+y^2}=\dfrac xz$。
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}*
+设 $a,b,c$ 为非零实数，满足
+\[
+  \frac{a+b-c}{c}=\frac{a-b+c}{b}=\frac{-a+b+c}{a},
+  \qquad x=\frac{(a+b)(b+c)(c+a)}{abc},
+\]
+且 $x<0$。求 $x$。\ProblemSource{AHSME}\quad\textbf{提示：}89，199
+\end{exercise}
+
+\begin{exercise}*
+设 $x_i>0$（$1\le i\le6$），且 $\dfrac{x_1}{x_2}<\dfrac{x_3}{x_4}<\dfrac{x_5}{x_6}$。证明
+\[
+  \frac{x_1}{x_2}<\frac{x_1+x_3+x_5}{x_2+x_4+x_6}<\frac{x_5}{x_6}.
+\]
+\textbf{提示：}351
+\end{exercise}

@@ -1,13 +1,26 @@
-% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
-\AlgebraChapter{Inequalities}
+\begingroup
+\AlgebraChineseLabels
+\tcbset{algebra box/.append style={unbreakable}}
+\newenvironment{inequalityproof}{%
+  \begin{algebracallout}[width=\linewidth]{证明：}{%
+    \draw (7,-8) rectangle (14,-1);
+    \draw (8,-4.5) -- (10,-7) -- (15,0);
+  }%
+}{\end{algebracallout}}
+\input{figures/ch12/banner}
+\makeatletter
+\let\algebra@chaptergrid\InequalitiesBanner
+\makeatother
+\AlgebraChapter[][自然不公？那更好。只有不平等才让人受得了，单调的平等只会让人厌倦。\enspace\mbox{\textup{——弗朗西斯·皮卡比亚}}]{不等式}
 \input{chapters/12/00-introduction}
 
-\AlgebraSection{Manipulating Inequalities}{chapters/12/01}
-\AlgebraSection{The Trivial Inequality}{chapters/12/02}
-\AlgebraSection{AM-GM Inequality with Two Variables}{chapters/12/03}
-\AlgebraSection{AM-GM with More Variables}{chapters/12/04}
-\AlgebraSection{The Cauchy-Schwarz Inequality}{chapters/12/05}
-\AlgebraSection{Maxima and Minima}{chapters/12/06}
-\AlgebraSection{Summary}{chapters/12/07}
+\AlgebraSection{不等式的变形}{chapters/12/01}
+\AlgebraSection{平方非负性}{chapters/12/02}
+\AlgebraSection{二元均值不等式}{chapters/12/03}
+\AlgebraSection{多元均值不等式}{chapters/12/04}
+\AlgebraSection{柯西–施瓦茨不等式}{chapters/12/05}
+\AlgebraSection{最大值与最小值}{chapters/12/06}
+\AlgebraSection{小结}{chapters/12/07}
 
 \input{chapters/12/chapter-end}
+\endgroup

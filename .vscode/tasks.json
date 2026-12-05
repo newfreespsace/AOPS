@@ -2,14 +2,21 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "预览当前章",
+      "label": "预览当前节",
       "type": "process",
       "command": "python3",
-      "args": ["${workspaceFolder}/scripts/preview_chapter.py", "${file}", "--watch"],
+      "args": ["${workspaceFolder}/scripts/preview_chapter.py", "${file}", "--section", "--watch"],
       "group": {
         "kind": "build",
         "isDefault": true
       },
+      "problemMatcher": []
+    },
+    {
+      "label": "预览当前章",
+      "type": "process",
+      "command": "python3",
+      "args": ["${workspaceFolder}/scripts/preview_chapter.py", "${file}", "--watch"],
       "problemMatcher": []
     }
   ]

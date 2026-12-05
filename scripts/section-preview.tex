@@ -1,0 +1,62 @@
+\ExplSyntaxOn
+\ior_new:N \l__section_preview_source_ior
+\bool_new:N \g__section_preview_found_bool
+\cs_generate_variant:Nn \regex_count:nnN { nV }
+
+% Keep the chapter's problem counter while reading skipped sections as text.
+\cs_new_protected:Npn \__section_preview_count_problems:n #1
+  {
+    \ior_open:Nn \l__section_preview_source_ior {#1.tex}
+    \ior_str_map_inline:Nn \l__section_preview_source_ior
+      {
+        \str_if_in:nnT {##1} {problem}
+          {
+            \tl_set:Nn \l_tmpa_tl {##1}
+            \regex_replace_once:nnN { \x{25} .* } {} \l_tmpa_tl
+            \regex_count:nVN { \x{5c} begin \s* \{ (?: problem | chapterproblem ) \} }
+              \l_tmpa_tl \l_tmpa_int
+            \addtocounter{algebraproblem}{\l_tmpa_int}
+          }
+      }
+    \ior_close:N \l__section_preview_source_ior
+  }
+
+\RenewDocumentCommand \AlgebraChapter { O{} O{} m }
+  { \stepcounter{chapter} \chaptermark{#3} }
+
+\NewCommandCopy \SectionPreviewAlgebraSection \AlgebraSection
+\RenewDocumentCommand \AlgebraSection { s m m }
+  {
+    \bool_if:NF \g__section_preview_found_bool
+      {
+        \str_if_eq:eeTF {#3} {\PreviewSectionFile}
+          {
+            \bool_gset_true:N \g__section_preview_found_bool
+            \IfBooleanTF{#1}
+              { \SectionPreviewAlgebraSection*{#2}{#3} }
+              { \SectionPreviewAlgebraSection{#2}{#3} }
+          }
+          { \stepcounter{section} \__section_preview_count_problems:n {#3} }
+      }
+  }
+
+% Keep the chapter driver's setup and figure definitions, and skip its prose inputs.
+\makeatletter
+\NewCommandCopy \SectionPreviewInput \@iinput
+\cs_set_protected:Npn \@iinput #1
+  {
+    \str_if_eq:eeTF {#1} {\PreviewChapterDir/00-introduction}
+      { \__section_preview_count_problems:n {#1} }
+      {
+        \str_if_eq:eeF {#1} {\PreviewChapterDir/chapter-end}
+          { \SectionPreviewInput{#1} }
+      }
+  }
+\makeatother
+
+\AtEndDocument
+  {
+    \bool_if:NF \g__section_preview_found_bool
+      { \PackageError{section-preview}{Section~\PreviewSectionFile~is~not~listed~in~chapter.tex}{} }
+  }
+\ExplSyntaxOff

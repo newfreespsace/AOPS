@@ -1,0 +1,1353 @@
+Chapter 9: Factoring Multivariable Polynomials
+Local OCR transcription for reference.
+
+--- Printed page 261 | Source PDF page 280 ---
+
+Ltt
+
+Ideas are the factors that lift civilization. They create revolutions. There is more dynamite in an idea than in many
+hombs. — Bishop Vincent
+
+CHAPTER }
+
+Factoring Multivariable Polynomials
+
+An expression or function with more than one variable is a multivariable polynomial if it is a sum of
+terms such that each term is a product of a constant and a nonnegative integer power of each variable. __
+For example, the expressions
+
+re
+xy — 3y + 2t, ss trtrst-7, and ab+b'c+ca
+
+are multivariable polynomials, while
+
+? x2 + 3-3, and rvs—-3
+
++
+
+LR
+RIS
+
+are not polynomials.
+
+We extend the idea of degree to multivariable polynomials by defining the degree of a term to be the
+sum of the exponents of the variables in the term. For example, the degree of 2x°y’ is 3+ 7 = 10. The
+degree of a multivariable polynomial is defined as the maximum degree of the terms in the polynomial.
+For example, the degree of a°b + a‘b? + a°b? is 6 and the degree of x? + 2xy? + xy is 9.
+
+In this chapter, we use some of our strategies for working with single-variable polynomials to develop
+strategies for dealing with multivariable polynomials. We also turn around and use some of these new
+strategies to tackle problems with one variable.
+
+9.1 Grouping
+
+In this section, we factor expressions by splitting them into groups of terms, factoring each group, and
+then discovering that the factored groups have factors in common,
+
+261
+
+--- Printed page 262 | Source PDF page 281 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+Problem 9.1:
+(a) Find acommon factor of x° — x? and 4x - 4.
+
+(b) Factor x° - 2° + 4x - 4 completely into factors with real coefficients.
+
+Problem 9.2: In this problem, we find all ordered pairs of positive integers (x, y) such that we have
+6xv + 4x + 9y + 6 = 253.
+
+(a) Factor 6xy + 4x.
+
+(b) Factor 9y + 6.
+
+(c) Factor 6xy + 4x + 9y + 6.
+
+(d) Use your factorization from part (c) together with possible factorizations of 253 to solve the
+problem.
+
+Problem 9.3: Write each of the following expressions as the product of two binomials, plus (or minus)
+a constant. For example, we have xy + x + y= (x+1)(y+1)-1.
+
+(a) ab+3a—5b “() 6x7? — 3x? - 2y?
+(b) 2mn+14m—-3n
+
+1
+
+Problem 9.4: Find all positive integers m and n, where n is odd, that satisfy + + 4 = +4. (Source: Great
+
+Britain)
+
+Problem 9.5: Factor 2x? + x4y — 21x3y? + 16x? + 8xy - 168y? as the product of linear and quadratic
+polynomials with real coefficients.
+
+Problem 9.6: Factor ab(c* + d*) + cd(a? + b*),
+
+Problem 9.7: In this problem, we find all values of x that satisfy
+
+6 1 7 12
++ + 4 = Q,
+Vx-8-9 vx-B8-4 vVx-8+4 vVr-8+9
+
+(a) Let y= Vx ~8, Solve the resulting equation for y.
+(b) Find all values of x that satisfy the original equation. (Source: ARML)
+
+| Problem 9.1: Factor x — x* + 4x - 4 completely into factors with real coefficients.
+
+Solution for Problem 9.1: We note that x° ~ x? = x2(x - 1) and 4x - 4 = 4(x — 1) share x — 1 as a common
+factor. So, we have
+
+0 3? + Ax 4 = x(x 1) + A(x - 1) = (x? + 4)(x- 1),
+
+262
+
+--- Printed page 263 | Source PDF page 282 ---
+
+9.1. GROUPING
+
+The roots of x7+4 are imaginary, so we cannot factor it as the product of linear terms with real coefficients.
+Oo
+
+In Problem 9.1, we applied the technique of grouping in order to factor x? — x? + 4x — 4. We looked
+for groups of terms that shared a common factor, factored those groups, and then factored the common
+factor, x — 1, out of the two groups.
+
+_
+
+‘Problem 9.2: Find all ordered pairs of positive integers (x, y) such that 6xy + 4x + 9y + 6 = 253. 7 [
+
+Solution for Problem 9.2: We could attempt trial and error, but that would take quite a while, and it would
+be hard to be sure that we found all the solutions. We’ve solved many equations with factorization, so
+we try factorization here. We start by factoring 2x out of our first two terms, which gives
+
+2x(3y + 2) + 9y + 6 = 253.
+
+We notice that factoring 3 out of 9y + 6 also produces a factor of 3y + 2:
+2x(3y + 2) + 3(3y + 2) = 253.
+
+So, we have
+
+(2x + 3)(3y + 2) = 253.
+We seek integer solutions (x, y), so 2x + 3 and 3y + 2 must be integers. Since x and y must be positive,
+neither 2x+3 nor 3y+2 can equal 1. So, the two factors can’t be 1 and 253. We find the prime factorization
+of 253 to find other pairs of integers that multiply to 253. Since 253 = 11 - 23, the values of x and y must
+satisfy either the system of equations 2x + 3 = 11, 3y + 2 = 23, or the system 2x + 3 = 23, 3y + 2 = 11.
+Solving these gives us the solutions (x, y) = (4,7) and (x, y) = (10,3). O
+
+We call equations for which we seek integer solutions Diophantine equations. Problem 9.2 highlights
+a powerful problem solving strategy for tackling Diophantine equations.
+
+‘Concept: Factorization is a powerful tool for solving Diophantine equations. If we
+|©= 3 can write a Diophantine equation as a product of expressions that equal
+an integer, such as
+| (2x + 3)(3y + 2) = 253,
+
+| es we can then use the divisors of the integer to find solutions to the equation. |
+
+Our factorization of 6xy + 4x + 9y + 6 is an example of this factorization:
+
+Sn 4
+
+Important: j
+| VY ap + aq + bp + bq = (a + b)(p + q).
+|
+
+This really isn’t something new; it’s just the reverse of expanding the product of binomials (a+b)(p+q).
+
+This factorization is so useful that we sometimes “force” it into problems, For example, if Problem 9.2
+had asked us to find all positive integer pairs such that 6xy + 4x + 9y = 247, we would add 6 to both sides
+to give us 6xy + 4x + 9y + 6 = 253, because we could then factor the left side to give (2x + 3)(3y +2) = 253.
+We call this process Simon’s Favorite Factoring Trick.
+
+263
+
+--- Printed page 264 | Source PDF page 283 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+‘Sidenote: Simon's Favorite Factoring Trick is named after Art of Problem Solving
+A Community member Simon Rubinstein-Salzedo, who described this clever
+manipulation as his favorite factoring trick when discussing the problem |
+
+of finding all pairs of positive integers (x, y) such that
+
+e
+97°
+
+= fo
+ele
+
+See if you can solve the problem!
+
+= 9.3: Write each of the following expressions as the re of two —— plus (or
+“minus) a constant. For example, we have xy + x + y = (x + 1)(y+1)-1.
+
+(a)
+
+ab + 3a-5b ()  6x*y? - 3x? - 2y?
+
+(6b) 2mn+14m-3n
+
+Solution for Problem 9.3:
+
+(a)
+
+(b)
+
+We guess that our product of binomials will be of the form (a+ m)(b +n) for some constants m and
+n, because this product will include an ab term in its expansion. Since we need a 3a term anda
+5b term in our expansion, we let m = -5 and n = 3, which gives us
+
+(a—5)(b + 3) = ab + 3a -5b-15.
+
+Adding 15 to both sides, we have ab + 3a — 5b = (a—5)(b +3) + 15.
+
+We know that a product of binomials of the form (m + c)(i + d), where c and d are constants, won't
+do, since this will produce an mn term instead of a 2mn term. Instead, we try (2m + c)(n +d), where
+we give m a coefficient of 2 rather than n because the coefficient of m in 2mn + 14m —3n is even. In
+order to produce 14m and —3n terms, we let c = -3 and d = 7, and we have
+
+(2m - 3)(n + 7) = 2mn + 14m — 3n - 21.
+
+Adding 21 to both sides, we have 2mn + 14m — 3n = (2m —3)(n +7) +21.
+
+We could also have found this result by using grouping. We start by factoring 2m out of the
+first two terms to give
+2m(n +7) - 3n.
+
+We need a factor of n +7 in the second term of this expression in order to factor further. Adding
+~3(7) gives us such a factor, but we also need to subtract -3(7) to keep the value of expression
+unchanged, We have
+
+2m(n + 7) - 3n = 2m(n + 7) - 3n - 3(7) ~ (-3(7)) = 2m(n +7) — 3(n +7) +21 = (2m —3)(n +7) +21.
+
+We factor 3x* out of the first two terms to give 3x2(2y? - 1) - 2y2, Adding +1 — 1 will allow us to
+factor further:
+
+3x°(2y* ~ 1) ~ 2y* = 3x*(2y’ - 1) - 2y?+1-1
+= 3x7(2y* - 1) - 1(2y? - 1) - 1 = (3x? - 1)(2y? - 1) - 1.
+
+264
+
+--- Printed page 265 | Source PDF page 284 ---
+
+9.1. GROUPING
+
+Problem 9,4: Find all positive integers m and n, where n is odd, that satisfy 4 +
+Great Britain)
+
+=
+"
+-
+a
+g
+8
+
+Solution for Problem 9.4: We start by getting rid of the fractions. Multiplying both sides by 12mn leaves
+us 12n + 48m = mn. Rearranging then gives us mn —12n—48m = 0. We apply Simon’s Favorite Factoring
+Trick by adding (12)(48) to both sides, which gives us mn — 12n — 48m + (12)(48) = (12)(48). We can now
+factor the left side, to give (m — 12)(n — 48) = 576.
+
+Before we go through listing all the divisors of 576 (there are a lot of them!), we note that n must be
+odd. Therefore, the quantity 7 — 48 must be an odd divisor of 576. Moreover, since m and n are positive,
+we must have 4 < 75, which means that n > 48. This greatly limits our search. The prime factorization
+of 576 is 2° - 32, so all the odd divisors of 576 are divisors of 3? = 9. This means n — 48 must divide 9.
+We have three possibilities. First, n - 48 = 9 and m — 12 = 576/9 = 64, which gives us (m,n) = (76,57).
+Second, n — 48 = 3 and m — 12 = 576/3 = 192, which gives us (m,n) = (204,51). Third, n - 48 = 1 and
+m— 12 = 576, which gives us (m,n) = (588,49). Oo
+
+Problem 9.5: Let fix, y) = 2x5 + x4 y - 212 + 16x? + Bry = 168y2. ‘Factor f(x,y) completely into
+linear and quadratic factors with real coefficients.
+
+Solution for Problem 9.5: It’s not obvious how we might find an expression that evenly divides f(x, y). We
+
+try to group terms with common factors to get us started. Looking for clues, we note that gcd(16, 168) = 8,
+so we can factor 8 out of the last three terms of f(x, y):
+
+16x” + 8xy — 168y = 8(2x? + xy - 21y’).
+The factor 2x? + xy — 21y” looks a lot like the first few terms of f(x, y). Indeed, we note that
+2x? + xty — 21x y? = 3(2x? + xy - 21°).
+So, we see that 16x? + 8xy — 168y? and 2x° + x4y — 21x37 y* have a common factor:
+2x° + x4y — 21x°y? + 16x? + Bxy — 168y? = x3(2x? + xy — 21y*) + 8(2x2 + xy - 217)
+= (x? + 8)(2x? + xy - 21y’).
+
+Next, we check if we can factor either x* + 8 or 2x? + xy — 21y?. We factor 2x? + xy — 21y as a quadratic
+to find 2x? + xy — 21y” = (2x + 7y)(x — 3y). Using our tactics from Chapter 7, we find that x + 2 is a factor
+of x’ +8, and we have x° +8 = (x + 2)(x? — 2x +4). The discriminant of x? — 2x + 4 is negative, so we can’t
+factor x* — 2x + 4 over the real numbers, and our factorization of f(x,y) is:
+
+f(x, y) = 22° + xAy - 21x y? + 16x? + Bry — 168y? = (x + 2)(x? — 2x + 4)(2x + 7y)(x - 3y).
+
+0
+
+Problem 9.6; Factor ab(c? + d?) + cd(a? +b), a . :
+
+Solution for Problem 9.6; We begin by expanding the given expression to get
+
+ab(c? + d?) + cd(a? + b?) = abc? + abd? + acd + bed.
+
+--- Printed page 266 | Source PDF page 285 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+Looking for similarities between terms to guide us, we note a couple of partial factorizations not present
+in the original expression we expanded:
+
+abc + acd = ac(be + ad),
+
+abd? + bcd = bd(ad + bc).
+
+Both right sides include the factor ad + bc. Putting these equations together, we have factors of the
+original expression:
+
+ab(c? + d?) + cd(a? +b?) = abc? + abd? + a?cd + bcd
+= abc? + acd + abd? + bcd = ac(be + ad) + bd(ad + bc) = (ac + bd)(ad + be).
+
+0 _ = - — ep
+
+Problem 9.7: Find all values of x that satisfy
+
+| 6 1 7 12
++ + + =0.
+Vvx-8-9 vx-8-4 vVx-8+4 vx-8+9
+
+(Source: ARML)
+
+Solution for Problem 9.7: Let y = Vx - 8. Then the equation becomes
+
+6,1 ,7 2
+y-9 y-4 yt4 > yt+9-
+
+0,
+
+which is considerably less intimidating. We multiply both sides by all four denominators to find
+BY — Ay + ANY + 9) + Uy — Ly + ANY + 9) + 2(y — ly — A)(y +9) + 12y - 9)(y — 4)(y +4) = 0.
+
+Multiplying out all those products doesn’t look easy. Instead of diving into expanding all those products,
+we notice that many of the products have factors in common. Maybe we can use clever factorization to
+
+simplify the equation.
+Concept: L Look for ways to use | factorization to avoid eeengnnd malta
+
+O=s5 products.
+
+We group the two terms with (y ~ 4)( y + 4) as factors, since expanding this product gives us a binomial,
+y’ — 16, instead of a 3-term quadratic, We find
+
+Oly ~ 4)(y + Ay +9) + 12(y — 9)(y — 4)(y + 4) = (6(y +9) + 12(y — 9))(y — 4)(y + 4)
+= 18(y - 3)(y* - 16).
+
+Grouping the two terms with (y — 9)( y + 9) gives
+
+Hy ~ Ny + Ay + 9) + Ay — 9)(y - 4)(y +9) = (y +44 7(y-4)(y- IY +9)
+= 8(y — 3)(y? - 81).
+
+266
+
+--- Printed page 267 | Source PDF page 286 ---
+
+9.1. GROUPING
+
+So, the left side of the equation we had after multiplying by the denominators can be simplified as:
+
+18(y — 3)(y? — 16) + 8(y — 3)(y* — 81) = (y — 3)(18(y? — 16) + 8(y? — 81))
+= (y — 3)(2)(9(y? — 16) + 4(y? - 81))
+= 2(y — 3)(13y? — 468)
+= 2(y — 3)(13)(y? — 36)
+= 26(y — 3)(y — 6)(y + 6).
+
+So, our equation now is 26(y — 3)(y — 6)(y + 6) = 0. Our careful factorization spared us a lot of work.
+
+Now, we have y = 3, y = 6, and y = —6 as solutions. However, we must find x. Since y = vx — 8,
+the solution y = —6 is extraneous, because a square root cannot be negative. The solution y = 3 gives us
+3 = Vx-8,so x = 17, and y = 6 gives us 6 = Vx — 8, so x = 44. Therefore, 17 and 44 are the only values
+of x that satisfy the original equation. 0
+
+In general, grouping can be very helpful on problems that allow us to rearrange an equation as a
+product of factors equal to 0, and on Diophantine equations. However, it isn’t always successful. For
+example, suppose we must find all the solutions to the equation x° — 4x? + 8x — 32 = -27. We might
+think we have an opportunity to use grouping on the left side by noting that
+
+x? — 4x" + 8x — 32 = x7(x — 4) + B(x — 4) = (x7 + 8)(x — 4),
+
+so we have (x? + 8)(x — 4) = —27. But now what? This isn’t a Diophantine equation, and we don’t have a
+product of factors equal to 0. We might proceed with the factors of 27, but this will only succeed if all the
+possible solutions are integers. Instead, we're better off rearranging the equation as x° — 4x? + 8x -—5 = 0
+and using our usual techniques for finding the roots of polynomials.
+
+WARNING!! _ There’s an old saying that “When all you have is a hammer, every |
+= problem looks like a nail.” Keep your problem solving toolbox well- |
+stocked, so you won’t find yourself swinging a hammer when you |
+really need a wrench. In other words, don’t get so attached to one |
+strategy that you can’t let it go and try something else when it isn’t |
+
+working.
+
+9.1.1 Factor each of the following polynomials:
+
+(a) xy+3x-4y-—12 (b) 2ab — 14a + 5b - 35
+
+9.1.2 Find all ordered pairs of integers (x, y) such that 1 + t=}.
+
+9.1.3 Factor x? + 2xy? + 5x? + 10y? completely over the reals,
+
+9.14 Find all ordered pairs of real numbers (x, y) such that 4x? y? + 36x? = y? +9,
+9.1.5 Ifxand y are positive integers and x + y + xy = 54, then find x + y,
+
+9.1.6 Find all real roots of 8 — 2y + 4y> — y',
+
+267
+
+--- Printed page 268 | Source PDF page 287 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+9.1.7 Factorx®y+ xy? +x2+2xyt yr txt y.
+9.1.8% Find all solutions to the system of equations
+xy + 2x + 3y =4,
+yz-yt+2z=5,
+xz-—X+3z = 33.
+
+9.2 Sums and Differences of Powers
+
+Problem 9.8: Use the Factor Theorem to find a factor of each of the following. Rewrite each as the
+product of a linear polynomial and another polynomial.
+
+(a) x-1 (c) x-1
+
+(b) x*-1 (d) x"-1, where n is an integer with n > 1
+
+[Problem 9.9: Factor x5 — 29.
+
+Problem 9.10: Let f(x) = x" — y" for some constant y and some integer n, where n > 1.
+(a) What is f(y)?
+
+(b) Factor x" — y" into a product of two polynomial factors such that one factor is linear in x and y
+and the coefficient of x in this factor is 1.
+
+Problem 9.11:
+(a) Can you factor x* + y’ as the product of two linear expressions with real coefficients?
+
+(b) Factor x? + y’ as the product of two polynomials with nonzero degree.
+
+(c)_Letn bea positive integer. Factor x"*! + y"" as the product of two polynomials with nonzero
+degrees,
+
+Problem 9,12; In this problem, we show that 3” + 8™ is divisible by 73.
+(a) Use the factorization of x° + y> to explain why 3° + 8° is divisible by 11.
+(b) Explain why 3 + 8% is divisible by 3! + 8!,
+(c) Show that 3” + 8™ is divisible by 73,
+
+Extra! French mathematician Marie-Sophie Germain found a factorization during her study
+“see of number theory that still bears her name, Sophie Germain‘s Identity is a factorization
+of x4 + 4y* over the integers. See if you can find the factorization!
+Germain carried on a notable mathematical correspondence with the great mathe-
+matician Carl Gauss, She used a pseudonym when writing Gauss to hide her gender,
+Gauss would learn her identity when she asked a French commander to ensure Gauss’s
+safety during a French occupation of Gauss’s hometown in Germany.
+
+268
+
+--- Printed page 269 | Source PDF page 288 ---
+
+9.2. SUMS AND DIFFERENCES OF POWERS
+
+Problem 9.13: In this problem, we compute the number of ordered triples of integers (x, y,z) with
+1729 < x,y,z < 1999 such that
+
+P+rytyay-e and yztl=y tz.
+
+(Source: ARML)
+(a) Factor the right side of the first equation. How can you simplify the resulting equation?
+
+(b) Rearrange the second equation until you find an expression in the equation that you can factor.
+(This expression need not involve every term in the equation.)
+
+(c) There are several ways to accomplish part (b). Keep experimenting until you find a way to
+rewrite the second equation with a product of two factors on one side and 0 on the other.
+
+(d) Combine parts (a) and (c) to find restrictions on x, y, and z that you can use to solve the problem.
+
+Problem 9.14:
+(a) Find a positive integer 1 such that x4 + x? + 1 is a factor of x" — 1.
+
+(b) Factor x" —- 1 as a difference of squares for your choice of n in part (a).
+(c) Factor the two factors produced in part (b).
+(d) Factor x4 + x* + 1 completely over the real numbers.
+
+Problem 9.15: In this problem, we factor
+
+Sf (x) = x19 + 2x? + 3x5 + dx? + 5x® + 6x5 + Sixt + 49? + 3x? + 2x +1.
+
+(a) Expand each of the following: (x+1)?, (x? +x+1)?, (x3 +x?+x+1)*. Notice anything interesting?
+(b) Express f(x) as the product of linear and quadratic expressions with real coefficients.
+
+Problem 9.16: Let N = 4° + 6° + 9%, In this problem, we find two 4-digit numbers whose product is N.
+(a) What expression must be added to x* + xy + y? to give a square of a binomial?
+(b) Why is N + 6° a perfect square? (Note that 6 = 2:3.)
+(c) Write N + 6° — 6° as the product of two 4-digit numbers.
+
+Problem 9.17: In this problem, we evaluate
+
+(10* + 324)(224 + 324)(344 + 324)(464 + 324)(584 + 324)
+(44 + 324)(164 + 324)(284 + 324)(404 + 324)(524 + 324)
+
+without a calculator, (Source; AIME)
+(a) Let f(x) = x4 +324. Find a function g(x) such that f(x) + g(x) is the square of a binomial.
+(b) Use part (a) to factor x4 + 324 as the product of polynomials with integer coefficients.
+(c) Solve the problem.
+
+269
+
+--- Printed page 270 | Source PDF page 289 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+Problem 9.8: Express each of the following as the product of a linear polynomial and another
+
+polynomial.
+x- () *-1
+. ; i int ithn>1
+(b) x4-1 (d) x"-1, where n is an integer w
+
+Solution for Problem 9.8: We see that x = 1 is a root of each of the given polynomials. So, by the Factor
+Theorem, x — 1 is a factor of each. We divide x — 1 out of each to get another factor.
+
+(a) P-1=(x-1)(x?+x+1).
+
+(b) x4-1=(x-108 +22 +x41).
+
+(c) P-1=(x-1)x4 +2422 +41). |
+
+(d) Our first three parts suggest that x” - 1 = (x — 1)(x""1 + x"-? +. x9 +--.+.x +1). We confirm this
+
+by expanding the product on the right side:
+(x — 16x) + x te x $1) (eg ee et 1) — Ue 4 et + ext)
+
+axe x peg tg — gt) — yt... x1
+=2"—-1,
+
+Maybe the pattern we see in Problem 9.8 is just a quirk that happens when we subtract 1 from a
+What if we try another constant? We might try factoring x° — 2 over the rational numbers, but quickly
+see that we get nowhere, since x? — 2 has no rational roots. But what if our constant is raised to the same
+power as x is?
+
+‘Problem 9.9: Factor x° - 25, i
+
+Solution for Problem 9.9: Let f(x) = x5 - 25. Clearly, we have f(2) = 0, so x - 2 is a factor. We divide x-2
+into x° - 2° and find that
+
+=D = (x — 2)(x04 + 2? + de? + Be + 16) = (x —2)(x4 + 2133 + 2222 + 234 + 24),
+
+Now, we're ready to generalize our results from Problems 9.8 and 9.9,
+
+‘Problem 9.10; Let n be a positive integer. Factor x" - y" into a product of two polynomial factors|
+| such that one factor is linear in x and y and the coefficient of x in this factor is 1.
+
+Solution for Problem 9.10; We use the previous two problems as a guide, Suppose f(x) = x" — y", where
+y is a constant. We have f(y) = y" - y" = 0, 80 by the Factor Theorem, x — y is a factor of x" — y", Our
+work in Problem 9.9 strongly suggests that we then have
+
+xy" = (xy) (x yg OY xy"? + y"),
+
+270
+
+--- Printed page 271 | Source PDF page 290 ---
+
+9.2. SUMS AND DIFFERENCES OF POWERS
+
+As before, expanding the right side confirms this factorization:
+
+(x= yx tt xy t ot xy? + yl)
+= x(e! + ty dwiswak ai of: ¥") -_ y(x"" + grey eee xy"? + y"')
+=x" +x" y ov +xy"? +xy") — x ly - xy? ae —xy") _ y"
+
+=x" y".
+
+Important ;
+VY x" —y" =(x-y) (at $ xP yt 3? + ee xy? + a |
+
+The most common instances of this factorization are the difference of squares (n = 2) and difference
+of cubes (n = 3) factorizations:
+
+Py =(x-y(x+y),
+P-pa=(x-y(e+xy+y’).
+
+What about sums of n'* powers? If we try factoring x? + 1, we immediately get stuck. The roots of
+x* +1 are nonreal, so we can’t factor x? + 1 as a product of linear factors with real coefficients. However,
+if we look at x° + 1, we see that —1 is a root, so x + 1 is a factor of x° +1. Similarly, —1 is a root of etl,
+x’ + 1,x* + 1, and so on. This gives us an idea:
+
+Problem 9.11: Let n be a positive integer. “Factor x2"41 + yrtl as the product of a linear factor and
+another polynomial.
+
+Solution for Problem 9.11: Before jumping into factoring x2"* + y?"*!, we try a few simple examples.
+First, we let y = 1, and try small values of n. Since x = —1 is a root of x2"*! + 1 for every nonnegative
+integer n, we quickly find
+
+XP +1=(x+1)-x+1),
+
++1 = (x4 1)(x4 - 23 +22 - x41),
+
+x7 +1 = (x4 1)(x8 - 99 +4 - 29 4:22 - x +1).
+
+Aha! We see a pattern, so we guess that
+TV Dw (x 1) 92d 4 22 x 41),
+
+We can multiply the right side out to confirm it is true, Let’s see what happens if y is something more
+interesting than 1. If x = —y, then no matter what y is, we have x2"*! + "+1 = 0, Using this, we can
+quickly find a linear factor for each of our examples, Here's what we find;
+
+x +3? = (x +3)(x? -— 3) x + 3%),
+
++25 = (x + 2)(x4 — 2!x3 + 22x? - 25x + 24),
+
+x7 427 = (x +2)(x6 — hx + 22x48 — 25x35 + 24x? — 25x + 28),
+
+271
+
+--- Printed page 272 | Source PDF page 291 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+Our examples strongly suggest that
+yent rm yl =(x+ y)(x™" a rly + yet =senh ey _ ay + y").
+As before, we expand the right side to confirm this factorization:
+(x+ y)(x" _ xn ly yen-2y? iia ey - “ 4: y")
+m x(x2" = 2h Vy 4 Py? — og Pym? — yl + ym)
++ y(x2" mgt ly 4 amy? 4 Pyne? xy") + yn)
+PT gy PN ag BP? gPy2Md yf
+ay — Nye goo a By? 4 Dydd — yet. tl,
+
+All terms but the first and last cancel, and we are left with
+
+Kun xine] 4. yinel sib, See Re
+
+The most common instance of this factorization is the sum of cubes factorization:
+P+pa(xty(e-xyt+y’).
+
+You might wonder why we focus on sums of odd powers. To see why we cannot factor x2 + y’ over
+the reals, notice that if x* + y* = 0, then x? = -y’. ‘laking the square root of both sides gives x = +iy. In
+other words, if we view x? + y’ as a polynomial in x, its roots are iy and -iy, which means we can factor
+itas x? + y? = (x+iy)(x— ty). That is, we can factor it over complex numbers, but not over real numbers.
+
+However, as we'll see in our next problem, we can sometimes still use our sum of powers factorization
+when the powers are even.
+
+Problem 9.12: Show that 3 + 8° is divisible by 73, j
+
+Solution for Problem 9.12: We certainly aren’t going to compute 3° + 85, Instead, we'll look for a way
+to factor it, hoping we can eventually write it as the product of 73 and an integer. We don’t have a
+factorization for the sum of 50" powers, but any 50'" power is also a 5'h power and a 25"" power. So,
+we factor 3” + 8” as a sum of 5!" powers and as a sum of 25!" powers;
+
+390 4 50 — (3!9)5 a (8!9)5 (319 4 819)((310)4 = (3!9)3(g10) 4: (3!0)2(g10)2 a (3!9)(819)3 rn (8!°)4),
+3 +B = (37) 4 (B22 = (92 4 92)((92)24 (3*)?9(8?) + ++» ~ (32)(82)23 + (82)?4),
+
+The first factorization requires more work to be useful (try factoring 3! + 8!), but the second is
+immediately a winner, because 3* + 8? = 73, Our second factorization tells us that 3% + 8% equals
+73 times an integer, which means 3” + 8° is divisible by 73. 0
+
+Concept: Factorization can be useful in number theory problems ‘involving oe
+
+272
+
+--- Printed page 273 | Source PDF page 292 ---
+
+9.2. SUMS AND DIFFERENCES OF POWERS
+
+Notice that we were able to apply our factorization for x2"*1 + y2"*1 to a sum of even powers in
+Problem 9.12 because the even power, 50, is divisible by odd numbers besides 1 (namely, 5 and 25). So,
+we can view the 50" powers as 5" or 25" powers and use the factorization of x2"+1 4 or
+
+Problem 9.13: Compute the number of ordered triples of integers (x, y,2) with 1729 < x, y, z < 1999 |
+
+such that
+P+xry¢Pay-P and yztl=y¥rtz,
+
+(Source: ARML)
+
+Solution for Problem 9.13: We hope to simplify the system of equations, so we look for helpful factoriza-
+tions or manipulations. We note that the right side of the first equation is a difference of cubes. Factoring
+the right side of x? + xy + y? = y? — x gives us
+
+e+xyty =(y—xy> t+xytxr).
+
+Since x and y are positive, the factor x? + xy + y? is nonzero. So, we can divide both sides of our equation
+by x7 +. xy + y’ to find 1 = y—x. Therefore, y = x +1.
+
+Unfortunately, the relationship we discovered between x and y doesn’t help us with the second
+equation. Neither side factors and nothing jumps out of the expressions on either side that seems
+helpful, so we move all the terms to one side of the equation to give ourselves another perspective:
+
+y? —yz+z-1=0.
+
+Concept: Experiment with equations that you're unsure how to handle. Rearrange |
+C= 3 | them and look for familiar expressions or forms. Don’t just stare at them! |
+
+We could factor y out of the first two terms, but this doesn’t help much. However, we also notice that
+we have a difference of squares, y” — 1. Factoring this gives us
+
+(y+ 1)(y-1)- yz+z=0.
+Factoring z out of the last two terms gives (y + 1)(y—1)—z(y—1) = 0. Aha! We can factor out y— 1 to get
+(y+1-z)(y-1)=0.
+Since y > 1729, we know that y — 1 is nonzero. Dividing by y — 1 gives us y+ 1-z =0,soy=2-1.
+
+From y = x + 1, we have x = y-1, and y = z-1 gives z = y + 1. So, for each possible value of y,
+the triple (x, y,z) = (y—1,y, y + 1) is the only possible solution to the system with that value of y. Since
+1729 < x,y,z < 1999, we must have 1730 < y < 1998 in order to keep x = y-— 1 andz = y+ 1 in the
+permissible range of values, Since there are 1998 — 1730 — 1 = 267 integers between 1730 and 1998, there
+are 267 triples of integers (x, y,z) that are solutions to the given equations, 0
+
+Problem 9.14: Factor x4 + x? + 1 over the real numbers.
+
+Solution for Problem 9.14: The expression we must factor has the form y? + y +1 for y = 2. We recognize
+y? + y + 1asa factor of y? — 1, Since y3- 1 = (y- 1)y? + y + 1), we have y* + y +1 = (y -1)/(y-D.
+
+273
+
+--- Printed page 274 | Source PDF page 293 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+Letting y = 2°, we have
+i x6-1
+
+v-1
+Now we factor the numerator, first using the difference of squares factorization, then both the sum and
+difference of cubes factorizations:
+x-1 (8 41)°-1)_ (x + 1)(x -— 1)(x2 +. x + 1)(x? - x +1)
+w-1" 9-1 a1
+Since x2 — 1 = (x + 1)(x — 1), we have
+4s a(t ext 1)? -x+1).
+
+Neither of the quadratics on the right side has real roots, so we cannot factor any further over the reals.
+0
+
+In Chapter 10, we'll take another look at expressions like 1 + x? + x4 when we discuss geometric
+series.
+
+Problem 9.15: Factor _
+
+verei=
+
+t+re1=
+
+f(x) = 22 + 20° + 3x8 + 4x” + 5x9 + 6x? + Sat + bx? + 3x? + 2x +1
+
+as the product of linear and quadratic expressions with real coefficients.
+
+Solution for Problem 9.15: Before tackling this tenth degree polynomial, we try to think of similar
+polynomials that we know how to deal with. We notice that the coefficients of the polynomial go up
+by 1 until they reach 6, then back down by 1 until they reach 1. The expansion (x + 1)* = x? + 2x + lis
+similar in this regard: the coefficients go up to 2, then back down. So, does this give us any insight into,
+say, x4 + 2x? + 3x? + 2x41?
+
+Because the leading term of x4 + 2x? + 3x + 2x +1 is x4, the constant term is 1, and all the coefficients
+are positive, we guess that
+
++ 2x? + 3x? + 2x + 1 = (x? + ax +1)(x + bx +1),
+
+for some constants a and b. We need the coefficients of x? and of x in the expansion of the right side both
+to be 2, so we try a = b = 1. Sure enough, we find that
+
+(x? +x 417 = x4 + 2x3 43x? 4 2x 4-1,
+
+Hmmm.... Comparing this to our expansion of (x + 1)2, we start to see a pattern. We guess that f(x)
+equals (x° + x4 +x? +2? 4x4 1)*, We expand
+
+WP+ter er tre NO txt exter eael)
+
+to check if it works. To expand this product, we must add every possible product of a term in the first
+factor and a term in the second. The expansion clearly has x" as its first term. There are two x? terms,
+(ee) re (x*)(x°). There are three x* terms, (x°)(x3), (x4)(x4), and (x*)(x°), Continuing in this manner,
+we find that
+
+x19 + Dx + 3x8 + dx” + 5x4 + 619 + St + dx +392 4 24 1 = (tater tx DE,
+
+274
+
+--- Printed page 275 | Source PDF page 294 ---
+
+9.2. SUMS AND DIFFERENCES OF POWERS
+
+We're not finished. We have to try to factor x° + x4 + x3 + x7 +x +1. We turn to our strategy from
+Problem 9.14, We recognize this polynomial as a factor of x° — 1, and we have
+
+x
+
+8-1 (P= 1 +1) (K-12 +x 4 1)(x + 1)? - x +1)
+x-1 x-1 ~ x-1
+= (x + 1)(x2 +x 4 1)(2 -— x +1).
+
+txt¢ePereexele=
+
+The quadratics in this final expression have nonreal roots, so we cannot factor any further. So, we finally
+have
+
+fQx)= (txt tO tx2 tx 41)? = (xt IPO 404122 — 241).
+a
+
+Notice that we did a lot of guessing on the way to finding a solution. These weren't blind, lucky
+guesses; each was based on a few observations or patterns. Moreover, we confirmed each guess by
+working out our hunches to see if they were correct. This is not only a perfectly valid approach to
+problems, it’s also an important problem solving strategy.
+
+‘Concept: Don’t be afraid to guess. A great many problems can be solved by looking |
+| O=ss _ for patterns or clues, guessing an answer, then showing that your guess is
+indeed the correct answer.
+
+Problem 9.16: Find two 4-digit numbers whose product is 45 +68 +98.
+
+Solution for Problem 9.16: None of our factorizations is immediately useful. We notice that the bases in
+the expression are 22,2-3,and 32, so we write the expression in terms of 2s and 3s:
+
+4° + 6° +98 = (27) + (2-3) + (92)? = 216 + (2. 3)8 +316,
+
+This is very close to the expansion of (2° + 3°). If the middle term were 2(2 - 3)8, then the expression
+would be the expansion of (2° + 3°). This gives us an idea. Let’s “complete the square”:
+216 + (2-3)8 +316 = 216 + (2.3)8 + 316 + (2.3)8 — (2. 3)8
+= 216 + 2(2- 3)8 +316 — (2. 3)8
+= (28 +3) - (2. 3)8,
+We have a difference of squares! Factoring it gives
+
+4° + 6° +98 = (28 + 3%)? — (2..3)8 = (28 + 38 + (2-3)4)(28 + 38 — (2 -3)4) = 8113-5521.
+
+Problem 9.16 gives us both another method of completing the square, and another use for doing so.
+
+Important: We can sometimes factor the sum of even powers of expressions by |
+Y creating a difference of squares, We do so by adding and subtracting an |
+appropriate perfect square so that the result is the square of a binomial
+minus the perfect square,
+
+275
+
+--- Printed page 276 | Source PDF page 295 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+Here's another problem that illustrates this strategy:
+
+‘Problem 9.17: Evaluate
+
+(104 + 324)(224 + 324)(344 + 324)(464 + 324)(584 + 324)
+(4* + 324)(164 + 324)(284 + 324)(40! + 324)(524 + 324)
+
+without a calculator. (Source: AIME)
+
+Solution for Problem 9.17: We can't cancel anything, but we do notice that each factor in the numerator
+and denominator has the form n‘ +324. So, if we find a way to factor n* + 324, we may be able to use this
+factorization to do some canceling and simplify the fraction. Since 324 = 18, we have n‘ + 18”. Thisisa
+sum of squares, which gets us thinking about using our new “building a difference of squares” strategy.
+
+We seek a term we can add to n4 + 18? to make the result the square of a binomial. This binomial
+must be 7” + 18, since squaring this will give us both an n‘ term and an 18? term. We find
+
+(n? + 18)? = n* + 36n” + 18”,
+so n* + 18? = (n? + 18)* — 36n”. Success! We can factor the right side as a difference of squares, to find
+
+n! + 18" = (n? + 18)* — 36n = (n? - 6n + 18)(n* + 6n + 18).
+
+So, now our fraction is
+
+(10? - 6-10 + 18)(10? + 6 - 10 + 18)(22? - 6 22 + 18)(22? + 6-22 + 18)-+-(582 — 6 58 + 18)(58 + 6-58 + 18)
+(42-64 + 18)(42 + 6-4 + 18)(162 — 6- 16 + 18)(162 + 6- 16 + 18)--- (522-6 -52 + 18)(522+6-52+18)
+
+We might think we're stuck again, but we notice that
+
+10? - 6 - 10 = (10 - 6)(10) = 4(10) = 4(4 + 6) = 47 +6-4,
+
+so the factors (10? -6-10+18) and (47 +6-4+18) are equal, and therefore cancel. Maybe it’s a coincidence.
+Let's see if there's a factor in the denominator equal to (10 + 6 10 + 18). There is—the very next factor,
+(16? - 6 16 + 18), because
+
+10° + 6-10 = (10 + 6)(10) = (16)(10) = 16(16 - 6) = 162 - 6-16.
+
+Doing a little more factorization reveals why these factors in the numerator match factors in the denom-
+
+inator. We write each factor of the form n? ~6n + 18 as n(n —6) + 18 and each factor of the form n2+6n+18
+as n(n + 6) + 18;
+
+(10 4 + 18)(10 - 16 + 18)(22 - 16 + 18)(22 - 28 + 18)-+» (5B 52 + 18)(58 - 64 + 18)
+(4+ (2) + 18)(4- 10 + 18)(16- 10 + 18)(16 - 22 + 18) +++ (5246 + 18)(52-58 + 18)
+
+Now we see that everything cancels except the last term in the numerator and the first term in the
+denominator, and we have
+
+58:64+18 — 3730
+
+(2418 10 °°
+
+276
+
+--- Printed page 277 | Source PDF page 296 ---
+
+9.3%. THE FACTOR THEOREM FOR MULTIVARIABLE POLYNOMIALS
+
+Concept: Experimentation and searching for patterns are critical factoring skills.
+
+9.2.1 Find all 6 roots of f(x) = x5 — 1.
+
+9.2.2 Compute all ordered pairs (x, y) such that xy + 9 = y? and xy +7 = x2. (Source: ARML)
+9.2.3 Show that 27” + 3”? is divisible by 35.
+
+9.24 Letx? =8x+yandy =x+8y. If |x| # yl, then find x? + y?.
+
+1 1
+9.2.5 Find (a/c)? if —— = — + a (Source: Mandelbrot)
+atc ac
+9.2.6 Given that 7,999,999,999 has at most two prime factors, find its largest prime factor. (Source:
+HMMT) Hints: 347
+
+9.2.7 Compute the real value of x such that (x? + x + 1)(x® + 3 +1) = — (Source: ARML)
+
+x-
+
+9.2.8 Show that n* — 20n? + 4 is composite for all integers n, where n > 4. (Source: Crux Mathemati-
+corum) Hints: 283
+
+9.3x The Factor Theorem for Multivariable Polynomials
+
+Problem 9.18: In this problem, we factor the polynomial f(a,b) = b> — ab? — ab —b + a2 +a.
+
+(a) Start by viewing f(a,b) as a polynomial in a, with b being just a constant. In other words, let
+g(a) = a? —ab* —ab+a+b? —b. Finda function h(b) such that g(h(b)) = 0 for all values of b.
+
+(b) Find the polynomial q(a) such that g(a) = (a—h(b))q(a). In other words, use your result from part
+(a) to factor g(a).
+
+Problem 9.18: Factor the polynomial f(a,b) = B - ab? Ss ab —b+a? +a. i
+
+Solution for Problem 9.18: We could try grouping, but it’s not at all clear which terms to group. For
+example, we could factor b from the first four terms and a from the last two, and we have
+
+f(a,b) = b(v? -ab-a-1) +a(a +1),
+That’s not too helpful.
+
+We have 3 positive terms and 3 negative terms in our original F(a, b), and each coefficient is 1 or —1.
+If we just let a = b, all the terms will cancel:
+
+f(a,a) = @ —a(a?) -a(a)-at+a+a=@-a-a@-atet+a=0.
+
+277
+
+--- Printed page 278 | Source PDF page 297 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+Hmmm.... We have f(a,b) = 0 whenever a = b. Does this mean a — b is a factor, just as x — r is a factor
+
+of a polynomial p(x) if p(r) = 0?
+To see why a—bisa factor of f(a, b), let's take a different view of f(a, b). We know a lot about factoring
+one-variable polynomials, so we view f(a, b) as a polynomial in a, and treat b as a constant. We let
+
+g(a) = bP - ab? —ab—b+a? +a =a" +(-’ —b + 1)a + (0° - d),
+
+where b is a constant. Notice that we organize the terms of g(a) by the degree of a in each term, in order
+to focus on the fact that it is a polynomial in a.
+As shown above, we have g(b) = 0, so b is a root of g(a). Therefore, a — b is a factor of the one-variable
+
+polynomial g(a), and we can write
+8(@) = (a — b)q(a)
+
+for some polynomial q(a). Note that we only know that q(a) is a polynomial in a at this point. We can
+find g(a) with long division, or with a little logic. We must have
+
+(a — b)q(a) = g(a) =a? + (-’ -b +1)a+ (b -b),
+
+Since the far right side is quadratic in a, the polynomial q(a) must be linear in a. The leading term of g(a)
+is”, so the leading term of q(a) is simply a, which means that q(a) = a +k for some constant k (where the
+constant k may be in terms of b, which we are treating as a constant). We therefore have
+
+(a-b)(a+k) =a* - ab? -ab+a+b-b,
+
+Expanding the left gives a? ~ ab + ak — bk = a — ab? — ab +a +b? — b. Removing common terms leaves us
+with ak — bk = ~ab’ +a + b? - b. Since k must be a constant, we equate the coefficients of a on both sides
+to find k = -b’ + 1. (Remember, we are treating b as a constant.) So, we have
+
+(a) = (a - b)(a - b? +1).
+But this holds for any constant b, so we have our factorization:
+f(a,b) = (a-b)a-b? +1),
+As a check, we can multiply it out:
+(a- bya b +1) = ala +1)-ba-b +1) =a? ~ ab? +a-ab +b? —b,
+
+as desired. 0
+
+Taking a closer look at our solution to Problem 9,18, our key step was finding a polynomial h(b) such
+that f(h(b),b) = 0 for all b, Specifically, we found that if h(b) = b, then f(h(b),b) = f(b, b) = 0 for all b,
+This observation guided us to guess that a ~ h(b) (that is, a - b) is a factor of f(a,b). Viewing f(a, b) asa
+one-variable polynomial in a and applying the Factor Theorem made it particularly clear that we could
+write f(a, b) as the product of a ~ b and another factor, We then found that this other factor is also a
+
+polynomial.
+
+In much the same way, we can show that:
+
+278
+
+--- Printed page 279 | Source PDF page 298 ---
+
+9.3%. THE FACTOR THEOREM FOR MULTIVARIABLE POLYNOMIALS
+
+Important: If f(a,b) is a polynomial and there is a polynomial h(b) such that
+VY f(h(b), b) = 0 for all b, then we can write f(a, b) = (a -— h(b))g(a,b), where |
+g(a, b) is a polynomial.
+
+We can also extend this to a polynomial in any number of variables. For the rest of this section, we'll
+
+focus on applying the Factor Theorem for multivariable polynomials to various problems. You'll also
+
+geta lot of practice in dealing with complicated expressions and expressions involving several variables.
+
+Problem 9.19: Let f(a,b,c) = (a+b+cP-#@-b-c.
+(a) Show that f(—b, b,c) = 0. What expression must therefore be a factor of f(a, b,c)?
+(b) Show that a + cand b + care factors of f (a,b,c).
+(c) Why are the factors found in parts (a) and (b) the only nonconstant factors of f(a, b,c)?
+(d) Factor f(a, b,c). Check your factorization by expanding f(a, b,c) and the factorization you found.
+
+Problem 9.20: Factor a?(b — c) + b?(c — a) + c2(a — b).
+
+Problem 9.21: Factor (a + b +c)? —(b+c-—a) -(c+a—b)—-(at+b-c).
+
+Problem 9.19: Factor f(a, b,c) - (a +b+ cP} - 2-03,
+
+Solution for Problem 9.19: We notice that if a = —b, then we have
+f(a,b,c) = f(-b,b,c) = (-b+b +c) - (-bB -B -8 =3-C=0.
+
+Since f(—b, b,c) = 0, the Factor Theorem tells us that a + b is a factor of f (a,b,c). Similarly, if a = —c, we
+have
+
+f(-c,b,c) = (-c+b +c)? -(-cP -B -3 = -B =0,
+$04 +c is a factor of f(a, b,c). Finally, if b = —c, we have f(a,-c,c) = 0,s0 b +c is a factor of f(a, b,c).
+Since deg f = 3, anda+b,a+c,andb+c are factors of f (a,b,c), we have
+f (a,b,c) = k(a + b)(a + c)(b + c)
+
+for some constant k, There can be no more factors, since the product of (a + b)(a + c)(b + c) and any
+nonconstant polynomial has a degree greater than 3.
+
+Since this factorization must equal f(a,b,c) for all a, b, and c, we can choose specific values of a, b,
+and ¢ to find k. So, we leta = b =c = 1, and we have
+
+(14141) -19- 19-13 = k(1 +1)(1+1)(1 +1),
+Solving this equation gives us k = 3, so we have
+
+(a+b+cP-a —b —c3 = 3(a + b)(a t+ c)(b +0),
+
+279
+
+--- Printed page 280 | Source PDF page 299 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+We can spot-check our factorization by trying a few triples (a,b,c), and making sure the two sides
+are equal, For example, if (a, b,c) = (1, 1,0), then both sides equal 6.
+
+Sidenote: Wecanalso recognize that both (a+b+c)*~a*—b3—c* and 3(a+b)(b+c)(c+a) are |
+S symmetnc. By symmetric, we mean that if we exchange any 2 variables in
+the expression, then the expression is unchanged. For example, exchanging
+
+any 2 of the variables in the expression abc leaves the expression unchanged,
+
+so it is symmetric. On the other hand, the a?bc is not symmetric, because
+exchanging a and b gives ab*c, which is not the same as abc. A symmetric
+expression cannot be equivalent to a non-symmetric expression, so noting
+
+that our two expressions are symmetric gives us a quick check that we,
+
+haven't made a pretty obvious mistake (but it doesn’t show the two are the |
+
+same). |
+
+The best check is to multiply out both sides. The (a + b + c)® on the left side presents a bit of a
+challenge. We start by writing it as
+
+(a+b+c\(a+b+c)(a+b+c).
+
+We could repeatedly use the distributive property, but we can also carefully reason our way to the
+expansion. Each term in the expansion results from taking the product of one term from each of the
+factors in the product. Because all the terms in each factor are linear, and we multiply three of them
+to form each term in the product, each term in the expansion has degree 3. So, we have three types of
+terms in the expansion:
+
+* Terms of the form a°. If we take a from each expression, we get a°. Similarly, we get b? by taking b
+from each expression and c? by taking c from each expression. Each of these can only be done in
+one way, so a° + b° + c? is part of the expansion.
+
+© Terms of the form a°b. If we take a from two expressions and b from the other, we form a2b. We can
+do so in 3 wayr: since there are 3 ways to choose the expression from which we take the b. So,
+there is a 3a*b term in the expansion. Similarly, we see that the expansion must include
+
+3a°b + Bab? + 3a2c + 3ac? + 3b2c + 3bc2.
+
+© Terms of the form abc, If we take a from one expression, b from another, and c from the remaining
+
+expression, we form the product abc, There are 3:2+1 = 6 ways to form abc in the expansion, so
+we must have 6abc in our expansion,
+
+So, we have
+
+(a+b+c)? =a +b +03 + 30°b + Bab? + 302e + Bact + 3b2c + 3be2 + babe.
+
+Notice that both sides are symmetric, and they both equal 27 when a = b = ¢ = 1, (This is just a check; it
+doesn’t prove our expansion is correct,)
+
+280
+
+--- Printed page 281 | Source PDF page 300 ---
+
+9.3%. THE FACTOR THEOREM FOR MULTIVARIABLE POLYNOMIALS
+
+‘Important: Don’t memorize the expansion of (a + b +c), Just understand how we |
+
+VY came up withit, and you'll be able to re-derive it if you need it. You'll also |
+be able to use this expansion method on other complicated expansions. |
+
+Using our expansion of (a + b +c)? gives us the expansion of the left side of
+(at+b+cP-@-B- 3 =3(a+b)(a+c\(b +c)
+as
+3a°b + Sab? + 3a2c + Bac? + 3b%c + 3bc? + babe.
+We could use the same approach to expand 3(a + b)(a + c)(b +c), or we could just use the distributive
+property:
+3(a + b)(a + c)(b +c) = 3(a* +ac +ab + bc)(b + c)
+
+= 3(a*b + a°c + abc + ac? + ab? + abc + bc + bc?)
+= 3a°b + 3ab + 3a°c + 3ac? + 3b°c + 3bc? + babe.
+
+So, our factorization is correct. 0
+
+‘Problem 9.20: Factor a2(b =e] + Bc = a) + c2(a — b).
+
+Solution for Problem 9.20: Let the polynomial be f (a,b,c). We have f(b, b,c) = b?(b—c)+b2(c—b)+c2(b—b) =
+0. Since f(a, b,c) = 0 whena = b, the expression a—Dis a factor of (a,b,c). Similarly, we have f(a, b,c) = 0
+forc =a and b = c,soc—aand b—-c are factors of f(a,b,c). Because deg f = 3 and we have found 3 linear
+factors of f, we have
+
+f (a,b,c) = a"(b-c) + P(c- a) + 2(a — b) = ka - b)(b-c)(c —a)
+for some constant k. This must hold for all a, b, and c, so we let a = 3,b = 2, andc = 1, and we have
+3°(2 - 1) + 27(1 -3) + 12(3 — 2) = k(3 - 2)(2- 1)(1 - 3),
+which gives us k = —1. So, we have
+a*(b - c) + P*(c —a) + (a — b) = -(a — b)(b - c)(c —a).
+
+Note that we can write the expression —(a — b)(b —c)(c —a) in many different ways. For example, because
+~(a - b) = b-a, we can write our final factorization as (b — a)(b — c)(c-a), 0
+
+Problem 9.21: Factor (a + b +c) — (b +c -a)? 2 (c +a _ b)? a (a +b- o)3, ae '
+
+Solution for Problem 9,21; Let the polynomial be f(a,b,c), We try f(b, b,c) to see if a - b is a factor, but
+this gives us
+f(b, b,c) = (2b + 0) - 8 — c3 — (2b -¢)?,
+
+However, this expression doesn’t equal 0 for all b and c, (We can see this by multiplying out the cubes,
+or simply by noting that if b = c = 1, the expression equals 24, not 0.) Similarly, we test f(—b, b,c) to see
+ifa + bis a factor, but this fails, too,
+
+281
+
+--- Printed page 282 | Source PDF page 301 ---
+
+CHAPTER 9, FACTORING MULTIVARIABLE POLYNOMIALS
+
+We could start trying more complicated expressions, but first, maybe we should try something
+simpler. Instead of letting a equal some expression involving b and/or c, we check what happens when
+
+= 0. Th " h
+a celia f(0,b,c) = (b+ cP - b+ e -(C- bP - (6-0,
+
+which does indeed equal 0 for all b and c because (b + cP -(b+cp = 0 and -(c - b)8 - (b- o =
+(b - c)3 - (6-0) = 0. Since f(a,b,c) = 0 when a = 0, the expression a — 0 is a factor of f(a, b,c). That is,a
+itself is a factor of f(a, b,c). Similarly, b and c are factors of f(a, b,c). Since the degree of f(a, b,c) is clearly
+no greater than 3, and we have 3 factors of f(a,b,c), we have
+
+fla,b,c) = (a+b +0)? - (b+c-a) - (c+a—b) - (a+b -c)? = kabe
+for some constant k. We find k by letting a = b = c = 1, which gives us k = 24, so
+
+(a+b+c)P-(b+c-a)-(c+a—b) —(a+b—c)? = 24abe.
+
+ma ~
+
+9.3.1 Show that (a — b)? + (bc)? + (c—a)’ = 3(a — b)(b-c)(c -a).
+
+9.3.2 Prove that
+(a+b+c+d)*+(a+b-c-d)'+(a-b+c-d)*+(a-b-c+d)!
+-(a+b+c-d)' -(@+b-c+d)t-@—b+c+d)-(-a+b+c0+d)* = 192abed.
+
+9.3.3 Factor abe —ab-—be-catat+b+c-1.
+al a - (c — b)(a -—c)(b - a)
+a b c abc
+
+9.3.4 Show that if abc # 0.
+
+9.3.5 Suppose that x! +71 +271 = (x+y+2z)"! for nonzero numbers x, y, and z such that x+ y+z #0.
+Prove that x” + y" + 2" = (x + y +z)" for all odd integers n. Hints: 99
+
+9.3.6% Factor (x + y)’ — (x” + y’) over the reals.
+
+9.4 Summary
+
+We can sometimes factor expressions by splitting them into groups of terms, factoring the groups, and
+then discovering that the factored groups have factors in common. One common example is
+
+ap + aq + bp + bq = a(p + q) + b(p + 4) = (a + b)(p +4).
+
+This factorization is so useful that we sometimes “force” it into problems, For example, if we must
+find all positive integer pairs such that 6xy + 4x + 9y = 247, we would add 6 to both sides to give us
+6xy + 4x + 9y + 6 = 253, because we could then factor the left side to give (2x + 3)(3y + 2) = 253. We call
+this process Simon’‘s Favorite Factoring Trick.
+
+282
+
+--- Printed page 283 | Source PDF page 302 ---
+
+REVIEW PROBLEMS
+
+Two useful factorizations of sums and differences of powers are
+
+ay" a (x—y)(e tea ty te te ays yl),
+y2ntl 4: ed = (x a y)(x2" — xtnly x yen ay? ee eye _ sail + y*").
+We can sometimes factor the sum of even powers of expressions by creating a difference of squares.
+
+We do so by adding and subtracting an appropriate perfect square so that the result is the square of a
+binomial minus the perfect square.
+
+The Factor Theorem can be extended to multivariable polynomials. For example:
+Important: If f(a,b) is a polynomial and there is a polynomial h(b) in b such that.
+VY f(h(b), b) = 0 for all b, then we can write f(a, b) = (a — h(b))g(a,b), where |
+g(a, b) is a polynomial. |
+
+We can also apply this to polynomials with more than 2 variables.
+
+Problem Solving Strategies
+
+Concepts: e A Diophantine equation is an equation for which we must find
+OF= integer solutions. Factorization is a powerful tool for solving Dio-
+phantine equations. If we can write a Diophantine equation as a
+
+product of expressions set equal to a constant integer, we can then
+use the divisors of the integer to find solutions to the equation.
+
+e Look for ways to use factorization to avoid having to expand com-
+plicated products.
+
+e Factorization can be useful in number theory problems about divisi-
+bility,
+
+e Experiment with equations that you’re unsure how to handle. Re-
+arrange them and look for familiar expressions or forms. Don’t just
+stare at them!
+
+¢ Don’t be afraid to guess, A great many problems can be solved by
+looking for patterns or clues, guessing an answer, then showing that
+your guess is indeed the correct answer,
+
+Ml
+
+9.22 Let x = 200110? — 2001-102 and y = 2001! + 20017, Rind x? — y?, (Source: HMMT)
+
+283
+
+--- Printed page 284 | Source PDF page 303 ---
+
+CHAPTER 9. FACTORING MULTIVARIABLE POLYNOMIALS
+
+9,23 Factor both 16y' — 1 and 243x° + 32z!° over the integers.
+
+9.24 Find all the roots of x” - x4 - x9 +1.
+
+9.25 Find all 8 roots of x® - 1.
+
+9.26 Ifa#b,a>—b = 19x3, and a—b = x, then find a in terms of x. (Source: AHSME)
+9.27. Find all ordered pairs such that x — y = 2 and x° - y’ = 98.
+
+9.28 Call a pair of numbers whose product is equal to their sum Simonish. For instance, 1.25 and 5 are
+a Simonish pair: 5 + 1.25 = 5- 1.25 = 6.25. The number 2 is a Simonish pair with itself: 2+ 2 = 2-2 =4.
+
+Find all Simonish pairs.
+9.29 Graph all solutions to the equation 6xy + 1 = 3x + 2y.
+9.30 Factor each of the following as much as possible:
+(a) p’-2p+1-q?—2gr-P (c) (@ — BW)? —c*) + (a—b)(b-c)
+(bo) 4°y-(-22+y)? (d)& x? + Sxy + 6y? + x + 3y
+9.31 Find all ordered pairs of integers (c,d) such that 6cd + 4c = 79 + 3d.
+9.32 Factor 9a° — 4° — 81a” + 36 completely
+(a) over the integers. (c) over the reals.
+(b) over the rationals. (d) over the complex numbers.
+9.33 Suppose a, b, and c are distinct numbers such that a? — be = b2 — ca. Show thata = —(b+¢).
+9.34 Factor abc + abe + acd + ade + bcf + bef + cdf +de 'f completely.
+9.35 Factor x'? — y'2 completely:
+
+(a) over the rationals. (b)* over the reals.
+
+b+c atc a+b
+9.36 Show that me Sots
+(@-bya-c) + cb =a) + (-ae-h = 0 for all distinct a, b, and c.
+
+9.37 Factor x4 + 4y4 over real coefficients.
+9.38 Factor (x ~ a)°(b ~c)> + (x - b)3(c - a)3 + (x — ¢)°(a - b)? into a product of linear terms.
+
+9.39 Leta, b, and c be three real numbers such that a +b, b+c,andc+aare nonzero. Show that
+2a 4 2b 2c (b—c)(c —a)(a — b)
++ + =
+a+b b+e c+a (b+c\(c+aa+b) ~
+
+l
+
+9.40 The distinct real numbers x and y satisfy x? = 33y +907 and y? = 33x + 907. Find xy. (Source:
+WOOT)
+
+~ Challenge Problems >
+
+284
+
+--- Printed page 285 | Source PDF page 304 ---
+
+CHALLENGE PROBLEMS
+
+9.41 Ifx> =1and x #1, find the value of (1-—x+x*)(1+x- x2). Hints: 188
+9.42 Find all ordered pairs (x, y) such that x — xy? = 7 and xy? - xy = 3.
+
+9.43 Ifx#yand - +x= + y, what is the value of : + z Hints: 246
+9.44 Let g(x) = x° + x4 +29 +x? +.x +1. What is the remainder when the polynomial g(x!2) is divided
+by the polynomial g(x)? (Source: AHSME) Hints: 109, 284
+
+9.45 Let Q(x) be the quotient when 37x” — 73x°” + 36 is divided by x — 1. Compute the sum of the
+coefficients of Q(x). (Source: ARML) Hints: 73
+
+9.46 Givenx+ dhs 1, calculate x” + Le
+x x
+
+9.47 Factor each of the following as completely as possible over the reals.
+(a) a(c-b) + B(a—c) +(b-a).
+(b)* at(c—b) + b4(a—c) +c4(b -a).
+9.48 Let xand y be real numbers that differ in absolute value and satisfy the equations
+x = 13x + 3y,
+y? = 3x +13y.
+Find (x? - y*)*. (Source: AIME) Hints: 266
+9.49 Letn bea positive integer. Show that (x — 1)? is a factor of x" — n(x — 1) -— 1. Hints: 287
+
+1
+9.50 Let zbe such that z’ = 1 and z # 1. Evaluate z!0 + ar hee 7300 5 .s + 700 5. 5 Hints: 70
+Zz Zz
+
+9.51 Factor x? + x4y + xy? + xy? + xy + y° completely over the reals.
+9.52 Find two positive integers greater than 1 whose product is 6° + 84 + 274. Hints: 117
+
+9.53 The expression P| 4-14 , V16 - V4 is equal to Vk for some integer k. Find k.
+
+9.54% Factor p® + q° + P° — 3pqr. Hints: 85
+
+9.55% Write (1 + s)(1 + =)(1 4+ =z): " (1 + =] in the form a(1 — b°), where a, b, and ¢ are constants.
+3 32 32100
+
+32
+Hints: 94
+9.56% Factor x*(y +z) + y(z + x) + 22(x + y) — x3 = y3 - 23 - 2xyz, Hints: 127
+
+a(b +c) ‘ B(c +a) + (a +b)
+(a—b)(a-c) (b-c)(b-a)  (c-a(c->)
+
+9.58% Determine all the solutions to x4 - 4x = 1, Hints: 354
+9.59x Find the two real roots of 2000x® + 100x° + 10x? + x — 2 = 0, (Source: AIME) Hints: 276
+
+9.57x Simplify the expression
+
+285

@@ -1,0 +1,20 @@
+% !TeX program = xelatex
+% Generate the searchable source pages with scripts/build_english_excerpt.py.
+\input{../../shared/book-preamble}
+\usepackage{pdfpages}
+
+\title{Intermediate Algebra}
+\author{Richard Rusczyk and Mathew Crawford}
+\date{English source edition \textperiodcentered\ Chapters 2--12}
+
+\begin{document}
+\frontmatter
+\AlgebraTitlePage
+\tableofcontents
+\input{frontmatter-en/chapter-banners}
+
+\mainmatter
+\setcounter{chapter}{1}
+\setcounter{page}{24}
+\input{build/english-source/contents}
+\end{document}

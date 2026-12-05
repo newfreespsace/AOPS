@@ -1,0 +1,1801 @@
+Chapter 11: Identities, Manipulations, and Induction
+Local OCR transcription for reference.
+
+--- Printed page 338 | Source PDF page 357 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+Science is nothing but the finding of analogy, identity, in the most remote parts. - Ralph Waldo Emerson
+
+CHAPTER |
+
+Identities, Manipulations, and Induction
+
+You've seen many identities already. The difference of squares factorization
+P-y =(x+y\(x-y)
+is an identity because it’s true for any ordered pair (x, y). On the other hand, the equation
+r-y=0
+
+is not an identity, because it is not true for all values of x and y.
+
+Definition: An identity is an equation that is true for all values of all variables for which the
+equation is defined.
+
+We've already seen how useful many algebraic identities can be in our discussion of factorization.
+In this chapter, we develop more methods for finding algebraic identities. Most of these identities
+
+themselves are not terribly important (we'll highlight the ones that are), but the procedures we use to
+develop them are,
+
+11.1 Brute Force
+
+We can prove the difference of squares identity, x? - y? = (x — y)(x + y), by simply multiplying out the
+right side: ,
+(X~ yxty)=axty)~y(xty)= 2 +xy-xy-par-y,
+
+Many identities can be proved similarly, though often the necessary algebra is more complicated,
+We call this approach brute force,
+
+338
+
+--- Printed page 339 | Source PDF page 358 ---
+
+11.1. BRUTE FORCE
+
+Re
+Problem 11.1: Show that (a + b + c)(a? + b? + c? — ab — be — ca) = a3 + 3 + C3 — 3abe.
+Problem 11.2:
+3
+(a) Prove that (a? + a3)(b? + b3) — (a,b + azbp)? = (ayb2 — az)’.
+(b) Prove that (aj + a3)(b? + b3) > (a,b, + azb2)? for all real numbers 41,42, b;, and b2.
+
+Problem 11.3: ; 3 ‘
+(a) Findan identity that relates the expressions x*+y*+z?, A+h+d,and(t + “) +(+ + 2) +(2 + 9) ,
+(b) Given that x? + y* +2? = 6 and (: + uy’ +(# + )'+(2 + x) = 16.5, what is 4 + rs +4? (Source:
+
+Duke Math Meet)
+
+Problem 11.4: In this problem, we evaluate V50 - 51-52-53 + 1 without a calculator. (Source: MATH-
+COUNTS)
+(a) Experiment. Evaluate ¥1-2-3-4+1, ¥2-3-4-5+1, V3-4-5-6+1,and V4-5-6-7+1. Can
+you guess the answer to the problem?
+(b) Let x = 50 and write the expression we wish to evaluate in terms of x. Let the expression inside
+the radical be f(x). What is deg f?
+(c) If there is a polynomial g(x) such that (¢(x))? = f(x), then what is deg g?
+
+(d) Find ¥50- 51-52-53 +1 without a calculator.
+
+Problem 11.1: Show that (a+b + (a2 + B+ c? — ab — be — ca) = @ +b? + —3abe.
+
+Solution for Problem 11.1: We have
+
+(a+b +c)(a* +b? + c? — ab — be — ca) = aa? +b? +c? — ab — be - ca)
++ b(a? + b? + c? — ab — be — ca)
++ c(a? + b? +c? — ab — be — ca)
+=a? + ab? + ac? — a*b — abc — arc
++a*b +b? + bc? — ab? — bc — abe
++ ac + b?c + 0 — abe — be? -— ac?
+=a +b? +3 — 3abe,
+
+Make sure you see how all the other terms cancel out. 0
+
+Our work in Problem 11,1 doesn’t require any particular insight; it’s simply careful algebraic manip-
+ulation.
+
+339
+
+--- Printed page 340 | Source PDF page 359 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+Concept: When performing complicated algebra, stay organized and write neatly. |
+
+Problem 11.2: ;
+(a) Prove that (a? + a3)(b} + b2) — (a,b, + azbp)? = (aib2 — aabr)°.
+
+(b) Prove that (a? + a2)(b? + b2) > (a,b, + azb2)? for all real numbers 41,42, bj, and bp.
+
+Solution for Problem 11.2:
+(a) We have
+(a5 + 03)(b; + Bb) — (arb + aba)? = ayby + agby + apby + 0305 — arby — 2ayarby be — a2b,
+= arb; ae 20, a9bb2 + anb
+= (ay — agb;)°.
+
+This is yet another example of how useful it is to be able to recognize the square of a binomial.
+(b) Our identity from part (a) gives us
+(a2 + 05)(02 + 05) — (ayby + azb2)* = (aybz — ag)’.
+
+Because ab — a2b; is a real number, we have (a1b2 — a2b;)* > 0. Combining this with the equation
+above gives us
+(a? + 02)(H + b3) — (ah; + abr)? > 0.
+
+Adding (a;b; + azbz)* to both sides of this inequality gives us the desired
+
+(a3 + a3)(B2 + U2) > (ayby + anbr)’.
+
+o
+
+The identity we proved in part (a) of Problem 11.2 is a special case of Lagrange’s Identity. The
+inequality we proved in part (b) is a similar special case of the Cauchy-Schwarz Inequality, which we
+discuss in much greater detail in Chapter 12.
+
+We continue with a couple problems in which we must discover an identity to evaluate expressions.
+
+2 2 a2
+Problem 11.3; Given that x°+y?+z? = band( + ‘) (? + “| +(: + *) = 16.5, whatis cea
+y x | gg yy z
+
+x2
+(Source; Duke Math Meet)
+Beata emer nnpaeainenes
+
+ee satan
+
+Solution for Problem 11.3; We start by expanding the left side of the second equation, since doing so will
+produce squares and reciprocals of squares, This gives us
+y ze x2
+
+¥
+pret gat att at a tat F = 165,
+
+340
+
+--- Printed page 341 | Source PDF page 360 ---
+
+— 11.1. BRUTE FORCE
+
+x2 y* y* 22 22 x
+
+pa? art yt p= 105.
+Our hope is to relate this equation to the first given equation and to the expression we must evaluate.
+The left side looks like some of what we expect from expanding the product of x? + y? + 2? (the left side
+of the first given equation) and 3 + 3 + 3 (the expression we’re trying to evaluate). So, we take a look
+at that product:
+
+2
+Cora) «oor eee ee re
+
+27 yp” 2 yo x 2 yp ye” Ze
+
+Aha—we recognize many of the expressions in this identity! We know that x? + y? +z? = 6, and the
+expression on the right equals 3 + 10.5 = 13.5. Substituting these into our new identity, we have
+
+sont +s = 225. oO
+zo yz
+Recall from our discussion of Vieta’s Formulas that expressions like x? + y? + 2? and 4 + 4 + 3 are
+
+called symmetric, because exchanging any two of the variables in the expression does not change the
+expression. Our solution to Problem 11.3 is an example that:
+
+Concept: We can often relate symmetric expressions with identities.
+
+O=s
+
+As we saw in Problem 11.3, we'll sometimes have to develop identities as we need them. Often these
+identities won’t be immediately obvious, so we'll have to experiment a little to find them, as we did
+when we multiplied x? + y? + 2” and 4 + 7 +3.
+
+Concept: If it’s not immediately obvious how to solve a problem, don’t just sit and
+
+O==s _ Stare at it. Experiment!
+
+Problem 11.4: Evaluate ¥50- 51-52-53 + 1 without a calculator. (Source: MATHCOUNTS) i
+
+Solution for Problem 11.4: Multiplying that out doesn’t look like much fun. Then, finding the square root
+of the result looks like even less fun. Let’s find a more clever approach. We start by making the problem
+simpler by evaluating similar expressions for smaller numbers.
+
+‘Concept: When asked to evaluate an expression involving large numbers, you can
+O=se get a feel for the problem by evaluating similar expressions with small
+numbers,
+
+341
+
+--- Printed page 342 | Source PDF page 361 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+We find:
+
+VO-1-2:3+1=1,
+VI-2-3-441=5,
+¥2-3-4-54+1=11,
+¥3-4-5-64+1=19.
+
+There's a subtle pattern here. The second result is 4 more than the first, the third is 6 more than the
+second, and the fourth is 8 more than the third. However, it’s not clear how to prove this pattern
+
+continues. To see if it does, we replace 50 with x in -V50- 51-52-53 + 1, and see if we can find the square
+root of the resulting expression:
+
+x(x + 1)(x + 2)(x + 3) +1 = V(x? + x(x? +5x +6) +1 = Vx4 + 6x3 + 11x? + 6x +1.
+
+Our examples make us suspect that this quartic is the perfect square of some polynomial. If it is, then
+that polynomial must be a quadratic. Because the first and last terms of the quartic are x4 and 1, and
+all the coefficients of the quartic are positive, we guess that the square root is of the form x? + ax +1 for
+some positive value of a. Rather than square x” + ax + 1, we note that the x° term of the expansion of
+(x2 + ax + 1)(x? + ax +1) is 22x3, so we guess that a = 3 to make this term equal to 6x’. Testing, we find
+that
+
+(x2 43x41)? = x4 + 6x7 + 11x? + 6x +1,
+so we have
+
+x(x + I(x + 2x43) 41 = Vet + 6x9 + 11x? + 6x +1 = 2° 43x41.
+Letting x = 50, we find ¥50-51-52-5341=507+3-50+1= 2651.0
+
+You might be wondering if it’s possible to perform expansions like
+
+2 42
+Peper (be ded la9r Geb be Se 545
+and
+(x2 + 3x + 1)(x? + 3x 41) = x4 + 6x9 + 11x? + 6x41
+
+in your head without filling up a lot of paper with intermediate steps. It is possible, but you have to be
+
+For example, consider
+
+1,11 ey y 2 2 2
+When expanding the left side, we are multiplying two expressions with 3 terms each, So, the expansion
+must have 3 x 3 = 9 terms, Because each term in the expansion is the product of one term of x7 + y? +2"
+and one term of 4 + 4 + 4, we see that each of the possible ratios of one of x”, y?, or z? to one of x, y’,
+
+or 2” is formed in the expansion, Three of these ratios equal 1, which gives us the 3 on the right side.
+The remaining possible ratios give us the other terms, We can quickly test our expansion by checking if
+the identity holds for x = y= z= 1, We find (1+1+1)(1+1+41)=34+1+1+14141 +1, whichis true.
+
+342
+
+--- Printed page 343 | Source PDF page 362 ---
+
+11.2. RATIOS
+
+Concept: Because an identity must be true for all permissible values of the vari-
+
+| C=se ~~ ables in the identity, we can test an identity we develop by substituting
+convenient values for the variables.
+
+To expand (x2 + 3x + 1)(x? + 3x + 1), we focus on each power of x in the expansion in turn.
+
+e x4, There’s only one way to form x*; (x”)(x?) = x4.
+
+e x, There are two ways to form x?: (x2)(3x) + (3x)(x2) = 6x3.
+
+e x2. There are three ways to form x*: (x*)(1) + (3x)(3x) + (1)(x2) = 11x.
+e x. There are two ways to form x: (3x)(1) + (1)(3x) = 6x.
+
+e Constant. There’s only one way to form a constant: (1)(1) = 1.
+
+Notice that across all five of these cases, we form a total of 9 different products of terms in the two
+expressions we are multiplying. Combining all five cases gives us
+
+(x2 + 3x + 1)(x? + 3x +1) = x4 + 620° + 11x? + 6x +1.
+
+We can quickly test this by letting x = 1, which gives us (5)(5) on the left and 1+ 6+11+6+10on the
+right. These both equal 25, so the expansion passes our quick test.
+
+11.1.1 Show that a2(b —c) + b?(c — a) + c2(a — b) = be(b -— c) + ca(c — a) + ab(a — b) for alla, b, and c.
+11.1.2 Show that 2(x — y)* — 3x? + 3xy = (y — x)(x + 2y) for all values of x and y.
+11.1.3 Consider the following equations:
++242? =3?,
+2437+67 = 7,
+3? + 4? +12? = 13?,
+4? +5? +20? = 217.
+State and prove a one-variable identity that is suggested by these examples.
+
+. | | a) | ee See
+11,14 Mayen xtyte= tala} = then find s)(v =)(z =}
+
+11,2 Ratios
+
+In this section, we explore some very handy manipulations involving ratios.
+
+--- Printed page 344 | Source PDF page 363 ---
+
+CHAPTER 11, IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+Problems
+ac
+Problem 11.5: Let a 7
+: a fb and d for which the
+(a) Let b =k Use this to show that = 7= 77 ad or for those values of b an
+
+denominators are nonzero,
+
+a+b c+d
+’ — = — j d.
+(b) Show that aq fat bande #
+
+k
+
+mee 11
+Problem 11.6: Find the numerical value of k for which ay a a - for all x, y, and z such
+
+that the denominators of the fractions are nonzero. (Source: ARML)
+
+x+y -yY+2 — x4z
+
+= = and abc # 0, then we have
+e+e b+? atc?
+
+Problem 11.7: In this problem, we show that if
+
+a .
+(a) Show that
+
+Ble
+
+Su] +
+
+xty oo xty+z
+a+b gh+he4 2°
+
+2.5%
+(b) Show that 5 = 5 = 5.
+Problem 11.8: If = = 5, and we have 5 > 1 and b> d > 0, show that a? + d2 > i? + 2
+—— ee ee
+P tte ee
+roblem 11.5: Let 5 F
+
+(a) Show that 2 = £ = 275 ~ 276 6 those values of b and d for which the denomunators are
+bo d b+ b-
+nonzero.
+(b) Show that a = _ ifa# banded.
+Solution for Problem 11.5:
+(a) Solution 1; Set the given equal ratios equal to a variable. We'd like to get rid of the fractions. One way
+to do so is to let
+tment
+bod
+
+This gives us a = bk and c = dk, so we have
+
+ate _bk+dk _Kb+d) go are _bk-dk _Kb-d) _,
+b+d b+d bed ™ = b-d b-d b-d
+a_eé a+c a-c
+
+= —_——
+
+a bd b+d bad’ _
+Concept: When given equal ratios, setting the ratios equal to a variable helps elimi- |
+
+| O=s3 nate the fractions,
+
+Therefore, we have
+
+--- Printed page 345 | Source PDF page 364 ---
+
+11.2. RATIOS
+
+(b)
+
+Solution 2; Brute force. We also could have used brute force to show that (a+c)/(b+d) = a/b. It’s not
+so clear how to start with a/b = c/d and prove (a +c)/(b +d) = a/b, so we instead work backwards.
+We start with (a + c)/(b + d) = a/b and try to work from here to an equation we know to be true.
+
+We start by multiplying both sides of this equation by b(b + d) to get rid of the fractions. This
+gives us b(a +c) = a(b +d), so ab + bc = ab +. ad, which means bc = ad. Dividing both sides of this by
+bd gives us c/d = a/b, which we know to be true. This gives us a path to prove (a + c)/(b + d) =a/b
+starting from a/b = c/d. We simply reverse our “working backwards” steps:
+
+Proof: We multiply a/b = c/d by bd to give ad = bc. Adding ab to both sides gives the equation
+WU ad +ab = be + ab. Factoring gives a(b + d) = b(a +c). Because b and b +d are nonzero,
+we can divide both sides by b(b + d) to give the desired
+
+a@_atc
+b b+d’
+
+We can tackle a/b = (a — c)/(b — d) in much the same way.
+Our key step in finding this brute force solution was working backwards.
+
+Concept: Working backwards from a relationship you wish to prove isa powerful
+O= siproblem-solving method.
+
+WARNING!! _ If you do work backwards to find a solution, make sure you write |
+ey your solution “forwards” as we've done in the Proof box above. This |
+
+will make your work easier to read, and help you catch any mistakes |
+
+you might have made.
+
+Also, some steps are not reversible. For example, it’s true that if x = y, then x? = y?. But we can’t
+reverse this and say that “If x? = y’, then x = y.” The step going from x = y to x2 = y? is not
+reversible; if we know that x2 = y’, we cannot deduce that x = y because it’s possible that x = -y
+instead. (Look back to Problem 8.27 on page 254 to see an example in which writing our solution
+forwards saves us from a subtle error that might occur when we work backwards.)
+
+Solution 1: Set the ratios equal to k. Letting a/b = c/d = k as before, we have a = bk and c = dk, so
+a+b bk+b_k+1 and c+d_dk+d_k+1
+a—b bk-b k-1 c-d dk-d k-1'
+
+50 (a+ b)/(a- b) = (c + d)/(c - a).
+
+Solution 2: Clever manipulation. We wish to prove an equation involving a + b and c + d. Adding 1
+to a/b = c/d gives us
+
+at+b_c+d
+bo d
+
+Similarly, we need a — b and c ~ d, so we subtract 1 from a/b = c/d, which gives
+
+bo” da
+widing 4th _ c+d, a-b ced, ved 2 o ota
+Dividing rz by ih | gives us the desired ——— = 7.0
+
+345
+
+--- Printed page 346 | Source PDF page 365 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+This problem gives us examples of the following useful ratio manipulations:
+
+Important: Suppose a/b = c/d. Then, for any constant k for which b + kd # 0, "
+
+have a_c_at ke
+bod b+kd’
+For any constant k for which a - kb and c - kd are nonzero, we have
+a+kb ct+kd
+aa” cid J
+
+You'll have a chance to prove these as Exercises. We can also extend the fact that é = 4 implies #4
+to any number of equal ratios:
+
+V 54... Bee
+{ a yo 2 Yo Yityotetyn ee
+
+You'll have a chance to prove this as an Exercise.
+
+Using these relationships allows us to combine equal ratios to produce other ratio equations. Let's
+take a look at how.
+
+Problem 11.6; Find the numerical value of k for which g f ; ate : ey = for all x, y, and z such
+that the denominators of the fractions are nonzero. (Source: ARML)
+
+Solution for Problem 11.6: We notice that the sum of the denominators of the left and right fractions is
+
+“e denominator of the middle fraction. So, we can use the result of the previous problem to determine
+t
+
+7 MN 74h BB
+X+y Z-y x+ytzZ—-y x42
+
+Therefore, we have k = 18. 0
+
+Problem 11.7: Show that if x+y _ ytz - X+z eae x
+Ww er P+a gra gi and abc # 0, then
+
+SIs
+
+Solution for Problem 11,7: Brute-forcing this doesn’ i f i i iti
+we just earned, Because & oesn’t look like much fun. Let's try applying the identities
+x+y  yrz
+a+ be pe + cd’
+we can apply the relationship we just proved to find
+
+x+y _ ytz _ (x + y) + (y +z) _ X+2y 42
++e eee (+B) + (4c) + Qeae
+
+--- Printed page 347 | Source PDF page 366 ---
+
+11.2. RATIOS
+
+Hmmm... These ratios also equal (x + z)/(a? + c?), so we have
+
+x+y ytz x+z Xt2ytz —  (K+zZ)+(X+2y4+z) — Ae + 2y4+2z
+eee B+c2 arscr§ ar+2b2+c2 (a2 +02) + (a2 4+2b2 +02) 202 +2b2 + 22"
+
+we have
+a, x+y ytz X+Z x+Y+zZ
+
+@+P P+ w@+e @+Pre
+
+In part (a) of Problem 11.5, we showed that if c = £, then we have £ = £ = = Applying this to the
+first and last equal ratios in our equality chain above, we have
+
+xt+yt+Z x+y  Xtytz-(xXt+y) _z
+
+az+b2+c2 g2@+b2 gt@+h2+c2-(a2+b2) C2
+_ ty tz 2 nti? st. SX 8%
+Similarly, we can show that 2ablad equals both 2 and p27 8° Ribsa Bp pz o
+
+We can also use our ratio manipulation tactics on inequalities.
+
+‘Problem 11.8: If = Sand we have ; > 1and b > d > 0, show that a2 + d? > b? + c2. !
+
+Solution for Problem 11.8: We try letting k = a/b = c/d, as before. This gives us a = bk and c = dk. Now,
+we work backwards from the inequality we wish to prove. Letting a = bk and c = dk ina? + d? > b? + c2,
+we must now show that bk? + d? > b? + d?k*. We subtract b? and d? to give
+
+Pe -B > Pk - a.
+
+Factoring then gives us b?(k* — 1) > d*(k? — 1) to prove. We’re told that b > d > 0, so b? > d?. (Make sure
+you see why it’s important that b and d are positive for this step!) We also are given that a/b > 1,sok > 1.
+This means that k? -1 is positive, so multiplying b? > d? by kK? -1 gives us the desired b?(K?—1) > d2(k?-1).
+
+Our work above is not a great way to write a solution, but it is a great way to find a solution.
+Specifically, we worked backwards from a? + d? > b* +c? to produce an inequality, b?(k? — 1) > d2(K — 1),
+that we know how to prove from the given information. So, we figured out how to solve the problem
+using a combination of working forwards and working backwards. As our last step, we write our
+solution entirely forwards, starting from the given information and ending at the desired inequality.
+
+Proof: Let k = a/b = c/d, Because a/b > 1, we have k > 1, s0 kK? — 1 > 0, Because b > d > 0, we have
+VP > d*. Multiplying this inequality by 2 - 1 gives b2(k2 - 1) > d2(k? - 1), Since k = a/b = c/d,
+we have
+
+be
+
+Sumilarly, we have d?(k? — 1) = c? - d?, so our inequality is now a? — b? > c? - d?, Adding b? + d?
+to both sides gives the desired a? + d? > b? + c?,
+
+ta? —1) = (5-1) =a =
+
+347
+
+--- Printed page 348 | Source PDF page 367 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+oa >
+
+11.2.1 Suppose that ¢ =5.
+ac atke
+-=-= k such that b + kd # 0.
+(a) Show that a ee for any constant k su a
+(b) Show that 22 = co for any constant k such that a — kb and c — kd are nonzero.
+11.2.2 Show that if <2 = =2 =... = and y, + yp +++: + Yn # 0, then
+yn 2 Yn
+M2 Xn _ Mt Mate tn
+yu y2 Yn Yat yates t+ Yn
+a b c . atbtc
+11.23 Segoe a ary eet tee mate actions equ: Pre
+saxty C+d x ¢
+11.2.4 eel a ae Or
+1.25 Let =2.
+y z
+r+y ¥ P+xyty x
+hi =—_—, 4 —————_ = -,
+(a) mailer Fe 2 (b)* Show that or he
+yzty
+
+11.2.6% If4a,b,c are nonzero real numbers such that
+
+at+b-c_a-b+c_-at+b+c
+c..-Drrdr & a
+
+,
+
+and
+(a + b)(b + c)(c +a)
+LO
+abc
+and x < 0, then find x. (Source: AHSME) Hints: 89, 199
+
+x3 x5
+
+11.2.7x Suppose that x; > 0 for 1 <i <6,and that ~ <-<-. Show that = <
+
+Hints: 351 a *2
+
+11.3 Induction
+
+x + 2X3 +%5 ~ x5
+X2 + X4 +X Xe
+
+The principle of mathematical induction (or often just induction) is one of the key proof methods that
+we use to prove statements about positive integers, The classic metaphor that is usually used to describe
+
+mathematical induction is a row of dominos all standing on end;
+
+«
+
+348
+
+--- Printed page 349 | Source PDF page 368 ---
+
+114.3. INDUCTION
+
+j
+
+ECL
+
+If we tip the first domino over:
+
+This is the basis of mathematical induction. Each “domino” is a mathematical statement that depends
+onn. The first domino is the statement where n = 1, the second domino is the statement where = 2,
+and so on. If we can prove that the first statement (where n = 1) is true, and that each statement implies
+the next one, then we can knock all the dominos down, and prove that the statement is true for all n.
+
+Obviously, this is all rather vague at the moment. We'll start by walking through a basic proof by
+induction to see how it works. Mathematical induction is one of the most common proof techniques,
+
+and you should master it.
+
+Problem 11.9: In this problem, we prove the identity 1+ 2+2?+23+---+2" = 2"*! — 1 for all positive
+integers n.
+
+(a) Show that the identity holds for n = 1.
+
+(b) Show that if the equation 1 + 2+4 +--+» +2* = 2! — 1 is true, then we also have
+
+14244400 2h 4 2h = ott? _ 1,
+
+(c) Why can we use part (b) together with part (a) to deduce that 1 + 2' + 2? = 23-1?
+
+(d) Explain why we can use part (b) together with part (a) to conclude that 1+2+4+-:.+2" = 2"*!-1,
+where 1 is any positive integer.
+
+We'll start with an identity that you may know how to prove with other methods,
+
+349
+
+--- Printed page 350 | Source PDF page 369 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+! Problem 11.9: In this problem, we prove the identity 1 + 2422423 ++:++2" = 2"+!— 1 for all positive
+
+integers N.
+(a) Show that the identity holds for n = 1.
+(b) Show that if the equation 1+2+4 +++ + 2k = 2k+l — 1 is true, then we also have
+
+14244¢:- 42420! = 22-1,
+
+(c) Why can we use part (b) together with part (a) to deduce that 1 + 21422 =23-4?
+(d) Explain why we can use 1+2! = 2-1 together with part (b) to conclude that 1+2+4+---+2" =
+2"! — 1, where n is any positive integer.
+
+Solution for Problem 11.9:
+(a) The identity holds for n = 1 because 1 + 2? = 2'+! — 1. We call this the base case of our induction.
+
+(b) Suppose that the identity holds if n = k, so that
+
+1422422 4.6.4 2k = Okt] 1, (11.1)
+
+We wish to show that
+1424440004 Dk 4 Det = gee? 7 (11.2)
+
+By simply adding 2**? to both sides of Equation (11.1), we make the left side equal the left side of
+Equation (11.2), and we have
+
+142444000494 9h1 = Dkt) oy yoked
+Simplifying the right side of this equation gives 2(2*+!) — 1 = 2'+2 — 1, so we have
+
+14+2444---4 2K 4 Dkt] = ok+2 7
+
+as desired,
+(c) We've shown that the identity holds for n = 1. We've also shown that if the identity holds for
+n =k, then it holds for n = k + 1, So, because the identity holds for n = 1, it holds for n = 2, which
+
+means 1+2+2? = 23-1,
+
+(d) Because the identity holds for n = 2, it holds for n = 2+ 1 = 3. Because it holds for n = 3, it holds
+forn = 4, Because it holds for.,.. You get the picture, We can continue this reasoning indefinitely,
+
+thereby showing that the identity
+1424242) +e 42" = 241 4
+
+holds for every positive integer n,
+
+Our solution above is a basic example of proof by induction. The proof involves two main steps:
+
+1. The base case. We showed that the identity is true for n = 1. This is usually pretty easy.
+
+350
+
+--- Printed page 351 | Source PDF page 370 ---
+
+11.3. INDUCTION
+
+2. The inductive step. We show that if the identity is true for = k, then the identity holds for n = k + 1.
+
+Combining the base case with the inductive step tells us that because the identity is true for n = 1,
+it is true for n = 1+1 = 2. Wecan then use n = 2 together with the inductive step to deduce that the
+identity is true for n = 2+1=3. And so on.
+
+The inductive step is usually the hardest part of proving a statement by induction. It begins with
+the inductive assumption, which is the assumption that the statement is true for some integer k. The
+inductive assumption is also sometimes called the inductive hypothesis. In Problem 11.9, our inductive
+assumption is our identity for n = k, which is
+
+142) 4274... 42% = peel _ 1,
+In the inductive step we used this assumption to prove the identity for n = k + 1, which is
+142! +224... 4 Dk 4 pktl = 2k+2 _ 4,
+
+This, combined with our base case n = 1, completed the proof by induction.
+
+Solve each of the following problems with induction. In each case, clearly identify the base case, the
+inductive assumption, and the inductive step.
+
+n(n + 1)
+7
+
+Problem 11.10: Show that the sum of the first n positive integers is
+
+Problem 11.11: Let be a positive integer, and let n! = n-(n —1)-(n —2)-:-2-1. Prove that
+
+1-1!42-2!43-3!4---+n-n! =(n41)!-1.
+
+Problem 11.12: Use induction, together with the identity established in Problem 11.10, to show that
+12+ 24+33+---+m =(1424+34---4n)2
+
+for all positive integers n.
+
+Problem 11.13: Prove that
+
+m! (m+)! (m+2)) (m+n)! (m+n +1)
+O° n° 2 tt 7 med
+
+for all nonnegative integers m and n. (Note that 0! = 1.)
+
+Problem 11,14: Show that if n is a positive integer greater than 2, then
+
+ly d + ! +:
+n+1 n+2 nt+3
+
+Wi w
+
+ams
+2n
+
+351
+
+--- Printed page 352 | Source PDF page 371 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+rs) =<
+Problem 11.15: Evaluate I] > - XY: |
+
+n=) k=0
+
+. n(n +1
+Problem 11.10: Show that the sum of the first positive integers 1s ( 2 ).
+
+Solution for Problem 11.10: We wish to show that
+
+n(n+1
+1424+3+--+n= ( )
+
+For our base case, we have 1 = 10s) , which is true.
+
+For the inductive step, we assume the identity holds for n = k; that is, we assume
+
+142434--4k= OY. (11)
+We must now show that the identity holds for n = k + 1. When n = k + 1, the identity is
+L42434004k+(e41) = OED. (11.4)
+
+We wish to use our inductive assumption, Equation (11.3), to show that Equation (11.4) is true. Adding
+k +1 to both sides of Equation (11.3) gives us
+
+snes +k+1
+
++k | 2k+2
+Z 2
+_hR+3k+2
+——
+_ (k+1)k +2)
+
+2
+which shows that Equation (11.4) is true. So, we have shown that if the identity holds for n = k, then
+
+it also holds for n = k + 1. Since we have also shown that the identity holds for n = 1, our induction is
+complete and we have proved the identity for all positive integers. 0
+
+1424+34---+k+(k+1=
+
+Important: The sum of the first n positive integers is ee
+
+V
+
+When writing up an induction proof, we don’t have to be so long-winded. For example, we
+write our solution to Problem 11.10 as:
+
+352
+
+--- Printed page 353 | Source PDF page 372 ---
+
+11.3, INDUCTION
+
+Proof: We proceed by induction. For the base case, we have 1 = ey which is true. Now, we assume
+Uthat the identity holds for n = k, which gives
+
+k(k +1)
+
+1+24+3+---+k= 7
+
+Adding k + 1 to both sides of this equation gives us
+
+142434--¢keke 1 = MD
+
++k | 2k+2 _ (k+ Ik +2)
+2 2 2 ’
+
+so the identity holds for n = k + 1. This completes the inductive step, so the identity holds for
+all positive integers n.
+
++k+1=
+
+Problem 11.11: Let n be a positive integer. Prove that 1-1! +2-2!+3-3!4---+n-n! =(n+1)!-1.
+
+Solution for Problem 11.11: What's wrong with this solution:
+
+‘Bogus Solution: Weassumethat ==
+
+pia 1-1!4+2-2143-3!4--+h-M=(k+D)!-1
+
+for some positive integer k. Using this inductive assumption, we
+have
+
+1: Utes +k kl + (k+1)-(k +1)!
+
+(k+1)!-1+ (k+1)-(k+1)!
+(k +2): (k+1)!-1
+= (k+2)!-1.
+
+I
+
+This completes the inductive step, so our induction is complete.
+
+The error here is that we forgot the base case! If we don’t have a starting point for our induction,
+then showing that the identity holds for n = k + 1 if it holds for n = k does us no good. Trying to perform
+an induction without establishing the base case is like trying to knock over a row of dominos without
+knocking over the first domino to start the dominos falling!
+
+Fortunately, the base case is easy. For n = 1, we have 1- 1! = (1 + 1)! — 1, which is true. Combining
+this with the work from our Bogus Solution gives us a complete proof by induction. 0
+
+'WARNING!! Don’t forget the base case when using induction.
+ai
+L —
+Notice that each of the identities we have proved with induction so far is an identity that holds “for
+all positive integers.” This is usually a strong sign that induction might succeed.
+
+--- Printed page 354 | Source PDF page 373 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+Concept: Mathematicians often use the letter n to stand for a nonnegative or positive
+CQ=se integer. Because of this, you'll sometimes hear people say about a proof
+problem, “If it has an 7, you can use induction.” While this isn’t always the
+case, it is generally true that if you must prove a mathematical statement
+
+| for all positive integers, then you should consider trying induction.
+
+Problem 11.12: Show that for any positive integer n, we have
+
+P4243 4--¢nd = (142434->- +n).
+
+<a NS SS A ET
+
+Solution for Problem 11.12: That square of a huge expression is pretty intimidating. Fortunately, we have
+already proved that
+
+n(n +1)
+1424+3+---+n= 7’
+so the identity we wish to prove can be written as
+2 2
+242434. t= OE (11.5)
+
+First, we take care of the base case: 13 = (1)?(1+1)?/4, which is clearly true. Now, we assume the identity
+holds for n = k, so we have
+
+2
+134+234+39+---+h = —
+Adding (k + 1)° to both sides of this equation gives us
+2 ; 2
+13+ 2433 +---+ + (k+1) = Eat 5 e+ = —— eae
+_ (k++ (4k +4)(k+1)? — (P+ 4k+4)(k +1?
+7 4 7 4
+_ (K+ IR+ 22 _ (K+ 17k 41) +1?
+7 4 7 4
+
+This is our identity in Equation (11.5) for n = k + 1, so we have completed our induction. 0
+
+Important: For all positive integers n, we have
+2 2
+2+ 23439 +---+m =(1424+34---+n} = we
+
+So far, we have used induction on problems in which there is only one variable. We can also use
+induction to prove identities involving multiple variables.
+
+Problem 11.13: Prove that
+
+m! (m+1)!_. (m+2)! (m+n)! (m+n+))!
+ot tar tt a = age)
+
+tor all nonnegative integers m and n. (Note that 0! = 1.)
+Hee a nn RR ale le aca ni pee meine inane a ST SO
+
+--- Printed page 355 | Source PDF page 374 ---
+
+11.3. INDUCTION
+
+Solution for Problem 11.13: In this problem, we have our choice of which variable to use for our induction.
+We'll focus on n, since there are fewer terms that involve n in the identity we wish to prove. First, we
+
+tackle our base case, 1 = 0. When n = 0, we have 4 = m! on the left and aeee = m! on the right, so
+the identity holds when n = 0. (Notice that our base case works for any m, as well.)
+
+WARNING!! Note that we must start this induction with a base case of 0, not 1,
+: because we must prove the identity for all nonnegative integers, not
+P ty 8 8
+just all positive integers.
+
+Next, we assume the identity holds for n = k, so we have
+
+m! (m-+1)! (m+2) (m+k)! _ (m+k+1)!
+on 21 K km+t)
+— ; ; (m+k+1)!
+for all nonnegative integers m. To show that the identity holds for n = k + 1, we add ke to both
+sides:
+m! (m+)! (m+2)! (m+k)t  (m+k+1) _(m+k+I)! | (m+k+1)!
+oy nt 2 7 * eR (+1! Kam+l) +0!
+
+_ k+1(m+k+1)! | (m+1)(m+k+1)!
+~ ken +1)” (m+Ik+ 1)!
+_ k+1)(m +k +1)! + (m+ 1m +k +1)!
+~ (k + 1)!(m + 1)
+
+_ (m+k+2)(m+k+1))!
+
+~  (k+1)\(m +1)
+
+_ (m+k+2)!
+
+~ (k+1)\(m +1)
+
+This is our identity for n = k + 1, so our induction is complete. Notice that every part of the induction
+holds for all nonnegative values of m. So, even though we must prove this statement for all nonnegative
+integers m and n, we can treat m as a constant and use induction on n. Because all of our steps are valid
+for any value of m, our induction shows that for all nonnegative values of m, the identity holds for all
+nonnegative values of n. 0
+
+We can also use induction on inequalities that we wish to prove for positive integers.
+Problem 11.14; Show that if n is a positive integer greater than 2, then
+
+Die ae eds
+n+1 n+2 nt+3
+
+Qn 5
+
+Solution for Problem 11.14: What's wrong with this solution:
+
+Bogus Solution: For our base case, we have n = 1, which gives us } on the left. This
+pis is not greater than ;, so the inequality is not true.
+
+--- Printed page 356 | Source PDF page 375 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+Read the question carefully: we have to prove this inequality for all integers n greater than 2. So, our
+base case is n = 3, for which we have a left side of
+1 #1 #1 = «15+12+10 37
+a*5*6> ~660~S~«~«S
+which is indeed greater than 3/5, because 3/5 = 36/60.
+Our next step is to assume that the inequality holds for n = k, so we have
+
+1 1 1 1 3
+wea t yh (11.6)
+k+l k+2*k+3* °° 275
+
+We wish to use this to show that the inequality holds for n = k + 1; that is, we wish to show
+pi 1 1 1 3
+oa b> Se,
+k+2ka3 k+4* 2k+2°5
+
+To produce the left side of (11.7) from the left side of (11.6), we must add 3eT + 3 - a to both sides
+of (11.6). This gives us
+
+(11.7)
+
+1 1 1 1 3 1 1 1
+k+2*k+3+k+4* + 24275 * R41 UR+2 kei
+3 1 1 2
+=5 +241 +2 2+2
+3 1 1
+
+5*2k+1 2k+2
+
+3, (2k + 2) — (2k + 1)
+5 (2k + 1)(2k + 2)
+5 (2k+1)(2k +2)
+Because GETRGED is positive, we have
+1 1 1 1 3 1
+
+3
+k+2k+3k+4* +2427 5* aD) 5
+so the inequality holds for n = k + 1. This completes our induction. 0
+
+|
+
+Solution for Problem 11.15: We begin by evaluating the inner sum, which is a geometric series with
+common ratio 27):
+
+oo 2"
+Problem 11.15: Evaluate I] a= Y 27k
+n=1 k=0
+
+Qn
+
+1- 2-(2"+1)
+y -k _ —9_9-2"
+k=0 ie = lal
+
+@~
+
+Cs) 2" )
+I]|3- yl = [[fp-@-2"y)=]] (+27).
+n=1 k=0 n=1
+
+n=1
+
+Now what? We might be tempted to try this step:
+
+356
+
+--- Printed page 357 | Source PDF page 376 ---
+
+11.3. INDUCTION
+
+Bogus Solution: We separate the product into two products:
+
+[](+27)= I] fis Ve
+
+n=l
+
+The first product is just 1, so we focus on the second product.
+
+But before we focus on that second product, we hopefully notice that we can’t separate products of sums
+like this. For example, it is not generally true that (1 + x)(1 + y)(1 + z) = 1-1-1+ xyz. There are a bunch
+more terms in the expansion of (1 + x)(1 + y)(1 + z).
+
+So, back to the drawing board. To get a guess at what the infinite product is, let’s try looking at the
+product of the first few terms.
+
+Concept: When faced with a complicated summation or product, work out the result
+C= for small numbers of terms and look for a pattern.
+
+The one-term product is easy: 1 + 272.
+If we have two terms in the product, we get (1 + 2-?)(1 +274) =1+2-77+24+2°.
+The product of the first three terms in the product is
+(14+27-7)(1 +2-4)(1 + 275) = (1 +.272 +274 + 2-1 +278)
+= 1(1 +272 +274 4.27%) 42°91 +2°7 42442)
+OY le ee Sle Ys a See 2 a
+
+Aha! Our experimentation suggests that our product equals the infinite geometric series with first
+term 1 and ratio i. Moreover, our experimentation suggests a way to prove it. We used the product of
+the first two terms to get the product of the first three terms. Similarly, we can use the product of the
+first k terms to get the product of the first k + 1 terms. Yep—it’s induction time! We wish to show that
+
+j
+[[a $22) 1b 74 rege
+
+n=1
+
+We've already taken care of the base case. For the inductive step, we assume that
+
+m
+[ [+2 = 1422 42
+
+n=1
+
+Multiplying both sides of our inductive assumption by 1 + 2~?""'gives us
+
+m+1
+
+[f+ 2) = 422 42 att
+n=1
+
+= 14272 4 2-b  ert2  2- e DA)
+
++1 _9me1 _pmel_ _9mel_ _pme2
+oe) ay Par elie ye ii) ier See a)
+
+357
+
+--- Printed page 358 | Source PDF page 377 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+This completes our induction, thus showing that for all positive integers j, we have
+
+) +
+[Jeet art 22 eat 2s?
+n=]
+
+x
+So, the infinite product [Ic +2°") equals the infinite geometric series with first term 1 and common
+n=]
+ratio }. The sum of this geometric series is 1/(1 — 1) = 4. 0
+
+Concept: Many problems, particularly those involving sequences or series, can be
+O==s3 solved with the strategy:
+
+Experiment — See Pattern — Prove Pattern with Induction
+
+SS
+
+11.3.1 Use induction to prove each of the following for all positive integers n:
+
+(a) 1+447410+---+@n—2) = OR
+2 oe =
+(b) P44? +74... Gn— 2p = MOP SnD)
+{c) 22452 4924...43n—12 = Mon? +3n—1)
+2
+
+11.3.2 The k® triangular number is given by the formula Ake » Prove that the sum of the first
+: «_ n(n+1)(n+2
+triangular numbers is “"—"*")
+
+11.3.3 Use induction to prove that for any complex number z, we have |z”| = |z|" for all positive
+integers n.
+
+11.3.4 Use induction to show that ~~ + + 1... 4 “— for all positive
+
+13°3-5°5-7*''* Gi-)antl) m+
+integers n.
+
+11.3.5% Show that if n is a positive integer, then 1 + 4 + cs tee + __ 2 vn.
+n
+
+v2 v3 vn
+
+|
+
+11.3.6x The sequence x1, x2, x3,... is defined by x; = 2 and x4; = x2 — x_ + 1 for all k > 1. Find y >
+k=)“
+
+Hints: 144
+
+11.4 Binomial Theorem
+
+lf you are not familiar with combinations or the notation (°); you may wish to review them in our
+Introduction to Counting & Probability text before studying this section.
+
+358
+
+--- Printed page 359 | Source PDF page 378 ---
+
+Ay
+
+_ 11.4. BINOMIAL THEOREM
+
+——_—_——
+
+Definition: Let! = 1-(n—=—1)- (n —2)-++2-1, and define 0! = 1. For any nonnegative integers nand
+
+rwith n > r, let
+n\_ n!
+r) rn
+
+The numbers (") are sometimes called binomial coefficients for their relationship to the expansions
+of powers of binomials. That relationship is:
+
+‘Important: | The Binomial Theorem states that
+
+| V (x+y)" = y (, " jerry:
+
+]
+-i
+L a i=0 _ _
+
+] Proviems ie
+
+Problem 11.16:
+(a) Use our definition of (’) and some brute force to show that (”) + (,”,) = ("11).
+
+(b) Show that if
+
+woot speebtaeweelheeel fy
+then
+(xt+ ysl = (foe “(" ‘eve (( pees (MS ‘hey +(t ‘hey + (K* "
+
+(c) Prove the Binomial Theorem.
+
+Problem 11.17: Use the Binomial Theorem to expand each of the following:
+(a) (x+y (c) (22-19
+(b) (x+y) (d) (@?-x}
+
+Problem 11.18; Find the real solution to the equation x° + 3x? + 3x = 3. (Source: Mandelbrot)
+
+Problem 11.19: In this problem, we find the remainder when 65” is divided by 512. ]
+
+(a) Consider the expansion of (64 + 1)”, and notice that 512 = 2°. Which terms in the expansion are |
+not divisible by 512?
+(b) Find the desired remainder. |
+
+Problem 11.20: In the expansion of (ax + b)?®™, where @ and b are relatively prime positive integers
+(meaning their greatest common divisor is 1), the coefficients of x° and x° are equal. Find a and b.
+
+(Source: AIME) J
+
+359
+
+--- Printed page 360 | Source PDF page 379 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+Problem 11.21: Find the sum of all the roots, real and nonreal, of the equation
+
+1] 2001
+vos (5-2) =0,
+
+given that there are no multiple roots. (Source: AIME)
+
+Problem 11.22:
+(a) Show that 0 < ¥3- v2 <1.
+
+(b) Compute (V3 + ¥2)° + (v3 - v2)°.
+(c) What is the smallest integer larger than (v3 + V2)? (Source: AHSME)
+
+‘Problem 11.16: 7 OO
+(a) Show that (") +(,",) = sce
+
+r+1/°
+(b) Show that
+
+Solution for Problem 11.16:
+
+(a) A little brute force goes a long way:
+
+n n\n n!
+
+(") * , + ] “rn—nl ’ G+ Dan=r—1)!
+_  (r+1)n! (n—r)n!
+~ (+Drin—n! + )in=n(n=7=1)!
+_ (r+1)n! + (n—-7)n!
+(r+ Din—n!
+__(n+i1)n! s(n +1)!
+~ (r+ Din=-! (r+ Dn—P!
+
+_(n+1
+r+if
+This useful identity is known as Pascal’s Identity.
+
+(b) We must prove a statement for all P
+case, we must show (x + y)! = (1)x! + (1)y!. Both sides of this equation equal x + y, So we have
+established the base case. Next, we let n = k, and we assume that
+
+coat eevee aes tbet
+
+ositive integers n, so we try using induction. For our base
+
+--- Printed page 361 | Source PDF page 380 ---
+
+11.4. BINOMIAL THEOREM
+
+Multiplying both sides by x + y gives us
+(x+y! = (r+ y) (i) +(, ipo tyee (thy (()7)
+
+walt cE re) Ge (eh Pee)
+
+«(che +(.2 evens et (ve G fee (ee
+
+«(ihe + (Ga) Ue)eve ea) let ee) ole
+Since ({) = ({t1) and (*) = (“*') because all four of these expressions equal 1, we have
+cont = ap ea) ee ea) le) “Gere
+For all the other terms, we apply Pascal's Identity from part (a). For example, we have the
+
+equations ¢*) - a) = ers, and (*) + Gk) = ae and so on down to (5) + () = Oy, which gives
+us the desired
+
+k+1 k+1 k+1)\ . k+1 k+1 k+1
+k+1 +1 1 _ = +1
+(x + y) (oa) +( ‘ Jove (O oe y+ +( M }ev +( ; Jur +( \v .
+This completes our induction.
+
+As shown at the beginning of this section, we can write the Binomial Theorem more succinctly with
+summation notation:
+
+There are other ways we can express the Binomial Theorem. For example, because
+
+n\_ n! _ nt ("]
+, "ye (n-)l(n—-(n-d)!  (n-di! Ni)’
+
+we can write it as (x + y)" = iy (‘}e" y.
+
+i=0
+
+Let’s put the Binomial Theorem to work.
+
+Problem 11.17: Expand each of the following:
+
+(c) (22-1)
+(d) (-x)*
+
+(a) (x+y)?
+(b) (x+y)4
+
+aba BE
+
+361
+
+--- Printed page 362 | Source PDF page 381 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INL ..
+
+Solution for Problem 11,17:
+(@) Gt YP = Qe + Grey + Gay? + Oy = 2 +3x7y + Say? +.
+(8) + = Gxt + Gary + Qty? + aw? + Dy! = x4 + daty + 6x29? + dy? + oA.
+(c) We have
+
+5 5
+2-1) = (Jans + (ant—n + Glas? + (3}an% ay + (ent + (50°
+= 32z° — 80z4 + 80z9 — 402? + 10z - 1.
+(A) P= 298 = GPM + GPx) + YEPP-a? + (2-2)? + Day! = x8 — 4x7 + 6x9 — 48 +t
+
+Notice that we're careful to keep our signs correct in parts (c) and (d). 0
+For the rest of this section, we apply the Binomial Theorem to more challenging algebra problems.
+
+Problem 11.18: Find the real solution to the equation x° + 3x? + 3x = 3. (Source: Mandelbrot)
+
+Solution for Problem 11.18: The left side looks a lot like the expansion of (x + 1)3, which is x° + 3x* +3x+1.
+So, we add | to both sides of the equation, which gives us x° + 3x? + 3x +1 = 4, so we have
+
+(x+1) =4.
+
+Taking the cube root of both sides of the equation, we get x +1 = V4, so x = V4 —1 is the real root.
+(There are two nonreal numbers whose cube is 4; see if you can find them, and thereby find the other
+two solutions to the equation x° + 3x7 + 3x =3.) 0
+
+The key to our solution to Problem 11.18 was recognizing the resemblance between x° + 3x? + 3x and
+the expansion of (x + 1)%.
+
+Concept: Keepan eye out for expressions that are expansions of powers of binomials,
+©=s3 _ orare very similar to expansions of powers of binomials.
+
+Problem 11.19: Find the remainder when 65” is divided by 512.
+
+SEP OE SRS Di SEI I (SPL aN NI
+Solution for Problem 11.19: We surely don’t want to evaluate 652°. We notice that 512 is an integer power
+of 2, namely 2? = 512. Next, we see that 65 is very close to 64, which equals 2°. So, we consider the
+binomial expansion of (64 + 1)”9:
+
+(64 + 1)? = (s)e + (is)et%« meee (hora) ¥ (Photo 7 (She.
+
+20 19
+
+Because 64? = (2)? = 212, we see that all but the last two terms of the expansion are divisible by 2°
+Therefore, the remainder when 65” is divided by 512 equals the remainder when the sum of these last
+two terms is divided by 512. The sum of these last two terms is
+
+(20)(64) + 1 = 1280 + 1 = 1281.
+
+Since 1281 divided by 512 is 2 with a remainder of 257, our answer is 257. 0
+
+362
+
+--- Printed page 363 | Source PDF page 382 ---
+
+11.4. BINOMIAL THEOREM
+
+Concept: Whenever faced with a problem that involves large powers of expressions
+C==s8 or numbers, consider looking for a way to apply the Binomial Theorem.
+
+Problem 11.20: In the expansion of (ax + b)?, where a and b are relatively prime positive integers,
+the coefficients of x? and x are equal. Find a and b. (Source: AIME)
+
+Solution for Problem 11.20: Using the Binomial Theorem, the first few terms of (ax + b)?™ are
+
+2000 2000 2000
+2000 1999. 1998 . 1997 . .
+7000 +. (io)? ax + (ios) a’x? + f “) Pte,
+
+Since (2000) = (7000) = 20001999 and (Yor) = (79?) = 200019991998 setting the coefficients of x and x? equal
+gives us
+
+eg = a,
+which simplifies to 3b!9%a? = 1998b!°7a3, Dividing both sides by 3a7b” gives b = 666a, so a divides b
+evenly. Since the greatest common divisor of a and b is 1 and a divides b, we must have a = 1, so b = 666.
+oO
+
+Problem 11.21: Find the sum of all the roots, real and nonreal, of the equation
+
+given that there are no multiple roots. (Source: AIME)
+
+Solution for Problem 11.21: Solution 1: We can use Vieta’s Formulas to find the sum of the roots of a
+
+yo
+
+polynomial, so we expand (3 —x) with the Binomial Theorem:
+
+Since (399) = (77!) = 2001 and (7471) = 20012000 we have
+
+i a ee 2001-2000 j999 , 2001 1
+Adding x?! gives us
+1 yO 4 2001 2001 - 2000 2001
+Tf ee pn ee 1999
+” +(5 ) = ja001 ~ 33000% * et
+By Vieta’s Formulas, the sum of the roots is 22 = 500.
+
+>
+
+--- Printed page 364 | Source PDF page 383 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+Solution 2: We focus on the expressions that are raised to the same power, x and (3 — x). Noting
+that the average of x and } - xis } allows us to make a clever substitution that simplifies the problem.
+
+Letting y = x - }, we have the equation
+
+(ies) +(G-9
+
+2001
+
+2001
+=0.
+
+The expansions of ( 1+ vy and (j - y) are the same except that the signs of the terms with
+
+odd exponents are opposites. When the expansions are added, these terms with odd exponents cancel,
+leaving a degree 2000 polynomial that has only terms with even powers of y. Now when we apply
+Vieta’s Formulas, the coefficient of y!% is 0, which means that the sum of the 2000 solutions for y is 0.
+Since each value of y is 1/4 less than a solution for x in the original equation, the sum of the values of x
+that satisfy the original equation is 2000(}) = 500. O
+
+Our second solution is a clever use of symmetry that makes applications of the Binomial Theorem
+and Vieta’s Formulas much easier. In this solution, we make use of the fact that the terms with odd
+powers of b in the expansions of (a + b)" and (a — b)" cancel each other out. This can be a very useful
+problem solving strategy.
+
+Problem 11.22: What is the smallest integer larger than (v3 + 2)°? (Source: AHSME)
+
+6
+Solution for Problem 11.22: When we expand (v3 + v2) , we have terms with square roots still in them.
+We could work hard to estimate them, but, inspired by our second solution to the previous problem, we
+can also use a related binomial expansion to help us. Since ¥2 and V3 arc both between 1 and 2, we
+
+know 0 < V3 - V2 < 1, so (v3 - v2)’ <1. Now, we note that
+(v5 + va) = (6) (va) + (5) (v9) (v2) + (6) (v8) (vy + (3) (09) (0)
+(2) (057 (02) + (5) (9) (02) +0) 1
+(5- vay =) 08) - 6) 08) (05) « (09) 02) - JP 02)
++) 98) (2) 08) (9 +0) 07.
+
+Adding these expansions rids us of those pesky square roots, leaving an integer to work with:
+
+(v3 + v2)’ + (V5 - v2)" = 2(3*) + 30(32) (21) + 30,3?) (22) + 2(2°)
+= 54 + 540 + 360 + 16 = 970.
+
+6 6
+So, wehave (v3 + v2) = 970--( v3 - v2) . Since 0 < (v3 - v2)’ < 1, wesee that 969 < (v3 + v2)’ < 970,
+which means the smallest integer greater than (v3 4. y2)" is 970. O
+
+364
+
+--- Printed page 365 | Source PDF page 384 ---
+
+11.5. SUMMARY
+
+=
+
+11.4.1 Expand each of the following:
+(a) (1-x) (b) (2x? + 3y)4
+
+9
+11.4.2 Find the constant term in the expansion of (x + 3) ‘
+
+11.4.3
+(a) Without using a calculator, show that 311? + 33” is divisible by 64.
+(b)* Without using a calculator, show that 31!% + 33% is not divisible by 128.
+
+11.4.4
+10\ /10\ /10 10
+(a) Cateulate()) +(‘T) +(2) +--+((9}
+49 99
+(b)* Find YG Hints: 326
+
+11.4.5 Let n bea positive integer and x > 0. Show that (1 + x)” > 1+ nx.
+
+11.4.6* Let P be the product of the nonreal roots of x4 — 4x° + 6x? - 4x = 2005. Find |PJ, where |x]
+stands for the greatest integer that is less than or equal to x. (Source: AIME)
+
+11.5 Summary
+
+An identity is an equation that is true for all values of all variables for which the equation is defined.
+In this chapter, we discussed a few useful identities and covered several methods for proving specific
+
+identities.
+First, we discussed brute force, which is essentially expanding both sides of a proposed identity to
+see if the two sides match.
+
+Next, we worked with ratios. We proved a particularly useful pair of ratio manipulations:
+
+Important: Suppose a/b = c/d. Then, for any constant k for which b + kd # 0, we
+
+Y have c_ athe
+
+nw
+bod b+kd
+For any constant k for which a — kb and c — kd are nonzero, we have
+a+kb c+kd
+Jee ask 6 = hd.
+
+We then moved on to an extremely powerful tool, mathematical induction. While we primarily
+used induction to prove identities in this chapter, you will see it in many more contexts throughout your
+
+: 365
+
+--- Printed page 366 | Source PDF page 385 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION .
+
+study of mathematics, To use induction to prove an identity holds for all positive integers n, we must
+perform two steps:
+
+1. The base case. Show that the identity is true for n = 1. This is usually pretty easy.
+2. The inductive step. Show that if the identity is true for n = k, then the identity holds for n = k+l.
+
+We used induction to prove several identities, including:
+
+‘Important: The sum of the first n positive integers is n(n + 1)/2.
+
+V
+
+Important: For all positive integers n, we have _
+
+n(n +1)?
+
+42433 +--+ =(14+2434--¢nP = ;
+
+Finally, we used induction to prove the Binomial Theorem:
+
+‘Important: ‘The Binomial Theorem states that
+
+Problem Solving Strategies
+
+Concepts: ° When performing complicated algebra, stay organized and write
+O== neatly.
+
+| e We can often relate symmetric expressions with identities.
+
+¢ If it’s not immediately obvious how to solve a problem, don’t just sit
+and stare at it. Experiment!
+
+¢ When asked to evaluate an expression involving large numbers, you
+
+can get a feel for the problem by evaluating similar expressions with
+small numbers.
+
+. Because an identity must be true for all permissible values of the
+variables in the identity, we can test an identity we develop by sub-
+stituting convenient values for the variables.
+
+Continued on the next page. . .
+
+--- Printed page 367 | Source PDF page 386 ---
+
+REVIEW PROBLEMS
+
+Concepts: . . . continued from the previous page
+
+O=n
+
+¢ When given equal ratios, setting the ratios equal to a variable helps
+eliminate the fractions.
+
+¢ Working backwards from a relationship you wish to prove is a pow-
+erful problem-solving method.
+
+¢ If you must prove a mathematical statement for all positive integers,
+then you should probably consider trying induction.
+
+e When faced with a complicated summation or product, work out the
+result for small numbers of terms and look for a pattern.
+
+e Many problems, particularly those involving sequences or series, can
+be solved with the strategy:
+
+Experiment — See Pattern — Prove Pattern with Induction
+
+e Keep an eye out for expressions that are expansions of powers of
+binomials, or are very similar to expansions of powers of binomials.
+
+e Whenever faced with a problem that involves large powers of expres-
+sions or numbers, consider looking for a way to apply the Binomial
+Theorem, —
+
+il
+
+11.23 Ineach of the following parts, state whether or not the equation is an identity. If it is an identity,
+prove that it is an identity. If it is not an identity, find values of the variables for which the equation is
+
+not true.
+
+REVIEW PROBLEMS
+
+(a) a(b—c)+b(c—a)+c(a—b) =0 (c) a ME where b # Oand b #1
+
+(b) (x-yt(xr+ yt =aertyyP+8ry dd) Pa-yty¥y-xy=P+¥
+
+11.24 Find x + sziftytys-iandry=o.
+y xy yz 2x 18
+
+sd = y = : = 2.
+3-x 5-y 16-z
+
+11.25 Findx+y+zif
+
+a c e 0. Sh w that = = Nan + c+ er
+11.26 Suppose 7 a3 fe Where ay bic. dye, f > a b rears fa
++ _
+11.27 Let P47 N+? prove that pu = u(q-")-
+
+p-qtr u-v
+
+og
+
+--- Printed page 368 | Source PDF page 387 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+a-x b-y
+, Where a,b, x, y > 0. Show that = ,
+. Vare+x2 Vb? +?
+
+11.29 Use induction to prove each of the following for all positive integers n:
+
+11.28 S Cae
+uppose by
+
+_ n(n + 1)(2n + 1)
+
+(a) 14+34+5+4---+(2n-1) =n? (b) 14+44+94+---4+9? 7
+
+0.1.2.3 n-1 1
+11.30 Show that S+atatagt a a de
+
+11.31 Let @,@2,03,...,@, and by, b2, b3,...,bn be two sequences of numbers. Prove the identity
+
+@)by + aabz + a3b3 + +++ + Anby = (a1 — a2)by + (a2 — a3)(bi + bz) + (a3 — a4)(b + bz + b3) + °°
++ (@n—1 — An)(by + bz + bg + +++ + Dna) + an (dy + bz + bg + +++ + bn),
+where n > 1. This identity is sometimes referred to as the Abel Summation.
+11.32 Find the sum of the digits of the number 20034 — 19974. (Source: Mandelbrot)
+11.33 State and prove a one-variable identity that is suggested by the examples below:
+1+2=3,
+4+5+6=7+8,
+
+94+10+11+12=13+14+15,
+16+ 17+18+19 +20 = 21+ 22+ 234 24.
+
+11.34 Show that for all x, y, and z, we have
+x? (2x? — y? — 27) +? (2y* — x7 — 2*) + 22(227 - x7 - y’) = (x—y)*(x+ y)* + (y—zP(y+z) +(z—xP(z+2x7.
+
+11.35 Find the coefficient of x! in the expansion of (2x° — x)8.
+
+3 3 _ 3_ 3_ 2
+1136 Show that 222.221. 821,...,. 8-1 _ Ar +n+)
+
+24+1 341 241 e+i 3n(n +1) for any positive integer n > 2
+
+11.37
+
+, 1 1 1 1
+Verify that for all x # 0, we h. +1 =( é ( 1)_ (ye )
+(a) Verify or all x # 0, we have x"*" + yee = (*+ -) x" + =) (x" +7
+
+1 ‘
+(b)x Letx+ 5m for some integer a, Prove that x” + = is an integer for all n > 0. Hints:241
+
+11.38 Without using a calculator, prove that 2005 - 2007* — 2006 - 2004° is the cube of an integer .
+11,39 In Problem 11.4.5, we showed that (1 + x)" >1+nxifx>OQandnisa positive integer. In this
+
+problem, we show that this inequality still holds for all positive integers n even if —1 < x < 0.
+(a) Explain why we cannot use the exact same Binomial Theorem approach we used in Problem 11.4.5.
+
+(b) What's another tool we can use to prove a statement “for all positive integers n”? Prove that
+(1 + x)" 2 1+ nx for all positive integers n even if —1 < x < 0.
+
+368 ~
+
+--- Printed page 369 | Source PDF page 388 ---
+
+CHALLENGE PROBLEMS
+
+11.40 Find x if (x? — 3x + 4)/(x2 — 5x +5) = (x? = 3x + 9)/(x? — 5x + 10).
+
+b ab?
+11.41 Leta, b, c, d, and e be real numbers such that 4 sscce En = © Find the value of =
+boc dea cd
+
+11.42 Find all real values x that satisfy x4 — 4x° + 5x* - 4x +1=0.
+11.43 Prove that n" > (n + 1)"" for all integers n > 1. Hints: 175, 195
+
+x a x+y _ e+yP = x-xr/
+11.44 teh ae 7-8’ where x # y and b # 0. Show that —— =i = ¢ an 243h 7 bath’
+Hints: 305
+
+82
+1145 Find the units digit of the decimal expansion of (15 + V220) + (15 + V220) . (Source: AHSME)
+Hints: 64
+
+11.46 State and prove a one-variable identity that is suggested by the examples below:
+
+2? +37 + 4? +14? = 157,
+4? + 5? + 6? + 38? = 39,
+62 + 7? + 82 + 742 = 75%,
+8? +9? + 10? + 1227 = 123°.
+
+Hints: 214
+'
+1147 Because (')- F ek Ng we can write the Binomial Theorem as
+n!
+(+=)? if xyl,
+Osi, jsn
+i+j=n
+
+where the 0 < i,j < n and i+ j = n under the summation means, “Sum the expression for all possible i
+and j such that i and j sum to n, and both i and j are nonnegative integers no greater than n.” Express
+the expansion of (x + y +z)? using a similar summation notation.
+
+11.48 Prove that n* < 4” for all positive integers n greater than 3.
+
+1149 Let (1 +x +x)" = ap + a,x + apx? ++++ + Aznx™" for all x. Find ag + a2 + ag +--+ A2q in terms of n.
+(Source: AHSME) Hints: 129
+
+11.50 Show that if a)x + byy + c1z = ax + bay + c2z = 0, then
+
+Ds _ y _ z
+bycg —b2c, 182 — C24, Ay bn — anh
+
+for all values of the variables for which the three fractions are defined. Hints: 120
+
+369
+
+--- Printed page 370 | Source PDF page 389 ---
+
+CHAPTER 11. IDENTITIES, MANIPULATIONS, AND INDUCTION
+
+11.51 Prove that, for each positive integer n, we have
+
+1] 1 we og se eal rac
+
+Hints: 118
+11.52 Find all ordered pairs of real numbers (x, y) such that x° — y° = 19 and x*y - xy? = 6.
+11.53 The polynomial 1 — x + x? — x3 + --- +.x!6 — x!” may be written in the form
+
+ay + ay + any? +agy? +--+ + a6y"° + ayy”,
+where y = x + 1 and the a;‘s are constants. Find the value of a2. (Source: AIME) Hints: 192
+11.54 Factor (x + y)° — (x° + y°) completely into a product of polynomials with real coefficients.
+
+11.55 Find the smallest positive integer n for which the expansion of (xy — 3x + 7y — 21)", after like
+terms have been collected, has at least 1996 terms. (Source: AIME) Hints: 182
+bc(b + c) ca(c + a) ab(a + b)
+=at+b+e.
+(@—bia—)  (b-cb-a)  (C-aye-b)
+11.57 The Binomial Theorem is valid for exponents that are not integers. That is, for all real numbers
+x, y, and r with || > |y|, we have
+
+11.56 Prove that
+
+- -1)(r-2
+(x +y)’ = x" ea rly + uta Dag + r(r Fe ) 7-33 pene,
+What are the first three digits to the right of the decimal point in the decimal representation of the
+number (107% + 1)!°/7? (Source: AIME) Hints: 310
+1 1 2n
+
+n+1'nt2° +n 7 3n41
+
+11.58* Let n bea positive integer. Prove that
+
+11.59x Prove that if
+
+2bc
+and A + B+C=1, then ABC = -1. Hints: 275
+11.60% Write (x*— yz)? + (y* — 2x) + (z* — xy)? —3(x? — yz)(y? —zx)(z? — xy) as the square of a polynomial.
+Hints: 100
+n
+
+11.61* Prove that for all positive integers n, we have = < 2. Hints: 10
+k=l
+
+11.62*
+(a) Find a polynomial f(a,b,c,d) in four variables such that
+
+F (x1, 2,3, %4)f (Yr, Y2, Ys, Y4) = (x1Y1 + x2y2 + x3Y3 + X4y4)> + (x1 Y2 — X21 + X3Y4 — Kays)
++ (x1y3 — X3y1 + X4y2 — X2y4)? + (xX1Y4 — Xayi + X2Y3 — XBY2)”
+for all values of x), x2, x3, x4, Yi, ¥2, Y3, Y4. Hints: 102
+
+(b) Every prime number can be written as the sum of four squares. Combine this fact with part (a) to
+prove that every positive integer can be written as the sum of four perfect squares.
+
+370

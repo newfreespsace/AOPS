@@ -1,0 +1,1392 @@
+Chapter 3: Complex Numbers
+Local OCR transcription for reference.
+
+--- Printed page 54 | Source PDF page 73 ---
+
+¢ CHAPTER 3. COMPLEX NUMBERS
+
+}
+4
+
+| us make imaginary evils, when you know toe have so many real ones to encounter. —Oliver Goldsmith
+
+CHAPTER tT
+
+Complex Numbers
+
+Many great discoveries, inventions, and mathematical advances have been the result of people assum-
+ing the impossible is not so impossible, after all. One such step in mathematics came when some
+mathematicians confronted equations like x? = -1.
+
+Your first instinct might be, “No solutions. A positive number squared is positive. A negative
+number squared is positive. 0 squared is 0. So, there’s no way the square of a number can be negative!”
+And for centuries, your first instinct was common knowledge among mathematicians, until eventually
+some mathematicians started wondering, “What if there were a number that, when squared, gave —1 as
+a result? What would such a number be like?”
+
+Some mathematicians were not impressed by such musings. The great mathematician and philoso-
+pher René Descartes even scoffed at such an idea. No real number has a negative square; such a number
+
+is just imaginary, he believed. The name stuck. The great mathematician Leonhard Euler would later
+give us i, the symbol we use to represent a number whose square is —1:
+
+f= -1,
+
+An imaginary number is a number whose square is a real number that is not positive. The “real
+numbers” Descartes was used to are those numbers we have worked with so far in this book. This name
+stuck, too, The numbers we can plot on the number line are called real numbers.
+
+A complex number is a number of the form a + bi, where a and b are real numbers and i? = —1, We
+call a the real part of a + bi and we call b the imaginary part. If b # 0, thena + biis nonreal. If a = 0, then
+the complex number a + bi is called an imaginary number, (Some sources refer to imaginary numbers
+as “pure imaginary,”) All real numbers and all imaginary numbers are complex numbers. Just as we
+use the symbol R to refer to “all real numbers,” we use the symbol C to refer to “all complex numbers.”
+
+54
+
+--- Printed page 55 | Source PDF page 74 ---
+
+3.1. ARITHMETIC OF COMPLEX NUMBERS
+
+3.1 Arithmetic of Complex Numbers
+
+Problem 3.1: Find all values of z such that 2? + 81 = 0.
+
+Problem 3.2: Let w = 5 - 3i,x = -1+4i, y= 2-1, and z = 1 + 27. Compute each of the following:
+
+(a) x+y+z (c) wz-2w-z (e) 2w*z + 3wz?
+
+(b) xyz (d) wt+2wz+2?
+
+Problem 3.3: Evaluate (2.
+
+Problem 3.4: Let f(x) = (—2 + 3i)x? - (7 + 2i)x + 37 - 13i, where the domain of f is all complex numbers.
+Determine each of the following:
+
+(a) f() (b) fl) (c) f(2 +i)
+
+Problem 3.5:
+(a) Find all real values of k such that the product (3 + 2/)(3 + ki) is a real number.
+
+(b) Let z= a+ bi, where a and b are real numbers, and let Z = a — bi. Prove that z -Z is real.
+
+Problem 3.6: Write as a complex number. In other words, find real numbers a and b such that
+
+3+2i
+=a+bi.
+
+3+ 2i
+
+Problem 3.7: Let w = 2 - 5i and z = -3 + i, Express each of the following in the form a + bi, where a
+and b are rea) numbers.
+
+(c)
+
+—_
+ie a
+~
+
+(b) (d)
+
+afer SIN
+
+Problem 3.8; Find all complex numbers z such that = =-5 +i,
+z+
+
+~
+
+Problem 3.1: Find all values of z such that z+ 81 = 0. 3 aes ie ia
+
+Solution for Problem 3.1: Isolating z gives z* = -B1. Since the square of z is negative, 2 must be imaginary.
+We might immediately see that our solutions are z = +9i, because i = —1 and both 9 and (-9)? equal
+81. We could also “take the square root” of both sides of z? = —81 and write z = + V—81, where V—81 is
+
+55
+
+--- Printed page 56 | Source PDF page 75 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+a shorthand fori V81. So, we have z = +i V81 = +97. 0
+
+WARNINGI!! We have to be careful about using notation like V-81. The real-valued -
+< function f(x) = yx is only defined for x 2 0. When we wnite V-81 as |
+
+an intermediate step to solving an equation like 2? = -81, we should |
+
+keep in mind that we mean i vi -
+
+Problem 32: Let w=5—3i,1=~144i, y=2—i, and2z = 1 +2i. Compute each of the following:
+
+(a) x4+y4+2 (c) wz-2w-z (e)  2w?z + 3wz?
+
+(b) xu (a) w+ 2wz +2"
+
+Solution for Problem 3.2:
+(a) We add complex numbers by adding the real parts and the imaginary parts separately:
+
+soxty+z=(xt+y)+z= (143) +(142)=(141)+ 42-2451.
+(b) We use the distributive property to multiply complex numbers:
+
+xy = (-1+ 4i(2- i) = -1(2-i) + 4i(2 - i)
+=-2+i+8i-47
+= -2+9i-4(-1)
+= 249i.
+
+‘WARNING! Be careful with signs when working with complex numbers. reer
+7 common error is to incorrectly simplify an expression like 1 - 4/7 as _
+1 ~4, rather than 1 +4, Make sure you see why 1 - 4i2 =1+4.
+
+Similarly, for any two complex numbers a + bi and c + di, we have
+
+(a + bi)(c + di) = a(c + di) + bi(c + di)
+= ac + adi + bei + bdi*
+= ac + adi + bei — bd
+= (ac ~ bd) + (ad + be)i.
+You shouldn't memorize this as a formula; this is just an example of the expansion of the product
+of two binomials using the distributive property,
+Since xy = 2 + 91, we have xyz = (xy)z = (2 + 91)(1 + 2/) = 2(1 + 21) + 9i(1 + 2i) = -16 + 13,
+(c) Since wz = (5 - 3i)(1 + 2i) = 5 + 10i ~ 3i - 6 = 11 + 7i, we have
+
+wz ~ 2w ~ z = (5 ~ 3i)(1 + 2i) ~ 2(5 - 3i) ~ (1 + 2i) = 11+ 71-10 + 6i- 1-21 = 11i,
+
+56
+
+--- Printed page 57 | Source PDF page 76 ---
+
+3.1. ARITHMETIC OF COMPLEX NUMBERS
+
+(d) We note that w* + 2wz +z? = (w +z)’, so
+w? + 2wz +2? = (w +2)? = [(5 -— 3i) + (1+ 21)? = (6 - i)? = 6 + 2(6)(-i) + (-i*.
+
+In simplifying the last expression on the right, we note that (-i)? = (-1)?(i)? = -1, so we have
+w? + 2wz +2? = 36 - 121-1 = 35 - 12i. ee —_
+Concept: Factoring and other manipulations can make some calculations easier.
+
+(e) The given expression factors as wz(2w + 32), so
+
+Qw*z + 3wz? = w2(2w + 3z) = (5 — 3i)(1 + 21)[2(5 — 3i) + 3(1 + 21]
+= (5 — 31)(1 + 2i)(13) = (11 + 77)(13) = 143 + 911.
+
+1
+
+Notice how factoring saved a lot of work. Without factoring we would have had to perform
+several multiplications of binomials, but factoring allowed us to get the answer with just one.
+
+D
+
+Problem 3.3: Evaluate (27. i
+
+Solution for Problem 3.3: At first, it’s not obvious how to compute 2”, so we experiment with smaller
+powers of i, hoping to find a pattern. We have i} = i, # = -1,® = i? -i = -i, and i# = ?#- 2 = (-1)? = 1.
+Then, the powers repeat: ? = #-i =i, =i*.7? = 7,77 =i4-2 =#, andi = i4- i. Therefore, we see that:
+
+‘Important: - The powers of i repeat in blocks of 4:
+
+V ;
+
+i
+
+i
+
+= P = p = es. = i, |
+2 = ff = jo = = -1,
+P= jf = jlo = =i, |
+Piet ya's fae = = 1.
+
+nn te RR mens |
+
+Because 2007 leaves a remainder of 3 when divided by 4, we have 12° = 73 = -j. g
+
+In Chapter 2, we reviewed functions with real domains and real ranges. We’ll continue practicing
+complex number arithmetic by considering a function that accepts nonreal inputs and has nonreal
+numbers in its range,
+
+A RR te ot
+
+Problem 3.4; Let {(x) = (-2+3i)x? (7 + 2i)x +37 -13i, where the domain of f isall complex numbers.
+Determine each of the following:
+
+(a) (1) (b)  f(i) (c) f(2+i)
+
+Solution for Problem 3.4: Just as with the real functions we have studied, we substitute each input for x
+to determine the value of the function f for that input.
+
+(a) f(1) = (-2 + 3i) +1? - (7 + 2i)- 1437 -13/ = 28 — 12i,
+(b) f(i) = (-2 + 31)? — (7 + 2i) +4 +37 -— 13/ = (-2 + 3i)(-1) - (71 - 2) + 37 - 131 = 41 - 233.
+
+57
+
+--- Printed page 58 | Source PDF page 77 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+() f(2+i)= (-2 431) (24 1)? = (7 +21): (241) 437-131 = (—2 + 31)(3 + 4/) — (12 + 114) + 37 - 137 =
+(—18 4 i) — (12 4 11’) + 37 - 137 = 7 — 233.
+
+As we've seen in our examples so far in this chapter, the product of two complex numbers is itself a
+complex number. Let's take a look at when the product of two nonreal complex numbers turns out to
+be a real number.
+
+Problem 3.5:
+(a) Find all values of k such that the product (3 + 2i)(3 + ki) is a real number.
+
+(b) Let z =a + bi, where a and b are real numbers, and let Z = a — bi. Prove that z - 2 is real.
+
+Solution for Problem 3.5:
+
+(a) Expanding the given product, we have (3 + 2i)(3 + ki) = 9-2k+ (6+3k)i. The result is a real number
+when 6 + 3k = 0, sok = -2.
+
+(b) In part (a) we saw that the product of the nonreal numbers 3 + 2i and 3 — 2i is real. Notice that the
+only difference between these two numbers is the sign of the imaginary part. Let’s see if we can
+generalize our observation by checking whether or not the product (a + bi)(a — bi) is a real number.
+We find
+
+(a + bi)(a — bi) = a(a — bi) + bi(a — bi) = a? — abi + abi - bi? = a? + b?,
+which is real because a and b are real.
+
+0
+
+Definition: Jf z = a + bi, then a — bi is called the conjugate of z. We denote the conjugate of z as Z.
+So, we have a + bi = a - bi. Together, a number and its conjugate are referred to as a conjugate pair.
+
+“Important: ‘The product of a complex number and its conjugate is a real number.
+
+Note that in order to prove this fact in Problem 3.5, we wrote a general complex number in terms of
+its real and imaginary parts by writing z = a + bi.
+
+Concept: In general, if you are given a problem involving a general complex number
+
+z, it may help to write z in the form a + bi, and then express the problem in|
+termsofaandb,
+
+We've covered addition, subtraction, and multiplication of complex numbers, Let's put conjugates
+to work by turning to division.
+
+Problem 3.6; Write
+i 4
+
+—— =n+ bi,
+
+34 2)
+
+i}
+a4) 788 complex number, In other words, find real numbers a and b such that
+
+58
+
+--- Printed page 59 | Source PDF page 78 ---
+
+3.1. ARITHMETIC OF COMPLEX NUMBERS
+
+Solution for Problem 3.6: Knowing that (3 + 2i)(3 — 2i) is real, we multiply the given fraction by cae
+which equals 1, to produce an equivalent fraction with a real denominator:
+
+1 1) 3-2i_ 3-21 _ 3-2) _ 3-2i
+342i 342i 3-2) (3+2i(3-2i) 324+22 13 °
+GG,
+Therefore, we have a9" ao
+
+The fact that zz is real for all complex numbers z gives us a way to divide by a complex number.
+
+Important: If w and z are complex numbers and z ¥ 0, then we express the quo-|
+Vv tient w/z as a complex number by multiplying both the numerator and |
+denominator by the conjugate of the denominator, Z:
+
+Since zz is always real, we can easily express wz/(zZ) as a complex num-
+ber.
+
+Let’s give this technique some practice.
+
+Solution for Problem 3.7:
+1 2+5i_ 2+ 5i = 2t5i 2 Si
+(a) 2-5i 245i (2-5i(2+5i) 22452 29° 29°
+1 2-5i_ 2-5i _2-5i 2 ~~ Si
+
+(>) oye 2=5i = (2+5i(2-5i)  224+52 29 29°
+—3+i 245i (-3+#(2+5/) 11 = 131
+() ye 245i @—5N(2+5) 29 29"
+(a) Dri 228i _(-3-D2-5) __ 1 13
+24+5) 2-5i (24 5i)(2-5i) 29 «29
+(e) We could simplify each fraction, and then add. Instead, we recognize that the denominators in
+
+the problem are conjugates, so their product is real. Therefore, the common denominator of the
+two fractions is a real number:
+
+“34h 3-5 _ (“3+ NN) +(“3-)A +i) _ -2+4i+-2-4i
+lt+i 0 1-i (1+i(1-i) ~ 12+12
+
+—4
+ay * —2.
+
+59
+
+--- Printed page 60 | Source PDF page 79 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+Notice that the answer to part (b) is the conjugate of the answer to part (a), and the answer to part
+(d) is the conjugate of the answer to part (c). This isn’t a coincidence. We'll explore why in Section 3.3.
+See if you can figure out why on your own before getting there.
+
+==5 +1.
+
+Problem 3.8: Find z such that
+
+rs
+
+Solution for Problem 3.8: We begin by multiplying both sides by the denominator of the left side, which
+gives us 2z — 3 = (-5+7)(z + 4). Expanding the right side then gives 2z — 3i = —5z - 20 + iz + 4i. Putting
+all terms with z on one side and terms without z on the other gives us
+
+7z — iz = -20 + 7i.
+
+Factoring z out of the left side gives 2(7 — i) = -20 + 7i. Dividing both sides by 7 — i then gives us
+147 29.
+
+_=204+7i _-20+7i 7+i_ -147+291 :
+2= = 771, 744i tC*«‘“SS:t*~<CS~*S SCS
+
+‘Sidenote: Mathematicians frequently use w and z as variables to represent complex
+
+By) numbers, and use x and y as variables to represent real numbers. Of course,
+
+this is not a hard-and-fast rule! As you'll see in this book, the variable x is
+
+so universally common that we will have many equations in terms of x to
+which some solutions turn out to be nonreal.
+
+ty _ y
+3.1.1 Find all z such that 42” + 12 = 0.
+3.1.2 Leta=3+ 4iand b= 12 —5i. Compute each of the following:
+
+(a) a-b (c) a? +3a+2
+(b) ab Lee
+(d) ets
+
+3.1.3 Write each of the following as a complex number:
+
+(@) +7=H ete
+24+ 3i+14+2i
+xa
+314 f(x)= — . Find each of the following:
+(a) fi) (b) f(-i) (c) f(i-1)
+
+3.1.5 What is (i~i"!)~!? (Source: AHSME)
+
+60
+
+--- Printed page 61 | Source PDF page 80 ---
+
+3.2. THE COMPLEX PLANE
+
+3.1.6 Solve each of the following equations for z:
+
++33 1+ 2i ; z
+=2 —— =44+5 —— =10-4i
+3 (b) 32 i (c) 3z+ TH 10 - 4i
+3.1.7 Let S = i" +7, where 1 is an integer. Find the total number of possible distinct values of S.
+
+(Source: AHSME)
+
+N
+
+(a)
+
+N
+
+3.2 The Complex Plane
+
+A complex number can be represented as a point in the Im
+complex plane. Like the coordinate plane, the complex i
+plane has two axes, a horizontal real axis for the real part,
+and a vertical imaginary axis for the imaginary part. So, 142i
+plotting the complex number x + yi on the complex plane
+is the same as plotting the point (x, y) in the Cartesian coor-
+dinate plane. The figure at right shows the numbers 1 + 2i,
+—5 — 3i, and 2 — 4i plotted in the complex plane.
+
+Re
+
+f
+t
+!
+
++---~
+
+g------+
+
+Just as the point (0, 0) is called the origin on the Cartesian
+plane, the point that represents 0 on the complex plane is Dircccrasith
+also called the origin of the complex plane. 2-4i
+
+|
+Oo
+
+!
+ow
+=
+
+The real axis of the complex plane is labeled Re and the imaginary axis is labeled Im. Similarly, we
+can use Re(z) to refer to the real part of the complex number z, and use Im(z) to refer to the imaginary
+part of z. So, for example Re(2 — 4i) = 2 and Im(2 — 47) = —4. Some sources use R(z) and 3(z) in place of
+Re(z) and Im(z).
+
+Problem 3.9:
+(a) Letw = 2 + 3i. Plot w, w, and —w on the complex plane.
+
+(b) For any complex number z, how is z related to Z on the complex plane? How is z related to —2
+on the complex plane?
+
+Problem 3,10:
+
+(a) Letw=2+44i and z = 3-2i. Plot w, z, and w +z on the complex plane. Connect the origin to
+w, then connect w to w +z, then connect wv + z to z, then connect z to the origin. Notice anything
+interesting?
+
+(b) Suppose w and z are nonzero complex numbers such that w/z is not a real constant. (In other
+words, there is no real number a such that w = az.) Connect the ongin to w, then connect w to
+
+w +2, then connect w + z to z, then connect z to the origin. What type of quadrilateral must
+result? Why?
+
+61
+
+--- Printed page 62 | Source PDF page 81 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+Problem 3.11:
+(a) What is the distance between 3 + 4i and the origin in the complex plane?
+
+(b) What is the distance between a + bi and the origin in the complex plane?
+
+Problem 3.12: Let |a + bi] = Va? +B.
+
+(a) Evaluate |5 — 12i| and |3 — 3i).
+
+(b) Suppose w = 3 - Si and z = -2 + 7i, Find ftv - :|. Find the distance between w and z on the
+complex plane. Notice anything interesting?
+(c) For any complex numbers w and z, how is |w— 2| related to the distance between w and z on the
+
+complex plane?
+
+Problem 3.9: For any complex number z, how is z related to Z on the complex plane? How is z
+related to -z on the complex plane?
+
+Solution for Problem 3.9: We start by experimenting with a specific value of z.
+
+‘Concept: : Trying specific examples can be a good way to discover general relation- |
+
+Omse ships.
+
+| Sennen “—
+
+Suppose 2 = 2+ 3i. Then, we have Z = 2 - 3i and -z = -2 - 3i. Im
+We see that Z is the reflection of z over the real axis and -zisthe |
+reflection of Z over the imaginary axis. Is this just a coincidence? | |
+
+To see if this is true in general, we let z = a + bi. Then, we have ++i —~—j-
+Z = a-biand -z = -a-bi. So, z and Z have the same real part +4 i!
+and opposite imaginary parts, Therefore, z and Z are reflections of
+each other over the rea) axis, Similarly, Z and -z have the same I |
+imaginary part, but opposite real parts, so Z and ~z are reflections _ + {ot
+of each other over the imaginary axis,
+
+But how are z and ~z related? Because z = a+biand -z = -a—bi, ~z= -2-3 z=
+zand ~z are in exactly opposite directions from the origin. Wealso | | | | ¥ |
+see that z and ~~z are the same distance from the origin. Therefore, ~z is a 180° rotation of z around the
+
+origin on the complex plane, (Note; We sometimes refer to a 180° rotation of a poi :
+P as a “reflection of point A through point P.”) 0 n of a point A around a point
+
+* The point ~z is a 180° rotation of point z about the origin,
+;
++ The points z and 2 are reflections of each other over the real axis. |
+
+. The points z and ~2 are reflections of each other over the imaginary |
+i ace aris,
+
+62
+
+--- Printed page 63 | Source PDF page 82 ---
+
+3.2. THE COMPLEX PLANE
+
+Don’t memorize these relationships! If you understand why they are true, they should become
+obvious to you.
+
+Problem 3.10: Suppose w and z are nonzero complex numbers such that w/z is not a real constant.
+(In other words, there is no real number a such that w = az.) Connect the origin to w, then connect w
+to w +2, then connect w +z to z, then connect z to the origin. What type of quadrilateral must result?
+Why?
+
+ASST ECL LP LEMP
+
+Solution for Problem 3.10: Again, we start with an example. Im,
+Suppose w = 2+ 4i and z = 3-2i,sow+z=5+2i. In w=2+4i
+
+the diagram at right, we connect the points as suggested. We .
+appear to have a parallelogram. w+z=(2+3)+(4—-2)i
+
+To see if this is always the case, we let w = a + bi and _
+z=c+di. So, we have w+z = (a+c)+(b+d)i. Ifa #0,thenthe ~ Re
+slope between w and the origin is b/a, as is the slope between
+w +z and z. If a = 0, then both of these lines are vertical lines. zZ=3-21
+In either case, these two sides of our quadrilateral are parallel.
+Similarly, the slopes of the other two sides are either both equal }
+to d/c or they are both undefined (when both sides are vertical). So, these two sides are parallel as well.
+Therefore, both pairs of opposite sides of the quadrilateral are parallel, which means the quadrilateral
+
+is a parallelogram. 0
+
+peer EENESSrererenreeessvaarsen a
+
+Problem 3.11:
+(a) What is the distance between 3 + 4i and the origin in the complex plane?
+
+(b) What is the distance between a + bi and the origin in the complex plane?
+
+Solution for Problem 3.11:
+
+(a) Finding the distance between 3 + 4i and the origin on the complex plane is
+the same as finding the distance between (3,4) and (0,0) on the Cartesian 344i
+plane. We can use the distance formula, or build a right triangle as shown
+at right, to find that the desired distance is \/(3 — 0)? + (4 — 0)? =5.
+
+(b) The distance between a + bi and 0 on the complex plane is the same as the
+distance between (a,b) and (0,0) on the Cartesian plane. So, the desired * | Re
+
+distance is Va? + b2,
+
+Im
+4
+
+Just as we use |x| to denote the distance between a real number x and 0 on the number line, we use |2|
+to represent the distance between z and the origin on the complex plane. We call |z| the magnitude of z.
+
+Important: The magnitude of z, denoted by |e, equals the distance from = to the |
+Y origin on the complex plane, If z = a+ bi, we have
+
+\z| = Va2 +b,
+
+63
+
+--- Printed page 64 | Source PDF page 83 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+Problem 3.12:
+(a) Evaluate [5 — 12i| and |3 - 3i].
+
+(b) Suppose w = 3 - Siand z = -2 + 7i. Find |w — z|, Find the distance between w and z on the
+complex plane. Notice anything interesting?
+
+(c) For any complex numbers w and 2, how is |w — 2| related to the distance between w and z on |
+
+the complex plane?
+
+Solution for Problem 3.12:
+
+(a) We have [5 — 12i| = y5? + (-12)? = 13 and [3 - 3i] = 3? + (-3)2 = 3 V2.
+
+(b) We have w-z = 5—12i, and in the previous part we found that Im
+5 -— 12i] = 13. We plot the two points in the diagram at right. z= -2+7i 1
+We see that the horizontal distance between them is 5 and the
+vertical distance between them is 12, so the segment connecting
+the two points is the hypotenuse of a right triangle with legs \
+of lengths 5 and 12. Therefore, the Pythagorean Theorem tells
+us that the distance between w and z on the complex plane is \ Re
+V5? +122 = 13. \
+
+Notice that the distance between w and z equals |w - z|. Is ee ee |
+this a coincidence?
+
+(c) No, it’s not a coincidence. Suppose w = a + bi and z = c + di. Finding the distance between w and
+zin the complex plane is the same as finding the distance between (a, b) and (c,d) on the Cartesian
+
+plane. So, the distance between w and zis y(a—c)* + (b-d)2.
+Because w — z = (a + bi) —(c + di) = (a-—c) + (b-d)i, we have
+|w —2| = V(a—c)? + (b-d)?.
+This tells us that:
+
+‘Important: The distance between complex numbers w and z on the complex plane|
+
+Y is jw —2|,
+
+3.2.1 Plot each of the following in the complex plane:
+
+(a) 447i (b) -6-2i () (+i)(-2+5i)
+3.2.2 Find the magnitude of each of the following complex numbers:
+(a) 24-7 (b) 2+2-3i (c) (1 +2i)(2+i)
+
+3.23 Letw=345iand z= 12+ 2i, Find the area of the convex
+
+has verticnstr, 2, Uandt, quadrilateral in the complex plane that
+
+64
+
+--- Printed page 65 | Source PDF page 84 ---
+
+3.3. REAL AND IMAGINARY PARTS
+
+3.2.4 Find the distance between the points 4 + 7i and —3 — 17i in the complex plane.
+
+3.2.5 Show that the midpoint of the segment connecting z; and zz on the complex plane is (z; + Z2)/2.
+
+3.2.6
+
+(a) Find the magnitude of vhs =
+
+2+i
+6+ 111
+11+ 67°
+(c) Notice anything interesting? Can you generalize your observations from the first two parts?
+
+(b) Find the magnitude of (You can use a calculator for this part.)
+
+3.2.7* Four complex numbers lie at the vertices of a square in the complex plane. Three of the numbers
+are 1 + 2i,-2+iand —1 —- 2i. What is the fourth number? (Source: AMC 12)
+
+3.3. Real and Imaginary Parts
+
+Problem 3.13: Let z and w be complex numbers.
+(a) Letz=a+biand w =c+di, where a, b,c, andd are real. Show thatz+ w=Z+2.
+
+(b) Show that zw = Z-w.
+
+Problem 3.14:
+(a) Show that Z =z for all complex numbers z.
+(b) Show that Z = z if and only if z is real.
+
+(c) Show that z = —z if and only if z is imaginary.
+
+Problem 3.15:
+(a) Prove that 22 = |z/* for all complex numbers z.
+
+(b) Prove that |z| = |z||w| for all complex numbers z and w.
+
+Problem 3,16: Solve the equation z + 2Z = 6 — 4i for z.
+
+Problem 3,17; In this problem, we find all complex numbers z such that z? = 21 — 203.
+(4) Letz =a + biin the given equation, Find a system of equations involving a and b.
+
+(b) Solve for b in terms of a in one of the equations, and substitute the expression you found for b
+into the other equation.
+
+(c) Solve the equation you formed in part (b) for all possible values of a. Hints: 90
+
+(d) Find all complex numbers z such that 2? = 21 - 201,
+
+65
+
+--- Printed page 66 | Source PDF page 85 ---
+
+CHAPTER 3, COMPLEX NUMBERS
+
+Problem 3.18: In this problem, we find |z| if the complex number z satisfies z + |z] = 2 + 87.
+(a) Letr = |z|. Express z in terms of r.
+(b) What is the real part of z? What is the imaginary part of z? Find |2.
+
+(c) Solve the problem again by letting z = 4 + bi.
+(Source: AHSME)
+
+Problem 3.13: Let zand w be complex numbers.
+| (a) Show thatz+w=Z+.
+(b) Show that zw =Z-w.
+
+Solution for Problem 3,13: Let z = a+ bi and w = c + di, where a, b, c, and d are real numbers.
+
+(a) Sincez+w=atbit+c+di=(a+c) +(b+d)i, the conjugate of z + wis
+z+w=(atc)t+(b+d)ji=(at+c)—(b+d)i.
+
+Similarly, the conjugate of z is Z = a — bi, and the conjugate of w is w = c — di, and their sum is
+a—bit+tc—di=(a+c)—(b+d)i. So, wehavez+w=Z+w.
+
+(b) We have
+zw = (a + bi)(c + di) = ac + adi + bci + bdi* = (ac — bd) + (ad + bc)i,
+
+so the conjugate of zw is Zw = (ac — bd) — (ad + bc)ji. Also, we have
+
+Z-W = (a- bi)(c - di) = ac — adi — bei + bdi* = (ac — bd) — (ad + be)i,
+
+Important: For any complex numbers w and z, we have w +z = w+ dwz=w-
+
+ni
+
+We'll be seeing these two very important relationships again when we study nonreal roots of poly-
+nomials in Section 8,2.
+
+‘Problem 3.14:
+(a) Show that
+
+| (b) Show that z = z if and only if z is real.
+
+= z for all complex numbers z.
+
+1 hit
+
+_ (c) Show thatz = ~z if and only if z is imaginary.
+
+Solution for Problem 3.14; Let z = a+ bi, where a and b are real numbers.
+
+(a) Since Z = a - bi, we have Z =a —bi =a + bi =z,
+
+66
+
+--- Printed page 67 | Source PDF page 86 ---
+
+3.3, REAL AND IMAGINARY PARTS
+
+(b) Since Z = a ~ bi, the equation Z = z becomes a — bi = a + bi. Subtracting a from both sides gives
+
+(c)
+
+a)
+
+Problem 3.15:
+(a) Prove that zz = |z/? for all complex numbers z.
+
+(b) Prove that |zw| =
+
+eR tte ai EET RESTON
+
+—bi = bi, Therefore, we have 2bi = 0, so b = 0. This gives us z = a + bi = a+ 0i =a, sozis real. This
+shows that Z = z only if z is real.
+
+We're not finished with our proof! We have only shown that when Z = z, then z is real. (In
+other words, we have z = z only if z is real.) We have not shown that the equation Z = z is true for
+all real numbers. (That is, that Z = z if z is real.)
+
+To show that Z = z whenever z is real, we let z = a, where a is a real number. We then have
+Z==a,80Z =Zif zis real.
+
+Important: Suppose A and B are two mathematical statements. The statement “A if
+and only if B” means both of the following:
+
+e If A is true, then B is also true.
+
+e If Bis true, then A is also true.
+
+Therefore, as we just saw, proving an “if and only if” statement requires proving two statements,
+not just one.
+Since z = a — bi, the equation Z = —z becomes a — bi = —a - bi. Adding bi to both sides gives a = -a,
+so a = 0. Therefore, we have z = a + bi = bi, so z is imaginary. This shows that Z = -z only if z is
+imaginary.
+
+As with part (b), this is an “if and only if” statement. We must also show that Z = —z if z is
+imaginary. Letting z = bi, we have Z = bi = —bi = —z, as desired.
+
+|z||w| for all complex numbers z and w.
+
+Solution for Problem 3.15: Let z =a + bi and w =c + di for real numbers a,b,c, and d.
+
+(a)
+
+Since E = a — bi, we have 22 = (a + bi)(a — bi) = a? + = (va? +0) =|a + bil? = EP.
+
+Extra! In 1806, bookkeeper Jean-Robert Argand published his concept of a geometnc interpre-
+
+= me a tation of complex numbers. Since he wasn’t a professional mathematician, he used his
+
+knowledge of the bookselling industry to get his work out. A copy of his work reached
+the mathematician Legendre, who sent a copy to Francois Francais, yet neither could
+figure out who the author was—apparently Argand had left out his name!
+
+Frangots Frangais passed away, and his brother Jacques Frangais discovered Argand’s
+book among his deceased brother's papers. Jacques Frangais then published a work in
+1813 featuring a geometric representation of complex numbers, but instead of claiming
+that concept as his own, he mentioned in hus paper that the idea was from some anony-
+mous mathematician’s work, and so Argand came forward and his work was recognized.
+For this reason, some now call the complex plane the Argand plane, and call graphs of
+complex number relationships on this plane Argand diagrams.
+
+67
+
+--- Printed page 68 | Source PDF page 87 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+(b) First, we note that zw = (a+ bi)(c + di) = ac — bd + (ad + bc)i. So, we have
+\zw| = lac — bd + (ad + be)il.
+
+Next, we use the fact that |r + si] = Vr? + s? for any real numbers r and s. Here, we have r = ac — bd
+and s = ad + bc. So, we have:
+
+\zww| = Jac — bd + (ad + be)i| = y(ac — bd)? + (ad + be)?
+= Varc2 — 2abed + b2d? + a2d? + abcd + bc?
+= Vare? + a2d? + b2c? + bed?
+= ar(c? + d2) + b2(c? + a?)
+
+= |a + billc + dil = |z\lwI.
+
+We could also have used part (a) together with a little cleverness to solve part (b):
+\zww)? = (2w)(@iD) = zwiz-w = (22)(wid) = |2)fw)?.
+
+Since all the magnitudes are nonnegative numbers, we have |zw| = |zI|wI.
+
+‘Important: For any complex numbers z and w, we have 2z = Iz? and |zz| = |z||w). |
+
+Problem 3.16: Solve z +22 =6-4i for z. ae ae i
+
+Solution for Problem 3.16: Letting z =a + bi, for some real numbers a and b, the given equation becomes
+(a + bi) + 2(a - bi) = 6 - 4i. Simplifying the left side gives 3a - bi = 6 — 4i. Since two complex numbers
+are equal if and only if their rea] parts are equal and their imaginary parts are equal, we have 3a = 6 and
+—b = -4, Solving these two equations gives a = 2and b = 4,soz=a+bi=2+4i.0
+
+Problem 3.17: Find all complex numbers z such that z2 = 21 ~ 20i.
+
+Solution for Problem 3.17: We might start by taking the square root of both sides, so that z = + ¥21 — 20i.
+But what does ¥2) ~ 20/ really mean? The real-valued function f(x) = yx is only defined for x > 0;
+if x 2 0, then yx is the nonnegative number whose square is x. Unfortunately, this doesn’t help us
+
+define the square root of a nonreal number. Instead of trying to define ¥21 — 20i, let’s look for complex
+numbers whose square is 21 ~ 20i,
+
+Let z = a + bi, so we have (a + bi)* = 21 - 20i, Expanding the left side gives
+
+a? — b? + 2abi = 21 — 201,
+
+68
+
+--- Printed page 69 | Source PDF page 88 ---
+
+3.3. REAL AND IMAGINARY PARTS
+
+Since @ and D are real, we can equate the real parts of both sides to get a? — b? = 21, and equate the
+imaginary parts to find 2ab = —20, Solving 2ab = —20 for b gives b = —10/a. Substituting this into
+a? — b? = 21 gives
+
+Multiplying this by a? gives us a* — 214? — 100 = 0. Letting c = a? in this equation yields the quadratic
+equation c? — 21c — 100 = 0, which has roots 25 and —4. However, a is real and a? = c, so c cannot be —4.
+
+Therefore, we have c = a? = 25, soa = +5. Since b = —10/a we have b = —2 whena = 5,andb =2
+when a = —5. So, the two possible values of z are +(5 — 2i). 0
+
+Having found the two complex numbers whose squares equal 21 — 20i, we can see some of the
+difficulty that arises from defining ¥21 — 203. Which of the values 5 — 2i or -5 + 2i should we take to be
+the square root? We can’t simply call one “positive” and one “negative.”
+
+Due to these difficulties, we try to avoid using expressions like V21 — 20i, and instead think of the
+“numbers whose square is 21 — 20i.” We may sometimes refer to these two numbers as “the square
+roots” of 21 — 20i, and may even refer to one or the other as “a square root” of 21 — 20i. But we generally
+
+won't choose one or the other to equal ¥21 — 20i the way we choose 5 to equal V25.
+
+We have these same difficulties when trying to define Y—81. For example, which of 9i or —9i is “the”
+square root of —81? However, as we saw in Problem 3.1, we may occasionally stumble on expressions
+like V-81 when solving equations like z? = -81. When this happens, the square root should always be
+preceded by +, as in z = + V-81. In other words, we are referring to both “square roots” of —81; that is,
+we are considering both numbers whose squares are —81.
+
+Problem 3.18: The complex number z satisfies z + |2| = 2 + 81. What is |z|? (Source: AHSME) _
+
+Solution for Problem 3.18: Solution 1: Keep your eye on the ball. We want |z|, and our equation involves |2|,
+so we let |z| = r. Then, we have z = 2+ 8i—|z| = (2—r) + 8i. Written this way, we can see that the complex
+number z has real part 2 — r and imaginary part 8. Therefore, we have
+
+Iz? = (2-1)? +8? = 7 — 4r +68.
+Concept: Often, dealing with Iz? is nicer than dealing with |z|, since squaring |z| gets
+©==s= rid of the square root sign in the definition of |z].
+We also have |z|? = r?, and combining this with our equation above gives r? = r? — 4r + 68. Solving this
+equation gives us r = 17, so |z| = 17.
+
+Solution 2; Let z =a + bi. Then, the given equation is
+a+ bit Va? +b? = 248i,
+
+The only imaginary term on the left is bi, so we have b = 8. Equating the real terms of both sides
+
+then gives a + Va? + 64 = 2, Isolating the radical gives Va? + 64 = 2 —a and squaring both sides gives
++64 = 4-40+4+22, Solving this equation gives us a = —15. Because we squared the equation
+
+Va? + 64 = 2—a, we must check if the solution is extraneous. It isn’t, so |z| = |-15 + 8] = 17. 0
+
+69
+
+--- Printed page 70 | Source PDF page 89 ---
+
+¢ CHAPTER 3. COMPLEX NUMBERS
+
+3.3.1 Find |(10 + 24:)(8 — 61)| without finding the product (10 + 24i)(8 — 6).
+3.3.2 Show that |z| = |Z].
+3.3.3 Solve 3z + 4z = 12 - 5i for z.
+3.3.4 Solve each of the following equations:
+(a) 2=2i (b) 2=-5+12i (c) z4=24-10i
+3.3.5 Letz=3+4iand w =5-12i. Evaluate the following expressions:
+
+1 z kl
+@ | % 5 © F| @ -
+Compare your answers in parts (a) and (b), and compare your answers in parts (c) and (d). Notice any-
+thing interesting? (You should!) Prove that your observations will hold for any nonzero complex
+
+numbers.
+
+3.3.6 Find all complex numbers z such that z/Z is
+(a) areal number. (b) animaginary number.
+
+3.3.7* Two solutions of x4 - 3x° + 5x* - 27x - 36 = 0 are pure imaginary numbers. Find these two
+, Solutions. (Source: ARML) Hints: 213
+
+3.4 Graphing in the Complex Plane
+
+We graph an equation in terms of x and y in the Cartesian plane by plotting all the points (x, y) that
+satisfy the equation. Similarly, we graph an equation in terms of a complex number z in the complex
+plane by plotting all the values of z that satisfy the equation.
+
+rt
+
+(a) —==6 (c) (84 2i)z + (3 - 21 = 36
+(b) 2-F=-2V7j
+
+Problem 3.21: Let w be a constant complex number and c be a nonnegative real constant. Describe the
+£raphs of each of the following:
+
+) les (c) z+ 5—4i] = 2V2
+| ©) \jz-4|=3 (d)
+
+ljz-wl=c
+
+70 —
+
+--- Printed page 71 | Source PDF page 90 ---
+
+3.4. GRAPHING IN THE COMPLEX PLANE
+
+” commen
+
+Problem 3.22: Find and graph all z such that |z — 3| = |z + 2il.
+
+bal
+
+oT and Imieis:
+21
+
+Problem 3,19: Show: that Re(z) =
+
+Solution for Problem 3.19: Let z =a + bi so that Z = a — bi. Then
+Z+Z (a+bi)+(a-bi) 2a
+= = > =a,
+
+2 2
+Z—z _(atbi)-(@-bi) _2bi _,
+2 2i ~ 0
+
+So, Re(z) = a = == and Im(2) = b= =. 5
+
+Important: For any complex number z, we have
+
+7 a
+
+ti
+
+| - Re(z) = = and Im) = = |
+
+‘Problem 3.20: Graph in the complex plane all complex numbers z that satisfy each of the following:
+(3 + 2i)z + (3 - 2i)z = 36
+
+(@ 2H x6 (b) z-2=-2V7i ()
+
+Solution for Problem 3.20:
+(a) In Problem 3.19, we found that Re(z) = ane So, we seek all complex numbers z such that
+Re(z) = 6. These form a vertical line in the complex plane. This line is shown in the graph on the
+
+left below.
+Im Im '
+
+\
+
+¢
+Re(z) = 6 Im(z) = — V7
+(b) The left side of the given equation looks a lot like our expression for Im(z) from Problem 3.19. We
+
+only have to divide both sides by 2i to match this form on the left side. Doing so gives us
+
+ot ey,
+
+71
+
+--- Printed page 72 | Source PDF page 91 ---
+
+CHAPTER 8. COMPLEX NUMBERS
+
+so we have Im(z) = —V7. All z with imaginary part ~V7 satisfy this equation, so the graph of the
+given equation is the horizontal line V7 units below the real axis, which is shown at right above.
+
+(c) We can’t easily relate the given equation to either of the forms we Im
+found in Problem 3.19. So, we start by writing z as a + bi, where a
+and b are real numbers. The given equation becomes
+
+(3 + 2i(a + bi) + (3 — 2i)(a— bi) = 36. /
+
+F Re
+Expanding and rearranging this equation gives us 3a — 2b = 18. This
+
+is simply a linear equation. To graph it on the complex plane, we
+note that a = Re(z) and b = Im(z), so we have
+
+3Re(z) — 2Im(z) = 18. 3Re(z) — 2Im(z) = 18
+
+The graph of this line is shown at right. (If you don’t see why this is the graph of the equation, try
+graphing the line 3x — 2y = 18 on the Cartesian plane. In the complex plane, Re(z) takes the place
+of x and Im(z) takes the place of y. )
+
+In the next problem, we explore how distance can help us graph in the complex plane.
+
+Problem 3.21: Let w be a constant complex number and c be a nonnegative real constant. Describe
+‘the graphs of each of the following:
+
+(a) |2j=3 (c) |e+5-4i| =2v2
+(b) \z-—4|=3 (d) \z-wl=c
+
+Solution for Problem 3.21:
+
+(a) If \z| = 3, then the distance from z to the origin of the complex plane is 3. Therefore, z must be on
+the circle centered at the origin with radius 3. Moreover, every point z on this circle satisfies the
+equation |z| = 3, because every point on this circle is 3 units from the origin. Therefore, the graph
+\z| = 3 describes a circle of radius 3 centered at the origin.
+
+(b) The equation |z — 4| = 3 tells us that the distance between z and 4 in the complex plane is 3, so the
+graph is a circle of radius 3 centered at the point that represents 4. Since 4 = 4 + 0i, the center of
+the circle is on the real axis, 4 units to the right of the origin.
+
+(c) Writing z +5 —4i as z—(-5 + 4i), we see that the graph of the equation Im
+jz — (~5 + 4i)| = 2V2 consists of all points that are 2 ¥2 from the point
+
+544i, Therefore, the graph isa circle of radius 2V2 centered at -5 +4i. (
+
+(d) Generalizing our work from parts (a)-(c), we note that the graph of v
+\z — w| = ¢ consists of all points that are a distance c from the complex \ \ Re
+
+number w. In other words, the graph is a circle of radius c centered at c
+w (shown at right for w = 2 +/ and c = 6),
+
+\
+
+Oo
+
+72
+
+--- Printed page 73 | Source PDF page 92 ---
+
+3.4. GRAPHING IN THE COMPLEX PLANE
+
+Problem 3.22: Find and graph all z such that |z — 3] = |z + 2i. 4
+
+Solution for Problem 3.22: Solution 1: Algebra. Letting z = a + bi, for Im
+real numbers a and b, the equation becomes |a + bi — 3| = |a + bi + 2il, or
+
+\(a — 3) + bil = la + (b + 2)i.
+
+Applying the definition of the magnitude of a complex number to
+both sides of this equation, we have N
+
+Re
+
+V(a — 3)? + b2 = a2 + (b + 2).
+
+Squaring both sides of this equation and expanding the squares of
+binomials gives
+
+a -604+94+P =a +h + 4b 44, ;
+Simplifying this equation gives 6a + 4b = 5, so our equation is 6Re(z) + 4Im(z) = 5. The graph of this
+equation is a line, shown at right above. We can write the equation 6Re(z) + 4Im(z) = 5 in terms of z and
+z by noting that Re(z) = (z + Z)/2 and Im(z) = (z — Z)/(2i). Substituting these into 6Re(z) + 4Im(z) = 5
+gives us (3 — 2i)z + (3 + 2i)z =5.
+
+Solution 2: Geometric intuition. We rewrite the equation so that both magnitudes are of differences
+between complex numbers, |z—3| = |z—(—2i)|. The quantity on the left side of the equation is the distance
+from z to 3 in the complex plane. Similarly, the right side is the distance from z to —2i in the complex
+plane. Therefore, our equation tells us that z is equidistant from 3 and —2i in the complex plane. So, z
+must be on the perpendicular bisector of the segment that connects 3 and —2i in the complex plane.
+
+The slope of the line connecting 3 and —2i is 2/3, so the slope of its perpendicular bisector is —3. The
+perpendicular bisector passes through the midpoint of 3 and —2i, which is 35% = 3 - i. Using this point
+and the slope of the line, we can write a point-slope form of the line:
+
+3 3
+Im(z) ~ (-1) = -5 (Ret) ze 5).
+Rearranging this equation gives us 6Re(z) + 4Im(z) = 5, as before. O
+The key to our second solution was using the geometric interpretations of |z — 3| and |z + 2il.
+|Concept: Many complex number concepts have a strong geometric significance as
+O==s3 _ wellasanalgebraic one, so if you have trouble understanding an algebraic
+
+relationship regarding complex numbers, try considering it in the complex
+plane.
+
+3.4.1 Graph each of the following equations on the complex plane.
+
+(a) z+z=4 (c) |z-2+i)/=6
+(b) (1 - 2i)z + (-1 — 2i)2 = -6) (d) |z-i)=|[z+i]
+
+73
+
+--- Printed page 74 | Source PDF page 93 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+3.4.2 Ineachof the following parts, find an equation whose graph in the complex plane is the following:
+
+(a) Acircle centered at -2 4 5i with radius 3 V2.
+(b) The perpendicular bisector of the segment connecting 4 + i and 7 — 2i.
+
+(c)_ The line that passes through 3 + i and has slope 2.
+
+3.4.3 Let Sbe the set of points z in the complex plane such that (3 + 41)z is a real number. Describe the
+graph of S. (Source: AMC 12)
+
+3.44% Let O be the origin of the complex plane, and let w and z be two nonzero complex numbers.
+Draw the line joining O to w, and the line joining O to z. Show that these two lines are perpendicular if
+
+and only if w/z is imaginary.
+3.4.5 Let u be a complex number, and let v be the reflection of u over the line Re(z) = Im(z). Express
+v in terms of u and i. Hints: 301
+
+3.5 Summary
+
+A complex number is a number of the form a + bi, where a and b are real numbers and i? = —1.
+
+Definitions: For the complex number a+bi, wherea and bare real, we have the following definitions:
+
+We call a the real part and b the imaginary part of a + bi. We use the notation Re(z) and Im(z)
+to denote the real and imaginary parts of a complex number 2. So, if z = a + bi, then we have
+
+Re(z) = a and Im(z) = b.
+
+« The conjugate of a + bi is a — bi, and is denoted by a + bi.
+
+| * The magnitude of a + bi is defined as Va? + b?, and is denoted by |a + bil.
+
+We add two complex numbers by adding their real parts and adding their imaginary parts:
+
+(a+ bi)+(c+di)=a+c+bit+di=(atc)+(b+d)i.
+
+We multiply two complex numbers by using the distributive property and the fact that i? = -1:
+(a + bi)(c + di) = (ac — bd) + (ad + be)i.
+
+For every complex number z = a + bi, the number 22 = a? + b? is real. We can use this to write the
+ratio of two complex numbers as a single complex number:
+
+=
+=
+NI
+
+nN/=
+
+"
+N
+Bil §,
+
+z|
+
+a+ bi = ¢ + di where a, b,c, and d are real numbers, th
+1 biG, ers, then a = cand b = d. In othe .
+numbers are equal if and only if both their real and imaginary sactihars equal, ae
+
+74
+
+--- Printed page 75 | Source PDF page 94 ---
+
+3.5. SUMMARY
+
+Concept: In general, if you are given a problem involving a complex number z, it
+()==8 may help to write z in the form a + bi, and then express the problem in
+terms of a and b.
+
+For any complex numbers w and z, we have
+
+(v) |zw| = |z||z.
+
+(vi) Re(z) = 2 ; ? and Im(z) = >
+A complex number can be represented as a point in the Im
+
+complex plane. Like the coordinate plane, the complex
+plane has two axes, the real axis for the real part, and the
+imaginary axis for the imaginary part. So, the complex 14+2i
+number x + yi corresponds to the point (x, y) in the Cartesian '
+coordinate plane. The figure at right shows the numbers
+1 + 2i, -5 — 3i, and 2 — 4i plotted in the complex plane. Just
+as we can graph equations in terms of two real variables on
+the Cartesian plane, we can graph equations in terms of a
+single complex variable on the complex plane. ne T
+
+The magnitude of a complex number has a geometric : 2-41
+significance, as well. For any complex numbers w and z, the expression |z| equals the distance from z to
+the origin in the complex plane, and the expression |w — z| equals the distance between w and z in the
+complex plane.
+
+Problem Solving Strategies
+
+Concepts: e Factoring and other manipulations can make some calculations eas-
+Csi ier.
+
+e Trying specific examples can be a good way to discover general
+relationships.
+
+e Often, dealing with |z/ is nicer than dealing with |2|, since squaring
+z| gets rid of the square root sign in the definition of |2].
+
+* Many complex number concepts have a strong geometric significance
+as well as an algebraic one,
+
+75
+
+--- Printed page 76 | Source PDF page 95 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+Be.
+3.23 Lett = 24 3iandz = 4 —5i, Express each of the following as a complex number:
+5 =y + xi
+ya 3p —_—— e
+(a) 2w+3z (c) saa (e) Pra
+1 w+ Qwez + wz" (1-i)4
+
+(b) w (d) wez + wz? (f (1 + i)3
+
+3.24 Solve the equation -3 - x7 = 9 +x",
+1
+3.25 Simplify 1
+1+
+=.S
+1t+i
+3.26 Find the complex number z such that i = - =-1+i,
+3.27 Four complex numbers are plotted in the plane, as shown. One of them is Im e
+z. The other three are —z, Z, and -Z. Which is which?
+3.28 Let w and z be complex numbers. < Re
+(a) Show that wz + wz is real. |
+(b) Show that wz — Wz is imaginary.
+
+3.29 Find two complex numbers whose squares equal 5 — 12i.
+3,30 Find all real numbers c such that 7 + i is 5 units from 10 + ci on the complex plane.
+3.31 Find the area of the region enclosed by the graph of |z — 4 + 5i] = 23.
+3,32 The diagram to the right shows several numbers in the complex plane. Im
+The circle has radius 1 and is centered at the origin. One of these numbers is
+the reciprocal of F, Which one? (Source: AHSME) fe EN iF
+3,33 Find all complex numbers z such that |z + 1 — i] = |z - 2|. - °
+
+7 * } Re
+5,34 The product of the complex numbers a + bi and c + di is real, where a, _« \ fe .
+b, ¢, and d are real numbers, Prove that the product of the complex numbers B
+b+ ai and d + ci is also real,
+
+5.35 Describe the graph of each of the following:
+
+(a) z-2=—Bi (b) A-ijz-(4+)Z=16i (c) |7+i-22)=4
+3,36 Graph \z ~ 5 + 2i| < 4 on the complex plane,
+3.37 Simplify (j + 1) ~ (j — 4)5200,
+
+76
+
+--- Printed page 77 | Source PDF page 96 ---
+
+CHALLENGE PROBLEMS
+
+3.39 Evaluate i+2i2+ 344/44... + 64:54,
+
+3.40 Find all complex numbers z such that |z — 1| = |z + 3] = |z — i]. (Source: ARML) Hints: 163
+
+3.41 Find the area of the region of points z in the complex plane such that
+
+Iz+4-4i)<4V2 and = [z-4-4i] > 42.
+
+ww,
+3.42 Let wand z be complex numbers and z # 0. Prove that zg tzisa real number.
+
+3.43 Show that the points w, x, y, and z are the vertices of a parallelogram in the complex plane if and
+only if the sum of some two of them is equal to the sum of the other two. Hints: 56
+
+3.44% Define a sequence of complex numbers by z; = 0, Zn41 = 22 +i for n > 1. How far away from the
+origin is 231? (Source: AHSME) Hints: 60
+
+3.45* A function f is defined on the complex numbers by f(z) = (a + bi)z, where a and b are positive
+numbers. This function has the property that the image of each point in the complex plane is equidistant
+from that point and the origin. Given that |a+ bil = 8, find the value of b*. (Source: AIME) Hints: 330, 146
+
+3.46 Foranonzero complex number z, let f(z) = 1/2.
+
+(a) Show that f(f(z)) =z for all z #0.
+
+(b)x Let w= f(z). As z varies along the line (1 + 2i)z — (1 — 2i)Z = i, what curve does w trace?
+Hints: 59
+a+8b 8a-—b _
+
+Dap  2andb+ 2G
+
+0.
+aa +
+
+3.47x Find all ordered pairs of real numbers (a,b) such that a +
+Hints: 143
+
+3.48% Let u and v be complex numbers such that |u| = |v] = 1, u # v, and u # —v. Show that
+
+4uv
+(u + v)?
+
+is rea], and that
+uUt+v
+
+u-v
+is imaginary. Hints: 334
+
+77
+
+--- Printed page 78 | Source PDF page 97 ---
+
+CHAPTER 3. COMPLEX NUMBERS
+
+Extra! Suppose we defined a “special number” as an ordered pair of real numbers, so that
+
+reve (3,2) and (=2,7) are “special numbers.” Next, let’s define addition and multiplication
+
+of these “special numbers” as follows:
+
+(a,b) + (c,d) = (a+c,b +d),
+(a,b) « (c,d) = (ac — bd, ad + bc).
+
+It turns out that this definition of “special numbers” can be used as an alternative
+definition of complex numbers. To get a feel for why, let’s compare a few sums and
+products of “special numbers” with their i-notation counterparts:
+
+(3,7) + (-3, 4) = (0,11) (3,4) « (-2, 1) = (-10, -5)
+(3 +7i) + (-3 + 4i) = 11i (3 + 4i) -(-2 + i) = -10 -5i
+(0,1) - (0,1) = (-1,0) (4,-1) - (4,1) = (17,0)
+jei=-l (4-i)(4+i) =17
+
+"
+
+So, we see that the first number in the ordered pair (a,b) of a “special number’
+corresponds to what we have been calling the “real part” of a complex number and
+the second number in the ordered pair corresponds to what we have been calling the
+“imaginary part.” (If you don’t see why, note that (1,0) - (1,0) = (1,0), but (0, 1) - (0,1) =
+(-1,0).)
+
+We can also define the magnitude of (a,b) the same way we have defined |a + bil by
+letting \(a, b)| = Va? + b?. Moreover, we can define the conjugate of (a, b) as (a, b) = (a, -b).
+Just to make sure, let’s check the product of (a, b) and its “conjugate:”
+
+(a,b) (a, -b) = (a? + b, -ab + ab) = (a° + b?, 0).
+
+As expected, the second component of the product is 0.
+
+This ordered pair notation very obviously lends itself to the geometric depiction of
+complex numbers on the complex plane. Moreover, it was this formal definition of
+complex numbers that helped mathematicians accept the concept of nonreal numbers,
+
+The first use of imaginary numbers is often attributed to Girolamo Cardano in the
+16" century, who referred to square roots of negative numbers. For around two cen-
+tunes thereafter, mathematicians used the notation V-1 until the great mathematician
+Leonhard Euler introduced i in 1777.
+
+Despite all the interesting results mathematicians found regarding imaginary num-
+bers, many were very uncomfortable with them, since they appeared to have no “physi-
+cal” meaning. Mathematicians would add graphical representations of complex numbers
+in the 17" and 18" centunes, but it wasn’t until 1833 that Lord William Rowan Hamulton
+ave complex numbers the definition described above. With this description of complex
+numbers, mathematicians could use complex numbers without having to ever encounter
+such an intuitively “unreal” concept as V-1,
+
+(Source; MacTutor History of Mathematics archive)
+
+78

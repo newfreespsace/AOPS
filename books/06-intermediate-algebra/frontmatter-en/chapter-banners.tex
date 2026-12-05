@@ -1,0 +1,53 @@
+% Printed pages xvii–xviii (source PDF pages 18–19).
+\clearpage
+\markboth{}{}
+\phantomsection
+\addcontentsline{toc}{chapter}{Chapter Heading Artwork}
+\begingroup
+\input{figures/rule-110}
+
+\begin{algebraextra}
+\setlength{\parindent}{2em}
+In this text, we use as the chapter headings images generated from a specific \textbf{cellular automaton} that is often referred to as \textbf{Rule 110}. A cellular automaton is a grid of cells in which some cells are initially assigned a value. The cellular automaton also has a set of rules that are used to assign values to subsequent cells. As an example, we'll explain Rule 110 in more detail.
+
+In Rule 110, each \textbf{generation} of cells consists of a row of cells, and the value of each cell is either $1$ or $0$. We color a cell white if its value is $0$ and black if its value is $1$. Suppose our initial generation consists of a single black cell in an otherwise infinite row of white cells. Below, we show a small snippet of this generation that contains the black cell:
+
+\RuleOneTenGrid{1}{1}{}
+
+The next generation of the cellular automaton appears in the next row. The value of each cell in that row is determined by the values of the three cells directly above it. There are $2^3=8$ possible combinations of values for three consecutive cells, which we label A through H as follows:
+
+\RuleOneTenCases{0}
+
+We define a rule for the cellular automaton by determining what each combination of three cells produces. Rule 110 is defined as follows:
+
+\RuleOneTenCases{1}
+
+So, for example, combination A tells us that if there are three black cells in a row in one generation, then the cell directly below the center cell of these three black cells is white (that is, has value $0$). Recalling that black cells have value $1$ and white cells have value $0$, we can read the results of the $8$ possible combinations above as $01101110$. Evaluating this as a binary number, we find $01101110_2=110$, which is where Rule 110 gets its name.
+
+Now, let's see what happens when we apply Rule 110 to our first generation:
+
+\RuleOneTenLabeledGrid
+
+Most of the cells in the second generation are below three white cells in the first generation. Rule H tells us that such cells must be white. There are only three cells in the second generation that are not below three white cells; these are marked (1), (2) and (3) above. Reading left to right, cell (1) is below cells that read white-white-black. So, we apply Rule G to see that cell (1) is black. Similarly, the cells above cell (2) are white-black-white, so Rule F tells us to color it black. Finally, the cells above cell (3) are black-white-white, so Rule D tells us cell (3) is white.
+\end{algebraextra}
+
+\clearpage
+\begin{algebraextra}
+\emph{\ldots\ continued from the previous page}
+
+\setlength{\parindent}{2em}
+All the rest of the cells in the second generation are white, and therefore our first two generations are:
+
+\RuleOneTenGrid{2}{2}{}
+
+(Again, the generations continue infinitely to the left and right, but all those cells are white, so they're not too interesting.)
+
+Continuing in this way, we produce the next $10$ generations:
+
+\RuleOneTenGrid{10}{10}{}
+
+As chapter headings in this book, we use various snippets of the subsequent generations of Rule 110. Rule 110 has been closely studied by mathematicians and computer scientists. \textbf{Stephen Wolfram} conjectured that Rule 110 is \textbf{Turing complete}, which loosely means that it can be adapted to replicate the logic of any possible computer. This conjecture was proved by \textbf{Matthew Cook} while working with Wolfram, and the proof was published in $2004$ in the journal \emph{Complex Systems}.
+
+On the website cited on page vi, you'll find links to more webpages with information about cellular automata in general, and Rule 110 in specific, including many images that display the intricate structure of Rule 110.
+\end{algebraextra}
+\endgroup

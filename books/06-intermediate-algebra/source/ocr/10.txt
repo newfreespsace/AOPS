@@ -1,0 +1,2999 @@
+Chapter 10: Sequences and Series
+Local OCR transcription for reference.
+
+--- Printed page 286 | Source PDF page 305 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+We are contimually faced with a series of great opportunities brilliantly disguised as insoluble problents.
+- John W. Gardner
+
+CHAPTER T
+
+Sequences and Series
+
+A sequence is an ordered list of numbers, while a series is an ordered sum of numbers. For instance,
+10,11,12,...,99 is a sequence, while 10 + 11+12+---+99 is a series, The order of the numbers ina
+sequence or series matters. For example, the sequence 1, 2, 3, 4 is not the same as the sequence 3, 1, 2,
+4. Sequences and series can also have infinitely many terms. For example, both the sequence 1, 2,3,...
+and the series 1+5+]+} + +--- have infinitely many terms.
+
+10.1 Arithmetic Sequences
+
+if
+Definition: An arithmetic sequence is a sequence in which the difference between any two
+consecutive terms is the same. This fixed difference is known as the common difference of the
+| Sequence,
+
+For example,
+28,33, 38, 43, 48, 53,58, 63, 68
+
+is an arithmetic sequence, because each term is 5 greater than the previous term,
+
+Arithmetic sequences are sometimes referred to as arithmetic progressions, and terms that form
+an arithmetic sequence are said to be “in arithmetic progression.” For example, 7,9, 11, and 13 are in
+arithmetic progression,
+
+Problem 10.1: The first term of an arithmetic sequence is 5 and the sixth term is 40,
+
+(a) Find the common difference of the sequence,
+(b) Find a formula for the n'" term of the sequence,
+
+(c) Find the 717" term of the sequence.
+
+286
+
+--- Printed page 287 | Source PDF page 306 ---
+
+10.1. ARITHMETIC SEQUENCES
+
+Problem 10.2: Let a be the first term of an arithmetic sequence with common difference d. Find a
+
+formula for the n' term of the sequence in terms of a, d, and n.
+sensed
+
+Problem 10.3: Prove that if a, b, and c are in arithmetic progression, then for any constant k, the
+numbers ak, bk, and ck are also in arithmetic progression. |
+
+Problem 10.4: An arithmetic sequence has first and last terms of 42 and -138 respectively. Its common
+difference is —10.
+
+(a) Find a formula for the k'" term of the sequence in terms of k.
+
+(b) How many terms are there in the sequence?
+
+Problem 10.5: The first four terms of an arithmetic sequence, in order, are x + y, x — y, xy, and x/y.
+(a) Using the first two terms, express the common difference of the sequence in terms of y.
+
+(b) Using the common difference, find new expressions for the third and fourth terms in the se-
+quence.
+
+(c) Using your expressions from part (b), build and solve a system of equations to find x and y.
+(d) Find the fifth term in the sequence. (Source: AMC 10)
+
+Problem 10.6: The roots of 64x? — 144x? + 92x - 15 = 0 are in arithmetic progression. Find them.
+(Source: AHSME)
+
+Problem 10.7: Let a, b, and c be in arithmetic progression.
+(a) Prove that 2b=a+c.
+
+(b) Prove that a” ~ bc, b* — ac, and c? — ab are in arithmetic progression.
+
+Problem 10.1: The first term of an arithmetic sequence is 5 and the sixth term is 40. Find the 717%
+term of the sequence.
+IES BEER
+
+Solution for Problem 10.1: Finding the common difference will allow us to calculate any term of the
+sequence. In going from the first term to the sixth, we add the common difference 5 times. So, if the
+common difference is d, then 5 + 5d = 40. Therefore, we have d = “= =7,
+
+For any positive integer n, the n"" term in the arithmetic sequence is produced by adding the common
+difference to the first term of the sequence n — 1 times. Therefore, the n'® term of the sequence is
+
+5+(n-1)7 =7n—-2,
+
+We can test this formula with the terms we already know. Letting n = 1 and n = 6 in our formula gives
+7(1) - 2 = 5 and 7(6) — 2 = 40. These are indeed the first and sixth terms.
+
+We've done all the heavy lifting. Now we simply substitute n = 717 into our formula and find that
+7(717) — 2 = 5017 is the 717" term of the sequence, ©)
+
+287
+
+--- Printed page 288 | Source PDF page 307 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+t term of an arithmetic sequence with common difference d. Find a|
+
+Problem 10.2: Let a be the firs
+formula for the n"* term of the arithmetic sequence in terms of a, d, and n.
+
+Solution for Problem 10.2: The n' term of an arithmetic progression is the result of adding the common
+difference to the first term exactly n — 1 times. The resulting n' term then is a+ (n-1)d. 0
+
+portant: Then" term of an arithmetic sequence that has first term a and common |
+
+Vv difference d is |
+—at(n-1)d. - j
+
+‘Im
+
+‘Problem 10.3: Prove that if a, b, and c are in arithmetic progression, then for any constant k, the
+numbers ak, bk, and ck are also in arithmetic progression.
+
+Solution for Problem 10.3: Because a, b, and c are in arithmetic progression, the difference between b and
+a equals the difference between c and b. Therefore, we have
+
+b-a=c-b.
+To show that ak, bk, and ck are in arithmetic progression, we must show that the difference between
+bk and ak equals the difference between ck and bk. In other words, we must show that bk — ak = ck - bk.
+
+Factoring k out of both sides of this equation gives k(b — a) = k(c — b). This is just k times our equation
+b-a=c—b from above. We can now write our proof as follows:
+
+Proof: Because a, b, and c are in arithmetic progression, we have
+
+,
+b-a=c-b,
+Multiplying this equation by k gives k(b - a) = k(c - b). Expanding both sides gives us
+bk ~ ak = ck ~ bk. Therefore, ak, bk, and ck are in arithmetic progression.
+ia
+
+In Problem 10,3, we multiplied an arithmetic sequence by a constant to generate another arithmetic
+sequence. As an Exercise, you'll show that adding a constant to each term in an arithmetic sequence
+produces another arithmetic sequence,
+
+‘Problem 104; An arithmetic sequence has first and last terms of 42 and -138 respectively. “How |
+“many terms are there in the sequence if it has a common difference of —10?
+
+Solution for Problem 10.4: Let n be the number of terms in the sequence, To get from the first term to the
+last, we add the common difference n - 1 times, Since the common difference is -10, we must therefore
+have 42 + (n ~ 1)(-10) = -138, Solving this equation, we find that n = 19 is the number of terms in the
+sequence. 0
+
+288
+
+--- Printed page 289 | Source PDF page 308 ---
+
+10.1, ARITHMETIC SEQUENCES
+
+Concept: Each term in an arithmetic sequence can be expressed in terms of the first |
+
+O== term of the sequence (usually denoted a), the common difference of the |
+sequence (usually denoted d), and the position of the term in the sequence |
+(often denoted n). When a problem does not provide some of these values,
+we can introduce variables for them to create equations.
+
+For example, in Problem 10.4, we are given a = 42,d = -10, and the n"" term, so we can quickly write
+an equation for n.
+
+‘Problem 10.5: The first four terms of an arithmetic sequence, in order, arex+y,X- y, xy, and x/y, in
+that order. What is the fifth term? (Source: AMC 10)
+
+Solution for Problem 10.5: The first two terms tell us that the common difference of the sequence is
+(x - y) - (x + y) = —2y. Starting from our second term, x — y, and adding this common difference gives
+us third and fourth terms of x — 3y and x — 5y respectively. These must match the given expressions for
+the third and fourth terms of the sequence, so we have the system of equations
+
+We solve the first equation for x in terms of y to find
+3y
+1-y
+We could go ahead and substitute for x in the second equation. However, we can first manipulate the
+
+second equation a bit to get rid of the fraction, making substitution easier. Multiplying both sides by y
+gives xy — 5y* = x, and rearranging this gives 5y? + x — xy = 0, from which we have
+
+5y’ + (1—y)x =0.
+
+Substituting for x, we get 5y* + 3y = 0, which gives us the possible solutions y = 0 and y = —3/5.
+However, because y is in the denominator of one of the terms of the sequence, we must have y # 0.
+Therefore, the only possible value of y is -3/5, which gives us
+
+x=
+
+Now, using the common difference —2y again, the fifth term is
+
+9 3 9 21 123
+(x ~ 5y) + (-2y) =x~7y= 5 ~7(-3) =o 4S =
+
+D
+
+Problem 10.6; The roots of 64x? — 14x? + 92x - 15 = 0 are in arithmetic progression. Find them. |
+| (Source: AHSME)
+
+289
+
+--- Printed page 290 | Source PDF page 309 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+Solution for Problem 10.6: We could assign variables to the values of the roots in many ways. We might
+write them as a, a+ d, and a + 2d, and then use Vieta’s Formulas to note that
+
+-144_ 9
+a+(at+d)+(a+2d)=-—7- = 7.
+
+However, we can also write the roots as r - d, r, and r +d. In other words, we write them in terms of
+the middle term of the sequence instead of the first term. The advantage of this approach becomes clear
+
+when we add the roots, which gives
+(r-d)+r+(r+d) =3r.
+
+By Vieta, this sum must equal 9/4, so we have 3r = 9/4, which gives us r = 3/4.
+Vieta’s Formulas helped us find r, so we try it again to find d. By Vieta, the product of the roots is
+
+(r-d)r(r+d) = =
+
+Since r = 3/4, we have
+
+4\16 64
+
+Solving this equation gives d = +1/2. The sign of d does not matter since the roots are r and r+ d. From
+our values of r and d, the roots of the cubic are 1/4, 3/4, and 5/4. O
+
+Note that in Problem 10.6, we set the middle term in the arithmetic sequence equal to a variable.
+
+Concept: Setting the middle term of an arithmetic sequence with an odd number of
+O= ss terms equal to a variable often introduces a symmetry that allows us to
+| solve problems more easily,
+
+If the sequence has an even number of terms, we can often accomplish the same feat by assigning a
+variable to the average of the two middle terms.
+
+‘Problem 10,7; Prove that if the numbers a, b, and c are in arithmetic progression, then so are a — be,
+bP ~ ac, and c* - ab,
+
+Solution for Problem 10.7; The fact that a, b, and ¢ are in arithmetic progression gives us b — a = ¢-b.
+Solving this equation for b in terms of a and c gives
+
+atc
+b=—-.
+
+In other words, b is the average of a and c,
+To show that the sequence a? — be, b? ~ ac, c? ab is an arithmetic sequence, we must show that
+(c? ~ ab) ~ (b? ~ ac) = (b? — ac) ~ (a? = be).
+We rearrange this to put the terms with b on one side, since we know b in terms of a and c:
+
+a? + 2ac + c2 = 2b? + ab + be.
+
+290
+
+--- Printed page 291 | Source PDF page 310 ---
+
+10.1. ARITHMETIC SEQUENCES
+
+Aha! We have the square of a binomial on the left. Factoring b out of the right side leaves us the equation
+(a+c)? =b(2b+a+c)
+
+to prove. Substituting b = (@ + c)/2 makes the right side
+
+(F)(2(S)+e+¢)= teblipbe ero Gxt
+2 2 2
+as desired.
+
+We started from an equation we wish to show true,
+(c? — ab) - (b? - ac) = (6? — ac) — (a? - be),
+
+and manipulated it to produce an equation that we proved is true. Make sure you see why this isn’t yet
+a complete proof! We must make sure that all our steps are reversible. That is, we must show that we
+can start from true equations and work forwards to the desired equation. Using our work above as a
+guide, we write our proof below:
+
+Proof: Because a, b, and c are in arithmetic progression, we have c—b = b—a, so 2b = a+c. Multiplying
+VU both sides of 2b =a+c by a +c gives 2b(a + c) = (a+c)?, so
+(a +c)? = b(2a + 2c) = blat+ct+atc) =b(2b+a+c) = 2b +ab+be.
+Expanding the left side of (a +c)? = 2b? + ab + bc gives
+a? + 2ac + c? = 2b? + ab + be,
+
+and rearranging this equation gives us
+(c? - ab) - (b? - ac) = (b? - ac) - (a? - be),
+
+so a” — bc, b? — ac, and c* — ab are in arithmetic progression.
+
+WARNING!! Working backwards is a great way to find a solution. However, if |
+ey you work backwards to find a solution, you must make sure that all |
+your steps are reversible. The best way to do so is to write your proof
+
+forwards, starting from what is known and ending with what you |
+
+wanted to prove,
+
+At the beginning of our solution, we showed that if a, b, and c are in arithmetic progression, then b
+is the average of a and c. As you'll show in the Exercises, the converse is also true, so that we have:
+
+Important: The quantities a, b, and c are in arithmetic progression if and only if bis |
+the average of a and c,
+
+291
+
+--- Printed page 292 | Source PDF page 311 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+=e ~
+
+10.1.1. The fourth term of a particular infinite arithmetic sequence is 203 and the thirteenth term is 167.
+What is the smallest value of n such that the 1'" term of the sequence is negative?
+
+10.1.2 The fifth term of an arithmetic sequence is 10 and the tenth term is 4.
+
+(a) Find the twentieth term in the sequence.
+(b) Find a formula for the n"* term of the sequence.
+
+10.1.3 Show that if b is the average of a and c, then a, b, and c are in arithmetic progression.
+
+10.14 Prove that when a constant k is added to each term in an arithmetic progression, the resulting
+sequence is also arithmetic.
+
+10.1.5 Inanattempttocopy downa sequence of six positive integers in arithmetic progression, a student
+wrote down the five numbers 113, 137, 149, 155, 173, accidentally omitting one. He later discovered that
+he also miscopied one of them. Can you help him recover the original sequence? (Source: USAMTS)
+
+10.1.6% Find all values of k such that x4 — (3k + 4)x? + * = 0 has 4 real roots in arithmetic progression.
+Hints: 265
+
+10.2 Arithmetic Series
+
+Now that we've solved a few problems involving arithmetic sequences, we move on to problems that
+involve summing the terms of arithmetic sequences.
+
+Definition: The sum of the terms of an arithmetic sequence is called an arithmetic series.
+
+[Proviens
+
+Problem 10.8; Consider the arithmetic sequence with first term a, last term b, and common difference
+d, and also the sequence produced by reversing the order of the terms:
+
+a,a+d,a+2d,...,b-2d,b-d, b,
+b,b-d,b-2d,...,a+2d,a+d,a.
+
+(a) First, we find a formula for the sum of the terms in the original sequence.
+
+(i) Add the first term of the first sequence to the first term of the second sequence, Do the
+same with the second term of each sequence, and the third term of each sequence, Notice
+anything interesting?
+
+(ii) Suppose there are n terms in each sequence. Find the sum of all 2n terms in both sequences,
+then use your result to find a formula for the sum of the terms in the original sequence.
+
+(b) Show that the average of all the terms in an arithmetic sequence is equal to the average of the
+first and last terms.
+
+292
+
+--- Printed page 293 | Source PDF page 312 ---
+
+10.2. ARITHMETIC SERIES
+
+Problem 10.9: Compute the sum of the arithmetic series 5 + 11+17+---+ 107,
+
+Problem 10.10; Find a formula for the sum of the terms in an n-term arithmetic series with first term
+a and common difference d.
+
+Problem 10.11: The pages of a book are numbered 1 through n. When the page numbers of the book
+are added, one of the page numbers was mistakenly added twice, resulting in the incorrect sum of
+1986. What was the number of the page that was added twice? (Source: AIME)
+
+Problem 10.12: Find all integers k such that 46 + 44 +42+--»+k = 510.
+
+Problem 10.13: Let a;,a2,43,...be an arithmetic progression with common difference 1 and let
+
+S) =A, +a2 +034 +'°'* + agg,
+Sz = a2 + ay + Ag + +++ + Agg.
+
+(a) Find an equation relating S to S2.
+(b) Find the value of S2 given that 5; = 137. (Source: AIME)
+
+Sidenote: German mathematician Carl Friedrich Gauss (1777-1855) is widely con- |
+a sidered one of the greatest mathematicians ever. Due to his significant |
+contributions to so many fields, he is sometimes called the “prince of math- |
+ematicians.”
+Gauss was a child prodigy, amazing adults with his mathematical |
+prowess at a young age in the way Mozart as a child wowed audiences |
+with his mastery of music. One account of Gauss has him discovering |
+
+an error in his father’s payroll calculations at the age of three. Another
+story recounts how one of Gauss’s elementary school teachers attempted |
+
+to occupy students in class by having them compute the sum of the inte-
+
+gers from 1 to 100. Gauss immediately wrote down the sum, 5050, having
+
+recognized a convenient pairing of the terms:
+
+142434+4+4-+) +97+98 +99 +100
+= (1 + 100) + (2 + 99) + (3 + 98) + (4+ 97) +--+ + (50451)
+= 101 +101 +101 + 101 +--+ +101 |
+= 50(101) = 5050,
+
+Expanding on Gauss’s clever work, we now derive a formula for an arithmetic series given its first
+term, last term, and total number of terms.
+
+Extra! / mean the word proof not in the sense of the lawyers, who set two half proofs equal to a whole
+
+eure one, but in the sense of a mathematician, where half proof equals nothing, and it is demanded for
+proof that every doubt becomes impossible,
+
+— Carl Gauss
+
+293
+
+--- Printed page 294 | Source PDF page 313 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+‘Problem 10.8: Consider an arithmetic series with n terms whose first term is a and whose last term
+is b:
+| a+(a+d) +(a+2d) +-+++(b- 2d) +(b-d) +b.
+(a) Find a formula for the series (that is, a formula for the sum of all the terms) in terms of a, b,
+and n.
+
+(b) Compute the average of the terms in the series.
+
+Solution for Problem 10.8:
+
+(a) Inspired by the creativity of Gauss, we write the series both forward and backward. If S is the
+sum of the series, then
+
+S=a+(at+d)+(a+2d) +--+ +(b-2d)+(b-d) +b,
+S=b+(b—d)+(b-2d)+--- + (at+2d)+(at+d)+a.
+
+Instead of trying to sum across in each row, we add the equations by adding the terms in each
+column to get
+
+2S =(at+b)+(atb)+(atb)+--+(a+b)+(a+b)+(@+D).
+There are n terms in each of the series we just added, so the sum consists of n instances of a + b.
+Therefore, we have 2S = n(a + b). Dividing this equation by 2, we have S = n(a + b)/2.
+n(a +b) naa+b). a+b
+=> in i
+
+(b) Since the sum of all n terms is , their average is
+
+o
+In Problem 10.8 we proved the following highly useful fact:
+
+Important: The average of the terms in an arithmetic sequence is equal to the average |
+Y of the first and last terms of the sequence.
+
+Therefore, we see that:
+
+Important: The sum of the terms in an arithmetic sequence equals the product of |
+| Y the number of terms and the average of the first and last terms.
+
+Problem 10.9; Compute the sum of the arithmetic series 5 + 11 + 17 + 23 + 29 +:
+
+++ +107,
+
+Solution for Problem 10.9: We have the first and last terms, so all we need is the number of terms to sum
+the series. We first note that the common difference of the series is 11-5 = 6, So, we take (107—5)/6 = 17
+
+steps of 6 going from 5 to 107, Therefore, there are 18 terms in the series—the first term plus one for
+each step.
+
+WARNING!! The term that is k terms after the 1" term of a sequence is the (k + 1)
+“~ ____ term of the sequence, not the k'" term.
+
+—
+
+294
+
+--- Printed page 295 | Source PDF page 314 ---
+
+10.2. ARITHMETIC SERIES
+
+The average of the first and the last terms is (5 + 107)/2 = 112/2 = 56. This is also the average of all
+the terms, so the sum of the arithmetic series is 18 - 56 = 1008. O
+
+‘Concept: While we often use the sum of a group of numbers to compute their |
+O==s average, we can also use the average of a group of numbers to compute
+| their sum.
+
+_ annaencnoenecnenmnnpuntens am — a |
+
+Problem 10.10: Finda formula for the sum of the terms in an n-term arithmetic series with first term
+aand common difference d.
+
+Solution for Problem 10.10: The first term of the arithmetic series is a and the last term is a + (n — 1)d. The
+average of these terms, which is also the average of all the terms in the series, is
+
+at [a+(n—-1)d] _ 2+(n—1)d
+
+2 2
+Therefore, we find
+‘Important: The sum of an n-term arithmetic series with first term a and common |
+difference d is |
+| Y sea n(2a + (n — 1)d)
+2 r wll
+
+Don’t bother memorizing this formula. It’s just another way of expressing the fact that the sum of an
+arithmetic series is the product of the number of terms in the series and the average of the first and last
+terms. 0
+
+The simple formula mea ee is much easier to work with than the equivalent series
+
+a+(at+d)+(a+2d)+---+(a+(n—-1)d).
+
+We call this simple formula a closed form for the series. A closed form is basically an expression that
+doesn’t involve a summation with “---” or some other repeated operation.
+
+Problem 10.11: The pages of a book are numbered 1 through n. When the page numbers of the book
+are added, one of the page numbers was mistakenly added twice, resulting in the incorrect sum of
+1966. What was the number of the page that was added twice? (Source: AIME)
+
+Solution for Problem 10.11: The sum of the page numbers in the book is 1+2+:--+n. This is an arithmetic
+series with first term 1, last term n, and n terms, so its sum is
+
+Important:
+
+| VY | 14249441 MEAD
+
+But one page was added twice to get our sum of 1986, Suppose page k was added twice, so we
+
+have “tt)) +k = 1986, Solving for k gives us k = 1986 - ““t). We don’t know n, but we do know that
+1 sk <n, because k is a page number of the book. So, now we can simply guess values of n, evaluate
+
+1986 — ee and see if this expression gives us a positive integer from 1 to n.
+
+295
+
+--- Printed page 296 | Source PDF page 315 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+Concept: Don’t overlook trial and error as a problem-solving strategy. Some prob-
+C3 lems are most easily solved by guessing solutions and checking if they |
+work, oo eS
+
+Letting n = 60 gives 1986 — aD = 156, so we need a larger value of n. Letting n = 61 gives k
+n = 62 gives k = 33, and n = 63 gives k = -30. Larger values of n give negative values of k, and va a
+of n smaller than 60 give values of k larger than 60. So, the only value of n that gives a value of k from
+to n isn = 62, which gives k = 33, the number of the page that was added twice. 0
+
+Notice that in our solution, we used trial and error to find a value of n that solves the problem, and
+we also explained why no other values of n work. The latter step is very important, as our next problem
+exhibits.
+
+Problem 10.12: Find all integers k such that 46 + 44 +42 +--- +k = 510. f
+Solution for Problem 10.12: A complete understanding of arithmetic series helps us avoid mistakes like
+the following:
+
+Bogus Solution: We start with 46 +44, then keep adding successive terms until we |
+pia havea sum of 510. We eventually find that 46+44+42+---+16+14 = |
+___510, so we know thatk=14. _ {
+
+While k = 14 is a solution to the problem, it’s not the only one!
+
+WARNING!! _ If you must find all possible solutions to a given problem, simply find-
+
+ing one solution isn’t enough. You must not only find the solutions to
+the problem, but you must also show that these are the only solutions.
+Using “trial and error” or “guess and check” isn’t enough to do the
+datter—you might overlooka solution,“ ne
+
+We'll use an algebraic approach to the problem to make sure we find all possible solutions. We
+
+take (k ~ 46)/(~2) steps of size -2 in going from 46 down to k, so the number of terms in the series
+464+44+42+-+--+kis
+k- 46 48 -—k
+
+—- +1=——
+
+-2 2
+
+The average of these terms is weil
+
+7 60 their sum is
+
+48-k 46+k 2208+ 2k-K
+
+2 2 4
+This sum must be 510, so we have
+mit kK = 510,
+
+Rearranging this equation gives k* -2k-168 = 0, and solving this quadratic gives us k = 14 and k = -12
+as solutions. Notice how these two solutions are related. The series for k = —12 equals the series for
+
+296
+
+--- Printed page 297 | Source PDF page 316 ---
+
+10.2. ARITHMETIC SERIES
+
+k = 14 plus the sum 12 + 10 +--+ +(-10) + (12). This latter sum obviously equals 0, since each nonzero
+term is canceled by its opposite. 0
+
+Problem 10.13: Find the value of az + ay + a6 + +++ + dog if a1, 42, a3, ... is an arithmetic progression
+with common difference 1, and a; + a2 + a3 + +++ + agg = 137. (Source: AIME)
+
+Solution for Problem 10.13: Solution 1: Write everything in terms of a;. Because we know the common
+difference of the arithmetic sequence, we can write the left side of the given equation entirely in terms
+of a;. Specifically, we have az = a; + 1, a3 = a, + 2, a4 = a; +3, and so on, so our equation is
+
+ay + (a, +1) + (@) +2) +++ + (1 +97) = 137.
+Concept: We can often tackle problems involving arithmetic series by writing all the |
+O= given information in terms of the first term, the common difference, and |
+the number of terms in the series.
+
+There are 98 terms, and the sum of the first 97 positive integers is 97(98)/2 = 4753, so we find that
+98a; + 4753 = 137. This gives us a; = —2308/49. Therefore, the series a2 + a4 + ag +--+ + dog has first term
+a2 = a, + 1 = —2259/49, common difference 2, and 49 terms, so its sum is
+
+49(2a2 + (48)(2)) _ o
+2
+There’s a Jot of computation in this solution, and a lot of ways to make careless arithmetic mistakes.
+As soon as we saw that a; is a pretty ugly fraction, we might instead take a few minutes to look for a
+simpler solution.
+
+‘Concept: Before wading through excessive computation or algebraic manipulation
+©==s3 _ ina problem, look for ways to solve the problem more creatively.
+
+Solution 2: Clever manipulation. We have the sum of one arithmetic series and we want to find the
+sum of a related series. Instead of finding a1, we look for a way to use the relationship between these
+two series to manipulate the series we know into the one we want. To form the series we want, we must
+eliminate all the odd-numbered terms from a + @2 +3 ++**+€9g. Each odd-numbered term in the series
+is 1 less than the next even-numbered term, so we have
+
+137 = ay + a2 +5 +++ Mog
+= (a2 — 1) + a2 + (4g — 1) + ag + +++ + (og — 1) + og
+= (2a2 ~ 1) + (2a4 — 1) + +++ + (2a0g — 1)
+= 2(az + dg +++ + og) — 49.
+
+We now have a nice equation, 2(az + ag + a6 + +++ + og) — 49 = 137, Adding 49 to both sides and dividing
+by 2, we see that az + a4 + ag + +++ + aog = 93, O
+
+Notice that we didn’t solve for any variable in our second solution,
+
+297
+
+--- Printed page 298 | Source PDF page 317 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+Concept: Algebraic relationships between sequences and series can help us compute
+some series without evaluating any of the terms in the series.
+
+10.2.1 Find the sum of the arithmetic series 639 + 631 + 623 + --- + (—97).
+
+10.2.2 Mrs. White has 13 grandchildren. If the youngest is 5 years old and they are spaced 2 years
+apart, what is the sum of the ages of all of Mrs. White’s grandchildren?
+
+10.2.3 Let n be a positive integer.
+
+(a) Find the sum of the n smallest positive odd integers.
+(b) Find the sum of the n smallest positive odd integers greater than 100.
+
+10.2.4 Leta and b be positive integers with a < b. Find the sum of the positive integers from a to b,
+including a and b, in terms of a and b.
+
+10.2.5 Let aj, a2, ..., and bj, by, ... be arithmetic progressions such that a, = 25, b = 75, and
+490 + biog = 100. Find the sum of the first 100 terms of the progression a) + 1, a2 + bz, .... (Source:
+AHSME)
+
+10.2.6 For every n, the sum of the first n terms of a certain arithmetic progression is 2n + 3n’. Finda
+formula for the n"" term in the progression. (Source: AHSME)
+
+10.2.7 Ifthe sum of the first 3n positive integers is 150 more than the sum of the first n positive integers,
+then find the sum of the first 4n positive integers. (Source: AHSME)
+
+10.2.8% In a certain arithmetic progression, the ratio of the sum of the first r terms to the sum of the
+first s terms is r”/s? for any r and s, Find the ratio of the 8" term to the 23 term. (Source: ARML)
+
+10.3 Geometric Sequences
+
+—
+
+Definition: A geometric sequence is a sequence for which there exists a constant r such that each
+
+term (except for the first term) is r times the previous term, This constant r is called the common
+ratio of the sequence,
+
+For example,
+1,3,9, 27,81, 243
+
+is a geometric sequence, because each term is 3 times the previous term, Geometric sequences are also
+known as geometric progressions,
+
+= -
+
+Problem 10.14: The first term of a geometric sequence is a, and the common ratio of the sequence is r|
+Find the n" term of the sequence in terms of a, r, and n,
+
+298
+
+--- Printed page 299 | Source PDF page 318 ---
+
+10.3, GEOMETRIC SEQUENCES
+
+Problem 10.15: The first term of a geometric sequence of positive numbers is 12, and the fourth term
+is 24.
+
+(a) Find the common ratio of the geometric sequence.
+(b) Find a formula for the n'" term of the geometric sequence.
+
+(c) Find the 10" term of the geometric sequence.
+
+Problem 10.16: The geometric mean of n positive numbers is the n'" root of the product of the
+numbers. Let a be the first term of a geometric sequence with n terms, and let r be the common ratio
+of the sequence. Show that if a and r are positive, the geometric mean of the terms in the sequence is
+equal to the geometric mean of the first term and the last term.
+
+Problem 10.17: Suppose x, y,2 is a geometric sequence with common ratio r and x # y. If x, 2y, 3z is
+an arithmetic sequence, find the value of r. (Source: AHSME)
+
+Problem 10.18: Prove that if a, b, c, and d are four consecutive terms in a geometric sequence, then
+
+(b-c)? +(c-a)? +(d-b)? = (a-d)*.
+
+(Source: CEMC)
+
+|Problem 10.14: The first term of - geometric sequence is a, and the common ratio of the sequence
+lis r. Find the n‘* term of the sequence in terms of a, r, and n.
+
+SENSO
+
+Solution for Problem 10.14: The first term of the geometric sequence is a. The second is ar. The third is
+ar’, In general, we get the n'" term of the sequence by multiplying the first term of the sequence by ra
+total of n — 1 times, so the n term is ar"!. 0
+
+‘Important: If a geometric sequence has first term @ and common ratio r, then the n** |
+Y term of the sequence is equal to ar"“!. |
+
+Problem 10.15: The first term of a geometric sequence of positive numbers is 12, and the fourth term
+is 24. Find the 10" term of the geometric sequence.
+
+Solution for Problem 10.15: Solution 1: Find the common ratio. Let r be the common ratio. We multiply the
+first term by r three times to get the fourth term, so 12r° = 24. Dividing by 12 and taking the cube root
+of both sides, we find that r = */2 is the common ratio of the sequence. The tenth term of the sequence
+is therefore 12 - (4/2)!0-1 = 12. (21/3)9 = 12.23 = 96.
+
+Solution 2: Think about it! Rather than finding the common ratio, we notice that in addition to
+multiplying by the common ratio three times to get from the first term to the fourth, we also multiply by
+the common ratio three times to get from the fourth term to the seventh, and to get from the seventh term
+to the tenth. Since multiplying 12 by the common ratio three times gives us 24, the result of multiplying
+
+299
+
+--- Printed page 300 | Source PDF page 319 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+a number by the common ratio three times is doubling the number. So, the seventh term of the sequence
+
+is 24(2) = 48 and the tenth term is 48(2) = 96. 0
+In Section 10.2, we saw that the average of all the terms in an arithmetic sequence equals the average
+of the first and last term. Is there a similar relationship for the terms in a geometric sequence?
+
+—
+
+Problem 10.16: The geometric mean of n positive numbers is the n® root of the product of the
+‘numbers. Prove that for any finite geometric sequence of positive numbers, the geometric mean of
+
+the terms in the sequence is equal to the geometric mean of the first term and the last term.
+
+Solution for Problem 10.16: Let n be the number of terms of a geometric sequence with first term a and
+common ratio r. The last term of this sequence is ar""!, so the geometric mean of the first and last terms
+
+is
+Va-artl = Vaeyn-l = alt V/?,
+
+The geometric mean of all n terms is
+
+Sfa(ar)(ar2) ++ (art) = Van -1ie2+-+0D]
+= Vqr. pn-1n/2
+
+= gy(t-1)/2,
+
+which matches our expression for the geometric mean of the first and last terms of the sequence. 0
+
+‘Problem 10.17: Suppose x, y,z is a geometric sequence with common ratio r and x # y. If x,2y,3z is
+an arithmetic sequence, find the value of r. (Source: AHSME)
+
+Solution for Problem 10.17: We can start by reducing the number of variables we have to deal with. From
+our geometric sequence, we know that y = rx and z = rx. Now that we can write y and z in terms of r
+and x, we can write our arithmetic sequence in terms of just x and r. So, we know that x, 2rx, and 3r°x
+
+are in arithmetic progression, which gives us
+2rx — x = 3r°x — Qrx,
+Rearranging this equation gives us 3r2x — 4rx + x = 0. Factoring this equation gives
+x(r - 1)(3r-1) =0.
+
+We cannot have x = 0 orr = 1, since both of these give us x = y, which is forbidden in the problem
+statement. This leaves us with r = 1/3 as the only possible value of r. 0
+
+Problem 10,18; Prove that if a, b,c, and d are four consecutive terms in a geometric sequence, then
+(b-c)* + (ca)? + (d - by? = (ad,
+
+| (Source: CEMC)
+
+300
+
+--- Printed page 301 | Source PDF page 320 ---
+
+10.3. GEOMETRIC SEQUENCES
+
+Solution for Problem 10.18: Let r be the common ratio of the geometric sequence, so that b = ar, c = ar’,
+and d = ar*. Then, on the left side of the relationship we must prove, we have
+(b —c)? + (c—a)* + d—b)? = (ar — ar’)? + (ar? — a)? + (ar - ar?
+= 0 (1-1? +a? - 1)? +0 (7? - 17
+= a (8 - 27° +7) + (4 - 2° +1) + (° - 274 +7)
+= a?(r° — 2° +1)
+= @(r - 1).
+
+Over on the right side of the desired equation, we have (a - d)* = (a - ar®)? = a2(1 - 3)? = a2(r - 1), so
+we see that (b — c)? + (c—a)* + (d—b)? = (a—d)*.0
+Concept: Many problems involving geometric sequences can be tackled by writing
+/O=== | the sequence in terms of the sequence’s first term and its common ratio. |
+
+10.3.1 The second term in a geometric sequence of positive numbers is 6 and the sixth term is 3.
+
+(a) Find the common ratio of the sequence.
+
+(b) Find a formula for the m' term of the sequence.
+
+(c) Find the value of a if the 1977" term of the sequence is 3.
+10.3.2 The Steering Committee of the EmailTag Club sends a message to all the members of the club
+as follows: On Day 1, each member of the Steering Committee emails three other people in the club. On
+each subsequent day, each person who received an email the day before emails three other people in the
+
+club. If no one ever gets two copies of the email on the same day, and there are 972 more emails on Day
+5 than on Day 4, then how many people are on the Steering Committee?
+
+10.3.3. A sequence of three real numbers forms an arithmetic progression with a first term of 9. If 2 is
+added to the second term and 20 is added to the third term, the three resulting numbers form a geometric
+
+progression. What is the smallest possible value for the third term in the geometric progression? (Source:
+AMC 12)
+
+10.3.4
+
+(a) Show that nonzero numbers x, y, and z are in geometric progression if and only if y? = xz.
+
+(b) Is it true that nonzero numbers x, y and z are in geometric progression if and only if y = ¥xz?
+10.3.5 The roots of 2x? — 19x? + kx — 54 = 0 are in geometric progression for some constant k. Find k.
+
+10,3.6% The sum of three consecutive terms in a geometric sequence is 39, and the sum of their squares
+is 741, Find the three terms. Hints; 51
+
+Extra! Great things are not done by impulse, but by a series of small things brought together.
++ a my ~ Vincent van Gogh
+
+301
+
+--- Printed page 302 | Source PDF page 321 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+10.4 Geometric Series
+
+[ Definition: The sum of the numbers in a geometric sequence is called a geometric series. |
+
+For example, the series 4 + 8 + 16 + 32 + 64 is a geometric series. In this section, we will also work
+with infinite geometric series, which are geometric series with ininitely many terms. For example, the
+infinite geometric series that starts with 1 and has common ratio 3 is
+
+Lepdigr igen
+2 4 8
+
+where the “.--” indicates that the series continues infinitely.
+
+_Proviems
+Problem 10.19: In this problem, we evaluate the sum S = a+ar+ar?+--
+of a, r, and n.
+
+(a) By what expression can we multiply our expression for S to produce another series that has
+many terms in common with S?
+
+-+ar""|, where r # 1, in terms
+
+(b) Compute S$ in terms of a, r, and n.
+
+(c) Explain the relationship between your result from (b) and a factoring method we've discussed
+in a previous chapter.
+
+Problem 10.20: Note that 3° = 6561. Compute the geometric series 1+ 3 + 9 +27 +--+ + 2187,
+
+Problem 10.21: Write the following expression as a single polynomial:
+
+(Pete eh +P +h +P +1)
+H04 +1
+
+(Source: Mandelbrot)
+
+Problem 10.22: In this problem we learn how to evaluate the infinite geometric series
+
+a
+
+2 4 8 16
+1 #1 #4 1
+We start by lettin Sint ‘ip ome
+y g a tt et +: +o
+
+(a) Explain why S$ cannot be ree than 1,
+
+(b) By what number can we multiply S to create another series that has nearly all of its terms in
+common with $?
+
+(c) Use part (b) to explain why $=1- ms
+(d) Evaluate S for n = 5,n = 10, and n = 20, (Yes you can use a calculator!)
+
+1171 4
+(e) Use parts (c) and (d) to explain why -+—444 4,4... —.
+P Pp. NW tat gt gt 1,
+
+302
+
+--- Printed page 303 | Source PDF page 322 ---
+
+10.4. GEOMETRIC SERIES
+
+Problem 10.23: Find a formula for the sum of an infinite geometric series with first term a and common
+ratio r, where |r| < 1. Why must we have the |r| < 1 restriction?
+
+8 16 32
+Problem 10.24: Evaluate the sum 4 — 3 + 9° tees,
+
+Problem 10.25: Find all infinite geometric series that have 4 as the second term and a sum of 18.
+
+Problem 10.26: The sum of the geometric series a+ar+ar? +ar° +--- is 15, and the sum of the geometric
+series a + ar? +ar4 +ar° +--- is 9. Find the sum of the geometric series a + ar? + ar® + ar? +---.
+
+Problem 10.27: Let P be the product of n numbers in geometric progression, S their sum, and S’ the
+sum of their reciprocals. In this problem, we find P in terms of S, S’, and n. (Source: AHSME)
+
+(a) Let the first term of the progression be a and the common ratio be r. Find P, S, and S’ in terms
+of a, r, and n.
+
+(b) Combine your expressions from part (a) to write P in terms of S and S’.
+
+Problem 10.19: Find the sum of the geometric series a + ar + ar? + --- + ar""!, where r # 1, in terms
+of a,r, and n. |
+a -
+
+Solution for Problem 10.19: We set the series equal to S, hoping to perform a manipulation similar to the
+one we used to find a formula for arithmetic series:
+
+S=atart+ar+---+ar™!,
+
+We can’t simply write this series backwards and add it to the original series to get our answer. However,
+if we multiply this series by r, we create another series that has many terms in common with S:
+
+iS = ar + art + eee & arth o$ art,
+S =a + ar + ar + + + ap),
+
+Subtracting the second equation from the first cancels most of the terms and leaves
+r§ —S =ar"—-a,
+
+80 S(r- 1) = a(r" — 1). Dividing by r —1 gives us our formula, S = a(r" — 1)/(r - 1). To avoid dividing
+by 0, we must note that we cannot have r = 1, If we have an n-term geometric series in which r = 1, the
+series simply consists of n copies of the first term. So, if we call the first term a, the sum is just an,
+
+Important: A geometric series with n terms, first term a, and common ratio r (with |
+
+r#1)hassum
+a(r" — 1)
+
+r-1
+
+303
+
+--- Printed page 304 | Source PDF page 323 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+We might also have found this formula by factoring @ out of the whole series:
+ar gar as tar eartacar t+ rte tP art),
+
+We recognize r”-! 4 p24... 492 4941s one of the factors of r” — 1:
+Pape(r-Ir tert ttre).
+
+Dividing both sides by r - 1 gives r""! gr tae ttre] = (7 —1)/(r- 1), 80 we have
+a(r" - 1)
+
+arg gree tar gartacar tr tte tre) = a
+
+0
+
+Problem 10.20: Note that 3° = 6561. Compute the geometric series 1 + 3 +9 +27 +-+- + 2187.
+
+Solution for Problem 10.20: We simply apply the formula we just found: 1 + 31434 +---437 = ei
+
+6561 - 1
+2
+
+Problem 10.21: Write the following expression as a single polynomial:
+
+= 3280. O
+
+(P4441)? +1 +1%+P +1)
+104 +1 ;
+
+(Source: Mandelbrot)
+
+Solulion for Problem 10.21: We could multiply out the numerator and wade through long division
+of the product by the denominator. But each factor is a geometric series, so maybe we can use our
+understanding of geometric series to avoid long division. Writing #? +t + 1 as 1+t + f?, we recognize it
+a$ a geometric series with first term 1 and common ratio t, so we have
+1(P-1) 8-1
+
+t-1 t=1'
+You might also have recognized this relationship by noting that ¢? + ¢ + 1 is a factor of f° - 1.
+
+Similarly, the series 1 + f+ 1° + #9 + #!? is geometric with first term 1 and common ratio #, and the
+series 1 + #° + f° is geometric with first term 1 and common ratio f°. So, we have
+
+«ps 1((f8)> - 1) 7 p51
+B-1 B-1'
+4 flo = 1((1°)3 - 1) a p54
+fp—1 p—1"
+
+1+t+P=
+
+1+P ++
+
+1+6
+
+We Bee a lot of common factors among our new expressions. So, we expect we can do a lot of
+cancellation:
+
+(P+ t+ Irs P+ t+ +1) _ uel (B — 1)(¢!5 - 1)(t5 — 1)
+
+110 4 5 44 By)
+ft (5 — 1)(t — 1)(8 - 1)
+P-1 (t-1/44P42
+=o! Me TPAD tae Peter,
+
+304
+
+--- Printed page 305 | Source PDF page 324 ---
+
+10.4. GEOMETRIC SERIES
+
+Note that if f = 1, we have division by 0 in many steps of this solution. So, our solution only shows that
+the original expression equals f* + f° + (? + t+ if t #1. We take care of the case t = 1 by noting that
+when t = 1, the original expression equals (3)(5)/3 = 5, and f4 + P +f? + +1 =5. Therefore, the original
+expression does indeed equal (44+24f+t+1whent =1,as well. Oo
+
+| Concept: When x # Oand x # y, the factorization |
+| : x = yl = (x— yx tx yt xy? +t xy? + yl)
+
+is the same as the relationship found by summing the geometric series |
+with first term x"~! and common ratio y/x:
+
+xh tty 4 xy ye ey 2g yl =
+x
+
+x4
+" y-x x-y |
+
+—-
+
+We most frequently use this relationship when confronted with a polynomial that is a geometric
+series, such as (2 +¢+ 1, 9+ +1, or #24194 1642 +1.
+
+Some geometric series never end. These are called infinite geometric series. Despite the fact that
+these series are infinite, we can still find the sum of some of them.
+- 1
+
+lProblem 10.22: Evaluate the infinite geometric series ; + ; te Hie
+
+Solution for Problem 10.22: We can view our series as starting from 0 on the number line, and taking
+steps to the right of length 3, then }, then 4, and so on. Our first step, 4, takes us half the distance from
+0 to 1. We are therefore 5 away from 1. The next step, }, takes us half the distance from } to 1. We're
+then at 3, which is still } from 1. The next step, }, covers half the distance from ? to 1. Continuing in
+this way, each step halves our distance from 1.
+
+Since each step just halves our distance from 1, it appears that we never quite get to 1 and we certainly
+can’t get beyond it,
+
+It appears that the series
+
+305
+
+--- Printed page 306 | Source PDF page 325 ---
+
+CHAPTER 10, SEQUENCES AND SERIES
+
+never quite gets to 1, But what number does it equal?
+To answer that question, we start with something that we know how to deal with: a finite geometric
+
+series.
+
+| Concept: When stuck on a problem, compare it to a similar problem you know how
+
+C-) to solve. Wage sei
+
+Suppose we instead try to find an expression for the sum
+
+111 «41 1 1
+= tte totet+oeta.
+Saat at gtigt + meat mn
+This is a finite geometric series with first term i, common ratio b and n terms, so we can use our earlier
+
+formula to find a closed form for it:
+(3) -1) _3(@)-1) |
+
+Nr
+NI
+
+= =l]-—
+
+1 -4 an
+
+S(n) =
+
+Ne
+
+Now, we can easily evaluate S(n) for different values of n. A few such values are shown in the table
+
+below. (The last two are approximations.)
+n | S(n)
+1 | 0.5
+
+5 | 0.96875
+10 | 0.9990234
+20 | 0.9999990
+
+We see that the larger n gets, the closer S(n) gets to 1. Let’s see why. Since
+
+1
+S(n) =1- =,
+
+the value of S(n) cannot ever be larger than 1. However, the value of i gets closer to 0 as n gets larger,
+so S(n) will get closer to 1 as n gets larger.
+
+If “n is infinite,” meaning our series never stops, we have our original infinite series,
+
+Lid,
+274787
+
+ioetoret when “n is infinite,” the value of 4 is 0, 80 $(n) = 1- mn equals 1 when nis infinite. Therefore,
+we have
+
+This explanation omits several details about exactly what we mean by “n is infinite,” but it should
+give you an intuitive understanding why our infinite series has a finite sum.
+
+306
+
+--- Printed page 307 | Source PDF page 326 ---
+
+10.4. GEOMETRIC SERIES
+
+‘Sidenote: The details we omitted are some of the beginning steps of calculus. You'll
+learn much more about these details later when you study the mathematical
+concept of a limit.
+
+Once we know our infinite series has a finite sum, we can find that sum even more quickly using the
+same manipulation we used in Problem 10.19.
+
+Let our infinite geometric series equal T. We multiply T by 1/2, producing a series that has all of its
+terms in common with T:
+
+NID 4
+Ble oRTe
+
+Cle Clr
+
+Subtracting the second equation from the first gives 5 = i. All the other terms cancel! Therefore, T = 1.
+a)
+
+A key step in our investigation of this infinite series was looking at sums of a finite number of —:
+“. the — Tee oe a just part of a series are referred to as partial anbee. For example, 2 st }
+
+4/
+44142, and}+4+}+ % are all partial sums of the infinite geometric series } + } + j +
+
+‘Concept: We can often learn more about an infinite series by investigating partial |
+O= sums of the se series.
+
+Let's find a formula for computing the sum of an infinite geometric series.
+
+‘Problem 10.23: Find a formula for the sum of an infinite geometric series with first term a a and
+common ratio r, where Ir < 1 be must we ehave the |r| < 1 restriction?
+
+Bj TOSS AULA AO
+
+Solution for Problem 10.23: The series we wish to evaluate is
+at+art+ar+ar+s,
+We use our previous problem as a guide, and let T(n) be the finite series
+T(n) =a+ar+ar tar +++ tar,
+
+This finite geometric series has first term a, common ratio r, and n terms, so we can use our formula for
+the sum of a finite geometric series to give
+
+ar" -a ar" a
+i= fl 1 fa
+
+As we did before, we evaluate the infinite series by thinking about what happens to T(r) when n is
+infinite, If |r| < 1, then r" becomes 0 when n is infinite, This is true no matter how close to 1 that r is.
+
+307
+
+--- Printed page 308 | Source PDF page 327 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+(Grab your calculator and calculate 0.999100) So, when |r| < 1 and n is infinite, the term ar" /(r-1)
+
+a
+
+1-r
+
+equals 0, and we have
+
+| l
+a
+
+aan ar + ar +++ = —
+
+—
+
+If r = 1, then our infinite series is just a+ a@+a+-+++, which we clearly cannot evaluate. If r > 1, then
+r" just gets bigger and bigger as n gets larger, so T(n) either keeps getting bigger (if a > 0) or it oe
+getting smaller (if a < 0). In either case, we say that the series diverges, and it does not have a finite
+
+sum.
+
+Sidenote: If r = -1, we have a different problem. Then, our infinite series is
+By a-ata-ata-at+a-at:::.
+
+{
+After 2 terms, the sum is 0, but after 3 terms, the sum is a. After 4 terms,
+the sum is 0 again, and after 5 terms, the sum is a. So, if the series has an
+even number of terms, then the sum is 0. If the sum has an odd number of |
+terms, then the sum is a. But our infinite series doesn’t have an even or an |
+
+odd number of terms.
+It turns out that there is no way to define what the sum of this series is,
+
+and we call such a series an indeterminate series.
+
+If r < -1, then we have similar problems. As we add more and more |
+terms of the series, the sum goes back and forth from being much less than
+0 to being much greater than 0. Therefore, we can’t even say whether or
+
+not the sum is negative or positive, so we certainly can’t evaluate it.
+
+—
+
+Once we know that an infinite series does have a sum, we could also use the shortcut we used in our
+last solution to Problem 10.19. We let our infinite series equal S:
+
+S=atart+ar+art---.
+
+We multiply this equation by r to produce a series that has all of its terms in common with S:
+
+S = a4 + ar + ar + -,
+rS = ar + ar? +
+
+We then subtract, forcing nearly all the terms on the right to cancel and leaving
+S-rS=a,
+Factoring out $ and dividing by 1 —r gives us:
+
+Important; The sum of an infinite geometric series with first term a and common|
+
+VY ratio r, where |r| < 1, is
+a }
+
+| l-r
+
+308
+
+--- Printed page 309 | Source PDF page 328 ---
+
+10.4, GEOMETRIC SERIES
+
+Concept: While the formula for an infinite geometric series is very handy, pay more
+O=s3 attention to the method we used to derive it. We'll use this method again, |
+and you can always use it to rederive the formula if you forget it.
+
+As we saw earlier, we must include the restriction |r| < 1 because otherwise the geometric series
+cannot be evaluated. An infinite series that we can evaluate is called convergent, and we say that such a
+series converges. On the other hand, an infinite series that doesn’t converge, such as 1+2+4+8+16+--:,
+is called divergent, or is said to diverge. 0
+
+Let’s try out our new formula.
+
+Problem 10.24: Evaluate the sum 4 - ; + . - Fe tere,
+
+Solution for Problem 10.24: We have an infinite geometric series with first term 4. The common ratio
+between the terms is the ratio of the second term to the first, or
+
+S
+
+3°
+We have an infinite geometric series with first term 4 and a common ratio with absolute value less than
+1, So we can use our formula to find that
+
+3° 9 27 ~1-(-3) FS
+
+Just as we drew a picture on page 305 for an infinite geometric series with a positive ratio, we illustrate
+below the addition of the first few terms of the geometric series with negative ratio from Problem 10.24.
+
+eS Ne Roe ge
+
+The first long dashed arrow on top represents the initial 4. Each subsequent dashed arrow represents
+adding another term in the series. For example, the term after the 4, which is -§, is the longest arrow on
+the bottom. As we add more and more terms, we'll continue to get closer and closer to . Each positive
+term we add makes our sum a little greater than 2, and each negative term we add makes our sum a
+little Jess than 42, In both cases, we get closer to #2 with each term we add.
+
+Problem 10.25: Find all infinite geometric series that have 4 as the second term and a sum of 18. {
+
+309
+
+--- Printed page 310 | Source PDF page 329 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+Solution for Problem 10.25: Let a be the first term of the series, and let r be the common ratio. Since the
+
+second term is 4. and the sum is 18, we have the system of equations
+4,
+18.
+
+ar
+
+|=
+i
+
+—
+
+oa
+
+iplyi i i =18- the first equation, we have a = 4/r.
+Multiplying the second equation by 1 - r gives us a = 18 — 18r. From ! uatior ‘
+We equate these two expressions for a to give 18-187 = 4, Rearranging this equation gives or ~9r+2 =0,
+from which we find the solutions r = 1/3 and r = 2/3. If r = 1/3, we have a = 12, so the series is
+
+12 bee
+tert
+
+If r = 2/3, then a = 4/r = 6, and our series is
+
+8 16
+6+4+ 3 + ry sella
+We can use our formula for the sum of an infinite geometric series to quickly confirm that each of these
+
+sums equals 18, as required. 0
+
+Problem 10.26: Ifa+ar+ar?+ar+---=15anda+ar +ar +ar°+-++= 9, then what is the sum of
+the geometric series a + ar? + ar® + ar? +--+?
+
+Solution for Problem 10.26: Both of the given series are infinite geometric series, one with common ratio
+r and the other with common ratio r*. Applying our formula for infinite geometric series to both series
+gives us
+
+a
+
+15,
+
+~
+
+a —
+1-r
+
+There are a variety of ways to solve this system of equations. Perhaps the most straightforward is to
+notice that we can factor the denominator of the left side in the second equation to give us
+
+9.
+
+a
+G+n-n-”
+
+We already know that a/(1 - r) = 15, so we have
+
+_ a _ a 1 =15 1
+(l+r)l-r)” l-r l+r 0° T4r'
+
+Solving 9 = 15/(1 +r) gives r = 2/3, From a/(1 -r) = 15, we find that a = 15(1 - r) = 5, so we have
+
+a 5 _ 135
+
+O+ar +P +4r +6 me ==,
+1-P ~T-@py 19
+
+310
+
+--- Printed page 311 | Source PDF page 330 ---
+
+10.4. GEOMETRIC SERIES.
+
+Problem 10.27; If P is the product of n numbers in geometric progression, S their sum, and 9’ the
+‘sum of their reciprocals, then find P in terms of S, S’, and n. (Source: AHSME)
+
+Solution for Problem 10.27: At first glance, it seems unlikely that there’s a simple relationship between P,
+S, §’, and n. To search for one, we take our usual approach for working with geometric sequences: We
+let the first term be a and the common ratio be r. Then, we write the quantities in the problem in terms
+ofa,r, and n. First, we take care of the product of the n terms:
+
+P=a-ar-ar++-ar" ar"),
+Since there are n terms, our product equals a” times all the r terms:
+
+P=a-ar- ar a ar . ar™} = qtplt2+3+-+(n-1) = ahyta-D/2,
+
+We also know how to write S in closed form:
+
+S=atartart+---t+ar t= ar),
+Writing S’ in closed form is a little trickier. We start with factoring:
+
+=—+— + Hee + =-
+a ar. arr ar" a
+
+oe ee epee eee |
+
+The series on the right is a geometric series with first term 1 and common ratio 1, so we have
+
+va Mratedened )=2()
+
+a r 2 yn-l i —]
+
+That's not too pretty, but after a little algebra, we can get the expression in a much nicer form:
+
+1M) dg) eo ) M4
+
+a 1_4 1-1 rr} a ~ arr — 1)"
+
+yn — pn-l
+
+Next, we write our expressions for P, S, and S’ all together, hoping we see some way to relate them:
+
+P= gt yr-I/2
+
+52 "=D
+r-1
+
+, a]
+
+le ar""\(r —1)°
+
+Our expression for P doesn’t have r" — 1 or r — 1, 80 we have to combine S and S’ in a way that cancels
+these, Fortunately, we see that dividing S by S’ (or vice versa) eliminates both r" — 1 and r— 1:
+
+Sal 1) ar 1) a MHD Hd a
+oy a 1 — ame ' i - = 1 _ = .
+§’ SETH r-1 rien] rol Pil
+
+314
+
+--- Printed page 312 | Source PDF page 331 ---
+
+CHAPTER 10, SEQUENCES AND SERIES
+
+Aha! We have S/S’ = ar" and P = a"'r("-1)/2, To get from a’r"“ to a"r"""/, we only have to raise
+the former to the n/2 power. So, we have
+
+(3) - (apy = atynn-1)/2 =P.
+We now have the desired (and surprising) relationship: P = (S/S’)"””.
+
+Seeing such a simple relationship, we check to see if we could have derived it by manipulating the
+series for S and S’.
+
+~ ay aa PRS ET mi
+Concept: If you derive a simple algebraic relationship after complex algebraic ma-
+CO=s3 _ nipulation, use the simple relationship as a guide to look for a simpler
+
+Now that we know what to look for, we start with S/S’:
+
+S _atartar+---+ar}
+
+o 1,1i,1,...421
+S rig a a mo
+
+_ aitre rte. tr")
+“4 i ore
+11+t444 +=)
+_ og ltrt rte $y
+=F Ply 2p ert]
+ya-t
+sar.
+
+Aha! Comparing this to P = a"r""-0)/2, we have P = (q2r"-1)"/2 = (S/S’)"?, as before. (Notice also that
+
+S/S’ = a-ar"™', which is the product of the first and last terms of the sequence. This also is a clue that
+there is a simple relationship between S/S’ and P.) 0
+
+YL tNcrcises ie
+10.4.1 Find the sum of each of the following series:
+(a) 2+84+32+---+2048
+(b) 54-18+6-2+4.--4 :
+
+(c)k 14+24+3464+94184---+729 + 1458
+
+243
+10.4.2 Sum each of the following infinite geometric series:
+i v2.1
+(a) aAtatat (c) Bi NRE be oF he
+(b) 192+144+108+-.-
+
+: 1.2.1.2
+10.4.3 Find the sum 7 4 na + Aa + a +++, (Source: AHSME)
+
+10.4.4 Find the value of x that satisfies the equation 1 + x +x2 +... = 4. (Source: Mandelbrot)
+312
+
+--- Printed page 313 | Source PDF page 332 ---
+
+10.5. SEQUENCE, SUMMATION, AND PRODUCT NOTATION.
+
+(a8 +a4 + 1)(a3 +a? +a+1) _
+
+a? +a+a3 +1 7
+10.4.6 The first term of a finite geometric series of real numbers is positive, and the sum of the series is
+negative. Show that the series has an even number of terms.
+
+yall
+
+10.4.5 Find all real values of a such that
+
+10.4.7 Note the following relationship between sums of powers of 5 and other powers of 5:
+
+51450= 6 6:100+25= 625=54
+527451450= 31 31-100+25= 3125=5°
+53 +5245! +50 = 156 156 - 100 + 25 = 15625 = 5°
+
+Explain the pattern and why it works.
+
+10.5 Sequence, Summation, and Product Notation
+
+We have special notations that allow us to write sequences, series, and products more compactly. We
+introduce these notations with a few examples. We start with sequences:
+
+{3n + 5)°_, = 8,11,14,17,20
+
+n=1
+
+(2* + 1)2, = 2,3,5,9,17,...
+
+In the first row, we write the sequence 8, 11, 14,17, 20 by enclosing the formula 3n + 5 in curly braces.
+The variable in our formula is a dummy variable, also called the index, that takes on the range of values
+indicated by the indices outside the braces to the right. The lower index represents the lower bound
+(starting point) for the dummy variable. The upper index represents the upper bound (endpoint) for the
+dummy variable. Note that these indices are not necessarily the same as the least and greatest numbers
+in the sequence.
+
+The second sequence is an infinite sequence, so we denote the upper bound of the dummy variable
+with the symbol for infinity: 00.
+
+Sometimes a sequence will be defined without indices. We should only write a sequence with braces
+without indices when it’s clear what the dummy variable is and at what value of the dummy variable
+we should start the sequence. For example, if we say that Fy = 0, Fy = 1, and Fy = Fn_) + Fn-2 for all
+n 2 2, we can then comfortably refer to the sequence {F,,), where it is implied that this refers to the
+infinite sequence Fo, F,, F2,....
+
+To express some series, we use the uppercase Greek letter £, which is called sigma. For example, we
+have
+
+10
+Y' 2n = 24446484 10412414 +16 +18 +20
+
+n=1
+
+en 11 1
+»: ~k Be IEE Si aary
+2 elvg ti+s*
+k=0
+
+We call this summation notation. Each £ symbol tells us to sum the sequence whose general formula
+immediately follows the sigma. Below each sigma is the starting point for the dummy variable in the
+
+313
+
+--- Printed page 314 | Source PDF page 333 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+sum, and above each sigma is the dummy variable’s upper bound. Note that the first sum is a finite
+
+arithmetic series and the second is an infinite geometric series.
+
+Finally, we use the uppercase Greek letter IT for products in much the same way we use ¥ for sums:
+
+7
+[]&+1=3-4:5-6-7°8
+k=2
+
+ppm 123,
+Lin+i 2 3 4
+
+You might notice the resemblance of IT to x. This isn’t a coincidence; IT is the uppercase version of the
+Greek letter pi, while 7 is the lowercase version. Just as with summation notation, the index below the pi
+represents the starting point of the dummy variable in the product while the number on top represents
+the endpoint.
+
+Series are extremely important in mathematics and most sciences (including, if not especially, com-
+puter science). You'll encounter L frequently, so it’s important to understand what it means and how to
+manipulate expressions involving it.
+
+f Proviems
+
+|Problem 10.28: Rewrite each of the following sequences, series, and products by expanding them
+term by term. You do not need to calculate the sums and products, but feel free to do so if you like.
+
+00 10
+(a) {7k+12)8 (c) nw (e) + (g) I]
+oa n=0 i=]
+8 0 i 9
+
+6) B=, = @ Yay = Y(-3) 0 [4
+k=l 3 n=1
+
+Problem 10.29: Write each of the following using sequence, summation, or product notation. Assume
+that each sequence or series in parts (a) through (f) is arithmetic or geometric in nature.
+
+(a) 4,-2,1,-$,4,-} (ec) 2-6+18-54+---+118098
+(b) ...,-10,-7,-4,-1,2,5,... (f) 3+0.9+0.27+0,081+-
+(c) 1434544101 (g) 4-3-2048
+
+eis tes 4a
+(d) 834+79+75+--++(-105) + (-109) (ht) Fe Pe
+
+Problem 10.30: In each of the following parts, state whether or not the two series are the same, and
+explain your answer,
+15
+
+21 16 17
+(a) )°3i and Gk + 15) () ).-3y and Ya)?
+i=2 j/=0
+
+ka-3 je-2
+(b) a and LaF (d) Los) and dios
+= in i=
+
+314
+
+--- Printed page 315 | Source PDF page 334 ---
+
+10.5. SEQUENCE, SUMMATION, AND PRODUCT NOTATION
+
+[Problem 10.31:
+
+12
+2i i :
+(a) Express the sum x ~~ a8 a summation in which the dummy variable ranges from 7 to 15.
+iad
+
+~
+(b) Express the sum be 0.1/ as a summation in which the dummy variable starts at —5.
+j=0
+
+[ 100
+
+Problem 10.32: Evaluate the summation VG j +7).
+j=l
+
+10 10
+Problem 10.33: Suppose 41, 42,...,@)9 and bj, b2,...,bj9 are numbers such that a, = 6and ,, b, = 13.
+k=1 k=l
+
+10
+Find YGa, = Ship i),
+k=1
+
+Problem 10.34: '
+
+(a) Find a closed form expression for » 2n. In other words, find a formula in terms of k that equals
+
+n=1
+
+k
+y. 2n for all integers k.
+
+n=)
+
+k
+(b) Find a closed form expression for »: 3:
+n=1
+
+k
+(c) Find a closed form expression for Yin + 3).
+
+n=1
+
+1+4*
+Be
+(a) Write the first five terms of the sum without adding the terms in each numerator.
+(b) Separate the sum into two sums that you can evaluate, and then compute these sums.
+
+Problem 10.35: Consider the sum :.
+k=0
+
+2 k
+(c) Compute 2, ] =
+—_ k=0 5
+
+an
+Problem 10.36; Find the polynomial f(x) such that }. Sf (k) = n? — 3n for all Positive integers 7.
+k=1
+
+a
+
+315
+
+--- Printed page 316 | Source PDF page 335 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+We begin by getting a little practice interpreting these new notations.
+
+Problem 10.28: Rewrite each of the following sequences, series, and products by expanding them
+term by term. (You do not need to calculate the sums and products.)
+
+.
+(a) (7k+12}8., © Ye ) )ix" () [Ii
+n=1 n=0 i=1
+8 :
+(b) (2"—nh,. (a) )y@k-1)
+k=1
+
+Solution for Problem 10.28:
+
+(a) To produce the terms in the sequence {7k + 13% os we evaluate 7k + 12 for each value of k from
+k=1tok =8. This gives us 19, 26, 33, 40, 47,54, 61, 68. Notice that this is an arithmetic sequence.
+
+(b) To produce the terms in the sequence {2” — HY ss we evaluate 2” — n for each value of n from n =2
+ton = 6. This gives us 2, 5, 12, 27, 58.
+6
+() Vi =19+2 43944 +59 +6%
+
+n=]
+
+8
+(d) Vi @k-1)=143454+749411 + 13+ 15. This is an arithmetic series.
+k=1
+
+(e) Vitalert2eeee., We might be tempted to simplify this by noting that it is an infinite
+n=0
+
+geometric series with first term 1 and common ratio x. However, we don’t know whether or not
+lx] < 1,s0 we don’t know if the sum converges to 1/(1—.x) or not. So, we must leave it as the sum
+shown.
+
+(f) Wehave
+Bal-Gh aah.
+LV") © V3) 73) 73
+This is an infinite geometric series with first term (-2/3)3 = -8/27 and common ratio —2/3, so its
+
+sum 1s -4 -h os
+“a F
+
+10
+(g) []i=1-2-3-4-5-6-7-8-9-10 = 101,
+i=]
+
+9
+n 12345678
+(h) Vlpraeipecs geet
+
+316
+
+--- Printed page 317 | Source PDF page 336 ---
+
+10.5. SEQUENCE, SUMMATION, AND PRODUCT NOTATION
+
+Now, let’s get a little practice writing sequences, series, and products using our new notation.
+
+Problem 10.29: | Write each of the following using sequence, ‘summation, or product notation.
+Assume that each sequence or series in parts (a) through (f) is arithmetic or geometric in nature.
+
+(a) 4,-2,1,-4,4,-} (e) 2-6+18-54+--- + 118098
+|b) ...,-10,-7,-4,-1,2,5,... 3 + 0.9 + 0.27 + 0.081 +::-
+
+(() 14345+--++101 ) 4.3.2..8
+
+(4) 834+79+75+--- + (-105) + (-109) 7 Bal. Had. a1... 1d
+Solution for Problem 10.29: If your answers don’t match the answers we come up with below, don’t
+panic! Your answers may still be correct, as we'll discuss shortly.
+
+(a) The first term is 4 and the common ratio is -1/2, so the general formula for each term is 4(-1/2)"".
+6
+
+n-1
+There are six terms, so we write the sequence as {4 (-3) } F
+n=1
+
+(b) There is no beginning or end to this arithmetic sequence. We do know that the common difference
+is 3. From this we could create any number of general formulas. We choose 3k + 2 here, but we
+could just as easily choose 3k — 1, 3k + 11, or any other that produces all the numbers that are two
+more than a multiple of 3. Using 3k + 2 as our formula, we can write the sequence as {3k + 2}/°__..
+
+(c) What's wrong with this solution:
+
+‘Bogus Solution: This series consists of the first 51 positive odd numbers. We can |
+
+pia write odd numbers as 2n + 1, and we want the first 51 positive odd |
+
+51 |
+}
+
+|
+| numbers, so we can write the series as Yen +1). |
+|
+
+n=]
+
+If we write out the sum represented by Vien +1), the first term is 2(1) +1 = 3, and the last term is
+
+n=1
+
+2(51) + 1 = 103. So, the resulting series is 3+5+7+---+103, not1+3+5+---+101. Our starting
+and ending values of the dummy variable are 1 too large! We can fix this by subtracting 1 from
+50
+
+each, so the sum can be written as Yen +1).
+
+n=0
+[WARNING!! Pay close attention to the starting and ending values of the dummy |
+vy variable when writing a series in summation notation. The easiest |
+
+way to make sure you have the correct values is to simply substitute |
+| them into the formula in your summation, The starting value should |
+| produce the first term of the sum, and the ending value should pro-
+
+fe duce the last term, | iS spe hk eee carey ttre thd BE
+
+We also could have noted that the common difference of this arithmetic series is 2, anda | general
+
+formula for each term is 1+ 2(n-1) = 2n—-1. Since 2n -1 = 101 when n = 51, our series consists of
+51
+
+the sum of 2n—-1 fromn = 1 ton = 51, which we write as Yien- 1), While this summation does not
+n=l
+
+— 317
+
+--- Printed page 318 | Source PDF page 337 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+50
+look the same as Yen +1), itis indeed the same series. Both represent thesum1+3+5+-+--+101,
+
+n=0
+
+(d) The common difference of this arithmetic series is -4, and a general formula for each term is
+
+83 - 4(n — 1) = 87 - 4n. Looking at the last term, we see that 87 — 4n = -109 when n = 49, so our
+49
+
+series consists of the sum of 87 - 4n from n = 1 to n = 49. We can write this sum as ye -4n),
+n=1
+
+(e) The common ratio of this geometric series is —3, and a general formula for each term is 2: (-3)"",
+
+(f)
+
+Since 2+ (-3)""! = 118098 = 2-3! when n = 11, the series is the sum of 2 - (-3)"~! as n goes from 1
+1
+
+to 11. We can write this sum as Ye -(-3)""").
+n=1
+
+The common ratio of this infinite geometric series is 0.3, and a general formula for each term is
+
+3(0.3)""1, We write the sum as Ve 3(0.3)"").
+n=]
+
+(g) As we did with the other parts, we look for a formula that generates each term. The denominator
+
+is two more than the numerator in each fraction, so each term can be written as n/(n + 2). As we
+let n go from n = 1 to n = 8 in n/(n + 2), we produce ail the terms in the product, so the product
+8
+
+n
+
+can be written as [| —".
+
+n=1
+
+(h) One formula that generates the terms in our product is pretty clearly (n? — 1)/(n? + 1). However,
+
+are
+
+we must be careful to note that our product does not start with n = 1. It starts instead with n = 2
+
+18 2
+and goes through n = 18, s0 we writeitas | | ~
+
+n=2
+
+You might have different answers from those above, but your answers might still be correct. Here
+a couple of reasons why you might have different answers:
+
+49
+
+* You used a different variable as your dummy variable. For example, the sum Yer — 4n) is the
+n=]
+
+49
+same as the sum y.e7 -4)j),
+jl
+
+¥ You used a different formula that produces the same sequence, sum, or product. For example,
+instead of using 2n - 1 to express each odd number in the sum 1+3+5+7+>++++ 101, you might
+use 2n + 1, However, if you do so, you must be careful about the bounds of the dummy variable
+If we use 2n + 1 to represent each term in the sum 1+3 +5 +++: + 101, then n goes from n = 0 to
+
+50 51 49
+n = 50,80 our sum is Yen +1), Notice that this is the same sum as Vien —1), and as y; (2n+3),
+
+n=0 n=l n=-]
+
+318
+
+--- Printed page 319 | Source PDF page 338 ---
+
+10.5. SEQUENCE, SUMMATION, AND PRODUCT NOTATION
+
+53
+and as Vien —5), and so on.
+n=3
+
+Let’s take a closer look at this latter point.
+
+Problem 10.30: In each of the following parts, state whether or not the two series are the same, and
+explain your answer.
+
+21 16 15 17
+
+@) )\3i and)" @Gk+15) () Yi(-3¥ and )(-3)/*?
+i=2 k=-3 j=-2 j=0
+10 1 11 1 Ce) co
+
+) ; and aa (4) }'@5)' and (0.5)!
+k=2 k=4 i=0 i=1
+
+Solution for Problem 10.30:
+
+(a) One way to see that two summations represent the same series is to write both summations as
+series without summation notation. We have
+
+21
+Yi 3i= 649412415 +--+ +63,
+bon
+
+16
+Yi) Gk +15) =6+9+12415+--- +63.
+k=-3
+
+Yep, these are the same series. Now, let’s think about how we might have seen this without writing
+out the series. Let
+
+21 16
+A=)'3i and B= )° (Bk +15).
+i=2 k=-3
+
+We first note that both series A and series B have 20 terms. We could also see that the two series
+have the same number of terms by noting that each limit of A is 5 more than the corresponding
+limit of B.
+
+Since the limits of A are 5 more than the limits of B, the dummy variable in each term of A is 5
+more than the dummy variable in the corresponding term in B. This means that for each value of
+iin A and the corresponding value of k in B, we have i = k + 5. In A, we add 3i for each value of
+i, Letting i = k + 5, adding 3i for each value of i from 2 to 21 is the same as adding 3(k + 5), which
+equals 3k + 15, for each value of k from —3 to 16. (We get the range —3 to 16 for k by noting that
+k =i—5,and i ranges from 2 to 21.) Therefore, series A and series B are the same.
+
+(b) The first series has 10 - 2 + 1 = 9 terms and the second has 11 — 4 +1 = 8 terms, so these two series
+are not the same. (Their sums may or may not be equal, but the series are not the same.)
+
+(c) Both series have 18 terms. To make the two series easier to discuss, we assign a variable to each,
+and change the dummy variable in the second series to k, (Changing the dummy variable doesn’t
+
+319
+
+--- Printed page 320 | Source PDF page 339 ---
+
+UNAP IER 10. SEQUENCES AND SEHIES
+
+(d)
+
+change the sum.) So, we write
+
+17
+C= ¥ (3) and D= Yi-3),
+
+What's wrong here:
+
+| Bogus Solution: Each k is 2 more than the corresponding j, so we let j = k +2 in
+| pia the term (-3)/ of C to find the corresponding term (-3)**? of D.
+
+| Therefore, the two series are the same.
+
+—
+Be careful! Because each k is 2 more than the corresponding j, we let j = k-2, not j = k+2. Letting
+j =k-2 in the expression we sum in C gives us (3), which is not the expression we sum in D.
+
+Specifically, we have
+6 WV
+Vie =o.
+jz-2 k=0
+
+We also could have caught our mistake by writing out a few terms of each summation:
+
+15
+Yi -3)1 = (23)? + (31 + (3) + + 3),
+
+j=-2
+
+17
+YiCayh? = (-3)? + (-3)8 + (-3)f + + (3).
+k=0
+
+These are clearly not the same.
+
+|
+
+Concept: When in doubt with summation notation, write out the series without
+
+CQ==3 summation notation.
+
+At first, we might think that the two series are different because the second series appears to have
+one fewer term than the first. But, if we write both series without summation notation, we have:
+
+Y (0.5)! = (0.5)" + (0.5)! + (0.5)? + (0.5) ++,
+i=0
+
+50.5)" = (0.5)? + (0.5)! + (0.5) + (0.5) +--+
+i=]
+
+These are the same series, Because the series are infinite, we can’t count the number of terms, In’
+
+other words, even though the dummy variable starts at a higher value in the second summation,
+we can’t say the second series has “more” terms than the first.
+
+> ly ly
+
+Extra! Here's a surprising summation:
+
+o| tis
+
+ay
+
+320
+
+--- Printed page 321 | Source PDF page 340 ---
+
+10.5, SEQUENCE, SUMMATION, AND PRODUCT NOTATION
+
+Problem 10.31:
+
+i a
+2i ‘ :
+(a) Express the sum a 73 484 summation in which the dummy variable ranges from 7 to 15.
+=4
+
+o
+(b) Express the sum y; 0.1/ as a summation in which the dummy variable starts at —5.
+jr0
+
+Solution for Problem 10.31:
+
+(a) Let the dummy variable of our new summation be k. We wish to have k range from 7 to 15, so we
+already have the limits on our summation. We need only to find the expression that we sum in
+
+the new series. Each i in the old series is 3 less than the corresponding k in the new series, so to
+
+: ‘ +O men nt 2(k-3) = ;
+find our new expression, we let i = k-3 in 7. This gives us pa = a6 So our new summation
+
+15
+-6 : 5 .
+is a = la As a check, we can write out a few terms in each summation:
+
+k-6
+k=7
+A4j-3 2 3 9’
+i=4
+15
+%-6 8 10 2
+k-6 1 2° 3
+
+Indeed, these two series are the same.
+
+(b) Let the dummy variable of our new summation again be k. Our new summation starts with
+the dummy variable 5 less than the dummy variable in our old summation. So, for each k and
+corresponding j, we have k = j—5, or j = k+5. This means that the expression we sum in the new
+summation is 0.1'*>, But what are the limits of the new summation? We know the new summation
+starts at k = —5, but where does it end?
+
+The new summation must still be an infinite series, so the upper limit is still oo;
+
+co
+
+Yow! = y; 0.15,
+
+j=0 k=-5
+
+When we write a few terms of each series, we see that each equals (0.1)° + (0.1)! + (0.1)? ++++.
+
+12), ay 15
+When we write Y. a as the equivalent summation y a we say we shift the index of
+i=4
+
+k=?
+the original summation. Shifting the index of a summation does not produce a new series; it merely
+
+produces a different way to represent the series, As we saw in our second example, when we shift the
+index of an infinite series, only the starting limit changes.
+
+Now that we’re comfortable with summation notation, let's try evaluating a sum expressed in
+summation notation.
+
+321
+
+--- Printed page 322 | Source PDF page 341 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+100
+Problem 10.32: Evaluate the summation ve j +7).
+i=l
+
+Solution for Problem 10.32: Solution 1; We write out the first few terms of the series. We see that increasing
+j by 1 at each step increases 5j +7 by 5. In other words, our sum is an arithmetic series with common
+difference 5. We get the first term by letting j = 1 in 5j + 7 and we get the last term by letting j = 100 in
+5j +7. This gives us the arithmetic series
+
+100
+VGj+7) = 12417 +224 +--+ 507.
+fal
+
+12407 = 100: > = 25960.
+
+100
+We know that there are 100 terms, so our sum is )(5j +7) = 100:
+fl
+
+Solution 2: Writing each term in the form of the general term, we see that we can group and factor in
+a way that makes each group easy to evaluate:
+
+100
+VGj+7)=G-147)+ 6-247) + (5-347) +--+ (5-99 +7) + (5-100 +7)
+j=l
+
+=(5-145-245-34++54+5-994+5-100)+(7+7+74+-+--+74+7)
+
+1007's
+=5(14+24+34---4+994100)+(74+74+74+---+7+7)
+
+a
+
+1007's
+
+We could have evaluated the expression
+S(1+24+34+-+++99+ 100) + (74+74+74+-::+7+4+7)
+
+—
+
+1007's
+as 5(100 - 101/2) +7 - 100 = 25950, but instead we rewrote it in terms of two other summations above to
+make a point, We've shown how to break the original sum into simpler sums, and in the future we can
+jump straight to this sum of simpler sums in order to calculate similar sums more easily. Specifically,
+we break the initial summation into two sums, then factor the 5 out of the first sum to find:
+100 100 100 100 = 100
+
+"a . 100(100 + 1)
+5j+7)=) f+) 7=5Y j4+ 7=5:————— + 100-7 = 55050 + 700 = 25950,
+
+While the second solution may not look simpler at first, these sorts of summation manipulations will
+become more natural as you gain experience working with summation notation,
+
+and they become more
+important as summation problems get harder, 0
+
+Our second solution is an example of the following two manipulations of summation notation;
+
+322
+
+--- Printed page 323 | Source PDF page 342 ---
+
+10.5, SEQUENCE, SUMMATION, AND PRODUCT NOTATION
+
+Important: For any real numbers a}, 42, ..., an, by, b2,..., by, and constant ¢,
+
+V Y (ae +) = Sint J by
+
+k= =1 k=1
+
+Here’s a little more practice wang these facts.
+
+Problem 10.33: Suppose Yin = 6 and 7” by = 13. Find nt Som — 2b, +1).
+k=1
+
+Solution for Problem 10.33: We separate the sum into parts we can evaluate, using the given summation
+values where possible:
+
+10 10 10 10
+Yar - 2b +1) = Y* Bay + Vien) + ¥1
+k=1 k=1 k=1 k=1
+
+10 10
+=3)' a -2)° he +10
+k=1 k=1
+
+=3-6-—2-13+10=18-26+10=2.
+
+Problem 10.34: Find a closed form expression for Yen +3).
+
+n=1
+
+Solution for Problem 10.34: We separate the summation into two sums, then sum the results to get a
+closed form:
+
+¥ 0043) = Yen +}'3= ayn 3k= 2. see +3k = + 4k.
+
+n=1 n=1 n=1
+
+Notice that our final answer gives us a nice, simple closed form in terms of k for the summation. Closed
+forms are usually much easier to deal with than summations, For example, which would you rather
+have to compute for some value of k,
+
+Vien +3) or  k*+4k?
+
+if)
+
+1+ 4h
+
+Problem 10,35: Compute py
+k=0
+
+323
+
+--- Printed page 324 | Source PDF page 343 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+Solution for Problem 10.35: Let's start by taking a look at the first few terms of the sum:
+
+144k 141 144 1416 1464 , 1+256
+) = + + + + +
+Kk 125. 625
+i 5 1 5 25
+1114 1 = «16 '
+“a+7ts +s toto 1515
+
+Starting with the first term and taking every other term, we see that we have the infinite geometric series
+1424 + se +---. The remaining fractions also form an infinite geometric series, with first term 1
+
+and common ratio 4/5. We could have seen this directly by separating the initial summation into a pair
+
+of summations: ' ; @ i
+= 1+4 (3) (2) 1 1 5 25
+—= =) + =) =——+— = -+5=-.
+ee) ai
+
+d 5 Lis Ls 1-4 1-4 4 4
+DB
+
+| n
+Problem 10.36: Find the polynomial f(x) such that ,, f(k) =n? - 3n for all positive integers n.
+k=l
+
+Solution for Problem 10.36: Letting n = x in our summation gives us
+F(1) + f(2) + fB) +++ + f(x-1) + f(x) = x? - 3x.
+If only we could get rid of the first x - 1 terms on the left.
+We can! We use our summation again, this time letting n = x -— 1. This gives us
+F(1) + (2) + f(3) +++ + f(x 1) = (x- 1)? - 3(@- 1).
+Subtracting this from our n = x equation eliminates every term on the left except f(x), and we have
+f(x) =? - 3x -(x- 1) +3(x- 1) = 2-4.
+
+Concept: If we have a summation with a variable among its bounds, we can of |
+Q=s5 ten learn more about the summation by choosing different values for the
+variable,
+
+10.5.1 Rewrite each of the following arithmetic and geometric sequences using sequence notation:
+
+(a) ~91,~B1,~71,,,.,1999 (c) 15,11,7,3,-1,...
+11
+(b) 5 5/2,8,32,..,,8192 (d) 54, 36,24, 16,4.
+
+324
+
+--- Printed page 325 | Source PDF page 344 ---
+
+10.6. NESTED SUMS
+
+10.5.2. Write the following using summation notation:
+
+1 2 3 n
+(a) 3434343434343 (d) gt gt ee
+1 3 5 x x x
+(b) ptit+5t+2+5+3 (e) rratat
+() n+(n-1)+(n—2) 4-541 (f) 1l-x+x2-x +...
+
+10.5.3 Express each of the following as a summation in which the dummy variable starts at 5.
+71
+
+9!
+(a) Lin (b) dz
+
+10.5.4 Compute or express in closed form each of the following sums:
+
+15 i) 6
+Y.Gi -4) (c) >. 4. _ (e) »6" -3n)
+i=1 n=1
+
+n=1
+n n 100
+
+o) Yie-s (d) Vx (x cate
+i=] k=0 k=1
+
+99 99 99
+1055 If) x=7and do Yk = 17, find the value of )°(107xy — 74yn).
+= k=1 n=1
+
+=,
+
+10.5.6 Evaluate the sum ys
+k=0
+
+10.5.7* Express, as concisely as possible, the value of the product
+0° — 350)(1° — 349)(23 - 348)(3° — 347) -. (3493 - 1)(350° - 0).
+(Source: HMMT) Hints: 18
+
+10.6 Nested Sums
+
+10
+We know how to tackle a summation of a simple expression, like YQ. We simply let i equal each of 1
+
+i=l
+through 10 in the expression 2i, then sum the results. But what if we must find the summation not of a
+
+simple expression, but of another summation?
+
+Extra! We should be taught not to wait for inspiration to start a thing, Action always generates
+we inspiration, Inspiration seldom generates action,
+— Frank Tibolt
+
+325
+
+--- Printed page 326 | Source PDF page 345 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+fl Proviems
+
+Problem 10.37: Evaluate each of the following:
+
+(a) ry (b) rly (c) ¥[Ze+s]
+
+i=) \ jet i=] \ jel
+
+Problem 10.38:
+
+yi
+
+i=]
+
+(a) Evaluate
+
+(b) Evaluate J" ri}
+i=1
+
+jl
+(c) Explain the relationship between your answers.
+
+(d) Evaluate 2 y Z|
+i=1
+
+| Problem 10.39:
+n co 1 j
+(a) Find a closed form for L0. (c) Find aclosed form for d (5) ;
+10 (i Ae
+(b) Evaluate )" Yoo} (4) Evaluate D » 3|
+1=1 \ j= i=0 \ ji
+
+Problem 10.40: Bill thinks of a number that equals 5 raised to a positive integer power. Betty thinks
+
+of a number that equals } raised to a positive integer power. Bob then multiplies Bill’s number and
+Betty’s number. Find the sum of all the possible products Bob can form.
+
+We call the summation of a summation, such as
+
+a nested sum, We will often leave out the parentheses around the inner sum and simply write sucha
+nested summation as
+
+326
+
+--- Printed page 327 | Source PDF page 346 ---
+
+10.6. NESTED SUMS
+
+4 6
+Problem 10,37: Evaluate )\ ) "(i+ j).
+
+i=1 j=l
+
+Solution for Problem 10.37: We begin by breaking the expression being summed (and summed again)
+
+into pieces:
+6
+
+4 6 4 6 6 4 4 6
+ESeon-L [Lied] Vit j.
+i=1 j=l i=l \j=1 j=l i=1 j=l i=1 j=l
+
+Now we evaluate the inner sum for each of our pieces:
+
+y ve y LS -Ys
+
+4 6
+yi ) 721 = 4(21) = 84.
+
+i=l j=l =
+
+Finally, we add the pieces to evaluate the whole sum:
+4 6 6
+
+4 6
+Vi Vera=E VY Y j= 60+84= 144,
+
+4
+i=1 j=1 i=] j=1 i=1 j=1
+
+o
+‘Problem 10.38: = | 5
+
+5 § ©o co
+(2) Evaluate)" ) i. (b) Evaluate )" » zi}
+
+i=1 \ j=l
+
+i=1 j=l
+
+Solution for Problem 10.38:
+5
+(a) We focus first on the inner sum, y. ij. In evaluating this sum, we treat i as constant, and let j
+
+jl
+§
+
+range from 1 to 5. Therefore, we can factor i out of the sum y. ij:
+Fl
+
+5 5
+
+Yii=iVi
+j=l j=l
+
+327
+
+--- Printed page 328 | Source PDF page 347 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+This is true for any value of i, so we can write our nested sum as
+
+Now, the inner sum doesn’t depend on the variable of the outer sum, so we evaluate the inner
+
+sum: 5 5 5
+E[Li]-Peaersarees,
+
+i=1 \ j=l i=l
+We can now factor the constant (1 + 2 +3 +4 +5) out of the remaining sum, and then evaluate
+
+what remains:
+5 5
+Yi +24+34445)= (142434445) ) i= (1424344 +51 +2+34445),
+i=l i=l
+
+which is 15? = 225.
+
+(b) With our first part as inspiration, we try to separate the nested sum into two summations. First,
+we must separate the variables in the inner expression:
+
+[oI Salo. 1
+i=1 \ j=l i=]
+
+Now, we can factor 1/2! out of the inner sum:
+
+foo]
+Since the sum of the infinite geometric series » y is ra = 1, we have
+
+~
+i
+_
+
+We found in Problem 10.38 that each nested sum was the product of two simpler sums. For example,
+
+in the first part, we found
+5 5 5 ( 5
+ADH
+
+i=l j=l i=] j=l
+
+So, our outer summation now consists of summing the product of i and another summation that does not
+
+depend on i. So, we can factor this other summation out of the outer summation, and write the expression
+as the product of two summations, instead of as a nested sum:
+
+ist )\ ja
+
+328
+
+--- Printed page 329 | Source PDF page 348 ---
+
+10.6. NESTED SUMS,
+
+Similarly, in the second part, we saw that
+
+i=1 \ j=l i=1 i=l j=l
+
+Concept: When evaluating the inner sum of a nested sum, the outer variable can be
+Oss treated as a constant. It (or any function of it) can sometimes be factored |
+out of the inner sum to separate a nested sum into the product of two.
+simple summations.
+
+Now that we know how to deal with the nested summation of an expression involving the dummy
+variables of both sums, let’s take a look at what happens if the dummy variable of the outer summation
+is part of the limits of the inner summation.
+
+Problem 10.39:
+
+| (a) Evaluate y: [y0} (b) Evaluate y » 3
+
+i=l i=0 \ j=i
+
+Solution for Problem 10.39:
+
+1
+(a) As usual, we work from the inside out, focusing first on y 1). We can forget for the moment that
+a
+i is itself the dummy variable of a summation and just treat it as a variable, so we can write this
+summation in closed form in terms of i. The sum is the sum of i copies of 1, so we have
+
+ya =i.
+j=l
+
+ha Ib) al ovat 2+3 +10 = 20D) _ 55
+Therefore, we ve)" ya = i Py ok. Oe = —— = 55.
+
+i=l i=l
+1
+(b) Once again, we work from the inside out, seeking a closed form for y, ar" This is an infinite
+
+jt
+geometric series with first term 1/3! and ratio 1/3. Therefore, the series equals
+
+This means that
+
+329
+
+--- Printed page 330 | Source PDF page 349 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+This is just another geometric series! The first term is 1 and the common ratio is 1/3, so we have
+y . 2 = ee
+gi} 2443' 21-5 4
+
+Concept: Evaluating nested summations sometimes requires writing the inner sum-
+| (Q=s8 mation in closed form in terms of the dummy variable of the outer sum-
+mation. ee ee
+
+Problem 10.40: Bill thinks of a number that equals } raised to a positive integer power. Betty thinks
+of a number that equals 4 raised to a positive integer power. Bob then multiplies Bill’s number and
+Betty’s number. Find the sum of all the possible products Bob can form.
+
+Solution for Problem 10.40: Bill’s number is in the form (3) for some positive integer i. Betty's is in
+
+the form (3) for some positive integer j. Therefore, the desired sum is the sum of ( 1) (3) for all pairs
+of positive integers i and j. It’s not immediately clear how to find this sum, but we can write it in
+
+summation notation. We write “Add (4) ( 1) for all integers i, j > 1” as
+EE) 3)
+“4 2/ \3
+1)i
+
+Make sure you see why this is the desired sum; it produces a term (3) (3) for every pair of positive
+
+oo
+
+integers i and j. Moreover, it tells us how to evaluate the sum. We can factor out (3) from the inner
+
+i=] =
+
+J=
+
+In other words, our desired sum is the product of two infinite geometric series! We evaluate each infinite
+geometric series to find that the sum is
+
+EHEC eS)
+
+Now that we know what to look for, we can see why this is true without using summation notation.
+Consider the product of these two infinite geometric series:
+
+1i.1, yi.1.1
+Gtatpt\G+gtyt)
+
+When we expand this product, each term is the product of a power of 4 from the first sum and a product
+of § from the second, and every such product is formed. 0
+
+330
+
+--- Printed page 331 | Source PDF page 350 ---
+
+10.7. SUMMARY
+
+Our key step in this solution was writing the sum in summation notation. Then, it was clear how to
+evaluate it.
+
+Concept: Sometimes expressing a sum in summation notation will tell us how to
+
+O=se evaluate the sum.
+
+10.6.1 Evaluate each of the following as completely as possible:
+
+ae 4 7 4 5 6
+@ Yara (o) ). yi st © Vy Vin
+i=1 j=l i=1 j=l i=] j=1 k=1
+
+10.6.2 Evaluate each of the following:
+
+5 i Si
+(a) Lyi (b) re
+
+5 12
+10.6.3 Evaluate by ve j-7).
+
+i=1 jai
+
+n i n
+10.6.4 Show that bs i xj= KG + 1—i)x; for any sequence x1, X2,...,Xn-
+i=1 j=l i=1
+
+10.7 Summary
+
+A sequence is a list of numbers, while a series is a sum of numbers.
+
+In an arithmetic sequence, the difference between any two consecutive terms is the same. This fixed
+difference is known as the common difference of the sequence. When we add the terms of an arithmetic
+sequence, we form an arithmetic series.
+
+Here are some useful facts about arithmetic sequences and series:
+
+¢ Then" term of an arithmetic sequence that has first term a and common difference d is a + (n — 1)d.
+* The sequence 4, b, c is an arithmetic sequence if and only if b is the average of a and c.
+
+* The average of the terms in an arithmetic sequence is equal to the average of the first and last
+terms of the sequence,
+
+* The sum of the terms in an arithmetic sequence equals the product of the number of terms and the
+average of the first and last terms,
+
+331
+
+--- Printed page 332 | Source PDF page 351 ---
+
+CHAPTER 10. SEQUENCES AND SERIES
+
+diffe di n(2a + (n = 1)d)
+e Thesum ofann-term arithmetic series with first term @ and common difference d is D ;
+
+, _ n(n +1)
+e The sum of the first n positive integers 1s ——>——
+
+A geometric sequence is a sequence for which there exists a constant r such that each term (except
+for the first term) is r times the previous term. This constant ris called the common ratio of the sequence.
+When we add the terms in a geometric sequence, we form a geometric series.
+
+Here are some important facts about geometric sequences and series:
+
+. th ‘
+e If a geometric sequence has first term a and common ratio r, then the n"" term of the sequence is
+
+equal to ar"),
+: ; a(r" —1)
+e A geometric series with 7 terms, first term a, and common ratio r (with r # 1) has sum oT
+
+: . a
+e The sum of an infinite geometric series with first term a and common ratio r, where |r| < 1, is To
+
+We have special notations for sequences, series, and products. We use curly braces for sequences,
+the capital Greek letter sigma, L, for sums, and the capital Greek letter pi, I, for products.
+
+Problem Solving Strategies
+
+| Concepts: e Setting the middle term of an arithmetic sequence with an odd num-
+O=s ber of terms equal to a variable often introduces a symmetry that
+allows us to solve problems more easily.
+
+e We can often tackle problems involving arithmetic series by writing
+all the given information in terms of the first term, the common
+difference, and the number of terms in the series.
+
+e Before wading through excessive computation or algebraic manip-
+ulation in a problem, look for ways to solve the problem more cre-
+atively,
+
+¢ Don’t overlook trial and error as a problem-solving strategy. Some
+equations are most easily solved by guessing solutions and checking
+if they work,
+
+* Many problems involving geometric sequences can be tackled by
+writing the terms of the sequence in terms of the first term of the
+sequence and the common ratio of the sequence.
+
+Continued on the next page, . .
+
+332
+
+--- Printed page 333 | Source PDF page 352 ---
+
+REVIEW PROBLEMS
+
+Concepts: .. . continued front the previous page
+
+O=s8 e When stuck on a problem, compare it toa similar problem you know
+how to solve.
+
+e We can often learn more about an infinite series by investigating the
+
+sums of first n terms of the series for small values of n.
+
+|
+e If you derive a simple algebraic relationship after complex algebraic
+
+manipulation, use the simple relationship as a guide to look for a,
+simpler proof. |
+
+e When in doubt with summation notation, write out the series without]
+summation notation. |
+
+e If we have a summation with a variable among its bounds, we can |
+often learn more about the summation by choosing different values
+for the variable.
+
+10.41 The first term of an arithmetic sequence is 4 and the tenth term is 85. Find the sum of the first
+fifty terms in the sequence.
+
+10.42 Evaluate each of the following series:
+
+(a) 12+15+18+--- +1002 () Ys
+k=0
+40
+(b) )\(-3n+4)
+n=1
+10.43 Evaluate the following geometric series:
+1 1
+@) i+pe ge (c) -Ve+ vi- ¥8....
+(b) -3+6-12+24-...—768
+10.44 Write the following using summation or product notation:
+(a) Vi+V2+V3+---4 Vn (c) 5+6+7+8+9-10-11-12
+(bl) 1+4+7+---+100 (d)  (w-—x4)(x — x2) +++ (W- Xn)
+
+1045 Find all ordered pairs (x, y) such that 3, x, y is a geometric sequence and x, y, 9 is an arithmetic
+sequence,
+
+10.46 Find the value of 3 + S424 2 + 33 + § —7. (Source: AHSME)
+
+--- Printed page 334 | Source PDF page 353 ---
+
+CHAPTER 10, SEQUENCES AND SERIES
+
+10.47 Find all real numbers @ such that the roots of x? - 6x? + 21x +a = 0 are not all real and form an
+arithmetic progression.
+
+10.48 The sum of all the terms in an infinite geometric progression is 6. The sum of the first two terms
+is 9/2. Find the possible first terms of the progression. (Source: AHSME)
+
+10.49 Inan arithmetic sequence hy, f2, f3, ..+, faz, the sum of the odd numbered terms is 1272. What is
+the sum of all 47 terms in the sequence? (Source: COMC)
+
+10.50 Prove that for any linear function f(x), the sequence f(0), f(1), f (2), f(3),... is an arithmetic
+sequence,
+
+10.51 In anarithmetic sequence, the p" term is q and the q'" term is p, where p # q. Find the (p + q)!"
+term.
+10.52
+
+(a) Find the arithmetic sequence with first term 1 and common difference not equal to 0 such that the
+second, tenth, and thirty-fourth terms are the first three terms of a geometric sequence.
+(b) The fourth term in the geometric sequence in part (a) appears as the n‘” term in the arithmetic
+sequence in part (a). Find the value of n.
+(Source: CEMC)
+10.53 Find the sum of the series 1+ 4+ 4+ 4, + 7j5 +--+, where we alternately multiply by 1/2 and 1/5
+to get successive terms.
+14+3+5+---+(2n-1)_ 115
+24+44+64++2n 116
+
+10.55 Consider the ten numbers ar, ar’, ar>,..., ar’. If their sum is 18 and the sum of their reciprocals
+is 6, determine their product. (Source: COMC)
+
+10.54 Find a positive integer solution to the equation (Source: AHSME)
+
+10.56 Show that if |r| < 1, then the product of a+ ar +ar?+--» and a-ar+ar? —--- is equal to
+P+ PP + ah te,
+
+10.57 The sum of an infinite geometric series with common ratio r such that |r| < 1 is 15, and the sum
+of the squares of the terms of this series is 45. Find the first term of this series. (Source: AHSME)
+
+10.58 If a, gk) = — find a formula for g(k). (Source: ARML)
+k=l
+
+10.59 In each of the following parts, state whether or not the two summations are equal, and explain
+why or why not the sums are equal. ,
+
+19 i 2 20 j
+@) Ve-?) and \(-24+4k-P) 0) Ya]
+
+20
+21-k
+and » a
+
+i=-4 k=~2
+(b) y ans and . --=
+ral +4 fod OF + 1
+
+10.60 Show that if c is a positive constant, then aly 4+ & +++ forall x such that |x/cl < 1,
+
+c c
+
+334
+
+--- Printed page 335 | Source PDF page 354 ---
+
+CHALLENGE PROBLEMS
+
+10.61 Evaluate each of the following:
+44 5 5
+
+@ YL i-a o Yi
+
+i=] j=1 i=1 j=-3
+
+10.62 Evaluate each of the following:
+
+s j 8 Zi» j
+o EY © Dy
+j=0 k=0 i=1 j=l
+k ik
+10.63 Find a closed form for > bs 2j.
+j=0 i=0
+
+10.64 A harmonic sequence (or harmonic progression) is a sequence in which the reciprocals of the
+terms form an arithmetic sequence. A harmonic series is a sum of the numbers in a harmonic sequence.
+
+(a) Let S, denote the sum of the first n terms of a harmonic sequence whose first two terms are 3 and
+4. Compute S4.
+
+(b) The first term of a harmonic sequence is 1/3, and the fifth term is 1. Find the second, third, and
+fourth terms.
+
+(c) Find all real numbers x such that x + 4, x + 1, x is a harmonic progression.
+
+(d) Let a, b, and c be positive real numbers. Prove that if a, b, c is a harmonic sequence, then so is
+a/(b+c),b/(a+c),c/(a+b).
+
+10.65 It is possible to place positive integers into the vacant twenty-one
+squares of the 5 x 5 square shown on the right so that the numbers in each
+row and column form arithmetic sequences. Find the number that must
+occupy the vacant square marked by the *. (Source: AIME) Hints: 125
+
+74
+
+10.66 Write x1(x1 + 2x2)(x1 + 2x2 + 3x3) +++ (xy + 2x2 + 3X3 +6°+ + Xp) using 186
+product and summation notation,
+
+103
+10467 A set of consecutive positive integers beginning with 1 is written
+
+on a blackboard, One number is erased, The average (arithmetic mean) 0
+of the remaining numbers is 35 } What number was erased? (Source: _
+AHSME) Hints: 181
+
+1068 Ifa and bare the roots of 11x? — 4x — 2 = 0, then compute the product
+
+(1tat@+@ae (Lt bt bt beter),
+
+(Source: ARML) Hints; 235
+
+335
+
+--- Printed page 336 | Source PDF page 355 ---
+
+CHAPTER 10, SEQUENCES AND SERIES
+
+or
+
+10.69 Evaluate Ps md ya).
+
+i=1 j=l k=l
+
+10.70 Let a, b, and c be positive real numbers. Prove that if a’, b, c? is an arithmetic sequence, then so
+is 1/(b +0), 1/(a +c), 1/(a +b).
+
+m n
+10.71 Let p(xy,%2,%3,...)Xm) = I] X xp. Find the sum of the coefficients of the expanded form of the
+n=1 k=1
+m-variable polynomial p.
+10.72 The roots of the equation x° — 80x* + Px? + Qx? + Rx + S = 0 are in geometric progression. The
+sum of their reciprocals is 5. Compute |S]. Hints: 243
+
+10.73 Consider the triangular array of numbers formed when the numbers 0, 1, 2, 3, ... are placed
+along the sides and interior numbers are obtained by adding the two adjacent numbers in the previous
+row. Rows 1 through 6 are shown below.
+
+5 11 15 15 11 5
+
+Let f(n) denote the sum of the numbers in row n. What is the remainder when f(100) is divided by 100?
+(Source: AHSME) Hints: 130, 218
+
+10.74 If the integer k is added to each of the numbers 36, 300, and 596, one obtains the squares of three
+consecutive terms of an arithmetic sequence. Find k. (Source: AIME) Hints: 237
+
+10.75 Sy is the sum of an infinite geometric series with first term a and common ratio r. Sz is the sum of
+another geometric series with first term a” and common ratio r”. Similarly, for all n > 2, let S, be the sum
+of the infinite geometric series with first term a” and common ratio r”. If |r| < 1 and |a| > 1, determine
+the sum of the infinite series 1101
+
+in terms of a and r. (Source: CIMC) Hints: 110
+
+10.76 Define p = d Z and q = d B Write Ly +b} in terms of p and q. (Source: Mandelbrot)
+= = j=1 k=1
+Hints; 262, 13
+
+10.77 Set A consists of m consecutive integers whose sum is 2m, and set B consists of 2m consecutive
+integers whose sum is m, The absolute value of the difference between the greatest element of A and the
+greatest element of B is 99, Find m, (Source; AIME)
+
+10.78 An infinite geometric series has sum 2005, A new series, obtained by squaring each term of the
+
+original series, has sum 10 times the sum of the original series, Find the common ratio of the original
+series. (Source: AIME)
+
+336
+
+--- Printed page 337 | Source PDF page 356 ---
+
+CHALLENGE PROBLEMS
+
+10.79% Find all pairs of integers n and k, with 1 < k < n, such that the binomial coefficients
+
+Fea en Re
+
+form an increasing arithmetic sequence. (Source: USAMTS) Hints: 23, 150
+10.80% If a,b, and c form an arithmetic progression, and
+a=x+xy+y’,
+ba=xrrtxztz,
+cay? +yz+Zz,
+where x + y + z # 0, prove that x, y, and z also form an arithmetic progression. Hints: 194
+
+10.81x A sequence of positive integers with a, = 1 and ag + a19 = 646 is formed so that the first three
+terms are in geometric progression, the second, third, and fourth terms are in arithmetic progression,
+and, in general, for all j > 1, the terms 42j-1, 42}, 42j41 are in geometric progression, and the terms 42;,
+42j+1, aNd @2,42 are in arithmetic progression. Find the greatest term in this sequence that is less than
+1000. (Source: AIME) Hints: 159, 333
+
+10.82% In an increasing sequence of four positive integers, the first three terms form an arithmetic
+progression, the last three terms form a geometric progression, and the first and fourth terms differ by
+30. Find the sum of the four terms. (Source: AIME) Hints: 295
+
+10.83 Let |x| < 1. Express (1+x)(1+x7)(1+x4)(1+25)--- as f(x)/9(x), where f(x) and g(x) are polynomials
+with finite degree. Hints: 26
+
+10.84% For 0 <x <1, let f(x) = (1+ x)(1 + x4)(1 + x19)(1 + x®)(1 + x25)... Compute: rl at
+. 5
+
+(Source: ARML) Hints: 228
+
+10.85* For0 <x < 1,express »; [ow as f(x)/g(x), where f(x) and g(x) are polynomials with finite
+n=0 ~~
+
+degree. (Source: Putnam) Hints: 53
+
+Extra! Mathematicians have closely studied a great many different sequences, such as
+a hy ly
+
+1,1,2,5,14, 42, 132,....
+
+If you come across a sequence of numbers that you’d like to learn more about, you can
+visit The On-Line Encyclopedia of Integer Sequences, which is a collaborative Project
+to collect information about sequences. A link to The On-Line Encyclopedia of Integer
+Sequences can be found on the Links page cited on page vi. In case you're wondering,
+the sequence 1, 1, 2, 5, 14, 42, 132, .,. Consists of the Catalan numbers, which you can
+Jearn more about in Art of Problem Solving’s Intermediate Counting & Probability.
+
+337

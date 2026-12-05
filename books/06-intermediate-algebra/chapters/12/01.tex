@@ -1,3 +1,308 @@
-% 12.1 Manipulating Inequalities
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 371–378 页（PDF 第 390–397 页）。
+证明不等式时，有时会对其中的变量加上一些条件。我们偶尔会简写这些条件。例如，「$a>0$、$b>0$ 且 $c>0$」可以写作「$a,b,c>0$」。同样，可以写 $0<w,x,y,z<1$，表示 $w,x,y,z$ 都在 $0$ 和 $1$ 之间。
 
+\Problems
+\begin{problem}{ineq-01}
+设 $\dfrac ab>\dfrac cd$，我们要证明 $\dfrac{a+b}b>\dfrac{c+d}d$。
+\begin{problemparts}
+  \item 假设第一步写成「把 $\dfrac ab>\dfrac cd$ 两边同乘 $bd$，得 $ad>bc$」。为什么这一步不成立？
+  \item 证明 $\dfrac{a+b}b>\dfrac{c+d}d$。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-02}
+本题要证明，若 $a\ge b$ 且 $c\ge d$，则 $ac+bd\ge ad+bc$。
+\begin{problemparts}
+  \item 将 $ac+bd\ge ad+bc$ 的所有项移到同一边，再因式分解。
+  \item 说明为什么在 $a\ge b$ 且 $c\ge d$ 时，(a) 得到的不等式一定成立。
+  \item 在 (a) 和 (b) 中，我们通过倒推弄清了 $ac+bd\ge ad+bc$ 成立的原因。请写出完整的正向解答，从 $a\ge b$ 和 $c\ge d$ 出发，以 $ac+bd\ge ad+bc$ 结束。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-03}
+\begin{problemparts}
+  \item 找几个正数 $a,b,c,d$，使 $\dfrac ab<\dfrac cd<1$。
+  \item 根据 (a) 所取的值，把 $\dfrac ba,\dfrac dc,\dfrac{bd}{ac},1$ 从大到小排列。
+  \item 证明对任意满足题设的正数 $a,b,c,d$，(b) 得出的次序都相同。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-04}
+本题要比较 $\dfrac{445721}{9902923}$ 和 $\dfrac{445725}{9902927}$ 的大小。
+\begin{problemparts}
+  \item 证明若 $b>a>0$ 且 $x>0$，则 $\dfrac ab<\dfrac{a+x}{b+x}$。
+  \item 不用计算器或计算机，判断 $\dfrac{445721}{9902923}$ 和 $\dfrac{445725}{9902927}$ 哪个更大。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-05}
+设 $0<x,y\le c$。证明 $\dfrac{x+y}{1+\frac{xy}{c^2}}\le c$。
+\end{problem}
+
+\begin{problem}{ineq-06}
+证明若 $0<a<c$ 且 $0<b<d$，则 $\dfrac{ab}{a+b}<\dfrac{cd}{c+d}$。
+\end{problem}
+
+\begin{solution}{ineq-01}[设 $\dfrac ab>\dfrac cd$。证明 $\dfrac{a+b}b>\dfrac{c+d}d$。]
+下面的解答错在哪里？
+
+\begin{bogussolution}
+把 $\frac ab>\frac cd$ 两边同乘 $bd$，得 $ad>bc$。两边加 $bd$，得 $ad+bd>bc+bd$。两边分别因式分解，得 $d(a+b)>b(c+d)$。两边同除以 $b$，得 $\frac db(a+b)>c+d$，再同除以 $d$，便得到 $\frac{a+b}b>\frac{c+d}d$。
+\end{bogussolution}
+
+第一步把 $\frac ab>\frac cd$ 两边同乘 $bd$，只有 $bd$ 为正时才会得到 $ad>bc$。题目并未保证这一点。如果 $bd$ 为负，同乘 $bd$ 会得到 $ad<bc$。后面每次做除法，也有相同的困难。
+
+\begin{warning}
+证明不等式时，要特别注意变量能不能取负值。有些常见的不等式变形只有在变量为正时才成立。
+\end{warning}
+
+虽然可以分类讨论来修正错误解法，我们还是找一种不依赖变量正负的变形。
+
+比较已知不等式的左边 $a/b$ 与待证不等式的左边 $(a+b)/b$，可看出一个很简单的关系：
+\[
+  \frac ab+1=\frac{a+b}b.
+\]
+所以把 $\frac ab>\frac cd$ 两边加 $1$，得 $\frac ab+1>\frac cd+1$。将各边通分，便得到所需的不等式 $\frac{a+b}b>\frac{c+d}d$。\qedhere
+\end{solution}
+
+\begin{concept}
+想办法把已知不等式的一边变成待证不等式的对应一边。有时简单的变形就足以证明所求的不等式。
+\end{concept}
+
+\begin{solution}{ineq-02}[证明若 $a\ge b$ 且 $c\ge d$，则 $ac+bd\ge ad+bc$。]
+像下面这样开头错在哪里？
+
+\begin{bogussolution}
+我们需要 $ac$ 和 $bd$，所以先把 $a\ge b$ 与 $c\ge d$ 分别对应相乘，得到 $ac\ge bd$。
+\end{bogussolution}
+
+这样做有两处问题。第一，它并没有让我们更接近结论。$ac\ge bd$ 把 $bd$ 放在较小的一边，而我们需要它在较大的一边。即使两边减去 $bd$ 也没用，这只会得到 $ac-bd\ge0$，离我们想在较大一边得到的 $ac+bd$ 还差很远。
+
+\begin{concept}
+盯住目标！对不等式做变形时，要看看它是否让你更接近结论。
+\end{concept}
+
+更严重的是，「把 $a\ge b$ 与 $c\ge d$ 对应相乘，得到 $ac\ge bd$」这一步本身就不成立。如果 $a=2,b=-1,c=-3,d=-4$ 呢？这时反而是 $ac<bd$。
+
+\begin{warning}
+如果 $a,b,c,d$ 可以是任意实数，就不能把 $a\ge b$ 和 $c\ge d$ 直接对应相乘而得到 $ac\ge bd$。如果 $a,b,c,d$ 都为正，这个变形才成立。
+\end{warning}
+
+于是得重新找办法。我们可能会注意到，需要较大的一边有 $ac$，较小的一边有 $bc$，所以可以试着给 $a\ge b$ 两边同乘 $c$。然而 $c$ 可能为负，因此不能由此断定 $ac\ge bc$。看来又卡住了。这时有两条路可以走。
+
+\emph{解法一：找出卡住的原因。}每次试图相乘时，都可能乘到负数。因此，我们要想办法保证乘数非负。
+
+\begin{concept}
+解题卡住时，先看看是什么挡住了你，再设法消除这个障碍。
+\end{concept}
+
+从 $a\ge b$ 两边减去 $b$，从 $c\ge d$ 两边减去 $d$，便可把已知条件写成 $a-b\ge0$ 和 $c-d\ge0$。这下有非负数了！两个非负式子 $a-b$ 和 $c-d$ 的乘积必非负，而且会产生待证不等式中的各个乘积。所以 $(a-b)(c-d)\ge0$。展开左边得 $ac-ad-bc+bd\ge0$，移项即得 $ac+bd\ge ad+bc$。
+
+\emph{解法二：从结论倒推。}正推卡住了，就试着变形待证不等式，看能否得到一个会证的不等式。
+
+\begin{concept}
+从结论倒推是证明不等式的一种有力方法。
+\end{concept}
+
+先把所有项移到一边，得 $ac+bd-ad-bc\ge0$。有些项可以成对提取公因式，试着分解，得 $c(a-b)+d(b-a)\ge0$。还可以再分解！
+\[
+  c(a-b)+d(b-a)=c(a-b)-d(a-b)=(c-d)(a-b).
+\]
+所以现在要证的是 $(c-d)(a-b)\ge0$。解题路线就清楚了。由 $a\ge b$ 和 $c\ge d$，可得 $a-b\ge0$ 和 $c-d\ge0$，两式相乘就得 $(c-d)(a-b)\ge0$。
+
+第二种解法结合了倒推和正推。照例，全部或部分借助倒推找到解法后，再按正向写出完整证明。
+
+\begin{inequalityproof}
+由 $a\ge b$ 和 $c\ge d$ 可知 $a-b\ge0$ 且 $c-d\ge0$，所以 $(a-b)(c-d)\ge0$。将左边展开为 $ac-ad-bc+bd$，移项即得 $ac+bd\ge ad+bc$。
+\end{inequalityproof}
+\end{solution}
+
+\begin{solution}{ineq-03}[设 $a,b,c,d$ 是正数，且 $\dfrac ab<\dfrac cd<1$。把 $\dfrac ba,\dfrac dc,\dfrac{bd}{ac},1$ 从大到小排列，并证明对所有满足条件的正数 $a,b,c,d$，次序都相同。]
+在动手变形已知不等式之前，不妨先取几个符合题意的正数。因为 $\frac ab$ 和 $\frac cd$ 均小于 $1$，所以要取 $a<b$ 且 $c<d$，还要使 $\frac ab<\frac cd$。取 $a=1,b=2,c=3,d=4$ 就可以。
+
+\begin{concept}
+有条件时，先试几个符合不等式题意的数，往往有助于找到解题的起点。
+\end{concept}
+
+用这组取值，有 $\frac ba=2$、$\frac dc=\frac43$、$\frac{bd}{ac}=\frac83$，从大到小的顺序为 $\frac83,2,\frac43,1$。
+
+现在有了目标。我们想证明
+\[
+  \frac{bd}{ac}>\frac ba>\frac dc>1.
+\]
+这串不等式的后三项恰好是已知不等式各项的倒数。于是我们想看看，把不等式两边都取倒数会怎样。
+
+若 $x,y$ 为正数，且 $x>y$，两边同除以 $xy$ 得 $\frac1y>\frac1x$。所以，不等式两边均为正时，两边取倒数，不等号要反向。
+
+将这一结论用于已知的 $\frac ab<\frac cd<1$，得到
+\[
+  \frac ba>\frac dc>1.
+\]
+剩下只要证明 $\frac{bd}{ac}>\frac ba$。左边是右边的 $\frac dc$ 倍，而我们已知 $\frac dc>1$。将它的两边同乘 $\frac ba$，得到 $\frac{bd}{ac}>\frac ba$。结合前面的不等式链，得
+\[
+  \frac{bd}{ac}>\frac ba>\frac dc>1,
+\]
+正是所求。\qedhere
+\end{solution}
+
+有些题虽然没有明说「证明这个不等式」，也要用到不等式证明。
+
+\begin{solution}{ineq-04}[不用计算器或计算机，判断 $\dfrac{445721}{9902923}$ 和 $\dfrac{445725}{9902927}$ 哪个更大。]
+我们当然不想做竖式除法。所以先从两个分式中找线索，看有没有更巧的解法。第二个分式的分子和分母各比第一个大 $4$。这样，本题可以改写为比较
+\[
+  \frac ab\quad\text{和}\quad\frac{a+4}{b+4},
+\]
+其中 $a=445721$、$b=9902923$。用 $a,b$ 算起来，大概比直接用那些大数容易得多。
+
+\begin{concept}
+如果题目中出现很大的数，往往可以用变量代替它们。
+\end{concept}
+
+还可以再进一步，用 $x$ 代替 $4$，这样比较的是
+\[
+  \frac ab\quad\text{和}\quad\frac{a+x}{b+x}.
+\]
+先试几个值，感受一下哪个更大。例如，取 $a=1,b=2,x=3$，有 $a/b=1/2$，而 $(a+x)/(b+x)=4/5$。据此我们猜测
+\[
+  \frac ab<\frac{a+x}{b+x}.
+\]
+原题里的数都是正数，所以令 $a,b,x>0$。从 $a,b,x>0$ 出发，不容易看出怎样得到 $a/b<(a+x)/(b+x)$，所以倒着推。把待证不等式两边同乘 $b(b+x)$ 去掉分母，得
+\[
+  ab+ax<ab+bx.
+\]
+移项得 $(a-b)x<0$。这只有在 $b>a$ 时才成立。对于原题的两个分式，确实有 $b>a$。
+
+现在就可以证明所需的不等式了。若 $b>a>0$ 且 $x>0$，则 $(a-b)x<0$，所以 $ax<bx$。两边加上 $ab$，再提取公因式，得 $a(b+x)<b(a+x)$。两边同除以 $b(b+x)$，得
+\[
+  \frac ab<\frac{a+x}{b+x}.
+\]
+令 $a=445721,b=9902923,x=4$，便得到
+\[
+  \frac{445721}{9902923}<\frac{445725}{9902927}.\qedhere
+\]
+\end{solution}
+
+\begin{solution}{ineq-05}
+从 $0<x,y\le c$ 出发，一时看不出该怎么正推，所以试着倒推。
+
+我们想先消掉待证不等式中那些复杂的分式。最容易的办法是两边同乘左边的分母，不过得先确认它为正。因为 $x,y,c$ 都是正数，$1+\frac{xy}{c^2}$ 也为正。因此，两边同乘 $1+\frac{xy}{c^2}$ 时，不等号的方向不变。得到
+\[
+  x+y\le c+\frac{xy}{c}.
+\]
+又因为 $c>0$，可将两边同乘 $c$，得到
+\[
+  (x+y)c\le c^2+xy.
+\]
+这比原不等式简单多了。把各项移到左边，得
+\[
+  -c^2+(x+y)c-xy\le0.
+\]
+左边可以看作关于 $c$ 的二次多项式。两边同乘 $-1$（并将不等号反向），得
+\[
+  c^2-(x+y)c+xy\ge0,
+\]
+这时二次式和它的因式分解更容易看出来。分解左边，现在只须证明
+\[
+  (c-x)(c-y)\ge0.
+\]
+由于 $c-x\ge0$ 且 $c-y\ge0$，这个不等式成立。
+
+把上述步骤反过来，就能写出证明。
+
+\begin{inequalityproof}
+因为 $x,y\le c$，所以 $c-x\ge0$ 且 $c-y\ge0$。将两式相乘，得 $(c-x)(c-y)\ge0$。展开左边再移项，得 $c^2+xy\ge c(x+y)$。因为 $c>0$，两边同除以 $c$，得
+\[
+  c+\frac{xy}{c}\ge x+y.
+\]
+从左边提取公因式 $c$，得
+\[
+  c\left(1+\frac{xy}{c^2}\right)\ge x+y.
+\]
+由于 $x,y,c$ 都是正数，$1+\frac{xy}{c^2}>0$。两边同除以它，便得到所需的不等式
+\[
+  c\ge\frac{x+y}{1+\frac{xy}{c^2}}.
+\]
+\end{inequalityproof}
+\end{solution}
+
+\begin{solution}{ineq-06}
+这道题我们也来试试倒推。
+
+\emph{解法一。}因为 $a+b$ 和 $c+d$ 都为正，所以可将待证不等式两边同乘 $(a+b)(c+d)$，得到等价的不等式
+\[
+  abc+abd<acd+bcd.
+\]
+其中一些项可以从已知不等式得到。把 $b<d$ 两边同乘 $ac$ 得 $abc<acd$，把 $a<c$ 两边同乘 $bd$ 得 $abd<bcd$，相加即得
+\[
+  abc+abd<acd+bcd.
+\]
+最后只要把最初的倒推步骤倒过来。提取公因式得 $ab(c+d)<cd(a+b)$。两边同除以 $(a+b)(c+d)$，得 $\frac{ab}{a+b}<\frac{cd}{c+d}$。
+
+\emph{解法二。}处理分式时，也可以考虑它的倒数，有时倒数比原分式更简单。（分母为和、分子为积时尤其如此。）
+
+\begin{concept}
+遇到复杂的分式，取倒数往往能让式子变得更好处理。
+\end{concept}
+
+将待证不等式两边取倒数，不等号反向，得
+\[
+  \frac{a+b}{ab}>\frac{c+d}{cd}.
+\]
+两边各拆成两个分式的和，得
+\[
+  \frac1b+\frac1a>\frac1d+\frac1c.
+\]
+由 $0<a<c$，得 $\frac1a>\frac1c$。同理，由 $0<b<d$，得 $\frac1b>\frac1d$。将这两个取倒数后得到的不等式相加，就可以沿着倒推的路线返回去。
+
+\begin{inequalityproof}
+由 $0<a<c$ 和 $0<b<d$ 知 $\frac1a>\frac1c$、$\frac1b>\frac1d$。两式相加，得
+\[
+  \frac1b+\frac1a>\frac1d+\frac1c.
+\]
+两边分别通分，得
+\[
+  \frac{a+b}{ab}>\frac{c+d}{cd}.
+\]
+因为 $a,b,c,d>0$，两边同取倒数，得
+\[
+  \frac{ab}{a+b}<\frac{cd}{c+d}.
+\]
+\end{inequalityproof}
+\end{solution}
+
+\begin{warning}
+问题~\ref{prob:ineq-06} 的解答中，有许多变形在变量全为正时才成立。
+\end{warning}
+
+\Exercises
+\begin{exercise}
+设 $x>y>0$，且 $z\ne0$。判断下列各不等式是否\emph{总是}成立。如果成立，给出证明。如果不成立，举出一个反例。
+\begin{multicols}{2}
+\begin{problemparts}
+  \item $x+z>z+y$
+  \item $(x+y)z>0$
+  \item $x-z>y-z$
+  \item $xz>yz$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+
+\begin{exercise}
+设 $-1<x<0$。将 $x,x^2,x^3$ 从小到大排列。
+\end{exercise}
+
+\begin{exercise}
+证明若 $0<x\le y\le c$，则 $y-x\le c\left(1-\dfrac xy\right)$。
+\end{exercise}
+
+\begin{exercise}
+设正实数 $a,b,c,d$ 满足 $\dfrac ab\le\dfrac cd$。证明 $\dfrac a{a+b}\le\dfrac c{c+d}$。
+\end{exercise}
+
+\begin{exercise}
+证明若常数 $a,b,x,y$ 满足 $a>b>0$ 且 $x>y>0$，则 $\dfrac{a+y}{b+y}>\dfrac{a+x}{b+x}$。
+\end{exercise}
+
+\begin{exercise}*
+设 $0\le a\le b\le c$，且 $a+b+c=1$。证明 $a^2+3b^2+5c^2\ge1$。\quad\textbf{提示：}244
+\end{exercise}

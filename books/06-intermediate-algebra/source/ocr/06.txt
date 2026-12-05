@@ -1,0 +1,1680 @@
+Chapter 6: Polynomial Division
+Local OCR transcription for reference.
+
+--- Printed page 162 | Source PDF page 181 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+=
+
+= + = =|
+
+Life ts too short for long division — Unknown
+
+CHAPTER
+
+Polynomial Division
+
+A polynomial in one variable is an expression of the form
+AnxX" + Agyx" | + dy_px? + +++ +.a4X + Ao,
+
+where x is a variable and each a; is a constant. Each individual summand 4;x' is called a term, and each
+number a; is the coefficient of the corresponding x. The degree of a polynomial is the greatest integer
+n such that the coefficient a, is not equal to 0. So for example, the polynomial 2x* — x° + 3x* — x — 7 has
+degree 4, and the coefficient of x° in this polynomial is —1. The degree of a nonzero constant polynomial
+
+is zero, and the degree of the polynomial 0 is undefined. We call the polynomial 0 the zero polynomial,
+and any other polynomial is a nonzero polynomial.
+
+We say the function f is a polynomial function if f(x) is a polynomial, and we denote the degree of
+f(x) as deg f. We will often refer to a polynomial function simply as a polynomial.
+
+There are some special names for polynomials of certain degrees. For example, a polynomial of
+
+degree 1 is called linear, and a polynomial of degree 2 is called quadratic. The following table lists some
+names used to describe polynomials of specific degrees.
+
+Degree | Name
+
+0 constant
+1 linear
+
+2 | quadratic
+3 cubic
+
+4 quartic
+
+y F j 2 ascribe i - of ’ |
+Polynomials are also sometimes described according to the number of terms they contain. A poly
+
+nomial with one term is a monomial, with two terms is a binomial, and with three terms is
+
+For; a3 ; 5 a trinomial
+or instance, 3x* is a quartic monomial, 2x? +1 isa quadratic binomial, and 8x° — 3x4 + 2x° is a trinomial
+of degree 5.
+
+162
+
+--- Printed page 163 | Source PDF page 182 ---
+
+6.1. POLYNOMIAL REVIEW
+
+6.1 Polynomial Review
+
+In this section, we review polynomial addition, multiplication, and evaluation.
+
+s) od
+
+Froodies
+
+Problem 6.1: Let f(x) = 2x? + 5x + 13 and g(x) = x3 = 3x = 4.
+(a) Find f(9(3)).
+(b) Find f(x) + g(x) and determine its degree.
+(c) For what value of the constant c does the degree of x + f(x) + c- g(x) equal 2?
+
+(d) Find f(x)g(x) and determine its degree.
+
+Problem 6.2: Prove that if f and ¢ are nonzero polynomials, then deg(f : g) = (deg f) + (deg g).
+
+Problem 6.3:
+(a) Let f(x) = 3x° — 4x? + ax - 11 be a polynomial such that f(1) = 2. Find the value of a.
+
+(b) Suppose (3x — 1)’ = apx? + agx® +--+ + ay for constants ap, a),...,47. Find a7 + ag + +++ +a) + a.
+(Source: AHSME)
+
+Problem 6.1: Let f(x) = 2x2 + 5x + 13 and g(x) = x3 — 3x —4.
+(a) Find f(9(3)).
+(b) Find f(x) + g(x) and determine its degree.
+(c) For what value of the constant c does the degree of x - f(x) + c - g(x) equal 2?
+
+(d) Find f(x)g(x) and determine its degree.
+
+Solution for Problem 6.1:
+
+(a) We have g(3) = 3° — 3(3) - 4 = 14, so f(9(3)) = f(14) = 2(14)? + 5(14) + 13 = 475.
+(b) We add the two polynomials the way we add any two expressions—we combine like terms:
+
+f(x) + g(x) = 2x? + 5x4 134+2°-3x-4
+= x9 + 2x? + (5x — 3x) + (13 — 4)
+=x? + 2x7 42049.
+Since x? is the highest power of x in f(x) + g(x), the degree of f(x) + g(x) is 3.
+(c) We have
+x+ f(x) +c: 9(x) = 2x? + 5x? + 13x + cx? - 3ex — 4c
+= (2 + c)x? + 5x” + (13 — 3c)x — 4c.
+
+If the degree of this polynomial is 2, then there must be no x term. So, we must have 2 +c = 0,
+
+163
+
+--- Printed page 164 | Source PDF page 183 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+which gives us c = -2. When c = -2, we have x- f(x) + ¢: g(%) = 5x? + 19x + 8, which does indeed
+have degree 2.
+
+(d) We can use the distributive property to multiply any two polynomials:
+(2x2 + Sx + 13)(x3 — 3x — 4) = 2x2(x9 — Sx — 4) + x(x? - 3x — 4) + 13(0° - 3x — 4)
+= (2x5 — 6x3 — 8x”) + (Sx4 — 15x? — 20x) + (13x? — 39x — 52) (0)
+= 2x5 + 5x4 + 7x? — 23x? - 59x - 52.
+So, the degree of the product is 5.
+oO
+
+We can also multiply two polynomials by “stacking” them, just as we do for long multiplication of
+numbers. Here’s an example:
+
+x -3x —-4
+
+x 2x? 45x 413
++13x3 -39x -52 (&)
++5x4 -15x2 -20x (4)
++ 2x -6x3 -8x? (*)
+
+2° +5x4 +739 ~-23x7 -59x -52
+
+The lines marked (#) in our “stacked” multiplication result from multiplying x3 — 3x — 4 by each
+term, in tum, of 2x? + 5x + 13. In other words, we're just doing the distributive property. We can see
+this clearly by noticing that the polynomials in these lines are the same as the polynomials that appear
+in the line marked (¢) in our distributive expansion above.
+
+Notice in our final part above that deg f = 2, deg g = 3, and deg(f - g) = 2+3 = 5. Is this justa
+coincidence?
+
+Problem 6.2: Prove that if f and g are nonzero polynomials, then deg(f - g) = (deg f) + (deg g).
+distaste soananers
+
+a EE ee sd Sette ek
+
+- ee
+
+Solution for Problem 6.2: Let deg f = n and deg g = m. To relate the degrees of f(x) and 9(x) to f(x) - g(x),
+we start by writing f(x) and g(x) in general form:
+
+F(X) = 2" + yx" + yg"? + +++ + aX +A,
+a(x) = Dax” ahs Din") rs Bm 2x"? Pecswest bix rs bo.
+
+Because the degree of f(x) is n, we know that a, is nonzero, (Otherwise, f(x) would have no x" term.)
+Similarly, we know that bm, is nonzero because the degree of g(x) is m. When we take the product
+f(x) - g(x), the highest power of x will occur when we multiply the highest powers of x in f(x) and g(x)
+to get (anx")(bmx”) = anbyx"*". Because a, and by, are nonzero, we know that a,b», # 0, so the product
+f(x) - g(x) has a term with x"*”". All other terms in f(x) - g(x) have a lower power of x. Since x"*™ is the
+highest power of x in h(x), the degree of h is n + m. Since the degree of f is n and the degree of g is m,
+we see that
+
+(deg f) + (deg g) = deg h.
+
+164
+
+--- Printed page 165 | Source PDF page 184 ---
+
+6.1. POLYNOMIAL REVIEW
+
+This relationship holds even if f(x) or g(x) is just a nonzero constant, because the degree of a nonzero
+constant is 0. However, our rule above breaks if we try to define the degree of the polynomial 0. To see
+why, suppose f(x) = 0, g(x) = x2, and h(x) = f(x) > g(x). Then, we have h(x) = 0, Our relationship above
+gives us
+
+deg f + 2 = degh,
+so we have (deg 0) + 2 = (deg 0). There’s no value we can assign to (deg 0) to make this equation true,
+so we can’t define the degree of 0.
+
+WARNING!! _ The degree of the polynomial 0 is undefined, though some mathe-
+= maticians conventionally define the degree of 0 to be —ov.
+
+oO
+
+Problem 6.3:
+(a) Let f(x) = 3x3 — 4x2 +ax-11 bea polynomial such that f(1) = 2. Find the value of a.
+
+(b) Suppose (3x-1)? = a7x7 +.agx° +--+) +a for constants ap, d),...,47. Find a7 +a +++ +a) +49.
+(Source: AHSME)
+
+Solution for Problem 6.3:
+
+(a) Substituting x = 1 into the polynomial, we have f(1) = 3-4+a-—11=a—12. Since f(1) = 2, we
+havea-12=2,soa=14.
+
+(b) Multiplying out (3x - 1)” looks a little scary. However, a quick glance at part (a) gives us an idea.
+In part (a), we see that f(1) = 3-4 +a—11. These numbers look familiar—they’re the coefficients
+of f(x)! This is no coincidence; when we let x = 1, each term is equal to the coefficient of that
+term. Returning to the problem in this part, we see that letting x = 1 gives us the expression
+a7 + a +++ +4) +a on the right, and our equation then is
+
+(3-1-1)? =a7 +06 4+-+-+0) +a.
+
+Evaluating the left side gives us a7 + 45 +--+ + a) +.@9 = 2” = 128.
+
+‘Concept: Substituting a value for the variable in a polynomial! can give us useful
+(C= _ information about the coefficients of the polynomial. In particular, letting
+the variable equal 1 gives the sum of the coefficients of the polynomial.
+
+Speaking of coefficients, we have a little more vocabulary before we continue. The term of a
+polynomial with the highest power of the variable is called the leading term and the coefficient of this
+term is the leading coefficient. If the leading coefficient of the polynomial is 1, then the polynomial is
+called a monic polynomial.
+
+6.1.1 Let g(x) = 2x7 +5x+7. If h(x) is a polynomial such that h(x) = [g(x) + 3][g(x) +9], then what is the
+degree of h(x)?
+
+165
+
+--- Printed page 166 | Source PDF page 185 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+6.1.2 Let f(x) = x4 +x? —2 and g(x) = 2x3 + 3x7 + 4x +5.
+
+(a) What is the degree of f(x)?
+
+(b) What is the degree of 9(x)?
+
+(c) Find the degree of f(¢(x)).
+
+(d) Find the degree of f*(x).
+
+(e) Find the sum of the coefficients in the expansion of g(f(x)).
+
+6.1.3 Ifaxd + bx? + cx +d = (x2 + 2x — 8)(x — 3) — (x — 2)(2? + 5x + 4) for all values of x, then what is the
+value ofa+b+c+d?
+
+6.1.4 Find the degree of f(g(x)) given that f and g are polynomials such that the degree of fis mand
+the degree of g is m, where m and n are nonnegative integers.
+
+6.2 Introduction to Polynomial Division
+
+i}
+
+| Problem 6.4: Suppose that a, b, and c are constants such that
+(2x7 + 3x + 7)(ax? + bx +c) = 2x4 + 11x? + 9x* + 13x - 35.
+
+(a) Use the coefficient of x7 to find a.
+(b) Use the coefficient of x° to find b.
+
+(c) Find c. Check your answer by expanding the product on the lefi side using your values of a, b,,
+and c.
+
+4+ 7x? -x4+11
+
+| Problem 6.5: In this problem we divide x* + 7x* - x +11 by x-5. Let g(x) = 5 , SO
+x-
+
+(x — 5)gi(x) = 98 + 7x? — x +11.
+(a) Why must the highest degree term of g1(x) be x2?
+(b) Let ¢1(x) = x7 + go(x), so that we have
++77 -x411 ~~,
+se xX” + Qo(x).
+Find (x — 5)g2(x) by multiplying this equation by x - 5. Find the highest degree term of g(x).
+(c) Let go(x) = ax + g3(x), where ax is the highest degree term from part (b), so we have
+
+3+ 7x27 x 411
+x-5
+
+=x +ax+ 83(X).
+Find g3(x)
+
++72 ~x411 ,
+1-5 q(x) 75’ Where q(x) is a polynomial
+
+(d) Combine the previous parts to write
+and r is a constant.
+
+166 oo
+
+--- Printed page 167 | Source PDF page 186 ---
+
+6.2. INTRODUCTION TO POLYNOMIAL DIVISION
+
+Problem 6.4: Find the constants a, b, c such that
+
+(2x? + 3x + 7)ax? + bx +c) = 2x4 + 11? + 9x? + 13x - 35,
+
+Solution for Problem 6.4: The only way to produce an x* term when expanding the product on the left
+side is when multiplying (2x2)(ax2) = 2ax*. This must equal the 2x‘ on the right, so we must have 2a = 2,
+which gives us a = 1. Now we seek the constants b and c such that
+
+(2x2 + 3x + 7)(x2 + bx +c) = 2x4 + 11x? + 9x? + 13x - 35.
+
+Looking at the x* term helped us find a, so let’s take a look at the x° term. On the right, we have 112°,
+and the only x° terms that will appear in the expansion on the left side are (2x?)(bx) and (3x)(x?). So, we
+
+must have
+2bx? + 3x? = 11x°.
+
+Therefore, we must have 2b + 3 = 11, so b = 4. We could move on to x* to find c, or we can use a bit of
+a shortcut by noticing that the only constant term in the expansion of (2x? + 3x + 7)(ax? + bx + c) is 7c,
+so we must have 7c = —35 to match the constant term of the given quartic polynomial. This gives us
+c = —5. Checking our answer, we find that
+
+(2x? + 3x + 7)(x2 + 4x — 5) = 2x4 + 11x? + 9x? + 13x - 35.
+Oo
+
+This section is titled “Introduction to Polynomial Division,” but the last problem is a multiplication
+problem. What does it have to do with division?
+
+One way to think of division is as the “reverse” of multiplication. In other words, when trying to
+evaluate the division 35/7, we can ask ourselves, “By what must we multiply 7 to get 35?” Because
+7X5 = 35, we know that 35/7 = 5. In much the same way, because our work in Problem 6.4 tells us that
+
+(2x? + 3x + 7)(x2 + 4x — 5) = 2x4 + 1129 + 9x? + 13x - 35,
+
+we know that
+2x4 + 11x39 + 9x? + 13x -— 35
+
+= -—5.
+2x2 + 3x47 x +a
+
+Let’s try using this insight to perform a polynomial division.
+
+Problem 6.5: Let f(x) = x° + 7x2 — x +11 and d(x) = x— 5. Find a polynomial q(x) and a constant r
+such that
+
+Solution for Problem 6.5: Let
+
+2 +7x?-x4+11
+
+x-5 ;
+We hope to write gy (x) in the form q(x) + r/(x — 5), where q(x) is a polynomial and r is a constant. We
+multiply the equation by x-5to get rid of the denominator, and we have
+
+g(x) =
+
+(x = 5)gy(x) = 2° + 7x? - x +11.
+
+167
+
+--- Printed page 168 | Source PDF page 187 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+This means we seek the expression that we must multiply x—5 by to get x° +7x° —x+11. The —
+on the right is x°, so we know the leading term of (x—5)gi(x) must also be x". So, we let gi(x) = ¥ aa
+for some expression 2(x), since this makes the leading term of (x — 5)(x* + g2(x)) be x°. So, now we
+
+(x — 5)(x? + go(x)) = x + 7x? -— x +11.
+Expanding the product on the left gives
+(x — 5)x? + (x — 5) go(x) = x +: 7x7 —x +11.
+Subtracting (x — 5)x? from both sides gives us
+(x — 5) go(x) = 2° + 7x? — x +11 - (x —5)x? = 12x* — x + 11.
+
+We need a 12x? term in the expansion of (x — 5)g2(x) to match the 12x? term in 12x? — x + 11, so we let
+82(x) = 12x + g3(x), which gives us
+
+(x — 5)(12x + g3(x)) = 12x*-x +11.
+Expanding the product on the left gives
+(x — 5)(12x) + (x -— 5)g3(x) = 12x? —x +11,
+so we have
+(x — 5)g3(x) = 12x* — x +11 — (x — 5)(12x) = 59x +11.
+
+We need a 59x term in the expansion of (x—5)g3(x) to match the 59x on the right, so we let ¢3(x) = 59+94(x),
+which gives us
+
+(x — 5)(59 + ga(x)) = 59x +11.
+Expanding the left side gives us
+
+59(x — 5) + (x — 5)g4(x) = 59x + 11.
+Simplifying this equation, we have
+(x — 5)g4(x) = 306.
+Uh-oh. Clearly g4(x) isn’t a polynomial. Did we make a mistake?
+No! Dividing this equation by x — 5 gives us
+
+(x) = 206.
+& ~ x¥-5'
+
+If we look back through our steps, we have
+
+81(x) = x7 + g(x)
+=x? +1274 83(Xx)
+= x7 + 12x +59 + g4(x)
+
+= 24127 +59 4 206
+
+x-5
+
+--- Printed page 169 | Source PDF page 188 ---
+
+6.2. INTRODUCTION TO POLYNOMIAL DIVISION
+
+So, we have
+x3 +732 -
++ 7x eT 4 102 40 + =
+x-5 x-5
+
+which means our desired q(x) and r are q(x) = x? + 12x + 59 and r = 306. 0
+
+When we divide one integer into another, we have a quotient and a remainder. For example, 233
+divided by 5 gives a quotient of 46 and a remainder of 3:
+
+233 3
+“5 = 46+ 5°
+
+Multiplying this equation by the divisor, we see that we can also express our division in terms of
+multiplication and addition:
+233 = 5 x 46 + 3.
+
+The remainder of a division is always less than the divisor (the number we are dividing by).
+
+In general, we can express the fact that n divided by d gives a quotient q with remainder r (where
+O<r<d)as
+
+=qt
+
+.~ a
+IS
+
+Multiplying both sides by d gives us
+n=qd+r.
+
+So, when dividing an integer n by another integer d, we seek the integers q and r such that n = qd +r
+and0<r<d.
+
+Dividing polynomials is essentially the same game. When we divide the polynomial f(x) by the
+polynomial d(x), we seek polynomials q(x) and r(x) such that
+
+SG
+
+r(x)
+d(x) —
+
+alt ay
+Multiplying both sides by d(x) gives us
+F(x) = q(x) - d(x) + r(x).
+
+When dividing one integer into another, the remainder must be less than the divisor. For polynomials,
+our measure of the “size” of a polynomial is its degree. When dividing the polynomial d(x) into f(x), the
+remainder must either be 0, or the degree of the remainder must be less than the degree of the divisor.
+
+Important: When the polynomial f(x) is divided by the polynomual d(x), the quotient
+WW q(x) and remainder r(x) are the polynomials such that
+
+F(x) = q(x) d(x) + r(x)
+
+and either r(x) = 0 or degr < deg d.
+
+If the remainder is 0 when the polynomial f(x) is divided by the polynomial d(x), then we say that
+f(x) is divisible by d(x). Again, this is just like division of integers: if the remainder is 0 when the integer
+nis divided by an integer d, then n is divisible by d.
+
+169
+
+--- Printed page 170 | Source PDF page 189 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+We've already seen a couple examples of polynomial division. In Problem 6.4, we found that
+
+2x4 + 112° + 9x? + 13x - 35
+
+=x7+4r-5,
+2x2 + 3x+7
+
+so the quotient when 2x4 + 11x? + 9x? + 13x —35 is divided by 2x2 + 3x +7 is x? +4x —5, and the remainder
+is 0. Therefore, 2x4 + 11x + 9x? + 13x — 35 is divisible by 2x* + 3x + 7.
+
+In Problem 6.5, we found that
+
+34.732 - 0
+x + 7x? X+11 2 9x 4594 2H.
+x-5 x-5
+
+The quotient is x? + 12x + 59 and the remainder is 306.
+
+WARNING!! | The remainder is 306, not 306/(x — 5), just as the remainder when 33
+* is divided by 5 is 3, not 3/5.
+
+Multiplying Equation (@) by x — 5 gives us
++ 7x7 —x 411 = (x —5)(x? + 12x + 59) + 306.
+We can check our work by expanding the product on the right side:
+
+(x — 5)(x? + 12x + 59) + 306 = x(x* + 12x + 59) — 5(x? + 12x + 59) + 306
+= x9 + 12:7 + 59x — 5x7 — 60x — 295 + 306
+=x + 7x7 —x +11.
+
+This matches our original f(x), so our quotient and remainder are correct.
+
+Concept: Just as you can check integer division with multiplication and addition,
+
+you can check polynomial division. If f(x) divided by d(x) gives a quotient
+of q(x) and remainder of r(x), we must have
+
+d(x) - q(x) + r(x) = f(x).
+
+You may have found a somewhat faster solution to Problem 6.5 on your own. However, we can
+use our solution above to build a method of long division for polynomials that is very much like the
+
+long division we perform to divide one integer into another. We’ll now walk through our solution to
+Problem 6.5 again, and develop our long division method as we go.
+
+Our initial set-up is just like integer long division; this is shown (6.1)
+at right. When we are finished, line (6.1) will contain the quotient.
+On line (6.2), we place the polynomial we are dividing inside the
+division bracket and we place the divisor on the left.
+
+x—5\x2 + 7x2 — x + 11 (6.2)
+
+--- Printed page 171 | Source PDF page 190 ---
+
+6.2. INTRODUCTION TO POLYNOMIAL DIVISION
+
+Our first step in our solution to Problem 6.5 was to find the highest degree term of g)(x) such that
+(x — 5)91(x) = 0 +7x* —x +11.
+
+Since x times the highest degree term of g(x) must equal x°, the highest degree term of g1(x) is x°/x = x?.
+This is the leading term of our quotient.
+
+In our long division, we find the leading term of our quotient by i. (6.1)
+dividing the leading term of the divisor (x — 5) into the leading term x- 5|x3 + 7x2 ~ x + 11 (6.2)
+of x9 +7x? — x +11. We place the resulting x? in line (6.1) as the leading
+term of our quotient.
+
+Next in our solution to Problem 6.5, we write gi (x) = x? + go(x), so (x—5)(x? + go(x)) = x9 + 7x2 —x 411.
+Expanding the left side gives us (x — 5)x? + (x — 5)go(x) = x3 + 7x2 —x + 11. Rearranging this gives us
+
+(x — 5)go(x) = x? + 7x? — x 411 - (x —5)x? = 12x27 -x +11. (a)
+So, (x — 5)g2(x) gives us what’s left when (x — 5)x? is subtracted from x3 + 7x2 — x +11.
+
+In our long division, we multiply the quotient term we just found - (6.1)
+(x*) by the divisor (x—5), and subtract this product from x3+7x2-x4+11 ¢~§ e+ 72-x+4+11 (6.2)
+on line (6.3). The subtraction is exactly the same as the subtraction Be 5x2 (6.3)
+on line (#). Notice that the resulting difference, 12x? — x + 11, on line ,
+(6.4) is the same as the final right side on line (@) above. 12x? — x + 11 (6.4)
+
+Now, we simply repeat the process, finding the highest degree term of g2(x) using our equation
+(x — 5)go(x) = 12x? -x 411.
+
+Notice that we are essentially just dividing x — 5 into 12x? — x + 11 in this step. The highest degree term
+of g(x) times x gives us 12x”, so the highest degree term of $2(x) is 12x?/x = 12x.
+
+In our long division, we are also now dividing x — 5 into the x2 + 12x (6.1)
+polynomial 12x? — x + 11 on line (6.4). We find the next term of the ens 5x3 + 7x2 -—x +11 (6.2)
+quotient by dividing the leading term of the divisor x — 5 into the P- 52 (6.3)
+leading term of our difference 12x? — x + 11 on line (6.4). This gives il .
+us 12x*/x = 12x, which we place as our next term of the quotient in 12x? - x + 11 (6.4)
+line (6.1).
+
+Extra! The Universe 1s a grand book which cannot be read until one first learns to comprehend the
+
+“ee Janguage and become familiar with the characters in which it is composed. It is written in the
+language of mathematics.
+
+~ Galileo Galilei
+
+171
+
+--- Printed page 172 | Source PDF page 191 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+Next up in our solution to Problem 6.5, we write go(x) = 12x + 93(x), So we have
+(x — 5)(12x + g3(x)) = 12x? - x +11.
+As before, we expand the left side to get (x — 5)(12x) + (x -5)ga(x) = 12x*-—x +11. Rearranging then gives
+(x — 5)g3(x) = 12x? — x + 11 - (x - 5)(12x) = 59x +11. (4)
+So, (x — 5)g3(x) gives us what's left when (x — 5)(12x) is subtracted from 12x? — x + 11.
+
+Now back to our long division. We multiply the quotient term x24 12x (6.1)
+we just found (12x) by the divisor (x—5), and subtract this product) y_5/,3 + 7x2 - x + 11 (6.2)
+from 12x? - x + 11 on line (6.4). The subtraction is exactly the same Be 52 (6.3)
+
+as the subtraction on line (#). Notice that the resulting difference
+on line (6.6), 59x + 11, is the same as the final right side on line 12x* — x + 11 (64)
+(#) above. This step should look very familiar. It’s essentially the 12x? — 60x (6.5)
+same process that produced line (6.4). 59x + 11 (6.6)
+
+You know what's coming next. Our equation (x — 5)g3(x) = 59x + 11 tells us that the highest degree
+term of 93(x) is 59x/x = 59. So, we have g3(x) = 59 + g4(x), and (x — 5)(59 + ga(x)) = 59x + 11. Expanding
+the left side and rearranging gives
+
+(x —5)g4 = 59x + 11 — (x — 5)(59) = 306.
+
+We can’t divide anymore, so 306 is our remainder and our quotient is x? + 12x + 59.
+
+We continue with our long division by dividing x — 5 into x2 + 12x + 59 (6.1)
+59x + 11 on line (6.6). This tells us the next term of our quotient y_5/73 4+ 7x2- x4 11 (6.2)
+is 59x/x = 59, which we place on line (6.1). We then subtract the Be 5x2 (6.3)
+product of this term and the divisor (59(x—5)) on line (6.7), which :
+gives us a difference of 306 on line (6.8). We can’t divide any 12x7 - x+ 11 (64)
+further, because the leading term of the divisor doesn’t divide 12x* — 60x (6.5)
+into the leading term of line (6.8). So, line (6.1) gives us our 59x + 11 (6.6)
+quotient and line (6.8) gives us our remainder, and we have
+
+59x — 295 (6.7)
+x4 7x- x4) _ 2s 9p 4594 208 306 (6.8)
+x—5 x=5
+
+Now, it’s your turn to try long division. Don’t be intimidated by more complicated divisors such as
+2x — 1 or x* - 3x +5. The long division process for these works exactly the same way it did above for
+x—5. At each step, we are dividing the divisor into a polynomial. We divide the leading term of the
+polynomial by the leading term of our divisor to get the next term in the quotient. Then, we subtract
+the product of this next term and the divisor from the polynomial, This gives us a new polynomial to
+divide by the divisor in our next step.
+
+Problem 6.6: Find the quotient and remainder when x + 6 is divided into 3x2 + 3x —7.
+
+172 =
+
+--- Printed page 173 | Source PDF page 192 ---
+
+6.2. INTRODUCTION TO POLYNOMIAL DIVISION
+
+Problem 6.7: Steve divided 2x - 1 into 6x4 - 7x° + 22x? - 24x - 13 and came up with a quotient of
+6x' — x? + 21x = 3 and a remainder of —16. Looking at his answer, he immediately knew he had
+
+made a mistake. How could he quickly tell he made a mistake, and what are the correct quotient and
+remainder?
+
+Problem 6.8: Steve's at it again. He divides x° — 3x + 5 into x4 - 3x’ + 7x - 1, and gets a quotient of
+xv with a remainder of 2x — 1. Again, he immediately realizes he has made a mistake. How could he
+quickly tell he made a mistake, and what are the correct quotient and remainder?
+
+Problem 6.9: In this problem we explore why the quotient and remainder are unique when one
+polynomial is divided into another. Suppose we are dividing the polynomial d(x) into f(x). Let qi(x)
+and r(x) be polynomials such that either r;(x) = 0 or deg r; < degd, and
+
+f(x) = d(x) + qi(x) + n(x).
+Let q2(x) and r(x) also be polynomials such that either r(x) = 0 or deg rz < deg d, and
+F(x) = d(x) « q2(x) + r2(x).
+We will show that g2(x) and q)(x) must be the same, and that r2(x) and r;(x) must be the same.
+
+(a) Eliminate f(x) from our two equations by subtracting the second from the first.
+
+(b) Rearrange the equation in part (a) by putting the remainders on the right side and the other
+terms on the left side.
+
+(c) Compare the degrees of both sides of the equation from part (b) to explain why q;(x) and q2(x)
+must be the same, and rj(x) and r2(x) must be the same.
+
+Problem 6.6: Find the quotient and remainder when x + 6 is divided into3x2+3x-7. :
+
+Solution for Problem 6.6: We divide the leading term of x + 6 into the 3x - 15 (6.6.1)
+leading term of 3x”+3x—7 to get the first term of our quotient, 3x2/x = 3x. y 4 6|3x2 + 3x- 7 (6.62)
+We place this term on line (6.6.1), and then place the product of this term
+
+and the divisor on line (6.6.3). We then subtract this product on line aot + ee sabia
+
+(6.6.3) from 3x + 3x — 7 to get line (6.6.4). Then, we divide the leading ~ 5x - 7 (6.6.4)
+term of x + 6 into the leading term on line (6.6.4), which gives us the — 15x — 90 (6.6.5)
+next term of our quotient, -15. We place this term on line (6.6.1), then 83 (6.6.6)
+
+subtract the product of this term and x + 6 from line (6.6.4). The degree
+of the difference (line (6.6.6) is less than the degree of x + 6, so we can’t divide anymore.
+
+The quotient is 3x — 15 and the remainder is 83. Checking our answer, we have
+
+(3x — 15)(x + 6) + 83 = 3x* + 3x - 90 + 83 = 3x2 +3x-7,
+
+as expected. 0
+
+173
+
+--- Printed page 174 | Source PDF page 193 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+Problem 6.7: Steve divided 2x — 1 into 6x4 — 7x + 22x° - 24x - 13 and came up with a quotient
+of 6x3 — x? + 21x — 3 and a remainder of —16. Looking at his answer, he immediately knew he had
+made a mistake. How could he quickly tell he made a mistake, and what are the correct quotient and §
+
+: >
+remainder? :
+
+Solution for Problem 6.7: If Steve’s answer is correct, then we must have
+6x! — 7x3 + 22x? - 24x -— 13 = (6x° — x7 + 21x — 3)(2x - 1) - 16.
+
+We don’t have to multiply out the entire right side to see that the two sides are not the same. The leading
+term of the right side is clearly 12x‘, which doesn’t match the leading term on the left. So, Steve made
+a mistake. Let’s figure out what the answer should have been. (As an extra challenge, see if you can
+figure out how Steve made his mistake.)
+
+As before, we form our quotient by dividing the 3x9 - 2x7 + 10x- 7 (6.7.1)
+leading term of the divisor into the leading terms of 9, — 1 [6x4 — 7x3 + 22x? — 24x - 13 (6.7.2)
+each of the polynomials on lines (6.7.2), (6.7.4), (6.7.6), 6x4 — 3x3 (6.73)
+and (6.7.8). On lines (6.7.3), (6.7.5), (6.7.7), and (6.7.9),
+we subtract the product of the divisor and each suc- — 4x° + 22x? — 24x — 13 (6.7.4)
+cessive term of the quotient, thereby creating the next - 43 + 2x (6.7.5)
+polynomial into which we divide 2x — 1. The degree 20x? — 24x — 13 (6.7.6)
+
+of the polynomial we produce on line (6.7.10) is less
+
+= Wie
+than the degree of the divisor, so we can’t divide any 20x? — 10x (6.7.7)
+further (and line (6.7.10) is our remainder). ~ 14x — 13 (6.7.8)
+So, the quotient is 3x° - 2x? + 10x — 7 and the re- ~ 14x + 7 (679)
+mainder is -20. We can check this in the usual way: — 20 (6.7.10)
+
+(2x — 1)(3x? — 2x7 + 10x — 7) — 20 = 2x(3x3 - 2x? + 10x — 7) — 1(3x° — 2x7 + 10x — 7) — 20
+= 6x4 — 4x3 + 20x? - 14x — 3x° + 2x? - 10x + 7-20
+= 6x4 — 7° + 22x? — 24x - 13.
+
+This matches the original polynomial we are dividing into on line (6.7.2), so our quotient and remainder
+are correct. 0
+
+Problem 6.8: Steve's at it again. He divides x? - 3x +5 into x* — 3x? + 7x - 1, and gets a quotient of ;
+x with a remainder of 2x - 1. Again, he immediately realizes he has made a mistake. How could he}
+
+quickly tell he made a mistake, and what are the correct quotient and remainder? ‘
+Ore carts a ee YT ER EK Re oe BS |
+
+Solution for Problem 6.8: \f Steve is correct, then we must have x4 — 3x? + 7x —1 = (x2 —3x +5)(x) +2x-1,
+
+but the degree of the right side is not the same as the degree of the left side. Therefore, the two sides
+cannot be the same.
+
+We'll have to fix Steve’s mistake. Before we get started with our division, we notice that the
+polynomial we are dividing has no x* term, (Hmmm... Maybe that’s what Steve overlooked.)
+
+174
+
+--- Printed page 175 | Source PDF page 194 ---
+
+6.2. INTRODUCTION TO POLYNOMIAL DIVISION
+
+WARNING!! When dividing one polynomial by another, be careful not to overlook
+vg “missing” terms. These terms aren't really missing—their coefficients
+are 0. Include such terms in your long division by writing them with
+
+a coefficient of 0,
+
+Even though our divisor is not linear, we can use x - 5 (6.8.1)
+long division just as we have done before. Tofindthe 42 — 3 +5 | x= 3x3 + 0x2 + 7x - 1 (6.8.2)
+first term of our quotient, we divide the leading term 4
+of the divisor into the leading term of the volynomial x - Sat + Set meee
+on line (6.8.2). This gives us x*/x* = x? as the first - 5x7 + 7x - 1 (6.8.4)
+term of the quotient, and we place this term on line — 5x2 + 15x - 25 (6.8.5)
+(6.8.1). We then subtract the product x?(x* — 3x + 5) — 8x + 24 (6.8.6)
+
+on line (6.8.3). Notice that both the x* and x° terms
+
+are eliminated. So, when we divide the leading term of the divisor into the leading term of the difference
+on line (6.8.4), the next term of our quotient is a constant term, —5x"/x? = -5, not a linear term. We then
+subtract (-5)(x? — 3x + 5) on line (6.8.5). The resulting difference on line (6.8.6) has a smaller degree than
+the divisor, so we can’t divide anymore.
+
+The quotient is x* — 5 and the remainder is —8x + 24. As before, we check our work:
+
+(x? — 3x + 5)(x? — 5) — 8x +24 = (x? — 3x + 5)(x") + (x? — 3x + 5)(-5) - 8x + 24
+= x4 — 3x + 5x? - 5x? + 15x — 25 - 8x + 24
+= x! 3x9 + 7x-1.
+
+Throughout this section, we have assumed that it is always possible to find a quotient, q(x), and
+remainder, r(x), such that f(x) = q(x) d(x) + r(x) and either degr < degd or r(x) = 0. Our long division
+process makes it intuitively obvious why this is true, but we won’t go through all the details proving
+this fact. We will, however, prove that there’s not more than one possible quotient and remainder for
+each polynomial division.
+
+Problem 6.9: Show that for any two polynomials f(x) and d(x), where d(x) # 0, there is not more
+than one pair of polynomials q(x) and r(x) such that f(x) = (x) - d(x) + r(x), and either r(x) = 0 or
+degr < degd.
+
+ai er rE Se ES ee em Not de sae tS coset!
+
+Solution for Problem 6.9: Suppose we have
+
+F(x) = qi(x) - d(x) + (x)
+and
+
+S(x) = qa(x) d(x) + r2(x),
+where deg r; < degd (or r;(x) = 0) and deg ro < deg d (or ro(x) = 0).
+
+Our two equations have a lot of different polynomials in them. We can at least eliminate f(x) by
+subtracting the second equation from the first. This gives us
+
+O = qi(x) + d(x) ~ qa(x) « d(x) + (x) — r().
+
+--- Printed page 176 | Source PDF page 195 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+We bring the two terms with d(x) to the left and factor d(x) out of both terms to give
+d(x)(g2(x) — qi(x)) = r(x) = r2(x).
+
+The left side of this equation either is 0 or has degree at least degd. However, because the degree of
+a remainder cannot equal or exceed that of the divisor, the degrees of r(x) and r2(x) cannot equal or
+exceed deg d, which means that deg(r; — r2) < deg d or r(x) — r2(x) = 0. Therefore, the right side of the
+equation either is 0 or has degree less than deg d. Combining this with our observation about the degree
+of the left side, we see that the only way the two sides are equal for all x is if both sides are 0.
+
+Since r(x) — ro(x) = 0, we have r(x) = r(x). Since d(x)(q2(x) — qi(x)) = 0 and d(x) is a nonzero
+polynomial, we must have q2(x) — q(x) = 0, so q2(x) = qi(x) for all x. (This glosses over the possibility
+that q2(x) = 9;(x) for all x except where d(x) = 0. That this is impossible is a consequence of the Identity
+Theorem, which we study in Section 7.6.)
+
+We have therefore shown that for any two polynomials f(x) and d(x), there cannot be more than one
+pair of polynomials q(x) and r(x) such that either r(x) = 0 or degr < degd, and
+
+F(x) = q(x) - d(x) + r(x).
+
+Note that we've only proved that there is no more than one pair of polynomials q(x) and r(x) that satisfy
+these conditions. We haven’t proved that these polynomials q(x) and r(x) must always exist, though our
+process for polynomial division described earlier in this section gives us some intuition for why they
+must exist. 0
+
+Important The quotient and remainder in polynomial division are unique In other
+VY words, for any two polynomials f(x) and d(x), there’s exactly one pair of
+polynomials q(x) and r(x) such that either r(x) = 0 or degr < degd, and |
+
+f(x) = q(x) - d(x) + r(x).
+
+6.2.1 Find the quotient and remainder for each of the following polynomial divisions:
+
+(a) x* -19x +17 divided by x +7
+
+(b) 3x4 + 13x? — 9x + 122 divided by x*+x+4
+
+(c) 4x°+2x—1 divided by 2x +3
+
+(d) 19x° divided by x -1
+6.2.2 Find a constant c such that there is no remainder when x° + cx? + 4x — 21 is divided by x — 3.
+6.2.3 Find a if the remainder is a constant when x° + 3x? + ax + 13 is divided by x* + 3x — 2.
+
+6.2.4 Teresa divides 3x4 +2x*—7x? +4x—1 by x +2 and gets a quotient of 3x° — 4x* +x +2 and a remainder
+of 5. How can Teresa quickly realize that she made a mistake without performing the division again,
+and without multiplying x + 2 by her quotient?
+
+176
+
+--- Printed page 177 | Source PDF page 196 ---
+
+6.3. SYNTHETIC DIVISION
+
+6.3 Synthetic Division
+
+Dividing polynomials by binomials of the form x ~ a will prove to be very useful. But long division is,
+well, pretty long. Fortunately, there’s a more compact way to divide a linear binomial into a polynomial.
+We call this method synthetic division.
+
+We'll walk through an example of synthetic division, then let you try.
+
+(6.1) 5} 1 7 -1 11 (9)
+
+x-5| x3 + 7x2 - x + 11 (62) ps
+
+Above, we have the initial set-up for long division on the left and for synthetic division on the right.
+When we divide a polynomial by x - a using synthetic division, we start by placing a to the left of our
+division bracket and the coefficients of the polynomial we are dividing (including coefficients of 0 for
+any missing terms) inside the bracket.
+
+WARNING!! — When we divide by x —a using synthetic division, we put ato the left
+* of the division bracket, not -a. So, for example, when we divide by
+x — 5, we put 5 to the left of the division bracket.
+
+We have one column inside the bracket for each power of the variable in the polynomial, just as we have
+one column in our long division for each power of the variable. The row (4) is used for our quotient and
+remainder.
+
+1x2 (6.1) 5/1 7 -1 nu @)
+x-5| 3472 -x +11 62) ; >
+»
+
+Because we are dividing by x — 5, the leading term of the quotient has the same coefficient as the
+leading term of the polynomial we are dividing. So, we copy the leading coefficient of the polynomial
+we are dividing to the quotient row (4).
+
+WARNING!! — Synthetic division only works when the coefficient of the linear term
+“f in the divisor is 1.
+
+Later in this section, we’ll learn how to handle divisors in which the coefficient of the linear term is not 1.
+
+Extra! Synthetic division is also occasionally referred to as Ruffini’s rule, after Italian math-
+--- ematician Paolo Ruffini, who was supposedly one of the first to use this method of
+polynomial division. Though Ruffini was appointed professor of the foundations of
+analysis (a branch of mathematics) at the University of Modena in 1788 when he was
+
+only 23, he also held degrees in philosophy, medicine, and surgery.
+
+--- Printed page 178 | Source PDF page 197 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+1x? (6.1) 5| 1 7 -1 1 (&)
+x-5| x3 + 7x2 — x 4 11 (6.2) oo — pa
+x = 5x (6.3)
+
+In the long division above, after finding the first term of the quotient, we will subtract x?(x — 5) from
+the polynomial on line (6.3) above. We know that the x° terms will cancel in this subtraction, so we
+focus on the x? terms. Notice how the —5:x? term is formed: it is the product of the term we just put in
+the quotient (x?) and the constant term of the divisor (—5). Therefore, the coefficient equals the product
+of the coefficient of the term we just put in the quotient and the constant term of the divisor.
+
+Turning to our synthetic division, the number to the left of the line is the negative of the constant
+term of the divisor, and the number we just placed in the quotient row (@) is the coefficient of the term
+we just found in the quotient. So, we place the product of these two numbers, 5-1 = 5, in the next
+column on row (). The 5 we place in this row corresponds to the —5x? in line (6.3) of our long division.
+The 5 in row (¢) is the opposite of the coefficient of x? in line (6.3) because the sign of the number to the
+left of the line in the synthetic division is the opposite of the constant term of the divisor.
+
+1x? + 12x (6.1) 5/ 1 7 -1 #11 (9)
+x-5| 8+ 72 -x+4 11 62) 5 ()
+8 - 522 (6.3) : & (*)
+
+12x — x + 11 (64)
+
+In the long division, we subtract —5x? on line (6.3) from the 7x? on line (6.2) to give us 12x? on line
+
+(6.4). This is the leading term of the next polynomial into which we divide x — 5. So, the next term of
+our quotient is 12x*/x = 12x.
+
+Turning to our synthetic division, the 5 in row (¢) is the opposite of the corresponding coefficient of
+x? in line (6.3). Therefore, instead of subtracting the 5 in row (¢) from the 7 in row (9), we add the 5 in
+row (¢) and the 7 in row (9) to produce the 12 in row (@). This represents adding 7x? + 5x* (which is the
+
+same as the subtraction 7x — (—5x”)) to get 12x”, and it indicates that the coefficient of this sum is the
+next term in our quotient.
+
+Sidenote: In addition to preferring synthetic division because it’s more compact and
+A faster than long division, we also prefer it because it involves addition at
+each step rather than subtraction. We’re less likely to make sign errors or
+
+other arithmetic errors with addition than subtraction.
+
+That the coefficient of the leading term of our polynomial on line (6.4) is also the coefficient of the
+next term in the quotient is a direct result of the fact that the coefficient of the linear term of the divisor
+x —5is 1. This is why we must have this coefficient equal to 1 in order to use synthetic division.
+
+178
+
+--- Printed page 179 | Source PDF page 198 ---
+
+6.3. SYNTHETIC DIVISION
+
+Ax? + 12x (6.1) 5| 1 7 -1 1 (9)
+x-5} x3 + 72— x + 11 (6.2) 5 60 (0)
+
+12x2-~ x +11 (64)
+12x2 — 60x (6.5)
+
+We repeat our steps to produce the next term of the quotient. In the long division, we subtract
+12x(x — 5) = 12x? — (5)(12)x on line (6.5), which is the same as adding —12x* + 60x. In our synthetic
+division, we multiply the 5 to the left of the line by the 12 in line (@) and place the product in the next
+column of line (9).
+
+1x? + 12x + 59 (6.1) 5/ 1 7 -1 11 (&)
+x-5[ 3+ 72 - x +11 6.2) 5_ 60 (0)
+- 5x2 (6.3) i 2 & (*)
+
+12x27 —- x +11 (6.4)
+12x? — 60x (6.5)
+59x + 11 (6.6)
+
+Our next step is subtracting line (6.5) from line (6.4). The x* terms cancel, and subtracting —1x—(—60x)
+gives us 59x as the leading term of our polynomial on line (6.6). Turning to our synthetic division, we
+add the —1 in row (9) to the 60 below it in row (¢) to produce the 59 in row (@). This represents our
+adding —1x + 60x (which is the same as —1x — (—60x)) to get 59x, and it indicates that the coefficient of
+the next term in our quotient is 59.
+
+Ix? + 12x + 59 (6.1) 5| 1 7 -1 11 (9)
+x-5[) x8 + 72 - x+ 11 (62) 5 60 295 (0)
+ga me (6.3) 1 12 59] 306 (@)
+12x2- x + 11 (64)
+12x? — 60x (6.5)
+
+59x + 11 (6.6)
+59x — 295 (6.7)
+306 (6.8)
+
+We repeat the process one more time to find the remainder. Subtracting 59(x — 5) on line (6.7) is the
+same as adding —59x + 295. The x terms cancel, and we have 11 + 295 = 306 as our remainder. Over in
+the synthetic division, multiplying 5 by the 59 in row (@) gives us the 295 in row (¢) that corresponds to
+the -295 we subtract in row (6.7) in our long division. Adding the 11 in row (9) to the 295 in row (¢) to
+get 306 in row (@) corresponds to our subtraction 11 — (-295) to find the remainder in our long division.
+
+We typically separate the remainder from the quotient with a vertical bar in row (@) of the synthetic
+
+179
+
+--- Printed page 180 | Source PDF page 199 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+division. This helps us avoid making a mistake when reading the quotient and remainder from mk
+The number after the bar is our remainder, and the other numbers are the coefficients of the 2 + of the
+The number just before the bar is the constant term. The next number to the left is the coefficie hes
+linear term, the next number to the left is the quadratic term’s coefficient, and so on. So, our syn
+division gives us a quotient of x? + 12x + 59 with a remainder of 306. 0
+
+Below is one more example, in which we divide x - 2 into 3x4 - 9x9 + 2x? + 17x — 24.
+
+32 - 3x2 - dx + 9 2/3 -9 2 17 -24 (9)
+x-2[3x4 - 9x9 + 2x? + 17x — 24 —— 3] x im
+3x4 - 6x
+— 3x + 2x7 + 17x - 24
+— 3x9 + 6x?
+— 4x27 + 17x - 24
+— 47+ 8x
++ 9x - 24
++ 9x - 18
+- 6
+
+Notice that all the numbers in our synthetic division, or their opposites, appear as coefficients (or
+
+constants) in the long division.
+| Concepi: Synthetic division is nothing new. It’s just amore com pact way to represent
+O= == long division of a polynomial f(x) by an expression of the form x—a, where,
+
+= j
+ais a constant. 4 24 eS ——
+
+Probie: i
+
+Problem 6.10: Divide x + 5 into x° ~ 3x? + 5x - 2 using long division, then using synthetic division.
+
+Problem 6.11: In this problem we use synthetic division to divide 2x — 7 into f(x) = 4x7 — 6x +9.
+(a) Write 2x - 7 in the form c(x — a), where c and a are constants.
+(b) Use synthetic division to divide your x ~ a from part (a) into f(x).
+(c) Use your result from (b) to find the quotient and remainder when f(x) is divided by 2x - 7.
+
+Problem 6.12: Perform the following divisions with synthetic division:
+(a) (x9 —x +7)/(x + 3) |
+(b) (3y4 - 4y° + 5y? - 11y + 2)/(2 + 3y)
+
+Problem 6.10: Divide x + 5 into x? — 3x2 + 5x ~ 2 using long division, then using synthetic division. J
+
+180 ~ —_ —~ .
+
+--- Printed page 181 | Source PDF page 200 ---
+
+6.3. SYNTHETIC DIVISION
+
+Solution for Problem 6.10: What's wrong with the synthetic division below:
+
+lution:
+Bogus Solution 5) 1-3 8 -2
+
+pis °| 5 10 75
+
+33) 2, Wl we
+
+When we divide a polynomial by x — a with synthetic division, we put a on the left of the division
+bracket. Here, we are dividing by x + 5, which is x — (—5). So, we should put —5, not 5, to the left of the
+division bracket.
+
+WARNING!! When we divide a polynomial by x —a with synthetic division, we put
+
+YY aon the left of the division bracket. So, when we divide by x +c, we
+put —c to the left of the division bracket, not c.
+
+Below are the correct long and synthetic divisions.
+
+x - 8x+ 45 -5} 1-3 5 -2
+x+5|3 -3x2+ 5x- 2 “540-225
+xO + 5x2 1 -8 45 | -227
+
+-— 8x7 + 5x- 2
+
+— 8x? — 40x
+
+45x - 2
+
+45x + 225
+
+— 227
+
+The quotient is x* — 8x + 45 and the remainder is -227. 0
+
+[Problem 6.11: Divide 2x —7 into 4x? -6x+9.
+
+Solution for Problem 6.11: Why is the following solution wrong:
+
+Bogus Solution:
+ogus Solution 7 e26 9
+
+eid 28 154
+
+4 22) 163
+
+So, the quotient is 4x + 22 and the remainder is 163.
+
+We see that we’ve made a mistake when we check our answer, because we have
+(2x — 7)(4x + 22) + 163 = 8x" + 16x +9.
+
+Uh-oh. If we had divided correctly, we should have gotten 4x — 6x + 9 when we multiplied 2x - 7 by
+the quotient and added the remainder. What went wrong?
+
+--- Printed page 182 | Source PDF page 201 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+We forgot that synthetic division only works if the leading coefficient of the divisor is 1. So, are we
+stuck using long division on this problem?
+
+No! We are performing the division
+4x? - 6x +9
+2-7 —
+We would like to convert the division into an equivalent problem such that the leading coefficient of the
+divisor is 1. We can make the coefficient of x equal to 1 in the divisor by factoring 2 out of 2x — 7 to give
+us 2(x - 4):
+42 -6x49  4x?-6x+9_ 1 4x? 6x49
+x-7 (x-2) 2x8
+
+Aha! We can divide x - { into 4x? - 6x + 9 using synthetic division.
+
+Our synthetic division is shown at right. We appear to have a quotientof %| 4 -6 9
+4x + 8 and a remainder of 37. Let’s check our answer: 14. 28
+4 8] 37
+
+(2x — 7)(4x + 8) + 37 = 8x? - 12x - 19.
+Uh-oh. Wrong again. But why?
+Our synthetic division tells us that
+
+4x7 — 6x +9 wdr484 a7
+
+P 5 x- 3
+However, we want to perform the division (4x* - 6x + 9)/(2x - 7). Looking back at how we came up
+with (4x? - 6x + 9)/(x— z) tells us how to use the result of this division to find the desired quotient and
+
+remainder:
+4x? -6x+9 1 4x°- 6x49
+24-7
+
+Z
+t= 9
+
+[++]
+
+NI NI
+
+_Z
+a5
+
+37
+2(x-§)
+37
+2x-7'
+Now, we see that the quotient is 2x + 4 and the remainder is 37.
+
+=2x+4+
+
+=2x+4+
+
+We've been wrong twice, so we better check our answer:
+
+(2x —7)(2x + 4) + 37 = 4x? - 6x +9,
+Phew. It works. 0
+
+Problem 6.11 shows us that we can use synthetic division to divide by a linear expression with a
+leading coefficient besides 1. However, we must first turn the division into an equivalent problem in
+
+182 _ aes
+
+--- Printed page 183 | Source PDF page 202 ---
+
+6.3. SYNTHETIC DIVISION
+
+which the divisor has leading coefficient 1. As we saw in our solution to Problem 6.11, we must be
+careful about the remainder. Here are two ways to make sure you have your division correct when
+dividing f(x) by d(x):
+
+1. Write your answer in the form
+dx) = 1 * aay’
+
+where d(x) is the original divisor. In Problem 6.11, doing this enabled us to get the correct remainder.
+
+2. Check your answer! Once you have found q(x) and r(x), expand d(x) - q(x) + r(x). If the result is not
+F(x), then you made a mistake.
+
+For one more example, we divide 9x — 24x? + 12x — 14 by —3x — 1. First, we convert the problem into
+
+a division by an expression with leading coefficient 1, by factoring —3 out of the divisor:
+
+9x? — 24x? +12x-14 9x9 - 24x? + 12x -14
+
+-3x-1 —3(x + 4)
+_ 1 9x3 - 24x? + 12-14
+3 x+}
+
+We divide x + 3 into 9x3 - 24x? + 12x - 14 atright. Note thatwe put -1| 9 -24 12 -14
+~¥ to the left of the division bracket, not 4. Our synthetic division gives 3 9 -7
+us 9 -27 21] -21
+
+~ 2 = can
+9x3 — 24x — 14 9? 2704-214 a
+x+q X+ 3
+So, we have
+9x9 - 24x27 +12x-14 1 9x9 - 24x? + 12-14
+-3x-1 ~ 3 x+4
+= -A/ox? — 270421+ 4
+3 x+4
+ee ee Pe
+-3 x+}
+—21
+= 3x? + 9x-7 + ——.
+
+Notice that the denominator at the end is our original divisor. So, when we divide 9x° — 24x? + 12x — 14
+by —3x — 1, the quotient is —3x? + 9x — 7 and the remainder is —21. We check our answer and find
+
+(-—3x — 1)(-3x? + 9x — 7) — 21 = 9x? — 24x? + 12x - 14,
+
+so our quotient and remainder are correct.
+
+We'll do a couple more for practice.
+
+183
+
+--- Printed page 184 | Source PDF page 203 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+Problem 6.12: Perform the following divisions with synthetic division
+(a) (QS-x4 7)/(x + 3)
+(b) (3y* = 4y° + 5y? — 11y + 2)/(2 + 3y) '
+
+Solution for Problem 6.12:
+(a) What's wrong with this solution:
+Bogus Solution: -3| 1 -1 7
+Our first clue that something is wrong is that our quotient is x — 4. When we divide a cubic bya
+linear expression, we should get a quadratic as a quotient. So, we made a mistake, but where?
+Our mistake was leaving out the 0x7 term in x* — x + 7 in our division.
+
+WARNING!! _ Be on the lookout for “missing terms” when doing synthetic division.
+< They aren’t really missing—the coefficients of these terms are 0. So,
+we include Os for these coefficients in synthetic division.
+
+The correct synthetic division is shown at right. We find -3 1 0 -1 7
+Ts - ~17. Pe Pee
+x+7 = (x43)? -3x+8)-17 i —=3 3] -17
+
+So, the quotient is x* — 3x + 8 and the remainder is —17.
+(b) First, we have to adjust for the fact that the coefficient of y in the divisor is not 1. We have
+
+3y-4y9+5y?-1y+2 1 3y'-4y>+5y?-1ly+2
+
+2+3y 3 y+2
+From our synthetic division at right, we have -2 3 -4 5 -11 2
+3y'-4y°+5y?-lly+2 1 3yt-4y>+5y?-11ly+2 2 4 -64 #
+24+3 ~ 3° 2
+4 y+5 3 - 9 -17| #
+1
+= 329-692 +9y-17+ 28)
+Y+3
+= -2y+3y- 1241.94
+33 y+}
+17. 40/3
+= -2 3y—- —
+yf ~ dy? + 3y 3 + 3y4+2°
+
+So, the quotient is y — 2y” + 3y — 4 and the remainder is #2.
+
+6.3.1 Find the quotient and remainder when x° + 4x? — 5x + 19 is divided by x — 3.
+
+184
+
+--- Printed page 185 | Source PDF page 204 ---
+
+6.4. THE REMAINDER THEOREM
+
+6.3.2. Check the two divisions we performed in Problem 6.12 by multiplying the quotient by the divisor,
+then adding the remainder.
+
+6.3.3 Find the quotient and remainder when x° - 23x + 11x* = 14x + 20 is divided by x + 5.
+6.3.4 Find the quotient and remainder when 4x4 — 10x? + 14x? + 7x - 19 is divided by 2x - 1.
+6.3.5 Find the quotient and remainder when 3z? — 4z* — 14z + 3 is divided by 3z + 5.
+
+6.3.6 Find the quotient and remainder when x4 + 3x? - x? + 7x - 1 is divided by 2 - x.
+
+6.3.7 Stan divided x° +3x?—7x+5 by 2x-3 using synthetic division. He found a quotient of x? + 6x + 11
+and a remainder of 38. By looking at his answer, he immediately realized that he had made a mistake.
+How could he tell? What mistake did he probably make?
+
+6.4 The Remainder Theorem
+
+Problem 6.13: Let f(x) = x4 — 3x° +7x7 -x +5.
+(a) What is the remainder when f(x) is divided by x — 3?
+(b) What is f(3)?
+
+Problem 6.14: In this problem we prove the Remainder Theorem for polynomials. Suppose q(x) and
+r(x) are the quotient and remainder, respectively, when the polynomial f(x) is divided by x — a, where
+a4 is a constant.
+
+(a) What is the degree of r(x)?
+(b) Write an equation expressing f(x) in terms of q(x), r(x), and x - a.
+(c) Use part (b) to show that f(a) = r(a).
+
+(d) Why do (a) and (c) together tell us that the remainder when the polynomial f(x) is divided by
+x -ais f(a)?
+
+Problem 6.15: Let f(x) = x4 — 6x° - 9x? + 20x +7. Use synthetic division to find (7).
+
+Problem 6.16: Find the remainder when 2x!° - 3:x4 + (1 + i)x* — (3 + 2i)x + 1 is divided by x - i.
+
+Problem 6.17: Let f(x) = x!° — 2x° + 3.
+(a) Find the remainder when f(x) is divided by x — 2
+(b) Find the remainder when f(x) 1s divided by 2x — 4.
+
+Extra! Imagination is the beginning of creation. \ou 1magine wnat you desire, you wil! what you imagine
+moo and at last you create what you will.
+
+~ George Bernard Shaw
+
+185
+
+--- Printed page 186 | Source PDF page 205 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+“
+
+Problem 6.18: Let P(x) be a polynomial such that when P(x) is divided by x - 19, the remainder is 99,|
+and when P(x) is divided by x - 99, the remainder is 19. In this problem we find the remainder when,
+P(x) is divided by (x - 19)(x - 99). (Source: AHSME)
+(a) Find P(19) and P(99).
+(b) Let r(x) be the desired remainder. Write an equation representing the division of P(x) by
+(x - 19)(x — 99)
+. (c) What is the degree of r(x)?
+
+(d) Choose two converuent values of x and substitute these into your equation trom (b). Use the
+results to find r(x),
+
+| Problem 6.19: Find the remainder when the polynomial x*! + x47 + x* + x? + x is divided by x? - x.
+| (Source: Great Britain)
+
+| Problem 6.13: Let f(x) =x! —3x°+ 72 —x+5.
+- (a) What is the remainder when f(x) is divided by x ~ 3?
+__(b) Whatis f(3)?
+
+Solution for Problem 6.13:
+(a) We find the remainder using the synthetic division shown at 3} 1 -3 7 -1 5
+right. The remainder is 65. 3.0 21 60
+(b) We have f(3) = 34-3-39+7-32-3+5=65. 1 0 7 ae
+0
+
+Hmm.... We see that (3) equals the remainder when f(x) is divided by x — 3. Is this a coincidence?
+
+Problem 6.14: Suppose q(x) and r(x) are the quotient and remainder, respectively, when the poly-|
+nomial f(x) is divided by x — a, where a is a constant. Is it always true that the remainder equals
+| fla)?
+
+Solution for Problem 6.14: Because q(x) and r(x) are the quotient and remainder, respectively, when the
+polynomial f(x) is divided by x — a, we have
+
+S (x) = (x — a)q(x) + r(x).
+
+Because either the remainder is 0 or its degree is less than the degree of the divisor x — a, we see that r(x)
+must be a constant. So, we let r(x) = c for some constant c, and we have
+
+f(t) = (x — a)q(x) +c.
+This equation must hold for all x, and we're interested in f(a), so we let x = a in the equation. This gives
+f(a) = (@ - a)g(a) +c =0- g(a) +c =.
+Therefore, when a polynomial f(x) is divided by x — a, the remainder is f(a). 0
+
+186
+
+--- Printed page 187 | Source PDF page 206 ---
+
+6.4. THE REMAINDER THEOREM
+
+Important: The Remainder Theorem states that when a polynomial f(x) is divided
+V by x =a, the remainder is f(a).
+
+Problem 6.15: Let f(x) = x4 — 6x3 - 9x? + 20x + 7. Use synthetic division to find (7). ‘
+
+Solution for Problem 6.15: We can put x = 7 into f(x) toevaluate 7! 1 -6 -9 20 7
+(7), but the Remainder Theorem allows us to evaluate f(7) with less | 7 7 -14 42
+complicated arithmetic. The synthetic division at right tells us that 1 #1 -2 6| 49
+the remainder when f(x) is divided by x — 7 is 49. Therefore, we have f(7) = 49. 0
+
+The Remainder Theorem can also be used to find remainders without division.
+
+Problem 6.16: Find the remainder when 2x!° — 3ix* + (1 + i)x* — (3 + 2i)x + 1 is divided by x - i. J
+
+rE.
+
+Sti
+
+Solution for Problem 6.16: We could use synthetic division, even though some of our coefficients are
+nonreal. However, because we’re dividing a 10" degree polynomial, this synthetic division would be
+pretty lengthy. Instead, we use the Remainder Theorem. We let f(x) = 2x! —3ix® + (1 + i)x* -(3+2i)x +1.
+By the Remainder Theorem, the remainder when we divide f(x) by x — iis
+
+f(i) = 2-79 -34-8 +(14+i)-? - (842i -i+1
+= 2(-1) - 3i(1) + (1+ )(-1) - 31-27 +1
+= -7i.
+
+=
+
+Problem 6. 17: Let fx) = = x10 _ 2x5 +3. Find the remainder when f(x) is divided by 2x — 4. i
+es CS aS
+
+Solution for Problem 6.17: What’s wrong with this solution:
+
+Bogus Solution: The remainder is f(4) = 41° - 2-49 +3 = 1046531.
+
+wif
+
+The Remainder Theorem tells us that when f(x) is divided by x — a, the remainder is f(a). The value
+of f(4) equals the remainder when f(x) is divided by x — 4, not 2x — 4.
+
+WARNING! The Remainder Theorem applies to division by linear expressions
+7 with leading coefficient 1.
+
+While we can’t directly apply the Remainder Theorem, we can use our proof of the Remainder
+Theorem as guidance. Because we are dividing by a linear expression, the remainder must be a constant.
+So, we seek the constant r such that
+
+f(x) = (2x — 4)q(x) +r
+
+187
+
+--- Printed page 188 | Source PDF page 207 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+for all values of x. When proving the Remainder Theorem, we eliminated q(x) by setting x equal toa
+value that made the divisor 0. Here, we let x = 2 to find f(2) = (2-2 — 4)q(2) + r = r. So, our remainder
+is f(2) = 2-2-2543 =963.0
+
+Notice that the key step in this solution is not to apply the Remainder Theorem directly, but rather
+to use the same general technique we used to prove the Remainder Theorem.
+
+Concept: Don’t just memorize important theorems. Learn how to prove them. The
+_ == methods used to prove important theorems can also be used to solve other
+problems to which it is not easy to directly apply these theorems.
+
+Here, the technique we use is:
+
+Concept: Suppose q(x) and r(x) are the quotient and remainder, respectively, when.
+O= the polynomial f(x) is divided by the polynomial d(x). One powerful way
+| to learn more about r(x) is to express the division as
+
+|
+
+F(x) = q(x) - d(x) + r(x), |
+
+and then eliminate the q(x) - d(x) term by choosing values of x such that
+d(x) = 0. Combining this with the fact that degr is no greater than degd
+will often allow us to determine r(x).
+
+This strategy works even when d(x) is not linear.
+
+Problem 6.18: Let P(x) be a polynomial such that when P(x) is divided by x = 19, the remainder is 99,
+and when P(x) is divided by x — 99, the remainder is 19. What is the remainder when P(x) is divided
+by (x — 19)(x — 99)? (Source: AHSME)
+
+Solution for Problem 6.18: Because we are dividing by a quadratic, the degree of the remainder is no
+greater than 1. So, the remainder is ax + b, for some constants a and b. Therefore, we have
+
+P(x) = (x — 19)(x — 99) Q(x) + ax + b,
+
+where Q(x) is the quotient when P(x) is divided by (x — 19)(x — 99). We can eliminate the Q(x) term by
+letting x = 19 or by letting x = 99. Doing each in turn gives us the system of equations
+
+P(19) = 19a + b = 99,
+P(99) = 99a + b = 19.
+
+Solving this system of equations gives us a = —1 and b = 118. So, the remainder is —x + 118. 0
+
+Problem 6.19: Find the remainder when the polynomial x*! + x4? + x + x° + xis divided by 2 —x
+(Source: Great Britain)
+
+Solution for Problem 6.19: Let P(x) = x*) + x4 + x5 + x9 + x and let Q(x) be the quotient when P(x)
+is divided by x° — x. We are dividing by a cubic, so the degree of the remainder is no more than 2.
+
+188
+
+--- Printed page 189 | Source PDF page 208 ---
+
+6.5. SUMMARY
+
+Therefore, the remainder is ax? + bx +c for some constants a, b, and c. So, we have
+P(x) = (x9 = x)Q(x) + ax? + bx +c.
+
+Since x9 — x = x(x + 1)(x—1), we can let x = -1, 0, or 1 to make x? - x equal to 0. Doing each in turn gives
+us the system of equations
+
+P(-1) =a-b+c,
+P(0) =c,
+P(1) =a+b+c.
+
+Since P(0) = 0, we have c = 0. Adding the first and third equations then gives 2a = P(—1) + P(1) =
+—5+5=0,soa =0. Finally, from P(1) = a+b+c, we have b = P(1) = 5, so the desired remainder is 5x. O
+
+6.4.1 Let g(x) = 2x° — x4 + 4x? — 8. Find the remainder when g(x) is divided by each of the following:
+(a) x+1 (c) x+3 (e) x*+4x+3
+(b) x-1 (d) x-3 (f) x7-4x+3
+6.4.2. When y?+my+2 is divided by y—1, the quotient is f(y) and the remainder is R;. When y* +my+2
+is divided by y+1, the quotient is g(y) and the remainder is R2. If Ri = R2, then find m. (Source: AHSME)
+
+6.4.3 Find the remainder when x! is divided by (x — 1)(x - 2). (Source: AHSME) (You can leave
+constants in the form a’ in your answer.)
+
+6.4.4 Suppose q(x) and r(x) are the quotient and remainder, respectively, when the polynomial f(x) is
+divided by the polynomial d(x). Show that if x = a is a root of d(x), then r(a) = f(a).
+
+6.4.5* Find the remainder when x! — 4x°8 + 5x + 6 is divided by x° - 2x* - x + 2. Hints: 91
+
+6.5 Summary
+
+A polynomial in one variable is an expression or function of the form
+AnX" + Onyx"! + dyax"? + +++ + aX + a0,
+
+where x is a variable and each a; is a constant. Each individual summand 4;x' is called a term, and each
+number a; is the coefficient of the corresponding x'. The degree of a polynomial is the greatest integer 1
+such that the coefficient a,, is not equal to 0. (The degree of the polynomial 0 is undefined.)
+
+"Important: When the polynomial f(x) is divided by the polynomial d(x), the quotient
+VY q(x) and remainder r(x) are the polynomials such that
+
+f(x) = q(x) - d(x) + r(x)
+
+and either r(x) = 0 or degr < deg d.
+
+189
+
+--- Printed page 190 | Source PDF page 209 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+We covered a method for performing polynomial division that is a lot like “long division” of integers.
+We then also covered a shorthand, called synthetic division, for dividing a polynomial by a linear
+polynomial in which the linear term has coefficient 1. We can also use synthetic division even if the
+
+coefficient of the linear term of the divisor is not 1, by converting the division into a division in which
+this coefficient is 1.
+
+Important: The Remainder Theorem states that when a polynomial f(x) is divided
+Y by x =a, the remainder is f(a).
+
+Things To Watch Out For!
+
+e When dividing one polynomial by another, be careful not to overlook “missing” terms. These
+
+terms aren’t really missing—their coefficients are 0. Include such terms in your long division by
+writing them with a coefficient of 0.
+
+e When we divide by x — a using synthetic division, we put a to the left of the division bracket, not
+—a. So, when we divide by x + c, we put —c to the left of the division bracket, not c.
+
+e Synthetic division only works when the coefficient of the linear term in the divisor is 1.
+
+Problem Soiving Strategies
+Concepts: . Substituting a value for the variable in a polynomial can give us
+7 == useful information about the coefficients of the polynomial. In par-
+ticular, letting the variable equal 1 gives the sum of the coefficients
+of the polynomial.
+
+¢ Just as you can check integer division with multiplication and addi-
+tion, you can check polynomial division. If f(x) divided by d(x) gives
+a quotient of g(x) and remainder of r(x), we must have
+
+d(x) q(x) + r(x) = f(x).
+Don’t just memonze important theorems. Learn how to prove them.
+
+The methods used to prove important theorems can also be used to
+
+solve other problems to which it is not easy to directly apply these
+theorems.
+
+Continued on the next page.
+
+190 ~ ~
+
+--- Printed page 191 | Source PDF page 210 ---
+
+REVIEW PROBLEMS
+
+Concepts: .. . continued from the previous page
+
+O=s
+
+* Suppose q(x) and r(x) are the quotient and remainder, respectively,
+when the polynomial f(x) is divided by the polynomial d(x). One
+powerful way to learn more about r(x) is to express the division as
+
+f(x) = q(x) - d(x) + r(x),
+
+and then eliminate the q(x) : d(x) term by choosing values of x such
+that d(x) = 0, Combining this with the fact that degr is no greater
+than deg d will often allow us to determine r(x).
+
+REV
+
+IEW PROBLEMS
+
+6.20 Let f(x) = x7 +3x+3 and g(x) = 2x? - x +2. Find all constants c such that h(x) = f(x) + c- g(x) isa
+binomial.
+
+6.21 Find the quotient and remainder in each of the following divisions:
+(a) 9x4 +23 — 12x + 21 divided by x + 4.
+(b) x° - 3x* - 9x + 27 divided by x - 3.
+(c) 2y6+3y1 +4y? +5 divided by y* - 1.
+(d) 8x? + 16x* — 7x + 4 divided by 5 + 2x.
+(e) 34+ 16r — 5r + 19 divided by 3r — 2.
+(f) t*-t2+3t-7 divided by ? -3t+8.
+
+6.22 If P(x) is a polynomial in x, and x* + 23x!” - 18x16 - 24x15 + 108x!4 = (x4 — 3x? - 2x + 9) - P(x) for
+all values of x, compute the sum of the coefficients of P(x). (Source: ARML)
+
+6.23 In Exercise 6.4.1, you should have found that ¢(x) = 2x° — x* + 4x? - 8 leaves the same remainder
+when divided by x + 1 and by x — 1, and that g(x) leaves the same remainder when divided by x + 3 and
+by x-3. Is it true that for every polynomial f(x), the remainder when f(x) is divided by x —a is the same
+as when it is divided by x + a, for any constant a?
+
+6.24 Beth divided 2x? - x + 5 by x+3 and came up with a quotient of 2x + 7 and a remainder of 26. She
+immediately knew from her answer that she had made a mistake. How did she know so quickly that
+she had erred? Can you figure out what mistake she made?
+
+6.25 Find the remainder when x? + 1 is divided by x — 1. (Source; AHSME)
+
+6.26 Suppose the polynomial f(x) is divided by the polynomial d(x) to give a quotient q(x) and remain-
+der r(x). If deg f = 12 and degr = 2, then what are the possible values of deg q?
+
+6.27 If x4 + 4x° + 6px? + 4qx + 1 is exactly divisible by x° + 3x? + 9x + 3, then find (p + q)r. (Source:
+AHSME)
+
+191
+
+--- Printed page 192 | Source PDF page 211 ---
+
+CHAPTER 6. POLYNOMIAL DIVISION
+
+— 2
+6.28 Find the remainder when 13x° + 3x4 + 9x3 + 2x7 + 17 is divided by x° — 1.
+
+6.29 f(x) is a polynomial of degree greater than 3. If f(1) = 2, f(2) = 3. and f(3) = 5, find the remainder
+when f(x) is divided by (x — 1)(x — 2)(x — 3). (Source: ARML)
+
+6.30 Show that if the remainder when f(x) is divided by x —@ is r, then the remainder when f(x) is
+divided by c(x — a) is also r for any nonzero constant c.
+
+[J Chatenge Problems _ ila
+
+i i = Oare also
+6.31 Let f(x) = x7 -3x+3 and g(x) = 3x° — 5x? — 3x + 12. The solutions of the equation f(x)
+solutions of the equation g(x) = 0. The equation ¢(x) = 0 has a third solution besides the two solutions
+of f(x) = 0; what is this third solution?
+
+i i i it is divided by
+6.32 Show that if a polynomial f(x) leaves a remainder of the form px + q when it is ded
+(x —a)(x—b)(x—c), where a, b, and c are all distinct, then (b —c) f(a) + (c — 4) f(b) + (a — b) f(c) = 0. Hints: 20
+6.33 How can we use synthetic division to divide x* — 3x3 + 4x* + 11x — 9 by x? — 3x + 2? Hints: 162
+
+6.34% When P(x) = x! + Lx*” + Gx#! + Hx"? + 2x + 1 is divided by x — 1, the remainder is 5, and when
+P(x) is divided by x — 2, the remainder is —4. However, x®! + Lx°” + Gx#! + Hx? + Kx + R is exactly
+divisible by (x—1)(x—2). If L, G, H, K, and R are real, compute the ordered pair (K, R). (Source: NYSML)
+
+6.35% Let P(x) = (x — 1)(x — 2)(x — 3). For how many polynomials Q(x) does there exist a polynomial
+R(x) of degree 3 such that P(Q(x)) = P(x) - R(x)? (Source: AMC 12) Hints: 231, 356, 224
+
+6.36% Find the remainder when the polynomial x8! + x49 + x + x? + x is divided by x° + x. Note: This
+is not the exact same problem as Problem 6.19! Hints: 317
+
+6.37x Find a polynomial f(x) of degree 5 such that f(x) — 1 is divisible by (x — 1)? and f(x) is itself
+divisible by x°. Hints: 286, 267
+
+Extra! The ancient Greexs made many geometnc discoveries, but their algebraic accomplish-
+<<< ments were much more limited. One of the main reasons they didn’t make much progress
+with algebra is that they had not developed sophisticated notation like the notation we
+now use. Indeed, much of their algebraic reasoning was done in geometric terms, such
+
+as the following translation of Euclid’s Elements:
+
+To a given straight line to apply a parallelogram equal to a given rectilineal figure
+and deficient by a parallelogrammic figure similar to the given one: thus the given
+
+rectilineal figure must not be greater than the parallelogram described on the halt of
+the straight line and similar to the defect.
+
+In his book Unknown Quantity about the history of algebra, John Derbyshire referred to
+this passage when he wrote, “This, say Bashmakova and Smirnova, is tantamount to
+
+solving the quadratic equation x(a ~ x) = S$, I am willing to take their word for it.” Me
+too.
+
+192 nr |) Sot ET

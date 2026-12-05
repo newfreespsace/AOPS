@@ -1,3 +1,328 @@
-% 12.5 The Cauchy-Schwarz Inequality
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 392–399 页（PDF 第 411–418 页）。
+除了均值不等式，柯西还证明了另一条很有用的不等式，至今仍以他的名字命名。
 
+\Problems
+\begin{problem}{ineq-20}
+设 $a,b,c,d$ 为实数。证明 $(a^2+b^2)(c^2+d^2)\ge(ac+bd)^2$。何时等号成立？
+\end{problem}
+
+\begin{problem}{ineq-21}
+设 $a_1,a_2,\ldots,a_n,b_1,b_2,\ldots,b_n$ 为实数。本题要找两种方法证明
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]
+我们称它为\textbf{柯西–施瓦茨不等式}。
+\begin{problemparts}
+  \item \emph{证法一。}考虑两边的展开式。哪些项只含 $a_1,a_2,b_1,b_2$ 中的变量？
+  \item 将上一题的不等式用于 (a) 找出的各项。
+  \item 利用 (a) 和 (b) 的观察，证明柯西–施瓦茨不等式。
+  \item \emph{证法二。}考虑二次式 $f(x)=(a_1x-b_1)^2+(a_2x-b_2)^2+\cdots+(a_nx-b_n)^2$。它的判别式是什么？
+  \item 为什么 $f(x)$ 的判别式必定非正？
+  \item 找出柯西–施瓦茨不等式的等号成立条件。
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-22}
+证明 $a^2+b^2+c^2\ge\dfrac{(a+b+c)^2}3$。
+\end{problem}
+
+\begin{problem}{ineq-23}
+设 $x,y,z$ 为正实数。用柯西–施瓦茨不等式证明
+\[
+  (x+y+z)\left(\frac1x+\frac1y+\frac1z\right)\ge9.
+\]
+\end{problem}
+
+\begin{problem}{ineq-24}
+设正实数 $a,b$ 满足 $a+b=1$。证明
+\[
+  \frac{a^2}{a+1}+\frac{b^2}{b+1}\ge\frac13.
+\]
+\ProblemSource{匈牙利}
+\end{problem}
+
+\begin{problem}{ineq-25}
+若 $a,b,c,x,y,z$ 是非零实数，且 $a^2+b^2+c^2=25$、$x^2+y^2+z^2=36$、$ax+by+cz=30$，求
+\[
+  \frac{a+b+c}{x+y+z}.
+\]
+\ProblemSource{ARML}
+\end{problem}
+
+和学习均值不等式时一样，我们先看二元形式的柯西–施瓦茨不等式。
+
+\begin{solution}{ineq-20}
+\emph{解法一：直接展开。}先从结论倒推。展开两边，得到
+\[
+  a^2c^2+a^2d^2+b^2c^2+b^2d^2\ge a^2c^2+2abcd+b^2d^2.
+\]
+化简得 $a^2d^2+b^2c^2\ge2abcd$。下面这样收尾有什么问题？
+
+\begin{bogussolution}
+由于 $a^2d^2$ 和 $b^2c^2$ 为正，可以用均值不等式得到
+\[
+  \frac{a^2d^2+b^2c^2}2\ge\sqrt{(a^2d^2)(b^2c^2)}=abcd.
+\]
+两边同乘 $2$，得 $a^2d^2+b^2c^2\ge2abcd$。两边加上 $a^2c^2+b^2d^2$，再将所得式子因式分解，便得到
+\[
+  (a^2+b^2)(c^2+d^2)\ge(ac+bd)^2.
+\]
+等号在所用的均值不等式取等号时成立，也就是 $a^2d^2=b^2c^2$ 时成立。
+\end{bogussolution}
+
+这里忽略了一个细节，$a,b,c,d$ 中可能有负数，因此上面的 $abcd$ 也可能为负。必须写成 $\sqrt{(a^2d^2)(b^2c^2)}=|abcd|$。可以仔细分类讨论来修补这个证明。也可以想到，二元均值不等式以平方非负性为基础。将 $a^2d^2+b^2c^2\ge2abcd$ 两边减去 $2abcd$，就得到了下面的解法。
+
+\begin{inequalityproof}
+由平方非负性，$(ad-bc)^2\ge0$。展开左边并移项，得 $a^2d^2+b^2c^2\ge2abcd$。两边加上 $a^2c^2+b^2d^2$，再将所得式子因式分解，便得到
+\[
+  (a^2+b^2)(c^2+d^2)\ge(ac+bd)^2.
+\]
+等号在第一步使用的平方非负式 $(ad-bc)^2\ge0$ 取等号时成立。因此，等号成立的条件是 $ad=bc$。
+\end{inequalityproof}
+
+\emph{解法二：回想类似的恒等式。}在原书第 340 页（问题~\ref{prob:ident-02} 中），我们证明了同一形式的恒等式：
+\[
+  (a^2+b^2)(c^2+d^2)=(ac+bd)^2+(ad-bc)^2.
+\]
+由平方非负性知 $(ad-bc)^2\ge0$，所以
+\[
+  (a^2+b^2)(c^2+d^2)-(ac+bd)^2=(ad-bc)^2\ge0,
+\]
+即
+\[
+  (a^2+b^2)(c^2+d^2)\ge(ac+bd)^2.
+\]
+等号在 $(ad-bc)^2=0$ 时成立，也就是当且仅当 $ad=bc$。\qedhere
+\end{solution}
+
+如果没想起第二种解法用到的恒等式，也不必担心。第一种解法说明，找不到别的办法时，做些代数变形，再用平方非负性，往往也能解决问题。
+
+均值不等式可以推广到任意多个变量。问题~\ref{prob:ineq-20} 中证明的不等式也能这样推广吗？
+
+\begin{solution}{ineq-21}[设 $a_1,a_2,\ldots,a_n,b_1,b_2,\ldots,b_n$ 为实数。证明
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]]
+\emph{解法一：推广上一题的解法。}将两边的乘积展开，两边都有形如 $a_i^2b_i^2$ 的项。左边还包含所有满足 $i\ne j$、$1\le i,j\le n$ 的 $a_i^2b_j^2$，把它们的和记作 $\displaystyle\sum_{\substack{i\ne j\\1\le i,j\le n}}a_i^2b_j^2$。右边还包含所有满足 $1\le i<j\le n$ 的 $2a_ib_ia_jb_j$，把它们的和记作 $\displaystyle\sum_{1\le i<j\le n}2a_ib_ia_jb_j$。因此，展开后的不等式可写成
+\[
+  \sum_{i=1}^n a_i^2b_i^2+\sum_{\substack{i\ne j\\1\le i,j\le n}}a_i^2b_j^2
+  \ge\sum_{i=1}^n a_i^2b_i^2+\sum_{1\le i<j\le n}2a_ib_ia_jb_j.
+\]
+左右两边的第一个和相同，可以先不管它们。剩下的求和式虽复杂，却可以先看右边的一项 $2a_ib_ia_jb_j$，以及左边对应的 $a_i^2b_j^2$ 和 $a_j^2b_i^2$。这和问题~\ref{prob:ineq-20} 的情形完全一样！由平方非负性，
+\[
+  (a_ib_j-a_jb_i)^2\ge0.
+\]
+展开左边并移项，得 $a_i^2b_j^2+a_j^2b_i^2\ge2a_ib_ia_jb_j$。对所有满足 $1\le i<j\le n$ 的 $i,j$ 都这样做，再将结果相加，得到
+\[
+  \sum_{\substack{i\ne j\\1\le i,j\le n}}a_i^2b_j^2
+  \ge\sum_{1\le i<j\le n}2a_ib_ia_jb_j.
+\]
+两边加上 $\displaystyle\sum_{i=1}^n a_i^2b_i^2$，得
+\[
+  \sum_{i=1}^n a_i^2b_i^2+\sum_{\substack{i\ne j\\1\le i,j\le n}}a_i^2b_j^2
+  \ge\sum_{i=1}^n a_i^2b_i^2+\sum_{1\le i<j\le n}2a_ib_ia_jb_j,
+\]
+正是之前得到的待证不等式的展开形式。将两边分别写成因式的乘积，便得
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]
+等号成立当且仅当每一次使用平方非负性所得到的 $(a_ib_j-a_jb_i)^2\ge0$ 都取等号，其中 $i\ne j$。换句话说，对任意 $i\ne j$，必有 $a_ib_j=a_jb_i$。若 $b_i,b_j$ 均非零，可以写成 $a_i/b_i=a_j/b_j$。因为这个关系对任意一对这样的 $i,j$ 都要成立，所以，只要 $b_k$ 非零，$a_k/b_k$ 就必须是同一个常数。
+
+这里有个细节。有些变量可以等于 $0$。例如，$(a_1,a_2,a_3)=(0,2,3)$ 且 $(b_1,b_2,b_3)=(0,4,6)$ 时就取等号。如果所有 $a_i$ 都是零，或者所有 $b_i$ 都是零，等号也成立。准确地说，等号成立当且仅当所有 $a_i$ 都是 $0$，或者存在常数 $t$ 使对所有 $i$ 都有 $b_i=ta_i$。（取 $t=0$，就包含了所有 $b_i$ 都是 $0$ 的情形。）
+
+\emph{解法二：用判别式。}判别式？什么判别式？要看出为什么会想到判别式，先令
+\begin{align*}
+  P&=a_1^2+a_2^2+\cdots+a_n^2,\\
+  Q&=a_1b_1+a_2b_2+\cdots+a_nb_n,\\
+  R&=b_1^2+b_2^2+\cdots+b_n^2.
+\end{align*}
+这样，待证不等式就可以简写为 $PR\ge Q^2$，或 $Q^2-PR\le0$。一个平方减去一个乘积小于或等于零，这可能让我们想到至多有一个实根的二次式的判别式。（这个联想的确跳了一步，不过许多好点子正是这样来的。）
+
+哪个二次式会有这样的判别式呢？它的二次项系数和常数项应当分别是 $a_1^2+a_2^2+\cdots+a_n^2$ 和 $b_1^2+b_2^2+\cdots+b_n^2$。因此，可以试着这样构造 $f(x)$：
+\[
+  f(x)=(a_1x-b_1)^2+(a_2x-b_2)^2+\cdots+(a_nx-b_n)^2.
+\]
+这样就有了合适的二次项和常数项。一次项又如何呢？展开各个平方，得到
+\begin{align*}
+  f(x)&=(a_1^2+a_2^2+\cdots+a_n^2)x^2\\
+      &\quad-2(a_1b_1+a_2b_2+\cdots+a_nb_n)x+(b_1^2+b_2^2+\cdots+b_n^2).
+\end{align*}
+现在有了 $f(x)=Px^2-2Qx+R$，仍要证明 $PR\ge Q^2$。
+
+在利用这个二次式之前，必须先考虑 $P=0$ 的可能性。若 $P=a_1^2+a_2^2+\cdots+a_n^2=0$，则每个 $a_i$ 都等于 $0$，从而 $Q=0$，显然有 $PR\ge Q^2$。否则 $P>0$，此时 $f(x)=Px^2-2Qx+R$ 是二次式。
+
+我们是从判别式想到构造这个二次式的。要从判别式得到不等式，需要了解 $f(x)$ 的根。因为 $f(x)$ 是平方和，所以对任意实数 $x$ 都有 $f(x)\ge0$。由于 $f(x)$ 从不会取负值，它不可能有两个不同的实根。因此判别式必定非正，得到 $(-2Q)^2-4PR\le0$，也就是所求的 $Q^2\le PR$，或 $PR\ge Q^2$。
+
+将 $P,Q,R$ 换回各自的式子，就得到了柯西–施瓦茨不等式：
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]
+对这个二次式来说，取等号当且仅当判别式为 $0$。有几种可能。首先，所有 $a_i$ 或所有 $b_i$ 都可能等于 $0$。（如果所有 $a_i$ 都等于 $0$，那么 $f(x)$ 甚至不是二次式，但柯西–施瓦茨不等式显然仍取等号。）其次，若有些 $a_i$ 非零，则当 $f(x)$ 有重根时，它的判别式也为 $0$。再看一下 $f(x)$：
+\[
+  f(x)=(a_1x-b_1)^2+(a_2x-b_2)^2+\cdots+(a_nx-b_n)^2.
+\]
+由于 $f(x)$ 是平方和，由平方非负性知它从不会取负值。它可以等于 $0$，不过所有平方项必须在同一个 $x$ 值下同时等于 $0$。也就是说，对所有 $i$，$(a_ix-b_i)^2=0$ 必须在同一个 $x$ 值下成立。这意味着存在某个 $x$，使对所有 $i$ 都有 $b_i=a_ix$。这时，这个 $x$ 是使 $f(x)=0$ 的唯一实数。因为 $f(x)$ 是二次式，它就是这个二次式的重根，所以判别式等于 $0$，正如所求。
+
+因此，柯西–施瓦茨不等式取等号的条件是，所有 $a_i$ 都等于 $0$，或者存在常数 $t$，使对所有 $i$ 都有 $b_i=ta_i$。\qedhere
+\end{solution}
+
+\begin{important}
+\textbf{柯西–施瓦茨不等式}指出，对任意两列实数 $a_1,a_2,\ldots,a_n$ 和 $b_1,b_2,\ldots,b_n$，都有
+\[
+  (a_1^2+a_2^2+\cdots+a_n^2)(b_1^2+b_2^2+\cdots+b_n^2)
+  \ge(a_1b_1+a_2b_2+\cdots+a_nb_n)^2.
+\]
+等号成立当且仅当所有 $a_i$ 都等于 $0$，或者存在常数 $t$，使对所有 $i$ 都有 $b_i=ta_i$。
+\end{important}
+
+\begin{sidenote}
+柯西–施瓦茨不等式有时也称为柯西–施瓦茨–布尼亚科夫斯基不等式。
+\end{sidenote}
+
+我们常把柯西–施瓦茨不等式（或柯西–施瓦茨–布尼亚科夫斯基不等式）简称为「柯西不等式」。例如，可以写「由柯西不等式，$(a^2+1)(b^2+1)\ge(ab+1\cdot1)^2$，因此 $(a^2+1)(b^2+1)\ge(ab+1)^2$。」
+
+\begin{sidenote}
+如果一时忘了柯西–施瓦茨不等式哪边较大，又来不及重推，算一个简单的例子就行。例如，令 $a_1=1,a_2=2,b_1=3,b_2=4$，则 $(a_1^2+a_2^2)(b_1^2+b_2^2)=(5)(25)=125$，而 $(a_1b_1+a_2b_2)^2=(3+8)^2=121$，所以 $(a_1^2+a_2^2)(b_1^2+b_2^2)$ 在较大的一边。
+
+如果你喜欢用文字记忆，可以把柯西不等式记成「两个平方和的乘积不小于两列对应项乘积之和的平方」。
+
+如果你更喜欢用符号记忆，可以写成
+\[
+  \prod\sum\mathord{\text{\qedsymbol}}\ \ge\ \mathord{\text{\qedsymbol}}\sum\prod.
+\]
+（记住，$\prod$ 是连乘符号，$\sum$ 是求和符号。）
+\end{sidenote}
+
+柯西–施瓦茨不等式对涉及平方和的不等式特别有用，这并不奇怪。
+
+\begin{solution}{ineq-22}
+较大的一边是平方和，较小的一边是和的平方。这可能适合用柯西不等式。先把两边同乘 $3$，单独留下和的平方：
+\[
+  3(a^2+b^2+c^2)\ge(a+b+c)^2.
+\]
+要使用柯西不等式，其中一列显然应为 $a,b,c$，因为较大的一边有 $a^2+b^2+c^2$。另一列该是什么？如果一眼看不出来，可以先把另一列设为 $x,y,z$。这样由柯西不等式有
+\[
+  (x^2+y^2+z^2)(a^2+b^2+c^2)\ge(xa+yb+zc)^2.
+\]
+与待证不等式比较，发现若令 $x=y=z=1$，就得到所需的
+\[
+  3(a^2+b^2+c^2)\ge(a+b+c)^2.\qedhere
+\]
+\end{solution}
+
+\begin{concept}
+如果一个不等式含有平方和，或者含有两个项数相同的和式的乘积，可以试着用柯西–施瓦茨不等式来证明。
+\end{concept}
+
+问题~\ref{prob:ineq-22} 中，把柯西–施瓦茨不等式里的一列数取成 $1,1,1$，也是一种有用的变形方法。
+
+\begin{concept}
+有些不等式可以通过给变量，甚至给整列变量，赋予精心选取的常数，再对这些变量或数列应用已知不等式来得到。
+\end{concept}
+
+和平方和一样，两个和式的乘积也可能是提示我们使用柯西不等式的线索。
+
+\begin{solution}{ineq-23}[设 $x,y,z$ 为正实数。证明 $(x+y+z)\left(\dfrac1x+\dfrac1y+\dfrac1z\right)\ge9$。]
+在问题~\ref{prob:ineq-17} 中，我们已经做过一次。柯西不等式给出了更快的解法。较大一边的两个和式相乘，提示我们试用柯西不等式。先写出三元形式：
+\[
+  (a_1^2+a_2^2+a_3^2)(b_1^2+b_2^2+b_3^2)\ge(a_1b_1+a_2b_2+a_3b_3)^2.
+\]
+针对待证不等式，令 $a_1=\sqrt x,a_2=\sqrt y,a_3=\sqrt z$，且 $b_1=\frac1{\sqrt x},b_2=\frac1{\sqrt y},b_3=\frac1{\sqrt z}$，得
+\begin{align*}
+  (x+y+z)\left(\frac1x+\frac1y+\frac1z\right)
+  &\ge\left(\sqrt x\cdot\frac1{\sqrt x}
+          +\sqrt y\cdot\frac1{\sqrt y}
+          +\sqrt z\cdot\frac1{\sqrt z}\right)^2\\
+  &=(1+1+1)^2=9,
+\end{align*}
+正是所求。\qedhere
+\end{solution}
+
+问题~\ref{prob:ineq-23} 说明，柯西不等式可以帮助处理分母含变量的式子。我们是看到两个和式的乘积才想到它，熟练的解题者也许一看到分母，就会想到试用柯西不等式。
+
+\begin{solution}{ineq-24}
+分母比较麻烦，使左边难以处理。我们刚看过一个用柯西–施瓦茨不等式消去分母的例子，所以这里也来试试。不过，本题并没有给出可用来消去分母的第二列数，需要自己引入。具体来说，给分母 $a+1$ 配上另一个 $a+1$，给 $b+1$ 同样配上另一个 $b+1$：
+\begin{align*}
+  ((a+1)+(b+1))\left(\frac{a^2}{a+1}+\frac{b^2}{b+1}\right)
+  &\ge\left(\sqrt{a+1}\cdot\frac a{\sqrt{a+1}}+\sqrt{b+1}\cdot\frac b{\sqrt{b+1}}\right)^2\\
+  &=(a+b)^2.
+\end{align*}
+所以 $\dfrac{a^2}{a+1}+\dfrac{b^2}{b+1}\ge\dfrac{(a+b)^2}{a+b+2}=\dfrac13$。\qedhere
+\end{solution}
+
+\begin{concept}
+如果不等式较大的一边是分式的和，可以用柯西不等式来证明。尝试时，可把分式的和作为一个平方和，把所有分母的和作为另一个平方和：
+\[
+  \left(\frac{a_1^2}{x_1}+\frac{a_2^2}{x_2}+\cdots+\frac{a_n^2}{x_n}\right)
+  (x_1+x_2+\cdots+x_n).
+\]
+特别是当各个分式的分子都是完全平方时，应该想到这个方法。
+\end{concept}
+
+\begin{solution}{ineq-25}
+已知等式中有两个平方和，还有一个将另外两个等式中平方的变量分别相乘再相加所得到的和式。这让人想起柯西–施瓦茨不等式。应用柯西不等式，得
+\[
+  (a^2+b^2+c^2)(x^2+y^2+z^2)\ge(ax+by+cz)^2.
+\]
+而从题设可知
+\[
+  (a^2+b^2+c^2)(x^2+y^2+z^2)=900=(ax+by+cz)^2.
+\]
+因此，本题的已知条件恰好对应柯西–施瓦茨不等式取等号的情形，所以一定满足其等号成立条件。具体来说，存在实数 $t$，使 $a=tx,b=ty,c=tz$。代入 $ax+by+cz=30$，左边变为
+\[
+  ax+by+cz=tx^2+ty^2+tz^2=t(x^2+y^2+z^2),
+\]
+所以 $t(x^2+y^2+z^2)=30$。因为 $x^2+y^2+z^2=36$，得到 $t=5/6$。最后注意
+\[
+  \frac{a+b+c}{x+y+z}=\frac{tx+ty+tz}{x+y+z}=t=\frac56.\qedhere
+\]
+\end{solution}
+
+{\small\textbf{译者注：}原题还需 $x+y+z\ne0$。各变量非零并不能保证它们的和非零。\par}
+
+\begin{concept}
+有些方程实质上是不等式问题。如果方程说明某个不等式取到了等号，就可以利用那个不等式的等号成立条件解方程。
+\end{concept}
+
+\begin{sidenote}
+柯西–施瓦茨不等式是\textbf{赫尔德不等式}的特例。赫尔德不等式指出，如果正数 $p,q$ 满足 $\frac1p+\frac1q=1$，那么对所有非负数 $x_1,x_2,\ldots,x_n$ 和 $y_1,y_2,\ldots,y_n$，都有
+\[
+  x_1y_1+x_2y_2+\cdots+x_ny_n
+  \le(x_1^p+x_2^p+\cdots+x_n^p)^{1/p}(y_1^q+y_2^q+\cdots+y_n^q)^{1/q}.
+\]
+当 $p=q=2$ 时会怎样？
+\end{sidenote}
+
+\Exercises
+\begin{exercise}
+证明若对所有 $i$ 都有 $a_i,b_i>0$，则
+\[
+  (a_1b_1+a_2b_2+\cdots+a_nb_n)
+  \left(\frac{a_1}{b_1}+\frac{a_2}{b_2}+\cdots+\frac{a_n}{b_n}\right)
+  \ge(a_1+a_2+\cdots+a_n)^2.
+\]
+\end{exercise}
+
+\begin{exercise}
+用柯西–施瓦茨不等式证明，对所有正数 $a,b,c$，都有 $a^2+b^2+c^2\ge ab+ac+bc$。
+\end{exercise}
+
+\begin{exercise}
+简画了 $6$ 个长和宽各不相同的矩形。这些矩形的长的平方和为 $40$，宽的平方和为 $20$。它们的面积和最大可能是多少？
+\end{exercise}
+
+\begin{exercise}
+设 $a,b,c,d$ 为正数。证明 $2\sqrt{a+b+c+d}\ge\sqrt a+\sqrt b+\sqrt c+\sqrt d$。\quad\textbf{提示：}8
+\end{exercise}
+
+\begin{exercise}
+设 $a,b,c,d$ 为正实数。证明 $\dfrac1a+\dfrac1b+\dfrac4c+\dfrac{16}d\ge\dfrac{64}{a+b+c+d}$。\ProblemSource{列宁格勒}\quad\textbf{提示：}126
+\end{exercise}
+
+\begin{exercise}
+设 $x,y>0$。求 $\dfrac{(3x+4y)^2}{x^2+y^2}$ 的最大值。
+\end{exercise}

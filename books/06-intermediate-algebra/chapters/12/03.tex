@@ -1,3 +1,190 @@
-% 12.3 AM-GM Inequality with Two Variables
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 384–388 页（PDF 第 403–407 页）。
+平方非负性是我们要学的各条不等式中最基本的一条，另外还有许多不等式也是有力的解题工具。下面会看到，平方非负性是证明其中许多不等式的关键。
 
+我们先研究\textbf{算术平均数与几何平均数的不等式}，通常简称为\textbf{均值不等式}（AM–GM 不等式）。
+
+\begin{definitions}
+非负数 $a_1,a_2,\ldots,a_n$ 的\textbf{算术平均数}（AM）为
+\[
+  \frac{a_1+a_2+\cdots+a_n}{n},
+\]
+这些数的\textbf{几何平均数}（GM）为
+\[
+  \sqrt[n]{a_1a_2\cdots a_n}.
+\]
+\end{definitions}
+
+一组数的算术平均数，就是我们平时所说的这组数的平均数。
+
+先比较两个非负数的算术平均数与几何平均数。
+
+\Problems
+\begin{problem}{ineq-12}
+证明对所有 $a,b\ge0$，都有 $\dfrac{a+b}2\ge\sqrt{ab}$。$a,b$ 取什么值时两边相等？
+\end{problem}
+
+\begin{problem}{ineq-13}
+设 $x,y$ 为正实数。
+\begin{problemparts}
+  \item 求 $\dfrac xy$ 和 $\dfrac yx$ 的几何平均数。
+  \item 证明 $\dfrac xy+\dfrac yx\ge2$。何时等号成立？
+\end{problemparts}
+\end{problem}
+
+\begin{problem}{ineq-14}
+证明若 $x,y>0$，则 $\dfrac1{x^2}+\dfrac1{y^2}\ge\dfrac2{xy}$。
+\end{problem}
+
+\begin{problem}{ineq-15}
+证明若 $x,y,z$ 非负，则 $xy+yz+zx\ge x\sqrt{yz}+y\sqrt{zx}+z\sqrt{xy}$。
+\end{problem}
+
+\begin{problem}{ineq-16}
+证明对所有非负数 $x,y,z$，都有 $(x+y)(y+z)(z+x)\ge8xyz$。
+\end{problem}
+
+\begin{solution}{ineq-12}[证明对所有 $a,b\ge0$，都有
+\[
+  \frac{a+b}2\ge\sqrt{ab}.
+\]
+$a,b$ 取什么值时两边相等？]
+从结论倒推，先将两边同乘 $2$，得到 $a+b\ge2\sqrt{ab}$。因为 $a,b\ge0$，可以在两边平方，得 $(a+b)^2\ge4ab$。展开左边并移项，得 $a^2-2ab+b^2\ge0$。因式分解后，得到 $(a-b)^2\ge0$，由平方非负性知它成立。现在将这些步骤反过来，就可以写出证明。
+
+\begin{inequalityproof}
+设 $a,b\ge0$。由平方非负性知 $(a-b)^2\ge0$。展开左边，得 $a^2-2ab+b^2\ge0$。两边加 $4ab$，得 $a^2+2ab+b^2\ge4ab$，即 $(a+b)^2\ge4ab$。因为两边都是正数，所以可以在两边开平方，得 $a+b\ge2\sqrt{ab}$。两边同除以 $2$，得 $(a+b)/2\ge\sqrt{ab}$。
+\end{inequalityproof}
+
+第一步 $(a-b)^2\ge0$ 仅在 $a=b$ 时取等号，其余情形左边都严格大于右边。若 $a=b$，则 $(a+b)/2=\sqrt{ab}$，所以 $(a+b)/2\ge\sqrt{ab}$ 取等号当且仅当 $a=b$。\qedhere
+\end{solution}
+
+{\small\textbf{译者注：}证明框中的「两边都是正数」应为「两边都是非负数」。其中一边为零时，也可以对两边开平方。\par}
+
+我们已经证明了二元均值不等式。
+
+\begin{important}
+两个非负数的算术平均数大于或等于它们的几何平均数。两个平均数相等，当且仅当这两个数相等。也就是说，若 $a,b$ 非负，则
+\[
+  \frac{a+b}2\ge\sqrt{ab},
+\]
+且等号成立当且仅当 $a=b$。
+\end{important}
+
+别忽略均值不等式的等号成立条件。「两个平均数相等，当且仅当这两个数相等」既告诉我们这两个数相等时两个平均数相等，也告诉我们两个平均数相等时，这两个数必定相等。
+
+下面用均值不等式解几道题。
+
+\begin{solution}{ineq-13}[设 $x,y$ 是正实数。证明 $\dfrac xy+\dfrac yx\ge2$。何时等号成立？]
+因为 $x,y$ 为正，所以 $x/y$ 和 $y/x$ 都为正。由均值不等式可知
+\[
+  \frac{x/y+y/x}2\ge\sqrt{\frac xy\cdot\frac yx}=\sqrt1=1.
+\]
+最左边和最右边都乘 $2$，便得到
+\[
+  \frac xy+\frac yx\ge2.
+\]
+等号成立当且仅当 $\frac xy=\frac yx$。交叉相乘得 $x^2=y^2$。因为 $x,y$ 为正，所以等号成立当且仅当 $x=y$。\qedhere
+\end{solution}
+
+在问题~\ref{prob:ineq-13} 中，$\frac xy$ 和 $\frac yx$ 的乘积是常数，这是提示我们试用均值不等式的重要线索。对它们应用均值不等式，较小的一边就会是个常数，和待证不等式一样。
+
+同样，如果几个非负式子的和为常数，应用均值不等式就可以得到较大一边为常数的不等式。
+
+\begin{concept}
+要证明涉及和或积为常数的非负式子的不等式时，可以考虑用均值不等式。
+\end{concept}
+
+\begin{solution}{ineq-14}
+较大的一边是和，较小的一边是积，看来适合用均值不等式。对 $\frac1{x^2}$ 和 $\frac1{y^2}$ 应用均值不等式，得
+\[
+  \frac12\left(\frac1{x^2}+\frac1{y^2}\right)
+  \ge\sqrt{\left(\frac1{x^2}\right)\left(\frac1{y^2}\right)}.
+\]
+将两边同乘 $2$，化简右边，便得 $\dfrac1{x^2}+\dfrac1{y^2}\ge\dfrac2{xy}$。\qedhere
+\end{solution}
+
+\begin{solution}{ineq-15}
+一时看不出从哪里着手。既然有几个式子相加，就试试均值不等式。下面这样开头有什么问题？
+
+\begin{bogussolution}
+试着对和式 $x\sqrt{yz}+y\sqrt{zx}$ 应用均值不等式，得到
+\[
+  \frac{x\sqrt{yz}+y\sqrt{zx}}2\ge\sqrt{(x\sqrt{yz})(y\sqrt{zx})}.
+\]
+\end{bogussolution}
+
+右边的式子很复杂，而且 $x\sqrt{yz}$ 出现在较大的一边。原题需要它在较小的一边。
+
+\begin{warning}
+若要证明 $A\ge B$，像 $C\ge A$ 或 $B\ge D$ 这样的不等式帮不上忙。要找的是 $A$ 在较大一边，或者 $B$ 在较小一边的不等式。
+\end{warning}
+
+$\sqrt{yz}$ 是提示我们怎样用均值不等式的重要线索，尤其是因为平方根在较小的一边。对 $x,y,z$ 中的每一对应用均值不等式，产生这些平方根：
+\[
+  \frac{x+y}2\ge\sqrt{xy},\qquad
+  \frac{y+z}2\ge\sqrt{yz},\qquad
+  \frac{z+x}2\ge\sqrt{zx}.
+\]
+分别将两边同乘 $z,x,y$，在较小的一边就得到了所需的各项：
+\begin{align*}
+  z\cdot\frac{x+y}2&\ge z\sqrt{xy},\\
+  x\cdot\frac{y+z}2&\ge x\sqrt{yz},\\
+  y\cdot\frac{z+x}2&\ge y\sqrt{zx}.
+\end{align*}
+有了！较大一边所需的项也出现了。
+
+\begin{concept}
+先盯住不等式的一边，另一边往往也就跟着出来了。
+\end{concept}
+
+将三个不等式相加，即得 $xy+yz+zx\ge x\sqrt{yz}+y\sqrt{zx}+z\sqrt{xy}$。\qedhere
+\end{solution}
+
+除了相加，还可以用别的方法组合不等式。
+
+\begin{solution}{ineq-16}
+较大的一边是几个和的乘积。看到较大一边有和，就想到了均值不等式。来试试！用均值不等式得到左边所需的各个和：
+\begin{align*}
+  \frac{x+y}2&\ge\sqrt{xy},\\
+  \frac{y+z}2&\ge\sqrt{yz},\\
+  \frac{z+x}2&\ge\sqrt{zx}.
+\end{align*}
+我们要的是这些和的乘积，所以将三个不等式相乘，得到
+\[
+  \frac{(x+y)(y+z)(z+x)}8\ge\sqrt{x^2y^2z^2}.
+\]
+因为 $x,y,z\ge0$，所以 $\sqrt{x^2y^2z^2}=xyz$。两边同乘 $8$，即得 $(x+y)(y+z)(z+x)\ge8xyz$。\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}
+证明任意正数与它的倒数之和不小于 $2$。
+\end{exercise}
+
+\begin{exercise}
+证明对任意正实数 $a,b$，都有 $a^6+b^4\ge2a^3b^2$。
+\end{exercise}
+
+\begin{exercise}
+设 $a,b,c,d$ 是非负实数。证明 $(ab+cd)(ac+bd)\ge4abcd$。
+\end{exercise}
+
+\begin{exercise}
+证明若 $x,y>0$，则 $\sqrt{x+\frac1y}+\sqrt{y+\frac1x}\ge2\sqrt2$。
+\end{exercise}
+
+\begin{exercise}
+设正实数 $x,y$ 满足 $x+y=1$。证明 $\left(1+\dfrac1x\right)\left(1+\dfrac1y\right)\ge9$。\ProblemSource{CMO}
+\end{exercise}
+
+\begin{exercise}
+用均值不等式证明，对所有实数 $x$，都有 $\dfrac{x^2+2}{\sqrt{x^2+1}}\ge2$。
+\end{exercise}
+
+\begin{exercise}*
+证明对任意非负数 $a,b,c,d$，都有 $\dfrac{a+b+c+d}4\ge\sqrt[4]{abcd}$。\quad\textbf{提示：}254
+\end{exercise}
+
+\begin{algebraextra}
+\emph{知识始于发现自己还有不懂的东西。}\par
+\hfill ——弗兰克·赫伯特
+\end{algebraextra}

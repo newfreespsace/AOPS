@@ -1,0 +1,1642 @@
+Chapter 2: Functions Review
+Local OCR transcription for reference.
+
+--- Printed page 24 | Source PDF page 43 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+J TTT TTT TT yy yy
+ct ae L_
+neineering who ts irked by having algebraic symbolism thrust
+¢ without it fora week. — Eric Temple Bell
+CHAPTER ;
+i Functions Review
+
+This chapter is a review of essential facts about functions that are covered in greater detail in Introduction
+to Algebra. If any of this is entirely new to you, we recommend working through the appropriate chapters
+in that text.
+
+2.1 Function Basics
+
+Suppose we have a machine that accepts any number, multiplies it by two, adds three to this product,
+and then outputs the result. Mathematically speaking, this machine is a function because there is only
+one possible output from the machine for each input to the machine. We can give this function a label,
+f, and write the function as
+
+f(x) = 2x +3,
+
+This simple equation describes the machine. The “(x)” after f on the left side indicates that we are
+putting x into the function f, When speaking, f(x) is read “f of x.” The x in the equation f(x) = 2x +3 is
+a dummy variable, which means that it is essentially a placeholder. When we put a specific number in
+our machine, we replace x with that number in the equation f(x) = 2x +3 to determine what the machine
+outputs, For example,
+
+f(5) =2:5+3 = 13,
+
+so the machine oytputs 13 when we put 5 into it.
+
+Functions are really that simple. We define the function, then whenever we input a number to the
+function, we follow the definition to get an output. Usually, we use an equation, such as f(x) = 2x + 3,
+to define a function. For the obvious reason, f is the most commonly used label for functions.
+
+In this chapter, we will only discuss functions that take real number inputs and give real number
+outputs. The domain of a function consists of all the values we are able to input to the function and
+
+--- Printed page 25 | Source PDF page 44 ---
+
+2.1. FUNCTION BASICS
+
+get an output, and the range of the function consists of all the values that can possibly come out of the
+function.
+
+For example, consider the function
+
+1
+
+fa) = 5:
+
+The value x = 3 is not part of the domain of this function, because ~4; is not defined when x = 3. We
+can safely put any other value of x into this function, so the domain of f is “all real numbers except 3.”
+Similarly, there is no value of x for which it is possible to make the function output 0. However, we can
+make the function output any other real number, so the range of f is “all real numbers except 0.”
+
+We call a function that can only output real numbers a real-valued function, or, even more simply, a
+real function. Unless a problem states otherwise, you can assume that all functions in this chapter are
+real functions. Moreover, you can assume that they are only defined for real number inputs. Later in
+this book we will explore a variety of functions that can take nonreal inputs and give nonreal outputs.
+
+Problem 2.1: Let f(x) = 2x? - 3.
+(a) Find f(2).
+(b) Find all values of t such that f(t) = 47.
+(c) Find f(3x + 1).
+
+Problem 2.2: A function can be defined to accept multiple inputs. For example, let
+(a) Evaluate 9(3,—-5,—1). (b) Find b if ¢(b,2,-1) = 21.
+
+Problem 2.3: Suppose t(x) = ax! + bx? + x +5, where a and b are constants. In this problem, we find
+t(4) if t(-4) = 3.
+
+(a) Use t(—4) = 3 to write an equation in terms of a and b.
+(b) Express t(4) in terms of a and b.
+(c) Find t(4).
+
+Problem 2.4; Find the domain and range of each of the following functions:
+
+(a) f(x) =2x-3 () 2h
+
+(b) f(x) = V-2x +7 (d) A(x) =9° +4
+
+Problem 2.5; Suppose p(x) = 2 vx + 3, but that p(x) is only defined for4<x <9,
+(a) Is there a value of x for which p(x) = 5?
+(b) What is the range of p?
+
+--- Printed page 26 | Source PDF page 45 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+Problem 2.6: Find the domain of each of the following functions:
+V2x -5 21-4
+(a) f(xy)= (b) x(t) =
+| x-3 t= s47
+Problem 2.7: Notice that x : = coe = x. Are f(x) = and g(x) = x the same function?
+
+Problem 2.1: Let f(x) = 2x? - 3.
+(a) Find f(2).
+(b) Find all values of t such that f(t) = 47.
+(c) Find f(3x + 1).
+
+Solution for Problem 2.1:
+(a) We simply replace x with 2 in the function definition, which gives us f(2) = 2(2)? -3=8-3=5.
+(b) If f(t) = 47, we must have 2 — 3 = 47. Adding 3 to both sides gives 2 = 50, and dividing by 2
+gives #? = 25. The two values of t that satisfy this equation are f = 5 and t = —-5. Checking our
+answer, we find f(5) = 2(5)? - 3 = 47 and f(-5) = 2(-5)? - 3 = 47.
+‘Concept: ~ We can often check our answers in algebra problems by plugging the
+Os _ solutions we find back into the original question.
+
+(c) Wecan input an entire expression into a function by replacing the dummy variable in the function
+definition with the expression. Moreover, we can replace the x in f(x) = 2x? —3 with an expression
+that contains x. For example, we have
+
+f(3x +1) = 23x + 1)? -3 = 29x" + 6x + 1) -3 = 18x? + 12-1.
+Oo
+Problem 2.2: A function can be defined to accept multiple inputs. For example, let
+
+g(a, b,c) = 3a — 2b + 7c*.
+
+(a) Evaluate g(3,~5, 1). (b) Find b if ¢(b,2,-1) = 21.
+
+Solution for Problem 2.2:
+
+(a) We replace the dummy variables a, b, and ¢ in the function definition with the values 3, —5, and
+~1, in that order. This gives us g(3,-5, -1) = 3(3) — 2(-5) + 7(-1)* = 26.
+
+(b) What's wrong with this solution:
+
+26
+
+--- Printed page 27 | Source PDF page 46 ---
+
+2.1, FUNCTION BASICS
+
+Bogus Solution: We have
+
+pls g(b, 2, -1) = 3(2) — 2b + 7(-1)? = -2b + 13,
+
+so we seek the value of b such that -2b + 13 = 21, which is b = 4,
+We see our mistake immediately if we check our answer. We have
+g(—4, 2,-1) = 3(-4) — 2(2) + 7(-1)* = -9,
+
+but we want ¢(b,2,—1) = 21. Looking at our Bogus Solution above, we see that in finding an
+expression for ¢(b,2,—1), we set a = 2 and c = -1, and left b as b. But this isn’t what we must do
+to evaluate g(b, 2, —1).
+
+WARNING!! When evaluating a function that accepts multiple inputs, make sure
+ry you assign the values to the dummy variables in the correct order.
+
+To evaluate g(b,2,—1), we replace a in the function definition with b, we replace b with 2, and
+replace c with —1. This gives us
+
+g(b,2,-1) = 3b — 2(2) + 7(-1) = 3b +3.
+So, we seek the value of b such that 3b + 3 = 21, which gives us b = 6. Checking our answer, we
+find that ¢(6,2,—1) = 21, as desired.
+
+Oo
+
+Problem 2.3: Suppose f(x) = ax‘ + bx? + x + 5, where a and b are constants. Find ¢(4) if ((-4) = 3. |
+
+Solution for Problem 2.3: We have
+t(4) = 256a + 16b + 4+5 = 2560 + 16b +9.
+
+If we can find a and b, then we can evaluate t(4). We turn to the only other piece of information we have,
+which is f(—4) = 3. We have
+
+t(—4) = 256a + 16b — 4+ 5 = 256a + 16b + 1,
+
+so t(—4) = 3 gives us 256a + 16b + 1 = 3, which means 256a + 16b = 2. Unfortunately, this doesn’t tell us
+a or b. However, looking back at our expression for #(4), we see that we don’t need a and b. We need
+256a + 16b, which we know equals 2. So, we have t(4) = 2564+ 16b+9=24+9=11.0
+
+Concept: Keep your eye on the ball. Sometimes we don’t need to evaluate every
+variable in a problem in order to solve the problem.
+
+Now that we have a little practice evaluating functions, let’s try finding the domain and range of
+specific functions,
+
+Problem 2.4: Find the domain and range of each of the following functions:
+
+(a) f(x)=2x-3 (c) g(t) = —
+(b) f(x) = V-2x+7 (d) A(x) = 9x7 +4
+
+27
+
+--- Printed page 28 | Source PDF page 47 ---
+
+¢ CHAPTER 2. FUNCTIONS REVIEW
+
+NE
+
+(a)
+
+(b)
+
+(c)
+
+Solution for Problem 2.4:
+
+We can input any real number to f, so the domain of f is all real numbers. It appears that any
+real number can be output from f. To show that the range of f is all real numbers, we show that
+for any real number y, we can find an x such that f(x) = y. Since f(x) = 2x - 3, we seek the value
+of x such that 2x — 3 = y. Solving for x gives x = (y + 3)/2. So, for any real number y, if we let
+x = (y +3)/2, then we have f(x) = y. This tells us that every real number is in the range of f.
+Therefore, both the domain and range are all real numbers. Remember, we can use the symbol R
+to indicate the real numbers, so we can write, “The domain and range of f are both R.”
+
+The square root of a negative number is not a real number, so we must have -2x + 7 2 0. This
+gives us x < 7/2, so the domain is all real numbers less than or equal to 7/2. In interval notation,
+the domain is (-—00, 7/2].
+
+Intuitively, we might guess that because -2x + 7 can equal any nonnegative number, the range
+of f is all nonnegative real numbers. We can explicitly show that this is the range of f as we did
+
+in part (a). We let
+y=f(x)= V-2x +7.
+
+We then solve this equation for x in terms of y. Squaring both sides of y = V-2x +7 gives
+v2 = -2x +7. We solve for x by subtracting 7 from both sides, then dividing by —2, to find
+x=(7- y’)/2. So, for any nonnegative value of y, if we let x = (7 — y)/2, then we have
+
+fe) =(E4) : Aa = 7+ p47 = Py.
+
+This final step, /y? = y, is only valid hecause y is nonnegative. We therefore see that all nonnegative
+real numbers are in the range of f, because for every nonnegative value of y, we can find an x such
+that f(x) = y. Since V-2x + 7 cannot be negative, no negative numbers are in the range of f. So,
+the range of f is all nonnegative real numbers, which we can write as [0, +00).
+
+We cannot have t = 1 in g(t) = 2t/(t- 1), since this would make the denominator equal to 0. There
+are no other restrictions on the input to g, so the domain is all real numbers except 1.
+
+Finding the range of g is a little trickier. We let y = g(t), so we have
+
+_ 2t
+Y= FIT
+Then we solve for f in terms of y. Multiplying both sides by t - 1 gives yt — y = 2t. Solving this
+equation for t in terms of y gives
+y
+ce
+For any desired output y except y = 2, we can use this equation to find the input, t, to g(t) that will
+produce the desired output. To see that 2 is definitely not in the range of g, note what happens
+when we try to solve g(t) = 2. We have 2t/(t- 1) = 2, and multiplying both sides by f — 1 gives
+2t = 2t - 2, which clearly has no solution. Therefore, the range is all real numbers except 2. We
+can denote “all real numbers except 2” with interval notation as (—0o, 2) U (2, +00).
+
+The “U” in (~c0, 2) U (2, +00) means “or,” so, “y € (—00, 2) U (2, +00)” means
+
+t
+
+y is in the interval (—oo, 2) or the interval (2, +00).
+
+28
+
+--- Printed page 29 | Source PDF page 48 ---
+
+_2.1, FUNCTION BASICS
+
+Sidenote: The union of two intervals consists of all numbers that are in either one
+S or both of the intervals. As we just saw, we use the symbol U to denote
+a union of two intervals, so (—c0, 2) U (2, +00) means “all numbers in the
+
+interval (—co, 2) or the interval (2, +00).”
+
+The intersection of two intervals consists of all numbers that are in both
+of the intervals. We use the symbol ¢ to refer to the intersection of two
+intervals. For example, the numbers that are in both the interval [3,7] and
+[5, 11] form the interval [5,7], so we can write
+
+[3,7] 9 (5, 11] = [5,7].
+
+On the other hand, the numbers that are either in the interval [3,7] or
+{5, 11] or both form the interval [3, 11]. Therefore, we have
+
+[3,7] U [5,11] = (3, 11].
+
+We also have a special notation for “all real numbers except a few specific values.” We can
+write “all real numbers except 2” as R\{2}. If we wish to exclude several specific values, we just
+list them inside the curly braces. So, we write “all real numbers except 5, 6, and 7” as R\{5, 6,7}.
+
+(d) We can input any real number to the function h(x) = 9x? + 4, so the domain of h is R. Because
+the square of a real number is always nonnegative, the expression 9x is always nonnegative.
+Therefore, the expression 9x + 4 must be greater than or equal to 4. Since 9x* + 4 can equal any
+number that is greater than or equal to 4, the range of h is [4, +00).
+
+o
+
+Note that in parts (b) and (c), we find the domain by considering operations that we are not able to
+perform. Specifically, we cannot take the square root of a negative number in a real function, and we
+cannot divide by zero. This is typically how we find the domain when it is not obvious, as it is in parts
+(a) and (d), that the domain is all real numbers. Finding the range is also often a matter of considering
+the possible outputs of special expressions like square roots, perfect squares, or absolute values. But, as
+shown in part (c), the restrictions on the range can also be more subtle. There, we found a strategy that
+is often useful for determining the range of complicated functions:
+
+Concept: We can often find the range of a function by setting the function definition
+C==3 ~~ equal to a new variable, then solving for the dummy variable in terms of
+the new variable.
+
+Sometimes functions are defined with explicit constraints on the domain of the function. The range
+of such a function consists only of those outputs that can be obtained from the permitted inputs. Here’s
+an example:
+
+Problem 2.5: Suppose p(x) = 2 yx +3, but that p(x) is only defined for 4 < x < 9. Find the range of nal
+
+ee bE ge AR OB me
+
+er
+
+Solution for Problem 2.5: What's wrong with this solution:
+
+a 29
+
+--- Printed page 30 | Source PDF page 49 ---
+
+(
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+s Solution: The output of yx can be any nonnegative real number, so the result
+pia of 2 V¥+3 can be any nonnegative real number greater than or equal
+to3
+
+Our Bogus Solution completely ignores the restriction on the domain of p.
+
+WARNING!! We must take into account any restrictions on the domain of a function
+y when finding the range of the function.
+
+Since p is only defined for inputs x such that 4 < x < 9, the range consists of all values of p that
+can result from inputting a value of x such that 4 < x < 9. Because 4 < x < 9, we have 2 < vx < 3.
+Multiplying all parts of this inequality chain by 2 gives 4 < 2 yx < 6 and adding 3 to all parts of this
+chain gives 7 < 2x +3 <9. Therefore, for all x such that 4 < x < 9, we have 7 < p(x) < 9.
+
+We're not finished yet! We've only shown that all values in the range of p are between 7 and 9,
+inclusive (which means 7 and 9 are included). We haven't shown that all real numbers from 7 to 9 are
+in the range. This is somewhat “obvious,” since p(x) goes “smoothly” from 7 to 9 as x goes from 4 to 9.
+However, to explicitly prove that all possible values from 7 to 9 are in the range, we let y = p(x) = 2 yx+3
+and solve for x in terms of y. This gives us
+
+2
+= (4).
+2
+
+For any value of y from 7 to 9, we can use this equation to find the value of x for which p(x) equals this
+y. (Make sure you see why all the resulting values of x are in the domain of p!) 0
+
+Finding the domain and range of more complicated functions can be pretty tricky. We'll try finding
+the domain of a couple of such functions.
+
+Problem 2.6: Find the domain of each of the following functions:
+
+Vix—5 a
+@ {a= S ob) s)=——
+t 34
+
+Solution for Problem 2.6:
+
+(a) The mput to a square root must be nonnegative, so we must have 2x —5 > 0. This gives us x > 5/2.
+However, we cannot have x = 3, since this will make the denominator equal to 0.
+
+WARNING!!! Sometimes there is more than one constraint on the domain of a func-
+¢ —_ tion.
+Combining these two constraints tells us that the domain is all real numbers greater than or equal
+to 5/2 except 3. We can write this in interval notation as [5/2,3) U (3, +00),
+
+(b) First, we notice that we cannot have t = 0 or 3t — 4 = 0, because we cannot divide by 0. This tells
+us that we must exclude ft = 0 and t = 4/3 from the domain. However, we’re not finished, because
+we cannot have the entire denominator of g(t) equal to 0. Therefore, we must exclude from our
+domain those values of t for which '
+
+-~— =0.
+
+3t—4
+
+a
+
+--- Printed page 31 | Source PDF page 50 ---
+
+2.1. FUNCTION BASICS
+
+Multiplying both sides by ¢(3f — 4) to get rid of the fractions gives us 3t — 4 — t = 0, from which
+we find f = 2. So, the domain of g is all real numbers except 0, 4/3, and 2. We could write this as
+intervals with the unwieldy (—c9,0) U (0, 4) U (4,2) U (2,+00). We can also write it as R\(0, 4,2),
+which reads “all real numbers except 0, 4, and 2.”
+
+O
+rex (x= 1)(x) x-x
+Problem 2.7: Notice that eli | = ————— =x. Are f(x) = TT and g(x) = x the same function?
+
+x-1 x
+
+ORE SS a - > ——_
+
+OAR Re RS TEE) i ee Be et eae
+
+Solution for Problem 2.7: No! The function f is not defined for x = 1, even though we can simplify our
+expression for f(x) to just x. The simplification
+
+-x  x(x-1)
+
+x-1 x-1
+
+is only valid if x # 1. If x = 1, then oat is }, which is not defined. In other words, 1 is not in the domain
+of f, but it is in the domain of g. So, f and g are not the same function. 0
+
+We finish this section with the relatively obvious observation that the sum, product, and quotient of
+two functions are all themselves functions. For example, if f and g are functions, we can define a new
+function hi as h = f + g, where this means that h(x) = f(x) + g(x). Note that h(x) is only defined if both
+
+f(x) and g(x) are defined. Therefore, a number must be in the domains of both f and g in order to be in
+the domain of f + g.
+
+In much the same way, we can define a new function as a linear combination of any two functions f
+
+and g. Specifically, if a and b are constants, then we can define a new function t as f = a: f + b- g, where
+this means that t(x) = a- f(x) + b- g(x).
+
+We can also define the function p = f - g such that p(x) = f(x) - g(x) and the function q = f/g such
+
+that q(x) = f(x)/g(x). Note that if q = f/g, then we must exclude values of x for which g(x) = 0 from the
+domain of q.
+
+ae
+
+211 Let f(x) =x?-x-6.
+
+(a) Compute f(2). (d) Is there a real value of x such that f(x) = 6?
+
+(b) Find all x such that f(x) = 0. (e) * Find the range of f. Hints: 134
+(c) Find f(x -1)
+
+2.1.2 Find the domain and range of each of the following real-valued functions:
+
+(a) f(x)=1-a (b) f(t)=V2-t (c) AQ) =1-2 d@) sw=
+
+2.1.3 Let f(x) = V4—x and g(x) = V2x— 6. Find the domain of f - g and the domain of f/g. Explain
+why these domains are different.
+
+31
+
+--- Printed page 32 | Source PDF page 51 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+(— axv-5
+a? and g(x) = :
+
+2.1.4 Do the functions f(x) =
+fa) = (= =
+
+have the same domain? Why or why not?
+
+2.1.5 Let f(x) = aes Suppose |x| # 1. Simplify f(x): f(x).
+
+2.1.6 A function g(x) is defined for -3 < x < 4 such that g(x) = (2 + x)*. Find the range of g.
+2.1.7 Let T(a,b,c) = 3a’ -c.
+
+(a) Find T(2,3,-5).
+(b) Find all values of x such that T(x, 2,6) = 21.
+
+2.2 Graphing Functions
+
+When we graph an equation in which the only variables are x and/or y, we Y
+plot all points (x, y) on the Cartesian plane that satisfy the equation. When we
+graph a function f, we graph the equation y = f(x). For example, the graph
+of the function f(x) = x7 is shown at right.
+
+The x-intercepts of a graph are the points where the graph crosses the x-
+axis, while the y-intercepts are the points where the graph crosses the y-axis. x
+For example, the point (0, 0) is both an x-intercept and a y-intercept of the graph
+of f(x) = x*. (Note: Some sources use “x-intercept” to refer to the x-coordinate
+of a point where a graph crosses the x-axis, and likewise for “y-intercept.” So, these sources would
+describe both the x-intercept and the y-intercept of the graph of f(x) = x* as 0 instead of (0,0).)
+
+In this section, we review the basics of graphing functions, getting information from the graph of a
+function, and transforming the graph of a function.
+
+4
+
+Problem 2.8: For each of the functions below, graph the function and find the x-intercepts and the
+y-intercepts of the graph.
+
+| (a) f(x) =(x-6% -4 (ce) f(x)=Vx4+5-3
+(b) f(n=4 (d) f(x) =|x+2)4+1
+Problem 2.9: The graph of y = /(x) is pictured at right. y
+(a) According to the graph, what is (2)? 3
+| (b) According to the graph, for what values of ais f(a) = 2? J
+1
+
+)
+
+--- Printed page 33 | Source PDF page 52 ---
+
+2.2. GRAPHING FUNCTIONS
+
+Problem 2.10: .
+(a) Is it possible for a vertical line to intersect the graph of a function at two different points? Why
+
+or why not?
+(b) If there is no vertical line that passes through more than one point of a curve on the Cartesian
+plane, then is the curve the graph of a function?
+
+Problem 2.11: At right is the graph of y = f(x). J
+(a) Name three points on the graph of y = f(x) + 2.
+
+(b) Explain why the graph of y = f(x) + 2 is a 2-unit vertical upward
+shift of the graph of y = f(x). /
+
+(c) Name three points on the graph of y = f(x + 2). \J ¥ x
+
+(d) Explain why the graph of y = f(x + 2) is a 2-unit leftward shift of
+the graph of y = f(x).
+
+(e) Find the domain and range of Ir if h(x) = f(x + 3) - 4.
+
+Problem 2.12: Let f(x) be the function graphed in the previous problem.
+(a) Draw the graph of y = — f(x).
+(b) Draw the graph of y = f(-x).
+(c) Draw the graph of y = 2f(x).
+(d) Draw the graph of y = f(2x).
+
+Problem 2.8: For each of the functions below, graph the function and find the x-intercepts and the
+y-intercepts of the graph.
+
+(a) f(x) =(x-6)?-4 (c) f(x) = Ve+5-3
+
+(b) f(x)=4 (d) f(x) =|x+2)4+1
+
+Solution for Problem 2.8:
+
+(a) The graph of y = (x — 6)? — 4 is an upward-opening parabola with vertex (6, —4). (We will discuss
+parabolas in much more detail in Chapter 5.) We find several points on the graph by finding y for
+various values of x. A table with these points is at left below, and the graph is at right below.
+
+v
+
+So OS ee lh
+1
+—
+
+~3 x
+0 VJ
+o
+
+--- Printed page 34 | Source PDF page 53 ---
+
+(
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+(b)
+
+(2
+
+(d)
+
+The y-intercept of the graph is the point where the graph intersects the y-axis. All points on the
+y-axis have an x-coordinate of 0, so evaluating f(0) gives us the y-coordinate of the y-intercept of
+the graph of y = f(x). Since f(0) = (0 - 6)? — 4 = 32, the y-intercept of the graph is (0, 32).
+
+The x-intercepts of the graph are those points where the graph intersects the x-axis. The y-
+coordinate of such a point is 0, so the x-coordinates of the x-intercepts are the solutions to the
+equation f(x) = 0. Therefore, we seek the values of x such that (x — 6)? — 4 = 0. Expanding and
+rearranging gives us x? — 12x +32 = 0. Factoring gives (x — 4)(x — 8) = 0, so our solutions are x = 4
+and x = 8. Therefore, the x-intercepts of our graph are (4,0) and (8,0). (Notice that we could also
+read these off our graph.)
+
+Since f(x) = 4, the graph of y = f(x) is the graph of y = 4, which is a ¥
+horizontal line as shown at right. This line meets the y-axis at (0,4), so f
+this is the y-intercept. The graph never hits the x-axis, so it does not have
+
+an x-intercept.
+
+= x
+
+As with the first part, we choose values of x, and then find y such that y = f(x). Notice that we
+start with x = —5 and then substitute greater values of x, because the domain of f is [—5, +00).
+
+y
+4
+x | y=f(x)
+=| -3
+«| a
+| me | = —F,
+4 0 ee
+11 1
+
+When x = 0, we have y = f(0) = -3 + V5, so the y-intercept is (0, -3 + V5). When y = 0, we have
+0 = ¥x+5-3, Adding 3 to both sides gives 3 = Vx +5, and squaring both sides of this gives
+9 =x +5, Solving this gives x = 4, so (4,0) is the x-intercept of the graph.
+Ifx 2 -2, we have |x+2| = x+2, soifx 2 —2, wehave f(x) = x+2+1 = x+3. y
+So, when graphing y = f(x), we graph y = x + 3 for x > —2. Similarly, if
+x<-72, we have |x + 2| = ~x ~ 2, 80 graphing y = f(x) for x < —2 is the
+same as graphing y = ~x ~2+1=~—x-1. The result is shown at right.
+
+When x = 0, we have y = f(0) = 3, so (0,3) is the y-intercept of * “iy
+o ” abr 0, we have 0 = |v + 2|+1. Subtracting 1 gives |
+
++ 2| = —1, whi no solutions because absolute value is always nonnegative. So, th h
+has no x-intercept. (We can also see this from our graph.) , ° —
+
+Now that we've used the definition of a function to get information about the graph of the function,
+let's try going the other direction—using a graph to get information about the function.
+
+34
+
+--- Printed page 35 | Source PDF page 54 ---
+
+2.2. GRAPHING FUNCTIONS
+
+Problem 2.9: The graph of y = f(x) is pictured at right. y ;
+(a) According to the graph, what is f(2)?
+(b) According to the graph, for what values of a is f(a) = 2? 3
+3
+0
+1 2 3 4 =<
+Solution for Problem 2.9:
+
+(a) The graph of y = f(x) passes through (2,3), so we have f(2) = 3.
+
+Important: If the point (a,b) is on the graph of y = f(x), then f(a) = b. Conversely, if
+YY f(a) = b, then (a,b) is on the graph of y = f(x).
+
+(b) To determine the values of a such that f(a) = 2, we locate the points on the graph of y = f(x) such
+that y = 2. The x-coordinates of these points then are our desired values of a. Since (0,2) is on the
+graph of y = f(x), we have f(0) = 2.
+
+There is another point on the graph with y-coordinate equal to 2, but it’s not immediately ob-
+vious what the x-coordinate of this point is. However, this point is on the line segment connecting
+(2,3) to (3,0), so we can use the equation of the line through these two points to find the desired
+x-coordinate. The slope of this line is (3 — 0)/(2 — 3) = —3, so a point-slope equation of the line is
+y — 0 = -3(x — 3), or y = —3x + 9. When y = 2 in this equation, we have x = 7/3, so the line passes
+through (7/3, 2). Therefore, we have f(7/3) = 2, so the two values of a for which f(a) = 2 are a = 0
+anda =7/3.
+
+o
+
+Problem 2.10:
+
+(a) Isit possible for a vertical line to intersect the graph of a function at two different points? Why
+or why not?
+
+(b) If there is no vertical line that passes through more than one point of a curve on the Cartesian
+
+plane, then is the curve the graph of a function?
+
+Solution for Problem 2.10:
+
+(a) For each value of x in the domain of f, there is exactly one value of f(x). So, for each such value of
+x, there is only one point (x, y) on the graph of y = f(x). Therefore, it is impossible for the graph
+of a function to pass through two points with the same x-coordinate. Because the equation of any
+vertical line has the form x = a for some constant a, this means that it is impossible for a vertical
+line to pass through more than one point on the graph of a function.
+
+(b) If there is not a vertical line that passes through more than one point of a graph, then for every
+value of x, there is at most one value of y such that (x, y) is on the graph. In other words, for every
+x for which there is a point (x, y) on the graph, there is exactly one corresponding value of y, so
+the graph does indeed represent a function.
+
+35
+
+--- Printed page 36 | Source PDF page 55 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+Important:
+
+V
+
+A curve on the Cartesian plane is the graph of some function if and only
+if every vertical line passes through no more than one point on the curve.
+We call this the vertical line test.
+
+Problem 2.11; At right is the graph of y = f(x). Y
+
+(a)
+
+(b)
+
+(c)
+
+Explain why the graph of y = f(x) + 21s a 2-unut vertical upward |
+
+shift of the graph of y = f(x).
+1 1y
+‘ Af
+
+Explain why the graph of y = f(x + 2) is a 2-unit leftward shift of
+
+the graph of y = f(x)
+Find the domain and range of h if h(x) = f(x + 3) - 4.
+
+Solution for Problem 2.11:
+
+(a)
+
+(b)
+
+Suppose x = a, where a is in the domain of f. Then, the point (a, f(a))
+
+is on the graph of y = f(x) and the point (a, f(a) + 2) is on the graph
+
+of y = f(x) + 2. Therefore, every point of the graph of y = f(x) +2 is 2 ‘
+units above the corresponding point on the graph of y = f(x). So, the \ /
+graph of y = f(x) +2 is a 2-unit upward shift of the graph of y = f(x). ‘ /
+The graph of y = f(x) + 2 is solid in the graph at right, and the graph \ i
+of y = f(x) is dashed.
+
+Similarly, if k is positive, then the graph of y = f(x) + k is a k-unit
+
+upward shift of the graph of y = f(x), and the graph of y = f(x) —k is ]
+a k-unit downward shift of the graph of y = f(x).
+
+Suppose x = a, where a is in the domain of f. Then, the point (a, f(a))
+is on the graph of y = f(x) and the point (a, f(a + 2)) is on the graph of
+y = f(x +2). Unfortunately, it isn’t so clear how f(a) and f(a + 2) are
+related. To get a point on the graph of y = f(x + 2) with y-coordinate
+equal to f(a), we have to let x =a—2. Whenx =a-2iny= f(x +2),
+we have y = f(a), so (a — 2, f(a)) is on the graph of y = f(x + 2).
+
+We've shown that for any a in the domain of f, the point (a, f(a))
+is on the graph of y = f(x) and the point (a — 2, f(a)) is on the graph
+of y = f(x + 2). Therefore, every point on the graph of y = f(x + 2) is
+2 units to the left of the corresponding point on the graph of y = f(x).
+So, the graph of y = f(x + 2) is a 2-unit leftward shift of the graph of y = f(x). The graph of
+y = f(x + 2) is solid in the graph at right above, and the graph of y = f(x) is dashed.
+
+Similarly, if k > 0, then the graph of y = f(x + k) is a k-unit leftward shift of the graph of y = f(x)
+and the graph of y = f(x — k) is a k-unit rightward shift of the graph of y = f(x).
+
+WARNING!!
+
+>
+
+A common mistake is to think that the graph of y = f(x +k) is a
+
+rightward shift of the graph of y = f(x) when k is positive. This is
+incorrect; make sure you see why.
+
+36
+
+--- Printed page 37 | Source PDF page 56 ---
+
+2.2. GRAPHING FUNCTIONS
+
+(c) The graph of y = f(x + 3) —4 is the result of shifting the graph of y = f(x) downward 4 units and
+leftward 3 units. The leftward shift means the domain of /1 is 3 units “to the left” of the domain of
+f. The domain of f is [5,3], so the domain of /t is [-8,0]. The downward shift means the range
+of h is 4 units “below” the range of f. The range of f is [-3,4], so the range of h is [-7, 0].
+
+In Problem 2.11, we learned the effect of adding a constant to the input or to the output of a function:
+
+Important: When k > 0, the graph of y = f(x) +k results from shifting the graph
+Vv of y = f(x) vertically upward by k units, while the graph of y = f(x + k)
+results from shifting the graph of y = f(x) horizontally to the left by k
+
+units. Similarly, the graph of y = f(x) —k is a k-unit downward shift of
+
+the graph of y = f(x) and the graph of y = f(x —k) is a k-unit rightward
+
+shift.
+Problem 2.12: At right is the graph of y = f(x). "s
+(a) Find the graph of y = —f(x).
+(b) Find the graph of y = f(—x). A
+(c) Find the graph of y = 2f(x). 7 a ri
+(d) Find the graph of y = (2x). ‘\ L/ x
+
+Solution for Problem 2.12:
+
+(a) As before, we let x = a, where a is in the domain of f. Then, the point y
+(4, f(a)) is on the graph of y = f(x) and the point (a, —f(a)) is on the
+graph of y = —f(x). So, the y-coordinate of each point on the graph
+of y = —f(x) is the opposite of the y-coordinate of the corresponding ‘
+point on the graph of y = f(x). Therefore, we form the graph of __ a \
+y = —f(x) by reflecting the graph of y = f(x) over the x-axis. At right, - NO
+the graph of y = —f(x) is solid and the graph of y = f(x) is dashed. ce
+
+Extra! The word algebra is derived from the works of the ninth century Arabic mathematician
+
+em Abu Ja‘far Muhammad ibn Musa al-Khwarizmi. His book al-Kitab al-mukhtasar fi hisab
+
+al-jabr wa'l-mugabala classified quadratic equations and discussed approaches to solve
+
+them. However, like many early mathematicians, all of al-Khwarizmi’s “algebra” was
+
+rhetorical and geometric, rather than symbolic. For example, he described the equation
+
+x° + 10x = 39 as “One square and ten roots are equal to 39 units.’ Imagine doing all the
+mathematics in this book with words rather than symbols!
+
+--- Printed page 38 | Source PDF page 57 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+(b)
+
+Important:
+
+(c)
+
+(d)
+
+We let x = a, where a is in the domain of f. Then, the point (a, f(a))
+is on the graph of y = f(x) and the point (a, f(-a)) is on the graph of
+y = f(—x). We can find a point on the graph of y = f(-x) with f(a) as
+the y-coordinate by letting x = —a, which tells us that (-a, f(a)) is on
+the graph of y = f(—x). Therefore, the graph of y = f(—x) is the result
+of reflecting the graph of y = f(x) over the y-axis. At right, the graph
+of y = f(-x) is solid and the graph of y = f(x) is dashed.
+
+Vv over the x-axis.
+
+The graph of y
+over the y-axis.
+
+For each point (a, f(a)) on the graph of y = f(x), the point (a, 2f(a)) ison
+the graph of y = 2f(x). The latter point is twice as far from the x-axis
+as the former. Similarly, each point on the graph of y = 2f(x) can be
+found by doubling the distance from the x-axis of the corresponding
+point on the graph of y = f(x). Therefore, the graph of y = 2f(x) can
+be found by scaling the graph of y = f(x) vertically by a factor of 2
+away from the x-axis. At right, the graph of y = 2f(x) is solid and the
+graph of y = f(x) is dashed.
+
+For each point (2a, f(2a)) on the graph of y = f(x), the point (a, f(2a)) is
+on the graph of y = f(2x). The latter point is half as far from the y-axis
+as the former. Similarly, each point on the graph of y = {(2x) can be
+found by halving the distance from the y-axis of the corresponding
+point on the graph of y = f(x). Therefore, the graph of y = f(2x) can
+be found by scaling the graph of y = f(x) horizontally by a factor of
+1/2 relative to the y-axis. At right, the graph of y = f(2x) is solid and
+the graph of y = f(x) is dashed.
+
+The graph of y = —f(x) is the result of reflecting the graph of y
+
+f(x) is the result of reflecting the graph of y
+
+Tl
+
+Important: When k > 0, the graph of y = kf(x) results from scaling the graph of
+Y y = f(x) vertically relative to the x-axis by a factor of k, while the graph of
+y ~ f(kx) results from scaling the graph of y = f(x) horizontally relative
+
+to the y-axis by a factor of 1/k.
+
+WARNING!!
+
+The graph of y = f(ky) is a horizontal scaling of the graph of y = f(x)
+
+vy by a factor of 1/k, not by k. So, the graph of y = f(3x) is the result of
+compressing the graph of y = f(x) towards the y-axis, not stretching
+
+it away from the y-axis,
+
+38
+
+--- Printed page 39 | Source PDF page 58 ---
+
+2.3. COMPOSITION
+
+2.2.1 Graph each of the following, and find the x-intercepts and y-intercepts of each graph.
+(a) f(x) =3x-7 (b) f(x) =2-|xI (c) f(x) =x? -5x+6
+
+2.2.2 Determine if each of the following graphs represents a function:
+y y y
+
+(a) | | (b) (c)
+oh
+
+| a
+
+2.2.3 Suppose f(9) = 2. For each of the parts below, find a point that must be on the graph of the given
+equation.
+
+(a) y=f(x-3)+5 (b) y=2f(x/4) (c) y=2f(3x-1)+7
+
+2.2.4* Suppose f(4) = 8. Note that the point (2,8) is on the graph of y = f(2x) and that the point (5,8)
+is on the graph of y = f(2x — 6). So, the point we have found on the graph of y = f(2x — 6) is 3 units to
+the right of the point we found on the graph of y = f(2x). Which of the following is true: (a) we made a
+mistake; (b) it’s a coincidence—not every point on y = f(2x — 6) is 3 to the right of a point on y = f(2x);
+(c) the graph of y = f(2x — 6) is a 3-unit rightward shift of the graph of y = f(2x). Explain your answer.
+Hints: 285
+
+2.3 Composition
+
+Sometimes we want to hook two (or more) machines together, taking the output from one machine and
+putting it into another. When we connect functions together like this, we are performing a composition
+of the functions. For example, the expression f(g(x)) means we put our input x into function g, and
+then take the output, g(x), and put that into function f. A composition of functions is also sometimes
+indicated with the symbol o. For example, when we write h = f 0 g, we define the function h such that
+
+h(x) = f(g(x)).
+
+Problem 2.13: Suppose f(x) = 3x + 7 and g(x) = 2 vx — 3.
+(a) Find f(9(3)) and g(f(3)).
+(b) Find a if f(g(a)) = 25,
+(c) Is g(f(-7)) defined? Why or why not?
+
+| (4) Suppose that h = go f What is the domain of h?
+
+—
+
+39
+
+--- Printed page 40 | Source PDF page 59 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+Problem 2.14:
+
+(a) Let h(x) = f(g(x)), where f and ¢ are functions, and suppose h(x) is defined for all values of x in
+the domain of g. Explain why the range of ¢ must be part of the domain of f
+
+(b) Again, let h(x) = f(g(x)), where f and g are functions. Suppose every value in the range of g is
+in the domain of f. Must the domain of h be the same as the domain of g?
+
+Problem 2.15: Let f(a) = a - 2 and F(a,b) =k? +a.
+(a) Compute f(4).
+|) Find F(3, f(4)). (Source: AHSME)
+
+Problem 2.16:
+(a) Let f(x) = 3x - 1. Find f(f(x)) and f(f(f(X)).
+(b) Suppose g(x) = ax + b, where a and b are real constants. Find all possible pairs (a,b) such that
+g(g(x)) = 9x + 28.
+
+Problem 2.17: Let f(x) = Vx and g(x) = 2°. Is it true that f(g(x)) and g(f(x)) are the same function?
+Why or why not?
+
+‘Problem 2.13: Suppose f(x) = 3x +7 and g(x) =2 vx - 3.
+_ (a) Find f(g(3)) and g(f(3)).
+
+(b) Find a if f(g(a)) = 25.
+
+(c) Is g(f(-7)) defined? Why or why not?
+
+(d) Suppose that h = go f. What is the domain of h?
+
+Solution for Problem 2.13:
+
+(a) Wehave g(3) = 2 ¥3 - 3 = 0,s0 f(9(3)) = f(0) = 3(0)+7 = 7. Similarly, we have f(3) = 3(3)+7 = 16,
+so 9(f(3)) = 9(16) = 2 V16 —3 = 2 V13. Notice that f(g(3)) # 9(f(3)).
+
+WARNING! _ if f(x) and g(x) are functions, then the functions F (g(x) and f (x)
+= are not necessarily the same function.
+
+(b) Wehave
+F(g(a)) = f(2 Va - 3) = 3(2 Va- 3) +7 = 6 Va-3 +7,
+so f(g(a)) = 25 means
+6Va-3+7 =25.
+Subtracting 7 from both sides and then dividing both sides by 6 gives Va — 3 = 3. Squaring both
+sides gives us a~3 = 9,80 a = 12. Checking our answer, we find f(¢(12)) = f(6) = 25, as expected.
+
+(c) We have f(-7) = 3(-7) +7 = -14, so g(f(-7)) = g(-14). However, the value —14 is not in the
+domain of g. Since g(—14) is not defined, ¢(f(-7)) is not defined.
+
+--- Printed page 41 | Source PDF page 60 ---
+
+2.3. COMPOSITION
+
+(d) Since h(x) = g(f(x)), in order for x to be in the domain of h, both f(x) and g(f(x)) must be defined.
+The domain of f is all real numbers; however, as we saw in the previous part, g(f(x)) is not defined
+for all real values of x.
+
+In order for g(f(x)) to be defined, the value of f(x) must be in the domain of g. The domain of g
+is [3, +00). Therefore, in order for g(f(x)) to be defined, we must have f(x) > 3. So, we must have
+3x + 7 2 3, which gives us x 2 —4/3. For all values of x such that x 2 —4/3, the expression g(f(x))
+is defined. For any value of x less than —4/3, the expression g(f(x)) is not defined. Therefore, the
+domain of /t is [-4/3, +00),
+
+0
+
+Problem 2.14:
+(a) Let h(x) = f(g(x)), where f and g are functions, and suppose h(x) is defined for all values of x
+in the domain of g. Explain why the range of g must be part of the domain of f.
+
+(b) Again, let h(x) = f(g(x)), where f and g are functions. Suppose every value in the range of g is
+in the domain of f. Must the domain of h be the same as the domain of g?
+
+Sa geegc ie 9) Rl Pg a
+
+re
+
+Solution for Problem 2.14:
+
+(a) Since h(x) = f(g(x)) and h(x) is defined for all values of x in the domain of g, the expression f(g(x))
+must be defined for all values of x in the domain of g. Because f(g(x)) is defined, the value of g(x)
+is in the domain of f. So, every number in the range of g must be in the domain of f.
+
+(b) The expression f(g(x)) is not defined if g(x) is not defined. Therefore, all values in the domain
+of h must be in the domain of g. Conversely, if x is in the domain of g, then g(x) is defined.
+Furthermore, we are given that every value in the range of g is in the domain of f, so f(g(x)) is
+defined for all x in the domain of g. Therefore, every value in the domain of g is in the domain of
+h. Since every value in the domain of g is in the domain of h, and vice versa, we conclude that the
+domain of h is the same as the domain of g.
+
+0
+
+Problem 2.15: If f(a) = a — 2 and F(a,b) = b? +a, find the value of F(3, f(4)). (Source: AHSME)
+
+Solution for Problem 2.15: We note that f(4) = 4-2 = 2,s0
+F(3, f(4)) = F(3,2) = 27 +3 =7.
+
+i)
+
+Although the expression F(3, f(4)) looks a little intimidating, the process of evaluating it is just simple
+plug-and-chug arithmetic.
+
+WARNING!! Don’t be intimidated by notation. Often the notation is a fancy way
+? of representing very simple ideas.
+
+We'll see the value of notation as we move to more complicated problems throughout this book.
+However, we'll usually introduce notation with simple problems like Problem 2.15 so you can get used
+to the notation before using it on harder problems.
+
+at
+
+--- Printed page 42 | Source PDF page 61 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+Problem 2.16:
+(a) Let f(x) = 3x-1. Find f(f(x)) and f(fUf(9)).
+(b) Suppose g(x) = ax + b, where a and b are real constants. Find all possible pairs (a,b) such that
+Q(g(x)) = 9x + 28.
+
+— a
+
+Solution for Problem 2.16:
+(a) Wehave
+Ff (F(x) = f(x - 1) = 3(3x-1)-1 = 9x-4.
+We can now use this result to find f(f(f(x))):
+
+FFF) = FUFFC)) = fOx - 4) = 3(9x — 4) - 1 = 27x — 13.
+
+(b) In order to find a and b, we first need an expression for g(g(x)). We have
+9(g(x)) = g(ax + b) = alax + b) +b =a°x + ab +b.
+
+So, our equation 9(9(x)) = 9x + 28 is now a’x + ab + b = 9x + 28. In order for this equation to be
+true for all values of x, the coefficient of x on both sides must be the same and the constant terms
+on both sides must be the same. Therefore, we have the system of equations
+
+a =9,
+ab +b = 28.
+
+From a? = 9, we have a = +3. Letting a = 3 in the second equation gives b = 7 and letting
+a = -3 in the second equation gives b = —14. So, our two possible paurs are (a,b) = (3,7) and
+(a,b) = (—3, -14).
+
+Oo
+
+We have a special notation for repeatedly feeding the output of a function back into the function
+itself. In this text, we write f2(x) to mean f(f(x)). Likewise, f"(x) refers to applying the function f(x)
+exactly n times; for example, f°(x) = f(f(f(f(f())))):
+
+WARNING!! Some sources use f*(x) to mean f(x): f(x) instead of f(f(x)). Likewise,
+y f(x) is sometimes used to denote [f(x)]". You'll often have to deter-
+mine by context whether f(x) refers to a function applied n times, or
+
+to a function raised to the n'* power.
+
+Problem 2.17; Let f(x) = Vx and g(x) = x’. Is it true that f(g(x)) and g(f(x)) are the same function?
+Why or why not?
+
+Solution for Problem 2.17: At first glance, we might be tempted to reason as follows:
+
+Bogus Solution: We have f (g(x) = Vee = and Gia CEs son taaiand
+pis g(f(x)) are the same. s(f ( f(g
+
+42
+
+--- Printed page 43 | Source PDF page 62 ---
+
+2.4. INVERSE FUNCTIONS
+
+This Bogus Solution contains two significant errors. First, the domain of f is all nonnegative numbers,
+so the domain of g(f(x)) is all nonnegative numbers. However, because the domain of g is all reals while
+the range of g is all nonnegative numbers, the expression f(g(x)) is defined for all real x. Therefore, the
+domain of f(g(x)) is all real numbers. So, the two functions g(f(x)) and f(g(x)) have different domains,
+which means that the functions are not the same. For example, g(f(—1)) is undefined, because f(—1) is
+
+undefined, but f(g(—1)) = f(1) = 1.
+The other error occurs when we write Vx2 = x. This statement is only true if x 2 0. If x < 0, then we
+
+have Vx2 = —x. So, it is not true that f(g(x)) = x for all x. If x 2 0, then f(g(x)) = x, and if x < 0, then
+f(g(x)) = —x. We can capture both of these by writing f(g(x)) = |x|. 0
+
+2.3.1 Check the answer to part (b) of Problem 2.16 by evaluating g(¢(x)) for g(x) = 3x + 7 and for
+g(x) = —3x - 14.
+2.3.2 Let f(x) = 2x? - 2x and g(x) = V1 —-x.
+
+(a) Find f(g(x)). (c) Is g(f(—2)) defined? Why or why not?
+
+(b) Find the domain of f(g(x)).
+
+2.3.3 Are both f(f?(x)) and f?(f(x)) the same as f(x)?
+2.3.4 Letabea constant, and let f(x) = ax. Find an expression for f"(x) in terms of a and n, where n is
+a positive integer.
+
+2.3.5 Suppose h, f, and g are functions such that h(x) = f(g(x)). If (3,0) is the only x-intercept of the
+graph of g, then can we determine the x-intercepts or y-intercepts of h?
+
+2.4 Inverse Functions
+
+You're probably very familiar with using Control-Z when typing on a computer: that’s the “undo”
+command for many applications. Being able to “undo” the work of a function can be extremely useful.
+The machine that “undoes” the work of a function f is called the inverse function of f.
+
+Definition: Function g is the inverse of function f if and only if
+
+g(f(x)) = x for all values of x in the domain of f, and
+J (g(x) = x for all values of x in the domain of g.
+
+From our definition, we see that if g is the inverse function of f, then f is the inverse function of g.
+
+We often write the inverse of f as f~!.
+
+WARNING!! When working with functions, f~! does not mean 5! The expression
+cy J is a special notation that denotes the inverse of the function f.
+
+--- Printed page 44 | Source PDF page 63 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+Problems ”
+
+Problem 2.18: In this problem we find the inverse of the function f(x) = 3x 5, “|
+
+(a) Let g be the inverse of f, so that we have /(g(x)) = * and x(f(x)) = x. Which of these equations |
+
+is easier to use to find g(x)?
+
+(b) Use the definition of f to solve the equation f(y) = * for y.
+(c) Whatis g(x)?
+
+(d) Check your answer by confirming that g(f(«)) =.
+blem 2.1%: Let f(x) = ==
+Problem 2.19: Let f(x) = ar
+(a) Find f-'(7), without finding f-'(x).
+(b) Find f-'(x).
+Problem 2.20: L
+(a) Does the function g(x) = 2x7 - 9 have an inverse? If it does, find it. If it doesn’t, explain why it
+
+doesn’t
+
+| (b) Does the function h(x) = 3 ¥2x + 1 have an inverse? If it does, find it. Lf it doesn’t, explain why
+\ it doesn’t. (Be careful on this part!)
+
+Problem 2.21:
+
+(a) Fxplain how to determine from the graph of a function whether or not the tuncton has an
+inverse.
+
+| (b) How are the graph of a function and the graph of its inverse related?
+
+Problem 2.22: Suppose functions f and g both have an inverse, Show that if h = fog, then the inverse
+of his gto f-!.
+
+Problem 2.18: Find the inverse of the function f(x) = 3x — 5. " i
+Solution for Problem 2.18: Suppose g is the inverse of f. Then, we must have
+
+(F(x) = f(g(x)) = x.
+
+The equation f(g(x)) = x is more helpful, because we know f(x). So, we can put Q(x) into f(x), which
+gives us f(g(x)) = 3g(x) — 5. Therefore, we must have 39(x) — 5 = x.
+
+Important: Just as we can sometimes solve an equation for a variable by isolating the
+
+VY variable, we can sometimes solve an equation for a function by isolating
+that function.
+
+We isolate g(x) by adding 5 to both sides, then dividing by 3. This gives us g(x) = 44°. We can check our
+
+44
+
+--- Printed page 45 | Source PDF page 64 ---
+
+2.4. INVERSE FUNCTIONS
+
+work by confirming that f(¢(x)) = g(f(x)) = x. Therefore, we have f~!(x) = io
+
+Note that we found the inverse of f by solving the equation f(g(x)) = x for g(x). Make sure you see
+why this produces a function g that is the inverse of f.
+
+Important: If f has an inverse g, then we can often find that inverse by solving the
+equation f(g(x)) = x for g(x).
+
+If you find the idea of “solving for a function” confusing, you can instead let y = g(x) and solve for
+y. For example, when f(x) = 3x —5, we can solve for y in f(y) = x to find the inverse of f. Since f(y) = x,
+we have 3y — 5 = x. Solving for y gives y = “45, so the inverse of f is f-'(x) = “.
+
+Problem 2.19: Let f(x) = a
+
+(a) Find f~!(7), without finding f-"(x).
+(b) Find f-1(x).
+
+SEIS TE ESET SS ST Sree sss SES
+
+Solution for Problem 2.19:
+
+(a) Suppose y = f~'(7). Because f~' is the inverse of f, we have f(f~'(x)) = x for all values of x.
+Specifically, we have f(f~'(7)) = 7, so because y = f~!(7), we have f(y) = 7. We also could have
+deduced f(y) = 7 by noting that y = f-'(7) means that the y is the input to f that produces 7 as an
+
+output.
+Important: If function f has an inverse, then f(a) = b means that f~!(b) = a, and vice
+
+Y versa.
+
+Since f(y) = 7, we have
+
+Multiplying both sides by 3 — 2y gives —5 — y = 7(3 - 2y). Solving this equation gives us y = 2.
+Therefore, f-!(7) = 2.
+
+(b) As we just learned, we can find the inverse of f by solving the equation f(y) = x for y in terms of
+x. Using our definition of f, the equation f(y) = x becomes
+
+3-2y
+
+=x.
+Multiplying both sides by 3 - 2y gives —5 — y = x(3 — 2y). Isolating the terms with y on the left
+side gives 2xy — y = 3x +5, so y(2x — 1) = 3x +5. Dividing by 2x - 1 gives
+
+waif _ _ 3x+5
+
+With this, we can check our answer to the first part by directly evaluating f “1(7) =2,
+
+45
+
+--- Printed page 46 | Source PDF page 65 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+We say that a function is invertible if it has an inverse. As you might have guessed, not all functions
+are invertible.
+
+Problem 2.20:
+(a) Does the function g(x) = 2x2 — 9 have an inverse? If it does, find it. If it doesn’t, explain why it
+doesn't.
+(b) Does the function h(x) = 3 V2x + 1 have an inverse? If it does, find it. IF it doesn’t, explain why
+it doesn’t.
+
+Solution for Problem 2.20:
+
+(a) Both g(1) and g(—1) equal —7. If g has an inverse, should this inverse return 1 or —1 when —7 is
+input? We can’t tell! Therefore, g is not reversible; it does not have an inverse.
+
+Important: If a function gives the same output for two different inputs, then the
+VY function does not have an inverse.
+
+On the other hand, if a function never gives the same output for two different inputs, then the
+function is reversible—we can tell from the output of the function what input produced that
+output.
+
+Important: If there are no two different inputs to a function that produce the same
+Y output, then the function has an inverse.
+
+(b) We start by looking for two different inputs to h that give the same output. After inputting a few
+values to lt, we notice that as we input higher and higher values of x, we get higher and higher
+values of h(x). This makes us think that h might indeed have an inverse, since it seems impossible
+to find two different inputs that give the same output. So, we try to find the inverse of h by solving
+the equation h(y) = x for y. This gives us the equation
+
+3J2y+1=x.
+
+Squaring both sides gives us 9(2y + 1) = x”. Solving for y gives
+
+This isn’t the end of the story, however. Recall our definition of inverse functions. Functions f
+and h are inverse functions of each other if and only if
+
+h(f (x)) = x for all values of x in the domain of f, and
+S(h(x)) = x for all values of x in the domain of h.
+
+We let f(x) = 5 ~ 4 Our work above suggests that this is the inverse of h. However, if f is the
+inverse of h, then h is the inverse of f. So, we should have h(f(x)) = x for all x in the domain of
+f. Unfortunately, we have f(—3) = 0, but h(f(—3)) = h(0) = 3, so we don’t have h(f(x)) = x when
+22 -3. The problem here is that the function f(x) = r — } does not have an inverse. We can see this
+quickly by noting that f(3) = f(—3) = 0. So, where did we go wrong?
+
+46
+
+--- Printed page 47 | Source PDF page 66 ---
+
+2.4. INVERSE FUNCTIONS
+
+Let’s evaluate h(f(x)) and see if it really does equal x. Maybe this will shed some light on where
+we went wrong. We have
+
+h(f(x)) =3\2f@)+1=3y~ -1 + “35 Vx2,
+
+Here, we have to be careful.
+
+WARNING!! We only have Vx? = x if x is nonnegative,
+“<
+
+Now, we've found our problem. We only have h(f(x)) = x if Vx2 = x. This only occurs if x is
+nonnegative. So, if we restrict the domain of f to nonnegative numbers, then we have h(f(x)) = x
+for all values of x in the domain of f. We can quickly confirm that f(h(x)) = x for all x in the
+domain of h as well. So, the inverse of h is h7!(x) = g - 4, where the function h”! is only defined
+for nonnegative values of x.
+
+0
+Problem 2.21:
+(a) Explain how to determine from the graph of a function whether or not the function has an |
+inverse.
+(b) How are the graph of a function and the graph of its inverse related?
+eo oe ore nr ante = (FFI Cs cciateddinn " —
+Solution for Problem 2.21:
+
+(a) A function has an inverse if and only if it is reversible. That is, a function has an inverse if we
+can tell from the output of the function what the input was. If f has an inverse, then when we
+graph y = f(x), there can be no two points on the graph with the same y-coordinate. If there were,
+then we would have two different inputs (the x-coordinates of points on the graph) that provide
+the same output (the common y-coordinate) for the function, so it couldn’t have an inverse. “No
+two points on the graph have the same y-coordinate” means the same thing as “No horizontal
+line intersects the graph in more than one point.” Therefore, we have a horizontal line test for
+whether or not a function has an inverse:
+
+Important: A function has an inverse if and only if there does not exist a horizontal
+VY line that passes through more than one point on the graph of the function.
+
+(b) Suppose the point (a,b) is on the graph of y = f(x). Then, we have f(a) = b, so f-1(b) = a. Because
+f-'(b) = a, the point (b,a) is on the graph of y = f~'(x). Therefore, if (a,b) is on the graph of a
+function, then (b,a) is on the graph of its inverse.
+
+Extra! [ve missed more than 9000 shots in my career. I've lost almost 300 games. 26 times, I’ve been
+«mmm trusted to take the game winning shot and missed. I’ve failed over and over and over again in my
+life. And that is why I succeed.
+
+- Michael Jordan
+
+--- Printed page 48 | Source PDF page 67 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+The fact that the points on the graph of y = f~!(x) can be found y y
+by reversing the coordinates of the points on the graph of y = f(x) (-3,6) | (5,6).
+has a geometric interpretation. We just learned that if (a,b) is on . (6,5)
+the graph of y = f(x), then (b,a) is on the graph of y = f~'(x). “
+In the graph at right, we have plotted the points (5,6), (6,-3), — . (-7,1) |”
+and (-7,1). We have also plotted the points that result when the ‘*> r
+coordinates of these three points are reversed. We see that the new _ .
+points are the result of reflecting the old points over the line y = x. Pa (6, -3)
+The graph of y = xis the dashed line in the diagram at right. rs “1-7
+
+in general, reversing the coordinates of a point has the same
+effect as reflecting the point over the graph of y = x. To prove
+this, we let point P be (a,b) and Q be (b,a). The slope of PQ is -1, so PQ is perpendicular to the
+graph of y = x. Furthermore, the midpoint of PQ is (4%, #2), which is on the graph of y = x. So,
+the graph of y = x is the perpendicular bisector of PQ, which means that P and Q are images of
+each other upon reflection over the graph of y = x. So, each point on the graph of y = f(x) is
+the mirror image of a point on the graph of y = f(x) when reflected over the line y = x (and vice
+versa). Therefore, the entire graph of y = f~1(x) is the mirror image of the graph of y = f(x) when
+reflected over the line x = y.
+
+Important: _ If the function f has an inverse f-}, then the graph of y = f~!(x) 1s the
+VY reflection of the graph of y = f(x) over the line x = y.
+
+u
+
+Problem 222: Suppose functions f and g both have an inverse. Show that if h = fo g, then the
+inverse of h is g-! 0 f-).
+
+Solution for Problem 2.22: Let t = g-0 f-}. To show that t is the inverse of h, we must show that
+h(t(x)) = x and t(h(x)) = x. We'll start with h(t(x)). Using our definitions of h and t, we have
+
+h(t(x)) = f(g(g*(f-(@))))-
+
+That looks pretty scary! But seeing both g and g~ right next to each other reminds us that g(g"'(x)) = x
+for all values of x. In other words, the output of go gy) is always the same as the input. So, when we
+put f-*(x) into go g~!, we get f~!(x) out, which means
+
+(9 1(f"(x)) =f").
+
+So, using this in our expression for h(t(x)) above, we have
+
+W(t(x)) = figs (f"(@)) = fF").
+Because f~’ is the inverse of f, we have f(f~"(x)) = x, so h(t(x)) = x.
+We can do essentially the same thing for t(h(x)). We start with
+
+t(h(x)) = g"(f-"(F(g(x)))).
+
+--- Printed page 49 | Source PDF page 68 ---
+
+2.5. SUMMARY
+
+Because f is the inverse of f~', we have f~!(f(g(x))) = g(x), so f(x) = gf" (F(g())) = gN(32)) =X,
+as desired. Because hi(t(x)) = t(h(x)) = x when h = fog and t = g"!o f~!, the function g“! 0 f~ is the
+inverse of fog. 0
+
+2.4.1 If f(x) = 4, what is the value of f~'(3)?
+
+2.4.2 Determine whether or not each of the following functions has an inverse. If the function has an
+inverse, find it.
+
+(a) f(x) = 2-7 (c) f(x) = V2-x (e) f(x) = V4-x+V¥x-2
+(b) fla) = = (d) f(x) =|5-x" (f)* f(x) =x? - 6x +3, where x > 4
+
+2.4.3. Describe all ordered pairs (a,b) such that the inverse of f(x) = ax + b satisfies f(x) = f “l(x) for
+all x.
+
+2.4.4 Let g(x) = ax+b where a, b,c, and d are positive and ad # bc. Which of §, £, and § cannot be in the
+
+cx+d
+
+domain of g~!? Hints: 336
+
+2.5 Summary
+
+A function gives a single output for each input. The domain of a function consists of all the values we
+are able to input to the function and get an output. Meanwhile, the range of the function consists of all
+the values that can possibly come out of the function.
+
+When we graph the function f, we graph the equation y = f(x) on the Cartesian plane. Therefore, if
+the point (a, b) is on the graph of y = f(x), then f(a) = b. Conversely, if f(a) = b, then (a,b) is on the graph
+of y = f(x).
+
+Important: A curve on the Cartesian plane is the graph of some function if and only
+VY if every vertical line passes through no more than one point on the curve.
+We call this the vertical line test.
+
+Important: When k > 0, the graph of y = f(x) +k results from shifting the graph
+Y of y = f(x) vertically upward by k units, while the graph of y = f(x + k)
+results from shifting the graph of y = f(x) horizontally to the left by k
+units. Similarly, the graph of y = f(x) —k is a k-unit downward shift of
+the graph of y = f(x) and the graph of y = f(x — k) is a k-unit rightward
+
+shift.
+
+Important: The graph of y = —f(x) is the result of reflecting the graph of y = f(x)
+VY over the x-axis. The graph of y = f(—x) is the result of reflecting the
+graph of y = f(x) over the y-axis
+
+--- Printed page 50 | Source PDF page 69 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+Important; When k > 0, the graph of vy = kf(x) results from scaling the graph of
+VY v = f(x) vertically by a factor of k, while the graph of y = f(kx) results
+from scaling the graph of y = f(x) horizontally by a factor of 1/k.
+
+When we perform a composition of two functions, we place the output from the first function into
+the second. For example, both f(g(x)) and (f ° g)(x) indicate that we take the output g(x) and input this
+result to f, We have a special notation for when we feed the output of a function back into the function
+itself. In this text, we write f2(x) to mean f(f(x)). Likewise, f"(x) refers to applying the function f(x)
+exactly n times; for example, f°(x) = FUF(FUF(FQ)))))-
+
+Finally, we have a special name for a pair of functions such that each function “undoes” the action
+of the other:
+
+[eee Functons f and g are inverse functions of each other if and only if
+
+g( f(x) = x for all values of x in the domain of f, and
+
+|
+f(g(x)) = x for all values of x in the domain of x.
+
+If f is the inverse function of g, then g is the inverse tunction of f.
+
+t
+
+Not every function has an inverse. If a function gives the same output for two different inputs, then
+the function does not have an inverse. If there are no two different inputs to a function that produce the
+same output, then the function has an inverse. If f has an inverse g, then we can often find that inverse
+by solving the equation f(g(x)) = x for g(x).
+
+We usually denote the inverse of the function f as f~'. If f has an inverse, then the graph of f is
+the reflection of the graph of f over the line y = x.
+
+Important: A function has an inverse if and only if there does not exist a horizontal
+Y line that passes through more than one point on the graph of the function.
+
+Things To Watch Out For!
+
+e When evaluating a function that accepts multiple inputs, make sure you assign the values to the
+dummy variables in the correct order.
+
+¢ We must take into account any restrictions on the domain of a function when finding the range of
+the function.
+
+e Sometimes there is more than one constraint on the domain of a function.
+
+¢ A common mistake is to think that the graph of y = f(x +k) is a rightward shift of the graph of
+y = f(x) when k is positive. This is incorrect; make sure you see why.
+
+« The graph of y = f(kx) is a horizontal scaling of the graph of y = f(x) by a factor of 1/k, not by k.
+
+So, the graph of y = f(3x) is the result of compressing th = “axl
+stretching it away from the y-axis. . Bien Oty = JS) tewnn She ene
+
+--- Printed page 51 | Source PDF page 70 ---
+
+REVIEW PROBLEMS
+
+e Some sources use f2(x) to mean f(x) + f(x) instead of f(f(x)). Likewise, f"(x) is sometimes used to
+denote [/(x)]". You'll often have to determine by context whether f"(x) refers to a function applied
+n times, or to a function raised to the n'" power.
+
+e Don’t be intimidated by notation. Often the notation is a fancy way of representing very simple
+ideas.
+
+e When working with functions, f~! does not mean q! The expression f~! is a special notation that
+denotes the inverse of the function f.
+
+Problem Solving Strategies
+
+Concepts: © We can often check our answers in nalgebra problems by plugging the
+O= solutions we find back into the original question. |
+
+e Keep your eye on the ball. Sometimes we don’t need to evaluate’
+every variable in a problem in order to solve the problem.
+e We can often find the range of a function by setting the function def-
+inition equal to a new variable, then solving for the dummy variable
+
+__in terms of the new variable. _
+
+2.23 Find the domain and range of each of the following functions:
+
+(a) A(x) =4x7 +1 P -_}
+DO aE
+(b) o(x)=34 Jie-@aape dh Bon Best
+
+2.24 Find the domain of each of the following functions:
+
+(a) f(x)= + V9 ~ 3x
+
+(b) f(x) = |yx - 2) +|v¥x—3|
+(c) g(x) = VeT-2+ v—-J]
+
+2.25 Let f(x) = = and g(x) = ae Find f(g(x)).
+
+2.26 Let f(x) = ax? + bx +c and g(x) = ax? ~ bx +c. If f(1) = g(1) +2 and f(2) = 2, find g(2).
+
+51
+
+--- Printed page 52 | Source PDF page 71 ---
+
+CHAPTER 2. FUNCTIONS REVIEW
+
+2.27 Atrightis the graph of y = f(x). Graph each of the following: y
+(a) y= f(x-3)
+(b) y=2f(x)+1 /
+(c) y= f(-x) <— e -
+(a) y= f@-3) \/
+(e)* y= 3f(2x-1)+3 Hints: 24
+
+2.28 Suppose that f(f(x)) = g(f(x)) for all real x. Must fand gbe the same
+function?
+
+2.29 For each of the following three graphs, determine if the graph could represent a function. If the
+graph can represent a function, then determine if the function has an inverse. If it does have an inverse,
+then graph the inverse.
+
+y y y
+(a) (b) a (c) }
+
+@ an ane | Va,
+
+2.30 If f(f(x)) = f (x*), then must there be some constant c such that f(x) = c for all values of x in the
+domain of f?
+
+2.31 Let f(x,y,z) = mr If (a,b,c) = 1, what is the value of f(a, c,b)?
+
+2.32 Suppose that f(x) = -x° + bx +c and g(x) = dx + e, where b, c, d, and ¢ are real constants. Is it
+possible that f(g(x)) = x°? Why or why not?
+
+2.38 Let f(x) = ax” +bx +c and g(x) = (5 + 2b + c)x. If f(1) = 0 and f(3) = 2, compute g(2).
+
+2,34 Must the inverse of a linear function f(x) = ax + b, where a # 0, be a linear function?
+
+2,35 Suppose that a function f(x) is defined for all real x. How can you use the graph of f(x) to produce
+the graph of y = |f(x)|?
+
+!
+236 Let fit) = Toy Where! #1, Wy = f(a), then x can be expressed as which of the following:
+
+mf’
+JO), ~fy) ~f(-y) f(-y, fy?
+(Source; AHSME)
+
+2.37 The function f defined by f(x) = im satisfies f(f(x)) = x for all real numbers x except -3/2.
+Find c, (Source; AHSME)
+
+52
+
+--- Printed page 53 | Source PDF page 72 ---
+
+CHALLENGE PROBLEMS
+
+2.38 Suppose that f(x) has an inverse, f -1(x), Must fx) be the inverse of f(2x)? If so, prove it. If
+not, find an expression that is the inverse of f(2x).
+
+2.39 The function f(x) = x? is not invertible. However, if we let g(x) = Vx, then f(g(x)) = (yx)? = x. So,
+why isn’t f invertible?
+
+2x+a
+bx -2
+2.41 Suppose that a function f(x) has domain (—1,1). Find the domains of the following functions:
+
+(a) f(x+1) (b) f(1/x) ()  f(vz) (d)* f (#4)
+
+2.40 Describe all constants a and b such that f(x) = and f(x) = f~1(x) for all x in the domain of f.
+
+2.42 Find the domain and range of the function f(x) = V2 - x — x2. Hints: 165
+2.43 Let f(x? +1) =x*+5x? +3. What is f(x? - 1)? (Source: AMC 12) Hints: 277
+
+2.44 Suppose that a function f(x) is defined for all real x. How can we obtain the graph of f(|x|) from
+the graph of f(x)? Hints: 35
+
+245 If f(f(x)) = x for all x for which f(x) is defined and f(0) = 2003, find all roots of the equation
+f(x) = 0.
+
+2.46 Find g~1(3) given that g(x) = cial
+
+2x + g(x)
+
+ax+b
+
+ex+d
+
+248 Suppose that g(x) = f(x)f(\x|), where f(x) is a function with R as its domain. Must all x-intercepts
+of the graph of f be x-intercepts of the graph of g? Must all x-intercepts of the graph of g be x-intercepts
+of the graph of f?
+
+247 For which constants a, b,c, and d does the function f(x) = have an inverse?
+
+249 Atright is the graph of y = f(x), Draw the graph of y = 5 flax —2)-1.
+2,50* The function f defined by
+
+fa) = 2
+
+cx +d’
+
+where a, b, c, and d are nonzero real numbers, has the properties f(19) = 19,
+(97) = 97, and f(f(x)) = x for all values of x except =d/c, Find the unique
+number that is not in the range of f, (Source: AIME) Hints: 308
+
+53

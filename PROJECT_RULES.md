@@ -1,10 +1,12 @@
-# AoPS 系列教材 LaTeX 翻译项目规则
+# AoPS 系列教材中英文 LaTeX 书稿项目规则
 
 ## 项目目标
 
-本项目逐册翻译和排版 AoPS 系列教材。每册以自己的原书 PDF 为内容和版式依据，独立编译成简体中文书稿。各册共用 LaTeX 模板，由模板处理版式、目录、数学公式、习题和解答的排版与自动编号。模板用法见 [README.md](README.md)。
+本项目逐册录入、翻译和排版 AoPS 系列教材。每册以自己的原书 PDF 为校对依据，在版本库保存可编辑的英文原文和简体中文译文，并生成两本独立、可搜索的 PDF 电子书。两个版本共用 LaTeX 模板和可复用的素材。一次全册构建生成两种语言的 PDF，一次发布同时提供同册的中英文版。现有模板用法见 [README.md](README.md)。
 
 ## 项目目录与新增书籍
+
+以下为双语构建启用后的目录约定。现有各册的 `main.tex` 和 `chapters/` 继续用于中文书稿。
 
 ```text
 latex/
@@ -19,11 +21,14 @@ latex/
     ├── 05-introduction-to-number-theory/
     └── 06-intermediate-algebra/       以下为每册的目录结构
         ├── source/                    原书 PDF 和页码索引 PAGE_INDEX.md
-        ├── main.tex                   本册编译入口、书目信息和章节顺序
-        ├── frontmatter/               本册前置部分
-        ├── chapters/                  本册正文，按两位章号分目录
-        ├── figures/                   本册插图和 TikZ 源码
-        └── build/                     本册 PDF 和辅助文件，由编译生成
+        ├── main.tex                   中文版 LaTeX 入口
+        ├── main-en.tex                英文版 LaTeX 入口
+        ├── frontmatter/               中文前置部分
+        ├── frontmatter-en/            英文前置部分
+        ├── chapters/                  中文正文，按两位章号分目录
+        ├── chapters-en/               英文正文，与中文正文采用相同的相对路径
+        ├── figures/                   本册两版共用的插图和 TikZ 源码
+        └── build/                     main.pdf、main-en.pdf 及各自的辅助文件
 ```
 
 | 系列编号 | 书籍 | 入口 |
@@ -31,24 +36,38 @@ latex/
 | 05 | Introduction to Number Theory | [原书](books/05-introduction-to-number-theory/source/05-Introduction%20to%20Number%20Theory.pdf) · [页码索引](books/05-introduction-to-number-theory/source/PAGE_INDEX.md) · [LaTeX 入口](books/05-introduction-to-number-theory/main.tex)，已备好待译骨架 |
 | 06 | Intermediate Algebra | [原书](books/06-intermediate-algebra/source/06-Intermediate%20Algebra.pdf) · [页码索引](books/06-intermediate-algebra/source/PAGE_INDEX.md) · [LaTeX 入口](books/06-intermediate-algebra/main.tex) · [编译书稿](books/06-intermediate-algebra/build/main.pdf) |
 
-新增同系列书籍时，在 `books/` 下用「两位系列编号-小写英文书名」创建目录，书名中的词用连字符分隔。把原书 PDF 以原文件名放入本册 `source/`，按该版本的目录和实际页序建立 `PAGE_INDEX.md`。参考第 05 册的 `main.tex` 设置书名和前后置部分，按原书目录建立本册章、节文件。前置部分放入 `frontmatter/`，书末材料增多时可放入 `backmatter/`。
+新增同系列书籍时，在 `books/` 下用「两位系列编号-小写英文书名」创建目录，书名中的词用连字符分隔。把原书 PDF 以原文件名放入本册 `source/`，按该版本的目录和实际页序建立 `PAGE_INDEX.md`。按原书目录建立两版的入口和章、节文件，各自设置书名及前后置部分。书末材料增多时，可分别放入 `backmatter/` 和 `backmatter-en/`。
 
-各册的入口通过 `\input{../../shared/book-preamble}` 加载共用模板。`chapters/`、`figures/` 等路径以本册目录为起点。书稿内容、专用插图和本册排版调整留在本册，适用于各册的版式调整放入 `shared/`。
+各册的两个入口通过 `\input{../../shared/book-preamble}` 加载共用模板。`chapters/`、`chapters-en/`、`figures/` 等路径以本册目录为起点。书稿内容、专用插图和本册排版调整留在本册，适用于各册的版式调整放入 `shared/`。
 
-使用 UTF-8 和 XeLaTeX。项目根目录的 `latexmkrc` 提供共用样式的搜索路径，`-cd` 让 XeLaTeX 从选定的单册目录读取章节和插图。在项目根目录编译第 06 册的命令如下。
+使用 UTF-8 和 XeLaTeX。项目根目录的 `latexmkrc` 提供共用样式的搜索路径，`-cd` 让 XeLaTeX 从选定的单册目录读取章节和插图。双语全册构建接通前，可在项目根目录用现有命令编译第 06 册的中文稿。
 
 ```sh
 latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 ```
 
-如果已经进入本册目录，执行 `latexmk -r ../../latexmkrc -xelatex -outdir=build main.tex`。最终书稿位于所选册的 `build/main.pdf`。
+如果已经进入本册目录，执行 `latexmk -r ../../latexmkrc -xelatex -outdir=build main.tex`。中文书稿位于所选册的 `build/main.pdf`。
 
-## 后续章节的工作流程
+## 英文录入与中文翻译流程
 
 1. **定位原文。** 先确认目标书籍，在本册 `source/PAGE_INDEX.md` 查指定章、节的 PDF 文件页序，再用本地工具读取相关页。单节从起始页读到下一节标题处，并核对同页衔接。回查提示或术语时用索引内的书末条目。扫描文字可先用本地 OCR，公式、题图和辨认不清的文字用局部放大图核对。PDF 文件页序从 1 开始，印刷页码和 PDF 文件页序的换算以各册索引为准。
-2. **直接翻译入稿。** 由 ChatGPT 模型直接翻译，禁用外部翻译接口和在线 OCR 服务。交付以 LaTeX 章节文件和编译后的书稿为准，省略独立 Markdown 译文及专供 Markdown 使用的图片导出。
-3. **按版面位置写入。** 章导言用 `chapters/NN/00-introduction.tex`，小节用 `chapters/NN/SS.tex`，复习题和挑战题用 `chapters/NN/chapter-end.tex`。`chapter.tex` 管理章名、节标题和文件入口。章前引言可通过 `\AlgebraChapter` 的可选参数排版。
-4. **编译并检查。** 对照原文逐项核查本次译稿，再从本册 `main.tex` 编译。查看受影响的 PDF 页，核对版式、编号和图文对应关系。同类版式问题在共用样式中修正，随后拿原先正常的题框或图例复查。
+2. **校对并保存英文原文。** 将识别出的英文录入 `chapters-en/` 的 LaTeX 文件，逐项对照原书校正识别错误，在文件注释中记录对应的印刷页码与 PDF 页序。保留原文措辞、段落、强调、公式、题图、编号、题源和提示。原书疑误按原样录入，需要说明时另列编者注。
+3. **翻译并写入对应章节。** 由 ChatGPT 模型根据校对后的英文原文直接翻译，禁用外部翻译接口和在线 OCR 服务。两版各自在正文目录下用 `NN/00-introduction.tex` 写章导言、`NN/SS.tex` 写小节、`NN/chapter-end.tex` 写复习题和挑战题。`NN/chapter.tex` 管理章名、节标题和文件入口，章前引言可通过 `\AlgebraChapter` 的可选参数排版。两版 LaTeX 源文件与编译所得 PDF 为交付物，省略独立 Markdown 译文及专供 Markdown 使用的图片导出。
+4. **核对并编译两版。** 对照原书核对英文和中文，确认本次处理的章、节或题组两版内容齐全，题号、公式和插图对应。全册构建后查看两版受影响的 PDF 页。同类版式问题在共用样式中修正，随后用已有题框或图例在两版复查。
+
+第 05、06 册及后续各册采用同一套约定。已有中文内容按章或节回补英文，按册记录哪些章、节和题组已对照校核。首次双语发布前，补齐本次发布范围内英文原文和中文译文，并核对实际正文覆盖范围。
+
+## 两版共用版式和插图
+
+- 两版共用文档类、页面尺寸、版心、页眉页脚、颜色、数学排版、题框、图标及编号规则。章、节、题目和提示编号沿用原书。两版各自生成目录、交叉引用和页码，按各自文字篇幅自然分页。
+- 坐标网格、曲线、几何图、示例图片和章首装饰等与语言无关的素材在 `figures/` 保留一份，两版引用同一文件。TikZ 图中的变量、坐标、点名和几何关系共用。图内有需要翻译的说明时，优先由两版向同一份图形源码传入各自的标签。固定文字无法替换时，可为对应图片保留语言版本。
+- 章、节标题、正文、图注和题组标签使用各自语言。统一的模板按书稿语言设置字样，中文稿启用 `\AlgebraChineseLabels`，英文稿沿用英文标签。
+
+## 双语构建和发布
+
+- 本地与 GitHub Actions 使用同一套全册构建逻辑。一次构建同一册的 `main.tex` 和 `main-en.tex`，分别生成 `build/main.pdf` 与 `build/main-en.pdf`，两版的日志、目录和引用辅助文件各自独立。章、节预览可按正在编辑的语言单独运行。
+- GitHub Release 以同一提交构建两个版本，同一版本标签同时发布。中文版沿用 `<书册目录名>.pdf`，英文版用 `<书册目录名>-en.pdf`。任一版本编译失败、缺少产物或两版的正文覆盖范围不一致时，该批次停止发布。
+- GitHub Pages 使用与 Release 相同的 PDF 产物。书目按册展示，在同一书目下提供「中文版」和「English」两个入口。中文 PDF 沿用现有访问地址。双语构建及发布接通后，在 `README.md` 更新实际命令、输出和阅读地址。
 
 ## 教材翻译规范
 
@@ -63,7 +82,7 @@ latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 7. **逐项对照校核。** 完成翻译后，对照英文原文检查漏译、误译、公式错误和逻辑变化，并修正译文中的问题。
 8. **单列译者注。** 原文有错误或歧义时，保留相应原意与公式，并在相关内容之后单独标明「译者注」，说明问题。
 
-中文译稿用 `\AlgebraChineseLabels` 启用版式标签。引导题和重述题框用「问题」，解答用「解答」，题组横幅用「引导题」「练习」「复习题」「挑战题」。正文框使用「概念：」「错误解法：」「警告！！」「旁注：」「重点：」「定义：」。
+中文版的引导题和重述题框用「问题」，解答用「解答」，题组横幅用「引导题」「练习」「复习题」「挑战题」。正文框使用「概念：」「错误解法：」「警告！！」「旁注：」「重点：」「定义：」。
 
 ## 页面与字样
 
@@ -102,12 +121,12 @@ latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 
 ## 模板实现与填写约定
 
-- 共用导言配置使用 `ctexbook` 的 `twoside,openany` 实现双面书籍结构。各册按自己的目录设置章、节。书名、标签语言及可选前后置部分在各册 `main.tex` 中设置，各章横幅图在对应章文件中指定。
+- 共用导言配置使用 `ctexbook` 的 `twoside,openany` 实现双面书籍结构。各册按原书目录设置章、节。书名、标签语言及可选前后置部分在各语言入口中设置，各章横幅图在对应章文件中指定。
 - 作者主要编辑章节文件，使用统一的题目、解答、练习和提示环境。编号、目录、页眉以及题目引用由模板生成。题目移位、章节插入和正文增删后，重新编译即可更新编号及页码。
 
 ## 版式验收
 
-新增译文后，核查各题号、难度星号、分题、题源和提示编号。排版重点看题干与分题的距离、深分数下方的留白、解答小问间距、提示框首行与标签的基线、框内列表对齐、公式和插图分页，以及网格外圈。对单图、旁排图和并排图，在编译后的 PDF 中核对坐标轴的实际线宽。分页按中文译文的篇幅和版心自然生成，目录与交叉引用随编译更新。
+新增书稿内容后，在两版核查各题号、难度星号、分题、题源和提示编号。排版重点看题干与分题的距离、深分数下方的留白、解答小问间距、提示框首行与标签的基线、框内列表对齐、公式和插图分页，以及网格外圈。对单图、旁排图和并排图，在编译后的 PDF 中核对坐标轴的实际线宽。
 
 ### 第 06 册 Intermediate Algebra 的范例与对照页
 
