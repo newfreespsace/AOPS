@@ -1,0 +1,58 @@
+% Section 2.A. Printed pages 54–55 (source PDF pages 69–70; 67–68 are duplicate scans).
+\label{sec:c02-a}
+
+We prove two important but technical results about continuous functions defined on closed intervals.
+
+\begin{important}
+The \textbf{Intermediate Value Theorem}: If $f$ is a continuous, real-valued function defined on an interval $[a,b]$, with $f(a)\ne f(b)$, and $y$ is a real number between $f(a)$ and $f(b)$, then there exists some $c\in(a,b)$ such that $f(c)=y$.
+\end{important}
+
+We prove the theorem in the case that $f(a)<f(b)$. (The proof in the case with $f(a)>f(b)$ is nearly identical.)
+
+Let $y$ be given with $f(a)<y<f(b)$. We want to find some $c\in(a,b)$ such that $f(c)=y$. Define
+\[ U=\{x\in[a,b]\mid f(x)\le y\}. \]
+In other words, $U$ is the subset of $[a,b]$ that $f$ maps to values less than or equal to $y$. Since $U$ is a nonempty bounded subset of $\mathbb R$ (it’s nonempty since $a\in U$), it has a least upper bound. Let $c=\sup U$. We will prove that $f(c)=y$.
+
+First, we show that $c\ne a$. Choose $\epsilon$ such that $f(a)<y-\epsilon<y$. (For example, we could take $\epsilon=(y-f(a))/2$, since $f(a)<y$.) Then, since $f$ is continuous at $a$, we can choose $\delta>0$ such that
+\[ 0<x-a<\delta \quad\Longrightarrow\quad |f(a)-f(x)|<\epsilon. \]
+But then $f(x)<f(a)+\epsilon<y$, so $x\in U$, and thus $[a,a+\delta)\subseteq U$. This means than any upper bound, and in particular the least upper bound, must be at least $a+\delta$; specifically, $c\ge a+\delta$, and in particular $c>a$.
+
+Next, we show that $c\ne b$, using a similar argument. Choose $\epsilon$ such that $y<y+\epsilon<f(b)$. (For example, we could take $\epsilon=(f(b)-y)/2$, since $y<f(b)$.) Then, since $f$ is continuous at $b$, we can choose $\delta>0$ such that
+\[ 0<b-x<\delta \quad\Longrightarrow\quad |f(x)-f(b)|<\epsilon. \]
+But then $f(x)>f(b)-\epsilon>y$, so $x\notin U$, and thus $(b-\delta,b]\cap U=\varnothing$. But this means that $b-\delta$ is an upper bound of $U$, and hence $c<b$.
+
+Recall our goal is to show that $f(c)=y$, where $c=\sup U$. Let $z=f(c)$; we will show that $z=y$ by showing that both $z<y$ and $z>y$ lead to contradictions.
+
+If $f(c)=z<y$, then pick any $\epsilon$ such that $z<z+\epsilon<y$. Since $f$ is continuous, we have $\lim_{x\to c}f(x)=z$, so there is some $\delta$ such that
+\[ 0<|x-c|<\delta \quad\Longrightarrow\quad |f(x)-z|<\epsilon. \]
+Pick $\delta$ satisfying the above to be small enough so that $c+\delta<b$. (We can do this since we’ve already proved that $c<b$.) Let $c'$ be any real number such that $c<c'<c+\delta$. Then $|f(c')-z|<\epsilon$, so $f(c')<z+\epsilon<y$. This means that $c'\in U$, which contradicts the fact that $c$ is an upper bound for $U$.
+
+On the other hand, if $f(c)=z>y$, then pick any $\epsilon$ such that $y<z-\epsilon<z$. Since $f$ is continuous, we have $\lim_{x\to c}f(x)=z$, so there is some $\delta$ such that
+\[ 0<|x-c|<\delta \quad\Longrightarrow\quad |f(x)-z|<\epsilon. \]
+Pick $\delta$ small enough so that $a<c-\delta$, and let $c'$ be any real number such that $c-\delta<c'<c$. Then $|f(c')-z|<\epsilon$, giving $f(c')>z-\epsilon>y$. But then $c'$ is an upper bound for $U$ as well, contradicting the fact that $c$ was the least upper bound.
+
+Thus we must have $f(c)=y$, proving the theorem.
+
+\begin{important}
+The \textbf{Boundedness Theorem}: suppose $f$ is continuous on a closed interval $[a,b]$. Then there exists some value $M\in\mathbb R$ such that $f(c)\le M$ for all $c\in[a,b]$. (That is, $M$ is an upper bound for $f$ on the interval $[a,b]$.)
+\end{important}
+
+Let’s try to isolate the point where $f$ might first become unbounded. In particular, let’s start at the point $x=a$ and move slowly rightward, and try to figure out exactly where the function might become unbounded.
+
+Clearly $f$ is bounded on the interval $[a,a]$ (which is just the point $a$), since $f(a)$ is an upper bound. We move to the right, and keep track of where the function stays bounded. Specifically, let
+\[ D=\{x\in[a,b]\mid f([a,x])\text{ is bounded}\}. \]
+Clearly $D$ is a bounded set (it’s a subset of $[a,b]$), and by our basic properties of $\mathbb R$, we know that $D$ must have a least upper bound. Let $d=\sup D$. Note that for any $c$ such that $a\le c<d$, the set $f([a,c])$ is bounded.
+
+First, we prove that $d>a$. By assumption, $f$ is continuous at $a$, thus for any $\epsilon>0$ we can choose $\delta>0$ such that $f((a,a+\delta))\subseteq(f(a)-\epsilon,f(a)+\epsilon)$. In particular, this implies that $(a+\delta)\in D$, so $d\ge a+\delta>a$.
+
+We next consider the possibility that $d\ne b$. Since $f$ is continuous at $d$, we have $\lim_{x\to d}f(x)=f(d)$. Thus, given $\epsilon>0$, we can find $\delta>0$ such that
+\[ 0\le|x-d|<\delta \quad\Longrightarrow\quad |f(x)-f(d)|<\epsilon. \]
+Choose $\delta$ small enough so that $(d-\delta,d+\delta)\subseteq(a,b)$. Then
+\[ f([a,d+\delta))=f([a,d-\delta])\cup f((d-\delta,d+\delta)). \]
+The first term on the right is bounded since $d-\delta<d$, and the second term is bounded since it lies entirely within the interval $(f(d)-\epsilon,f(d)+\epsilon)$. Thus we see that $[a,d+\delta)\subseteq D$, but this contradicts the fact that $d=\sup D$.
+
+Thus, we have shown that $d=b$. Since $f$ is continuous at $b$, we have $\lim_{x\to b^-}f(x)=f(b)$. Thus, given $\epsilon>0$ we can find $\delta>0$ such that
+\[ 0\le b-x<\delta \quad\Longrightarrow\quad |f(x)-f(b)|<\epsilon. \]
+Choose $\delta$ small enough so that $a<b-\delta$. Then
+\[ f([a,b])=f([a,b-\delta])\cup f((b-\delta,b]). \]
+The first set on the right is bounded since $\sup D=b$, and the second set is bounded since it lies entirely within the interval $(f(b)-\epsilon,f(b)+\epsilon)$. Thus we see that $f([a,b])$ is bounded, as desired.

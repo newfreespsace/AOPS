@@ -1,0 +1,433 @@
+% Printed pages 37–48 (source PDF pages 50–61), ending before Section 2.2.
+\input{figures/ch02/limits}
+
+\textbf{Limit} is probably the calculus concept that students initially find the most confusing. Intuitively, a limit describes what happens as a function “approaches” a point in $\mathbb R$. We can get some idea of what a limit is by looking at an example.
+
+\begin{problem}{c02-01}
+Consider the functions $f(x)=x+1$ and $g(x)=\dfrac{x^2-1}{x-1}$.
+\begin{problemparts}
+\item Determine $\Dom(f)$ and $\Dom(g)$.
+\item Sketch the graphs of $f$ and $g$. How do they differ?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-01}
+\leavevmode\par\nobreak
+\CalculusBeside[.41\linewidth]{%
+\begin{problemparts}
+\item It is clear that $\Dom(f)=\mathbb R$. However, $1\notin\Dom(g)$ since that would make the denominator equal to 0; otherwise, $g$ is defined. So $\Dom(g)=\mathbb R\setminus\{1\}=(-\infty,1)\cup(1,+\infty)$.
+\item The graph of $f$ is the line $y=x+1$, as in the figure on the left. The graph of $g$ is also this line for all $x\ne1$, because if $x\ne1$ then $\dfrac{x^2-1}{x-1}=x+1$. However, 1 is not in the domain of $g$. Thus, there is a “hole” in the graph of $g$ at $(1,2)$, as in the figure on the right.\qedhere
+\end{problemparts}
+}{\CalculusLineLimitPair}
+\end{solution}
+
+On the other hand, looking at the graph of $g$ from Problem~\ref{prob:c02-01}, it is “obvious” that the graph of $g$ “approaches” the point $(1,2)$. Slightly more precisely (though still pretty informally), the graph of $g$ gets “arbitrarily close” to the point $(1,2)$. Mathematically, we write this as $\lim_{x\to1}g(x)=2$. This should be read as “the limit of $g(x)$ as $x$ approaches 1 is 2.” We could also write it without referring to the name of the function, as $\lim_{x\to1}\frac{x^2-1}{x-1}=2$.
+
+There are lots of different ways that we could try to define this precisely, and mathematicians over the years tried some different ideas. The idea that stuck is colloquially called the $\delta$-$\epsilon$ definition of limit. (The Greek letters $\delta$ (delta) and $\epsilon$ (epsilon) are used throughout calculus in this context, so get used to them.)
+
+The definition is a bit confusing the first time you see it:
+
+\begin{definitions}
+Let $f$ be a real-valued function. We say that the \textbf{limit} of $f(x)$ as $x$ approaches $a$ is $L$, or
+\[
+  \lim_{x\to a} f(x)=L,
+\]
+if, for all $\epsilon>0$, there exists $\delta>0$ such that if $x$ is within $\delta$ of $a$ (with $x\ne a$), then $f(x)$ is within $\epsilon$ of $L$. We write this more precisely as
+\[
+  0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon,
+\]
+where the “$\Longrightarrow$” symbol means “implies”:
+\[
+  \text{If }0<|x-a|<\delta\text{, then }|f(x)-L|<\epsilon.
+\]
+\end{definitions}
+
+\CalculusBeside{%
+This definition is much easier to understand by looking at the picture to the right. Intuitively, we think of $\lim_{x\to a}f(x)=L$ as meaning that the graph of $f$ comes arbitrarily close to the point $(a,L)$. What this means is: suppose someone tells you that you need to have $f(x)$ within $\epsilon$ of $L$. In other words, someone gives you a value of $\epsilon$ and insists that $|f(x)-L|<\epsilon$. Then, you have to be able to come up with a value of $\delta$ such that all values of $x$ within $\delta$ of $a$---except possibly $a$ itself---have $f(x)$ within $\epsilon$ of $L$. This means you must choose $\delta$ such that
+\[
+  0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon.
+\]
+To put it another way, the entire graph of $f$ on the (horizontal) interval $(a-\delta,a+\delta)$---\emph{except possibly at $a$ itself}---must lie within the (vertical) interval $(L-\epsilon,L+\epsilon)$.
+}{\CalculusLimitBand{.29}{.4}}
+
+In other words, you are given the width of the vertical region centered at $L$ that we require the graph of the function to be contained in, and you have to determine a width of a horizontal region centered at $a$ so that the graph of the function is contained entirely within the box near $(a,L)$. For example, the diagram on the right below shows a smaller value of $\epsilon$ than the diagram above; the value of $\delta$ is also decreased to “trap” the function inside the box near $(a,L)$.
+
+\CalculusBeside{%
+There are a couple of things slightly tricky about this definition. First, it has to work for \emph{any} positive value of $\epsilon$, but once $\epsilon$ is given, we get to choose the value of $\delta$ that works. (Some sources even use the functional notation $\delta(\epsilon)$, to emphasize the fact that the value of $\delta$ depends on the value of $\epsilon$.) Second, the value $f(a)$ doesn’t enter into this at all---in fact, $a$ need not even be in the domain of $f$. Limit is a concept that describes what happens as $x$ approaches $a$, not what happens at $a$.
+}{\CalculusLimitBand{.12}{.235}}
+
+\begin{concept}
+The definition of limit is a tricky concept. Don’t be discouraged if it doesn’t make sense right away. Hopefully, as we progress through the next several examples, the concept will become more clear.
+\end{concept}
+
+Let’s practice with this definition by going back to our original example:
+
+\begin{problem}{c02-02}
+Consider the function $g(x)=\dfrac{x^2-1}{x-1}$. We wish to prove that $\lim_{x\to1}g(x)=2$.
+\begin{problemparts}
+\item If $\epsilon=0.2$ is given, what value of $\delta$ can we choose to satisfy the definition?
+\item If $\epsilon=0.05$ is given, what value of $\delta$ can we choose to satisfy the definition?
+\item Prove that $\lim_{x\to1}g(x)=2$.
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-02}
+We first note that $g(x)=x+1$ for all values $x\in\mathbb R\setminus\{1\}$. Note that the definition of our limit does not concern itself with what happens when $x=1$, because we only examine values of $x$ such that $0<|x-1|<\delta$ for some $\delta>0$, and in particular we don’t have to worry about $x=1$. Thus, we can replace $g(x)$ with $x+1$ when trying to prove the condition in the definition of limit, so $g(x)=x+1$ for all values of $x$ that we will be considering.
+
+\begin{concept}
+The definition of $\lim_{x\to a} f(x)$ does not concern itself with what happens \emph{at} $x=a$, only with what happens \emph{near} $x=a$.
+\end{concept}
+
+With this idea, let’s proceed to the specific calculations:
+
+\begin{problemparts}
+\item We need to choose $\delta$ such that
+\[ 0<|x-1|<\delta \quad\Longrightarrow\quad |g(x)-2|<0.2. \]
+But since $x\ne1$, the condition on the right side of the implication above is equivalent to
+\[ |(x+1)-2|<0.2, \]
+or $|x-1|<0.2$. Thus, letting $\delta=0.2$ will satisfy the condition. In other words, if $x\ne1$ is within $0.2$ (that is, $\delta$) of 1, then $f(x)$ will be within $0.2$ (that is, $\epsilon$) of 2.
+\item We need to choose $\delta$ such that
+\[ 0<|x-1|<\delta \quad\Longrightarrow\quad |g(x)-2|<0.05. \]
+But since $x\ne1$, the condition on the right side of the implication above is equal to
+\[ |(x+1)-2|<0.05, \]
+or $|x-1|<0.05$. Thus, letting $\delta=0.05$ will satisfy the condition.
+\item Our solutions to parts (a) and (b) were exactly the same argument with just the value of $\epsilon$ changed, so this argument should work for any value of $\epsilon$. Specifically, we need to choose $\delta$ such that
+\[ 0<|x-1|<\delta \quad\Longrightarrow\quad |g(x)-2|<\epsilon. \]
+But since $x\ne1$, the condition on the right side of the implication above is equal to
+\[ |(x+1)-2|<\epsilon, \]
+or $|x-1|<\epsilon$. Thus, letting $\delta=\epsilon$ will satisfy the condition.\qedhere
+\end{problemparts}
+\end{solution}
+
+It just so happened in Problem~\ref{prob:c02-02} that $\delta=\epsilon$ worked. This will not usually be the case, as in the next example:
+
+\begin{problem}{c02-03}
+Determine $\lim_{x\to2}3x^2$. Prove your answer is correct using the $\delta$-$\epsilon$ definition of limit.
+\end{problem}
+\begin{solution}{c02-03}
+Let $f(x)=3x^2$. Since the graph of $f$ is “smooth” and has no holes or skips, we expect that $f(x)$ approaches $f(2)$ as $x$ approaches 2; in other words, we strongly suspect that
+\[ \lim_{x\to2}3x^2=f(2)=12. \]
+(Later in this chapter, we’ll make this intuition more precise.) Let’s prove this limit using the $\delta$-$\epsilon$ definition.
+
+We are given some $\epsilon>0$, and we need to find $\delta$ such that
+\[ 0<|x-2|<\delta \quad\Longrightarrow\quad |3x^2-12|<\epsilon. \]
+The inequality $|3x^2-12|<\epsilon$ will be more useful if it is in terms of $x-2$ rather than $x$, since the inequality $0<|x-2|<\delta$ is in terms of $x-2$. For simplicity, let $z=x-2$. Then we wish to find $\delta$ such that
+\[ 0<|z|<\delta \quad\Longrightarrow\quad |3(z+2)^2-12|<\epsilon. \]
+We can simplify this to
+\[ 0<|z|<\delta \quad\Longrightarrow\quad |3z^2+12z|<\epsilon. \]
+However, we know that $|3z^2+12z|\le |3z^2|+|12z|=3z^2+12|z|$. So it suffices to find $\delta$ such that
+\[ 0<|z|<\delta \quad\Longrightarrow\quad 3z^2+12|z|<\epsilon. \]
+If $0<|z|<\delta$, then $3z^2+12|z|<3\delta^2+12\delta=3\delta(4+\delta)$. Thus it suffices to choose $\delta$ such that
+\[ 3\delta(4+\delta)\le\epsilon. \]
+The $4+\delta$ term is somewhat annoying. We can make it much simpler by assuming that $\delta\le1$.
+
+\begin{concept}
+All we have to do is find \emph{any} $\delta$ that works for our given $\epsilon$. So we can always make $\delta$ smaller than it needs to be.
+\end{concept}
+
+If we assume that $\delta\le1$, then $4+\delta\le5$, and the inequality that we need becomes
+\[ 3\delta(4+\delta)\le15\delta\le\epsilon. \]
+To force this to be true, we select $\delta=\frac{\epsilon}{15}$. (In the unlikely event that $\epsilon>15$, we can just take $\delta=1$.) We then conclude that
+\[
+  0<|z|<\delta
+  \quad\Longrightarrow\quad
+  |3z^2+12z|<3\delta(4+\delta)\le15\delta=\epsilon.
+\]
+Thus, for any $\epsilon<15$, we have found that $\delta=\frac{\epsilon}{15}$ satisfies the $\delta$-$\epsilon$ condition:
+\[ 0<|x-2|<\delta \quad\Longrightarrow\quad |3x^2-12|<\epsilon, \]
+and hence we have established that $\lim_{x\to2}3x^2=12$.\qedhere
+\end{solution}
+
+While performing the sort of calculation that we did in Problem~\ref{prob:c02-03} is useful to do once or twice in your life, in practice it’s not how we usually think about computing limits. We’ll have other, more useful techniques to compute limits that we’ll develop later in this chapter and at other points in the book.
+
+Once again, we stress that the limit of $f(x)$ as $x$ approaches $a$ does not depend at all on $f(a)$. Let’s look at an extreme example of this:
+
+\begin{problem}{c02-04}
+Consider the function
+\[
+  f(x)=\begin{cases}
+    x & \text{if }x\ne0,\\
+    2 & \text{if }x=0.
+  \end{cases}
+\]
+What is the value of $\lim_{x\to0}f(x)$?
+\end{problem}
+\begin{solution}{c02-04}
+Looking at the graph of this function, we see that this is just the graph of $y=x$, except the point $(0,0)$ on the graph is replaced by the point $(0,2)$. But as the function approaches $x=0$, it is clear that the function approaches the point $(0,0)$. Therefore, we should have $\lim_{x\to0}f(x)=0$, since the function gets “arbitrarily close” to $(0,0)$ as $x$ approaches 0.
+
+Another way to look at this is to compare $f$ to the function $g(x)=x$. These functions are equal at all of $\mathbb R$ except for 0. Thus, since the limit doesn’t depend on what happens at $x=0$, but only depends on what happens \emph{near} $x=0$, we have
+\[ \lim_{x\to0}f(x)=\lim_{x\to0}g(x)=\lim_{x\to0}x=0. \]
+Yet another way to see this is to appeal to the $\delta$-$\epsilon$ definition. For any $\epsilon>0$, we can choose $0<\delta<\epsilon$, since
+\[
+  0<|x-0|<\delta \quad\Longrightarrow\quad
+  |f(x)-0|=|x-0|<\delta<\epsilon.\qedhere
+\]
+\end{solution}
+
+Once again, the important concept to take from Problem~\ref{prob:c02-04} is
+
+\begin{important}
+When determining $\lim_{x\to a}f(x)$, the value of $f(a)$ is irrelevant.
+\end{important}
+
+In fact, $f(a)$ doesn’t even have to be defined, as in Problem~\ref{prob:c02-02}, where we computed $\lim_{x\to1}\frac{x^2-1}{x-1}=2$, even though 1 is not in the domain of this function.
+
+It may not immediately be clear that our definition gives us a unique limit. In other words, we need to check the following:
+
+\begin{problem}{c02-05}
+Suppose $\lim_{x\to a}f(x)=L$ and $\lim_{x\to a}f(x)=L'$. Prove that $L=L'$.
+\end{problem}
+\begin{solution}{c02-05}
+Intuitively, if we had two different limits $L$ and $L'$, there’s no way that the function could “approach” both points $(a,L)$ and $(a,L')$ simultaneously.
+
+\CalculusBeside{%
+The picture to the right gives us the idea of the proof. We want to pick $\epsilon$ small enough so that the shown horizontal bands for the two limits don’t intersect. We can pick any $\epsilon$ such that $0<\epsilon<\frac{|L-L'|}{2}$, which is possible because by assumption $L\ne L'$. The picture clearly shows that, no matter how close $x$ is to $a$, we cannot have $f(x)$ within $\epsilon$ of both $L$ and $L'$, because the horizontal bands in the picture don’t overlap. A picture, however, is not a proof, so let us prove this rigorously using the $\delta$-$\epsilon$ definition of limit.
+}{\CalculusDisjointBands}
+
+\begin{concept}
+A picture may give you intuition, but it is never a substitute for a rigorous proof.
+\end{concept}
+
+We’ll now prove the result rigorously using the definition of limit. We suppose that $L\ne L'$ and try to derive a contradiction. As above, let $\epsilon$ be such that $0<\epsilon<\frac{|L-L'|}{2}$. Since $L$ is a limit, we can find $\delta$ such that
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+But since $L'$ is also a limit, we can find $\delta'$ such that
+\[ 0<|x-a|<\delta' \quad\Longrightarrow\quad |f(x)-L'|<\epsilon. \]
+This means if we pick $x$ close enough to $a$, then both $|f(x)-L|<\epsilon$ and $|f(x)-L'|<\epsilon$ will be simultaneously satisfied; that is,
+\[
+  0<|x-a|<\min\{\delta,\delta'\} \quad\Longrightarrow\quad
+  |f(x)-L|<\epsilon\text{ and }|f(x)-L'|<\epsilon.
+\]
+We write the first inequality on the right as $|L-f(x)|<\epsilon$, and add the two inequalities on the right. We get
+\[ |L-f(x)|+|f(x)-L'|<2\epsilon. \]
+Then, applying the Triangle Inequality (which states that $|y+z|\le |y|+|z|$ for all $y,z\in\mathbb R$) gives us
+\[ |L-L'|=|(L-f(x))+(f(x)-L')|\le |L-f(x)|+|f(x)-L'|<2\epsilon, \]
+so $\frac{|L-L'|}{2}<\epsilon$. But this contradicts our original choice of $\epsilon<\frac{|L-L'|}{2}$, so we have our contradiction, and thus the limit must be unique.\qedhere
+\end{solution}
+
+When they are defined, limits have very nice properties. We’ll prove one, and then list a bunch of others that are similar (some of which you will prove as exercises).
+
+\begin{problem}{c02-06}
+Let $f$ and $g$ be functions and $a\in\mathbb R$. If $\lim_{x\to a}f(x)=L$ and $\lim_{x\to a}g(x)=M$, compute $\lim_{x\to a}(f+g)(x)$.
+\end{problem}
+\begin{solution}{c02-06}
+We would be shocked if the answer were not $L+M$. Let’s prove that it is $L+M$. As usual when trying to rigorously prove facts about limits, we appeal to the $\delta$-$\epsilon$ definition.
+
+We want to show that if given any $\epsilon>0$, we can find $\delta>0$ such that
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |(f+g)(x)-(L+M)|<\epsilon. \]
+This suggests constructing the similar inequalities for $f$ and $g$ separately using $\frac{\epsilon}{2}$, and adding them together, as we shall see.
+
+Specifically, because we have $\lim_{x\to a}f(x)=L$, we can choose $\delta_f$ such that
+\[ 0<|x-a|<\delta_f \quad\Longrightarrow\quad |f(x)-L|<\frac{\epsilon}{2}. \]
+Similarly, because we have $\lim_{x\to a}g(x)=M$, we can choose $\delta_g$ such that
+\[ 0<|x-a|<\delta_g \quad\Longrightarrow\quad |g(x)-M|<\frac{\epsilon}{2}. \]
+So if we let $\delta=\min\{\delta_f,\delta_g\}$, then when $0<|x-a|<\delta$, both $|f(x)-L|<\frac{\epsilon}{2}$ and $|g(x)-M|<\frac{\epsilon}{2}$ above are satisfied, so we have
+\[
+  0<|x-a|<\delta \quad\Longrightarrow\quad
+  |f(x)-L|<\frac{\epsilon}{2}\text{ and }|g(x)-M|<\frac{\epsilon}{2}.
+\]
+When we add the two inequalities on the right side and apply the Triangle Inequality, we get
+\[
+  |(f+g)(x)-(L+M)|\le |f(x)-L|+|g(x)-M|<
+    \frac{\epsilon}{2}+\frac{\epsilon}{2}=\epsilon.
+\]
+Thus we have satisfied the $\delta$-$\epsilon$ definition for $\lim_{x\to a}(f+g)(x)=L+M$.\qedhere
+\end{solution}
+
+There are other similar properties; we will leave the proofs as exercises.
+
+\begin{important}
+Let $f$ and $g$ be functions with $\lim_{x\to a}f(x)=L$ and $\lim_{x\to a}g(x)=M$. Then:
+\begin{enumerate}
+\item $\lim_{x\to a}(f+g)(x)=L+M$
+\item $\lim_{x\to a}(fg)(x)=LM$
+\item If $c\in\mathbb R$, then $\lim_{x\to a}(cf)(x)=cL$
+\item If $M\ne0$, then $\lim_{x\to a}(f/g)(x)=L/M$
+\end{enumerate}
+\end{important}
+
+Now we see that we can easily determine the limit of many “nice” functions by breaking them up into their constituent parts. For example, revisiting Problem~\ref{prob:c02-03}, we quickly see that:
+\begin{align*}
+  \lim_{x\to2}3x^2 &=3\left(\lim_{x\to2}x^2\right)\\
+    &=3\left(\lim_{x\to2}x\right)^2\\
+    &=3(2)^2=12.
+\end{align*}
+
+\begin{problem}{c02-07}
+\begin{problemparts}
+\item Suppose that $f$ is a real-valued function such that $f(x)\ge0$ for all $x\in\Dom(f)$, and suppose that $\lim_{x\to a}f(x)=L$ for some $a\in\mathbb R$. Show that $L\ge0$.
+\item In part (a), now suppose that $f(x)>0$. Can we conclude that $L>0$?
+\item Suppose that $f$ and $g$ are real-valued functions such that $f(x)\le g(x)$ for all $x\in\mathbb R$. Show that
+\[ \lim_{x\to a}f(x)\le\lim_{x\to a}g(x), \]
+provided both limits are defined.
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-07}
+\leavevmode
+\begin{problemparts}
+\item To prove this, we proceed by contradiction and assume that $L<0$. Pick $\epsilon>0$ sufficiently small so that $L+\epsilon<0$ (for example, we could take $\epsilon=-L/2$). Then, by the definition of limit, there must exist $\delta$ such that
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+But $|f(x)-L|<\epsilon$ means $f(x)\in(L-\epsilon,L+\epsilon)$, which, by our choice of $\epsilon$, means $f(x)<0$, a contradiction. So we must have $L\ge0$.
+\item A function that is strictly positive can still approach a value of 0; that is, we might have $f(x)>0$ for all $x\in\mathbb R$ and yet have some value of $a$ such that $\lim_{x\to a}f(x)=0$. A simple example is $f(x)=|x|$ for all $x\in\mathbb R\setminus\{0\}$. Note that we are explicitly excluding 0 from the domain of $f$, so that $f(x)>0$ for all $x\in\Dom(f)$. But clearly $\lim_{x\to0}|x|=0$, so we only have $L\ge0$, not $L>0$. We could also construct an example with $\Dom(f)=\mathbb R$; for example,
+\[
+  f(x)=\begin{cases}
+    |x|,& x\ne0,\\
+    1,& x=0.
+  \end{cases}
+\]
+Note that $f(x)>0$ for all $x\in\mathbb R$, but $\lim_{x\to0}f(x)=0$.
+\item Consider the function $g-f$, so that $(g-f)(x)\ge0$ for all $x\in\mathbb R$, and use part (a). That is,
+\[ 0\le\lim_{x\to a}(g-f)(x)=\lim_{x\to a}g(x)-\lim_{x\to a}f(x), \]
+so we conclude that $\lim_{x\to a}f(x)\le\lim_{x\to a}g(x)$.\qedhere
+\end{problemparts}
+\end{solution}
+
+Along the lines of Problem~\ref{prob:c02-07} is an important result called the \textbf{Squeeze Theorem}:
+
+\begin{important}
+The \textbf{Squeeze Theorem}: Let $a\in\mathbb R$ and let $f,g,h$ be real-valued functions such that $f(x)\le g(x)\le h(x)$ for all $x$ in an open interval containing $a$ (but not necessarily at $a$ itself). If
+\[ \lim_{x\to a}f(x)=\lim_{x\to a}h(x)=L, \]
+then $\lim_{x\to a}g(x)=L$ as well.
+\end{important}
+
+\CalculusBeside{%
+We can see what’s going on in the picture to the right. The function $g$ is trapped between the function $f$ below and the function $h$ above. Since $f$ and $h$ both approach the point $(a,L)$, and the function $g$ is “squeezed” between them, we conclude that the function $g$ must approach $(a,L)$ as well. Note that the Squeeze Theorem tells us both that the limit must exist and that it must equal $L$. The proof of the Squeeze Theorem uses the result from Problem~\ref{prob:c02-07}; we will leave the details of the proof as an exercise.
+}{\CalculusSqueezePlot}
+
+We’ll continue our initial exploration of limits with a classic nontrivial example that is quite important for calculus:
+
+\begin{problem}{c02-08}
+Compute $\displaystyle\lim_{\theta\to0}\frac{\sin\theta}{\theta}$.
+\end{problem}
+\begin{solution}{c02-08}
+Of course, the function is undefined at $\theta=0$. You can make a guess of the limit by computing (via calculator) $\frac{\sin\theta}{\theta}$ for values of $\theta$ close to 0. You can also make a guess by using your graphing calculator to graph $y=\frac{\sin x}{x}$ and observing where the graph appears to cross the $y$-axis. Doing either of these should convince you that the limit should be 1.
+
+\CalculusBeside{%
+We can see geometrically what’s going on by looking at the picture to the right. Shown is a unit circle with a central angle $\theta$ drawn. By definition, the length of the bold arc is $\theta$, and the length of the vertical line segment is $\sin\theta$. As $\theta$ decreases towards 0, the lengths of these two curves grow closer together, as in the bottom picture. It is geometrically “obvious” that the ratio $(\sin\theta)/\theta$ is approaching 1 as the angle $\theta$ approaches 0.
+
+To prove rigorously that $\lim_{\theta\to0}\frac{\sin\theta}{\theta}=1$, we will use the Squeeze Theorem. Specifically, we are looking for functions $f(\theta)$ and $h(\theta)$, both with limits of 1 as $\theta\to0$, such that
+\[ f(\theta)\le\frac{\sin\theta}{\theta}\le h(\theta). \]
+To do this, we’ll extend our unit circle diagram a bit, and look at the areas of the shaded regions in the pictures below:
+}{\CalculusSineArc{29}\par\smallskip\CalculusSineArc{18}}
+
+\CalculusSineAreas
+
+The shaded region in the left picture is a triangle with base 1 and height $\sin\theta$, so its area is $(\sin\theta)/2$. The shaded region in the middle picture is a sector of a circle of radius 1 with central angle $\theta$, so its area is $\theta/2$. The shaded region in the right picture is a triangle with base 1 and height $\tan\theta$, so its area is $(\tan\theta)/2$. Thus, comparing the areas, we have
+\[ \frac{\sin\theta}{2}<\frac{\theta}{2}<\frac{\tan\theta}{2}, \]
+or more simply,
+\[ \sin\theta<\theta<\tan\theta. \]
+Taking reciprocals (which we can do since we are only considering small $\theta>0$) reverses the direction of the inequalities, so we have
+\[ \frac{1}{\tan\theta}<\frac{1}{\theta}<\frac{1}{\sin\theta}. \]
+Then, multiplying by $\sin\theta$ (which is positive), and noting that $\frac{\sin\theta}{\tan\theta}=\cos\theta$, gives us
+\[ \cos\theta<\frac{\sin\theta}{\theta}<1. \]
+Our calculation only establishes this inequality chain for $0<\theta<\frac{\pi}{2}$, but since all the terms are the same when we replace $\theta$ with $-\theta$, it is true for all nonzero $\theta\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right)$. Furthermore, our above argument shows that
+\[ -\theta<\sin\theta<\theta \]
+for values of $\theta$ close to 0, and hence
+\[ \cos\theta=\sqrt{1-\sin^2\theta}>\sqrt{1-\theta^2}>1-\theta^2, \]
+so we have
+\[ 1-\theta^2<\cos\theta<\frac{\sin\theta}{\theta}<1 \]
+for values of $\theta$ sufficiently close to 0. Thus, by the Squeeze Theorem, since $\lim_{\theta\to0}(1-\theta^2)=\lim_{\theta\to0}1=1$, we conclude that $\lim_{\theta\to0}\frac{\sin\theta}{\theta}=1$.\qedhere
+\end{solution}
+
+Often, when considering $\lim_{x\to a}f(x)$ for some function $f$, it is useful to look only as $x$ approaches $a$ from one side---that is, we only look at the behavior for $x<a$ or for $x>a$. We illustrate the basic idea with the following example:
+
+\begin{problem}{c02-09}
+Consider the function
+\[
+  f(x)=\begin{cases}
+    x & \text{if }x\le0,\\
+    x+1 & \text{if }x>0.
+  \end{cases}
+\]
+\begin{problemparts}
+\item Show that $\lim_{x\to0}f(x)$ does not exist.
+\item What would be a reasonable answer to the question “what is the limit as $f(x)$ approaches $x=0$ \emph{from the left}?” What if we replace “from the left” with “from the right”?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-09}
+\leavevmode
+\begin{problemparts}
+\item \CalculusBeside{%
+The graph of $y=f(x)$ has a “jump” at $x=0$. It certainly does not appear that a limit exists at $x=0$. To prove this, suppose that $\lim_{x\to0}f(x)=L$, and we will attempt to show a contradiction. If the limit exists, then for any $\epsilon>0$, there must exist some $\delta>0$ such that
+\[ 0<|x|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+}{\CalculusJumpLimit}
+
+Choose some $x$ such that $0<x<\delta$. Then, since $f(x)=x+1$ and $f(-x)=-x$, we must have
+\[
+  |x+1-L|<\epsilon\quad\text{and}\quad |L+x|=|-x-L|<\epsilon.
+\]
+Adding these and applying the Triangle Inequality gives
+\[ |1+2x|<2\epsilon \quad\Longrightarrow\quad 1<2\epsilon. \]
+But this must be true for \emph{any} value of $\epsilon$, and clearly it cannot be true for $\epsilon<\frac12$. This is our contradiction, so the limit cannot exist.
+\item When we look at values of $x$ to the left of 0, and ignore the values of $x$ to the right of 0, we see that the graph of the function $f(x)$ approaches the point $(0,0)$. So it makes sense to say “the limit of $f(x)$ as $x$ approaches 0 from the left is 0.”
+
+Similarly, when we look at values of $x$ to the right of 0, and ignore the values of $x$ to the left of 0, we see that the graph of the function $f(x)$ approaches the point $(0,1)$. So it makes sense to say “the limit of $f(x)$ as $x$ approaches 0 from the right is 1.”\qedhere
+\end{problemparts}
+\end{solution}
+
+We’ll denote the so-called \textbf{one-sided limits} from Problem~\ref{prob:c02-09} with the notations
+\[
+  \lim_{x\to0^-}f(x)=0\qquad\text{and}\qquad \lim_{x\to0^+}f(x)=1.
+\]
+The superscript “$-$” in $0^-$ means to consider only values to the left of 0 (that is, less than 0), and the superscript “$+$” in $0^+$ means to consider only values to the right of 0 (that is, greater than 0).
+
+To make a formal $\delta$-$\epsilon$ definition of one-sided limits, we restrict the values of $x$ under consideration to those on one side or the other:
+
+\begin{definitions}
+\begin{problemparts}
+\item We say that $f(x)$ has limit $L$ as $x$ approaches $a$ from the left, denoted
+\[ \lim_{x\to a^-}f(x)=L, \]
+if, for every $\epsilon>0$, there exists $\delta>0$ such that
+\[ 0<a-x<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+\item We say that $f(x)$ has limit $L$ as $x$ approaches $a$ from the right, denoted
+\[ \lim_{x\to a^+}f(x)=L, \]
+if, for every $\epsilon>0$, there exists $\delta>0$ such that
+\[ 0<x-a<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+\end{problemparts}
+\end{definitions}
+
+Note that all we’ve changed are the values of $x$ that we have to consider. When we approach from the left, we only consider $x$ such that $0<a-x$; that is, $x<a$. When we approach from the right, we only consider $x$ such that $0<x-a$; that is, $x>a$.
+
+Let’s verify that these are weaker conditions than the regular definition of limit.
+
+\begin{problem}{c02-10}
+Let $f$ be a real-valued function. Show that
+\[ \lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L \]
+if and only if $\lim_{x\to a}f(x)=L$. (In other words, if the two one-sided limits agree at a point $a$, then the limit at $a$ exists and is equal to the one-sided limits, and vice versa.)
+\end{problem}
+\begin{solution}{c02-10}
+This is primarily a matter of chasing the definitions. Suppose the two one-sided limits each equal $L$. Then, by definition, for any $\epsilon>0$, we can find $\delta_-$ such that
+\[ 0<a-x<\delta_- \quad\Longrightarrow\quad |f(x)-L|<\epsilon, \]
+and we can find $\delta_+$ such that
+\[ 0<x-a<\delta_+ \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+We can satisfy these simultaneously by letting $\delta=\min\{\delta_-,\delta_+\}$. Then the two statements combine into one:
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+This is the definition of $\lim_{x\to a}f(x)=L$, so we have finished the proof in this direction.
+
+We will leave the proof of the other direction---that the existence of the limit implies the existence of the two one-sided limits---as an exercise.\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}
+Give an example of a function $f$ in which $0\in\Dom(f)$ but where $\lim_{x\to0}f(x)$ is undefined.
+\end{exercise}
+\begin{exercise}
+Show, using the $\delta$-$\epsilon$ definition, that for any $a\in\mathbb R$, $\lim_{x\to a}x=a$. \CalculusHints{288}
+\end{exercise}
+\begin{exercise}
+Prove that if $\lim_{x\to a}f(x)=L$ and $c\in\mathbb R$, then $\lim_{x\to a}(cf)(x)=cL$.
+\end{exercise}
+\begin{exercise}
+The \textbf{greatest integer function}, denoted $f(x)=\lfloor x\rfloor$, is the function in which $f(x)$ equals the greatest integer less than or equal to $x$. Show that
+\[
+  \lim_{x\to2^-}\lfloor x\rfloor=1\quad\text{and}\quad
+  \lim_{x\to2^+}\lfloor x\rfloor=2.
+\]
+\end{exercise}
+\begin{exercise}
+Prove that if $\lim_{x\to a}f(x)=L$, then
+\[ \lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L. \]
+\end{exercise}
+\begin{exercise}*
+Show that $\lim_{x\to a}(fg)(x)=\left(\lim_{x\to a}f(x)\right)\left(\lim_{x\to a}g(x)\right)$ assuming all terms are defined. (Caution: this is harder than it looks.) \CalculusHints{298, 51}
+\end{exercise}
+\begin{exercise}*
+Prove the Squeeze Theorem. \CalculusHints{277, 62}
+\end{exercise}

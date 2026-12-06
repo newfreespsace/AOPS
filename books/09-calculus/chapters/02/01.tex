@@ -1,0 +1,442 @@
+% 原书印刷第 37–48 页（PDF 第 50–61 页），止于 2.2 节标题前。
+\input{figures/ch02/limits}
+
+\textbf{极限}大概是学生初学微积分时最容易感到困惑的概念。直观地说，极限描述的是函数在「趋近」$\mathbb R$ 中某一点时的情形。我们先看一个例子，对极限有个初步认识。
+
+\begin{problem}{c02-01}
+考虑函数 $f(x)=x+1$ 和 $g(x)=\dfrac{x^2-1}{x-1}$。
+\begin{problemparts}
+\item 求 $\Dom(f)$ 和 $\Dom(g)$。
+\item 大致画出 $f$ 和 $g$ 的图像。它们有何不同？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-01}
+\leavevmode\par\nobreak
+\CalculusBeside[.41\linewidth]{%
+\begin{problemparts}
+\item 显然，$\Dom(f)=\mathbb R$。但 $1\notin\Dom(g)$，因为 $x=1$ 会使分母为 0。对其余实数，$g$ 都有定义。所以 $\Dom(g)=\mathbb R\setminus\{1\}=(-\infty,1)\cup(1,+\infty)$。
+\item $f$ 的图像是直线 $y=x+1$，如左图所示。对所有 $x\ne1$，$g$ 的图像也在这条直线上，因为 $x\ne1$ 时 $\dfrac{x^2-1}{x-1}=x+1$。然而，1 不在 $g$ 的定义域内，因此 $g$ 的图像在 $(1,2)$ 处有一个「空缺」，如右图所示。\qedhere
+\end{problemparts}
+}{\CalculusLineLimitPair}
+\end{solution}
+
+另一方面，看问题~\ref{prob:c02-01} 中 $g$ 的图像，可以「显然」看出它在「趋近」点 $(1,2)$。稍微说得精确一点（但仍是直观的说法），$g$ 的图像可以「任意接近」点 $(1,2)$。在数学上写作 $\lim_{x\to1}g(x)=2$，读作「当 $x$ 趋于 1 时，$g(x)$ 的极限是 2」。也可以不用函数的名字，直接写成 $\lim_{x\to1}\frac{x^2-1}{x-1}=2$。
+
+要把这个想法说准确，有不少不同的办法，数学家多年来也试过若干思路。最终沿用下来的通常称为极限的 $\delta$-$\epsilon$ 定义。（在微积分中，希腊字母 $\delta$（delta）和 $\epsilon$（epsilon）经常用在这种场合，你会渐渐熟悉它们。）
+
+初次看到这个定义，可能会觉得有些费解。
+
+\begin{definitions}
+设 $f$ 是一个实值函数。如果当 $x$ 趋于 $a$ 时，$f(x)$ 的\textbf{极限}是 $L$，就记为
+\[
+  \lim_{x\to a} f(x)=L,
+\]
+其条件是，对任意 $\epsilon>0$，都存在 $\delta>0$，使得只要 $x$ 与 $a$ 的距离小于 $\delta$（且 $x\ne a$），$f(x)$ 与 $L$ 的距离就小于 $\epsilon$。更准确地写，就是
+\[
+  0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon,
+\]
+其中符号「$\Longrightarrow$」表示「推出」：
+\[
+  \text{若 }0<|x-a|<\delta\text{，则 }|f(x)-L|<\epsilon.
+\]
+\end{definitions}
+
+\textit{译者注：严格地说，此处的 $x$ 在 $f$ 的定义域内取值，并且要求 $a$ 是定义域的聚点，即任意接近 $a$ 的地方都有异于 $a$ 的定义域中的点。单侧极限相应地要求从指定的一侧趋近。}
+
+\CalculusBeside{%
+看右边的图，就更容易理解这个定义。直观上，$\lim_{x\to a}f(x)=L$ 表示 $f$ 的图像任意接近点 $(a,L)$。具体地说，假设有人要求 $f(x)$ 到 $L$ 的距离小于 $\epsilon$，也就是给出一个 $\epsilon$ 并要求 $|f(x)-L|<\epsilon$。那么，你必须能找出一个 $\delta$，使所有到 $a$ 的距离小于 $\delta$ 的 $x$（也许要除去 $a$ 本身）都满足 $f(x)$ 到 $L$ 的距离小于 $\epsilon$。也就是要选取 $\delta$，使
+\[
+  0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon.
+\]
+换句话说，$f$ 在（横向）区间 $(a-\delta,a+\delta)$ 上的整个图像，\emph{除 $a$ 处可能例外}，都必须落在（纵向）区间 $(L-\epsilon,L+\epsilon)$ 内。
+}{\CalculusLimitBand{.29}{.4}}
+
+也就是说，题目给定了以 $L$ 为中心的纵向范围，要求图像落在这个范围内。你要确定以 $a$ 为中心的横向范围，使对应的图像完全落入 $(a,L)$ 附近的方框。例如，右下图的 $\epsilon$ 比上图小，$\delta$ 也相应缩小，以便把函数图像「限制」在 $(a,L)$ 附近的方框内。
+
+\CalculusBeside{%
+这个定义有两点容易让人犯难。首先，\emph{任何}正的 $\epsilon$ 都可以给出，但一旦给定 $\epsilon$，我们就可以自己选取合适的 $\delta$。（有些资料甚至使用函数记号 $\delta(\epsilon)$，强调 $\delta$ 取决于 $\epsilon$。）其次，$f(a)$ 的值完全没有用到。事实上，$a$ 甚至不必在 $f$ 的定义域内。极限描述的是 $x$ 趋于 $a$ 的情形，而 $x$ 在 $a$ 处的情形不影响极限。
+}{\CalculusLimitBand{.12}{.235}}
+
+\begin{concept}
+极限的定义不容易一下子理解。暂时没想明白也别灰心。随着下面几个例子逐一展开，这个概念应该会越来越清楚。
+\end{concept}
+
+回到最初的例子，用这个定义练习一下。
+
+\begin{problem}{c02-02}
+考虑函数 $g(x)=\dfrac{x^2-1}{x-1}$。我们想证明 $\lim_{x\to1}g(x)=2$。
+\begin{problemparts}
+\item 若给定 $\epsilon=0.2$，可选取什么值的 $\delta$ 来满足定义？
+\item 若给定 $\epsilon=0.05$，可选取什么值的 $\delta$ 来满足定义？
+\item 证明 $\lim_{x\to1}g(x)=2$。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-02}
+先注意，对所有 $x\in\mathbb R\setminus\{1\}$，都有 $g(x)=x+1$。极限的定义不涉及 $x=1$ 时的情形，因为我们只考察对某个 $\delta>0$ 满足 $0<|x-1|<\delta$ 的 $x$，特别地，无须考虑 $x=1$。因此，验证极限定义中的条件时，可以用 $x+1$ 代替 $g(x)$。对我们要考察的所有 $x$，都有 $g(x)=x+1$。
+
+\begin{concept}
+$\lim_{x\to a}f(x)$ 的定义只涉及 $x=a$ \emph{附近}的情形，$x=a$ \emph{处}的情形不影响这个极限。
+\end{concept}
+
+有了这个想法，接下来具体计算。
+
+\begin{problemparts}
+\item 要选取 $\delta$，使
+\[ 0<|x-1|<\delta \quad\Longrightarrow\quad |g(x)-2|<0.2. \]
+因为 $x\ne1$，所以上述蕴含式右边的条件等价于
+\[ |(x+1)-2|<0.2, \]
+即 $|x-1|<0.2$。所以取 $\delta=0.2$ 即可满足条件。也就是说，若 $x\ne1$ 且与 1 的距离小于 $0.2$（即 $\delta$），那么 $f(x)$ 与 2 的距离就小于 $0.2$（即 $\epsilon$）。
+
+\textit{译者注：本小问末句中的 $f(x)$ 指题设中的 $g(x)$。}
+\item 要选取 $\delta$，使
+\[ 0<|x-1|<\delta \quad\Longrightarrow\quad |g(x)-2|<0.05. \]
+因为 $x\ne1$，所以上述蕴含式右边的条件就是
+\[ |(x+1)-2|<0.05, \]
+即 $|x-1|<0.05$。所以取 $\delta=0.05$ 即可满足条件。
+\item (a) 和 (b) 的解法完全相同，只有 $\epsilon$ 的值变了，因此同一论证应适用于任意 $\epsilon$。具体来说，要选取 $\delta$，使
+\[ 0<|x-1|<\delta \quad\Longrightarrow\quad |g(x)-2|<\epsilon. \]
+因为 $x\ne1$，所以上述蕴含式右边的条件就是
+\[ |(x+1)-2|<\epsilon, \]
+即 $|x-1|<\epsilon$。所以取 $\delta=\epsilon$ 即可满足条件。\qedhere
+\end{problemparts}
+\end{solution}
+
+在问题~\ref{prob:c02-02} 中，恰好取 $\delta=\epsilon$ 就可以了。通常并非如此，来看下一个例子。
+
+\begin{problem}{c02-03}
+求 $\lim_{x\to2}3x^2$，并用极限的 $\delta$-$\epsilon$ 定义证明你的答案正确。
+\end{problem}
+\begin{solution}{c02-03}
+设 $f(x)=3x^2$。由于 $f$ 的图像是「光滑的」，没有空缺，也不会跳过某一点，我们预料 $x$ 趋于 2 时，$f(x)$ 趋于 $f(2)$。换句话说，我们有充足的理由猜测
+\[ \lim_{x\to2}3x^2=f(2)=12. \]
+（本章稍后会把这一 直观认识说得更精确。）下面用 $\delta$-$\epsilon$ 定义证明这个极限。
+
+给定 $\epsilon>0$，要找到一个 $\delta$，使
+\[ 0<|x-2|<\delta \quad\Longrightarrow\quad |3x^2-12|<\epsilon. \]
+因为不等式 $0<|x-2|<\delta$ 是用 $x-2$ 表示的，所以也把 $|3x^2-12|<\epsilon$ 写成关于 $x-2$ 的不等式，会更便于处理。为简单起见，令 $z=x-2$。现在要找到一个 $\delta$，使
+\[ 0<|z|<\delta \quad\Longrightarrow\quad |3(z+2)^2-12|<\epsilon. \]
+化简可得
+\[ 0<|z|<\delta \quad\Longrightarrow\quad |3z^2+12z|<\epsilon. \]
+我们知道 $|3z^2+12z|\le |3z^2|+|12z|=3z^2+12|z|$。因此，只需找到一个 $\delta$，使
+\[ 0<|z|<\delta \quad\Longrightarrow\quad 3z^2+12|z|<\epsilon. \]
+若 $0<|z|<\delta$，则 $3z^2+12|z|<3\delta^2+12\delta=3\delta(4+\delta)$。所以选取 $\delta$ 使下式成立就够了：
+\[ 3\delta(4+\delta)\le\epsilon. \]
+$4+\delta$ 这一项有些碍事。只要假定 $\delta\le1$，问题就能简单许多。
+
+\begin{concept}
+对给定的 $\epsilon$，我们只须找到\emph{某个}满足条件的 $\delta$。因此，总可以把 $\delta$ 取得更小一些。
+\end{concept}
+
+若假定 $\delta\le1$，则 $4+\delta\le5$，所以只需使
+\[ 3\delta(4+\delta)\le15\delta\le\epsilon. \]
+为保证这一点，取 $\delta=\frac{\epsilon}{15}$。（万一 $\epsilon>15$，直接取 $\delta=1$ 即可。）于是得出
+\[
+  0<|z|<\delta
+  \quad\Longrightarrow\quad
+  |3z^2+12z|<3\delta(4+\delta)\le15\delta=\epsilon.
+\]
+因此，对任意 $\epsilon<15$，取 $\delta=\frac{\epsilon}{15}$ 就满足 $\delta$-$\epsilon$ 条件：
+\[ 0<|x-2|<\delta \quad\Longrightarrow\quad |3x^2-12|<\epsilon, \]
+从而证得 $\lim_{x\to2}3x^2=12$。\qedhere
+\end{solution}
+
+\textit{译者注：原文略过等号情形。当 $\epsilon=15$ 时，取 $\delta=1$ 同样成立。}
+
+问题~\ref{prob:c02-03} 中这样的计算，亲手做一两次大有好处。实际求极限时，我们通常不会这样着手。本章后面以及本书其他地方，会介绍一些更实用的求极限技巧。
+
+再强调一遍，$x$ 趋于 $a$ 时 $f(x)$ 的极限完全不依赖于 $f(a)$。来看一个极端的例子：
+
+\begin{problem}{c02-04}
+考虑函数
+\[
+  f(x)=\begin{cases}
+    x & \text{若 }x\ne0,\\
+    2 & \text{若 }x=0.
+  \end{cases}
+\]
+$\lim_{x\to0}f(x)$ 的值是多少？
+\end{problem}
+\begin{solution}{c02-04}
+观察这个函数的图像可知，它就是 $y=x$ 的图像，只不过点 $(0,0)$ 换成了点 $(0,2)$。不过，$x$ 趋于 0 时，图像显然趋近点 $(0,0)$。因此应有 $\lim_{x\to0}f(x)=0$，因为当 $x$ 趋于 0 时，函数图像可以「任意接近」$(0,0)$。
+
+还可以把 $f$ 与 $g(x)=x$ 比较。除了 0，这两个函数在 $\mathbb R$ 中各点上的值都相等。极限只取决于 $x=0$ \emph{附近}的情形，$x=0$ 处的情形不影响极限。因此
+\[ \lim_{x\to0}f(x)=\lim_{x\to0}g(x)=\lim_{x\to0}x=0. \]
+还可以诉诸 $\delta$-$\epsilon$ 定义。对任意 $\epsilon>0$，都可以选取 $0<\delta<\epsilon$，因为
+\[
+  0<|x-0|<\delta \quad\Longrightarrow\quad
+  |f(x)-0|=|x-0|<\delta<\epsilon.\qedhere
+\]
+\end{solution}
+
+再说一次，从问题~\ref{prob:c02-04} 中应当记住的是：
+
+\begin{important}
+确定 $\lim_{x\to a}f(x)$ 时，$f(a)$ 的值无关紧要。
+\end{important}
+
+事实上，$f(a)$ 甚至可以没有定义。例如，在问题~\ref{prob:c02-02} 中，我们算出了 $\lim_{x\to1}\frac{x^2-1}{x-1}=2$，尽管 1 不在这个函数的定义域中。
+
+从定义看，极限是否唯一并非一目了然。也就是说，我们需要验证下面的结论：
+
+\begin{problem}{c02-05}
+假设 $\lim_{x\to a}f(x)=L$ 且 $\lim_{x\to a}f(x)=L'$。证明 $L=L'$。
+\end{problem}
+\begin{solution}{c02-05}
+直观地说，如果有两个不同的极限 $L$ 和 $L'$，那么函数的图像不可能同时「趋近」$(a,L)$ 和 $(a,L')$ 两点。
+
+\CalculusBeside{%
+右图给出了证明的思路。把 $\epsilon$ 取得足够小，使两个极限所对应的水平带互不相交。可以选取任何满足 $0<\epsilon<\frac{|L-L'|}{2}$ 的 $\epsilon$，因为已假设 $L\ne L'$。由图可见，不论 $x$ 离 $a$ 多近，$f(x)$ 都不可能与 $L$ 和 $L'$ 的距离同时小于 $\epsilon$，因为图中的两条水平带没有重叠。不过，图示还称不上证明，下面用极限的 $\delta$-$\epsilon$ 定义严格证明。
+}{\CalculusDisjointBands}
+
+\begin{concept}
+图形可以帮助我们建立直观认识，却代替不了严格证明。
+\end{concept}
+
+现在用极限的定义严格证明这一结论。假设 $L\ne L'$，并试图导出矛盾。同前，取 $0<\epsilon<\frac{|L-L'|}{2}$。由于 $L$ 是一个极限，可以找到一个 $\delta$，使
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+但 $L'$ 也是一个极限，所以还可以找到一个 $\delta'$，使
+\[ 0<|x-a|<\delta' \quad\Longrightarrow\quad |f(x)-L'|<\epsilon. \]
+这意味着，把 $x$ 取得足够接近 $a$，就能使 $|f(x)-L|<\epsilon$ 和 $|f(x)-L'|<\epsilon$ 同时成立。也就是说，
+\[
+  0<|x-a|<\min\{\delta,\delta'\} \quad\Longrightarrow\quad
+  |f(x)-L|<\epsilon\text{ 且 }|f(x)-L'|<\epsilon.
+\]
+把右边第一个不等式写成 $|L-f(x)|<\epsilon$，再把右边的两个不等式相加，得到
+\[ |L-f(x)|+|f(x)-L'|<2\epsilon. \]
+再用三角不等式（任取 $y,z\in\mathbb R$，都有 $|y+z|\le |y|+|z|$），得到
+\[ |L-L'|=|(L-f(x))+(f(x)-L')|\le |L-f(x)|+|f(x)-L'|<2\epsilon, \]
+于是 $\frac{|L-L'|}{2}<\epsilon$。这与最初选取的 $\epsilon<\frac{|L-L'|}{2}$ 矛盾，因此极限必定唯一。\qedhere
+\end{solution}
+
+极限存在时，具有一些很好的性质。我们先证明一条，再列出一些相似的性质，其中几条留给你在练习中证明。
+
+\begin{problem}{c02-06}
+设 $f$ 和 $g$ 是函数，$a\in\mathbb R$。若 $\lim_{x\to a}f(x)=L$ 且 $\lim_{x\to a}g(x)=M$，求 $\lim_{x\to a}(f+g)(x)$。
+\end{problem}
+\begin{solution}{c02-06}
+要是答案不是 $L+M$，我们一定会很惊讶。下面来证明它确实是 $L+M$。与以往严格证明极限的结论一样，我们诉诸 $\delta$-$\epsilon$ 定义。
+
+要证明的是，给定任意 $\epsilon>0$，都能找到 $\delta>0$，使
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |(f+g)(x)-(L+M)|<\epsilon. \]
+这提示我们可以对 $f$ 和 $g$ 分别用 $\frac{\epsilon}{2}$ 建立类似的不等式，再把它们加起来。下面就这样做。
+
+具体地说，由 $\lim_{x\to a}f(x)=L$，可以选取 $\delta_f$，使
+\[ 0<|x-a|<\delta_f \quad\Longrightarrow\quad |f(x)-L|<\frac{\epsilon}{2}. \]
+类似地，由 $\lim_{x\to a}g(x)=M$，可以选取 $\delta_g$，使
+\[ 0<|x-a|<\delta_g \quad\Longrightarrow\quad |g(x)-M|<\frac{\epsilon}{2}. \]
+所以令 $\delta=\min\{\delta_f,\delta_g\}$。当 $0<|x-a|<\delta$ 时，上面的 $|f(x)-L|<\frac{\epsilon}{2}$ 和 $|g(x)-M|<\frac{\epsilon}{2}$ 同时成立。于是
+\[
+  0<|x-a|<\delta \quad\Longrightarrow\quad
+  |f(x)-L|<\frac{\epsilon}{2}\text{ 且 }|g(x)-M|<\frac{\epsilon}{2}.
+\]
+把右边两个不等式相加，再用三角不等式，得到
+\[
+  |(f+g)(x)-(L+M)|\le |f(x)-L|+|g(x)-M|<
+    \frac{\epsilon}{2}+\frac{\epsilon}{2}=\epsilon.
+\]
+因此，按 $\delta$-$\epsilon$ 定义，$\lim_{x\to a}(f+g)(x)=L+M$。\qedhere
+\end{solution}
+
+还有些类似的性质，证明留作练习。
+
+\begin{important}
+设函数 $f$ 和 $g$ 满足 $\lim_{x\to a}f(x)=L$ 且 $\lim_{x\to a}g(x)=M$。则：
+\begin{enumerate}
+\item $\lim_{x\to a}(f+g)(x)=L+M$。
+\item $\lim_{x\to a}(fg)(x)=LM$。
+\item 若 $c\in\mathbb R$，则 $\lim_{x\to a}(cf)(x)=cL$。
+\item 若 $M\ne0$，则 $\lim_{x\to a}(f/g)(x)=L/M$。
+\end{enumerate}
+\end{important}
+
+现在可以看出，把许多「规整」的函数拆成几个组成部分，就能轻松求出极限。比如，回到问题~\ref{prob:c02-03}，很快就能算出：
+\begin{align*}
+  \lim_{x\to2}3x^2 &=3\left(\lim_{x\to2}x^2\right)\\
+    &=3\left(\lim_{x\to2}x\right)^2\\
+    &=3(2)^2=12.
+\end{align*}
+
+\begin{problem}{c02-07}
+\begin{problemparts}
+\item 设 $f$ 是实值函数，且对所有 $x\in\Dom(f)$ 都有 $f(x)\ge0$。假设对某个 $a\in\mathbb R$，有 $\lim_{x\to a}f(x)=L$。证明 $L\ge0$。
+\item 在 (a) 的条件下，进一步假设 $f(x)>0$。能得出 $L>0$ 吗？
+\item 设 $f$ 和 $g$ 是实值函数，对所有 $x\in\mathbb R$ 都有 $f(x)\le g(x)$。若下列两个极限均存在，证明
+\[ \lim_{x\to a}f(x)\le\lim_{x\to a}g(x). \]
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-07}
+\leavevmode
+\begin{problemparts}
+\item 用反证法，假设 $L<0$。取足够小的 $\epsilon>0$，使 $L+\epsilon<0$（例如，可取 $\epsilon=-L/2$）。由极限的定义，必然存在 $\delta$，使
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+然而，$|f(x)-L|<\epsilon$ 意味着 $f(x)\in(L-\epsilon,L+\epsilon)$。由 $\epsilon$ 的选取可知 $f(x)<0$，这就产生了矛盾。所以必有 $L\ge0$。
+\item 恒取正值的函数仍然可以趋于 0。也就是说，即使对所有 $x\in\mathbb R$ 都有 $f(x)>0$，也可能存在某个 $a$，使 $\lim_{x\to a}f(x)=0$。一个简单的例子是对所有 $x\in\mathbb R\setminus\{0\}$ 取 $f(x)=|x|$。注意，我们特意把 0 排除在 $f$ 的定义域之外，所以对所有 $x\in\Dom(f)$ 都有 $f(x)>0$。可是显然 $\lim_{x\to0}|x|=0$，所以只能得到 $L\ge0$，无法得到 $L>0$。也可以构造一个满足 $\Dom(f)=\mathbb R$ 的例子，如
+\[
+  f(x)=\begin{cases}
+    |x|,& x\ne0,\\
+    1,& x=0.
+  \end{cases}
+\]
+注意，对所有 $x\in\mathbb R$ 都有 $f(x)>0$，但 $\lim_{x\to0}f(x)=0$。
+\item 考虑函数 $g-f$。对所有 $x\in\mathbb R$，都有 $(g-f)(x)\ge0$，于是可以用 (a) 的结论。即
+\[ 0\le\lim_{x\to a}(g-f)(x)=\lim_{x\to a}g(x)-\lim_{x\to a}f(x), \]
+从而得出 $\lim_{x\to a}f(x)\le\lim_{x\to a}g(x)$。\qedhere
+\end{problemparts}
+\end{solution}
+
+与问题~\ref{prob:c02-07} 类似，有一个重要结论，称为\textbf{夹逼定理}：
+
+\begin{important}
+\textbf{夹逼定理}：设 $a\in\mathbb R$，$f,g,h$ 为实值函数。在含 $a$ 的一个开区间内，$f(x)\le g(x)\le h(x)$ 对所有 $x$ 成立（在 $a$ 处可以例外）。如果
+\[ \lim_{x\to a}f(x)=\lim_{x\to a}h(x)=L, \]
+那么也有 $\lim_{x\to a}g(x)=L$。
+\end{important}
+
+\CalculusBeside{%
+右图展示了这是怎么回事。函数 $g$ 夹在下方的函数 $f$ 和上方的函数 $h$ 之间。由于 $f$ 和 $h$ 的图像都趋近点 $(a,L)$，而 $g$ 又被「夹」在两者之间，所以 $g$ 的图像也一定趋近 $(a,L)$。注意，夹逼定理既说明极限必定存在，又说明极限必定等于 $L$。证明夹逼定理要用到问题~\ref{prob:c02-07} 的结论，具体证明留作练习。
+}{\CalculusSqueezePlot}
+
+接下来用一个有一定难度的经典例子继续探索极限。这个例子对于微积分相当重要。
+
+\begin{problem}{c02-08}
+求 $\displaystyle\lim_{\theta\to0}\frac{\sin\theta}{\theta}$。
+\end{problem}
+\begin{solution}{c02-08}
+当然，函数在 $\theta=0$ 处没有定义。可以用计算器求出 $\theta$ 接近 0 时 $\frac{\sin\theta}{\theta}$ 的值，以此猜测极限。也可以用图形计算器画出 $y=\frac{\sin x}{x}$ 的图像，看它好像会在什么地方穿过 $y$ 轴。这两种方法都应该会让你相信极限等于 1。
+
+\CalculusBeside{%
+看右图可以从几何上理解这是怎么回事。图中是一个单位圆，画出了圆心角 $\theta$。按定义，粗线弧的长度是 $\theta$，竖直线段的长度是 $\sin\theta$。随着 $\theta$ 逐渐减小到 0，两段的长度越来越接近，如下方的小图所示。从几何上看，角 $\theta$ 趋于 0 时，比值 $(\sin\theta)/\theta$ 「显然」趋于 1。
+
+为了严格证明 $\lim_{\theta\to0}\frac{\sin\theta}{\theta}=1$，我们用夹逼定理。具体来说，要找两个函数 $f(\theta)$ 和 $h(\theta)$，它们在 $\theta\to0$ 时的极限都是 1，并且满足
+\[ f(\theta)\le\frac{\sin\theta}{\theta}\le h(\theta). \]
+为此，把单位圆图形稍作扩充，考察下列图形中阴影部分的面积：
+}{\CalculusSineArc{29}\par\smallskip\CalculusSineArc{18}}
+
+\CalculusSineAreas
+
+左图中的阴影是一个底为 1、高为 $\sin\theta$ 的三角形，所以面积是 $(\sin\theta)/2$。中图中的阴影是半径为 1、圆心角为 $\theta$ 的扇形，所以面积是 $\theta/2$。右图中的阴影是一个底为 1、高为 $\tan\theta$ 的三角形，所以面积是 $(\tan\theta)/2$。比较面积可得
+\[ \frac{\sin\theta}{2}<\frac{\theta}{2}<\frac{\tan\theta}{2}, \]
+简写为
+\[ \sin\theta<\theta<\tan\theta. \]
+分别取倒数（这里只考虑较小的 $\theta>0$，所以可以这样做），不等号方向反转，得到
+\[ \frac{1}{\tan\theta}<\frac{1}{\theta}<\frac{1}{\sin\theta}. \]
+再乘以正数 $\sin\theta$，并注意到 $\frac{\sin\theta}{\tan\theta}=\cos\theta$，可得
+\[ \cos\theta<\frac{\sin\theta}{\theta}<1. \]
+上面的计算只在 $0<\theta<\frac{\pi}{2}$ 时证明了这一连串不等式，但把 $\theta$ 换成 $-\theta$ 后，各项的值都相同，所以它对 $\left(-\frac{\pi}{2},\frac{\pi}{2}\right)$ 中任意非零的 $\theta$ 都成立。此外，上面的论证表明，
+\[ -\theta<\sin\theta<\theta \]
+在 $\theta$ 接近 0 时成立。
+
+\textit{译者注：当 $\theta<0$ 时，原文的不等式应写成 $|\sin\theta|<|\theta|$。在以下推导中用到的是 $\sin^2\theta<\theta^2$。}
+
+因此
+\[ \cos\theta=\sqrt{1-\sin^2\theta}>\sqrt{1-\theta^2}>1-\theta^2, \]
+于是
+\[ 1-\theta^2<\cos\theta<\frac{\sin\theta}{\theta}<1 \]
+对足够接近 0 的 $\theta$ 成立。因为 $\lim_{\theta\to0}(1-\theta^2)=\lim_{\theta\to0}1=1$，所以由夹逼定理可得 $\lim_{\theta\to0}\frac{\sin\theta}{\theta}=1$。\qedhere
+\end{solution}
+
+对于某个函数 $f$，在考察 $\lim_{x\to a}f(x)$ 时，往往可以先让 $x$ 只从一侧趋于 $a$。也就是说，只考察 $x<a$ 时或 $x>a$ 时的情形。下面用一个例子说明基本思路。
+
+\begin{problem}{c02-09}
+考虑函数
+\[
+  f(x)=\begin{cases}
+    x & \text{若 }x\le0,\\
+    x+1 & \text{若 }x>0.
+  \end{cases}
+\]
+\begin{problemparts}
+\item 证明 $\lim_{x\to0}f(x)$ 不存在。
+\item 「当 $x$ \emph{从左侧}趋于 0 时，$f(x)$ 的极限是什么？」怎样回答这个问题才合理？如果把「从左侧」换成「从右侧」呢？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-09}
+\leavevmode
+\begin{problemparts}
+\item \CalculusBeside{%
+$y=f(x)$ 的图像在 $x=0$ 处有一个「跳跃」。看起来 $x=0$ 处的极限确实不存在。为证明这一点，假设 $\lim_{x\to0}f(x)=L$，并试图导出矛盾。若极限存在，那么对任意 $\epsilon>0$，必然存在某个 $\delta>0$，使
+\[ 0<|x|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+}{\CalculusJumpLimit}
+
+选取满足 $0<x<\delta$ 的 $x$。由于 $f(x)=x+1$ 且 $f(-x)=-x$，必有
+\[
+  |x+1-L|<\epsilon\quad\text{且}\quad |L+x|=|-x-L|<\epsilon.
+\]
+将两式相加，再用三角不等式，得到
+\[ |1+2x|<2\epsilon \quad\Longrightarrow\quad 1<2\epsilon. \]
+然而，这个结论须对\emph{任意} $\epsilon>0$ 成立，而 $\epsilon<\frac12$ 时显然不成立。这就产生了矛盾，所以极限不可能存在。
+\item 只看 0 左侧的 $x$ 值，忽略右侧的 $x$ 值，可以看到 $f(x)$ 的图像趋近点 $(0,0)$。因此，说「当 $x$ 从左侧趋于 0 时，$f(x)$ 的极限是 0」是合理的。
+
+类似地，只看 0 右侧的 $x$ 值，忽略左侧的 $x$ 值，可以看到 $f(x)$ 的图像趋近点 $(0,1)$。因此，说「当 $x$ 从右侧趋于 0 时，$f(x)$ 的极限是 1」是合理的。\qedhere
+\end{problemparts}
+\end{solution}
+
+问题~\ref{prob:c02-09} 里的这种极限称为\textbf{单侧极限}，分别记作
+\[
+  \lim_{x\to0^-}f(x)=0\qquad\text{和}\qquad \lim_{x\to0^+}f(x)=1.
+\]
+$0^-$ 中的上标「$-$」表示只考察 0 左侧（即小于 0）的值，$0^+$ 中的上标「$+$」表示只考察 0 右侧（即大于 0）的值。
+
+为了用 $\delta$-$\epsilon$ 正式定义单侧极限，我们把所考察的 $x$ 限制在指定的一侧：
+
+\begin{definitions}
+\begin{problemparts}
+\item 若满足下面的条件，就说 $x$ 从左侧趋于 $a$ 时 $f(x)$ 的极限是 $L$，记为
+\[ \lim_{x\to a^-}f(x)=L, \]
+条件是，对任意 $\epsilon>0$，都存在 $\delta>0$，使
+\[ 0<a-x<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+\item 若满足下面的条件，就说 $x$ 从右侧趋于 $a$ 时 $f(x)$ 的极限是 $L$，记为
+\[ \lim_{x\to a^+}f(x)=L, \]
+条件是，对任意 $\epsilon>0$，都存在 $\delta>0$，使
+\[ 0<x-a<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+\end{problemparts}
+\end{definitions}
+
+注意，改变的只是所考察的 $x$ 的取值范围。从左侧趋近时，只考察满足 $0<a-x$ 的 $x$，也就是 $x<a$。从右侧趋近时，只考察满足 $0<x-a$ 的 $x$，也就是 $x>a$。
+
+下面来验证，单个单侧极限对函数的要求比通常的极限定义要弱。
+
+\begin{problem}{c02-10}
+设 $f$ 是实值函数。证明
+\[ \lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L \]
+当且仅当 $\lim_{x\to a}f(x)=L$。（换句话说，如果在 $a$ 处的两个单侧极限相等，那么 $a$ 处的极限存在，且等于这两个单侧极限。反过来也成立。）
+\end{problem}
+\begin{solution}{c02-10}
+这主要是逐步应用定义的问题。假设两个单侧极限都等于 $L$。根据定义，对于任意 $\epsilon>0$，可以找到一个 $\delta_-$，使
+\[ 0<a-x<\delta_- \quad\Longrightarrow\quad |f(x)-L|<\epsilon, \]
+也可以找到一个 $\delta_+$，使
+\[ 0<x-a<\delta_+ \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+取 $\delta=\min\{\delta_-,\delta_+\}$ 就可以同时满足两者。于是，两条陈述可合为一条：
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+这正是 $\lim_{x\to a}f(x)=L$ 的定义，因此这个方向已证完。
+
+反方向，也就是由极限存在推出两个单侧极限存在，留作练习。\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}
+举一个函数 $f$ 的例子，使 $0\in\Dom(f)$，但 $\lim_{x\to0}f(x)$ 不存在。
+\end{exercise}
+\begin{exercise}
+用 $\delta$-$\epsilon$ 定义证明，对任意 $a\in\mathbb R$，都有 $\lim_{x\to a}x=a$。\CalculusHints{288}
+\end{exercise}
+\begin{exercise}
+证明若 $\lim_{x\to a}f(x)=L$，且 $c\in\mathbb R$，则 $\lim_{x\to a}(cf)(x)=cL$。
+\end{exercise}
+\begin{exercise}
+\textbf{向下取整函数}记为 $f(x)=\lfloor x\rfloor$，其值 $f(x)$ 是不超过 $x$ 的最大整数。证明
+\[
+  \lim_{x\to2^-}\lfloor x\rfloor=1\quad\text{且}\quad
+  \lim_{x\to2^+}\lfloor x\rfloor=2.
+\]
+\end{exercise}
+\begin{exercise}
+证明若 $\lim_{x\to a}f(x)=L$，则
+\[ \lim_{x\to a^-}f(x)=\lim_{x\to a^+}f(x)=L. \]
+\end{exercise}
+\begin{exercise}*
+假设各项均有定义，证明 $\lim_{x\to a}(fg)(x)=\left(\lim_{x\to a}f(x)\right)\left(\lim_{x\to a}g(x)\right)$。（注意，这比看起来要难。）\CalculusHints{298, 51}
+\end{exercise}
+\begin{exercise}*
+证明夹逼定理。\CalculusHints{277, 62}
+\end{exercise}

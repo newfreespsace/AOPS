@@ -1,0 +1,34 @@
+% 中英文版共用文字封面。
+\definecolor{CalculusCoverNight}{HTML}{090A0A}
+\definecolor{CalculusCoverGlow}{HTML}{0F1517}
+\definecolor{CalculusCoverRule}{HTML}{AC251E}
+\definecolor{CalculusCoverInk}{HTML}{FFF9EE}
+
+\makeatletter
+\newcommand\CalculusCover{%
+  \clearpage
+  \hypersetup{pageanchor=false}%
+  \thispagestyle{empty}%
+  \noindent
+  \begin{tikzpicture}[remember picture,overlay]
+    \shade[inner color=CalculusCoverGlow,outer color=CalculusCoverNight]
+      (current page.south west) rectangle (current page.north east);
+
+    \node[text=CalculusCoverInk,font=\itshape\fontsize{30}{33}\selectfont]
+      at ([yshift=43mm]current page.center) {the Art of Problem Solving};
+    \foreach \offset in {32mm,2mm} {
+      \draw[CalculusCoverRule,line width=1.4pt]
+        ([xshift=27.5mm,yshift=\offset]current page.west)
+        -- ([xshift=-27.5mm,yshift=\offset]current page.east);
+    }
+    \node[text=CalculusCoverInk,font=\fontsize{58}{64}\selectfont]
+      at ([yshift=17mm]current page.center) {\@title};
+    \node[text=CalculusCoverInk,font=\fontsize{28}{32}\selectfont]
+      at ([yshift=-11mm]current page.center) {\@author};
+    \node[text=CalculusCoverInk,font=\itshape\fontsize{15}{18}\selectfont]
+      at ([yshift=-24mm]current page.center) {\@date};
+  \end{tikzpicture}%
+  \par\clearpage
+  \hypersetup{pageanchor=true}%
+}
+\makeatother

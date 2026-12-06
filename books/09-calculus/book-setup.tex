@@ -27,6 +27,11 @@
 \input{figures/sine-wave}
 \makeatletter
 \let\algebra@chaptergrid\CalculusSineBanner
+\newcommand\CalculusWaveChapter[2]{%
+  \renewcommand\algebra@chaptergrid{\CalculusSineBanner[#1]}%
+  \AlgebraChapter{#2}%
+  \let\algebra@chaptergrid\CalculusSineBanner
+}
 \newcommand\CalculusFrontHeading[1]{%
   \let\calculus@originalheading\@makeschapterhead
   \def\@makeschapterhead##1{%
@@ -49,10 +54,10 @@
 \DeclareMathOperator{\Cod}{Cod}
 \DeclareMathOperator{\Rng}{Rng}
 
-\newcommand\CalculusBeside[2]{%
+\NewDocumentCommand\CalculusBeside{O{.28\linewidth} +m +m}{%
   \ifvmode\noindent\fi
-  \begin{minipage}[c]{.69\linewidth}#1\end{minipage}\nobreak\hfill
-  \begin{minipage}[c]{.28\linewidth}\centering#2\end{minipage}%
+  \begin{minipage}[c]{\dimexpr.97\linewidth-#1\relax}#2\end{minipage}\nobreak\hfill
+  \begin{minipage}[c]{#1}\centering#3\end{minipage}%
   \par
 }
 \newcommand\CalculusAxes[4]{%

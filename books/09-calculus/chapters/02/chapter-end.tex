@@ -1,0 +1,82 @@
+% 原书印刷第 53–54 页（PDF 第 66、69 页；第 67 页是印刷第 54 页的另一份扫描）。
+\ReviewProblems
+\phantomsection\addcontentsline{toc}{section}{\AlgebraReviewLabel}
+\begin{chapterproblem}
+用极限的 $\delta$-$\epsilon$ 定义证明 $\lim_{x\to2}x^3=8$。
+\end{chapterproblem}
+\begin{chapterproblem}
+计算下列极限：
+\begin{tasks}(3)
+\task $\displaystyle\lim_{x\to1}\frac{x^3-1}{x-1}$
+\task $\displaystyle\lim_{x\to0}\frac{(x+2)^2-4}{x}$
+\task $\displaystyle\lim_{x\to1}\frac{1-\sqrt{x}}{1-x}$
+\task $\displaystyle\lim_{x\to0}\sqrt{x^2}$
+\task $\displaystyle\lim_{x\to1^+}(x-\lfloor x\rfloor)$
+\task $\displaystyle\lim_{x\to1^-}(x-\lfloor x\rfloor)$
+\end{tasks}
+\end{chapterproblem}
+\begin{chapterproblem}
+举一个定义域为 $\mathbb R$ 的函数 $f(x)$ 的例子，使 $\lim_{x\to0^+}f(x)$ 存在，但 $\lim_{x\to0^-}f(x)$ 不存在。
+\end{chapterproblem}
+\begin{chapterproblem}
+设 $f$ 的定义域为 $\mathbb R$，且 $f$ 连续。证明或反驳下列说法：若 $f$ 的值域既含正数又含负数，则一定含有 0。
+\end{chapterproblem}
+\begin{chapterproblem}
+找一个定义域为 $\mathbb R$ 的函数 $f$，使它在除 $-1$、0 和 1 以外的所有实数处连续。
+\end{chapterproblem}
+\begin{chapterproblem}
+\begin{problemparts}
+\item 设函数 $f$ 满足 $\lim_{x\to0}f(x)=L$。证明对任意非零常数 $c$，都有 $\lim_{x\to0}f(cx)=L$。
+\item 利用 (a) 求 $\displaystyle\lim_{x\to0}\frac{\sin ax}{x}$，其中 $a$ 是非零实数。
+\item 利用 (b) 求 $\displaystyle\lim_{x\to0}\frac{\sin ax}{\sin bx}$，其中 $a$ 和 $b$ 都是非零实数。
+\end{problemparts}
+\end{chapterproblem}
+\begin{chapterproblem}
+证明 $f$ 连续，当且仅当对所有 $a\in\Dom(f)$ 及所有 $\epsilon>0$，都存在 $\delta>0$，使
+\[ |x-a|<\delta \quad\Longrightarrow\quad |f(x)-f(a)|<\epsilon. \]
+\end{chapterproblem}
+
+\ChallengeProblems
+\phantomsection\addcontentsline{toc}{section}{\AlgebraChallengeLabel}
+\begin{chapterproblem}
+设 $f$ 的定义域为 $\mathbb R$，且对所有 $x\in\mathbb R$，都有 $|f(x)|\le|x|$。证明 $f$ 在 0 处连续。
+\end{chapterproblem}
+\begin{chapterproblem}
+定义 $f(x)=\dfrac{\sin(x)}{x}$，这里 $x$ 以\emph{度}为单位，采用角度制。求 $\lim_{x\to0}f(x)$。
+\end{chapterproblem}
+\begin{chapterproblem}
+\begin{problemparts}
+\item 假设 $\lim_{x\to0}f(x)=L$。证明 $\lim_{x\to0}f(x^3)=L$。
+\item 举一个例子，使 $\lim_{x\to0}f(x^2)$ 存在，但 $\lim_{x\to0}f(x)$ 不存在。
+\end{problemparts}
+\end{chapterproblem}
+\begin{chapterproblem}
+设 $f$ 是连续函数。
+\begin{problemparts}
+\item 证明：若 $I$ 是一个区间，且 $I\subseteq\Dom(f)$，则 $f(I)$ 是一个区间。
+\item 证明：若 $I$ 是一个闭区间，且 $I\subseteq\Dom(f)$，则 $f(I)$ 是一个闭区间。
+\item 分别举出不连续函数的例子，使 (a) 和 (b) 的结论不成立。
+\end{problemparts}
+
+\textit{译者注：(b) 中须把闭区间理解为有界闭区间。若容许无界闭区间，例如 $I=[0,+\infty)$，则连续函数 $f(x)=e^{-x}$ 的像为 $(0,1]$。}
+\end{chapterproblem}
+\begin{chapterproblem}
+设 $f$ 是定义域和值域均为 $[0,1]$ 的连续函数。证明 $f$ 必有一个\textbf{不动点}，即存在某个 $a\in[0,1]$ 使 $f(a)=a$。如果定义域和值域都是 $(0,1)$，结论还成立吗？\CalculusHints{278}
+\end{chapterproblem}
+\begin{chapterproblem}*
+设 $f$ 和 $g$ 的定义域均为 $\mathbb R$。假设
+\[
+  \lim_{x\to a} f(x)=b\quad\text{且}\quad\lim_{x\to b}g(x)=c.
+\]
+证明或反驳：一定有 $\lim_{x\to a}(g\circ f)(x)=c$。（若成立，说明理由，尽可能给出严格证明。若不成立，举出反例。）\CalculusHints{23, 170}
+\end{chapterproblem}
+\begin{chapterproblem}*
+考虑函数
+\[
+  f(x)=\begin{cases}
+    0 & \text{若 }x\notin\mathbb Q,\\
+    \frac1q & \text{若 }x=\frac pq\in\mathbb Q,\ \text{其中 }p,q\in\mathbb Z,\ q>0,\ \text{且 }p,q\text{ 互质}.
+  \end{cases}
+\]
+证明 $f$ 在每个无理数处连续，在每个有理数处不连续。\CalculusHints{163, 185}
+\end{chapterproblem}

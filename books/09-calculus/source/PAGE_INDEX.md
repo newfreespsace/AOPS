@@ -2,7 +2,7 @@
 
 适用于 David Patrick 的《Calculus》第二版（2023 年印刷），[原书 PDF](09-Calculus.pdf) 共 341 页。章节目次依据 PDF 第 10–13 页。PDF 页序从 1 开始。小节表登记正文标题所在页；同一页可能包含上一小节结尾或下一小节开头。
 
-前言及第 1 章（含复习题、挑战题和 1.A）已双语录入。原书前言为 PDF 第 4–9 页，第 1 章为 PDF 第 14–49 页。正文此段可按「PDF 页序 = 印刷页码 + 13」换算。
+前言、第 1 章和第 2 章已双语录入，包括两章的复习题、挑战题及 1.A、2.A。原书前言为 PDF 第 4–9 页，第 1 章为第 14–49 页，第 2 章为第 50–70 页。至印刷第 53 页可按「PDF 页序 = 印刷页码 + 13」换算；第 2 章印刷第 54–55 页以 PDF 第 69–70 页为校对底本，第 67–68 页为同页的另一份扫描。
 
 ## 前置与书末
 
@@ -51,7 +51,7 @@
 | 2.2 | Continuity | 48 | 61 |
 | 2 | Review Problems | 53 | 66 |
 | 2 | Challenge Problems | 53 | 66 |
-| 2.A | Proofs of some continuity results | 54 | 67（69 重复） |
+| 2.A | Proofs of some continuity results | 54 | 69（67 为同页的另一份扫描） |
 | 3.1 | Intuitive introduction | 57 | 72 |
 | 3.2 | Definition of the derivative | 59 | 74 |
 | 3.3 | Basic derivative computations | 65 | 79 |

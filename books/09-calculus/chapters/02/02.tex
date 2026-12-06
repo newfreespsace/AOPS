@@ -1,0 +1,193 @@
+% 原书印刷第 48–52 页（PDF 第 61–65 页），从 2.2 节标题开始。
+\input{figures/ch02/continuity}
+
+直观地说，如果画一个函数的图像时，笔可以始终不离开纸面，就说这个函数是\textbf{连续的}。也就是说，图像没有空缺或跳跃。当然，要严格使用连续性这个概念，就需要一个比「没有空缺或跳跃」更精确的定义。乍一看，想把「没有空缺或跳跃」准确说清楚，似乎有些难。其实很容易，只要用极限就行。连续性意味着，如果函数的图像趋近一个点，图像就确实经过那个点，既不会漏掉它，也不会在最后一刻跳开。
+
+\begin{definitions}
+设 $f$ 是实值函数。如果在点 $a\in\Dom(f)$ 处有
+\[ \lim_{x\to a} f(x)=f(a). \]
+就说 $f$ \textbf{在点 $a$ 处连续}。如果 $f$ 在定义域内每一点都连续，就说 $f$ \textbf{处处连续}（或简称 $f$ \textbf{连续}）。
+\end{definitions}
+
+不过，如果 $a$ 在 $\Dom(f)$ 的边界上，就需要稍微修改一下这个定义。这种情况下，只需要用合适的单侧极限。例如，若 $\Dom(f)=[a,b]$，当 $\lim_{x\to a^+} f(x)=f(a)$ 时，就说 $f$ 在 $a$ 处连续。因为函数在 $a$ 的左侧无定义，所以只用从右侧趋于 $a$ 的单侧极限。类似地，如果 $\lim_{x\to b^-} f(x)=f(b)$，就说 $f$ 在 $b$ 处连续，因为只需要考察从左侧趋于 $b$ 的情形。
+
+我们先看几个简单的例子，说明连续性其实没有看起来那么神秘。
+
+\begin{problem}{c02-11}
+\begin{problemparts}
+\item 证明函数 $f(x)=c$ 连续，其中 $c\in\mathbb R$ 是常数。
+\item 证明 $f(x)=x$ 连续。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-11}
+\leavevmode
+\begin{problemparts}
+\item 设 $a\in\mathbb R$。要证明 $\lim_{x\to a}f(x)=f(a)=c$。根据极限的定义，给定 $\epsilon>0$，我们需要选取 $\delta$，使
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-f(a)|<\epsilon. \]
+但对于所有 $x$ 都有 $f(x)=f(a)=c$，所以上式右边的不等式就是 $0<\epsilon$，对\emph{任意} $\delta>0$ 都成立。因此，常值函数连续。
+\item 设 $a\in\mathbb R$。要证明 $\lim_{x\to a}f(x)=f(a)=a$。同样，给定 $\epsilon>0$，我们需要选取 $\delta>0$，使
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-f(a)|<\epsilon. \]
+上式右边的不等式就是 $|x-a|<\epsilon$，所以取 $\delta=\epsilon$ 就可以了。因此 $\lim_{x\to a} f(x)=a$，函数连续。\qedhere
+\end{problemparts}
+\end{solution}
+
+关于连续性，有一点值得留意：它是一种\textbf{局部}性质。意思是，对任意 $a\in\mathbb R$，如果两个函数 $f$ 和 $g$ 在包含 $a$ 的一个开区间上相等，那么它们要么都在 $a$ 处连续，要么都在 $a$ 处不连续。因为它们在 $a$ 处的函数值相等，在 $a$ 处的极限也相等（如果存在）。设 $I$ 是一个区间，用 $f|_I=g|_I$ 表示 $f$ 和 $g$ 在 $I$ 上相同，即对所有 $x\in I$，都有 $f(x)=g(x)$。（$f|_I$ 读作「$f$ 限制在 $I$ 上」。）
+
+处理较复杂的函数时，局部性可以帮我们省些工夫。下一个问题就是这样。
+
+\begin{problem}{c02-12}
+考虑函数 $f(x)=\lfloor x\rfloor$，其中 $\lfloor x\rfloor$ 是不超过 $x$ 的最大整数。$f$ 在哪些点连续？
+\end{problem}
+\begin{solution}{c02-12}
+\leavevmode\par\nobreak
+\CalculusBeside{%
+右图是 $y=\lfloor x\rfloor$ 的图像。一看就知道，图像在每个整数处都有「跳跃」，所以我们猜想函数在所有非整数处连续，在整数处不连续。下面试着证明。
+
+若实数 $a$ 不是整数，则在以 $a$ 为中心且足够小的开区间内，函数 $f(x)=\lfloor x\rfloor$ 与常值函数 $g(x)=\lfloor a\rfloor$ 相等。由于 $g$ 在 $a$ 处连续（因为它是常值函数），所以 $f$ 也在 $a$ 处连续。
+}{\CalculusFloorPlot}
+
+另一方面，若 $a\in\mathbb Z$，则 $f(a)=a$，但 $x$ 趋于 $a$ 时 $f(x)$ 的极限不存在，因为
+\[
+  \lim_{x\to a^-}f(x)=a-1,\qquad \lim_{x\to a^+}f(x)=a.
+\]
+两个单侧极限不相等，所以极限不可能存在。\qedhere
+\end{solution}
+
+下面陈述连续函数的一条重要的基本性质：
+
+\begin{important}
+设 $f$ 和 $g$ 都在 $a$ 处连续，$c\in\mathbb R$。那么 $f+g$、$fg$ 和 $cf$ 都在 $a$ 处连续。此外，若 $g(a)\ne0$，则 $f/g$ 也在 $a$ 处连续。
+\end{important}
+
+这些结论都能由极限的相应性质得出。例如，如果 $f$ 和 $g$ 都在 $a$ 处连续，则
+\[
+  \lim_{x\to a}(f+g)(x)=\left(\lim_{x\to a}f(x)\right)
+    +\left(\lim_{x\to a}g(x)\right)=f(a)+g(a)=(f+g)(a),
+\]
+所以 $f+g$ 在 $a$ 处连续。特别地，结合问题~\ref{prob:c02-11} 可知，所有多项式函数都在整个 $\mathbb R$ 上连续，所有有理函数（两个多项式之商）都在各自定义域内的每一点连续。三角函数、指数函数和自然对数函数也是连续函数，只是证明更难一些。（正弦和余弦的连续性将作为练习来证明。）
+
+连续函数最重要的性质，就是下面的问题所探讨的性质。
+
+\begin{problem}{c02-13}
+设 $f$ 在整个 $\mathbb R$ 上连续，且 $f(0)=0$，$f(2)=3$。
+\begin{problemparts}
+\item 是否一定有点 $c\in(0,2)$ 使 $f(c)=1$？简要说明理由（此时不必给出严格证明）。
+\item 是否一定有点 $c\in(0,2)$ 使 $f(c)=4$？简要说明理由。
+\item 尽可能一般地描述 $f([0,2])$。
+\item 为什么需要假定 $f$ 连续？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-13}
+\leavevmode
+\begin{problemparts}
+\item \CalculusBeside{%
+右图画出了经过 $(0,0)$ 和 $(2,3)$ 的一个连续函数 $f$ 的示意图。水平虚线是 $y=1$。从直观上看，图像从 $(0,0)$ 到 $(2,3)$，必定至少穿过直线 $y=1$ 一次。在任一穿过该直线的点 $(c,1)$，都有 $f(c)=1$。
+
+当然，这还不是严格证明，我们马上就会谈到证明。
+}{\CalculusValueCurve{1}}
+\item \CalculusBeside{%
+可以画出与 (a) 相同的示意图，但把水平虚线画在 $y=4$ 处。显然，可以从 $(0,0)$ 连到 $(2,3)$ 而完全不碰到 $y=4$。最简单的例子就是取 $f(x)=\frac32 x$。此时图像是一条直线，它与 $y=4$ 的交点的横坐标不在 $(0,2)$ 内。
+}{\CalculusValueCurve{4}}
+\item (a) 中 $f(c)$ 的值之所以合适，只因为它介于 0 和 3 之间。也就是说，若 $0\le y\le3$，用与 (a) 相同的推理可知，存在某个 $c$ 使 $f(c)=y$。再结合 $f$ 在两个端点 0 和 2 处的值，便有 $[0,3]\subseteq f([0,2])$。当然，$f([0,2])$ 也可能严格包含 $[0,3]$。事实上，最一般的说法是，$f([0,2])$ 是包含 $[0,3]$ 的一个\emph{闭区间}，不过证明相当繁复，稍后再谈。
+\item \CalculusBeside{%
+如果 $f$ 不连续，如右图所示，$f$ 的图像就可能出现各种空缺和跳跃，无法保证某个指定的值一定出现在值域中。一个极端的例子是
+\[
+  f(x)=\begin{cases}
+    0 & \text{若 }x\le1,\\
+    3 & \text{若 }x>1.
+  \end{cases}
+\]
+}{\CalculusValueJump}
+注意，右图中的函数只在 $x=1$ 这一个点不连续，但 $f([0,2])$ 只包含 0 和 3 两个值，即 $f([0,2])=\{0,3\}$。\qedhere
+\end{problemparts}
+\end{solution}
+
+在探讨问题~\ref{prob:c02-13} 时已经看到，连续函数最重要的特点是它不会跳过任何中间值。更正式的说法是：
+
+\begin{important}
+\textbf{介值定理}：设 $f$ 是定义在区间 $[a,b]$ 上的连续实值函数，且 $f(a)\ne f(b)$。若实数 $y$ 介于 $f(a)$ 与 $f(b)$ 之间，则存在 $c\in(a,b)$，使 $f(c)=y$。
+\end{important}
+
+直观地说，介值定理意味着，$f(a)$ 与 $f(b)$ 之间的每个实数（即「中间值」），一定是 $a$ 与 $b$ 之间某个实数在 $f$ 下的像。换句话说，$f$ 不会「跳过」任何中间值。正如问题~\ref{prob:c02-13}(d) 所示，应用介值定理时，$f$ 的连续性至关重要。
+
+介值定理的证明留到 \IfRefUndefinedExpandable{sec:c02-a}{2.A}{\ref{sec:c02-a}} 节。在本书要学的所有微积分内容中，这个证明在技术上可能是最难的。
+
+还有一个与介值定理密切相关的结论。为了证明它，我们首先得建立下面这个颇有意思的定理。它断言，连续函数在闭区间上有界。
+
+\begin{important}
+\textbf{有界性定理}：设 $f$ 在闭区间 $[a,b]$ 上连续。则存在某个 $M\in\mathbb R$，使下列条件成立：对所有 $c\in[a,b]$，都有 $f(c)\le M$。（也就是说，$M$ 是 $f$ 在区间 $[a,b]$ 上的一个上界。）
+\end{important}
+
+\begin{warning}
+这个结论在\emph{开}区间 $(a,b)$ 上不一定成立。例如，考虑 $(0,1)$ 上的函数 $f(x)=\frac1x$。它在 $(0,1)$ 上连续，可是当 $x$ 接近 0 时，函数值可以任意大，因此在 $(0,1)$ 上没有最大值。
+\end{warning}
+
+从直观上，可以看出有界性定理为什么成立。假设从 $x=a$ 开始，试着画一个在 $[a,b]$ 内连续、却无界增长的函数 $f$。图像不可能既「跑到无穷远」，又最终到达 $x=b$。当然，这还远不能令人信服。遗憾的是，证明相当繁复，我们也将它留到 \IfRefUndefinedExpandable{sec:c02-a}{2.A}{\ref{sec:c02-a}} 节。
+
+\begin{concept}
+就学习微积分而言，大体理解介值定理和有界性定理\emph{为什么}会自然地由连续性推出，比掌握证明的每个细节重要得多。所以，即使跳过 \IfRefUndefinedExpandable{sec:c02-a}{2.A}{\ref{sec:c02-a}} 节，或者还不能读懂那一节的所有细节，也不用担心。在微积分的这一部分，看清「全局」比纠缠于繁琐的细节重要得多。
+\end{concept}
+
+利用有界性定理，可以证明下面这个关于闭区间上连续函数的重要结论：
+
+\begin{problem}{c02-14}
+\textbf{最值定理}：设 $f$ 在闭区间 $[a,b]$ 上连续。证明 $f$ 在 $[a,b]$ 上能取到最大值，即存在 $c\in[a,b]$，使得对任意 $x\in[a,b]$，都有 $f(c)\ge f(x)$。
+\end{problem}
+\begin{solution}{c02-14}
+由有界性定理可知，$f([a,b])$ 有上界。再由 $\mathbb R$ 的完备性可知，它有最小上界。记这个最小上界为 $M$。我们需要证明 $M$ 是某个点 $c\in[a,b]$ 的像。用反证法，假设 $M$ 不在像集 $f([a,b])$ 内。那么 $g(x)=M-f(x)$ 在整个 $[a,b]$ 上连续并且严格为正。不仅如此，由于 $M$ 是\emph{最小}上界，对所有 $\epsilon>0$，都有 $g^{-1}((0,\epsilon))\ne\varnothing$，否则 $M-\epsilon$ 就会成为 $f([a,b])$ 的一个上界。
+
+由于 $g(x)$ 在 $[a,b]$ 上不为零，函数 $h(x)=1/g(x)$ 在 $[a,b]$ 上连续。然而 $h$ 无界，因为对任意 $\epsilon>0$，都存在 $x$ 使 $g(x)<\epsilon$，从而 $\frac1\epsilon$ 不是 $h$ 的上界。可是，$h$ 无界与有界性定理矛盾。因此，$M$ 必定属于 $f([a,b])$，得证。\qedhere
+\end{solution}
+
+自然，有界性定理和最值定理对下界与最小值也同样适用。只要用 $-f$ 代替 $f$ 即可，因为 $f$ 的下界是 $-f$ 的上界乘以 $-1$，反过来也一样。
+
+\begin{sidenote}
+可以构造一个在定义域内任何一点都不连续的函数。例如，考虑函数
+\[
+  f(x)=\begin{cases}
+    1 & \text{若 }x\in\mathbb Q,\\
+    0 & \text{若 }x\notin\mathbb Q.
+  \end{cases}
+\]
+由于函数值在 0 与 1 之间「无穷频繁地」变化，我们猜想函数在任何点都没有极限。事实上，如果 $a$ 处的极限存在，那么对于任意 $\epsilon>0$，必能找到 $\delta>0$，使
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+然而，不论把 $\delta$ 取得多小，满足 $|x-a|<\delta$ 的 $x$ 既有有理数，也有无理数。因此，必须同时满足
+\[ |0-L|<\epsilon\quad\text{且}\quad |1-L|<\epsilon. \]
+相加便得 $1<2\epsilon$，所以若 $\epsilon<\frac12$，两个不等式不可能同时成立。因此，对任何 $a\in\mathbb R$，$\lim_{x\to a}f(x)$ 都不存在，从而 $f$ 在 $\mathbb R$ 的每一点都不连续。
+\end{sidenote}
+
+\Exercises
+\begin{exercise}
+证明 $f(x)=|x|$ 连续。
+\end{exercise}
+\begin{exercise}
+构造一个定义域为 $\mathbb R$ 的函数，使它在除 0 和 2 以外的所有实数处连续。
+\end{exercise}
+\begin{exercise}
+证明：如果 $f$ 和 $g$ 都在 $a$ 处连续，则 $fg$ 也在 $a$ 处连续。$f/g$ 的情形如何？
+\end{exercise}
+\begin{exercise}
+证明：如果 $f$ 在 $[a,b]$ 上连续，那么 $f$ 在 $[a,b]$ 上能取到最小值。
+\end{exercise}
+\begin{exercise}*
+设 $f$ 在 $[a,b]$ 上连续，且 $f([a,b])\subseteq\mathbb Q$。关于 $f$ 能得出什么结论？\CalculusHints{227}
+\end{exercise}
+\begin{exercise}*
+按以下步骤证明正弦和余弦连续：
+\begin{problemparts}
+\item 利用 $\lim_{x\to0}\frac{\sin x}{x}=1$，证明 $\sin x$ 在 $x=0$ 处连续。\CalculusHints{90}
+\item 利用 $\sin^2x+\cos^2x=1$ 和 (a) 的结果，证明 $\cos x$ 在 $x=0$ 处连续。\CalculusHints{26, 295}
+\item 用两角和公式证明以下两个等式，从而证明正弦和余弦连续：
+\[
+  \lim_{h\to0}\sin(x+h)=\sin(x)\quad\text{且}\quad
+  \lim_{h\to0}\cos(x+h)=\cos(x).
+\]
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+证明每个奇数次多项式至少有一个实根。对于偶数次多项式，有类似结论吗？\CalculusHints{65}
+\end{exercise}
+
+\begin{sidenote}
+\textbf{代数基本定理}断言，一个 $n$ 次多项式至多有 $n$ 个实根。这并不很难证明，试着自己证一证！代数基本定理的更一般的表述是，一个 $n$ 次多项式恰有 $n$ 个复根（按重数计）。不过，证明这个结论就相当难了。
+\end{sidenote}

@@ -1,0 +1,35 @@
+% 原书印刷第 49–50 页（PDF 第 62–63 页）。
+\newcommand\CalculusFloorPlot{%
+  \AlgebraFitPlot{.92\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=.6cm,y=.65cm]
+      \CalculusAxes{-3.22}{3.55}{-3.13}{3.55}
+      \foreach \x in {-3,...,2}{
+        \draw (\x,\x)--({\x+1},\x);
+        \fill (\x,\x) circle[radius=1.5pt];
+        \filldraw[fill=white] ({\x+1},\x) circle[radius=1.6pt];
+      }
+      \fill (3,3) circle[radius=1.5pt];
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusValueDiagram[2]{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=.9cm,y=.6cm]
+      \CalculusAxes{-1.30}{3.65}{-.72}{4.55}
+      \draw[dashed] (0,#1)--(2.57,#1) node[right,inner sep=2pt] {$y=#1$};
+      #2
+      \fill (0,0) circle[radius=1.4pt] node[above left,inner sep=1pt] {$(0,0)$};
+      \fill (2,3) circle[radius=1.4pt] node[above right,inner sep=1pt] {$(2,3)$};
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusValueCurve[1]{%
+  \CalculusValueDiagram{#1}{%
+    \draw (0,0)..controls(.73,1.32)and(1.35,-1.05)..(2,3);}%
+}
+\newcommand\CalculusValueJump{%
+  \CalculusValueDiagram{1}{%
+    \draw (0,0)--(1,0) (1,3)--(2,3);
+    \fill (1,0) circle[radius=1.4pt];
+    \filldraw[fill=white] (1,3) circle[radius=1.6pt];}%
+}

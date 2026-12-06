@@ -1,0 +1,80 @@
+% Printed pages 53–54 (source PDF pages 66 and 69; page 67 is another scan of printed page 54).
+\ReviewProblems
+\phantomsection\addcontentsline{toc}{section}{\AlgebraReviewLabel}
+\begin{chapterproblem}
+Use the $\delta$-$\epsilon$ definition of limit to prove that $\lim_{x\to2}x^3=8$.
+\end{chapterproblem}
+\begin{chapterproblem}
+Compute the following:
+\begin{tasks}(3)
+\task $\displaystyle\lim_{x\to1}\frac{x^3-1}{x-1}$
+\task $\displaystyle\lim_{x\to0}\frac{(x+2)^2-4}{x}$
+\task $\displaystyle\lim_{x\to1}\frac{1-\sqrt{x}}{1-x}$
+\task $\displaystyle\lim_{x\to0}\sqrt{x^2}$
+\task $\displaystyle\lim_{x\to1^+}(x-\lfloor x\rfloor)$
+\task $\displaystyle\lim_{x\to1^-}(x-\lfloor x\rfloor)$
+\end{tasks}
+\end{chapterproblem}
+\begin{chapterproblem}
+Find an example of a function $f(x)$ with domain $\mathbb R$ for which $\lim_{x\to0^+}f(x)$ exists but $\lim_{x\to0^-}f(x)$ does not exist.
+\end{chapterproblem}
+\begin{chapterproblem}
+Suppose that $f$ has domain $\mathbb R$ and is continuous. Prove or disprove: if the range of $f$ contains both positive and negative numbers, then it must contain 0.
+\end{chapterproblem}
+\begin{chapterproblem}
+Find a function $f$ with domain $\mathbb R$ that is continuous on all of $\mathbb R$ except $-1$, 0, and 1.
+\end{chapterproblem}
+\begin{chapterproblem}
+\begin{problemparts}
+\item Let $f$ be a function such that $\lim_{x\to0}f(x)=L$. Prove that $\lim_{x\to0}f(cx)=L$ for any nonzero constant $c$.
+\item Use part (a) to compute $\displaystyle\lim_{x\to0}\frac{\sin ax}{x}$, where $a$ is a nonzero real number.
+\item Use part (b) to compute $\displaystyle\lim_{x\to0}\frac{\sin ax}{\sin bx}$, where $a$ and $b$ are nonzero real numbers.
+\end{problemparts}
+\end{chapterproblem}
+\begin{chapterproblem}
+Show that $f$ is continuous if and only if for all $a\in\Dom(f)$ and all $\epsilon>0$, there exists $\delta>0$ such that
+\[ |x-a|<\delta \quad\Longrightarrow\quad |f(x)-f(a)|<\epsilon. \]
+\end{chapterproblem}
+
+\ChallengeProblems
+\phantomsection\addcontentsline{toc}{section}{\AlgebraChallengeLabel}
+\begin{chapterproblem}
+Suppose $f$ is a function with domain $\mathbb R$ such that $|f(x)|\le|x|$ for all $x\in\mathbb R$. Prove that $f$ is continuous at 0.
+\end{chapterproblem}
+\begin{chapterproblem}
+Suppose we define $f(x)=\dfrac{\sin(x)}{x}$, but where $x$ is in \emph{degrees}, not radians. Find $\lim_{x\to0}f(x)$.
+\end{chapterproblem}
+\begin{chapterproblem}
+\begin{problemparts}
+\item Assume that $\lim_{x\to0}f(x)=L$. Prove that $\lim_{x\to0}f(x^3)=L$.
+\item Find an example where $\lim_{x\to0}f(x^2)$ exists but $\lim_{x\to0}f(x)$ does not exist.
+\end{problemparts}
+\end{chapterproblem}
+\begin{chapterproblem}
+Suppose that $f$ is a continuous function.
+\begin{problemparts}
+\item Show that if $I$ is an interval with $I\subseteq\Dom(f)$, then $f(I)$ is an interval.
+\item Show that if $I$ is a closed interval with $I\subseteq\Dom(f)$, then $f(I)$ is a closed interval.
+\item Find examples of noncontinuous functions such that (a) and (b) are not true.
+\end{problemparts}
+\end{chapterproblem}
+\begin{chapterproblem}
+Let $f$ be a continuous function with domain $[0,1]$ and range $[0,1]$. Prove that $f$ must have a \textbf{fixed point}: that is, there exists some $a\in[0,1]$ such that $f(a)=a$. Is the result still true if the domain and range are $(0,1)$? \CalculusHints{278}
+\end{chapterproblem}
+\begin{chapterproblem}*
+Let $f$ and $g$ be functions with domain $\mathbb R$. Suppose
+\[
+  \lim_{x\to a} f(x)=b\quad\text{and}\quad\lim_{x\to b}g(x)=c.
+\]
+Prove or disprove that we must have $\lim_{x\to a}(g\circ f)(x)=c$. (If true, explain why, with a rigorous proof if possible; if false, give an example.) \CalculusHints{23, 170}
+\end{chapterproblem}
+\begin{chapterproblem}*
+Consider the function
+\[
+  f(x)=\begin{cases}
+    0 & \text{if }x\notin\mathbb Q,\\
+    \frac1q & \text{if }x=\frac pq\in\mathbb Q,\ \text{with }p,q\in\mathbb Z,\ q>0,\text{ and }p,q\text{ relatively prime}.
+  \end{cases}
+\]
+Show that $f$ is continuous at every irrational point and discontinuous at every rational point in $\mathbb R$. \CalculusHints{163, 185}
+\end{chapterproblem}

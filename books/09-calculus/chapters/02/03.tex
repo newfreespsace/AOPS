@@ -1,0 +1,60 @@
+% 2.A 节。原书印刷第 54–55 页（PDF 第 69–70 页；第 67–68 页为重复扫描）。
+\label{sec:c02-a}
+
+我们来证明闭区间上连续函数的两个重要结论。它们的证明都颇为繁复。
+
+\begin{important}
+\textbf{介值定理}：设 $f$ 是定义在区间 $[a,b]$ 上的连续实值函数，且 $f(a)\ne f(b)$。若实数 $y$ 介于 $f(a)$ 与 $f(b)$ 之间，则存在 $c\in(a,b)$，使 $f(c)=y$。
+\end{important}
+
+我们证明 $f(a)<f(b)$ 时的情形。（$f(a)>f(b)$ 时的证明几乎一样。）
+
+给定 $y$，满足 $f(a)<y<f(b)$。我们要找一个 $c\in(a,b)$，使 $f(c)=y$。定义
+\[ U=\{x\in[a,b]\mid f(x)\le y\}. \]
+换言之，$U$ 是 $[a,b]$ 中被 $f$ 映到小于或等于 $y$ 的值的那些点构成的集合。由于 $U$ 是 $\mathbb R$ 的非空有界子集（$a\in U$，故它非空），它有最小上界。令 $c=\sup U$，我们将证明 $f(c)=y$。
+
+首先证明 $c\ne a$。选取 $\epsilon$，使 $f(a)<y-\epsilon<y$。（例如，因为 $f(a)<y$，可以取 $\epsilon=(y-f(a))/2$。）由于 $f$ 在 $a$ 处连续，可以选取 $\delta>0$，使
+\[ 0<x-a<\delta \quad\Longrightarrow\quad |f(a)-f(x)|<\epsilon. \]
+于是 $f(x)<f(a)+\epsilon<y$，故 $x\in U$，从而 $[a,a+\delta)\subseteq U$。这意味着，任意上界都至少为 $a+\delta$，尤其是最小上界。具体地说，$c\ge a+\delta$，因而 $c>a$。
+
+接下来用类似的方法证明 $c\ne b$。选取 $\epsilon$，使 $y<y+\epsilon<f(b)$。（例如，因为 $y<f(b)$，可以取 $\epsilon=(f(b)-y)/2$。）由于 $f$ 在 $b$ 处连续，可以选取 $\delta>0$，使
+\[ 0<b-x<\delta \quad\Longrightarrow\quad |f(x)-f(b)|<\epsilon. \]
+于是 $f(x)>f(b)-\epsilon>y$，故 $x\notin U$，从而 $(b-\delta,b]\cap U=\varnothing$。这意味着 $b-\delta$ 是 $U$ 的一个上界，所以 $c<b$。
+
+回想一下，我们的目标是证明 $f(c)=y$，其中 $c=\sup U$。令 $z=f(c)$。下面说明 $z<y$ 和 $z>y$ 都会导出矛盾，从而证明 $z=y$。
+
+若 $f(c)=z<y$，任选 $\epsilon$ 使 $z<z+\epsilon<y$。因为 $f$ 连续，所以 $\lim_{x\to c}f(x)=z$，于是存在某个 $\delta$，使
+\[ 0<|x-c|<\delta \quad\Longrightarrow\quad |f(x)-z|<\epsilon. \]
+把满足上式的 $\delta$ 取得足够小，使 $c+\delta<b$。（前面已经证明 $c<b$，所以可以这样选。）任取实数 $c'$ 满足 $c<c'<c+\delta$。于是 $|f(c')-z|<\epsilon$，故 $f(c')<z+\epsilon<y$。这意味着 $c'\in U$，与 $c$ 是 $U$ 的上界矛盾。
+
+另一方面，若 $f(c)=z>y$，则任选 $\epsilon$ 使 $y<z-\epsilon<z$。因为 $f$ 连续，所以 $\lim_{x\to c}f(x)=z$，于是存在某个 $\delta$，使
+\[ 0<|x-c|<\delta \quad\Longrightarrow\quad |f(x)-z|<\epsilon. \]
+把 $\delta$ 取得足够小，使 $a<c-\delta$，再任取实数 $c'$ 满足 $c-\delta<c'<c$。于是 $|f(c')-z|<\epsilon$，故 $f(c')>z-\epsilon>y$。但这样一来，$c'$ 也是 $U$ 的上界，与 $c$ 是最小上界矛盾。
+
+所以必有 $f(c)=y$，定理得证。
+
+\begin{important}
+\textbf{有界性定理}：设 $f$ 在闭区间 $[a,b]$ 上连续。则存在某个 $M\in\mathbb R$，使下列条件成立：对所有 $c\in[a,b]$，都有 $f(c)\le M$。（也就是说，$M$ 是 $f$ 在区间 $[a,b]$ 上的一个上界。）
+\end{important}
+
+我们试着找出 $f$ 最早可能从哪里开始变得无界。具体来说，从 $x=a$ 出发，慢慢向右移动，看看究竟在哪里函数可能变得无界。
+
+显然，$f$ 在区间 $[a,a]$ 上有界（这个区间只有点 $a$），因为 $f(a)$ 是一个上界。接着向右移动，记录函数在哪些范围上仍有界。具体来说，令
+\[ D=\{x\in[a,b]\mid f([a,x])\text{ 有界}\}. \]
+显然 $D$ 是有界集（它是 $[a,b]$ 的子集），由 $\mathbb R$ 的基本性质可知，$D$ 一定有最小上界。令 $d=\sup D$。注意，对于任意满足 $a\le c<d$ 的 $c$，集合 $f([a,c])$ 有界。
+
+首先证明 $d>a$。根据假设，$f$ 在 $a$ 处连续，因此对任意 $\epsilon>0$，都可以选取 $\delta>0$，使 $f((a,a+\delta))\subseteq(f(a)-\epsilon,f(a)+\epsilon)$。特别地，这意味着 $(a+\delta)\in D$，所以 $d\ge a+\delta>a$。
+
+\textit{译者注：若 $a=b$，定理显然成立。若 $a<b$，可先在定义域内选定一个邻域，再把它的半径减半作为 $\delta$，使上面的有界性估计也覆盖端点 $a+\delta$。加上 $f(a)$ 后即可推出 $a+\delta\in D$。}
+
+接下来考虑 $d\ne b$ 的可能性。因为 $f$ 在 $d$ 处连续，所以 $\lim_{x\to d}f(x)=f(d)$。因此，给定 $\epsilon>0$，可以找到 $\delta>0$，使
+\[ 0\le|x-d|<\delta \quad\Longrightarrow\quad |f(x)-f(d)|<\epsilon. \]
+把 $\delta$ 取得足够小，使 $(d-\delta,d+\delta)\subseteq(a,b)$。于是
+\[ f([a,d+\delta))=f([a,d-\delta])\cup f((d-\delta,d+\delta)). \]
+因为 $d-\delta<d$，右边第一项有界。第二项完全落在区间 $(f(d)-\epsilon,f(d)+\epsilon)$ 内，也有界。因此 $[a,d+\delta)\subseteq D$，这与 $d=\sup D$ 矛盾。
+
+这样就证明了 $d=b$。由于 $f$ 在 $b$ 处连续，所以 $\lim_{x\to b^-}f(x)=f(b)$。因此，给定 $\epsilon>0$，可以找到 $\delta>0$，使
+\[ 0\le b-x<\delta \quad\Longrightarrow\quad |f(x)-f(b)|<\epsilon. \]
+把 $\delta$ 取得足够小，使 $a<b-\delta$。于是
+\[ f([a,b])=f([a,b-\delta])\cup f((b-\delta,b]). \]
+由于 $\sup D=b$，右边第一个集合有界。第二个集合完全落在区间 $(f(b)-\epsilon,f(b)+\epsilon)$ 内，所以也有界。因此 $f([a,b])$ 有界，得证。

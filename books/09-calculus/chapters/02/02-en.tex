@@ -1,0 +1,194 @@
+% Printed pages 48–52 (source PDF pages 61–65), starting at Section 2.2.
+\input{figures/ch02/continuity}
+
+Intuitively, a function is \textbf{continuous} if its graph can be drawn without lifting your pen from the paper. What this means is that the graph has no holes or jumps. Naturally, in order to rigorously use the notion of continuity, we’ll need a more precise definition than “no holes or jumps.” At first, it seems somewhat tricky to state exactly what “no holes or jumps” means. But it’s actually pretty easy: we use limits. Continuity means that if the graph of a function approaches a point, then the graph actually hits that point; it doesn’t skip it or jump away at the last minute.
+
+\begin{definitions}
+Let $f$ be a real-valued function. We say that $f$ is \textbf{continuous at a point} $a\in\Dom(f)$ if
+\[ \lim_{x\to a} f(x)=f(a). \]
+If $f$ is continuous at every point in its domain, we say that $f$ is \textbf{continuous everywhere} (or simply $f$ is \textbf{continuous}).
+\end{definitions}
+
+However, we need to modify this definition slightly if $a$ is on the boundary of $\Dom(f)$. In this case, instead of the limit, we only need use a suitable one-sided limit. For instance, if $\Dom(f)=[a,b]$, then we say that $f$ is continuous at $a$ if $\lim_{x\to a^+} f(x)=f(a)$---since the function isn’t defined to the left of $a$, we just use the one-sided limit as $f$ approaches $a$ from the right. Similarly, we say that $f$ is continuous at $b$ if $\lim_{x\to b^-} f(x)=f(b)$, since we only care what happens as $f$ approaches $b$ from the left.
+
+We’ll start with some simple examples to show that continuity is not quite as mysterious as it may seem.
+
+\begin{problem}{c02-11}
+\begin{problemparts}
+\item Prove that $f(x)=c$, where $c\in\mathbb R$ is a constant, is continuous.
+\item Prove that $f(x)=x$ is continuous.
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-11}
+\leavevmode
+\begin{problemparts}
+\item Let $a\in\mathbb R$. We wish to show that $\lim_{x\to a}f(x)=f(a)=c$. So, using the definition of limit, we let $\epsilon>0$ be given. We need to choose $\delta$ so that
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-f(a)|<\epsilon. \]
+But since $f(x)=f(a)=c$ for all $x$, the inequality on the right is just $0<\epsilon$, which is true for \emph{any} value of $\delta$. So the constant function is continuous.
+\item Let $a\in\mathbb R$. We wish to show that $\lim_{x\to a}f(x)=f(a)=a$. Again, we let $\epsilon>0$ be given, and we need to choose $\delta>0$ so that
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-f(a)|<\epsilon. \]
+But the inequality on the right is just $|x-a|<\epsilon$, so choosing $\delta=\epsilon$ does the trick. Thus $\lim_{x\to a} f(x)=a$ and the function is continuous.\qedhere
+\end{problemparts}
+\end{solution}
+
+One thing to note about continuity is that it is a \textbf{local} property. What this means is that, for any $a\in\mathbb R$, if two functions $f$ and $g$ are equal on an open interval containing $a$, then either both $f$ and $g$ are continuous at $a$ or both are discontinuous at $a$. This is because they have the same value at $a$ and the same limit at $a$ (if these exist). If $I$ is an interval, we write $f|_I=g|_I$ to mean that $f$ and $g$ agree on $I$; that is, $f(x)=g(x)$ for all $x\in I$. (The notation $f|_I$ is read “$f$ restricted to $I$.”)
+
+This localness property saves us some time when dealing with some more complicated functions, as in the next problem.
+
+\begin{problem}{c02-12}
+Consider the function $f(x)=\lfloor x\rfloor$, where $\lfloor x\rfloor$ is the greatest integer less than or equal to $x$. At what points is $f$ continuous?
+\end{problem}
+\begin{solution}{c02-12}
+\leavevmode\par\nobreak
+\CalculusBeside{%
+The graph of $y=\lfloor x\rfloor$ is shown at right. Just by observing the graph, we see that it “jumps” at every integer, so we suspect that the function is continuous at all non-integer values and discontinuous at the integers. Let’s try to prove this.
+
+If $a\in\mathbb R$ is not an integer, then the function $f(x)=\lfloor x\rfloor$ equals the constant function $g(x)=\lfloor a\rfloor$ on a sufficiently small open interval centered at $a$. Since $g$ is continuous at $a$ (because it is a constant function), so is $f$.
+}{\CalculusFloorPlot}
+
+On the other hand, if $a\in\mathbb Z$, then $f(a)=a$, but the limit of $f(x)$ as $x$ approaches $a$ does not exist, since
+\[
+  \lim_{x\to a^-}f(x)=a-1\quad\text{but}\quad \lim_{x\to a^+}f(x)=a.
+\]
+Since the two one-sided limits are not equal, the limit cannot exist.\qedhere
+\end{solution}
+
+Next, let’s state an important basic observation about continuous functions:
+
+\begin{important}
+Suppose that $f$ and $g$ are continuous at $a$, and $c\in\mathbb R$. Then $f+g$, $fg$, and $cf$ are all continuous at $a$. Further, if $g(a)\ne0$, then $f/g$ is continuous at $a$.
+\end{important}
+
+All of these facts follow from the equivalent facts for limits. For instance, if $f$ and $g$ are continuous at $a$, then
+\[
+  \lim_{x\to a}(f+g)(x)=\left(\lim_{x\to a}f(x)\right)
+    +\left(\lim_{x\to a}g(x)\right)=f(a)+g(a)=(f+g)(a),
+\]
+so $f+g$ is continuous at $a$. In particular, this means that, in light of Problem~\ref{prob:c02-11}, all polynomial functions are continuous on all of $\mathbb R$, and all rational functions (quotients of polynomials) are continuous at all points in their domains. It is also true, but harder to prove, that the trigonometric, exponential, and natural logarithm functions are continuous. (We will prove that sine and cosine are continuous as an exercise.)
+
+The most important feature of a continuous function is the property explored in the following problem:
+
+\begin{problem}{c02-13}
+Suppose that $f$ is continuous on all of $\mathbb R$ and that $f(0)=0$ and $f(2)=3$.
+\begin{problemparts}
+\item Must there be a point $c\in(0,2)$ such that $f(c)=1$? Explain briefly why or why not (don’t expect to be able to prove this rigorously).
+\item Must there be a point $c\in(0,2)$ such that $f(c)=4$? Explain briefly why or why not.
+\item As generally as you can, describe $f([0,2])$.
+\item Why is the assumption that $f$ is continuous necessary?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c02-13}
+\leavevmode
+\begin{problemparts}
+\item \CalculusBeside{%
+At right we sketch the graph of a continuous function $f$ that contains the points $(0,0)$ and $(2,3)$. The line $y=1$ is dashed horizontally. We can see, intuitively, that there’s no way for the graph to go from $(0,0)$ to $(2,3)$ without crossing the line $y=1$ at least once. At a point $(c,1)$ where the graph crosses that line, we have $f(c)=1$.
+
+Of course, this is not a rigorous proof, but we’ll get to that in a moment.
+}{\CalculusValueCurve{1}}
+\item \CalculusBeside{%
+We can do the same sketch as in part (a), but with the line $y=4$ dashed horizontally. Now it’s clear that we can draw a graph from $(0,0)$ to $(2,3)$ without hitting $y=4$. Indeed, the most simple example is where $f(x)=\frac32 x$; in this case, the graph is a straight line and does not intersect $y=4$ at a point with $x\in(0,2)$.
+}{\CalculusValueCurve{4}}
+\item The only thing that was special about the value of $f(c)$ in part (a) was that it was between 0 and 3. In other words, if $0\le y\le3$, we know (via the same reasoning as in part (a)) that there is some value of $c$ such that $f(c)=y$. This, combined with the values of $f$ at the endpoints 0 and 2, gives us $[0,3]\subseteq f([0,2])$. Of course, it’s possible that $f([0,2])$ might be strictly larger that $[0,3]$. In fact, the most general thing that we can say is that $f([0,2])$ is a \emph{closed interval} that contains $[0,3]$, but the proof is rather technical and we will get to it a bit later.
+\item \CalculusBeside{%
+If $f$ is not continuous, as in the picture at right, then $f$ can have all sorts of gaps and jumps, and there’s no guarantee that any particular value will be in the range. To take an extreme example, we might have
+\[
+  f(x)=\begin{cases}
+    0 & \text{if }x\le1,\\
+    3 & \text{if }x>1.
+  \end{cases}
+\]
+}{\CalculusValueJump}
+Note that this function (shown at right) is discontinuous only at a single point, $x=1$, but that $f([0,2])$ only contains the two points 0 and 3; that is, $f([0,2])=\{0,3\}$.\qedhere
+\end{problemparts}
+\end{solution}
+
+As we saw in our exploration of Problem~\ref{prob:c02-13}, the key feature of a continuous function is that it doesn’t skip any points. This is more formally stated as:
+
+\begin{important}
+The \textbf{Intermediate Value Theorem}: If $f$ is a continuous, real-valued function defined on an interval $[a,b]$, with $f(a)\ne f(b)$, and $y$ is a real number between $f(a)$ and $f(b)$, then there exists some $c\in(a,b)$ such that $f(c)=y$.
+\end{important}
+
+Intuitively, the Intermediate Value Theorem means that every real number between $f(a)$ and $f(b)$ (so-called “intermediate values”) must be the image of some real number between $a$ and $b$. In other words, $f$ can’t “skip” any values. As we saw in Problem~\ref{prob:c02-13}(d), it is vital that $f$ be continuous in order to apply the Intermediate Value Theorem.
+
+We will defer the proof of the Intermediate Value Theorem to Section~\IfRefUndefinedExpandable{sec:c02-a}{2.A}{\ref{sec:c02-a}}. It is possibly the most technically difficult proof of all of the calculus topics that we will study in this book.
+
+There is another result that is closely related to the Intermediate Value Theorem, but to prove it, we first must establish the following theorem, which is interesting in its own right. This result states that continuous functions are bounded on closed intervals.
+
+\begin{important}
+The \textbf{Boundedness Theorem}: Suppose $f$ is continuous on a closed interval $[a,b]$. Then there exists some value $M\in\mathbb R$ such that $f(c)\le M$ for all $c\in[a,b]$. (That is, $M$ is an upper bound for $f$ on the interval $[a,b]$.)
+\end{important}
+
+\begin{warning}
+This result is not true for \emph{open} intervals $(a,b)$. For example, consider the function $f(x)=\frac1x$ on the interval $(0,1)$. This function is continuous on $(0,1)$ but gets arbitrarily large as $x$ is close to 0, and thus does not have a maximum on $(0,1)$.
+\end{warning}
+
+We can intuitively see why the Boundedness Theorem must be true: if we try to draw a graph in which $f$ is continuous yet grows without bound in $[a,b]$, starting at $x=a$, then we can’t “go off to infinity” and yet still reach $x=b$. Of course, this is hardly a convincing argument. Unfortunately, the proof is quite technical, and we will defer it to Section~\IfRefUndefinedExpandable{sec:c02-a}{2.A}{\ref{sec:c02-a}} as well.
+
+\begin{concept}
+Understanding (in a general sense) \emph{why} the Intermediate Value Theorem and the Boundedness Theorem are natural consequences of continuity is vastly more important for calculus than learning the nuts and bolts of the proofs. So you should not worry if you skip Section~\IfRefUndefinedExpandable{sec:c02-a}{2.A}{\ref{sec:c02-a}} or if you don’t really follow all the details in that section. This is a part of calculus where seeing “the big picture” is a lot more important than worrying about all the gory details.
+\end{concept}
+
+The Boundedness Theorem allows us to prove the following important fact about continuous functions on closed intervals:
+
+\begin{problem}{c02-14}
+The \textbf{Extreme Value Theorem}: Suppose $f$ is continuous on a closed interval $[a,b]$. Show that $f$ attains a maximum on $[a,b]$; that is, there exists a real number $c\in[a,b]$ such that $f(c)\ge f(x)$ for any $x\in[a,b]$.
+\end{problem}
+\begin{solution}{c02-14}
+{\setlength{\emergencystretch}{1em}%
+By the Boundedness Theorem, we know that $f([a,b])$ has an upper bound, and thus, by the completeness property of $\mathbb R$, it has a least upper bound. Call this least upper bound $M$. We need to show that $M$ is the image of some point $c\in[a,b]$. We will prove this by contradiction, so assume that $M$ is not in the image of $f([a,b])$. Then the function $g(x)=M-f(x)$ is continuous and strictly positive on all of $[a,b]$. But more than that: because $M$ is the \emph{least} upper bound, we know that $g^{-1}((0,\epsilon))\ne\varnothing$ for all $\epsilon>0$, because otherwise $M-\epsilon$ would be an upper bound for $f([a,b])$.\par}
+
+Since $g(x)\ne0$ on $[a,b]$, the function $h(x)=1/g(x)$ is a continuous function on $[a,b]$. However, $h(x)$ is unbounded, since for all $\epsilon>0$, there is some $x$ such that $g(x)<\epsilon$, and hence $\frac1\epsilon$ is not an upper bound for $h$. But the unboundedness of $h$ contradicts the Boundedness Theorem. Therefore, $M$ must be in $f([a,b])$, as desired.\qedhere
+\end{solution}
+
+Naturally, the Boundedness Theorem and the Extreme Value Theorem work just as well for lower bounds and minimums---we can simply replace $f$ with $-f$, since a lower bound for $f$ is $-1$ times an upper bound of $-f$, and vice versa.
+
+\begin{sidenote}
+It’s possible to construct a function that’s not continuous anywhere on its domain. For example, consider the function
+\[
+  f(x)=\begin{cases}
+    1 & \text{if }x\in\mathbb Q,\\
+    0 & \text{if }x\notin\mathbb Q.
+  \end{cases}
+\]
+Since the value of the function changes “infinitely frequently” between 0 and 1, we suspect that the function does not have any limits. Indeed, for a limit at a point $a$ to exist, then for any $\epsilon>0$ we must be able to find $\delta>0$ such that
+\[ 0<|x-a|<\delta \quad\Longrightarrow\quad |f(x)-L|<\epsilon. \]
+But no matter how small we choose $\delta$, there will be both rational and irrational values of $x$ such that $|x-a|<\delta$. Thus, we must simultaneously satisfy
+\[ |0-L|<\epsilon\quad\text{and}\quad |1-L|<\epsilon. \]
+Adding these means $1<2\epsilon$, so if $\epsilon<\frac12$, we cannot possibly satisfy these inequalities simultaneously. Therefore, $\lim_{x\to a}f(x)$ does not exist at any $a\in\mathbb R$, and hence $f$ is discontinuous at all points of $\mathbb R$.
+\end{sidenote}
+
+\Exercises
+\begin{exercise}
+Show that $f(x)=|x|$ is continuous.
+\end{exercise}
+\begin{exercise}
+Construct a function with domain $\mathbb R$ that is continuous at all points in $\mathbb R$ except 0 and 2.
+\end{exercise}
+\begin{exercise}
+Prove that if $f$ and $g$ are continuous at $a$, then so is $fg$. What about $f/g$?
+\end{exercise}
+\begin{exercise}
+Show that if $f$ is continuous on $[a,b]$, then $f$ attains a minimum on $[a,b]$.
+\end{exercise}
+\begin{exercise}*
+Suppose that $f$ is continuous on $[a,b]$ and $f([a,b])\subseteq\mathbb Q$. What can we conclude about $f$? \CalculusHints{227}
+\end{exercise}
+\begin{exercise}*
+We prove that sine and cosine are continuous as follows:
+\begin{problemparts}
+\item Use the fact that $\lim_{x\to0}\frac{\sin x}{x}=1$ to show that $\sin x$ is continuous at $x=0$. \CalculusHints{90}
+\item Use the fact that $\sin^2x+\cos^2x=1$ and part (a) to show that $\cos x$ is continuous at $x=0$. \CalculusHints{26, 295}
+\item Use the angle-addition formulas to show that sine and cosine are continuous, by showing that
+\[
+  \lim_{h\to0}\sin(x+h)=\sin(x)\quad\text{and}\quad
+  \lim_{h\to0}\cos(x+h)=\cos(x).
+\]
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+Show that every polynomial of odd degree has at least one real root. Is there an analogous statement for polynomials of even degree? \CalculusHints{65}
+\end{exercise}
+
+\begin{sidenote}
+The \textbf{Fundamental Theorem of Algebra} states that a polynomial of degree $n$ has at most $n$ real roots. This is not that hard to prove---try to prove it yourself! The more general version of the Fundamental Theorem of Algebra states that a polynomial of degree $n$ has exactly $n$ complex roots, counting multiplicity. However, this is quite difficult to prove.
+\end{sidenote}
