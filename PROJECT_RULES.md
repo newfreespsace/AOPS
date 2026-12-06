@@ -73,7 +73,7 @@ python3 scripts/build_english_excerpt.py
 
 ## 双语构建和发布
 
-- 本地和 GitHub Actions 使用 `scripts/build_pdfs.py` 自动发现并构建 `books/` 下的书册。新增书册随两版入口 `main.tex` 和 `main-en.tex` 一起加入构建，分别生成 `build/main.pdf` 与 `build/main-en.pdf`。第 05 册现有的中文入口可继续单独发布，加入英文入口后也按双语流程发布。中文版可用章、节预览任务，英文版可从 `main-en.tex` 编译查看。
+- 本地和 GitHub Actions 使用 `scripts/build_pdfs.py` 自动发现并构建 `books/` 下的书册。新增书册随两版入口 `main.tex` 和 `main-en.tex` 一起加入构建，分别生成 `build/main.pdf` 与 `build/main-en.pdf`。第 05 册现有的中文入口可继续单独发布，加入英文入口后也按双语流程发布。中英文可分别预览小节、章末和整章，操作见 `README.md`。
 - GitHub Release 以同一提交构建两个版本，同一版本标签同时发布。中文版沿用 `<书册目录名>.pdf`，英文版用 `<书册目录名>-en.pdf`。任一版本编译失败、缺少产物或两版的正文覆盖范围不一致时，该批次停止发布。
 - GitHub Pages 使用与 Release 相同的 PDF 产物。书目按册展示，在同一书目下提供已发布的语言入口「中文版」和「English」。中文 PDF 沿用现有访问地址。构建命令、输出和阅读地址见 `README.md`。
 

@@ -5,8 +5,8 @@ from pathlib import Path
 import re
 
 
-def start_page(book, destination):
-    toc = book / "build" / "main.toc"
+def start_page(book, edition, destination):
+    toc = book / "build" / f"main{edition}.toc"
     try:
         contents = toc.read_text(encoding="utf-8")
     except FileNotFoundError:
@@ -18,9 +18,9 @@ def start_page(book, destination):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="用项目模板编译单章或单节预览。")
-    parser.add_argument("source", type=Path, help="章目录、节文件或本章插图文件")
-    parser.add_argument("--section", action="store_true", help="仅预览选中的编号节文件")
+    parser = argparse.ArgumentParser(description="用项目模板编译整章、小节或章末预览。")
+    parser.add_argument("source", type=Path, help="章目录、节文件、章末文件或本章插图文件")
+    parser.add_argument("--section", action="store_true", help="仅预览选中的小节或章末题组")
     parser.add_argument("--watch", action="store_true", help="打开 PDF 并在预览依赖变化时重新编译")
     args = parser.parse_args()
 
@@ -36,26 +36,40 @@ def main():
 
     book = books / match[1]
     chapter = match[2]
-    chapter_file = f"chapters/{chapter}/chapter"
+    target = source.relative_to(match[1])
+    chapter_dir = f"chapters/{chapter}"
+    english = target.parent.as_posix() == chapter_dir and target.name.endswith("-en.tex")
+    edition = "-en" if english else ""
+    chapter_file = f"{chapter_dir}/chapter{edition}"
     if int(chapter) == 0 or not (book / f"{chapter_file}.tex").is_file():
         parser.error(f"找不到第 {chapter} 章的编译入口。")
 
     number = int(chapter)
-    output = Path("build") / "preview" / chapter
+    output = Path("build") / f"preview{edition}" / chapter
     destination = f"chapter.{number}"
     label = f"第 {chapter} 章"
-    section_setup = ""
+    preview_setup = ""
+    book_references = ""
     if args.section:
-        section_source = source.relative_to(match[1])
-        section_match = re.fullmatch(rf"chapters/{chapter}/([0-9]{{2}})\.tex", section_source.as_posix())
-        if not section_match or section_match[1] == "00":
-            parser.error("单节预览需要选择 chapters/NN/SS.tex 中的编号节文件。")
-        section = section_match[1]
-        output /= section
-        destination = f"section.{number}.{int(section)}"
-        label = f"第 {number}.{int(section)} 节"
-        section_setup = rf"""\def\PreviewChapterDir{{chapters/{chapter}}}
-\def\PreviewSectionFile{{{section_source.with_suffix('').as_posix()}}}
+        target_match = re.fullmatch(rf"{chapter_dir}/([0-9]{{2}}|chapter-end){edition}\.tex", target.as_posix())
+        if not target_match or target_match[1] == "00" or not (book / target).is_file():
+            parser.error("请选择 chapters/NN/ 下的编号节文件或章末文件（chapter-end.tex 或 chapter-end-en.tex）。")
+        part = target_match[1]
+        output /= part
+        if part == "chapter-end":
+            destination = None
+            label = f"第 {number} 章章末题组"
+            book_references = rf"""\IfFileExists{{build/main{edition}.aux}}{{%
+  \usepackage{{xr}}%
+  \externaldocument[preview-book-][nocite]{{build/main{edition}}}%
+}}{{}}
+"""
+        else:
+            destination = f"section.{number}.{int(part)}"
+            label = f"第 {number}.{int(part)} 节"
+        preview_setup = rf"""\def\PreviewChapterDir{{{chapter_dir}}}
+\def\PreviewEditionSuffix{{{edition}}}
+\def\PreviewSectionFile{{{target.with_suffix('').as_posix()}}}
 \input{{../../scripts/section-preview}}
 """
 
@@ -69,15 +83,15 @@ def main():
         except BlockingIOError:
             parser.exit(message=f"{label}已在预览中。\n")
 
-        page = start_page(book, destination)
+        page = start_page(book, edition, destination) if destination else 1
+        chapter_numbers = "" if english else "\\AlgebraChineseChapterNumbers\n"
         entry = build / "preview.tex"
         contents = rf"""\input{{../../shared/book-preamble}}
-\begin{{document}}
-\AlgebraChineseChapterNumbers
-\mainmatter
+{book_references}\begin{{document}}
+{chapter_numbers}\mainmatter
 \setcounter{{chapter}}{{{number - 1}}}
 \setcounter{{page}}{{{page}}}
-{section_setup}\input{{{chapter_file}}}
+{preview_setup}\input{{{chapter_file}}}
 \end{{document}}
 """
         if not entry.exists() or entry.read_text(encoding="utf-8") != contents:

@@ -40,15 +40,42 @@
       }
   }
 
+% Prefer local labels and show imported book references without links.
+\NewCommandCopy \SectionPreviewRef \ref
+\NewDocumentCommand \SectionPreviewChapterEndRef { s m }
+  {
+    \IfRefUndefinedExpandable{#2}
+      {
+        \IfRefUndefinedExpandable{preview-book-#2}
+          { \SectionPreviewRef*{#2} }
+          { \SectionPreviewRef*{preview-book-#2} }
+      }
+      {
+        \IfBooleanTF{#1}
+          { \SectionPreviewRef*{#2} }
+          { \SectionPreviewRef{#2} }
+      }
+  }
+
 % Keep the chapter driver's setup and figure definitions, and skip its prose inputs.
 \makeatletter
 \NewCommandCopy \SectionPreviewInput \@iinput
 \cs_set_protected:Npn \@iinput #1
   {
-    \str_if_eq:eeTF {#1} {\PreviewChapterDir/00-introduction}
+    \str_if_eq:eeTF {#1} {\PreviewChapterDir/00-introduction\PreviewEditionSuffix}
       { \__section_preview_count_problems:n {#1} }
       {
-        \str_if_eq:eeF {#1} {\PreviewChapterDir/chapter-end}
+        \str_if_eq:eeTF {#1} {\PreviewChapterDir/chapter-end\PreviewEditionSuffix}
+          {
+            \str_if_eq:eeT {#1} {\PreviewSectionFile}
+              {
+                \bool_gset_true:N \g__section_preview_found_bool
+                \group_begin:
+                  \cs_set_eq:NN \ref \SectionPreviewChapterEndRef
+                  \SectionPreviewInput{#1}
+                \group_end:
+              }
+          }
           { \SectionPreviewInput{#1} }
       }
   }
@@ -57,6 +84,6 @@
 \AtEndDocument
   {
     \bool_if:NF \g__section_preview_found_bool
-      { \PackageError{section-preview}{Section~\PreviewSectionFile~is~not~listed~in~chapter.tex}{} }
+      { \PackageError{section-preview}{Preview~file~\PreviewSectionFile~is~not~listed~in~chapter.tex}{} }
   }
 \ExplSyntaxOff

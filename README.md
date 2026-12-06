@@ -26,17 +26,18 @@ python3 scripts/build_english_excerpt.py
 
 输出为 [中文版 build/main.pdf](books/06-intermediate-algebra/build/main.pdf) 和 [英文版 build/main-en.pdf](books/06-intermediate-algebra/build/main-en.pdf)。编译直接读取 LaTeX 源码。
 
-## 预览当前中文节或章
+## 预览小节、章末或整章
 
-在 VS Code 打开 `chapters/NN/SS.tex` 节文件，运行默认构建任务 **预览当前节**（macOS 上按 `⇧⌘B`）。编译成功后，PDF 会在系统默认的阅读器中打开。任务运行期间，保存该节或它用到的插图会重新生成 PDF。切换预览时，先用 **Tasks: Terminate Task** 停止当前任务，再从新文件启动。需要看章导言、章末题组或整章时，通过 **Tasks: Run Task** 选择 **预览当前章**，也可从本章的 TikZ 源码启动该任务。
+在 VS Code 选中小节文件 `SS.tex` 或章末文件 `chapter-end.tex`，运行默认构建任务 **预览当前节或章末**（macOS 上按 `⇧⌘B`）。英文文件 `SS-en.tex` 和 `chapter-end-en.tex` 使用同一个快捷键。编译成功后，PDF 会在系统默认的阅读器中打开。任务运行期间，保存相关文件会重新生成 PDF。切换预览时，先用 **Tasks: Terminate Task** 停止当前任务，再从新文件启动。需要看章导言或整章时，通过 **Tasks: Run Task** 选择 **预览当前章**，也可从本章的 TikZ 源码启动中文版整章预览。
 
 也可以在项目根目录用 Python 3 编译一次。加 `--watch` 会打开 PDF 并持续编译。
 
 ```sh
 python3 scripts/preview_chapter.py --section books/06-intermediate-algebra/chapters/03/04.tex
+python3 scripts/preview_chapter.py --section books/06-intermediate-algebra/chapters/03/chapter-end.tex
 ```
 
-单节预览输出在本册的 `build/preview/03/04/preview.pdf`，沿用节标题、题号和插图。省略 `--section` 可编译整章，输出到 `build/preview/03/preview.pdf`。起始页取上次全册编译的目录页码，没有对应记录时从第 1 页开始。跨节引用和页间衔接用按章预览核对。全书目录、跨章引用和最终页码用本册 `main.tex` 核对，可在 VS Code 运行 **LaTeX Workshop: Build LaTeX project**，或使用上面的全册编译命令。
+中文单节预览输出在本册的 `build/preview/03/04/preview.pdf`，沿用节标题、题号和插图。章末预览输出到 `build/preview/03/chapter-end/preview.pdf`，接续章内题号，页码从第 1 页开始。章末引用前面小节的题目时，会读取对应语言上次全册编译的 `main.aux` 或 `main-en.aux`。省略 `--section` 可编译整章，输出到 `build/preview/03/preview.pdf`。英文版在对应的 `build/preview-en/` 下输出。整章和单节预览从上次全册编译的目录取起始页码，没有对应记录时从第 1 页开始。全书目录、跨章引用和最终页码以全册编译为准。
 
 ## 在 GitHub 编译和发布
 
