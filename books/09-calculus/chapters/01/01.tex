@@ -1,0 +1,225 @@
+% 原书印刷第 1–7 页（PDF 第 14–20 页），止于 1.2 节标题前。
+集合是构成数学的基本要素。像「点」或「数」等许多基本数学概念一样，集合很难精确定义。这里我们也不打算给出十分严格的定义。
+
+粗略地说，\textbf{集合}是一些对象汇集成的整体。对象可以是数、函数、其他集合，也可以是这些对象的任意组合，甚至可以一个对象都没有。集合中对象的次序无关紧要，重要的是集合里有哪些对象。集合可能只含有限个对象（愿意的话，可以把它们数完），这种集合叫作\textbf{有限集}。否则，就叫作\textbf{无限集}。集合中的对象叫作这个集合的\textbf{元素}，也称\textbf{成员}。
+
+描述集合有两种基本方法。第一种是列出它的元素。例如：
+\[ A=\{2,9,22\}. \]
+这个集合有三个元素，即 2、9 和 22。这往往是定义或描述集合最简单的办法。把元素写在花括号里，各元素之间用逗号隔开。正如上面所说，元素的次序无关紧要，所以 $A=\{9,22,2\}$ 与 $A=\{2,9,22\}$ 完全是同一个集合。另外，每个元素只能在集合中出现一次，所以例如 $B=\{3,6,3\}$ 不是合乎规范的集合写法（也可以把 $\{3,6,3\}$ 中的第二个「3」看作多余的，写成 $\{3,6,3\}=\{3,6\}$）。
+
+有时，集合很大，把元素一一列出并不现实。如果元素的排列规律很清楚，可以用省略号。例如，写出 $\{1,2,3,\ldots,99,100\}$ 时，我们大可放心地把它理解为前 100 个正整数组成的集合。
+
+如果集合是无限的，显然不可能把元素一一列完，因为这张清单会无限延续下去！不过，如果能看清哪些元素属于这个集合，就可以用省略号来列举元素。例如，全体正整数构成的集合可以写成 $\{1,2,3,\ldots\}$，因为规律很清楚。再如，无须进一步说明，我们也基本可以确定 $\{1,2,4,8,16,32,\ldots\}$ 是由所有为 2 的幂的正整数组成的集合。但要小心，只有在规律毫无歧义时才可以这样写。若把集合写成 $\{1,2,4,\ldots\}$，意思就相当含糊。它是 2 的所有非负整数次幂构成的集合，是所有不能被 3 整除的正整数组成的集合，还是某个我们没想到的集合？这完全看不出来，因此需要多列几个元素以明确规律，或者用文字描述这个集合。
+
+除了列出元素，另一种基本方法是给出一种性质，准确限定集合中的元素。例如：
+\[ B=\{x\mid x\text{ 是整数}\}. \]
+在这个例子里，集合 $B$ 由全体整数组成。有人用冒号（:）代替竖线。不论用哪个符号，都读作「满足」。例如，上面的集合 $B$ 读作「由满足 $x$ 是整数这一条件的所有 $x$ 构成的集合」。另一个常见的例子是实数轴上的区间，例如
+\[ \{x\mid x\text{ 是实数且 }2<x\le 3\} \]
+就是由所有大于 2 且小于或等于 3 的实数组成的区间。这种描述方法有一个很大的优点。即使不知道有哪些具体元素，也可以使用它。例如，
+\[ \{y\mid y\text{ 是实数且 }2y^4-y^3+6y^2-11y+12=0\} \]
+是完全有效的写法，即使我们乍看之下未必知道究竟哪些 $y$ 在集合里，甚至不知道集合中有没有元素。
+
+如果对象 $x$ 是 $S$ 的元素，就记作 $x\in S$。如果 $x$ 不是 $S$ 的元素，就记作 $x\notin S$。对任意对象 $x$ 和任意集合 $S$，要么 $x\in S$，要么 $x\notin S$，当然不可能两者同时成立。这正是集合的要义。集合由所有属于它的对象组成，其余对象都不属于它。
+
+有一个很特殊的集合叫作\textbf{空集}，记为 $\varnothing$。这个集合一个元素也没有。例如，
+\[ \{x\mid x\text{ 是实数且 }x^2<0\}=\varnothing, \]
+因为不存在平方小于 0 的实数。注意，对任意 $x$，都有 $x\notin\varnothing$。有时也把空集写成列举的形式：$\varnothing=\{\}$。当然，这是一个空清单，因为空集没有元素。
+
+如果 $S$ 是有限集，就用 $\#(S)$ 表示 $S$ 的元素个数，称 $\#(S)$ 为 $S$ 的\textbf{基数}。（注意，许多文献用 $|S|$ 代替 $\#(S)$。）例如，若 $S=\{2,4,9,11\}$，则 $\#(S)=4$，因为 $S$ 有四个元素。注意，$\#(\varnothing)=0$，因为 $\varnothing$ 没有元素。如果 $S$ 是无限集（如全体整数构成的集合），就必须借助所谓的\emph{超限基数}来定义 $\#(S)$，本书用不到它。
+
+如果集合 $A$ 的每个元素都是集合 $B$ 的元素，就称 $A$ 为 $B$ 的\textbf{子集}。可以把 $A$ 看作由 $B$ 的一些元素组成的较小集合。通俗地说，$A$ 位于 $B$「里面」。我们用 $A\subseteq B$ 表示。例如，
+\[ \{3,8,11\}\subseteq\{2,3,8,10,11,14,16\} \]
+以及
+\[ \{x\mid x\text{ 是偶整数}\}\subseteq\{x\mid x\text{ 是整数}\}. \]
+如果 $A$ 是 $B$ 的子集，也称 $B$ 为 $A$ 的\textbf{超集}。
+
+注意，按定义，每个集合都是自身的子集。有时需要一个记号，表示一个集合是另一个集合的\textbf{真子集}，也就是它是后者的子集，却与后者不相等。例如，$\{1,2,3\}$ 是 $\{1,2,3,4\}$ 的真子集。$\{1,2,3,4\}$ 虽然是 $\{1,2,3,4\}$ 的子集，却不是它的真子集。我们用 $A\subset B$ 表示 $A$ 是 $B$ 的真子集。（这与「小于」的记号 $<$ 和「小于或等于」的记号 $\le$ 很相似：$3<4$、$3\le 4$ 和 $4\le 4$ 都成立，但 $4\nless 4$。）换个角度看，$A\subset B$ 表示 $A$ 是 $B$ 的子集，并且 $B$ 中存在不属于 $A$ 的元素。例如，$\{1,2,3\}\subset\{1,2,3,4\}$，因为 4 不属于 $\{1,2,3\}$。
+
+\begin{warning}
+遗憾的是，这套记号并不统一。许多作者用 $A\subset B$ 表示 $A$ 是 $B$ 的任意子集，不要求是真子集。这些作者中，有些另用 $A\subsetneq B$ 或 $A\CalculusVariantSubset B$ 表示 $A$ 是 $B$ 的真子集。
+
+不过，本书始终用 $A\subseteq B$ 表示 $A$ 是 $B$ 的子集（可以相等），用 $A\subset B$ 表示 $A$ 是 $B$ 的真子集。
+\end{warning}
+
+\begin{warning}
+这些概念和记号有些容易混淆，需要稍加练习才能正确使用。例如，如果 $A=\{1,2,3\}$，就可以说 1 是 $A$ 的元素，$\{1\}$ 是 $A$ 的子集。用记号写就是
+\[ 1\in A\quad\text{且}\quad\{1\}\subseteq A. \]
+但说 $\{1\}$ 是 $A$ 的元素是\emph{错误}的。
+\end{warning}
+
+我们来做几道关于元素和子集的基础题。
+
+\begin{problem}{c01-01}
+考虑下列集合：
+\[ A=\{1,2,3,4,5\},\qquad B=\{2,3,4\},\qquad C=\{3,\{4,5\}\}. \]
+\begin{problemparts}
+\item 是否有 $A\subseteq A$？是否有 $A\subset A$？
+\item 是否有 $B\subseteq A$？是否有 $B\subset A$？
+\item 是否有 $C\subseteq A$？是否有 $C\subset A$？
+\item 是否有 $4\in B$？是否有 $4\in C$？
+\item 列出 $B$ 的所有子集。一共有多少个？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-01}
+\leavevmode
+\begin{problemparts}
+\item $A$ 的元素是 1、2、3、4 和 5。这些元素都是 $A$ 的元素，所以 $A\subseteq A$。然而 $A=A$，所以 $A$ 不是 $A$ 的真子集。因此 $A\not\subset A$。
+\item $B$ 的所有元素也都是 $A$ 的元素，所以 $B\subseteq A$。此外，$A$ 含有不属于 $B$ 的元素（即 1 和 5），所以 $B$ 是 $A$ 的真子集，即 $B\subset A$。
+\item $C$ 的一个元素是 $\{4,5\}$。它不是 $A$ 的元素（它是 $A$ 的子集，这是另一回事）。因此 $C\not\subseteq A$，同理 $C\not\subset A$。
+\item 4 是 $B$ 的元素，所以 $4\in B$。然而，4 不是 $C$ 的元素。$C$ 有两个元素，即数 3 和集合 $\{4,5\}$。因此 $4\notin C$。
+\item 列出 $B$ 的各个子集：
+\[ \varnothing,\ \{2\},\ \{3\},\ \{4\},\ \{2,3\},\ \{2,4\},\ \{3,4\},\ \{2,3,4\} \]
+（别忘了 $\varnothing$ 和 $B$ 本身都是 $B$ 的子集。下文的问题~\ref{prob:c01-02} 会再讲为什么 $\varnothing\subseteq B$。）因此，$B$ 有 8 个子集。\qedhere
+\end{problemparts}
+\end{solution}
+
+注意子集的几个性质：
+\begin{itemize}
+\item 每个集合都是自身的子集，即对任意集合 $A$，都有 $A\subseteq A$。
+\item 空集是任意集合的子集，即对任意集合 $A$，都有 $\varnothing\subseteq A$。
+\item 若两个集合 $A,B$ 满足 $A\subseteq B$ 且 $B\subseteq A$，则 $A=B$。事实上，证明 $A$ 与 $B$ 相等时，常用的就是这个方法：分别证明 $A\subseteq B$ 和 $B\subseteq A$。（注意与实数的类比：若 $x\le y$ 且 $y\le x$，则 $x=y$。）
+\item 对任意两个集合 $A$ 和 $B$，$A\subset B$ 与 $B\subset A$ 不可能同时成立。（也可以类比实数：$x<y$ 和 $y<x$ 不可能同时成立。）
+\end{itemize}
+
+下面我们解释其中一个性质，其余的留给你在练习中解释。
+
+\begin{problem}{c01-02}
+证明空集是任意集合的子集。
+\end{problem}
+\begin{solution}{c01-02}
+按子集的定义，如果 $\varnothing$ 的每个元素都是 $A$ 的元素，就有 $\varnothing\subseteq A$。但 $\varnothing$ 没有元素，因此它的每个元素都在 $A$ 中这句话是真的，从而 $\varnothing\subseteq A$。这也许有些奇怪，但可以这样想：只要你能给我一个 $\varnothing$ 的元素，我就能证明它属于 $A$。我敢这样说，因为我知道你拿不出这样的元素。
+
+很多人觉得上面的论证不好理解，还可以换个角度想。$\varnothing$ \emph{不是} $A$ 的子集，当且仅当存在某个 $x\in\varnothing$，使得 $x\notin A$。但这样的 $x$ 根本不可能存在，因为 $\varnothing$ 没有元素！所以，$\varnothing\not\subseteq A$ \emph{不}成立，因此 $\varnothing\subseteq A$。（尽管这一段用了双重否定，很多人还是觉得它比上一段更容易理解。）\qedhere
+\end{solution}
+
+\begin{sidenote}
+空集是个奇特的对象，可能导出违反直觉的结论。例如，命题
+\[ \text{如果 }x\in\varnothing\text{，那么 }x\text{ 是一头会飞的黄猪。} \]
+是真的。由于 $\varnothing$ 没有元素，根本没有这样的 $x$。「如果」后面的条件永远不成立，因此「那么」后面说什么都无关紧要。
+\end{sidenote}
+
+正如我们可以用加法、乘法等运算从数得到新的数，也可以对集合进行运算，得到新的集合。先来定义集合的两种基本运算。
+
+\begin{definitions}
+两个集合 $A$ 和 $B$ 的\textbf{并集} $A\cup B$ 是所有属于 $A$ 或属于 $B$ 的对象构成的集合。
+\end{definitions}
+更正式地，可以写成
+\[ A\cup B=\{x\mid x\in A\text{ 或 }x\in B\}. \]
+注意，定义中的「或」\emph{不}表示「两者之一，且不能同时成立」。这里的「或」表示「两者之一，也允许同时成立」。（数学家总是这样使用「或」。）同时在 $A$ 和 $B$ 中的元素也属于它们的并集。
+
+下面是一些例子：
+\begin{itemize}
+\item $\{2,3,8\}\cup\{1,7,11,13\}=\{1,2,3,7,8,11,13\}$。
+\item $\{4,8,9\}\cup\{2,4,9,11\}=\{2,4,8,9,11\}$。（4 和 9 虽然在两个集合里都出现，但不各写两遍，因为集合中的元素不重复。）
+\item $\{1,2,4\}\cup\{1,2,4,8\}=\{1,2,4,8\}$。
+\item $\{x\mid x\text{ 是偶整数}\}\cup\{x\mid x\text{ 是奇整数}\}=\{x\mid x\text{ 是整数}\}$。
+\end{itemize}
+
+\begin{definitions}
+两个集合 $A$ 和 $B$ 的\textbf{交集} $A\cap B$ 是所有既属于 $A$ 又属于 $B$ 的对象构成的集合。
+\end{definitions}
+更正式地，可以写成
+\[ A\cap B=\{x\mid x\in A\text{ 且 }x\in B\}. \]
+例如：
+\begin{itemize}
+\item $\{3,5,9,11\}\cap\{2,5,8,11,13\}=\{5,11\}$。
+\item $\{2,6,9,11\}\cap\{2,9\}=\{2,9\}$。
+\item $\{4,9,11,16\}\cap\{2,8,10,14\}=\varnothing$，因为这两个集合没有公共元素。
+\item $\{x\mid x\text{ 是偶整数}\}\cap\{x\mid x\text{ 是奇整数}\}=\varnothing$。
+\item $\{x\mid x\text{ 是正偶整数}\}\cap\{x\mid x\text{ 是质数}\}=\{2\}$。
+\end{itemize}
+
+下面的问题说明了交集与并集的一种特殊情形。
+
+\begin{problem}{c01-03}
+设集合 $A$ 和 $B$ 满足 $A\subseteq B$。
+\begin{problemparts}
+\item $A\cup B$ 是什么？
+\item $A\cap B$ 是什么？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-03}
+\leavevmode
+\begin{problemparts}
+\item 若 $A\subseteq B$，则 $A$ 的每个元素也是 $B$ 的元素。所以，凡属于 $A$ 或属于 $B$ 的元素一定属于 $B$。因此 $A\cup B\subseteq B$。另一方面，$B$ 的每个元素也都是 $A\cup B$ 的元素，所以 $B\subseteq A\cup B$。因此 $A\cup B=B$。
+\item 同时属于 $A$ 和 $B$ 的元素一定属于 $A$，所以 $A\cap B\subseteq A$。另一方面，$A$ 的每个元素也属于 $B$，从而也属于 $A\cap B$，所以 $A\subseteq A\cap B$。因此 $A\cap B=A$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+两个集合相等，当且仅当它们所含的元素完全相同。要证明两个集合 $A$ 和 $B$ 相等，需要证明 $A$ 的每个元素也属于 $B$，还要证明 $B$ 的每个元素也属于 $A$。如果只证明其中一个方向，那就只证明了一个集合是另一个集合的子集。例如，证明 $A$ 的每个元素也是 $B$ 的元素，只能得出 $A\subseteq B$。要证明两者相等，还要证明 $B\subseteq A$。
+\end{important}
+
+给两个集合没有公共元素的情形取个名字，是有用的。
+
+\begin{definitions}
+如果 $A\cap B=\varnothing$，就说 $A$ 与 $B$ \textbf{不相交}。
+\end{definitions}
+
+并集与交集这两种运算各自对另一种运算满足分配律。我们证明其中一个分配律，另一个留作练习。
+
+\begin{problem}{c01-04}
+证明对任意集合 $A$、$B$ 和 $C$，有
+\[ A\cap(B\cup C)=(A\cap B)\cup(A\cap C). \]
+\end{problem}
+\begin{solution}{c01-04}
+要证明两个集合相等，必须证明它们有相同的元素。也就是说，必须证明一个集合中的每个元素也在另一个集合中，反过来也一样。
+
+先取 $A\cap(B\cup C)$ 的一个元素 $x$。于是 $x\in A$ 且 $x\in(B\cup C)$，也就是
+\[ x\in A\text{ 且 }((x\in B)\text{ 或 }(x\in C)). \]
+这可以改写成
+\[ (x\in A\text{ 且 }x\in B)\text{ 或 }(x\in A\text{ 且 }x\in C). \]
+再用集合的并与交来表示，就得到
+\[ x\in((A\cap B)\cup(A\cap C)). \]
+因此，$A\cap(B\cup C)$ 的所有元素也是 $(A\cap B)\cup(A\cap C)$ 的元素，即
+\begin{equation*}
+A\cap(B\cup C)\subseteq(A\cap B)\cup(A\cap C). \tag{$*$}
+\end{equation*}
+
+还没有证完！还得证明反过来也成立。为此，取 $(A\cap B)\cup(A\cap C)$ 的一个元素 $y$。于是
+\[ (y\in A\text{ 且 }y\in B)\text{ 或 }(y\in A\text{ 且 }y\in C). \]
+这可以写成
+\[ y\in A\text{ 且 }(y\in B\text{ 或 }y\in C), \]
+也就是 $y\in A\cap(B\cup C)$。因此
+\begin{equation*}
+(A\cap B)\cup(A\cap C)\subseteq A\cap(B\cup C). \tag{$**$}
+\end{equation*}
+
+结合 ($*$) 与 ($**$)，可见 $A\cap(B\cup C)$ 和 $(A\cap B)\cup(A\cap C)$ 的元素完全相同，因此这两个集合相等。\qedhere
+\end{solution}
+
+我们还有一种重要的集合运算要定义，它的性质留作练习。
+
+\begin{definitions}
+两个集合 $A$ 和 $B$ 的\textbf{差集}是
+\[ A\setminus B=\{x\in A\mid x\notin B\}. \]
+\end{definitions}
+也就是说，$A\setminus B$ 由所有属于 $A$ 但不属于 $B$ 的元素组成。例如，若 $A=\{1,2\}$、$B=\{2,3\}$，则 $A\setminus B=\{1\}$，因为 $1\in A$ 且 $1\notin B$，并且 1 是唯一满足这一性质的元素。同理，$B\setminus A=\{3\}$。
+
+集合论是一门内容非常丰富的学科，我们才刚刚触及皮毛。专讲集合论可以写成一整本书（这样的书已经有很多）。不过，学习微积分所需的集合论，其实只要掌握本节的内容就够了。
+
+\Exercises
+\begin{exercise}
+证明若 $A\subseteq B$ 且 $A\subseteq C$，则 $A\subseteq(B\cap C)$。证明若把每个「$\subseteq$」都换成「$\subset$」，同样的命题\emph{并不}成立。
+\end{exercise}
+\begin{exercise}
+证明对任意集合 $A$、$B$ 和 $C$，有
+\[ A\cup(B\cap C)=(A\cup B)\cap(A\cup C). \]
+\end{exercise}
+\begin{exercise}
+证明对任意集合 $A$，都有 $A\subseteq A$。
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item 差集运算满足交换律吗？也就是说，一定有 $A\setminus B=B\setminus A$ 吗？（若成立，请证明。若不成立，请举出反例。）
+\item 差集运算满足结合律吗？也就是说，一定有 $(A\setminus B)\setminus C=A\setminus(B\setminus C)$ 吗？（若成立，请证明。若不成立，请举出反例。）
+\item 证明对任意集合 $A,B,C$，有
+\[ A\setminus(B\cup C)=(A\setminus B)\cap(A\setminus C)=(A\setminus B)\setminus C. \]
+\item $A\setminus\varnothing$ 是什么？$\varnothing\setminus A$ 是什么？
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+证明对任意集合 $A,B,C$，有
+\[ A\cup(B\setminus C)=(A\cup B)\setminus(C\setminus A). \]
+\CalculusHints{53}
+\end{exercise}

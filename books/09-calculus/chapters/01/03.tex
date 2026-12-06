@@ -1,0 +1,154 @@
+% 原书印刷第 13–16 页（PDF 第 26–29 页），止于 1.4 节标题前。
+\textbf{函数}是一种数学工具，它为每个输入指定唯一的输出。例如，我们写
+\[ f(x)=3x-5 \]
+来表示这样一个函数：给定任意输入 $x\in\mathbb R$，输出实数 $3x-5$。上面函数定义中的 $x$ 是一个\textbf{占位变量}，占据输入的位置。占位变量可以换成任何符号，所以下面的
+\[ f(x)=3x-5,\qquad f(t)=3t-5,\qquad f(\xi)=3\xi-5 \]
+都是同一个函数的表示方法。
+
+更正式地说：
+
+\begin{definitions}
+从集合 $A$ 到集合 $B$ 的\textbf{函数} $f$，记为 $f\colon A\to B$，给每个 $a\in A$ 对应一个元素 $f(a)\in B$。集合 $A$ 称为 $f$ 的\textbf{定义域}，集合 $B$ 称为 $f$ 的\textbf{陪域}。分别用 $\Dom(f)$ 和 $\Cod(f)$ 表示 $f$ 的定义域和陪域。
+\end{definitions}
+
+在微积分中，我们用到的函数的陪域几乎总是 $\mathbb R$。除非另有说明，可以假定函数的陪域是 $\mathbb R$。这种函数称为\textbf{实值函数}，理由很明显。若没有明确指定定义域，就理解为 $\mathbb R$ 中使函数定义有意义的最大子集。例如，函数 $f(x)=\sqrt{x}$ 的定义域是 $[0,+\infty)$，因为在 $\mathbb R$ 中不能对负数开平方。不过，有时根据具体需要，把函数的定义域限制在其「允许」的定义域的某个子集上会更方便。
+
+关于 $f(x)=\sqrt{x}$，还有一点要说明。尽管这个函数的陪域是 $\mathbb R$（本书中讨论的函数几乎都如此），它实际输出的却只有非负实数。也就是说，对每个 $x\in\Dom(f)$，都有 $f(x)\ge0$。为表达这一点，我们说 $f$ 的\textbf{值域}是 $[0,+\infty)$。
+
+\begin{definitions}
+实值函数 $f$ 的\textbf{值域}记为 $\Rng(f)$，是 $f$ 所有输出值构成的集合，即
+\[ \Rng(f)=\{y\in\mathbb R\mid\text{存在 }x\in\Dom(f)\text{ 使 }y=f(x)\}=\{f(x)\mid x\in\Dom(f)\}. \]
+\end{definitions}
+
+来看一个简单的例子：
+
+\begin{problem}{c01-09}
+求函数 $f(x)=\dfrac{1}{\sqrt{x^2-1}}$ 的定义域和值域。
+\end{problem}
+\begin{solution}{c01-09}
+$f$ 的定义域须满足两个条件。首先，只能对非负数开平方，因此必须有 $x^2-1\ge0$。又因为分母不能为零，所以必须有 $x^2-1>0$。也就是说，$x^2>1$，从而 $x>1$ 或 $x<-1$。因此，定义域是 $(-\infty,-1)\cup(1,+\infty)$。
+
+分母可以取任意正实数，因此值域是 $(0,+\infty)$。\qedhere
+\end{solution}
+
+我们可以对实值函数进行各种运算：
+\begin{itemize}
+\item 可以把两个函数 $f$ 和 $g$ 相加：
+\[ (f+g)(x)=f(x)+g(x). \]
+注意，只有在 $f$ 和 $g$ 都有定义的 $x$ 处这个式子才成立，所以 $\Dom(f+g)=\Dom(f)\cap\Dom(g)$。类似地，还可以相减、相乘和相除：
+\[ (f-g)(x)=f(x)-g(x),\quad (fg)(x)=f(x)g(x),\quad (f/g)(x)=f(x)/g(x). \]
+这些函数的定义域都与 $f+g$ 的定义域相同，惟有 $f/g$ 还必须满足条件 $g(x)\ne0$。
+\item 可以用常数 $c\in\mathbb R$ 乘函数 $f$：
+\[ (cf)(x)=c\cdot f(x). \]
+显然，$\Dom(cf)=\Dom(f)$。
+\item 可以作两个函数的复合：
+\[ (f\circ g)(x)=f(g(x)). \]
+注意，要使 $(f\circ g)(x)$ 有定义，必须有 $x\in\Dom(g)$ 且 $g(x)\in\Dom(f)$。还要注意，函数的先后次序很重要。一般来说，$f\circ g$ 与 $g\circ f$ 并不相同。
+\end{itemize}
+
+随着学习的深入，我们会看到可以对函数进行的其他运算。
+
+函数的复合又引出了一个新概念：
+
+\begin{definitions}
+设 $f$ 是实值函数。若实值函数 $g$ 对所有 $x\in\Dom(g)$ 都满足 $f(g(x))=x$，且对所有 $x\in\Dom(f)$ 都满足 $g(f(x))=x$，就称 $g$ 为 $f$ 的一个\textbf{反函数}，记作 $g=f^{-1}$。
+\end{definitions}
+
+注意，由定义的对称性可知，若 $g$ 是 $f$ 的一个反函数，则 $f$ 也是 $g$ 的一个反函数。此外，$f$ 和 $g$ 实质上能互相「撤销」对方的作用，因此下面问题的结论是合乎直觉的。
+
+\begin{problem}{c01-10}
+证明若 $g$ 是 $f$ 的一个反函数，则 $\Dom(f)=\Rng(g)$ 且 $\Dom(g)=\Rng(f)$。
+\end{problem}
+\begin{solution}{c01-10}
+对所有 $x\in\Dom(f)$ 都有 $g(f(x))=x$，因此 $x\in\Dom(f)$ 蕴含 $x\in\Rng(g)$。所以 $\Dom(f)\subseteq\Rng(g)$。另一方面，若 $y\in\Rng(g)$，则存在 $x\in\Dom(g)$ 使 $y=g(x)$，从而 $f(y)=f(g(x))=x$。特别地，$y\in\Dom(f)$，因此 $\Rng(g)\subseteq\Dom(f)$。合并这两个包含关系，得到 $\Dom(f)=\Rng(g)$。
+
+由反函数定义的对称性，$f$ 也是 $g$ 的一个反函数。同理可得 $\Dom(g)=\Rng(f)$。\qedhere
+\end{solution}
+
+下面的问题表明，可以直接说「$f$ 的反函数」，无需说「$f$ 的一个反函数」。
+
+\begin{problem}{c01-11}
+证明如果 $f^{-1}$ 存在，那么它是唯一的。也就是说，证明若 $g$ 和 $h$ 都是 $f$ 的反函数，则 $g=h$。
+\end{problem}
+\begin{solution}{c01-11}
+由问题~\ref{prob:c01-10} 可知，$\Dom(g)=\Rng(f)=\Dom(h)$。在 $g$ 和 $h$ 的共同定义域中取一个元素 $x$，我们将证明 $g(x)=h(x)$。因为 $x\in\Rng(f)$，所以存在 $y\in\Dom(f)$ 使 $f(y)=x$。于是
+\[ g(x)=g(f(y))=y=h(f(y))=h(x). \]
+因此，对共同定义域中的所有 $x$ 都有 $g(x)=h(x)$，所以这两个函数相等。\qedhere
+\end{solution}
+
+关于函数，还有两个定义以后会用到。尤其是，我们需要一种方式描述把函数作用于集合中的每个点后得到什么，也需要描述所有被映到某个指定集合中的点。
+
+\begin{definitions}
+设 $f$ 为函数，且 $A\subseteq\Dom(f)$。$A$ 在 $f$ 下的\textbf{像}记作 $f(A)$，定义为
+\[ f(A)=\{y\in\Cod(f)\mid\text{存在 }x\in A\text{ 使 }y=f(x)\}. \]
+设 $B\subseteq\Cod(f)$。$B$ 在 $f$ 下的\textbf{原像}记作 $f^{-1}(B)$，定义为
+\[ f^{-1}(B)=\{x\in\Dom(f)\mid f(x)\in B\}. \]
+\end{definitions}
+
+直观地说，$A$ 的像是 $A$「被送到的」集合，$B$ 的原像是「被送到」$B$ 中的那些点构成的集合。注意，按定义，$f(\Dom(f))=\Rng(f)$ 且 $f^{-1}(\Rng(f))=\Dom(f)$。
+
+\begin{warning}
+注意，$f^{-1}$ 有两种不同而又相关的含义。如果 $f$ 有反函数，且 $x\in\Rng(f)$，那么 $f^{-1}(x)$ 表示 $x$ 在 $f$ 的反函数下的像。另一方面，如果 $B\subseteq\Cod(f)$，则 $f^{-1}(B)$ 表示 $B$ 在 $f$ 下的原像，定义 $f^{-1}(B)$ 并不要求 $f$ 有反函数。第一种情形的 $x$ 是一个数，第二种情形的 $B$ 是一个子集。
+\end{warning}
+
+下面用一个例子说明这些记号：
+
+\begin{problem}{c01-12}
+设 $f(x)=x^2-3$。
+\begin{problemparts}
+\item 求 $f((0,3))$ 和 $f([0,3])$。
+\item 求 $f^{-1}((1,2))$。
+\item 求 $f^{-1}((-5,-4))$。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-12}
+\leavevmode
+\begin{problemparts}
+\item 注意 $f(0)=-3$、$f(3)=6$。而且，随着 $x$ 从 0 增加到 3，$f$ 从 $-3$ 到 6「连续地」增加。因此应有 $f((0,3))=(-3,6)$，且 $f([0,3])=[-3,6]$。这里我们多少取了点巧：「连续地」还没有明确定义，当然谈不上严谨。不过，往后翻一点就会看到，这正是下一章的主题。
+\item 若 $x^2-3=1$，则 $x^2=4$，所以 $x=\pm2$。若 $x^2-3=2$，则 $x^2=5$，所以 $x=\pm\sqrt5$。于是
+\[ f^{-1}((1,2))=(-\sqrt5,-2)\cup(2,\sqrt5). \]
+由此可见，即使用 $x^2-3$ 这样「规整」的函数，一个区间的原像也不一定是区间。
+\item 对所有 $x\in\mathbb R$，都有 $f(x)\ge-3$，所以 $-5<f(x)<-4$ 无解。因此 $f^{-1}((-5,-4))=\varnothing$。更一般地，若 $B$ 不含 $\Rng(f)$ 中的任何值，则 $f^{-1}(B)=\varnothing$。\qedhere
+\end{problemparts}
+\end{solution}
+
+尽管记号容易让人这样联想，取像和取原像却未必是互逆的运算。下面的问题比看上去更棘手。
+
+\begin{problem}{c01-13}
+\begin{problemparts}
+\item 设 $f$ 是函数，且 $A\subset\Dom(f)$。$A$ 与 $f^{-1}(f(A))$ 有什么关系？
+\item 设 $f$ 是函数，且 $B\subset\Cod(f)$。$B$ 与 $f(f^{-1}(B))$ 有什么关系？
+\item 设 $f$ 是函数，且 $B\subset\Rng(f)$。$B$ 与 $f(f^{-1}(B))$ 有什么关系？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-13}
+\leavevmode
+\begin{problemparts}
+\item 若 $x\in A$，则按定义，$f(x)\in f(A)$。由于 $x$ 被映到 $f(A)$ 中，故 $x\in f^{-1}(f(A))$。也就是说，$A$ 的每个元素都是 $f^{-1}(f(A))$ 的元素，所以 $A\subseteq f^{-1}(f(A))$。
+
+不过，反过来推就不行了。例如，取 $f(x)=x^2$、$A=[0,2]$。那么 $f(A)=f([0,2])=[0,4]$，且 $f^{-1}(f(A))=f^{-1}([0,4])=[-2,2]$，比原来的集合 $A$ 严格更大。所以只能得出 $A\subseteq f^{-1}(f(A))$。
+\item 若 $y\in f(f^{-1}(B))$，则按定义，有某个 $x\in f^{-1}(B)$ 使得 $f(x)=y$。再按定义，$x\in f^{-1}(B)$ 表示 $f(x)\in B$。由于 $y=f(x)$，便有 $y\in B$。所以，$f(f^{-1}(B))$ 中的每个元素也都在 $B$ 中，于是 $f(f^{-1}(B))\subseteq B$。与 (a) 问类似，反过来并不成立。例如，取 $f(x)=x^2$ 和 $B=[-4,4]$。则 $f^{-1}(B)=[-2,2]$，且 $f(f^{-1}(B))=f([-2,2])=[0,4]\subset B$。所以只能得出 $f(f^{-1}(B))\subseteq B$。
+\item (b) 中反向包含关系不成立，是因为 $B$ 可能含有不属于 $f$ 值域的元素。但若 $B\subseteq\Rng(f)$，则对每个 $y\in B$，都存在某个 $x\in\Dom(f)$ 使 $y=f(x)$。于是 $x\in f^{-1}(B)$，从而 $y=f(x)\in f(f^{-1}(B))$。这就证明了 $B\subseteq f(f^{-1}(B))$，结合 (b) 即得 $B=f(f^{-1}(B))$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{warning}
+像和原像常有违背直觉的表现，使用时要小心！
+\end{warning}
+
+\Exercises
+\begin{exercise}
+求 $f(x)=\dfrac{x-2}{\sqrt{x^2-7x+12}}$ 的定义域。
+\end{exercise}
+\begin{exercise}
+求 $f(x)=|2x-3|+5$ 的定义域和值域。
+\end{exercise}
+\begin{exercise}
+函数的定义域可以是 $\varnothing$ 吗？值域可以是 $\varnothing$ 吗？说明理由。\CalculusHints{229}
+\end{exercise}
+\begin{exercise}
+证明若 $A\subseteq B$，且函数 $f$ 的定义域包含 $B$，则 $f(A)\subseteq f(B)$。若 $A$ 是真子集，即 $A\subset B$，是否必有 $f(A)\subset f(B)$？
+\end{exercise}
+\begin{exercise}*
+设函数 $f$ 有反函数 $f^{-1}$，且 $y\in\Rng(f)$。$f^{-1}(y)$ 与 $f^{-1}(\{y\})$ 有什么关系？\CalculusHints{103}
+\end{exercise}

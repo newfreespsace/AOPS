@@ -1,0 +1,249 @@
+% 原书印刷第 20–26 页（PDF 第 33–39 页），止于 1.6 节标题前。
+\input{figures/ch01/trigonometry}
+
+\begin{warning}
+本节讨论三角函数，目的是复习。在尝试学习微积分之前，你应该已经对三角学相当熟悉。Art of Problem Solving 的《预备微积分》对三角学有详尽的讲解。
+\end{warning}
+
+你已经熟悉直角三角形中的三角函数。若 $A$ 是一个直角三角形的锐角，则
+
+\CalculusBeside{%
+\begin{align*}
+\sin A &=\frac{\text{角 }A\text{ 的对边长}}{\text{斜边长}}=\frac ac,\\
+\cos A &=\frac{\text{角 }A\text{ 的邻直角边长}}{\text{斜边长}}=\frac bc,\\
+\tan A &=\frac{\text{角 }A\text{ 的对边长}}{\text{角 }A\text{ 的邻直角边长}}=\frac ab=\frac{\sin A}{\cos A}.
+\end{align*}
+}{\CalculusRightTriangle}
+
+任意两个对应角相等的直角三角形都相似，因此对应边的比相等。由此，三角函数只取决于角的大小，与具体选取哪个三角形无关。
+
+在微积分中（和高等数学的大部分领域一样），我们总是用\textbf{弧度}度量角。弧度制比角度制自然得多。角度制来自一个颇为任意的规定，即一周为 360 度。
+
+\begin{definitions}
+设 $C$ 是半径为 1 的圆，$A$ 是 $C$ 的一个圆心角（即顶点在 $C$ 的圆心的角）。$A$ 的\textbf{弧度}数等于 $A$ 所截的弧的长度。
+\par\centering\CalculusRadianCircle\par
+\end{definitions}
+
+特别地，可以算出一些常见角的弧度数：
+\begin{itemize}
+\item 直角的弧度数是 $\frac\pi2$，因为它所截的弧是圆周的四分之一。圆的周长是 $2\pi$，所以所截弧的长度为 $\frac{2\pi}{4}=\frac\pi2$。
+\item 等腰直角三角形的两个锐角各为 $\frac\pi4$ 弧度。
+\end{itemize}
+
+计算弧度数时，要牢记
+\[ 2\pi\text{ 弧度}=360\text{ 度}. \]
+所以，只要列出比例式，就很容易在角度与弧度之间换算。
+
+\begin{problem}{c01-17}
+\begin{problemparts}
+\item 假设角 $A$ 为 $d$ 度。它是多少弧度？
+\item 假设角 $B$ 为 $r$ 弧度。它是多少度？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-17}
+\leavevmode
+\begin{problemparts}
+\item 设 $A$ 的弧度数为 $r$，则必有比例式
+\[ \frac rd=\frac{2\pi}{360}. \]
+解得 $r=d\left(\frac{\pi}{180}\right)$。
+\item 设 $B$ 的度数为 $d$，则必有比例式
+\[ \frac dr=\frac{360}{2\pi}. \]
+解得 $d=r\left(\frac{180}{\pi}\right)$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{warning}
+学习微积分时，如果用计算器，务必把它设为「弧度」模式，而不要设在「角度」模式。
+\end{warning}
+
+\CalculusBeside{%
+有两种基本的直角三角形应当熟记。右图给出了这两种三角形，角用弧度标注。你应该在以前学几何时就见过它们。以度为单位，左边是 $30^\circ$、$60^\circ$、$90^\circ$ 的三角形，右边是 $45^\circ$、$45^\circ$、$90^\circ$ 的三角形。不过，从现在起，我们总要用弧度来考虑这些角。这两个三角形的锐角的三角函数值如下表：
+}{\CalculusSpecialTriangles}
+\[
+\renewcommand{\arraystretch}{1.45}
+\begin{array}{c||c|c|c}
+ &\sin&\cos&\tan\\ \hline\hline
+ \dfrac\pi6&\dfrac12&\dfrac{\sqrt3}2&\dfrac{\sqrt3}3\\ \hline
+ \dfrac\pi4&\dfrac{\sqrt2}2&\dfrac{\sqrt2}2&1\\ \hline
+ \dfrac\pi3&\dfrac{\sqrt3}2&\dfrac12&\sqrt3
+\end{array}
+\]
+
+\begin{concept}
+应该记牢上表，熟练到像做加法一样自然。你不必费劲想 $\sin\left(\frac\pi6\right)$ 等于多少，而应当\emph{立刻}知道它是 $\frac12$。
+\end{concept}
+
+利用直角三角形，可以对任何满足 $0<\theta<\frac\pi2$ 的角 $\theta$ 定义三角函数，因为任意锐角的大小都介于 0 与 $\frac\pi2$ 之间（当然，是用弧度来度量！）。
+
+\CalculusBeside{%
+不过，我们希望 $\sin$、$\cos$ 的定义域是整个 $\mathbb R$。为了把它们的定义推广到锐角之外，我们使用\textbf{单位圆}。单位圆是坐标平面上以原点 $(0,0)$ 为圆心、以 1 为半径的圆。如右图所示，在第一象限内构造一个带有锐角 $\theta$ 的直角三角形，使一条直角边沿着 $x$ 轴，斜边恰为圆的一条半径。这样便可确定三角形各边的长度。从图中可见，圆上对应于角 $\theta$ 的点是 $(\cos\theta,\sin\theta)$。
+}{\CalculusUnitCircle{56}{\cos\theta}{\sin\theta}{above right}{below}{above left}}
+
+\begin{warning}
+一个常见错误是把单位圆上点的两个坐标写反。记住，$\cos$ 给出 $x$ 坐标，$\sin$ 给出 $y$ 坐标。（一个好记的办法是，按字母表顺序，$\cos$ 在 $\sin$ 之前，$x$ 也在 $y$ 之前。）
+\end{warning}
+
+\CalculusBeside{%
+用单位圆定义正弦和余弦的好处是，可以轻松把定义推广到任意角，如右图所示。角 $\theta$ 的弧度数介于 $\frac\pi2$ 和 $\pi$ 之间。和锐角的情形一样，可以把 $(\cos\theta,\sin\theta)$ 定义为圆上与圆心角 $\theta$ 对应的点。不过要注意，与角 $\theta$ 对应的圆上点在第二象限，所以其横坐标 $\cos\theta$ 是\emph{负数}。
+}{\CalculusUnitCircle{131}{|\cos\theta|}{|\sin\theta|}{above left}{below}{above right}}
+
+你应当熟练计算 $\pi/6$ 或 $\pi/4$ 的任意整数倍角的正弦和余弦。下面来练习一下：
+\begin{problem}{c01-18}
+\begin{tasks}(2)
+\task 计算 $\cos\left(\frac{7\pi}{6}\right)$ 和 $\sin\left(\frac{7\pi}{6}\right)$。
+\task 计算 $\cos\left(\frac{7\pi}{4}\right)$ 和 $\sin\left(\frac{7\pi}{4}\right)$。
+\task 计算 $\cos\left(-\frac{4\pi}{3}\right)$ 和 $\sin\left(-\frac{4\pi}{3}\right)$。
+\end{tasks}
+\end{problem}
+\begin{solution}{c01-18}
+\leavevmode
+\begin{problemparts}
+\item \CalculusBeside{%
+右图画出 $\theta=\frac{7\pi}{6}$ 的情形。终边落在第三象限，所以余弦和正弦都是负数。由图基本可以直接读出
+\[ \cos\left(\frac{7\pi}{6}\right)=-\frac{\sqrt3}{2}\quad\text{且}\quad\sin\left(\frac{7\pi}{6}\right)=-\frac12. \]
+}{\CalculusUnitCircle{210}{\frac{\sqrt3}2}{\frac12}{below left}{above}{below right}}
+\item \CalculusBeside{%
+右图画出 $\theta=\frac{7\pi}{4}$ 的情形。终边落在第四象限，所以余弦为正，正弦为负。可得 $\cos\left(\frac{7\pi}{4}\right)=\frac{\sqrt2}{2}$ 且 $\sin\left(\frac{7\pi}{4}\right)=-\frac{\sqrt2}{2}$。
+}{\CalculusUnitCircle{315}{\frac{\sqrt2}2}{\frac{\sqrt2}2}{below right}{above}{below left}}
+\item \CalculusBeside{%
+右图画出 $\theta=-\frac{4\pi}{3}$ 的情形。注意，这是个负角，所以从 $x$ 轴正方向起沿顺时针方向旋转。可得 $\cos\left(-\frac{4\pi}{3}\right)=-\frac12$ 且 $\sin\left(-\frac{4\pi}{3}\right)=\frac{\sqrt3}{2}$。
+}{\CalculusUnitCircle{-240}{\frac12}{\frac{\sqrt3}2}{above left}{below}{above right}}
+\end{problemparts}
+\end{solution}
+
+我们用正弦与余弦来定义（几乎）任意角的正切。具体地说，对任何满足 $\cos\theta\ne0$ 的角 $\theta$，定义
+\[ \tan\theta=\frac{\sin\theta}{\cos\theta}. \]
+如果 $\cos\theta=0$，则 $\tan\theta$ 无定义。
+
+\begin{problem}{c01-19}
+\begin{problemparts}
+\item 计算 $\sin0$、$\cos0$ 和 $\tan0$。
+\item 计算 $\sin\frac\pi2$、$\cos\frac\pi2$ 和 $\tan\frac\pi2$。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-19}
+\leavevmode
+\begin{problemparts}
+\item 角为 0，意味着我们完全没有离开 $x$ 轴的正方向。所以，单位圆上与角 0 对应的点是 $(1,0)$，即圆与 $x$ 轴正半轴的交点。因此，$\cos0=1$ 且 $\sin0=0$。此外，$\tan0=\frac{\sin0}{\cos0}=\frac01=0$。
+\item 角为 $\frac\pi2$，意味着沿圆转过四分之一周（从 $x$ 轴正方向开始逆时针旋转）。因此，与 $\frac\pi2$ 弧度对应的点是 $(0,1)$。所以 $\cos\frac\pi2=0$ 且 $\sin\frac\pi2=1$。于是 $\tan\frac\pi2=\frac{\sin(\pi/2)}{\cos(\pi/2)}=\frac10$，这个式子无定义。所以 $\tan\frac\pi2$ 无定义。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{problem}{c01-20}
+正弦、余弦和正切的定义域和值域分别是什么？
+\end{problem}
+\begin{solution}{c01-20}
+利用单位圆的定义可知，可以对任意实数角定义正弦和余弦，所以 $\Dom(\sin)=\Dom(\cos)=\mathbb R$。单位圆上各点的坐标都在 $-1$ 和 1 之间（含端点），因此 $\Rng(\sin)=\Rng(\cos)=[-1,1]$。
+
+只有余弦（正切式子的分母）不为零的角才有正切。观察单位圆可知，终边经过单位圆与 $y$ 轴交点时余弦为 0，因此 $\cos(\theta)=0$ 当且仅当 $\theta$ 是 $\frac\pi2$ 的奇数倍，即当且仅当
+\[ \theta\in\left\{\ldots,-\frac{5\pi}{2},-\frac{3\pi}{2},-\frac\pi2,\frac\pi2,\frac{3\pi}{2},\frac{5\pi}{2},\ldots\right\}. \]
+由此得到
+\[ \Dom(\tan)=\mathbb R\setminus\left\{\frac\pi2+\pi k\mathrel{\Big|}k\in\mathbb Z\right\}. \]
+也很容易看出 $\Rng(\tan)=\mathbb R$。\qedhere
+\end{solution}
+
+\begin{problem}{c01-21}
+设 $\theta$ 是任意角。$\sin(\theta+2\pi)$ 与 $\sin\theta$ 有什么关系？
+\end{problem}
+\begin{solution}{c01-21}
+在角 $\theta$ 上加 $2\pi$，相当于沿单位圆转一整周，因为一整周的角是 $2\pi$。所以 $\theta$ 与 $\theta+2\pi$ 对应于单位圆上的同一点。因此，对任意角 $\theta$，都有 $\sin(\theta+2\pi)=\sin\theta$。\qedhere
+\end{solution}
+
+当然，同理可得 $\cos(\theta+2\pi)=\cos\theta$，且 $\tan(\theta+2\pi)=\tan\theta$。这类情形在数学中时常出现，因此我们有专门的术语来描述它：
+
+\begin{definitions}
+设 $f$ 是函数。如果存在正实数 $k$，使对所有 $x\in\Dom(f)$ 都有 $f(x)=f(x+k)$，就称 $f$ 是\textbf{周期函数}。满足条件的最小的 $k$（如果存在）称为 $f$ 的\textbf{周期}。
+\end{definitions}
+
+借助问题~\ref{prob:c01-21}，可以证明正弦和余弦都是周期为 $2\pi$ 的周期函数。（事实上，正切也是周期函数，而且周期更小。这个结论留作练习。）在图像上，这意味着 $y=\sin x$ 和 $y=\cos x$ 的图像沿 $x$ 轴每隔 $2\pi$ 个单位便重复一次。要画出大致图像，可以先标出已知的点，即 $x$ 为 $\pi/6$ 或 $\pi/4$ 的倍数时对应的点。标好这些点，再把它们「连起来」，就得到了正弦和余弦的图像：
+\begin{center}
+\CalculusTrigPlot{sin}\par\medskip
+\CalculusTrigPlot{cos}
+\end{center}
+
+你大概已经注意到，余弦图像看起来像是把正弦图像向左平移 $\frac\pi2$ 个单位所得。事实上，对所有 $x$，都有 $\cos x=\sin\left(x+\frac\pi2\right)$。练习会要求你解释这个关系，以及其他一些三角函数关系。
+
+常用的三角函数还有三种，它们就是已有三种函数的倒数。
+\begin{align*}
+\textbf{正割：}\quad \sec\theta&=\frac{1}{\cos\theta},\\
+\textbf{余割：}\quad \csc\theta&=\frac{1}{\sin\theta},\\
+\textbf{余切：}\quad \cot\theta&=\frac{\cos\theta}{\sin\theta}.
+\end{align*}
+注意，在等式两边都有定义的地方，$\cot\theta=\frac{1}{\tan\theta}$。然而，$\cot\frac\pi2=0$，而 $\tan\frac\pi2$ 无定义。
+
+\begin{warning}
+注意，余割是正弦的倒数，正割是余弦的倒数。
+\end{warning}
+
+我们还要讨论三角函数的反函数。按 1.3 节中「反函数」的定义，这些函数当然没有反函数，因为它们的图像远不能通过水平线检验。例如，
+\[ \sin0=\sin2\pi=\sin4\pi=\cdots=0, \]
+所以我们不能唯一确定 $\sin^{-1}(0)$，因为使 $\sin\theta=0$ 的 $\theta$ 有无穷多个。不过，我们可以取个巧，把正弦函数的定义域限制在适当的区间，再「定义」$\sin^{-1}$。
+
+\begin{definitions}
+\textbf{反正弦函数}记为 $\sin^{-1}x$ 或 $\arcsin x$，其定义域为 $[-1,1]$，且对所有 $x\in\left[-\frac\pi2,\frac\pi2\right]$ 都有 $\sin^{-1}(\sin x)=x$。
+\end{definitions}
+
+因此，$\sin^{-1}$ 的输入是 $-1$ 与 1 之间（含端点）的数，输出是在 $\left[-\frac\pi2,\frac\pi2\right]$ 中正弦等于该数的角。注意，严格地说，它不是原来正弦函数的反函数，但它是把正弦函数的定义域限制在 $\left[-\frac\pi2,\frac\pi2\right]$ 后所得函数的反函数。
+
+我们也可以定义反余弦函数，只需稍作修改。
+
+\begin{problem}{c01-22}
+仿照定义 $\sin^{-1}$ 的方法定义 $\cos^{-1}$。它们的定义域和值域有何不同？
+\end{problem}
+\begin{solution}{c01-22}
+由于余弦的值域也是 $[-1,1]$，我们希望 $\cos^{-1}$ 的定义域与 $\sin^{-1}$ 相同，都是 $[-1,1]$。但是 $\cos^{-1}$ 的值域不能是 $\left[-\frac\pi2,\frac\pi2\right]$，因为这个区间里的角的余弦只能取非负值。我们需要让 $\cos^{-1}$ 的值域成为这样一个区间：余弦在其上能取遍 $[-1,1]$ 中的所有值。最明显的选择是区间 $[0,\pi]$，于是得到以下定义。\qedhere
+\end{solution}
+
+\begin{definitions}
+\textbf{反余弦函数}记为 $\cos^{-1}x$ 或 $\arccos x$，其定义域为 $[-1,1]$，且对所有 $x\in[0,\pi]$ 都有 $\cos^{-1}(\cos x)=x$。
+\end{definitions}
+
+\begin{warning}
+大多数微积分书都交替使用这两种反三角函数记号。本书也会经常在 $\sin^{-1}$ 和 $\arcsin$ 之间切换，让你习惯两种写法。
+\end{warning}
+
+自然，我们也有反正切函数，只需对定义域和值域作相应调整：
+
+\begin{definitions}
+\textbf{反正切函数}记为 $\tan^{-1}x$ 或 $\arctan x$，其定义域为 $\mathbb R$，且对所有 $x\in\left(-\frac\pi2,\frac\pi2\right)$ 都有 $\tan^{-1}(\tan x)=x$。
+\end{definitions}
+
+\Exercises
+\begin{exercise}
+求 $\sec$、$\csc$ 和 $\cot$ 的定义域和值域。
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item 用 $\sin\theta$ 表示 $\sin(-\theta)$。
+\item 用 $\cos\theta$ 表示 $\cos(-\theta)$。
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+证明：若 $\theta\in\mathbb R$ 且对任何整数 $k$ 都有 $\theta\ne\left(k+\frac12\right)\pi$，则 $\tan(\theta+\pi)=\tan\theta$。
+\end{exercise}
+\begin{exercise}
+用 $\sin\theta$ 和 $\cos\theta$ 表示 $\sin\left(\frac\pi2+\theta\right)$ 和 $\cos\left(\frac\pi2+\theta\right)$。
+\end{exercise}
+\begin{exercise}
+用 $\sin\theta$ 或 $\cos\theta$ 表示下列各量：
+\begin{tasks}(3)
+\task $\cos\left(\frac\pi2-\theta\right)$
+\task $\sin(\pi-\theta)$
+\task $\cos(\pi+\theta)$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+证明 $\sin$ 和 $\cos$ 各自都没有比 $2\pi$ 小的周期。$\tan$ 也有这一性质吗？
+\end{exercise}
+\begin{exercise}
+计算下列各式：
+\begin{tasks}(4)
+\task $\cos^{-1}0$
+\task $\sin^{-1}\frac12$
+\task $\cos^{-1}\left(-\frac{\sqrt3}{2}\right)$
+\task $\tan^{-1}(-1)$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+求一个角 $\theta$，使得 $\cos^{-1}(\cos\theta)=\theta$ 而 $\sin^{-1}(\sin\theta)\ne\theta$。\CalculusHints{254}
+\end{exercise}

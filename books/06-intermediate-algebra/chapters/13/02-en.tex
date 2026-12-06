@@ -1,0 +1,297 @@
+% Printed pages 416--423 (source PDF pages 435--442).
+In addition to helping us solve equations, the fact that exponential functions with base greater than 1 are monotonically increasing tells us something very important about them.
+
+\Problems
+\begin{problem}{logs-04}
+Suppose that $f(x)=a^x$, where $a$ is constant such that $a>1$. Show that $f(x)$ has an inverse. (If you don't remember what an inverse function is, read Section 2.4, then try this problem again.)
+\end{problem}
+\begin{problem}{logs-05}
+Let $g(x)=2^x$. Find $g^{-1}(32)$.
+\end{problem}
+
+\begin{solution}{logs-04}[{Suppose that $f(x)=a^x$, where $a$ is constant such that $a>1$. Show that $f(x)$ has an inverse.}]
+A function has an inverse if it does not ever give the same output for two different inputs. Because $f$ is increasing, we know that if $x_1>x_2$, then $f(x_1)>f(x_2)$. In other words, if two inputs to $f$ are not equal, then their outputs from $f$ cannot be equal. So, $f$ must have an inverse.\qedhere
+\end{solution}
+\begin{solution}{logs-05}
+The previous problem tells us that $g$ has an inverse. The value of $g^{-1}(32)$ is the input to $g(x)$ such that $g(x)=32$. Therefore, we seek the value of $x$ such that $2^x=32$. In other words, $g^{-1}(32)$ is the power to which we must raise 2 in order to get 32. Since $32=2^5$, we find that $g^{-1}(32)=5$.\qedhere
+\end{solution}
+
+The inverses of exponential functions are so common that they have their own name: \textbf{logarithms}. To get a feel for logarithms, we'll look at a specific exponential function and its inverse. We write
+\[
+  x=\log_2 32
+\]
+to indicate that $x$ is the power to which we must raise 2 in order to get 32. In other words, the equations
+\[
+  x=\log_2 32\qquad\text{and}\qquad 2^x=32
+\]
+are equivalent. Since $2^5=32$, we know that
+\[
+  \log_2 32=5.
+\]
+Using this notation, we can now write the inverse of $f(x)=2^x$ as $f^{-1}(x)=\log_2 x$.
+
+Just as 2 is the base of the expression $2^5$, we say that 2 is the \textbf{base} of the logarithm $\log_2 32$. The base of a logarithm must be a positive number, and it cannot equal 1. In the expression $\log_2 32$, the 32 is sometimes referred to as the \textbf{argument} of the logarithm. When speaking, we say $\log_2 32=5$ as “The logarithm base 2 of 32 is 5,” and this means “The exponent to which we must raise 2 to get 32 is 5.”
+
+As we will see, much of understanding logarithms requires being able to convert between logarithmic form, $\log_a b=c$, and exponential form, $a^c=b$.
+
+\begin{important}
+If $a>0$, $b>0$, and $a\ne1$, then
+\[
+  \log_a b=c\qquad\text{and}\qquad a^c=b
+\]
+are equivalent.
+\end{important}
+
+In this book, we only define logarithms for positive bases, and we exclude 1. (To see why we exclude 1, try to figure out what $\log_1 1$ is. We have $1^y=1$ for all real $y$, so $\log_1 x$ would not be a function.) We also will restrict each logarithm to having only real numbers in its domain and range.
+
+\Problems
+\begin{problem}{logs-06}
+Evaluate each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+\item $\log_2 4$
+\item $\log_2 8$
+\item $\log_2 16$
+\item $\log_a a^p$, where $a>0$ and $a\ne1$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+\begin{problem}{logs-07}
+\begin{problemparts}
+\item Find the domain and range of $f(x)=2^x$.
+\item Find the domain and range of $g(x)=\log_2 x$.
+\item Graph $f$ and $g$ on the same Cartesian plane.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-08}
+If $\log_5 a=\log_5 b$, then must we have $a=b$?
+\end{problem}
+\begin{problem}{logs-09}
+Solve the following inequalities:
+\begin{problemparts}
+\item $\log_4(2x-3)>2$
+\item $\log_{1/5}x>3$
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-10}
+\begin{problemparts}
+\item Find the domain of $h(x)=\log_{1/2}x$.
+\item Find the domain of $g(x)=\log_{1/2}(\log_5 x)$.
+\item Find the domain of $f(x)=\log_{1/2}(\log_5(\log_{1/3}x))$.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-11}
+Let $x=\log_4 128$.
+\begin{problemparts}
+\item Evaluate $4^x$.
+\item Evaluate $2^x$.
+\item Find $x$.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-12}
+Evaluate each of the following:
+\begin{multicols}{3}
+\begin{problemparts}
+\item $\log_{16}8$
+\item $\log_{3/2}4/9$
+\item $\log_{3\sqrt3}243$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+\begin{problem}{logs-13}
+Suppose that $a$ and $b$ are constants such that $f(x)=ax^b$, $f(3)=14$, and $f(27)=686$. Find $a$ and $b$.
+\end{problem}
+\begin{problem}{logs-14}
+How many ordered pairs of positive integers $(x,y)$ satisfy both $y\le5-x$ and $y\ge\log_2 x$?
+\end{problem}
+
+We start with a little practice computing a few simple logarithms.
+
+\begin{solution}{logs-06}
+\begin{problemparts}
+\item Because $2^2=4$, we have $\log_2 4=\log_2 2^2=2$.
+\item Because $2^3=8$, we have $\log_2 8=\log_2 2^3=3$.
+\item Because $2^4=16$, we have $\log_2 16=\log_2 2^4=4$.
+\item We raise $a$ to the power $p$ to get $a^p$, so $\log_a a^p=p$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+If $a>0$ and $a\ne1$, then
+\[
+  \log_a a^p=p.
+\]
+\end{important}
+
+One way to learn more about a new function is to find the domain, range, and graph of the function.
+
+\begin{solution}{logs-07}
+\begin{problemparts}
+\item We can raise 2 to any real power, so the domain of $f(x)=2^x$ is all real numbers. All powers of 2 are positive, so there are no nonpositive numbers in the range of $2^x$. We can make $2^x$ as small a positive number as we like by choosing a suitably small negative number for $x$. For example, when $x=-20$, we have $2^x=2^{-20}=1/2^{20}\approx0.000000954$. That's pretty small. Imagine what $2^x$ is if $x=-200$. So, the range of $f$ is all positive real numbers.
+
+\item Because $g(x)=\log_2 x$ is the inverse of $f(x)$, the domain of $g$ is the range of $f$, and vice versa. Therefore, the domain of $g$ is all positive real numbers and the range of $g$ is all real numbers. We can also see this by noting that $\log_2 x$ equals the power to which we must raise 2 in order to get $x$. So, the range is all real numbers because we can raise 2 to any real power. Similarly, the domain of $\log_2 x$ consists of all numbers that equal 2 raised to some power. As we just discussed, all positive real numbers can be expressed as 2 raised to some power. So, the domain of $g$ is all positive real numbers.
+
+\item \LogSideBySide{.30\linewidth}{
+By choosing a few values for $x$, we can plot $y=2^x$ and $y=\log_2 x$ as shown at right. Notice that the two graphs are reflections of each other over the line $y=x$. This is as expected, because $f(x)=2^x$ and $g(x)=\log_2 x$ are inverses of each other.
+}{\AlgebraFitPlot{\linewidth}{\LogInversePlot}}
+\end{problemparts}
+\end{solution}
+\begin{solution}{logs-08}
+Let both logarithms equal $x$. The equation $x=\log_5 a$ means that $5^x=a$. Similarly, $x=\log_5 b$ means that $5^x=b$. Therefore, we have $a=5^x=b$.\qedhere
+\end{solution}
+\begin{solution}{logs-09}
+\begin{problemparts}
+\item If $\log_4(2x-3)$ is greater than 2, then the expression $2x-3$ equals 4 raised to a power greater than 2. Because the function $4^y$ is increasing, when we raise 4 to any power greater than 2, the result is greater than $4^2$. Therefore, we have $2x-3>4^2$. Solving this inequality gives $x>19/2$.
+
+We also could have tackled this problem in much the same way we solved Problem 13.8. We start by assigning a variable to the logarithm, letting $y=\log_4(2x-3)$. Writing this in exponential form gives $4^y=2x-3$. Because $y>2$, we have $4^y>16$. Therefore, we have $2x-3>16$, so $x>19/2$, as before.
+
+\item In part (a), we rewrote $\log_4(2x-3)>2$ as $2x-3>4^2$. So, we might be inspired to do this:
+
+\begin{bogussolution}
+Because $\log_{1/5}x>3$, we have $x>(1/5)^3$, so $x>1/125$.
+\end{bogussolution}
+
+At first glance, this looks fine. But then we test it. If the solution really is $x>1/125$, then $x=1$ should satisfy the inequality. However, we have $\log_{1/5}1=0$, which clearly is not greater than 3. Where did we go wrong?
+
+Our mistake was rewriting the logarithm inequality in exponential form without thinking about what the inequality means.
+
+\begin{warning}
+Don't just perform algebraic manipulations blindly. Think about each step and make sure you know why it is valid.
+\end{warning}
+
+If $\log_{1/5}x>3$, then we must raise $1/5$ to a power greater than 3 to get $x$. Because $1/5$ is less than 1, when we raise $1/5$ to a power greater than 3, we get a number that is smaller than $(1/5)^3$, not greater than $(1/5)^3$. Therefore, we must have $x<(1/5)^3$, or $x<1/125$.
+
+We're not quite finished, and testing our answer will reveal why. When we consider trying numbers less than $1/125$ in the original inequality, $\log_{1/5}x>3$, we see that the logarithm is not defined if $x$ is nonpositive, so we must have $x>0$. Therefore, the full solution to the inequality is $0<x<1/125$.
+
+As with the previous part, we can also solve this problem by assigning a variable to the logarithm. Letting $y=\log_{1/5}x$, we have $(1/5)^y=x$, and the given inequality is $y>3$. Since $1/5$ is between 0 and 1, we have $(1/5)^y<(1/5)^3$, so $x<(1/5)^3=1/125$. Combining this with the restriction $x>0$ from the domain of the logarithm, we have $0<x<1/125$, as before.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{logs-10}[{Find the domain of $f(x)=\log_{1/2}(\log_5(\log_{1/3}x))$.}]
+We can either work from the inside out, by starting with the base $1/3$ logarithm, or we can work from the outside in, by starting with the base $1/2$ logarithm. We'll work from the outside in; see if you can find a solution working from the inside out.
+
+We let $h(x)=\log_{1/2}x$, which has all positive numbers as its domain. Next, we look at $g(x)=\log_{1/2}(\log_5 x)$. We know that the domain of $\log_{1/5}x$ is all positive numbers, so the output of $\log_5 x$ must be positive in order for $\log_{1/2}(\log_5 x)$ to be defined. The output of $\log_5 x$ is positive if and only if $x$ is a positive power of 5. We have $5^0=1$, and $5^y$ is an increasing function, so all real numbers greater than 1 are positive powers of 5. Therefore, the domain of $g(x)=\log_{1/2}(\log_5 x)$ is $(1,+\infty)$.
+
+Finally, we consider $f(x)=\log_{1/2}(\log_5(\log_{1/3}x))$, so that we have $f(x)=g(\log_{1/3}x)$. We know that the domain of $g$ is $(1,+\infty)$, so, in order to be able to evaluate $g(\log_{1/3}x)$, we must restrict $x$ to those values for which $\log_{1/3}x>1$. The statement $\log_{1/3}x>1$ means that the power to which we raise $1/3$ to get $x$ is greater than 1. Raising $1/3$ to a power greater than 1 gives a number less than $(1/3)^1$, so $x<\frac13$. Therefore, the domain of $f$ is $(0,1/3)$.
+
+We can check our answer by noting that if $0<x<\frac13$, then $\log_{1/3}x>1$, so $\log_5(\log_{1/3}x)>0$. Because $\log_5(\log_{1/3}x)$ is positive, we can take its logarithm with any positive base.\qedhere
+\end{solution}
+
+Now that we have a feel for how logarithmic functions behave, let's compute a few more specific logarithms.
+
+\begin{solution}{logs-11}[{Compute $\log_4 128$.}]
+Let $x=\log_4 128$. We don't know much yet about dealing with logarithms in equations, so we convert this equation to exponential form:
+\[
+  4^x=128.
+\]
+We know how to tackle this equation; we write 4 and 128 with a common base, 2, and we have $(2^2)^x=2^7$, so $2^{2x}=2^7$. The bases on both sides are the same, so the exponents must be the same. Therefore, we have $2x=7$, so $x=7/2$.\qedhere
+\end{solution}
+\begin{concept}
+We can often evaluate logarithms by setting the logarithm equal to $x$, then writing the resulting equation in exponential form.
+\end{concept}
+
+After we do so, we use the same tactic we used to solve exponential equations; we write constants in the problem as powers of a common base. We could also have done this from the beginning with our logarithm problem, so we have
+\[
+  \log_4 128=\log_{2^2}2^7.
+\]
+Now, it's easy to see that $2^2$ must be raised to the $7/2$ power to get $2^7$, so we have $\log_4 128=\log_{2^2}2^7=7/2$.
+
+\begin{concept}
+Finding a common exponential base between two numbers $a$ and $b$ often helps compute $\log_a b$ more easily.
+\end{concept}
+
+Here's a little more practice.
+
+\begin{solution}{logs-12}
+\begin{problemparts}
+\item We let $x=\log_{16}8$, so we have $16^x=8$. Writing the constants with a common base gives $(2^4)^x=2^3$, so $2^{4x}=2^3$. Therefore, we have $4x=3$, so $x=3/4$.
+
+We also could have noted that $\log_{16}8=\log_{2^4}2^3$, and we must raise $2^4$ to the $3/4$ power to get $2^3$, so $\log_{16}8=3/4$.
+
+\item We let $x=\log_{3/2}4/9$, so $(3/2)^x=4/9=(2/3)^2=(3/2)^{-2}$. Therefore, $x=-2$.
+
+\item We let $x=\log_{3\sqrt3}243$, so $(3\sqrt3)^x=243$. We have $3\sqrt3=3\cdot3^{1/2}=3^{3/2}$ and $243=3^5$, so our equation is $3^{3x/2}=3^5$. Therefore, we have $3x/2=5$, so $x=10/3$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{logs-13}
+Because $f(3)=14$ and $f(27)=686$, we have the system of equations
+\[
+  \begin{cases}a\cdot3^b=14,\\a\cdot27^b=686.\end{cases}
+\]
+Dividing the second equation by the first eliminates $a$ and leaves $27^b/3^b=49$. The bases on the left are both powers of 3, so we can simplify the left side by noting $27^b/3^b=(3^3)^b/3^b=3^{3b}/3^b=3^{2b}$, which makes our equation $3^{2b}=49$. Taking the square root of both sides gives $3^b=\pm7$. We can't have $3^b=-7$, so our equation is now just $3^b=7$. Now what? All this tells us is that $b$ is the power to which we raise 3 in order to get 7. We can't find this power without a calculator or computer, but we can write it as a logarithm: $b=\log_3 7$.
+
+Since $3^b=7$, we can use the equation $a\cdot3^b=14$ from above to find $a=14/3^b=2$.\qedhere
+\end{solution}
+
+\begin{solution}{logs-14}[{How many pairs of positive integers $(x,y)$ satisfy both $y\le5-x$ and $y\ge\log_2 x$?}]
+\emph{Solution 1: Casework.} There aren't many pairs of positive integers that satisfy the inequality $y\le5-x$, because if $x\ge5$, there are no positive integers $y$ such that $y\le5-x$. So, we only have to try the cases $x=1$, 2, 3, and 4.
+
+When $x=1$, we have $y\le4$ and $y\ge\log_2 1=0$, so there are 4 solutions for this case with $y$ as a positive integer, $(x,y)=(1,1)$, $(1,2)$, $(1,3)$, and $(1,4)$.
+
+When $x=2$, we have $y\le3$ and $y\ge1$ as our inequalities, so there are 3 solutions for this case, $(x,y)=(2,1)$, $(2,2)$, and $(2,3)$.
+
+When $x=3$, we have $y\le2$ and $y\ge\log_2 3$ as our inequalities. Because $2^1=2$ and $2^2=4$, we know that we must raise 2 to a power that is between 1 and 2 to get 3. So, we have $2>\log_2 3$, which means $(x,y)=(3,2)$ satisfies both inequalities. That gives us 1 solution for this case.
+
+When $x=4$, we have $y\le1$ and $y\ge2$ as our inequalities. There are no solutions for this case.
+
+This gives us a total of $4+3+1=8$ solutions.
+
+\begin{concept}
+Not all problems have nice neat solutions. Sometimes a little casework is required to find a solution.
+\end{concept}
+
+\LogSideBySide{.29\linewidth}{
+\emph{Solution 2: Graphing.} We graph the two inequalities as shown at right. The graph of $y\le5-x$ consists of the diagonal line shown and the region below this line. The graph of $y\ge\log_2 x$ consists of the graph of $y=\log_2 x$ and the shaded region above this graph. The points that satisfy both these inequalities are the dark shaded region and the solid portions of the graphs of $y=5-x$ and $y=\log_2 x$.
+}{\AlgebraFitPlot{\linewidth}{\LogLatticePlot}}
+We see that there are 8 lattice points (points with integer coordinates) with positive coordinates that are either in the darkest shaded region, or on the solid lines in the diagram. These points are in bold in the diagram. So, there are 8 ordered pairs of positive integers that satisfy both inequalities.\qedhere
+\end{solution}
+
+Our first solution is more rigorous than our second solution. While graphs can be excellent guides to finding an answer, they are not proofs. For example, our graph above of $y=\log_2 x$ appears to pass through $(2,1)$. But we can't just trust what the graph appears to be in order to be completely confident in our answer. We should confirm that it passes through $(2,1)$ by testing that $(2,1)$ satisfies the equation $y=\log_2 x$. Similarly, our graph of $y=\log_2 x$ appears to pass between the points $(3,1)$ and $(3,2)$. While this looks obvious, our casework solution is more thorough in explaining why this is the case.
+
+\begin{concept}
+Graphing can be a useful tool when working with unusual equations or inequalities.
+\end{concept}
+\begin{warning}
+Graphs are excellent for providing intuition about a problem, but they shouldn't be used as a key part of a proof or a rigorous solution to a problem.
+\end{warning}
+
+\Exercises
+\begin{exercise}
+Evaluate each of the following:
+\begin{multicols}{3}
+\begin{problemparts}
+\item $\log_4 256$
+\item $\log_3\frac19$
+\item $\log_{125}5$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+Evaluate each of the following:
+\begin{multicols}{3}
+\begin{problemparts}
+\item $\log_{125}25$
+\item $\log_{2\sqrt2}16$
+\item $\log_{1/3}9$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+Solve the equation $3\cdot2^x-9=14$.
+\end{exercise}
+\begin{exercise}
+Solve the equation $\log_2(x^2-2x-7)=3$.
+\end{exercise}
+\begin{exercise}
+Find the domain and range of each of the following:
+\begin{multicols}{2}
+\begin{problemparts}
+\item $f(x)=\log_{1/5}x$
+\item $g(x)=\log_6(\log_{1/5}x)$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}*
+Let $f(x)=\log_3(x-1)$ and $g(x)=\sqrt{\frac{x}{x-1}}$. Find the domain of $g(f(x))$. \mbox{\textbf{Hints:} 68}
+\end{exercise}

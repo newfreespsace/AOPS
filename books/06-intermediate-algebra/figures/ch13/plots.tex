@@ -1,0 +1,67 @@
+% Redrawn from source PDF pages 433, 438, 442, and 466.
+\newcommand{\LogSideBySide}[3]{%
+  \noindent
+  \begin{minipage}[t]{\dimexpr\linewidth-#1-.02\linewidth\relax}
+    \vspace{0pt}%
+    \setlength{\parindent}{2em}%
+    \setlength{\parskip}{\AlgebraParagraphSkip}%
+    \noindent\ignorespaces#2
+  \end{minipage}\hfill
+  \begin{minipage}[t]{#1}
+    \vspace{0pt}%
+    \centering#3\par
+  \end{minipage}\par
+}
+
+\newcommand{\LogGrowthPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.54cm,y=.66cm]
+    \draw[algebra axis,<->] (-4.8,0)--(4.8,0) node[below right] {$x$};
+    \draw[algebra axis,<->] (0,-.9)--(0,9.1) node[above] {$y$};
+    \draw[->,domain=4.65:-3.1,samples=60,smooth] plot (\x,{2^(-(\x))});
+    \draw[algebra axis,->,domain=-4.65:3.1,samples=60,smooth] plot (\x,{2^\x});
+    \node[left] at (-2.85,6) {$y=(\frac12)^x$};
+    \node[right] at (2.85,6) {$y=2^x$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\LogInversePlot}{%
+  \begin{tikzpicture}[algebra plot,x=.55cm,y=.55cm]
+    \draw[algebra axis,<->] (-4,0)--(8.5,0) node[right] {$x$};
+    \draw[algebra axis,<->] (0,-4)--(0,8.5) node[above] {$y$};
+    \draw[<->,domain=-3.8:3.05,samples=65,smooth] plot (\x,{2^\x});
+    \draw[<->,domain=-3.8:3.05,samples=65,smooth] plot ({2^\x},\x);
+    \node[right] at (3.15,7.3) {$y=2^x$};
+    \node[below] at (6.9,2.65) {$y=\log_2 x$};
+  \end{tikzpicture}%
+}
+
+\newcommand{\LogLatticePlot}{%
+  \begin{tikzpicture}[algebra plot,x=.62cm,y=.62cm]
+    \def\logcut{3.2849}%
+    \fill[AlgebraPale] (-3,6.5)--(6,6.5)--(6,{log2(6)})
+      -- plot[domain=6:.105,samples=60,smooth] (\x,{log2(\x)})
+      --(0,-3.25)--(-3,-3.25)--cycle;
+    \fill[AlgebraTeal!47] (-3,-3.25)--(-3,6.5)--(-1.5,6.5)
+      --(\logcut,{5-\logcut})
+      -- plot[domain=\logcut:.105,samples=50,smooth] (\x,{log2(\x)})
+      --(0,-3.25)--cycle;
+    \AlgebraFunctionGrid{-3}{6}{-3}{7}
+    \draw[algebra axis,<->] (-3.15,0)--(6.15,0) node[right] {$x$};
+    \draw[algebra axis,<->] (0,-3.4)--(0,6.7) node[above] {$y$};
+    \draw[<-] (-1.5,6.5)--(\logcut,{5-\logcut});
+    \draw[densely dashed,->] (\logcut,{5-\logcut})--(6,-1);
+    \draw[<-,domain=.105:\logcut,samples=60,smooth] plot (\x,{log2(\x)});
+    \draw[densely dashed,->,domain=\logcut:6,samples=30,smooth] plot (\x,{log2(\x)});
+    \foreach \point in {(1,1),(1,2),(1,3),(1,4),(2,1),(2,2),(2,3),(3,2)}
+      \fill \point circle[radius=1.4pt];
+  \end{tikzpicture}%
+}
+
+\newcommand{\LogDecayPlot}{%
+  \begin{tikzpicture}[algebra plot,x=.44cm,y=.56cm]
+    \draw[algebra axis,<->] (-2,0)--(9,0) node[right] {$x$};
+    \draw[algebra axis,<->] (0,-2)--(0,10) node[above] {$y$};
+    \draw[->,domain=0:8.9,samples=60,smooth] plot (\x,{8*2^(-\x/2)});
+    \fill (0,8) circle[radius=1.45pt];
+  \end{tikzpicture}%
+}

@@ -1,0 +1,135 @@
+% Printed pages 441--444 (source PDF pages 460--463).
+We've already switched from logarithmic notation to exponential notation as a step in several problems. In this section, we highlight this strategy with some more challenging problems. We also introduce the reverse strategy: using logarithms to simplify complicated exponential expressions.
+
+\Problems
+\begin{problem}{logs-30}
+If $\log_{10}5\approx0.699$, how many digits are in $5^{2006}$?
+\end{problem}
+\begin{problem}{logs-31}
+In this problem, we prove that $a^{\log_b c}=c^{\log_b a}$.
+\begin{problemparts}
+\item Simplify $\log_a a^{\log_b c}$. Simplify $\log_a c^{\log_b a}$.
+\item Use part (a) to prove that $a^{\log_b c}=c^{\log_b a}$.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-32}
+Suppose that $p$ and $q$ are positive numbers for which $\log_9 p=\log_{12}q=\log_{16}(p+q)$. What is the value of $q/p$? \ProblemSource{AHSME}
+\end{problem}
+
+\begin{solution}{logs-30}
+There's no way we're going to compute $5^{2006}$, so we need to find some way to count the digits of a number without knowing the number exactly. There are some large numbers whose digits are easy to count: powers of 10. For example, $10^{54}$ is a 1 followed by 54 zeroes, so it has 55 digits. We can use this observation to count the digits in other numbers, as well. For example, $3.5\times10^{63}$ starts with “35,” and then has 62 zeroes (one power of 10 turns 3.5 into 35: $3.5(10^{63})=35(10^{62})$).
+
+So, we'd like to write $5^{2006}$ in terms of powers of 10. This gives us the idea of writing the equation $\log_{10}5\approx0.699$ in exponential form, since this will give us 5 as a power of 10:
+\[
+  10^{0.699}\approx5.
+\]
+Therefore, we have
+\[
+  5^{2006}\approx(10^{0.699})^{2006}
+  =10^{(0.699)(2006)}=10^{1402.19}.
+\]
+This tells us that $5^{2006}$ is between $10^{1402}$ and $10^{1403}$. Since $10^{1402}$ has 1403 digits and $10^{1403}$ is the smallest positive base 10 number with 1404 digits, the number $5^{2006}$ must have 1403 digits.
+
+We could also have solved this problem by taking the base 10 logarithm of $5^{2006}$:
+\[
+  \log_{10}5^{2006}=2006\log_{10}5\approx(2006)(0.699)=1402.19.
+\]
+Putting this in exponential form gives us $5^{2006}\approx10^{1402.19}$, and the rest of our solution proceeds as before.\qedhere
+\end{solution}
+
+Problem 13.30 is an example of how we can take the base 10 logarithm of a number to count the digits in the decimal expansion of the number.
+
+\begin{solution}{logs-31}[{Prove that $a^{\log_b c}=c^{\log_b a}$.}]
+If the base of the logarithm in $a^{\log_b c}$ were $a$ instead of $b$, we'd know how to simplify it. But it isn't, so we'll have to find some other way to deal with such a complicated exponent. We do at least have an identity that gives us a way to turn exponents into factors of a product: $\log_x y^z=z\log_x y$. So, we can get $\log_b c$ out of the exponent of $a^{\log_b c}$ by taking the logarithm of $a^{\log_b c}$. But what base should we use?
+
+We try using $a$, since we have
+\[
+  \log_a a^{\log_b c}=(\log_b c)(\log_a a)=\log_b c,
+\]
+which is pretty simple. Let's see what happens when we take the base $a$ logarithm of $c^{\log_b a}$:
+\[
+  \log_a c^{\log_b a}=(\log_b a)(\log_a c).
+\]
+Back in Problem 13.20, we showed that $(\log_b a)(\log_a c)=\log_b c$, so we have
+\[
+  \log_a a^{\log_b c}=\log_b c=\log_a c^{\log_b a}.
+\]
+We have $\log_a x=\log_a y$ if and only if $x=y$, so the equation above gives us the desired $a^{\log_b c}=c^{\log_b a}$.
+
+Our proof does overlook the fact that $a$ could be 1, in which case we can't take the logarithm base $a$. If $a=1$, we have $a^{\log_b c}=1$ and $c^{\log_b a}=c^{\log_b 1}=c^0=1$, so we still have $a^{\log_b c}=c^{\log_b a}$. We also could have gotten around this difficulty by seeing that we could use any base when we took the logarithms of $a^{\log_b c}$ and $c^{\log_b a}$. Using the multiplication identity in Exercise 13.3.6, we have
+\[
+  \log_d a^{\log_b c}=(\log_b c)(\log_d a)
+  =(\log_d c)(\log_b a)=\log_d c^{\log_b a}.
+\]
+In our last step, we used the logarithm identity $\log_x y^n=n\log_x y$ in reverse, writing the product $(\log_b a)(\log_d c)$ as $\log_d c^{\log_b a}$. Because the bases are the same in $\log_d a^{\log_b c}=\log_d c^{\log_b a}$, so are the arguments: $a^{\log_b c}=c^{\log_b a}$.\qedhere
+\end{solution}
+
+Problem 13.31 gives us a strategy for dealing with complicated exponents:
+\begin{concept}
+If you have an expression containing a complicated exponent, take the logarithm of it to turn the exponent into a factor.
+\end{concept}
+\begin{warning}
+This “take the logarithm to remove complicated exponents” strategy does not work on sums or differences of expressions. For example,
+\[
+\log_a(b^x+c^y)\qquad\text{does not equal}\qquad x\log_a b+y\log_a c.
+\]
+\end{warning}
+
+\begin{solution}{logs-32}
+All the bases are different, as are the arguments $p$, $q$, and $p+q$. Moreover, the bases aren't all powers of the same integer. So, there's no obvious way to use our identities.
+
+In other problems, when we've been stuck working with logarithms, we've tried using exponential notation instead. Let's try this strategy here. We start with $\log_9 p=\log_{12}q$. Writing this in exponential form gives
+\[
+  9^{\log_{12}q}=p\qquad\text{or}\qquad 12^{\log_9 p}=q.
+\]
+Yuck. It might be possible to find a solution from here, but those are pretty forbidding equations.
+
+We've introduced new variables to simplify complicated equations before. Let's try that here:
+\[
+  x=\log_9 p=\log_{12}q=\log_{16}(p+q).
+\]
+This gives us much simpler exponential equations:
+\[
+  9^x=p,\qquad 12^x=q,\qquad\text{and}\qquad16^x=p+q.
+\]
+We might then note that this makes our original equation $9^x+12^x=16^x$, but this doesn't seem to help us with $q/p$. Instead, we divide the second equation by the first to find a simple expression for $q/p$:
+\[
+  \frac qp=\frac{12^x}{9^x}=\left(\frac43\right)^x.
+\]
+But how can we find $(4/3)^x$?
+
+We haven't used the equation $16^x=p+q$, and we expect we'll have to. Comparing this to our other equations, we note that $16^x/12^x=(4/3)^x$, which is the quantity we seek. So, we divide $16^x=p+q$ by $12^x=q$ to give
+\[
+  \left(\frac43\right)^x=\frac{p+q}{q}=\frac pq+1.
+\]
+So, we have
+\[
+  \frac qp=\frac pq+1.
+\]
+Letting $t=\frac qp$, this means we have $t=\frac1t+1$, so we have $t^2-t-1=0$. Applying the quadratic formula gives
+\[
+  t=\frac{1\pm\sqrt5}{2}.
+\]
+We must have $t>0$, since $\frac qp=\left(\frac43\right)^x>0$. Since $\frac{1-\sqrt5}{2}$ is negative, the only possible value of $\frac qp$ is $t=\frac{1+\sqrt5}{2}$.
+
+We could also have divided our equation $9^x+12^x=16^x$ by $9^x$ to get $1+(4/3)^x=(4/3)^{2x}$, because $(16/9)^x=(4/3)^{2x}$. Letting $t=(4/3)^x$ leads to the same quadratic as before.\qedhere
+\end{solution}
+
+Recall our story about the magic camel from page 382. In Problem 13.32, the variable $x$ is a magic camel---we don't ever find $x$, but we use it to recast the problem in a more convenient form that allows us to solve the problem.
+
+\Exercises
+\begin{exercise}
+Suppose that $\log_{10}xy^3=1$ and $\log_{10}x^2y=1$. What is $\log_{10}xy$? \ProblemSource{AMC 12}
+\end{exercise}
+\begin{exercise}
+If $60^a=3$ and $60^b=5$, then find $12^{(1-a-b)/[2(1-b)]}$. \ProblemSource{AHSME}
+\end{exercise}
+\begin{exercise}
+If $\log_2 p=\log_3 r=\log_{36}17$, then determine $pr$. \ProblemSource{Mandelbrot} \mbox{\textbf{Hints:} 67}
+\end{exercise}
+\begin{exercise}
+Suppose that $a>b>0$. Solve the equation $(a^4-2a^2b^2+b^4)^{y-1}=(a-b)^{2y}(a+b)^{-2}$ for $y$ in terms of $a$ and $b$.
+\end{exercise}
+\begin{exercise}
+Find all $x$ such that $x^{\log_{10}x}=\frac{x^3}{100}$. \ProblemSource{AHSME}
+\end{exercise}

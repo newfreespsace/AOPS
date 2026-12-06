@@ -1,0 +1,143 @@
+% Printed pages 26–29 (source PDF pages 39–42), stopping at Section 1.7.
+In this section we’ll prove some basic identities for the trig functions. The first identity is the most fundamental and also the most useful.
+
+\begin{problem}{c01-23}
+Prove that, for any $\theta\in\mathbb R$,
+\[ (\sin\theta)^2+(\cos\theta)^2=1. \]
+\end{problem}
+\begin{solution}{c01-23}
+We recall that, for any $\theta\in\mathbb R$, the point $(\cos\theta,\sin\theta)$ is, by definition, on the circle centered at $(0,0)$ with radius 1. But of course any point $(x,y)$ on that circle satisfies the equation $x^2+y^2=1$, and that proves our identity!\qedhere
+\end{solution}
+
+By convention, we usually write powers of trig functions with a notational shorthand: $\sin^2\theta$ denotes $(\sin\theta)^2$ and similarly $\cos^2\theta$ denotes $(\cos\theta)^2$. Thus, our fundamental identity becomes simply:
+
+\begin{important}
+For any $\theta\in\mathbb R$,
+\[ \sin^2\theta+\cos^2\theta=1. \]
+\end{important}
+
+It’s hard to overstate how fundamental this identity is to calculus, and we’ll see it reappear time and time again throughout the rest of the book.
+
+Next, we have the angle addition and subtraction formulas. These are a bit difficult to prove (see Section~\IfRefUndefinedExpandable{sec:c01-a}{1.A}{\ref{sec:c01-a}} for some further discussion), so we will just present them without proof:
+
+\begin{important}
+For any $\alpha,\beta\in\mathbb R$,
+\begin{align*}
+\sin(\alpha+\beta)&=\sin\alpha\cos\beta+\cos\alpha\sin\beta\\
+\sin(\alpha-\beta)&=\sin\alpha\cos\beta-\cos\alpha\sin\beta\\
+\cos(\alpha+\beta)&=\cos\alpha\cos\beta-\sin\alpha\sin\beta\\
+\cos(\alpha-\beta)&=\cos\alpha\cos\beta+\sin\alpha\sin\beta
+\end{align*}
+\end{important}
+
+While these formulas in their general form are not especially useful for calculus, some specific applications of them are very important. In particular:
+
+\begin{problem}{c01-24}
+Find simple formulas for $\sin2\theta$ and $\cos2\theta$ in terms of $\sin\theta$ and/or $\cos\theta$.
+\end{problem}
+\begin{solution}{c01-24}
+We can just use our angle-addition formulas from above. Specifically,
+\[ \sin2\theta=\sin(\theta+\theta)=\sin\theta\cos\theta+\cos\theta\sin\theta=2\sin\theta\cos\theta. \]
+Similarly,
+\[ \cos2\theta=\cos(\theta+\theta)=\cos^2\theta-\sin^2\theta. \]
+The latter formula is sometimes simplified using $\sin^2\theta+\cos^2\theta=1$ to write it only in terms of $\sin$ or of $\cos$:
+\[ \cos2\theta=\cos^2\theta-\sin^2\theta=2\cos^2\theta-1=1-2\sin^2\theta.\qedhere \]
+\end{solution}
+
+The formulas from Problem~\ref{prob:c01-24} are called the \textbf{double-angle formulas}:
+
+\begin{important}
+\textbf{Double-angle formulas}: for any $\theta\in\mathbb R$,
+\begin{align*}
+\sin2\theta&=2\sin\theta\cos\theta,\\
+\cos2\theta&=\cos^2\theta-\sin^2\theta\\
+&=2\cos^2\theta-1\\
+&=1-2\sin^2\theta.
+\end{align*}
+\end{important}
+
+As an exercise, you’ll be asked to find formulas for $\sin\frac\theta2$ and $\cos\frac\theta2$. Not surprisingly, these are called the \textbf{half-angle formulas}.
+
+The formula in the next problem is also commonly used in calculus:
+
+\begin{problem}{c01-25}
+Prove that $\tan^2\theta+1=\sec^2\theta$ for all $\theta\in\mathbb R$ where both sides are defined.
+\end{problem}
+\begin{solution}{c01-25}
+Our first step is a common trig-problem strategy:
+
+\begin{concept}
+When dealing with a trigonometric expression, it is often helpful to write everything in terms of sines and cosines.
+\end{concept}
+
+We write the left side of our desired identity as
+\[ \tan^2\theta+1=\frac{\sin^2\theta}{\cos^2\theta}+1. \]
+Putting this over a common denominator gives us
+\[ \frac{\sin^2\theta+\cos^2\theta}{\cos^2\theta}. \]
+But the numerator is just 1---remember, this is our most basic trig identity (from Problem~\ref{prob:c01-23}). Thus, our expression is just $\frac{1}{\cos^2\theta}$, which by definition is $\sec^2\theta$.\qedhere
+\end{solution}
+
+Finally, let’s see how some of these identities work in a nontrivial trig problem.
+
+\begin{problem}{c01-26}
+Given that $t\in\mathbb R$ satisfies $(1+\sin t)(1+\cos t)=\frac54$, compute $(1-\sin t)(1-\cos t)$. \ProblemSource{AIME}
+\end{problem}
+\begin{solution}{c01-26}
+It’s not immediately clear how to start, so we can begin by assigning a variable to what we want to compute.
+
+\begin{concept}
+In general, when trying to evaluate a complicated expression, set some variable equal to the complicated expression. Then try to combine this new equation with the given data to solve for the variable.
+\end{concept}
+
+We let $x=(1-\sin t)(1-\cos t)$ be the expression that we want. This gives us a system of equations:
+\begin{align*}
+(1+\sin t)(1+\cos t)&=\frac54,\\
+(1-\sin t)(1-\cos t)&=x.
+\end{align*}
+There doesn’t seem to be any good choice other than to multiply out the two left sides.
+\begin{align*}
+1+\sin t\cos t+\cos t+\sin t&=\frac54,\\
+1+\sin t\cos t-\cos t-\sin t&=x.
+\end{align*}
+We notice that all of the left side terms are the same (but some with different signs), so adding and subtracting the equations will make some terms cancel. In particular, adding them gives
+\begin{equation*}
+2+2\sin t\cos t=\frac54+x, \tag{1}\label{eq:c01-aime-1}
+\end{equation*}
+and subtracting them gives
+\begin{equation*}
+2\cos t+2\sin t=\frac54-x. \tag{2}\label{eq:c01-aime-2}
+\end{equation*}
+You might recognize the double-angle formula for sine in equation \eqref{eq:c01-aime-1}, and try to replace $2\sin t\cos t=\sin2t$. But that doesn’t really get us closer to our goal of solving for $x$. We want to make all the $t$ terms cancel. Instead, a better idea is to square equation \eqref{eq:c01-aime-2}, because that will create $\sin^2 t$ and $\cos^2 t$ terms that we should be able to eliminate completely. Squaring \eqref{eq:c01-aime-2} gives us
+\begin{equation*}
+4\cos^2t+8\sin t\cos t+4\sin^2t=\frac{25}{16}-\frac52x+x^2. \tag{3}\label{eq:c01-aime-3}
+\end{equation*}
+This is good, because $4\cos^2t+4\sin^2t=4$. So \eqref{eq:c01-aime-3} becomes
+\begin{equation*}
+4+8\sin t\cos t=\frac{25}{16}-\frac52x+x^2. \tag{4}\label{eq:c01-aime-4}
+\end{equation*}
+Aha! Multiplying \eqref{eq:c01-aime-1} by 4 and subtracting from \eqref{eq:c01-aime-4} will cancel all the $t$ terms! We get
+\[ 4-8=\left(\frac{25}{16}-\frac52x+x^2\right)-4\left(\frac54+x\right). \]
+This is just a quadratic in $x$, which after simplification is
+\[ x^2-\frac{13}{2}x+\frac9{16}=0, \]
+so by the quadratic formula the solutions to the quadratic are $x=\frac{13}{4}\pm\sqrt{10}$. But which solution do we want?
+
+\begin{concept}
+Sine and cosine have ranges $[-1,1]$, and these ranges often put bounds on possible values of expressions defined in terms of sine and cosine.
+\end{concept}
+
+We recall that we defined $x=(1-\sin t)(1-\cos t)$. Each term on the right side has value in the interval $[0,2]$, so we know that $x\in[0,4]$. However, $\frac{13}{4}+\sqrt{10}>3+3=6$ is way too big. So we must have $x=\frac{13}{4}-\sqrt{10}$ as our answer.\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}
+Compute $\sin\frac\pi{12}$ and $\cos\frac\pi{12}$.
+\end{exercise}
+\begin{exercise}
+Find formulas for $\sin\frac\theta2$ and $\cos\frac\theta2$ in terms of $\sin\theta$ and/or $\cos\theta$.
+\end{exercise}
+\begin{exercise}
+Find a formula for $\tan(\alpha+\beta)$ in terms of $\tan\alpha$ and $\tan\beta$. \CalculusHints{151}
+\end{exercise}
+\begin{exercise}
+Find formulas for $\tan2\theta$ and $\tan\frac\theta2$.
+\end{exercise}

@@ -1,0 +1,16 @@
+% 原书印刷第 11 页（PDF 第 24 页）。
+\begin{center}
+\AlgebraFitPlot{.78\linewidth}{%
+  \begin{tikzpicture}[algebra plot,x=1cm,y=1cm]
+    \foreach \shift/\ends/\interval in {0/white/{(a,b)},5.6/black/{[a,b]}} {
+      \begin{scope}[xshift=\shift cm]
+        \draw[algebra axis,<->] (0,0)--(4.6,0);
+        \draw[line width=1.45pt] (1.1,0)--(3.5,0);
+        \filldraw[fill=\ends] (1.1,0) circle[radius=2pt] node[below=2pt] {$a$};
+        \filldraw[fill=\ends] (3.5,0) circle[radius=2pt] node[below=2pt] {$b$};
+        \node at (2.3,-.62) {$\interval$};
+      \end{scope}
+    }
+  \end{tikzpicture}%
+}
+\end{center}

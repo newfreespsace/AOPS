@@ -1,3 +1,148 @@
-% 14.2 Evaluating Expressions With Radicals
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书印刷第 465--469 页（PDF 第 484--488 页）。
+前面已经看到，把含根式的方程两边乘方，可以有效地化简方程。本节用这一策略求含根式的表达式的值。
 
+\begin{algebraextra}
+\emph{数学带我们进一步远离人类事务，进入绝对必然的领域。现实世界和一切可能的世界都必须遵从这种必然性。}\hfill\mbox{——伯特兰·罗素}
+\end{algebraextra}
+
+\Problems
+\begin{problem}{rad-09}
+\begin{problemparts}
+\item 化简 $\sqrt{3+2\sqrt2}$。
+\item 设 $\sqrt{74-12\sqrt{30}}=\sqrt a-\sqrt b$，其中 $a$、$b$ 为整数。求 $a$ 和 $b$，并化简 $\sqrt{74-12\sqrt{30}}$。
+\item 化简 $\sqrt[3]{45-29\sqrt2}$。
+\end{problemparts}
+\end{problem}
+\begin{problem}{rad-10}
+$\sqrt{23}+\sqrt{39}$ 介于哪两个相邻的整数之间？（不要用计算器！）\ProblemSource{Mandelbrot}
+\end{problem}
+\begin{problem}{rad-11}
+本题要化简 $\sqrt[3]{\sqrt{\frac{980}{27}}+6}-\sqrt[3]{\sqrt{\frac{980}{27}}-6}$。
+\begin{problemparts}
+\item 设 $a=\sqrt[3]{\sqrt{\frac{980}{27}}+6}$，$b=\sqrt[3]{\sqrt{\frac{980}{27}}-6}$，用 $x$ 表示待化简的表达式。写出 $a$、$b$、$x$ 之间的关系。
+\item 写出两个联系 $a$ 和 $b$ 且不含根号的方程。
+\item 将 (b) 中的两个方程与 (a) 中的方程结合，得到一个可以求出 $x$ 的方程，并求出 $x$。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{rad-09}[{\begin{problemparts}
+\item 化简 $\sqrt{3+2\sqrt2}$。
+\item 设 $\sqrt{74-12\sqrt{30}}=\sqrt a-\sqrt b$，其中 $a$、$b$ 为整数。求出 $a$ 和 $b$，然后化简 $\sqrt{74-12\sqrt{30}}$。
+\item 化简 $\sqrt[3]{45-29\sqrt2}$。
+\end{problemparts}}]
+\begin{problemparts}
+\item 我们知道平方能消去根式，但目前没有方程可以平方。从 $x=\sqrt{3+2\sqrt2}$ 出发，两边平方得 $x^2=3+2\sqrt2$。这不能直接给出 $x$，却提示了 $x$ 可能具有的形式。形如 $a+b\sqrt2$ 的数的平方是 $a^2+2b^2+2ab\sqrt2$，所以猜想 $x=a+b\sqrt2$，其中 $a$、$b$ 为整数。于是得到
+\[
+  a^2+2b^2+2ab\sqrt2=3+2\sqrt2.
+\]
+若有整数 $a$、$b$ 满足这个方程，那么 $a^2+2b^2=3$，且 $2ab=2$。可以继续用代数方法求 $a$、$b$，也可以直接看出 $a=b=1$ 和 $a=b=-1$ 都满足这两个等式。答案必须为正，所以 $\sqrt{3+2\sqrt2}=1+\sqrt2$。
+
+\item 上一问的基本策略是猜测答案具有 $a+b\sqrt2$ 的形式。麻烦的是，几种形式不同的数平方后都能得到形如 $p-q\sqrt{30}$ 的数。例如，$a-b\sqrt{30}$ 或 $a\sqrt2-b\sqrt{15}$ 平方后都具有这一形式。此外，还有几种情形需要考察。与其单独猜其中一种，不如试用更一般的表达式 $\sqrt a-\sqrt b$，其中 $a$、$b$ 为整数。
+
+若 $\sqrt{74-12\sqrt{30}}=\sqrt a-\sqrt b$，则两边平方得
+\[
+  74-12\sqrt{30}=a+b-2\sqrt{ab}.
+\]
+所以必有 $a+b=74$，且 $2\sqrt{ab}=12\sqrt{30}$。第二个方程两边除以 2 后平方，得到 $ab=1080$。由 $a+b=74$ 解出 $a=74-b$，代入 $ab=1080$ 并整理，得 $b^2-74b+1080=0$。注意，对左边作因式分解与直接求解方程组 $a+b=74$、$ab=1080$ 一样，都是要找两个和为 74、积为 1080 的数。可得 $a$ 和 $b$ 是 54 和 20。因为 $\sqrt{74-12\sqrt{30}}$ 必为正，所以要选取 $a$ 和 $b$ 使 $\sqrt a-\sqrt b$ 为正。因此
+\[
+  \sqrt{74-12\sqrt{30}}=\sqrt{54}-\sqrt{20}=3\sqrt6-2\sqrt5.
+\]
+
+\item 和前两问一样，先猜测答案的形式。令
+\[
+  \sqrt[3]{45-29\sqrt2}=a-b\sqrt2,
+\]
+其中 $a$、$b$ 为整数。两边立方得 $45-29\sqrt2=a^3-3a^2b\sqrt2+6ab^2-2b^3\sqrt2$。比较两边不含根号的部分和含 $\sqrt2$ 的部分，得到方程组
+\begin{align*}
+  a^3+6ab^2&=45,\\
+  -3a^2b-2b^3&=-29.
+\end{align*}
+对这两个方程的左边分别作因式分解，可得
+\begin{align*}
+  a(a^2+6b^2)&=45,\\
+  b(3a^2+2b^2)&=29.
+\end{align*}
+若 $a$、$b$ 为整数，第二个方程表明，$b$ 与某个整数的乘积是 29。因此 $b$ 必为 1 或 29。若 $b=29$，由第二个方程得 $3a^2+2(29^2)=1$，显然没有整数解。若 $b=1$，则 $3a^2+2=29$，解得 $a=\pm3$。把两个值分别代入第一个方程，可知 $(a,b)=(3,1)$ 是方程组的一组解，所以 $\sqrt[3]{45-29\sqrt2}=3-\sqrt2$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{rad-10}[{$\sqrt{23}+\sqrt{39}$ 介于哪两个相邻的整数之间？\ProblemSource{Mandelbrot}}]
+我们又遇到了平方根，又想通过平方来消去平方根，也同样没有现成的方程可以平方。情形和上一题一样，所以试试类似的策略。
+\begin{concept}
+当新题的难点与已经会做的题相同，试着沿用先前奏效的策略。
+\end{concept}
+令 $x=\sqrt{23}+\sqrt{39}$，就有了一个可以处理的方程。将 $x$ 平方，结果只含一个根式。我们试一试，看看能得到什么：
+\[
+  x^2=62+2\sqrt{897}.
+\]
+因为 $\sqrt{897}$ 略小于 $\sqrt{900}=30$，所以 $x^2$ 略小于 $62+2\cdot30=122$。由 $x^2<122$ 知 $x<12$。但 $x$ 是大于 11，还是小于 11 呢？若 $x^2=120.9$，就有 $x<11$；若 $x^2=121.1$，则 $x>11$。所以要判断 $62+2\sqrt{897}$ 大于还是小于 121。这等价于比较 $2\sqrt{897}$ 和 $121-62=59$，也就等价于比较 $\sqrt{897}$ 和 $59/2=29.5$。由于 $(29.5)^2=870.25<897$，所以 $\sqrt{897}>29.5$。因此
+\[
+  x^2=62+2\sqrt{897}>62+2(29.5)=121,
+\]
+所以 $x>11$，即 $\sqrt{23}+\sqrt{39}$ 介于 11 与 12 之间。\qedhere
+\end{solution}
+
+\begin{solution}{rad-11}[{化简 $\sqrt[3]{\sqrt{\frac{980}{27}}+6}-\sqrt[3]{\sqrt{\frac{980}{27}}-6}$。}]
+先用上一题的方法。令
+\[
+  x=\sqrt[3]{\sqrt{\frac{980}{27}}+6}-\sqrt[3]{\sqrt{\frac{980}{27}}-6}.
+\]
+此时可以将两边立方，但这两个根式看起来相当复杂。问题 14.8 也有类似的困难，我们当时用换元简化了问题。这里再试一次。令 $a=\sqrt[3]{\sqrt{\frac{980}{27}}+6}$，$b=\sqrt[3]{\sqrt{\frac{980}{27}}-6}$，所求的就是 $a-b$ 的值。
+
+对 $a$、$b$ 的表达式分别取立方，试着消去外层根号，得到
+\[
+  a^3=\sqrt{\frac{980}{27}}+6\qquad\text{和}\qquad b^3=\sqrt{\frac{980}{27}}-6.
+\]
+从第一个方程减去第二个，可以消去平方根，得到 $a^3-b^3=12$。
+
+这个方程简单多了，但我们仍要求出 $a-b$。从 $a^3-b^3=12$ 的左边提出因式 $a-b$ 用处不大，因为只能得到 $(a-b)(a^2+ab+b^2)=12$。不妨回到最初的策略，把所求表达式记为 $x$。现在可以用 $a$、$b$ 表示 $x$，即 $x=a-b$。希望通过代数变形求出 $x$。把 $a-b$ 立方会得到含有 $a^3-b^3$ 的表达式，而我们已知 $a^3-b^3=12$。因此试着立方：
+\begin{align*}
+  x^3=(a-b)^3&=a^3-3a^2b+3ab^2-b^3\\
+              &=a^3-b^3-3ab(a-b)=12-3ab(a-b).
+\end{align*}
+这一做法有希望，因为 $a-b$ 可以用 $x$ 代替。再来看 $ab$，有
+\begin{align*}
+  ab&=\sqrt[3]{\sqrt{\frac{980}{27}}+6}\cdot\sqrt[3]{\sqrt{\frac{980}{27}}-6}\\
+    &=\sqrt[3]{\left(\sqrt{\frac{980}{27}}+6\right)
+                \left(\sqrt{\frac{980}{27}}-6\right)}
+      =\sqrt[3]{\frac{980}{27}-36}
+      =\sqrt[3]{\frac8{27}}=\frac23.
+\end{align*}
+现在方程化为 $x^3=12-2x$。整理得 $x^3+2x-12=0$。寻找 $x^3+2x-12$ 的有理根，可知 $x=2$ 是一个根。因式分解得到 $x^3+2x-12=(x-2)(x^2+2x+6)$，所以
+\[
+  (x-2)(x^2+2x+6)=0.
+\]
+由于 $x^2+2x+6$ 没有实根，$x=2$ 是 $x^3+2x-12=0$ 的唯一实数解。因此
+\[
+  \sqrt[3]{\sqrt{\frac{980}{27}}+6}-\sqrt[3]{\sqrt{\frac{980}{27}}-6}=x=2.\qedhere
+\]
+\end{solution}
+
+问题 14.11 的总体策略与本章前面各题相同，都是消去根式。除了将方程两边立方，这里又用了一种消去根式的方法，即换元。第 20.2 节还会介绍更多用换元法化简表达式的例子。
+
+\Exercises
+\begin{exercise}
+化简 $\sqrt{6+\sqrt{11}}+\sqrt{6-\sqrt{11}}$。
+\end{exercise}
+\begin{exercise}
+化简下列各式：
+\begin{multicols}{2}
+\begin{problemparts}
+\item $\sqrt{49+28\sqrt3}$
+\item $\sqrt[4]{49+20\sqrt6}$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+求满足下式的正整数有序数对 $(a,b)$，其中 $a<b$：
+\[
+  \sqrt{1+\sqrt{21+12\sqrt3}}=\sqrt a+\sqrt b.
+\]
+\ProblemSource{ARML}
+\end{exercise}
+\begin{exercise}
+$\sqrt2+\sqrt3$ 和 $\sqrt{10}$ 哪一个更大？（不要用计算器！）
+\end{exercise}
+\begin{exercise}
+求 $(52+6\sqrt{43})^{3/2}-(52-6\sqrt{43})^{3/2}$ 的值。\ProblemSource{AIME}
+\end{exercise}

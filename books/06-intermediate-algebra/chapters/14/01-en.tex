@@ -1,0 +1,335 @@
+% Printed pages 456--465 (source PDF pages 475--484).
+\Problems
+\begin{problem}{rad-01}
+Consider the equation $x=\sqrt{2x+24}$.
+\begin{problemparts}
+\item Square the given equation to produce a new equation. Solve your new equation.
+\item Do all your solutions from (a) satisfy $x=\sqrt{2x+24}$?
+\end{problemparts}
+\end{problem}
+\begin{problem}{rad-02}
+Find all $x$ such that $\sqrt{6-x}-\sqrt{10+3x}=2$.
+\end{problem}
+\begin{problem}{rad-03}
+In this problem, we solve the equation $\sqrt{x^2-5x+4}-\sqrt{x^2-10x+9}=x-1$.
+\begin{problemparts}
+\item Factor the quadratics.
+\item Solve the original equation.
+\item Check your solutions. You should have 2 solutions. If you don't, try the problem again.
+\end{problemparts}
+\end{problem}
+\begin{problem}{rad-04}
+Find all real numbers $x$ such that $3\sqrt{x}\ge x+2$.
+\end{problem}
+\begin{problem}{rad-05}
+\begin{problemparts}
+\item Find all $r$ such that $\sqrt{r+2}\ge-r$.
+\item Test your solution by substituting a variety of values of $r$ into the inequality. If you find values of $r$ that satisfy the inequality but are not among the solutions you found in part (a), do part (a) over again.
+\end{problemparts}
+\end{problem}
+\begin{problem}{rad-06}
+Prove that $\dfrac{\sqrt{3n+1}}{\sqrt{3n+4}}\ge\dfrac{2n+1}{2n+2}$ for all nonnegative integers $n$.
+\end{problem}
+\begin{problem}{rad-07}
+Find all $x$ such that $\sqrt[3]{2x^2+3x-26}=x-2$.
+\end{problem}
+\begin{problem}{rad-08}
+In this problem, we solve the equation $\sqrt[3]{13x+37}-\sqrt[3]{13x-37}=\sqrt[3]{2}$.
+\begin{problemparts}
+\item Let $a=\sqrt[3]{13x+37}$ and $b=\sqrt[3]{13x-37}$. Find two equations relating $a$ and $b$.
+\item Find $ab$.
+\item Find $x$.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{rad-01}[{Find all solutions to the equation $x=\sqrt{2x+24}$.}]
+The radical on the right side of our equation is the major complication in this problem. We get rid of it by squaring the equation.
+\begin{concept}
+One way to get rid of a radical in an equation is to raise both sides to a power that gets rid of the radical.
+\end{concept}
+Squaring both sides of the equation gives us $x^2=2x+24$. Rearranging and factoring gives $(x-6)(x+4)=0$, which has solutions $x=6$ and $x=-4$.
+
+Because we squared the equation as a step in our solution, we must check that our solutions are not extraneous. When $x=6$, our equation is $6=\sqrt{2(6)+24}$, which is true. When $x=-4$, we have $\sqrt{2x+24}=4$, so we do not have $x=\sqrt{2x+24}$. Our original equation is not satisfied by $x=-4$, but our squared equation is; therefore, the solution $x=-4$ is extraneous.
+\begin{warning}
+Whenever we square an equation as a step in solving it, we have to check that our solutions are valid. If a solution to the squared equation does not satisfy our original equation, then the solution is called \textbf{extraneous}. An extraneous solution is not a valid solution to the original equation.
+\end{warning}
+In conclusion, the only solution to $x=\sqrt{2x+24}$ is $x=6$.\qedhere
+\end{solution}
+
+Let's try our radical-removal strategy on some more complicated problems.
+
+\begin{solution}{rad-02}
+\emph{Solution 1: Square first.} Squaring both sides of the equation to get rid of the radicals gives us $6-x-2\sqrt{(6-x)(10+3x)}+10+3x=4$, so
+\[
+  2x+12=2\sqrt{(6-x)(10+3x)}.
+\]
+Dividing both sides by 2 and then squaring again, we have
+\[
+  x^2+12x+36=-3x^2+8x+60,
+\]
+so $4x^2+4x-24=0$. Dividing by 4 gives us $x^2+x-6=0$, and factoring gives $(x+3)(x-2)=0$. Our solutions appear to be $x=-3$ and $x=2$. Because we squared the equation (twice) on the way to our solution, we have to check if our solutions are extraneous.
+
+For $x=-3$, we have $\sqrt{6-(-3)}-\sqrt{10-9}=3-1=2$, so this solution is valid. For $x=2$, we have $\sqrt{6-2}-\sqrt{10+6}=2-4=-2$ on the left side, which does not equal the right side, 2. Therefore, $x=2$ is an extraneous solution, and $x=-3$ is the only solution to the original equation.
+
+\emph{Solution 2:} We first move one of the radicals to the right side of the equation to give the equation $\sqrt{6-x}=\sqrt{10+3x}+2$, and then we square both sides to find:
+\[
+  6-x=10+3x+4\sqrt{10+3x}+4.
+\]
+Simplifying this equation gives $-8-4x=4\sqrt{10+3x}$. Dividing by 4 gives us $-2-x=\sqrt{10+3x}$. Squaring both sides of this equation gives $x^2+4x+4=10+3x$, so $x^2+x-6=0$. From here, the rest of the solution is the same as before.\qedhere
+\end{solution}
+
+Either solution to Problem 14.2 is fine, but the second solution has the advantage of avoiding quadratic expressions until the final equation.
+\begin{concept}
+Rearranging an equation with radicals before raising it to a power may simplify the algebra you have to perform to solve the equation.
+\end{concept}
+
+\begin{solution}{rad-03}[{Solve the equation $\sqrt{x^2-5x+4}-\sqrt{x^2-10x+9}=x-1$.}]
+We first factor the quadratics inside the radicals to see if there are any useful relationships to exploit:
+\[
+  \sqrt{(x-1)(x-4)}-\sqrt{(x-1)(x-9)}=x-1.
+\]
+We immediately see that if $x=1$, then both sides equal 0, so $x=1$ is one solution. What's wrong with the following:
+\begin{bogussolution}
+If $x\ne1$, we can divide both sides by $\sqrt{x-1}$, to give
+\[
+  \sqrt{x-4}-\sqrt{x-9}=\sqrt{x-1}.
+\]
+We could start squaring and manipulating, and so on, but instead we can do something clever. We note that $x-4$ is smaller than $x-1$ for all $x$, so $\sqrt{x-4}$ is less than $\sqrt{x-1}$. Moreover, $\sqrt{x-4}-\sqrt{x-9}$ is less than $\sqrt{x-4}$, so $\sqrt{x-4}-\sqrt{x-9}$ has to be less than $\sqrt{x-1}$. Therefore, the equation $\sqrt{x-4}-\sqrt{x-9}=\sqrt{x-1}$ has no solutions. So, the only solution to the original equation is $x=1$.
+\end{bogussolution}
+Pretty convincing. But maybe you noticed that the constants in the radicals, 4 and 9, are perfect squares. If we let $x=0$ in the original equation, we have $\sqrt4-\sqrt9=-1$, which is true! So, $x=0$ is also a solution to the original equation. However, $x=0$ is not a solution to the equation $\sqrt{x-4}-\sqrt{x-9}=\sqrt{x-1}$ that we produced by dividing the original equation by $\sqrt{x-1}$. This suggests that it's the “divide the original equation by $\sqrt{x-1}$” step that's the problem. Looking more closely at this step, we realize that we can only divide the equation by $\sqrt{x-1}$ if $x>1$. If $x<1$, then $\sqrt{x-1}$ is undefined, and if $x=1$, then dividing by $\sqrt{x-1}$ is dividing by 0.
+
+Blindly manipulating the equation misled us into discarding the valid solution $x=0$. But did we miss any other solutions? We'll have to find a valid solution to the problem to figure that out. Rather than dividing the equation
+\[
+  \sqrt{(x-1)(x-4)}-\sqrt{(x-1)(x-9)}=x-1,
+\]
+by $\sqrt{x-1}$, let's try squaring it to get rid of the radicals. This gives us
+\[
+  (x-1)(x-4)-2\sqrt{(x-1)^2(x-4)(x-9)}+(x-1)(x-9)=(x-1)^2.
+\]
+Once again, we don't blindly multiply everything out. But we still have to be careful. For example, we can't do this:
+\begin{bogussolution}
+Since $x-1$ divides every term, we divide both sides by $x-1$ to give
+\[
+  x-4-2\sqrt{(x-4)(x-9)}+x-9=x-1.
+\]
+\end{bogussolution}
+This Bogus Solution assumes that
+\[
+  \frac{2\sqrt{(x-1)^2(x-4)(x-9)}}{x-1}=2\sqrt{(x-4)(x-9)},
+\]
+but this isn't true! If $x<1$, then $\sqrt{(x-1)^2}/(x-1)=-1$, not 1.
+
+We could resort to casework, and handle the cases $x<1$, $x=1$, and $x>1$ separately, or we could avoid the difficulty altogether by rearranging the equation and squaring again. With a little organization, the latter approach is easier than casework. We start with
+\[
+  (x-1)(x-4)-2\sqrt{(x-1)^2(x-4)(x-9)}+(x-1)(x-9)=(x-1)^2.
+\]
+We isolate the radical to give
+\[
+  2\sqrt{(x-1)^2(x-4)(x-9)}=(x-1)(x-4)+(x-1)(x-9)-(x-1)^2.
+\]
+We then factor $(x-1)$ out of each term on the right to give us
+\begin{align*}
+  2\sqrt{(x-1)^2(x-4)(x-9)}
+    &=(x-1)((x-4)+(x-9)-(x-1))\\
+    &=(x-1)(x-12).
+\end{align*}
+Now, squaring both sides of the equation $2\sqrt{(x-1)^2(x-4)(x-9)}=(x-1)(x-12)$ gives us the equation $4(x-1)^2(x-4)(x-9)=(x-1)^2(x-12)^2$. At this point, we might make yet another mistake:
+\begin{bogussolution}
+Dividing both sides of $4(x-1)^2(x-4)(x-9)=(x-1)^2(x-12)^2$ by $(x-1)^2$ gives us $4(x-4)(x-9)=(x-12)^2$. Expanding both sides and rearranging gives us $3x^2-28x=0$. The solutions to this equation are $x=0$ and $x=28/3$. Because we squared the equation while solving it, we must check if our solutions are extraneous. When $x=28/3$, we have
+\begin{align*}
+  \sqrt{(x-1)(x-4)}-\sqrt{(x-1)(x-9)}
+  &=\sqrt{\left(\frac{25}3\right)\left(\frac{16}3\right)}
+    -\sqrt{\left(\frac{25}3\right)\left(\frac13\right)}\\
+  &=5,
+\end{align*}
+but $x-1=25/3$. So, $x=28/3$ is extraneous. As we've already seen, $x=0$ is a valid solution. Therefore, the only solution to the original equation is $x=0$.
+\end{bogussolution}
+This Bogus Solution overlooks the solution $x=1$. The step where this Bogus Solution “loses” the solution $x=1$ occurs when we divide both sides of $4(x-1)^2(x-4)(x-9)=(x-1)^2(x-12)^2$ by $(x-1)^2$. If $x=1$, we cannot divide by $(x-1)^2$, since this would be division by 0. Indeed, if $x=1$, then both sides of the equation equal 0, so $x=1$ is a solution to the equation. If $x\ne1$, then we can divide both sides by $(x-1)^2$. From there, we can follow our Bogus Solution above to find the solution $x=0$. So, the two solutions to the equation are $x=0$ and $x=1$.
+\begin{warning}
+If you divide a common factor from two sides of an equation, you cannot forget about the solutions that might arise if the factor equals 0.
+\end{warning}
+We also could have avoided forgetting the solution $x=1$ by continuing to rearrange and factor. Subtracting $(x-1)^2(x-12)^2$ from both sides of $4(x-1)^2(x-4)(x-9)=(x-1)^2(x-12)^2$ gives a left side of
+\begin{align*}
+  4(x-1)^2(x-4)(x-9)-(x-1)^2(x-12)^2
+  &=(x-1)^2\left(4(x-4)(x-9)-(x-12)^2\right)\\
+  &=(x-1)^2(3x^2-28x).
+\end{align*}
+This expression is 0 when $x=1$, $x=0$, or $x=28/3$. As before, $x=28/3$ is extraneous, but the other two are valid. Again, the only solutions to the equation are $x=0$ and $x=1$.
+
+This solution shows yet again the benefit of not immediately bashing through equations. Here, we factor relentlessly rather than multiply everything out right away. As a result, the necessary algebraic manipulations are much simpler. Factoring is your friend---imagine trying to solve the problem by squaring the original equation without even factoring the quadratics in the radicals!
+\begin{concept}
+Don't be hasty to jump into lengthy computations or algebraic manipulations. First check and see if there is a more clever approach.
+\end{concept}
+\end{solution}
+
+% Extra from the foot of source PDF page 477.
+\begin{algebraextra}
+\emph{Inspiration is the impact of a fact on a well-prepared mind.}\hfill\mbox{--- Louis Pasteur}
+\end{algebraextra}
+
+Take some extra time to think about all the Bogus Solutions we pursued while finding the solution to Problem 14.3. These Bogus Solutions all stem from blindly pursuing algebraic manipulations without thinking about what these manipulations mean. Each \emph{seems} valid, but each exhibits an error that stems from overlooking subtle, but critical, concepts.
+
+We now turn from equations to inequalities. Can we square to remove square roots from inequalities?
+
+\begin{solution}{rad-04}
+First, for $\sqrt{x}$ to be defined, $x$ must be nonnegative. So, we must have $x\ge0$, which means that $x+2\ge0$. Since we also have $\sqrt{x}\ge0$, both sides of the inequality are nonnegative, which means we can square both sides to get $9x\ge x^2+4x+4$. Rearranging gives $x^2-5x+4\le0$, and factoring gives $(x-1)(x-4)\le0$. This inequality holds for all $x\in[1,4]$.\qedhere
+\end{solution}
+
+Just as with equations, we must be careful when we square inequalities. Above, we made sure that both sides are nonnegative before squaring. Here's an example of what can go wrong if you don't:
+
+\begin{solution}{rad-05}[{Find all $r$ such that $\sqrt{r+2}\ge-r$.}]
+What's wrong here:
+\begin{bogussolution}
+Squaring both sides gives $r+2\ge r^2$. Rearranging gives $r^2-r-2\le0$, and factoring gives us $(r-2)(r+1)\le0$. This gives us the solutions $r\in[-1,2]$.
+\end{bogussolution}
+If we test $r=-1$, $r=0$, and $r=2$, we see that all of these values satisfy the original inequality, so we might think our answer is correct. However, then we might try $r=7$, and see that this value of $r$ satisfies the inequality, too!
+
+Our mistake is that we aren't careful about our signs. Our solution only tells us when $(\sqrt{r+2})^2$ is greater than or equal to $(-r)^2$, not when $\sqrt{r+2}$ is greater than or equal to $(-r)$. Considering signs first, we see that for \emph{all positive values of $r$}, the left side of $\sqrt{r+2}\ge-r$ is positive and the right side is negative. So, for all positive values of $r$, the left side is larger than the right.
+
+To finish, we also analyze what happens when $r\le0$. Since $\sqrt{r+2}$ is only defined for $r\ge-2$, we only need to consider $r\in[-2,0]$. When $r\in[-2,0]$, both sides of the inequality are nonnegative. Therefore, we can follow the steps in the Bogus Solution to see that the inequality is satisfied when $r\in[-1,0]$ and not satisfied when $r\in[-2,-1)$. So, our full solution to the inequality is $r\in[-1,+\infty)$.\qedhere
+\end{solution}
+
+This is yet another example of the importance of thinking about your algebraic manipulations before performing them.
+\begin{warning}
+Don't just blindly manipulate equations and inequalities. Doing so can introduce subtle errors and significant oversights.
+\end{warning}
+\begin{sidenote}
+See if you can find the flaw in this proof that $1=2$. Suppose $x$ and $y$ are positive numbers, and that $x=y$. Multiplying by $y$ gives $xy=y^2$. Subtracting $x^2$ from both sides gives $xy-x^2=y^2-x^2$. Factoring then gives $x(y-x)=(y-x)(x+y)$. Dividing by $y-x$ gives $x=x+y$. Since $x=y$, we now have $x=2x$, and dividing by $x$ gives us $1=2$.
+\end{sidenote}
+
+\begin{solution}{rad-06}
+We'll deal with the radicals before dealing with the fractions. Since both sides of the inequality are positive, we can simply square both sides to get an equivalent inequality:
+\[
+  \frac{3n+1}{3n+4}\ge\frac{4n^2+4n+1}{4n^2+8n+4}.
+\]
+Because both denominators are positive, we can multiply both sides by both denominators without changing the direction of the inequality. This gives us
+\[
+  12n^3+28n^2+20n+4\ge12n^3+28n^2+19n+4.
+\]
+Simplifying this inequality gives us $n\ge0$, which is true for all nonnegative integers $n$, so the original inequality holds.
+
+We found our solution by working backwards. It's important to note that all of our steps are reversible, so we can start from $n\ge0$ and derive the desired inequality. We can check that all steps are indeed reversible by writing a “forwards” solution:
+\begin{radicalproof}
+Since $n$ is nonnegative, we have $n\ge0$. Adding $12n^3+28n^2+19n+4$ to both sides gives
+\[
+  12n^3+28n^2+20n+4\ge12n^3+28n^2+19n+4.
+\]
+Factoring gives $(3n+1)(4n^2+8n+4)\ge(3n+4)(4n^2+4n+1)$, and dividing both sides by $(3n+4)(4n^2+8n+4)$ gives
+\[
+  \frac{3n+1}{3n+4}\ge\frac{4n^2+4n+1}{4n^2+8n+4}.
+\]
+Because both sides are positive, we can take the square root of both sides to give the desired
+\[
+  \frac{\sqrt{3n+1}}{\sqrt{3n+4}}\ge\frac{2n+1}{2n+2}.
+\]
+\end{radicalproof}
+\end{solution}
+
+Our forwards proof shows that all our steps working backwards are reversible. However, it's very hard to tell from reading the forwards proof how we found the solution---why did we think to add $12n^3+28n^2+19n+4$ to both sides in our first step?
+
+In general, writing forwards is best when trying to convey that your solution is correct. It is very clear in our forwards proof that every step is valid. However, it's not always clear from such solutions how you would think of such a solution. Sometimes, you'll read a solution that will appear to be almost magic. It'll be clear that the solution is correct, but it won't be clear how the writer ever thought of it. In these cases, working through the solution backwards can sometimes reveal how the writer found the solution.
+
+Now that you've mastered square roots, let's try cube roots.
+
+\begin{solution}{rad-07}
+We squared to get rid of square roots, so here, we'll cube to get rid of cube roots. Cubing gives us $2x^2+3x-26=(x-2)^3$. Expanding the right side gives $2x^2+3x-26=x^3-6x^2+12x-8$, and moving all terms to the same side gives us $x^3-8x^2+9x+18=0$. Factoring this polynomial gives us $(x+1)(x-3)(x-6)=0$, so we appear to have the solutions $x=-1$, $x=3$, and $x=6$. Checking each solution, we find that all three work, so all three are valid solutions.
+
+It's a good idea to check each solution, just to make sure we didn't make an algebra error. However, we don't have to worry about cubing the equation producing extraneous roots the way that squaring an equation might lead to extraneous roots.
+
+Extraneous roots can occur when we square an equation because it is possible for two different real numbers to have the same square; for example, $(-1)^2=1^2$. So, it's possible to have $a\ne b$, but $a^2=b^2$. While two different real numbers can have the same square, no two different real numbers have the same \emph{cube}. So, if $a^3=b^3$, then we must have $a=b$. In other words, the function $f(x)=x^3$ is an invertible function; its inverse is $f^{-1}(x)=\sqrt[3]{x}$. This means that if we cube an equation, we cannot introduce any extraneous roots, since any value that satisfies the cubed equation must satisfy the original equation.\qedhere
+\end{solution}
+\begin{important}
+If we raise an equation to an even power as a step in solving it, we must check for extraneous solutions. If we raise an equation to an odd power while solving it, we don't have to check for extraneous solutions. (But it wouldn't hurt to check your solution for algebra or arithmetic mistakes.)
+\end{important}
+
+\begin{solution}{rad-08}[{Solve $\sqrt[3]{13x+37}-\sqrt[3]{13x-37}=\sqrt[3]{2}$.}]
+We might try isolating one of the roots and cubing first, but cubing both sides of
+\[
+  \sqrt[3]{13x+37}=\sqrt[3]{2}+\sqrt[3]{13x-37}
+\]
+is pretty daunting. While it will give us $13x+37$ on the left, the right side will have 4 terms, and two of them will still have complicated cube root expressions that we can't easily combine. So, cubing this equation won't help us much.
+
+Cubing the original equation looks pretty scary, too. So, we look for ways to simplify our task. We start by substituting variables for the ugly cube roots. We let $a=\sqrt[3]{13x+37}$ and $b=\sqrt[3]{13x-37}$, so our equation becomes $a-b=\sqrt[3]{2}$. That's a pretty simple equation. If we can find another simple equation for $a$ and $b$, perhaps we can use the resulting system to solve the problem, because it will be easy to find $x$ if we know $a$ or $b$.
+
+We can get rid of the cube roots in $a=\sqrt[3]{13x+37}$ and $b=\sqrt[3]{13x-37}$ by cubing both equations, which gives
+\begin{align*}
+  a^3&=13x+37,\\
+  b^3&=13x-37.
+\end{align*}
+Aha! Subtracting the second equation from the first eliminates $x$ and gives us another equation for $a$ and $b$, namely $a^3-b^3=74$. We now have the system of equations
+\begin{align*}
+  a-b&=\sqrt[3]{2},\\
+  a^3-b^3&=74.
+\end{align*}
+We have two attractive first steps for trying to solve this system. Let's explore both a little bit, and then decide which is worth pursuing further.
+\begin{concept}
+When you have multiple options for how to proceed with a problem, but aren't sure which will work, try taking a few steps down each path before committing yourself to one.
+\end{concept}
+
+\begin{itemize}
+\item \emph{Option 1: Factor $a^3-b^3$.} Since we know $a-b$, and $a-b$ is a factor of $a^3-b^3$, we factor the left side of $a^3-b^3=74$ to find $(a-b)(a^2+ab+b^2)=74$. We therefore have
+\[
+  a^2+ab+b^2=\frac{74}{a-b}
+    =\frac{74}{\sqrt[3]{2}}
+    =\frac{74}{\sqrt[3]{2}}\cdot\frac{\sqrt[3]{4}}{\sqrt[3]{4}}
+    =37\sqrt[3]{4}.
+\]
+Unfortunately, it's not so clear how to proceed from here. Rather than continuing with this option, we take a look at our other possible approach. If our second option fails, we can always come back to Option 1.
+
+\item \emph{Option 2: Cube $a-b$.} Cubing $a-b$ will give us both an $a^3$ term and a $-b^3$ term, and we know that $a^3-b^3=74$. So, we cube both sides of $a-b=\sqrt[3]{2}$, and we have
+\[
+  a^3-3a^2b+3ab^2-b^3=2.
+\]
+Since $a^3-b^3=74$, we have $-3a^2b+3ab^2=-72$. Dividing by 3 and factoring the left side gives $-ab(a-b)=-24$. We have $a-b=\sqrt[3]{2}$, and substituting this in our equation gives $-ab(\sqrt[3]{2})=-24$. Therefore, we have $ab=12\sqrt[3]{4}$.
+\end{itemize}
+
+The equation that results from Option 2 is simpler than the one from Option 1, so we proceed with that one. Substituting our expressions for $a$ and $b$ into $ab=12\sqrt[3]{4}$ gives
+\[
+  \sqrt[3]{13x+37}\cdot\sqrt[3]{13x-37}=12\sqrt[3]{4},
+  \qquad\text{so}\qquad\sqrt[3]{169x^2-1369}=12\sqrt[3]{4}.
+\]
+Cubing both sides of this last equation gives us $169x^2-1369=6912$, from which we find $x^2=49$. Therefore, we have $x=\pm7$.
+
+Checking our solutions to see if they work, we note that if $x=7$, then we have
+\begin{align*}
+  \sqrt[3]{13\cdot7+37}-\sqrt[3]{13\cdot7-37}
+    &=\sqrt[3]{128}-\sqrt[3]{54}\\
+    &=4\sqrt[3]{2}-3\sqrt[3]{2}=\sqrt[3]{2},
+\end{align*}
+and if $x=-7$, then we have
+\begin{align*}
+  \sqrt[3]{13\cdot(-7)+37}-\sqrt[3]{13\cdot(-7)-37}
+    &=\sqrt[3]{-54}-\sqrt[3]{-128}\\
+    &=\sqrt[3]{128}-\sqrt[3]{54}=\sqrt[3]{2}.
+\end{align*}
+So, both solutions satisfy the given equation.\qedhere
+\end{solution}
+
+Notice that we didn't lock in to one solution tactic; we explored both factoring the left side of $a^3-b^3=72$ and cubing both sides of $a-b=\sqrt[3]{2}$. Only after taking a couple steps down each path did we see which offered a more promising route to a solution. (Both paths will get us to a solution eventually, though. See if you can figure out how to finish from where we stopped on the first path.)
+
+\Exercises
+\begin{exercise}
+\begin{problemparts}
+\item Is it true that $\sqrt{(x-1)^2}=x-1$ for all real values of $x$? Why or why not?
+\item Is it true that $\sqrt[3]{(x-1)^3}=x-1$ for all real values of $x$? Why or why not?
+\item Is it true that $\sqrt{(x-1)^4}=(x-1)^2$ for all real values of $x$? Why or why not?
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+Find all positive numbers $x$ that satisfy the inequality $\sqrt{x}<2x$. \ProblemSource{AHSME}
+\end{exercise}
+\begin{exercise}
+Find all solutions to the equation $\sqrt{x-1}-\sqrt{x+1}+1=0$.
+\end{exercise}
+\begin{exercise}
+Find all solutions to the equation $\sqrt{x+8}-\dfrac6{\sqrt{x+8}}=5$.
+\end{exercise}
+\begin{exercise}
+Find all real values of $x$ such that $9\sqrt{2-3x+x^2}=\sqrt{x^6-3x^5+2x^4}$.
+\end{exercise}
+\begin{exercise}
+Find all $r$ such that $\sqrt[3]{5r^2+24r+8}-2<r$.
+\end{exercise}
+\begin{exercise}*
+Solve: $\sqrt[3]{3x-5}+\sqrt[3]{2x-4}=\sqrt[3]{5x-9}$. \ProblemSource{ARML} \mbox{\textbf{Hints:} 252, 157}
+\end{exercise}

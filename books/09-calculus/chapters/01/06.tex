@@ -1,0 +1,143 @@
+% 原书印刷第 26–29 页（PDF 第 39–42 页），止于 1.7 节标题前。
+本节要证明一些三角函数的基本恒等式。第一个恒等式最基本，也最有用。
+
+\begin{problem}{c01-23}
+证明对于任意 $\theta\in\mathbb R$，都有
+\[ (\sin\theta)^2+(\cos\theta)^2=1. \]
+\end{problem}
+\begin{solution}{c01-23}
+回想一下，按定义，对任意 $\theta\in\mathbb R$，点 $(\cos\theta,\sin\theta)$ 都在以 $(0,0)$ 为圆心、以 1 为半径的圆上。当然，圆上任意点 $(x,y)$ 都满足方程 $x^2+y^2=1$，恒等式就证出来了！\qedhere
+\end{solution}
+
+按照惯例，三角函数值的幂通常用简写表示：$\sin^2\theta$ 表示 $(\sin\theta)^2$，同样，$\cos^2\theta$ 表示 $(\cos\theta)^2$。于是，基本恒等式可简写为：
+
+\begin{important}
+对任意 $\theta\in\mathbb R$，
+\[ \sin^2\theta+\cos^2\theta=1. \]
+\end{important}
+
+这个恒等式在微积分中无论怎样强调都不为过，后面各章将一再用到它。
+
+接下来是两角和差公式。证明这些公式有些困难（可参阅 \IfRefUndefinedExpandable{sec:c01-a}{1.A}{\ref{sec:c01-a}} 节的进一步讨论），这里就直接给出公式。
+
+\begin{important}
+对任意 $\alpha,\beta\in\mathbb R$，
+\begin{align*}
+\sin(\alpha+\beta)&=\sin\alpha\cos\beta+\cos\alpha\sin\beta\\
+\sin(\alpha-\beta)&=\sin\alpha\cos\beta-\cos\alpha\sin\beta\\
+\cos(\alpha+\beta)&=\cos\alpha\cos\beta-\sin\alpha\sin\beta\\
+\cos(\alpha-\beta)&=\cos\alpha\cos\beta+\sin\alpha\sin\beta
+\end{align*}
+\end{important}
+
+这些公式的一般形式在微积分中用途不特别多，但它们的一些具体应用很重要。例如：
+
+\begin{problem}{c01-24}
+求 $\sin2\theta$ 和 $\cos2\theta$ 的简单公式，用 $\sin\theta$ 或 $\cos\theta$（也可同时用两者）表示。
+\end{problem}
+\begin{solution}{c01-24}
+直接用上面的两角和公式即可。具体地说，
+\[ \sin2\theta=\sin(\theta+\theta)=\sin\theta\cos\theta+\cos\theta\sin\theta=2\sin\theta\cos\theta. \]
+同理，
+\[ \cos2\theta=\cos(\theta+\theta)=\cos^2\theta-\sin^2\theta. \]
+有时会利用 $\sin^2\theta+\cos^2\theta=1$ 化简后一个公式，使其中只出现正弦或只出现余弦：
+\[ \cos2\theta=\cos^2\theta-\sin^2\theta=2\cos^2\theta-1=1-2\sin^2\theta.\qedhere \]
+\end{solution}
+
+问题~\ref{prob:c01-24} 中的公式称为\textbf{倍角公式}：
+
+\begin{important}
+\textbf{倍角公式}：对任意 $\theta\in\mathbb R$，
+\begin{align*}
+\sin2\theta&=2\sin\theta\cos\theta,\\
+\cos2\theta&=\cos^2\theta-\sin^2\theta\\
+&=2\cos^2\theta-1\\
+&=1-2\sin^2\theta.
+\end{align*}
+\end{important}
+
+练习会要求你找出 $\sin\frac\theta2$ 和 $\cos\frac\theta2$ 的公式。顾名思义，这些公式称为\textbf{半角公式}。
+
+下面问题中的公式也常用于微积分。
+
+\begin{problem}{c01-25}
+证明对任意使等式两边都有定义的 $\theta\in\mathbb R$，都有 $\tan^2\theta+1=\sec^2\theta$。
+\end{problem}
+\begin{solution}{c01-25}
+第一步采用处理三角问题的常见策略：
+
+\begin{concept}
+处理三角表达式时，把其中各项都用正弦和余弦表示通常很有帮助。
+\end{concept}
+
+把待证恒等式的左边写成
+\[ \tan^2\theta+1=\frac{\sin^2\theta}{\cos^2\theta}+1. \]
+通分得
+\[ \frac{\sin^2\theta+\cos^2\theta}{\cos^2\theta}. \]
+分子恰好等于 1。回想一下，这正是问题~\ref{prob:c01-23} 中最基本的三角恒等式。因此原式等于 $\frac{1}{\cos^2\theta}$，按定义就是 $\sec^2\theta$。\qedhere
+\end{solution}
+
+最后，来看怎样在一道有一定难度的三角题中应用其中的一些恒等式。
+
+\begin{problem}{c01-26}
+已知 $t\in\mathbb R$ 满足 $(1+\sin t)(1+\cos t)=\frac54$，求 $(1-\sin t)(1-\cos t)$。\ProblemSource{AIME}
+\end{problem}
+\begin{solution}{c01-26}
+一时看不出怎样着手，可以先用一个变量表示我们要计算的量。
+
+\begin{concept}
+一般来说，当要求一个复杂表达式的值时，可以先令某个变量等于这个表达式，再尝试把这个新方程和已知条件结合起来，求出该变量。
+\end{concept}
+
+令 $x=(1-\sin t)(1-\cos t)$，这就是所求的表达式。于是得到方程组：
+\begin{align*}
+(1+\sin t)(1+\cos t)&=\frac54,\\
+(1-\sin t)(1-\cos t)&=x.
+\end{align*}
+看来除了展开两个式子的左边，没有什么更好的办法。
+\begin{align*}
+1+\sin t\cos t+\cos t+\sin t&=\frac54,\\
+1+\sin t\cos t-\cos t-\sin t&=x.
+\end{align*}
+可见，两式左边的各项都相同（只是有些项的符号不同），所以将两式相加或相减可以消去一些项。具体地说，相加得到
+\begin{equation*}
+2+2\sin t\cos t=\frac54+x, \tag{1}\label{eq:c01-aime-1}
+\end{equation*}
+相减得到
+\begin{equation*}
+2\cos t+2\sin t=\frac54-x. \tag{2}\label{eq:c01-aime-2}
+\end{equation*}
+你可能认出方程 \eqref{eq:c01-aime-1} 中正弦的倍角公式，想把 $2\sin t\cos t$ 换成 $\sin2t$。但这并没有推进求 $x$ 的工作。我们要消去所有含 $t$ 的项。更好的想法是把方程 \eqref{eq:c01-aime-2} 两边平方，因为这样会出现 $\sin^2 t$ 项和 $\cos^2 t$ 项，我们应该能把它们完全消掉。将 \eqref{eq:c01-aime-2} 两边平方，得到
+\begin{equation*}
+4\cos^2t+8\sin t\cos t+4\sin^2t=\frac{25}{16}-\frac52x+x^2. \tag{3}\label{eq:c01-aime-3}
+\end{equation*}
+这样就好办了，因为 $4\cos^2t+4\sin^2t=4$。于是 \eqref{eq:c01-aime-3} 化为
+\begin{equation*}
+4+8\sin t\cos t=\frac{25}{16}-\frac52x+x^2. \tag{4}\label{eq:c01-aime-4}
+\end{equation*}
+有了！把 \eqref{eq:c01-aime-1} 乘以 4 再从 \eqref{eq:c01-aime-4} 中减去，所有含 $t$ 的项就消掉了！得到
+\[ 4-8=\left(\frac{25}{16}-\frac52x+x^2\right)-4\left(\frac54+x\right). \]
+这就是关于 $x$ 的一元二次方程，化简得
+\[ x^2-\frac{13}{2}x+\frac9{16}=0, \]
+所以根据求根公式，方程的解是 $x=\frac{13}{4}\pm\sqrt{10}$。但该取哪一个呢？
+
+\begin{concept}
+正弦和余弦的值域都是 $[-1,1]$，这个范围往往能用来限制含正弦和余弦的表达式的取值。
+\end{concept}
+
+回顾一下，我们定义的是 $x=(1-\sin t)(1-\cos t)$。右边每个因子的值都在区间 $[0,2]$ 中，所以 $x\in[0,4]$。然而 $\frac{13}{4}+\sqrt{10}>3+3=6$，远远超出范围。因此，所求答案必是 $x=\frac{13}{4}-\sqrt{10}$。\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}
+计算 $\sin\frac\pi{12}$ 和 $\cos\frac\pi{12}$。
+\end{exercise}
+\begin{exercise}
+求 $\sin\frac\theta2$ 和 $\cos\frac\theta2$ 的公式，用 $\sin\theta$ 或 $\cos\theta$（也可同时用两者）表示。
+\end{exercise}
+\begin{exercise}
+用 $\tan\alpha$ 和 $\tan\beta$ 表示 $\tan(\alpha+\beta)$。\CalculusHints{151}
+\end{exercise}
+\begin{exercise}
+求 $\tan2\theta$ 和 $\tan\frac\theta2$ 的公式。
+\end{exercise}

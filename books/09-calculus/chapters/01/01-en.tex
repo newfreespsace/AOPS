@@ -1,0 +1,226 @@
+% Printed pages 1–7 (source PDF pages 14–20), stopping at Section 1.2.
+Sets are the building blocks of mathematics. Like many other fundamental mathematical concepts (such as “point” or “number”), sets are difficult to define precisely, and we’re not going to try to be terribly precise here.
+
+Roughly speaking, a \textbf{set} is a collection of objects. The objects can be anything: numbers, functions, other sets, any combination of these, or nothing at all. The order of the objects in the set is unimportant. All that matters is what objects are in the set. There might only be a finite number of objects in the set (meaning that we could count them if we liked), in which case the set is called a \textbf{finite set}. Otherwise we call it an \textbf{infinite set}. The objects in the set are called the \textbf{elements} or \textbf{members} of the set.
+
+There are two basic ways that we can describe a set. The first is to list its elements. For example:
+\[ A=\{2,9,22\}. \]
+This is a set with three elements, namely 2, 9, and 22. This is often the simplest way to define or describe a set: We list the elements inside of curly braces, and separate the different elements by commas. As we said above, the order of the elements doesn’t matter, so $A=\{9,22,2\}$ is exactly the same set as $A=\{2,9,22\}$. Also, each element can only be in the set once, so for example $B=\{3,6,3\}$ is not a legal set (alternatively, we can think of the second “3” in $\{3,6,3\}$ as being redundant and write $\{3,6,3\}=\{3,6\}$).
+
+Sometimes it’s impractical to list a big set, so we use ellipses if the pattern of the elements in the set is clear. For example, we feel pretty safe describing a set as $\{1,2,3,\ldots,99,100\}$ and knowing that this is the set of the first 100 positive integers.
+
+If a set is infinite, then we obviously have no hope of being able to list all the elements, since such a list would go on forever! But if it is clear which elements are in the set, then we can list the elements using ellipses. For example, the set of all positive integers can be written as $\{1,2,3,\ldots\}$, because the pattern is clear. As another example, we can be pretty sure that $\{1,2,4,8,16,32,\ldots\}$, without any further description, is the set of all positive integers that are powers of 2. Be careful though: you should only do this if your pattern is absolutely clear. Listing a set as $\{1,2,4,\ldots\}$ is pretty ambiguous: is it the set of all nonnegative powers of 2, or the set of all positive integers not divisible by 3, or something else that we didn’t think of? It’s not at all clear, so we need more sample elements to make the pattern clear, or some words describing the set.
+
+Aside from listing the elements, the other basic way to describe a set is to provide a property that precisely defines the elements of the set. For example:
+\[ B=\{x\mid x\text{ is an integer}\}. \]
+In this example, the set $B$ consists of all the integers. Some people use a colon (:) instead of the vertical bar; in either case, you should read the symbol as “such that.” For example, we would read our set $B$ above as “the set of all $x$ such that $x$ is an integer.” Another common example is an interval on the real line; for example,
+\[ \{x\mid x\text{ is a real number and }2<x\le 3\} \]
+is the interval of all real numbers that are greater than 2 and less than or equal to 3. One of the major strengths of this way of describing a set is that we can use this even if we don’t know explicitly what the elements are. For example,
+\[ \{y\mid y\text{ is a real number and }2y^4-y^3+6y^2-11y+12=0\} \]
+is perfectly valid, even if we don’t necessarily know at first glance exactly what values of $y$ are in the set, or even if there are any elements in the set.
+
+If an object $x$ is an element of $S$, we write this as $x\in S$. If $x$ is not an element of $S$, we write $x\notin S$. For any object $x$ and any set $S$, either $x\in S$ or $x\notin S$, but (of course) never both. Indeed, this is the whole point of sets: a set is a collection of the objects that belong to it, and everything else does not belong.
+
+There is a very special set called the \textbf{empty set}, denoted by $\varnothing$. This is the set with no elements at all. For example,
+\[ \{x\mid x\text{ is a real number and }x^2<0\}=\varnothing, \]
+because there is no real number satisfying the property that its square is less than 0. Note that $x\notin\varnothing$ for any $x$. We sometimes also write the empty set as a list: $\varnothing=\{\}$. Of course, it’s an empty list, since the empty set has no elements.
+
+If $S$ is a finite set, then we let $\#(S)$ denote the number of elements of $S$. We say that $\#(S)$ is the \textbf{cardinality} of $S$. (Note that many sources use the notation $|S|$ in place of $\#(S)$.) For example, if $S=\{2,4,9,11\}$ then $\#(S)=4$, since $S$ has four elements. Note that $\#(\varnothing)=0$, since $\varnothing$ has zero elements. If $S$ is an infinite set (such as the set of all integers), then we cannot define $\#(S)$ without resorting to so-called \emph{transfinite cardinal numbers}, which we will not need in this book.
+
+A set $A$ is called a \textbf{subset} of a set $B$ if every element of $A$ is also an element of $B$. We think of $A$ as a smaller set that is made up of some of the elements of $B$. More informally, we think of $A$ as sitting “inside” $B$. The notation that we use is $A\subseteq B$. For example,
+\[ \{3,8,11\}\subseteq\{2,3,8,10,11,14,16\} \]
+and
+\[ \{x\mid x\text{ is an even integer}\}\subseteq\{x\mid x\text{ is an integer}\}. \]
+If $A$ is a subset of $B$, we also say that $B$ is a \textbf{superset} of $A$.
+
+Notice that, by definition, every set is a subset of itself. It is convenient to have a notation for when a set is a \textbf{proper subset} of another set, meaning that it is a subset but not equal to the larger set. For example, $\{1,2,3\}$ is a proper subset of $\{1,2,3,4\}$, but $\{1,2,3,4\}$ is not a proper subset of $\{1,2,3,4\}$, although it is a subset. We use the notation $A\subset B$ to denote that $A$ is a proper subset of $B$. (This is very similar to the notations $<$ for “less than” and $\le$ for “less than or equal to”: $3<4$ and $3\le 4$ and $4\le 4$, but $4\nless 4$.) Another way to think of this is that $A\subset B$ means that $A$ is a subset of $B$, but there is some element of $B$ that is not in $A$. For example, $\{1,2,3\}\subset\{1,2,3,4\}$ because 4 is not in $\{1,2,3\}$.
+
+\begin{warning}
+Unfortunately, this notation is not universally agreed upon. Many authors use $A\subset B$ to mean that $A$ is any subset of $B$, not necessarily proper. Some of these authors then use the notation $A\subsetneq B$ or $A\CalculusVariantSubset B$ to mean that $A$ is a proper subset of $B$.
+
+However, in this book, we will always use $A\subseteq B$ to mean that $A$ is a subset of $B$, possibly equal, and use $A\subset B$ to mean that $A$ is a proper subset of $B$.
+\end{warning}
+
+\begin{warning}
+The concepts and notations can get a bit confusing, and it takes a little bit of practice to use them properly. For example, if $A=\{1,2,3\}$, then it is correct to say that 1 is an element of $A$ and that $\{1\}$ is a subset of $A$. In notation, we would write
+\[ 1\in A\quad\text{and}\quad\{1\}\subseteq A. \]
+But it is \emph{not} correct to say that $\{1\}$ is an element of $A$.
+\end{warning}
+
+Let’s practice with some basic exercises involving elements and subsets:
+
+\begin{problem}{c01-01}
+Consider the following sets:
+\[ A=\{1,2,3,4,5\},\qquad B=\{2,3,4\},\qquad C=\{3,\{4,5\}\}. \]
+\begin{problemparts}
+\item Is $A\subseteq A$? Is $A\subset A$?
+\item Is $B\subseteq A$? Is $B\subset A$?
+\item Is $C\subseteq A$? Is $C\subset A$?
+\item Is $4\in B$? Is $4\in C$?
+\item List all of the subsets of $B$. How many are there?
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{c01-01}
+\leavevmode
+\begin{problemparts}
+\item The elements of $A$ are 1, 2, 3, 4, and 5. All of these elements are elements of $A$, so $A\subseteq A$. However, $A=A$, so $A$ is not a proper subset of $A$. Therefore, $A\not\subset A$.
+\item All of the elements of $B$ are also elements of $A$, so $B\subseteq A$. Further, $A$ contains elements (namely, 1 and 5) that are not in $B$, so $B$ is a proper subset of $A$; that is, $B\subset A$.
+\item One of the elements of $C$ is $\{4,5\}$. This is not an element of $A$ (it is a subset of $A$, which is not the same thing). Thus $C\not\subseteq A$ and by the same reasoning $C\not\subset A$.
+\item 4 is an element of $B$, so $4\in B$. However, 4 is not an element of $C$. The set $C$ has two elements, the number 3 and the set $\{4,5\}$. Thus $4\notin C$.
+\item We can list the subsets of $B$:
+\[ \varnothing,\ \{2\},\ \{3\},\ \{4\},\ \{2,3\},\ \{2,4\},\ \{3,4\},\ \{2,3,4\} \]
+(Don’t forget that $\varnothing$ and $B$ itself are subsets of $B$. More about $\varnothing\subseteq B$ in Problem~\ref{prob:c01-02} below.) Thus, there are 8 subsets of $B$.\qedhere
+\end{problemparts}
+\end{solution}
+
+Note some properties of subsets:
+\begin{itemize}
+\item Every set is a subset of itself; that is, $A\subseteq A$ for any set $A$.
+\item The empty set is a subset of any set; that is, $\varnothing\subseteq A$ for any set $A$.
+\item If $A,B$ are two sets such that $A\subseteq B$ and $B\subseteq A$, then $A=B$. In fact, this is often how we prove that two sets $A$ and $B$ are equal: we show that $A\subseteq B$ and $B\subseteq A$. (Note the analogy to real numbers: if $x\le y$ and $y\le x$, then $x=y$.)
+\item If $A$ and $B$ are any two sets, then we cannot have both $A\subset B$ and $B\subset A$. (Also note the analogy to real numbers: we cannot simultaneously have $x<y$ and $y<x$.)
+\end{itemize}
+
+Let’s explain one of these properties now, and you’ll be asked to explain the others in the exercises.
+
+\begin{problem}{c01-02}
+Show that the empty set is a subset of any set.
+\end{problem}
+\begin{solution}{c01-02}
+By the definition of subset, we know that $\varnothing\subseteq A$ if every element of $\varnothing$ is an element of $A$. But $\varnothing$ has no elements. So it is true that every element of $\varnothing$ is in $A$, and thus $\varnothing\subseteq A$. This may seem strange, but you can think of it this way: if you can give me an element of $\varnothing$, then I can show that it is in $A$. I know I’m safe making this claim, because I know that you can’t give me an element.
+
+Many people find the above argument confusing; here’s another way to think about it. We know that $\varnothing$ is \emph{not} a subset of $A$ if and only if there exists some $x\in\varnothing$ such that $x\notin A$. But such an element $x$ cannot possibly exist, because $\varnothing$ has no elements! Thus, is it \emph{not} true that $\varnothing\not\subseteq A$, and therefore $\varnothing\subseteq A$. (Even though the logic in this paragraph uses a double-negative, many people find this argument easier to follow than the argument in the previous paragraph.)\qedhere
+\end{solution}
+
+\begin{sidenote}
+The empty set is a weird object, and can lead to counterintuitive conclusions. For example, the statement
+\[ \text{If }x\in\varnothing\text{, then }x\text{ is a flying yellow pig.} \]
+is a true statement: because $\varnothing$ has no elements, there is no such $x$. Thus we don’t care what the “then” part of the statement says, because the “if” part of the statement is never satisfied.
+\end{sidenote}
+
+Just as we can perform operations on numbers, such as addition and multiplication, to get new numbers, we can perform operations on sets to get new sets. We start by defining the two primary operations on sets.
+
+\begin{definitions}
+The \textbf{union} $A\cup B$ of two sets $A$ and $B$ is the set of all objects that are elements of $A$ or of $B$.
+\end{definitions}
+We can write this more formally as:
+\[ A\cup B=\{x\mid x\in A\text{ or }x\in B\}. \]
+Note that our use of the word “or” in the definition does \emph{not} mean “one or the other, but not both.” Instead, we use the word “or” to mean “one or the other, or possibly both.” (This is always the way that mathematicians use the word “or.”) Elements that are in both $A$ and $B$ are also in their union.
+
+Here are some examples:
+\begin{itemize}
+\item $\{2,3,8\}\cup\{1,7,11,13\}=\{1,2,3,7,8,11,13\}$.
+\item $\{4,8,9\}\cup\{2,4,9,11\}=\{2,4,8,9,11\}$. (We don’t list 4 or 9 twice, even though they appear in both sets, since elements are not duplicated in a set.)
+\item $\{1,2,4\}\cup\{1,2,4,8\}=\{1,2,4,8\}$.
+\item $\{x\mid x\text{ is an even integer}\}\cup\{x\mid x\text{ is an odd integer}\}=\{x\mid x\text{ is an integer}\}$.
+\end{itemize}
+
+\begin{definitions}
+The \textbf{intersection} $A\cap B$ of two sets $A$ and $B$ is the set of all objects that are elements of both $A$ and $B$.
+\end{definitions}
+We can write this more formally as:
+\[ A\cap B=\{x\mid x\in A\text{ and }x\in B\}. \]
+Some examples:
+\begin{itemize}
+\item $\{3,5,9,11\}\cap\{2,5,8,11,13\}=\{5,11\}$.
+\item $\{2,6,9,11\}\cap\{2,9\}=\{2,9\}$.
+\item $\{4,9,11,16\}\cap\{2,8,10,14\}=\varnothing$, since these two sets have no elements in common.
+\item $\{x\mid x\text{ is an even integer}\}\cap\{x\mid x\text{ is an odd integer}\}=\varnothing$.
+\item $\{x\mid x\text{ is an even positive integer}\}\cap\{x\mid x\text{ is a prime number}\}=\{2\}$.
+\end{itemize}
+
+A special case of union and intersection is shown in the following problem.
+
+\begin{problem}{c01-03}
+Suppose $A$ and $B$ are sets such that $A\subseteq B$.
+\begin{problemparts}
+\item What is $A\cup B$?
+\item What is $A\cap B$?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-03}
+\leavevmode
+\begin{problemparts}
+\item If $A\subseteq B$, then every element of $A$ is also an element of $B$. This means that any element in $A$ or $B$ must be in $B$. Therefore, $A\cup B\subseteq B$. On the other hand, every element of $B$ is also an element of $A\cup B$, so $B\subseteq A\cup B$. Hence, $A\cup B=B$.
+\item Any element in $A$ and $B$ must be in $A$, so $A\cap B\subseteq A$. On the other hand, every element of $A$ is also an element of $B$, and thus also an element of $A\cap B$, so $A\subseteq A\cap B$. Therefore, $A\cap B=A$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+Two sets are equal if and only if they contain exactly the same elements. To show that two sets $A$ and $B$ are equal, we show that every element of $A$ is also an element of $B$, and we show that every element of $B$ is also an element of $A$. If we only do one of these but not both, then all we’re showing is that one set is a subset of the other. For example, if we show that every element of $A$ is also an element of $B$, then we’ve shown that $A\subseteq B$. In order to show that they’re equal, we have to show that $B\subseteq A$ as well.
+\end{important}
+
+It is useful to have a word describing when two sets have no elements in common:
+
+\begin{definitions}
+If $A\cap B=\varnothing$, then we say that $A$ and $B$ are \textbf{disjoint}.
+\end{definitions}
+
+Our two operations---union and intersection---are distributive with respect to each other. We’ll prove one of the distributive laws and leave the other as an exercise.
+
+\begin{problem}{c01-04}
+Prove that if $A$, $B$, and $C$ are sets, then
+\[ A\cap(B\cup C)=(A\cap B)\cup(A\cap C). \]
+\end{problem}
+\begin{solution}{c01-04}
+To prove that two sets are equal, we must show that they have the same elements. This means that we must show that every element in one set is also in the other set, and vice versa.
+
+We start by letting $x$ be an element of $A\cap(B\cup C)$. This means that $x\in A$ and $x\in(B\cup C)$, which means that
+\[ x\in A\text{ and }((x\in B)\text{ or }(x\in C)). \]
+This can be rewritten as
+\[ (x\in A\text{ and }x\in B)\text{ or }(x\in A\text{ and }x\in C). \]
+Now, rewriting our statement using union and intersection of sets, we have
+\[ x\in((A\cap B)\cup(A\cap C)). \]
+Thus, all elements of $A\cap(B\cup C)$ are also elements of $(A\cap B)\cup(A\cap C)$, which means that
+\begin{equation*}
+A\cap(B\cup C)\subseteq(A\cap B)\cup(A\cap C). \tag{$*$}
+\end{equation*}
+
+We’re not done! We have to show the reverse as well. To do so, let $y$ be an element of $(A\cap B)\cup(A\cap C)$. Then
+\[ (y\in A\text{ and }y\in B)\text{ or }(y\in A\text{ and }y\in C). \]
+This can be written as
+\[ y\in A\text{ and }(y\in B\text{ or }y\in C), \]
+which means that $y\in A\cap(B\cup C)$. Thus,
+\begin{equation*}
+(A\cap B)\cup(A\cap C)\subseteq A\cap(B\cup C). \tag{$**$}
+\end{equation*}
+
+Combining ($*$) and ($**$), we see that $A\cap(B\cup C)$ and $(A\cap B)\cup(A\cap C)$ have the same elements, so they are equal.\qedhere
+\end{solution}
+
+We have one more important operation on sets to define; we will leave its properties as an exercise.
+
+\begin{definitions}
+The \textbf{set difference} of two sets $A$ and $B$ is
+\[ A\setminus B=\{x\in A\mid x\notin B\}. \]
+\end{definitions}
+That is, $A\setminus B$ consists of all elements of $A$ that are not in $B$. For example, if $A=\{1,2\}$ and $B=\{2,3\}$, then $A\setminus B=\{1\}$, because $1\in A$ and $1\notin B$, and 1 is the only element with this property. Similarly, $B\setminus A=\{3\}$.
+
+Set theory is a very rich subject, and we have only scratched the surface of it. We could fill a whole book discussing set theory (and many such books have been written). But the set theory that we’ve done in this section is really all we’ll need for calculus.
+
+\Exercises
+\begin{exercise}
+Show that if $A\subseteq B$ and $A\subseteq C$, then $A\subseteq(B\cap C)$. Show that the same statement is \emph{not} true if we replace every “$\subseteq$” with “$\subset$”.
+\end{exercise}
+\begin{exercise}
+Prove that for any sets $A$, $B$, and $C$,
+\[ A\cup(B\cap C)=(A\cup B)\cap(A\cup C). \]
+\end{exercise}
+\begin{exercise}
+Prove that $A\subseteq A$ for any set $A$.
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item Is set difference commutative? That is, must we have $A\setminus B=B\setminus A$? (If true, prove it; if false, give a counterexample.)
+\item Is set difference associative? That is, must we have $(A\setminus B)\setminus C=A\setminus(B\setminus C)$? (If true, prove it; if false, give a counterexample.)
+\item Prove that for any sets $A,B,C$, we have
+\[ A\setminus(B\cup C)=(A\setminus B)\cap(A\setminus C)=(A\setminus B)\setminus C. \]
+\item What is $A\setminus\varnothing$? What is $\varnothing\setminus A$?
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+Show that, for any sets $A,B,C$,
+\[ A\cup(B\setminus C)=(A\cup B)\setminus(C\setminus A). \]
+\CalculusHints{53}
+\end{exercise}

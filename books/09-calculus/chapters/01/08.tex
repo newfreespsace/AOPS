@@ -1,0 +1,60 @@
+% 1.A 节。原书印刷第 35–36 页（PDF 第 48–49 页）。
+\label{sec:c01-a}
+本章讨论的两类函数——三角函数和指数函数——可以用复数联系起来。虽然本书学习微积分时不会用到复数，但这里简要讨论复数如何把三角函数与指数函数联系起来。
+
+\textbf{复数}集记为 $\mathbb C$，它是集合
+\[ \mathbb C=\{a+bi\mid a,b\in\mathbb R\}. \]
+\textbf{虚数单位} $i$ 的定义满足 $i^2=-1$。对复数 $a+bi$，实数 $a$ 称为它的\textbf{实部}，实数 $b$ 称为它的\textbf{虚部}。
+
+复数的加法和乘法如下：
+\begin{align*}
+(a+bi)+(c+di)&=(a+c)+(bi+di)\\
+&=(a+c)+(b+d)i,\\
+(a+bi)(c+di)&=ac+bci+adi+bdi^2\\
+&=(ac-bd)+(ad+bc)i.
+\end{align*}
+
+原来，三角函数通过数学分析中最重要的公式之一与复指数联系在一起：
+
+\begin{important}
+\textbf{欧拉公式}：
+\[ e^{i\theta}=\cos\theta+i\sin\theta. \]
+\end{important}
+
+例如，在欧拉公式中令 $\theta=\pi$，得到
+\[ e^{\pi i}=\cos\pi+i\sin\pi=-1+i(0)=-1. \]
+通常将它改写为
+\[ e^{\pi i}+1=0, \]
+许多人认为这是整个数学中最优美的等式，因为它把数学中堪称最基本的五个常数 $0$、$1$、$\pi$、$e$ 和 $i$ 联系在了一起。
+
+再看一个稍复杂的例子：
+\[ e^{\frac{\pi i}{3}}=\cos\left(\frac\pi3\right)+i\sin\left(\frac\pi3\right)=\frac12+\frac{\sqrt3}{2}i. \]
+注意，左边的立方等于
+\[ \left(e^{\frac{\pi i}3}\right)^3=e^{\pi i}=-1, \]
+将右边立方，也得到同样的结果：
+\begin{align*}
+\left(\frac12+\frac{\sqrt3}{2}i\right)^3
+&=\left(\frac12\right)^3+3\left(\frac12\right)^2\left(\frac{\sqrt3}{2}i\right)
+ +3\left(\frac12\right)\left(\frac{\sqrt3}{2}i\right)^2+\left(\frac{\sqrt3}{2}i\right)^3\\
+&=\frac18+\frac{3\sqrt3}{8}i+\frac98i^2+\frac{3\sqrt3}{8}i^3\\
+&=\frac18+\frac{3\sqrt3}{8}i-\frac98-\frac{3\sqrt3}{8}i\\
+&=-1.
+\end{align*}
+
+欧拉公式的许多妙处之一，就是它包含了正弦和余弦的两角和公式。若 $\alpha,\beta\in\mathbb R$，则
+\[ e^{i(\alpha+\beta)}=\cos(\alpha+\beta)+i\sin(\alpha+\beta), \]
+另一方面，
+\begin{align*}
+e^{i(\alpha+\beta)}
+&=(e^{i\alpha})(e^{i\beta})\\
+&=(\cos\alpha+i\sin\alpha)(\cos\beta+i\sin\beta)\\
+&=(\cos\alpha\cos\beta-\sin\alpha\sin\beta)+i(\sin\alpha\cos\beta+\cos\alpha\sin\beta).
+\end{align*}
+把这个式子的实部和虚部，与上面直接用欧拉公式表示 $e^{i(\alpha+\beta)}$ 所得的实部和虚部分别比较，就得到两角和公式：
+\begin{align*}
+\cos(\alpha+\beta)&=\cos\alpha\cos\beta-\sin\alpha\sin\beta,\\
+\sin(\alpha+\beta)&=\sin\alpha\cos\beta+\cos\alpha\sin\beta.
+\end{align*}
+所以，只要记住欧拉公式，就不必背两角和公式，利用上面的计算就很容易把它们推出来。
+
+目前这还像是变魔术。到第 7 章，我们会更清楚地看到为什么欧拉公式成立。

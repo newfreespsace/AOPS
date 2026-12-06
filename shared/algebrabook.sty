@@ -17,7 +17,7 @@
 \RequirePackage[noautomatic]{imakeidx}
 \RequirePackage[hidelinks,bookmarksnumbered,pdfencoding=auto]{hyperref}
 
-\geometry{inner=32mm,outer=23mm,top=39mm,bottom=40mm,
+\geometry{left=27.5mm,right=27.5mm,top=39mm,bottom=40mm,
   headheight=14pt,headsep=4mm,footskip=8mm}
 
 \setmainfont{texgyretermes}[
@@ -180,10 +180,12 @@
   \renewcommand\proofname{证明}%
 }
 
-% Headings and running marks. The first chapter page uses its own mark.
+% The chapter title supplies both marks until a section or problem group begins.
 \renewcommand\chaptermark[1]{%
   \if@mainmatter
-    \markboth{\AlgebraChapterNumber{\thechapter}\algebra@chaptertitlesep #1}{}%
+    \markboth
+      {\AlgebraChapterNumber{\thechapter}\algebra@chaptertitlesep #1}%
+      {\AlgebraChapterNumber{\thechapter}\algebra@chaptertitlesep #1}%
   \else
     \markboth{#1}{#1}%
   \fi
@@ -192,9 +194,8 @@
 \newcommand\algebra@headfont{\normalfont\sffamily\fontsize{8.5}{10}\selectfont}
 \newcommand\algebra@runningstyle{%
   \fancyhf{}%
-  \fancyhead[LE]{\algebra@headfont\MakeUppercase{\leftmark}}%
-  \fancyhead[RO]{\algebra@headfont\MakeUppercase{\rightmark}}%
-  \fancyfoot[LE,RO]{\algebra@headfont\thepage}%
+  \fancyhead[L]{\algebra@headfont\MakeUppercase{\rightmark}}%
+  \fancyfoot[C]{\algebra@headfont\thepage}%
   \renewcommand\headrulewidth{.6pt}%
   \renewcommand\footrulewidth{.55pt}%
   \renewcommand\headrule{%
@@ -208,7 +209,7 @@
 \fancypagestyle{algebrarunning}{\algebra@runningstyle}
 \fancypagestyle{plain}{%
   \algebra@runningstyle
-  \fancyhead[RO]{\algebra@headfont\MakeUppercase{\leftmark}}%
+  \fancyhead[L]{\algebra@headfont\MakeUppercase{\leftmark}}%
 }
 \pagestyle{algebrarunning}
 

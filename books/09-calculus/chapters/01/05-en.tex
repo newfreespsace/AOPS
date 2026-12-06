@@ -1,0 +1,249 @@
+% Printed pages 20–26 (source PDF pages 33–39), stopping at Section 1.6.
+\input{figures/ch01/trigonometry}
+
+\begin{warning}
+The discussion of trigonometric functions in this section is intended to be review. You should already have significant experience with trigonometry before attempting to learn calculus. Art of Problem Solving’s \emph{Precalculus} textbook contains a thorough treatment of trigonometry.
+\end{warning}
+
+You are already familiar with the trigonometric functions of a right triangle. If $A$ is an acute angle of a right triangle, then:
+
+\CalculusBeside{%
+\begin{align*}
+\sin A &=\frac{\text{length of side opposite }A}{\text{length of hypotenuse}}=\frac ac,\\
+\cos A &=\frac{\text{length of side adjacent to }A}{\text{length of hypotenuse}}=\frac bc,\\
+\tan A &=\frac{\text{length of side opposite }A}{\text{length of side adjacent to }A}=\frac ab=\frac{\sin A}{\cos A}.
+\end{align*}
+}{\CalculusRightTriangle}
+
+Because any two right triangles with the same angles are similar, the ratios of corresponding sides are equal. Therefore, the trigonometric functions depend only on an angle and not on a particular choice of triangle.
+
+In calculus (as with most of higher mathematics), we always measure our angles in \textbf{radians}. Radians are a much more natural system of measurement than degrees (which depend on the fairly arbitrary choice of 360 degrees in a circle).
+
+\begin{definitions}
+Let $C$ be a circle of radius 1, and let $A$ be a central angle of $C$ (that is, an angle with its vertex at the center of $C$). The measure of $A$ in \textbf{radians} is equal to the length of the arc that is subtended by $A$.
+\par\centering\CalculusRadianCircle\par
+\end{definitions}
+
+In particular, we can compute the radian measure of some common angles:
+\begin{itemize}
+\item A right angle measures $\frac\pi2$, since it subtends one-quarter of the circle. The circumference of the circle is $2\pi$, so the length of the subtended arc is $\frac{2\pi}{4}=\frac\pi2$.
+\item In an isosceles right triangle, the two acute angles each measure $\frac\pi4$.
+\end{itemize}
+
+The key fact to remember when computing radian measures is that
+\[ 2\pi\text{ radians}=360\text{ degrees}. \]
+So, we can always easily convert between degrees and radians by setting up a ratio.
+
+\begin{problem}{c01-17}
+\begin{problemparts}
+\item Suppose angle $A$ measures $d$ degrees. What is its measure in radians?
+\item Suppose angle $B$ measures $r$ radians. What is its measure in degrees?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-17}
+\leavevmode
+\begin{problemparts}
+\item Let the radian measure of $A$ be $r$. Then we must have the ratio
+\[ \frac rd=\frac{2\pi}{360}. \]
+Solving for $r$, we see that $r=d\left(\frac{\pi}{180}\right)$.
+\item Let the degree measure of $B$ be $d$. Then we must have the ratio
+\[ \frac dr=\frac{360}{2\pi}. \]
+Solving for $d$, we see that $d=r\left(\frac{180}{\pi}\right)$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{warning}
+If you are using a calculator in your study of calculus, make sure that you put it in “radians” mode and not in “degrees” mode.
+\end{warning}
+
+\CalculusBeside{%
+There are two basic right triangles that you should know. They are shown at right with their angles labeled in radians. You should already know these triangles from your previous study of geometry. In degrees, the one on the left is a 30-60-90 triangle and the one on the right is a 45-45-90 triangle. But from now on, we always want to be thinking about them in terms of radians. We can make the following chart of the trig functions for the acute angles in these triangles:
+}{\CalculusSpecialTriangles}
+\[
+\renewcommand{\arraystretch}{1.45}
+\begin{array}{c||c|c|c}
+ &\sin&\cos&\tan\\ \hline\hline
+ \dfrac\pi6&\dfrac12&\dfrac{\sqrt3}2&\dfrac{\sqrt3}3\\ \hline
+ \dfrac\pi4&\dfrac{\sqrt2}2&\dfrac{\sqrt2}2&1\\ \hline
+ \dfrac\pi3&\dfrac{\sqrt3}2&\dfrac12&\sqrt3
+\end{array}
+\]
+
+\begin{concept}
+You should learn the above table. It should be internalized to the extent that it is as basic as addition. You shouldn’t have to think very hard about what $\sin\left(\frac\pi6\right)$ is; it should be \emph{automatic} that this is $\frac12$.
+\end{concept}
+
+Using right triangles, we can define our trigonometric functions for any angle $\theta$ such that $0<\theta<\frac\pi2$, since any acute angle measures between 0 and $\frac\pi2$ (in radians, of course!).
+
+\CalculusBeside{%
+However, we want $\sin$ and $\cos$ to be functions with domains of all of $\mathbb R$. To extend their definitions beyond acute angles, we use the \textbf{unit circle}. The unit circle is the circle with radius 1, centered on the coordinate plane at the origin $(0,0)$. We construct a right triangle with one leg along the $x$-axis and hypotenuse equal to a radius of the circle, and with acute angle $\theta$ in the first quadrant, as in the picture to the right. We can then determine the lengths of the sides of the triangle, and we see from the picture that the point on the circle corresponding to the angle $\theta$ is $(\cos\theta,\sin\theta)$.
+}{\CalculusUnitCircle{56}{\cos\theta}{\sin\theta}{above right}{below}{above left}}
+
+\begin{warning}
+A common mistake is to incorrectly write points on the unit circle with their coordinates backwards. Remember, $\cos$ is the $x$-coordinate and $\sin$ is the $y$-coordinate. (An easy way to remember this is that $\cos$ comes before $\sin$ alphabetically, just as $x$ comes before $y$.)
+\end{warning}
+
+\CalculusBeside{%
+The advantage of using the unit circle to define sine and cosine is that we can easily extend this to any angle, as in the picture to the right. The angle $\theta$ is between $\frac\pi2$ and $\pi$ in radians. Just as we did with acute angles, we can define $(\cos\theta,\sin\theta)$ to be the point on the circle corresponding to a central angle $\theta$. Note now, though, that $\cos\theta$ is \emph{negative}, since the $x$-coordinate of the point on the circle corresponding to the angle $\theta$ lies in the second quadrant.
+}{\CalculusUnitCircle{131}{|\cos\theta|}{|\sin\theta|}{above left}{below}{above right}}
+
+You should become proficient in computing the sine and cosine of any angle that is an integer multiple of $\pi/6$ or $\pi/4$. Here is an exercise to practice:
+\begin{problem}{c01-18}
+\begin{tasks}(2)
+\task Compute $\cos\left(\frac{7\pi}{6}\right)$ and $\sin\left(\frac{7\pi}{6}\right)$.
+\task Compute $\cos\left(\frac{7\pi}{4}\right)$ and $\sin\left(\frac{7\pi}{4}\right)$.
+\task Compute $\cos\left(-\frac{4\pi}{3}\right)$ and $\sin\left(-\frac{4\pi}{3}\right)$.
+\end{tasks}
+\end{problem}
+\begin{solution}{c01-18}
+\leavevmode
+\begin{problemparts}
+\item \CalculusBeside{%
+We draw an angle of $\theta=\frac{7\pi}{6}$ at right. We see that this puts us in the third quadrant, so both the cosine and the sine will be negative. We can now essentially read from the picture that
+\[ \cos\left(\frac{7\pi}{6}\right)=-\frac{\sqrt3}{2}\quad\text{and}\quad\sin\left(\frac{7\pi}{6}\right)=-\frac12. \]
+}{\CalculusUnitCircle{210}{\frac{\sqrt3}2}{\frac12}{below left}{above}{below right}}
+\item \CalculusBeside{%
+We draw an angle of $\theta=\frac{7\pi}{4}$ at right. We see that this puts us in the fourth quadrant, so the cosine will be positive and the sine will be negative. We have that $\cos\left(\frac{7\pi}{4}\right)=\frac{\sqrt2}{2}$ and $\sin\left(\frac{7\pi}{4}\right)=-\frac{\sqrt2}{2}$.
+}{\CalculusUnitCircle{315}{\frac{\sqrt2}2}{\frac{\sqrt2}2}{below right}{above}{below left}}
+\item \CalculusBeside{%
+We draw an angle of $\theta=-\frac{4\pi}{3}$ at right---note that this angle goes in the clockwise direction starting from the positive $x$-axis, because the angle is negative. We have that $\cos\left(-\frac{4\pi}{3}\right)=-\frac12$ and $\sin\left(-\frac{4\pi}{3}\right)=\frac{\sqrt3}{2}$.
+}{\CalculusUnitCircle{-240}{\frac12}{\frac{\sqrt3}2}{above left}{below}{above right}}
+\end{problemparts}
+\end{solution}
+
+We define tangent for (almost) any angle in terms of sine and cosine. Specifically, for any angle $\theta$ such that $\cos\theta\ne0$, we define
+\[ \tan\theta=\frac{\sin\theta}{\cos\theta}. \]
+If $\cos\theta=0$, then $\tan\theta$ is undefined.
+
+\begin{problem}{c01-19}
+\begin{problemparts}
+\item Compute $\sin0$, $\cos0$, and $\tan0$.
+\item Compute $\sin\frac\pi2$, $\cos\frac\pi2$, and $\tan\frac\pi2$.
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-19}
+\leavevmode
+\begin{problemparts}
+\item An angle of 0 means that we don’t move off the positive $x$-axis at all. Hence the point on the unit circle corresponding to an angle of 0 is $(1,0)$, the point where the circle intersects the positive $x$-axis. Thus, $\cos0=1$ and $\sin0=0$. Also, we have $\tan0=\frac{\sin0}{\cos0}=\frac01=0$.
+\item An angle of $\frac\pi2$ means that we move one-quarter of the way around the circle (counterclockwise starting at the positive $x$-axis). Hence the point corresponding to an angle of $\frac\pi2$ radians is the point $(0,1)$. Thus $\cos\frac\pi2=0$ and $\sin\frac\pi2=1$. Then, we have $\tan\frac\pi2=\frac{\sin(\pi/2)}{\cos(\pi/2)}=\frac10$, which is undefined. So $\tan\frac\pi2$ is undefined.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{problem}{c01-20}
+What are the domains and ranges of sine, cosine, and tangent?
+\end{problem}
+\begin{solution}{c01-20}
+Using our unit circle formulation, we see that we can define sine and cosine for any real angle, so $\Dom(\sin)=\Dom(\cos)=\mathbb R$. Since all points on the unit circle have coordinates that are between $-1$ and 1 (inclusive), we have $\Rng(\sin)=\Rng(\cos)=[-1,1]$.
+
+Tangent is defined only for angles at which cosine (the denominator of tangent) is nonzero. By looking at the unit circle, we see that cosine is 0 at the angles where the circle crosses the $y$-axis, so $\cos(\theta)=0$ if and only if $\theta$ is an odd integer multiple of $\frac\pi2$, that is, if and only if
+\[ \theta\in\left\{\ldots,-\frac{5\pi}{2},-\frac{3\pi}{2},-\frac\pi2,\frac\pi2,\frac{3\pi}{2},\frac{5\pi}{2},\ldots\right\}. \]
+Thus we get that
+\[ \Dom(\tan)=\mathbb R\setminus\left\{\frac\pi2+\pi k\mathrel{\Big|}k\in\mathbb Z\right\}. \]
+It is also easy to see that $\Rng(\tan)=\mathbb R$.\qedhere
+\end{solution}
+
+\begin{problem}{c01-21}
+Let $\theta$ be any angle. How is $\sin(\theta+2\pi)$ related to $\sin\theta$?
+\end{problem}
+\begin{solution}{c01-21}
+Adding $2\pi$ to an angle $\theta$ corresponds to making a complete revolution around the unit circle, since the entire circle has angle $2\pi$. So $\theta$ and $\theta+2\pi$ give us the same point on the unit circle, and thus $\sin(\theta+2\pi)=\sin\theta$ for any angle $\theta$.\qedhere
+\end{solution}
+
+Of course, the same argument shows that $\cos(\theta+2\pi)=\cos\theta$ and $\tan(\theta+2\pi)=\tan\theta$. This sort of situation comes up frequently in mathematics, so we have some terminology for it:
+
+\begin{definitions}
+Let $f$ be a function. We say that $f$ is \textbf{periodic} if there exists a positive real number $k$ such that $f(x)=f(x+k)$ for all $x\in\Dom(f)$. The smallest such $k$ (if it exists) is called the \textbf{period} of $f$.
+\end{definitions}
+
+In light of Problem~\ref{prob:c01-21}, we can show that the sine and cosine functions are periodic with period $2\pi$. (In fact, tangent is periodic with a smaller period---we will leave this fact as an exercise.) Graphically, this means that the graphs $y=\sin x$ and $y=\cos x$ repeat every $2\pi$ units along the $x$-axis. We can sketch the graphs by plotting the points that we know: the points where $x$ is a multiple of $\pi/6$ or $\pi/4$. Plotting these and then “connecting the dots” gives us our graphs of sine and cosine:
+\begin{center}
+\CalculusTrigPlot{sin}\par\medskip
+\CalculusTrigPlot{cos}
+\end{center}
+
+You probably notice that the graph of cosine appears to be the graph of sine shifted $\frac\pi2$ units to the left. In fact, $\cos x=\sin\left(x+\frac\pi2\right)$ for all $x$. You’ll be asked to explain this and other trig relationships as an exercise.
+
+There are three other trigonometric functions that are commonly used. They are simply the reciprocals of the functions that we already have.
+\begin{align*}
+\textbf{secant:}\quad \sec\theta&=\frac{1}{\cos\theta},\\
+\textbf{cosecant:}\quad \csc\theta&=\frac{1}{\sin\theta},\\
+\textbf{cotangent:}\quad \cot\theta&=\frac{\cos\theta}{\sin\theta}.
+\end{align*}
+Notice that $\cot\theta=\frac{1}{\tan\theta}$ where both sides are defined. However, we have $\cot\frac\pi2=0$ whereas $\tan\frac\pi2$ is undefined.
+
+\begin{warning}
+Note that cosecant is the reciprocal of sine and secant is the reciprocal of cosine.
+\end{warning}
+
+We also need to discuss the inverses of the trig functions. Of course, they do not have inverses as we defined “inverse function” in Section~1.3, as their graphs pretty badly fail the horizontal line test. For example,
+\[ \sin0=\sin2\pi=\sin4\pi=\cdots=0, \]
+so we can’t explicitly determine $\sin^{-1}(0)$---there are infinitely many $\theta$ such that $\sin\theta=0$. But we’ll cheat and “define” $\sin^{-1}$ by restricting the domain of the sine function to an appropriate interval.
+
+\begin{definitions}
+The \textbf{inverse sine function}, denoted $\sin^{-1}x$ or $\arcsin x$, is the function with domain $[-1,1]$ that satisfies $\sin^{-1}(\sin x)=x$ for all $x\in\left[-\frac\pi2,\frac\pi2\right]$.
+\end{definitions}
+
+Thus, $\sin^{-1}$ is the function that takes a value between $-1$ and 1 (inclusive) and outputs the angle in $\left[-\frac\pi2,\frac\pi2\right]$ whose sine is that value. Note that this is not technically an inverse of sine; however, it is the inverse of the function we get by restricting the domain of the sine function to $\left[-\frac\pi2,\frac\pi2\right]$.
+
+We can define the inverse cosine function too, but we need to make a slight modification.
+
+\begin{problem}{c01-22}
+Define $\cos^{-1}$ in a similar fashion as we defined $\sin^{-1}$. How do the domain and range differ?
+\end{problem}
+\begin{solution}{c01-22}
+We want $\cos^{-1}$ to have the same domain $[-1,1]$ as $\sin^{-1}$, because the range of cosine is $[-1,1]$. However, the range of $\cos^{-1}$ can’t be $\left[-\frac\pi2,\frac\pi2\right]$, since cosine only takes nonnegative values for angles in this interval. We need the range of $\cos^{-1}$ to be an interval on which cosine takes all values in $[-1,1]$. The most obvious choice is the interval $[0,\pi]$, so we have our definition:\qedhere
+\end{solution}
+
+\begin{definitions}
+The \textbf{inverse cosine function}, denoted $\cos^{-1}x$ or $\arccos x$, is the function with domain $[-1,1]$ that satisfies $\cos^{-1}(\cos x)=x$ for all $x\in[0,\pi]$.
+\end{definitions}
+
+\begin{warning}
+Most calculus books use the two inverse trig notations interchangeably. In this book, we will frequently switch between $\sin^{-1}$ and $\arcsin$ to get you used to seeing both notations.
+\end{warning}
+
+Naturally, we also have an inverse tangent function, with the appropriate modifications to the domain and range:
+
+\begin{definitions}
+The \textbf{inverse tangent function}, denoted $\tan^{-1}x$ or $\arctan x$, is the function with domain $\mathbb R$ that satisfies $\tan^{-1}(\tan x)=x$ for all $x\in\left(-\frac\pi2,\frac\pi2\right)$.
+\end{definitions}
+
+\Exercises
+\begin{exercise}
+Determine the domains and ranges of $\sec$, $\csc$, and $\cot$.
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item Write $\sin(-\theta)$ in terms of $\sin\theta$.
+\item Write $\cos(-\theta)$ in terms of $\cos\theta$.
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+Show that $\tan(\theta+\pi)=\tan\theta$ for any $\theta\in\mathbb R$ such that $\theta\ne\left(k+\frac12\right)\pi$ for any integer $k$.
+\end{exercise}
+\begin{exercise}
+Find $\sin\left(\frac\pi2+\theta\right)$ and $\cos\left(\frac\pi2+\theta\right)$ in terms of $\sin\theta$ and $\cos\theta$.
+\end{exercise}
+\begin{exercise}
+Find the following quantities in terms of $\sin\theta$ or $\cos\theta$:
+\begin{tasks}(3)
+\task $\cos\left(\frac\pi2-\theta\right)$
+\task $\sin(\pi-\theta)$
+\task $\cos(\pi+\theta)$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+Prove that $\sin$ and $\cos$ each has no period smaller than $2\pi$. Is the same true for $\tan$?
+\end{exercise}
+\begin{exercise}
+Compute the following:
+\begin{tasks}(4)
+\task $\cos^{-1}0$
+\task $\sin^{-1}\frac12$
+\task $\cos^{-1}\left(-\frac{\sqrt3}{2}\right)$
+\task $\tan^{-1}(-1)$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+Find an angle $\theta$ such that $\cos^{-1}(\cos\theta)=\theta$ but $\sin^{-1}(\sin\theta)\ne\theta$. \CalculusHints{254}
+\end{exercise}

@@ -1,0 +1,195 @@
+% 原书印刷第 7–12 页（PDF 第 20–25 页）。
+有些特殊的集合由数构成。你几乎肯定已经熟悉这些集合，下面我们着重看看每个集合有什么特别之处。
+
+先看\textbf{正整数}，也就是我们用来计数的基本数字：
+\[ \{1,2,3,4,\ldots\}. \]
+一个普通的 3 岁孩子就已经相当熟悉正整数了（尽管他可能还不知道「整数」这个词）。
+
+\begin{sidenote}
+有些数学家把正整数叫作\textbf{自然数}，用符号 $\mathbb N$ 表示：
+\[ \mathbb N=\{1,2,3,4,\ldots\}. \]
+另一些数学家也把 0 算作自然数，于是
+\[ \mathbb N=\{0,1,2,3,4,\ldots\}. \]
+遗憾的是，数学界对 0 是否算自然数没有统一意见。英语中的 \textbf{whole numbers} 和 \textbf{counting numbers}（计数用的数）也有类似的歧义。根据使用者的约定，这两个词各自都可能指 $\{1,2,3,\ldots\}$，也可能指 $\{0,1,2,3,\ldots\}$。
+
+我们避开这个问题，把 $\{1,2,3,\ldots\}$ 中的数称为「正整数」，把 $\{0,1,2,3,\ldots\}$ 中的数称为「非负整数」。
+\end{sidenote}
+
+但只用正整数有不少限制。首先，没有零。其次，减法并非总能做，例如 $1-3$ 在正整数中没有定义。因此，我们把 0 和负整数也纳入进来，得到全体\textbf{整数}构成的集合，记作 $\mathbb Z$：
+\[ \mathbb Z=\{\ldots,-4,-3,-2,-1,0,1,2,3,4,\ldots\}. \]
+有了整数，我们就有了很大进展：既能做加法和减法，也有了 0。事实上，$\mathbb Z$ 中的加法还满足以下几条性质：
+\begin{itemize}
+\item \textbf{交换律}：任取 $a,b\in\mathbb Z$，有 $a+b=b+a$。
+\item \textbf{结合律}：任取 $a,b,c\in\mathbb Z$，有 $(a+b)+c=a+(b+c)$。
+\item $\mathbb Z$ 有一个\textbf{加法单位元} 0：任取 $a\in\mathbb Z$，有 $a+0=0+a=a$。
+\item $\mathbb Z$ 中存在\textbf{加法逆元}：任取 $a\in\mathbb Z$，都存在 $b\in\mathbb Z$ 使 $a+b=b+a=0$。（当然，$b=-a$。）
+\end{itemize}
+当然，$\mathbb Z$ 还有第二种运算，即乘法。乘法也满足交换律和结合律，单位元是 1。此外，这两种运算合在一起满足\textbf{分配律}：
+\[ \text{任取 }a,b,c\in\mathbb Z,\quad a(b+c)=(ab)+(ac). \]
+不过，整数中并非总有乘法逆元，也就是说，除法并非总能做。例如，$2/3$ 在 $\mathbb Z$ 中没有定义。为了解决这个问题，我们把数集进一步扩展到\textbf{有理数}，记作 $\mathbb Q$（取自「商」的英文 quotient）。
+
+$\mathbb Q$ 的元素是整数之比：
+\[ \mathbb Q=\left\{\frac mn\mathrel{\Big|}m,n\in\mathbb Z\ \text{且}\ n\ne0\right\}. \]
+特别要注意，分母不能为 0。
+
+不过，这还没有说全，因为其中很多分数是相等的。例如，$\frac12=\frac24=\frac5{10}$。事实上，每个有理数都有无穷多个分数表示。$\frac12$、$\frac24$ 等不是 $\mathbb Q$ 中彼此不同的元素，而是同一个数的不同表示方法。
+
+集合 $\mathbb Q$ 连同加法和乘法运算构成所谓的\textbf{域}。$\mathbb Q$ 中任意两个元素都可以相加、相减、相乘、相除（当然，除数不能为 0），而且这些运算具有我们希望它们具备的各种良好性质（交换律、结合律和分配律）。看来，我们的数系所需要的东西似乎都齐备了。
+
+但 $\mathbb Q$ 仍缺少一些根本性的东西。例如：
+
+\begin{problem}{c01-05}
+证明不存在 $x\in\mathbb Q$ 使 $x^2=2$。
+\end{problem}
+\begin{solution}{c01-05}
+下面的证明是数学中最著名的\textbf{反证法}例子之一。我们的策略是假设存在 $x\in\mathbb Q$ 使得 $x^2=2$，再说明这会导出逻辑上的矛盾，从而原先的假设不可能成立。
+
+如果 $x\in\mathbb Q$，就可以写成 $x=p/q$，其中 $p$ 和 $q$ 是没有公因数（1 和 $-1$ 除外）的整数。我们将证明这一假设会导出矛盾。特别地，$p$ 和 $q$ 没有公因数，所以它们不可能都是偶数。现在我们却将证明 $p$ 和 $q$ 都是偶数，这就在逻辑上矛盾了。
+
+由 $x^2=2$ 得 $(p/q)^2=2$，所以 $p^2=2q^2$。这说明 $p$ 是偶数，令 $p'=p/2$。于是 $(2p')^2=2q^2$，化简得 $2(p')^2=q^2$。这又说明 $q$ 是偶数。因此，$p$ 和 $q$ 都是偶数。这正是所需的矛盾！所以原先的假设不成立，不存在 $x\in\mathbb Q$ 使 $x^2=2$。\qedhere
+\end{solution}
+
+当然，把数集扩展到\textbf{实数}（记作 $\mathbb R$）之后，$x^2=2$ 就有解了，其中一个解是 $\sqrt2$。但实数究竟是什么？换句话说，我们如何只用现有的东西（目前只有有理数）来定义像 $\sqrt2$ 这样的数呢？
+
+一种想法是从我们对 $\sqrt2$ 的直观认识出发，把它看成平方等于 2 的正数。稍微正式一点，可以把 $\sqrt2$「定义」为方程 $x^2-2=0$ 的正根，这个方程里只出现有理数。把所有这类数都加到 $\mathbb Q$ 里，也就是纳入某个有理系数多项式方程的所有解，就得到\textbf{代数数}构成的集合，记作 $\overline{\mathbb Q}$。但 $\overline{\mathbb Q}$ 仍缺少很多有用的数，比如 $\pi$，以及其他任何不能作为有理系数多项式方程的解的\textbf{超越数}。那么该怎么办呢？
+
+我们换一种思路。通常，我们把 $\mathbb R$ 与「数轴」等同起来：数轴上的每个点表示一个实数，每个实数也唯一对应于轴上的一个点。把数看作数轴上的点，就会发现，若只有 $\mathbb Q$，数轴上会有许多「空缺」。
+
+例如，回到刚才的例子，$\sqrt2$ 可以看作填补集合 $\{x\in\mathbb Q\mid x<0\text{ 或 }x^2<2\}$ 与 $\{x\in\mathbb Q\mid x>0\text{ 且 }x^2>2\}$ 之间空缺的数。注意，只用有理数就能轻松描述这两个集合，它们也只包含有理数。但两者之间的「空缺」是 $\sqrt2$。补上 $\mathbb Q$ 中这类空缺处的所有数，就得到实数 $\mathbb R$。
+
+要严格地构造 $\mathbb R$ 是可以做到的，但得下很大功夫。就本书学习微积分的目的而言，只需直观地把实数看作没有任何空缺的数轴上的全体点。微积分需要用到 $\mathbb R$ 的一个基本公理性质，叫作\textbf{完备性}，大意就是「没有空缺」。在精确表述完备性以前，我们需要几个定义。
+
+\begin{definitions}
+设 $S$ 是 $\mathbb R$ 的子集。
+\AlgebraCalloutItem{如果对所有 $y\in S$ 都有 $y\le x$，就称数 $x\in\mathbb R$ 为 $S$ 的一个\textbf{上界}。若 $S$ 有上界，就说 $S$ \textbf{上方有界}。}
+\AlgebraCalloutItem{如果对所有 $y\in S$ 都有 $y\ge x$，就称数 $x\in\mathbb R$ 为 $S$ 的一个\textbf{下界}。若 $S$ 有下界，就说 $S$ \textbf{下方有界}。}
+\AlgebraCalloutItem{如果 $S$ 既有上界又有下界，就说 $S$ \textbf{有界}。}
+\end{definitions}
+
+有些界很特殊：
+\begin{definitions}
+设 $S$ 是 $\mathbb R$ 的子集。
+\AlgebraCalloutItem{如果 $x\in\mathbb R$ 是 $S$ 的上界，且对 $S$ 的任何上界 $z\in\mathbb R$ 都有 $x\le z$，就称 $x$ 为 $S$ 的\textbf{最小上界}（或\textbf{上确界}）。}
+\AlgebraCalloutItem{如果 $x\in\mathbb R$ 是 $S$ 的下界，且对 $S$ 的任何下界 $z\in\mathbb R$ 都有 $x\ge z$，就称 $x$ 为 $S$ 的\textbf{最大下界}（或\textbf{下确界}）。}
+\end{definitions}
+
+换句话说，子集 $S\subseteq\mathbb R$ 的上界，就是大于或等于 $S$ 中每一个数的任意实数。如果能找到 $S$ 的最小的上界，该数就是 $S$ 的最小上界。类似地，$S$ 的下界是小于或等于 $S$ 中每一个数的实数。如果能找到 $S$ 的最大的下界，该数就是 $S$ 的最大下界。
+
+\begin{problem}{c01-06}
+设 $S$ 是 $\mathbb R$ 的子集。证明如果 $S$ 有最小上界，那么它的最小上界是唯一的。
+\end{problem}
+\begin{solution}{c01-06}
+设 $x$ 和 $y$ 都是 $S$ 的最小上界。于是 $x\le y$（因为 $x$ 是最小上界，$y$ 是上界），同时也有 $y\le x$（因为 $y$ 是最小上界，$x$ 是上界）。由 $x\le y$ 和 $y\le x$，必有 $x=y$。于是最小上界是唯一的。\qedhere
+\end{solution}
+
+子集 $S\subseteq\mathbb R$ 的最小上界，也就是上确界，若存在，记作 $\sup S$。类似地，$S$ 的最大下界，也就是下确界，若存在，记作 $\inf S$。下确界一旦存在就必定唯一，证明留作练习。
+
+现在我们可以准确地说出 $\mathbb R$ 比 $\mathbb Q$「好」在哪里了。
+
+\begin{important}
+$\mathbb R$ 是\textbf{完备的}，就是说，$\mathbb R$ 的每个有上界的非空子集 $S$ 都有最小上界。
+\end{important}
+
+这条性质看似晦涩，却是区分 $\mathbb R$ 与 $\mathbb Q$ 的\emph{根本}性质。再以 $\sqrt2$ 为例，考虑集合
+\[ A=\{x\in\mathbb Q\mid x^2<2\}. \]
+作为 $\mathbb Q$ 的子集，$A$ 显然有上界（例如 2 就是一个显而易见的上界），却没有最小上界。$\mathbb Q$ 中找不到一个既是 $A$ 的上界、又比所有其他上界都小的数。不过，作为 $\mathbb R$ 的子集，$A$ 有最小上界：$\sup A=\sqrt2$。这是因为 $\sqrt2$ 是 $A$ 的上界（即 $A$ 中的所有数都小于或等于 $\sqrt2$），而 $A$ 的任何其他上界都必定大于 $\sqrt2$。
+
+我们经常用到的最重要的实数子集是区间：
+\begin{definitions}
+如果对任意 $a,b\in I$ 及满足 $a\le x\le b$ 的 $x\in\mathbb R$，都有 $x\in I$，就称 $\mathbb R$ 的子集 $I$ 为一个\textbf{区间}。
+\end{definitions}
+直观地说，区间 $I$ 是没有「空缺」的实数子集。若 $a$、$b$ 在 $I$ 中，那么介于它们之间的所有数也都在 $I$ 中。最常用的是两类区间：
+
+\begin{definitions}
+设 $a\le b$ 是任意两个实数。\textbf{开区间} $(a,b)$ 定义为集合
+\[ (a,b)=\{x\in\mathbb R\mid a<x<b\}. \]
+\textbf{闭区间} $[a,b]$ 定义为集合
+\[ [a,b]=\{x\in\mathbb R\mid a\le x\le b\}. \]
+\end{definitions}
+
+很容易验证开区间和闭区间确实都是区间（留作练习）。可以把这样的区间看成实数轴上的线段。开区间不包含端点，闭区间则包含端点。在数轴上，我们这样表示区间：
+\input{figures/ch01/intervals}
+
+注意，空心圆表示区间不包含该端点（如开区间），实心圆表示区间包含该端点（如闭区间）。
+
+在上面的定义中令 $a=b$，就得到 $(a,a)=\varnothing$、$[a,a]=\{a\}$。因此空集是开区间，单点是闭区间。由于一些技术上的原因，空集也是闭区间，尽管它无法写成 $a\le b$ 时的 $[a,b]$ 的形式。（绕开这一技术问题的一种办法，是在定义 $[a,b]$ 时允许 $a>b$。）
+
+对于只包含一个端点的区间，我们也常用下列记号：
+\begin{align*}
+[a,b)&=\{x\in\mathbb R\mid a\le x<b\},\\
+(a,b]&=\{x\in\mathbb R\mid a<x\le b\}.
+\end{align*}
+这类区间叫作\textbf{半开区间}。
+
+\begin{problem}{c01-07}
+设 $a\le b$ 是任意两个实数。
+\begin{problemparts}
+\item $\sup[a,b]$ 和 $\inf[a,b]$ 各是多少？
+\item $\sup(a,b)$ 和 $\inf(a,b)$ 各是多少？
+\item 比较 (a)、(b) 两问的答案，$[a,b]$ 与 $(a,b)$ 的区别在什么地方？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-07}
+\leavevmode
+\begin{problemparts}
+\item 若 $x\in[a,b]$，则 $a\le x\le b$。由此立即可知，$a$ 是下界，$b$ 是上界。特别地，按定义 $\sup[a,b]\le b$，因为任何上界（尤其是 $b$）都不小于 $\sup[a,b]$。另一方面，因为 $b\in[a,b]$，所以 $b\le\sup[a,b]$。因此 $b=\sup[a,b]$。同理，$a=\inf[a,b]$。
+\item 若 $x\in(a,b)$，则 $a<x<b$。与 (a) 问一样，立刻得到 $a$ 是下界，$b$ 是上界。任何小于 $b$ 而大于 $a$ 的实数都在区间里，因此，小于 $b$ 的数不可能是上界。于是 $\sup(a,b)\ge b$。但按定义 $\sup(a,b)\le b$（因为 $b$ 是上界），所以 $\sup(a,b)=b$。同理，$a=\inf(a,b)$。
+\item 由 (a)、(b) 可知，$\sup[a,b]=\sup(a,b)=b$，且 $\inf[a,b]=\inf(a,b)=a$。区别在于，(a) 中的上确界与下确界都是区间的元素，(b) 中的则不是。换句话说，$\sup[a,b]\in[a,b]$ 且 $\inf[a,b]\in[a,b]$，但 $\sup(a,b)\notin(a,b)$ 且 $\inf(a,b)\notin(a,b)$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\textit{译者注：问题 1.7 的题设沿用原书的 $a\le b$。若 $a=b$，开区间为空集，(b) 中的上、下确界均不存在。}
+
+上一个问题引出了一个新定义：
+
+\begin{definitions}
+设 $S$ 是 $\mathbb R$ 的子集。若 $\sup S\in S$，就称 $\sup S$ 为 $S$ 的\textbf{最大元素}（简称 $S$ 的\textbf{最大值}）。若 $\inf S\in S$，就称 $\inf S$ 为 $S$ 的\textbf{最小元素}（简称 $S$ 的\textbf{最小值}）。
+\end{definitions}
+正如问题~\ref{prob:c01-07} 所示，实数的有界子集虽然一定有上确界和下确界，却未必有最大值或最小值。
+
+\textit{译者注：这里和下文所说的有界子集有上、下确界，需假设该子集非空。}
+
+我们也经常使用无界区间：
+
+\begin{definitions}
+设 $a,b\in\mathbb R$，定义以下区间：
+\begin{alignat*}{2}
+[a,+\infty)&=\{x\in\mathbb R\mid a\le x\},&\qquad(a,+\infty)&=\{x\in\mathbb R\mid a<x\},\\
+(-\infty,b]&=\{x\in\mathbb R\mid x\le b\},&(-\infty,b)&=\{x\in\mathbb R\mid x<b\}.
+\end{alignat*}
+\end{definitions}
+
+\begin{warning}
+尤其在语境清楚时，人们常用 $\infty$ 代替 $+\infty$。
+\end{warning}
+\begin{important}
+符号 $+\infty$ 读作「正无穷」。非常重要的一点是，不能把 $+\infty$ 看成一个数。这个符号大致表示「任意大」或「无界增长」，具体含义要看语境。
+\end{important}
+
+既然我们从不把 $+\infty$ 或 $-\infty$ 当作数，就不认为区间包含 $+\infty$ 或 $-\infty$。因此，「无穷」的一端总是用圆括号。特别地，绝不会写 $[a,+\infty]$。不过，$[a,+\infty)$ 和 $(-\infty,b]$ 是闭区间，因为它们包含各自的有限端点，尽管在无界的一端看起来是开着的。$(a,+\infty)$ 和 $(-\infty,b)$ 是开区间，因为它们都不包含各自的有限端点。
+
+\begin{problem}{c01-08}
+设 $a\in\mathbb R$。$\sup[a,+\infty)$ 和 $\inf[a,+\infty)$ 各是多少？
+\end{problem}
+\begin{solution}{c01-08}
+由定义，区间 $[a,+\infty)$ 含有任意大的元素，所以它没有上界。因此 $\sup[a,+\infty)$ 无定义。另一方面，沿用对任意 $b>a$ 证明 $\inf[a,b)=a$ 的论证，可得 $\inf[a,+\infty)=a$。\qedhere
+\end{solution}
+
+最后，可以把全体实数写成区间 $\mathbb R=(-\infty,+\infty)$。这个区间既是开区间，又是闭区间。事实上，同时为开区间和闭区间的只有 $\varnothing$ 和 $\mathbb R$。
+
+\Exercises
+\begin{exercise}
+设 $S\subseteq\mathbb R$。证明如果 $S$ 有最大下界，那么这个最大下界是唯一的。
+\end{exercise}
+\begin{exercise}
+证明对任意 $a<b$，开区间 $(a,b)$ 和闭区间 $[a,b]$ 确实都是区间（使用我们最初对区间的定义）。\CalculusHints{243}
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item 证明任意两个区间的交集都是区间。
+\item 说明两个区间的并集不一定是区间。\CalculusHints{123}
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+若 $A,B$ 是有界区间且 $A\cap B\ne\varnothing$，证明 $\sup(A\cap B)=\min\{\sup A,\sup B\}$。\CalculusHints{113, 220}
+\end{exercise}

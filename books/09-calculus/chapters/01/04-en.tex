@@ -1,0 +1,117 @@
+% Printed pages 16–19 (source PDF pages 29–32).
+\input{figures/ch01/graphs}
+
+\CalculusBeside{%
+You should already be familiar with graphing functions. For example, the picture to the right shows the graph of $y=x^2-2x-3$. The investigation of geometric properties of graphs of functions is one of the cornerstones of calculus, and we will be dealing with graphs of functions throughout the book. In this section, we’ll give a slightly more formal definition of a graph than you may be used to, and we’ll review the important basics about graphs of linear functions. It’s important to have these basics mastered because you’ll need them to be almost automatic as we continue through the book.
+
+Graphs are constructed on the \textbf{Cartesian plane}, as in our picture to the right. The Cartesian plane is the set of all ordered pairs of real numbers; in other words, it is:
+}{\CalculusParabola{}}
+\[ \{(x,y)\mid x,y\in\mathbb R\}. \]
+This is often denoted $\mathbb R\times\mathbb R$ or $\mathbb R^2$.
+
+You should know from your past mathematical experience that a point $(x,y)$ is in the graph of a function $f(x)$ if and only if $y=f(x)$. In other words, the graph of $f$ is the set of all points $(x,f(x))$ where $x\in\Dom(f)$. We’ll use this as our formal definition of a graph:
+
+\begin{definitions}
+The \textbf{graph} of the real-valued function $f$ is the set
+\[ \{(x,f(x))\mid x\in\Dom(f)\}. \]
+\end{definitions}
+
+This may seem like a strange definition: we’ve defined a graph to be a \emph{set} rather than a geometric object. But sets and functions are the things that we can handle most rigorously. Of course, when we draw the picture of a graph in the Cartesian plane, we are identifying the graph with a geometric object. We’ll use the word “graph” interchangeably to mean both the set of ordered pairs $(x,f(x))$ and the geometric object that results when we plot all of these ordered pairs on the Cartesian plane.
+
+We’ll start with the fundamental geometric property of graphs of functions:
+
+\begin{problem}{c01-14}
+Let $f$ be a function. Explain why every vertical line in the plane intersects the graph of $f$ in at most one point.
+\end{problem}
+\begin{solution}{c01-14}
+For any $a\in\mathbb R$, the vertical line $x=a$ in the plane is the subset $\{(a,y)\mid y\in\mathbb R\}$. However, there is at most one point in the graph of $f$ with first coordinate $a$, and that is the point $(a,f(a))$. (This is just a restatement of the fact that a function produces a unique output for each input.) Therefore, the vertical line $x=a$ will intersect the graph of $f$ in the point $(a,f(a))$ if $a\in\Dom(f)$. Of course, if $a\notin\Dom(f)$, then there is no point in the graph of $f$ with first coordinate $a$, and hence the line $x=a$ does not intersect the graph of $f$ at all.\qedhere
+\end{solution}
+
+This is called the \textbf{Vertical Line Test}:
+
+\Needspace{6\baselineskip}
+\begin{important}
+The \textbf{Vertical Line Test}: for any function $f$, any vertical line (that is, any line given by $x=a$ for some constant $a\in\mathbb R$) must intersect the graph of $f$ in at most 1 point. Conversely, if there is a subset $S$ of the Cartesian plane for which there is some vertical line $x=a$ that intersects $S$ in more than 1 point, then $S$ cannot be the graph of a function.
+\end{important}
+
+\CalculusBeside{%
+The intuition of the converse portion of the Vertical Line Test should be clear: if some line $x=a$ intersects $S$ in two distinct points $(a,b)$ and $(a,c)$, then there’s no way $S$ could be the graph of a function $f$, since we’d need $f(a)=b$ and $f(a)=c$, but $f(a)$ can only equal one number.
+
+There’s no such restriction about horizontal lines. For example, looking back at our parabola $y=x^2-2x-3$, shown at right, there are lots of horizontal lines that intersect the graph in more than one point. However, graphs in which every horizontal line intersects the graph in at most one point have a very special property:
+}{\CalculusParabola{\foreach \y in {2,5.1}{\draw (-4.5,\y)--(7,\y);}}}
+
+\begin{problem}{c01-15}
+Let $f$ be a function, and suppose that every horizontal line $y=b$ intersects the graph of $f$ in at most one point. Show that $f$ has an inverse $f^{-1}$.
+\end{problem}
+\begin{solution}{c01-15}
+Suppose the line $y=b$ intersects the graph of $f$ at $(a,b)$. We know that $b=f(a)$ by definition, since it lies on the graph of $f$, so our inverse for $f$ will have to map $b$ back to $a$. This tells us how to define the inverse.
+
+Define a function $g$ as follows: if the line $y=b$ intersects the graph of $f$ at the point $(a,b)$, then $g(b)=a$. Note that $\Dom(g)=\Rng(f)$. Since any such horizontal line will intersect the graph in at most one point, the function $g$ is well-defined. By construction, we have $g(f(a))=a$ for any $a\in\Dom(f)$. Furthermore, if $b\in\Dom(g)$, then the line $y=b$ intersects the graph of $f$ at some point $(a,b)$, so $f(g(b))=f(a)=b$.
+
+Thus $g=f^{-1}$.\qedhere
+\end{solution}
+
+This leads to:
+
+\begin{important}
+The \textbf{Horizontal Line Test}: given a function $f$, if every horizontal line (that is, any line given by $y=b$ for some constant $b\in\mathbb R$) intersects the graph of $f$ in at most 1 point, then $f$ has an inverse $f^{-1}$. Conversely, if there is some horizontal line $y=b$ that intersects the graph of $f$ in more than one point, then $f$ does not have an inverse.
+\end{important}
+
+We have not proved the converse part of the Horizontal Line Test---we will leave this as an exercise.
+
+The most basic and important graphs in calculus are lines. You should already know how to work with lines in the Cartesian plane. Specifically, the graph of $f(x)=mx+b$ is the line with slope $m$ that passes through the point $(0,b)$. If $m=0$, this is just the horizontal line $y=b$. Note that a vertical line $x=a$ is not the graph of a function, since it does not pass the Vertical Line Test.
+
+Conversely, given a non-vertical line $\ell$ in the plane, we can select any two distinct points on the line, $(x_1,y_1)$ and $(x_2,y_2)$. Then the slope of the line is
+\[ m=\frac{y_2-y_1}{x_2-x_1}, \]
+and thus $\ell$ is the graph of $y=mx+b$, where $(0,b)$ is the $y$-intercept of the graph.
+
+The last important graph skill that we’ll cover in this section is the ability to identify and draw “related” graphs of a function. The following exercise is typical:
+
+\begin{problem}{c01-16}
+\par\nobreak\noindent\CalculusBeside{%
+Shown at right is the graph of a function $f$. Sketch the graphs of the following related functions (don’t worry about exact accuracy or scale, just try to show the general behavior):
+\begin{problemparts}
+\item $g(x)=f(x+1)$
+\item $g(x)=f(x)+1$
+\item $g(x)=f(-x)$
+\item $g(x)=f(2x)$
+\item $g(x)=2f(x)$
+\end{problemparts}
+}{\AlgebraFitPlot{\linewidth}{\CalculusTransformPlot{}{1}{0}{1}{0}}}
+\end{problem}
+\begin{solution}{c01-16}
+In all of the pictures in this solution, the original graph of $f$ is shown as a dotted curve, and the graph of $g$ is shown as a darker, solid curve.
+\begin{problemparts}
+\item Note that if $(x,y)$ is on the graph of $f$, then $(x-1,y)$ is on the graph of $g$, since
+\[ g(x-1)=f((x-1)+1)=f(x)=y. \]
+In other words, each point on the graph of $g$ is 1 unit to the left of the corresponding point on the graph of $f$. Thus, the graph of $g$ is just the graph of $f$ shifted 1 unit to the left, as in picture (a) below.
+\item If $(x,y)$ is on the graph of the $f$, then $(x,y+1)$ is on the graph of $g$, since $g(x)=f(x)+1=y+1$. That is, each point on the graph of $g$ is 1 unit above the corresponding point on the graph of $f$. Thus, the graph of $g$ is just the graph of $f$ shifted 1 unit upwards, as in picture (b) below.
+\CalculusTransformGroup{%
+  \CalculusTransformPanel{1}{-1}{1}{0}{a}\hspace{.018\linewidth}%
+  \CalculusTransformPanel{1}{0}{1}{1}{b}\hspace{.018\linewidth}%
+  \CalculusTransformPanel{-1}{0}{1}{0}{c}}
+\item If $(x,y)$ is on the graph of $f$, then $(-x,y)$ is on the graph of $g$, since $g(-x)=f(x)=y$. Thus, every point $(x,y)$ on the graph of $f$ is reflected over the $y$-axis to the point $(-x,y)$ on the graph of $g$. Thus, the graph of $g$ is the graph of $f$ reflected over the $y$-axis, as in picture (c) above.
+\item If $(x,y)$ is on the graph of $f$, then $(x/2,y)$ is on the graph of $g$, since $g(x/2)=f(x)=y$. So each point $(x,y)$ on the graph of $f$ gets contracted horizontally by a factor of 2 towards the $y$-axis to the point $(x/2,y)$ on the graph of $g$. Thus, the graph of $g$ is the graph of $f$ contracted horizontally by a factor of 2, as in picture (d) below.
+\CalculusTransformGroup{%
+  \CalculusTransformPanel{.5}{0}{1}{0}{d}\hspace{.05\linewidth}%
+  \CalculusTransformPanel{1}{0}{2}{0}{e}}
+\item If $(x,y)$ is on the graph of $f$, then $(x,2y)$ is on the graph of $g$, since $g(x)=2f(x)=2y$. Thus, each point $(x,y)$ on the graph of $f$ gets expanded vertically by a factor of 2 away from the $x$-axis to the point $(x,2y)$ on the graph of $g$. Therefore, the graph of $g$ is the graph of $f$ expanded vertically by a factor of 2, as in picture (e) above.\qedhere
+\end{problemparts}
+\end{solution}
+
+\Exercises
+\begin{exercise}
+Prove that if $f$ is a function and there is a horizontal line $y=b$ that intersects the graph of $f$ in more than one point, then $f$ cannot have an inverse. (This is the “converse” part of the Horizontal Line Test.)
+\end{exercise}
+\begin{exercise}
+Suppose that $f(x)=x^2-2x$ and $g(x)=\sqrt{1-x}$.
+\begin{problemparts}
+\item Find the domain and range of $f$ and $g$.
+\item Find $(f\circ g)(x)$, $(g\circ f)(x)$, and their domains and ranges.
+\item Graph $f(x)$ and $f(x-2)+3$.
+\item Graph $g(x)$, $4g(2x)$, and $-g(-3x+1)$.
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+Show that the converse of the Vertical Line Test is true: that is, if $A\subset\mathbb R\times\mathbb R$ satisfies the Vertical Line Test, then $A$ must be the graph of some real-valued function $f$.
+\end{exercise}

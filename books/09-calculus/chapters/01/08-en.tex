@@ -1,0 +1,60 @@
+% Section 1.A. Printed pages 35–36 (source PDF pages 48–49).
+\label{sec:c01-a}
+Two of the types of functions that we looked at in this chapter---trig functions and exponentials---are connected using complex numbers. Although we will not be using complex numbers in our study of calculus in this book, we will briefly discuss how complex numbers connect trig functions to exponentials.
+
+The set of \textbf{complex numbers}, denoted $\mathbb C$, is the set
+\[ \mathbb C=\{a+bi\mid a,b\in\mathbb R\}. \]
+The \textbf{imaginary number} $i$ is defined to have the property that $i^2=-1$. In the complex number $a+bi$, the real number $a$ is called the \textbf{real part} and the real number $b$ is called the \textbf{imaginary part}.
+
+Complex numbers are added and multiplied as follows:
+\begin{align*}
+(a+bi)+(c+di)&=(a+c)+(bi+di)\\
+&=(a+c)+(b+d)i,\\
+(a+bi)(c+di)&=ac+bci+adi+bdi^2\\
+&=(ac-bd)+(ad+bc)i.
+\end{align*}
+
+It turns out that trig functions are related to exponentials of complex numbers via one of the most important equations of analysis:
+
+\begin{important}
+\textbf{Euler’s Formula}:
+\[ e^{i\theta}=\cos\theta+i\sin\theta. \]
+\end{important}
+
+For example, letting $\theta=\pi$ in Euler’s Formula gives
+\[ e^{\pi i}=\cos\pi+i\sin\pi=-1+i(0)=-1. \]
+This is often rewritten as
+\[ e^{\pi i}+1=0, \]
+and is considered by many to be the most elegant equation in all of mathematics, as it combines what are arguably the five most fundamental constants in math: $0$, $1$, $\pi$, $e$, and $i$.
+
+A less trivial example is
+\[ e^{\frac{\pi i}{3}}=\cos\left(\frac\pi3\right)+i\sin\left(\frac\pi3\right)=\frac12+\frac{\sqrt3}{2}i. \]
+Notice that the left side cubed is
+\[ \left(e^{\frac{\pi i}3}\right)^3=e^{\pi i}=-1, \]
+and we see that this is true when we cube the right side as well:
+\begin{align*}
+\left(\frac12+\frac{\sqrt3}{2}i\right)^3
+&=\left(\frac12\right)^3+3\left(\frac12\right)^2\left(\frac{\sqrt3}{2}i\right)
+ +3\left(\frac12\right)\left(\frac{\sqrt3}{2}i\right)^2+\left(\frac{\sqrt3}{2}i\right)^3\\
+&=\frac18+\frac{3\sqrt3}{8}i+\frac98i^2+\frac{3\sqrt3}{8}i^3\\
+&=\frac18+\frac{3\sqrt3}{8}i-\frac98-\frac{3\sqrt3}{8}i\\
+&=-1.
+\end{align*}
+
+One of the many wonderful things about Euler’s Formula is that it encapsulates the sine and cosine angle-addition formulas. If $\alpha,\beta\in\mathbb R$, then we have
+\[ e^{i(\alpha+\beta)}=\cos(\alpha+\beta)+i\sin(\alpha+\beta), \]
+but on the other hand
+\begin{align*}
+e^{i(\alpha+\beta)}
+&=(e^{i\alpha})(e^{i\beta})\\
+&=(\cos\alpha+i\sin\alpha)(\cos\beta+i\sin\beta)\\
+&=(\cos\alpha\cos\beta-\sin\alpha\sin\beta)+i(\sin\alpha\cos\beta+\cos\alpha\sin\beta).
+\end{align*}
+Comparing the real and imaginary parts of this with the Euler’s Formula expansion of $e^{i(\alpha+\beta)}$ from above gives us the angle-addition formulas:
+\begin{align*}
+\cos(\alpha+\beta)&=\cos\alpha\cos\beta-\sin\alpha\sin\beta,\\
+\sin(\alpha+\beta)&=\sin\alpha\cos\beta+\cos\alpha\sin\beta.
+\end{align*}
+So if you remember Euler’s Formula, you don’t have to memorize the angle-addition formulas, since they are very easily reconstituted via the above calculation.
+
+Right now, this is magic. In Chapter 7, we’ll see more clearly why Euler’s Formula is true.

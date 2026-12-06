@@ -1,0 +1,9 @@
+% 原书印刷第 30 页（PDF 第 43 页）。
+\AlgebraFitPlot{\linewidth}{%
+  \begin{tikzpicture}[algebra plot,x=.68cm,y=.30cm]
+    \CalculusAxes{-3.77}{4.6}{-.84}{8.65}
+    \draw plot[domain=-3.77:3.08,samples=80] (\x,{2^\x});
+    \node[below right,inner sep=1pt] at (0,1) {$(0,1)$};
+    \node[right,inner sep=1pt] at (2.3,4.9) {$y=2^x$};
+  \end{tikzpicture}%
+}

@@ -1,0 +1,179 @@
+% 原书印刷第 29–33 页（PDF 第 42–46 页），止于复习题标题前。
+到这里，我们已经有几类函数可以使用：多项式函数、平方根函数和三角函数。但还有一类非常重要的函数需要介绍。
+
+在代数和预备微积分课程中，你已经熟悉指数函数及其反函数，即对数函数：
+\[ a^r=b\quad\Longleftrightarrow\quad r=\log_a(b). \]
+学习微积分，需要更深入地理解这几类函数。为此，假设我们要从头构造一个指数函数 $f$。它应该有什么性质？我们可以考察一个应该已经很熟悉的常见指数函数，试着回答这个问题：
+\[ f(x)=2^x. \]
+它有哪些性质？
+
+\begin{problem}{c01-27}
+设 $f(x)=2^x$。
+\begin{problemparts}
+\item $f(0)$ 等于多少？$f(1)$ 等于多少？
+\item 用 $f(a)$ 和 $f(b)$ 表示 $f(a+b)$。
+\item 用 $f(a)$ 表示 $f(-a)$。
+\item 画出 $f$ 的大致图像。$f$ 的定义域和值域是什么？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-27}
+\leavevmode
+\begin{problemparts}
+\item $f(0)=2^0=1$ 且 $f(1)=2^1=2$。
+\item 这是指数函数的一条基本性质：
+\[ f(a+b)=2^{a+b}=2^a2^b=f(a)f(b). \]
+\item 有
+\[ f(-a)=2^{-a}=\frac{1}{2^a}=\frac{1}{f(a)}=f(a)^{-1}. \]
+也可以用 (b) 的结论。我们知道 $f(a+(-a))=f(0)=1$，另一方面 $f(a+(-a))=f(a)f(-a)$。于是 $f(a)f(-a)=1$，故 $f(-a)=1/f(a)$。
+\item \CalculusBeside{%
+右图是 $y=2^x$ 的大致图像。注意，由 (a) 可知，图像必须经过 $(0,1)$ 和 $(1,2)$ 两点。
+
+图像似乎表明，$f$ 的定义域是整个 $\mathbb R$，值域是正实数集，但这两句话真的成立吗？当然，若 $x$ 是正整数，定义 $2^x$ 完全没有问题：
+\[ 2^x=\underbrace{2\cdot2\cdots\cdot2}_{x\text{ 个因子}}. \]
+}{\input{figures/ch01/exponential}}
+
+此外，若 $x$ 是负整数，则 $2^x=\frac{1}{2^{-x}}$，而且已知 $2^0=1$，所以对任意整数 $x$，$2^x$ 都有明确的定义。进一步，对任意非零整数 $n$，把 $2^{\frac1n}$ 定义为满足 $b^n=2$ 的唯一正实数 $b$，便可把函数扩展到非零整数的倒数。（在这个阶段，要证明这样的数一定存在且唯一并不容易，所以先假定它存在。）再进一步，可以把函数扩展到所有有理数，令
+\[ 2^{\frac mn}=(2^m)^{\frac1n}, \]
+其中 $m$ 是任意整数，$n$ 是任意正整数。但是，例如，$2^\pi$ 是什么？该怎样定义它？
+
+因此，尽管目前我们也许相信 $2^x$ 的定义域是 $\mathbb R$，值域是正实数集，但能确切断言的只有 $2^x$ 的定义域包含 $\mathbb Q$。\qedhere
+\end{problemparts}
+\end{solution}
+
+注意，上面的讨论中，「2」并没有什么特殊之处。对于任意正实数 $a$，同样可以处理 $f(x)=a^x$。问题在于，$x$ 为有理数时，定义 $a^x$ 并不难。若 $x$ 为无理数，就不知道该怎样做了，而我们希望函数 $a^x$ 的定义域为整个 $\mathbb R$。
+
+我们着重考虑函数 $a^x$ 应当具备哪些性质。为简单起见，先假设 $a>1$。我们希望：
+\begin{itemize}
+\item $f(x)=a^x$ 的定义域为 $\mathbb R$，值域为 $(0,+\infty)$。
+\item $f(x)=a^x$ \textbf{严格递增}：若 $m<n$，则 $a^m<a^n$。
+\item 对任意实数 $m$、$n$，都有 $a^{m+n}=a^ma^n$。
+\end{itemize}
+
+\begin{problem}{c01-28}
+如果 $a=1$ 或 $0<a<1$，上面的各条应当如何修改？
+\end{problem}
+\begin{solution}{c01-28}
+若 $a=1$，函数就是常值函数 $f(x)=1^x=1$。所以，值域只有一个点 $\{1\}$，函数是常值的，不会递增。
+
+若 $a<1$，函数应当\textbf{严格递减}，即若 $m<n$，则 $a^m>a^n$。定义域仍然是 $\mathbb R$，值域仍然是 $(0,+\infty)$。也可以由对所有 $x\in\mathbb R$ 都成立的关系 $a^x=\frac{1}{a^{-x}}=\left(\frac1a\right)^{-x}$ 得到这一点。因此 $a^x$ 递减，当且仅当 $\left(\frac1a\right)^x$ 递增。
+
+无论哪种情况，函数都应满足 $a^{m+n}=a^ma^n$。\qedhere
+\end{solution}
+
+根据这些性质，我们可以给出「指数函数」的抽象定义：
+
+\begin{definitions}
+设 $f$ 的定义域为 $\mathbb R$，只取正值，且严格递增、严格递减或为常值函数。如果对于所有 $x,y\in\mathbb R$，都有 $f(x+y)=f(x)f(y)$，就称 $f$ 为\textbf{指数函数}。
+\end{definitions}
+
+我们知道，任取正数 $a$，都有 $a^0=1$，所以希望抽象定义的指数函数也具有这一性质。
+
+\begin{problem}{c01-29}
+设 $f$ 是指数函数。
+\begin{problemparts}
+\item 证明 $f(0)=1$。
+\item 令 $a=f(1)$。证明对任意整数 $n$，有 $f(n)=a^n$。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-29}
+我们采用一种常见技巧：
+
+\begin{concept}
+处理函数方程时，代入一些简单的值（例如 0 或 1）往往有帮助。
+\end{concept}
+\begin{problemparts}
+\item 在函数方程 $f(x+y)=f(x)f(y)$ 中令 $y=0$，得到 $f(x)=f(x)f(0)$。因为 $f$ 只取正值，$f(x)$ 非零，可以两边同除以它，得到 $1=f(0)$。
+\item 用归纳法证明 $f(n)=a^n$ 对正整数 $n$ 成立。根据定义，$f(1)=a^1=a$。若正整数 $k$ 满足 $f(k)=a^k$，则
+\[ f(k+1)=f(k)f(1)=(a^k)(a)=a^{k+1}. \]
+于是 $f(n)=a^n$ 对所有正整数 $n$ 成立。由 (a)，$f(0)=1=a^0$。最后，对负整数 $n$，有 $f(n)f(-n)=f(0)=1$，所以
+\[ f(n)=\frac{1}{f(-n)}=\frac{1}{a^{-n}}=a^n.\qedhere \]
+\end{problemparts}
+\end{solution}
+
+基本沿用问题~\ref{prob:c01-27}(d) 的论证，就能把问题~\ref{prob:c01-29} 的结论推广，证明对所有\emph{有理数} $x$，都有 $f(x)=a^x$。然而，这并不能证明 $x$ 为无理数时也有 $f(x)=a^x$。事实上，$x$ 为无理数时，我们甚至还没有定义 $a^x$。不过，按定义，$f$ 的定义域是 $\mathbb R$，所以可以把 $a^x$ \emph{定义}为满足 $f(1)=a$ 的指数函数 $f$ 的函数值 $f(x)$。
+
+我们还需要指数函数的另一条基本性质，即
+\[ a^{rs}=(a^r)^s \]
+对所有 $r,s\in\mathbb R$ 成立。遗憾的是，用我们目前对指数函数的认识，很难证明这个结论。因此暂且相信它成立，到 5.A 节再证明。
+
+\begin{concept}
+这段讨论的要点是，对任意正数 $a$，可以把 $f(x)=a^x$ 看作定义域为整个 $\mathbb R$ 的函数，并且它具有我们期望指数函数具有的各种良好性质。
+
+到第 5 章，我们就能非常精确地定义指数函数，并证明所有这些性质。但我们现在就引入指数函数，因为很希望能在第 2–4 章的例子中使用它，即使这样做需要先假定一些目前无法证明的性质。
+\end{concept}
+
+有一个很特殊的指数函数，在微积分里随处可见。事实上，它特殊到通常被称为\textbf{指数函数}。它是以特殊常数 $e$ 为底的指数函数。数 $e$ 可以定义为
+\[ e=1+\frac1{1!}+\frac1{2!}+\frac1{3!}+\frac1{4!}+\cdots. \]
+这个「定义」有几个问题。首先，怎样严格定义上面的无穷和还完全不清楚，第 7 章会讨论这些问题。其次，即使假定上面这个数存在——它确实存在，约等于 2.71828——$e$ 又有什么特别之处呢？遗憾的是，现在还不能多说。你可以在 \IfRefUndefinedExpandable{sec:c01-a}{1.A}{\ref{sec:c01-a}} 节略窥一二，但 $e$ 的真正威力要到第 3 章才会显现。
+
+\begin{definitions}
+\textbf{指数函数}记作 $\exp(x)$，是以 $e$ 为底的指数函数：
+\[ \exp(x)=e^x, \]
+对所有 $x\in\mathbb R$ 成立。
+\end{definitions}
+
+再回想一下，这就是说，$\exp$ 是严格递增且只取正值的函数，它满足 $\exp(1)=e$，且对所有 $a,b\in\mathbb R$，有 $\exp(a+b)=\exp(a)\exp(b)$。通常使用指数形式，把这些性质写成 $e^1=e$ 和 $e^{a+b}=e^ae^b$。
+
+目前这些内容主要是先让你有个印象。第 3 章会告诉我们为什么 $\exp$ 这么好用，但要严格给出定义、证明指数函数的性质，还要等到第 5 章。
+
+指数函数的反函数叫作\textbf{对数函数}。例如，
+\[ 2^4=16\quad\Longleftrightarrow\quad\log_2 16=4. \]
+更一般地，若 $a$ 是任意正实数，且 $x\in\mathbb R$，则
+\[ a^x=y\quad\Longleftrightarrow\quad\log_a y=x. \]
+\textit{译者注：此处讨论反函数，须有 $a\ne1$。底数为 1 时，指数函数是常值函数，没有反函数。}
+
+若让 $a$ 取那个特殊的数 $e$，则有
+\[ e^x=y\quad\Longleftrightarrow\quad\log_e y=x. \]
+抽象地说，我们把以 $e$ 为底的指数函数定义为一个严格递增的函数，其定义域为 $\mathbb R$，值域为 $(0,+\infty)$。由于它严格递增，所以它有反函数（练习会要求你说明理由）。于是可以定义「自然」对数函数。
+
+\begin{definitions}
+\textbf{自然对数}函数 $\log\colon(0,+\infty)\to\mathbb R$ 是以 $e$ 为底的指数函数的反函数。也就是说，对任意 $x\in(0,+\infty)$ 和 $y\in\mathbb R$，有
+\[ \log(x)=y\quad\Longleftrightarrow\quad x=e^y. \]
+\end{definitions}
+
+注意，这里把 $\log$ 理解为 $\log_e$，即「以 $e$ 为底」的对数。
+
+\begin{warning}
+大多数微积分教材（以及 AP 微积分考试）和大多数计算器都用 $\ln$ 表示自然对数函数。但大多数数学家使用 $\log$，本书也采用这一记法。
+\end{warning}
+
+让我们验证 $\log$ 函数具有对数应有的性质。
+
+\begin{problem}{c01-30}
+\begin{problemparts}
+\item $\log(1)$ 等于多少？
+\item 证明若 $a,b\in(0,+\infty)$，则 $\log(ab)=\log(a)+\log(b)$。
+\item 若 $r\in\mathbb R$，则 $\log(a^r)$ 等于什么？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-30}
+\leavevmode
+\begin{problemparts}
+\item 因为 $\exp(0)=1$，所以 $\log(1)=0$。
+\item 令 $A=\log(a)$、$B=\log(b)$。则 $\exp(A)=a$、$\exp(B)=b$，所以 $\exp(A+B)=(\exp A)(\exp B)=ab$。因此
+\[ \log(ab)=A+B=\log(a)+\log(b). \]
+\item 令 $A=\log(a)$。则 $\exp(A)=a$，于是 $\exp(rA)=e^{rA}=(e^A)^r=(\exp(A))^r=a^r$。所以 $\log(a^r)=rA=r\log(a)$。\qedhere
+\end{problemparts}
+\end{solution}
+
+可见，我们定义的 $\log$ 函数具有对数应有的性质。
+
+\Exercises
+\begin{exercise}
+练习化简下列各式。（目标是让这些计算熟练到几乎不假思索。）
+\begin{tasks}(4)
+\task $\log(e^5)$
+\task $\log(\sqrt{e})$
+\task $e^{2\log3}$
+\task $(e^{-(\log4)})^2$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item 把 $\log_3(7)$ 写成含自然对数的表达式。
+\item 设 $a$ 和 $b$ 均为正数，且 $a\ne1$。怎样用自然对数表示 $\log_a b$？
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+说明为什么严格递增的函数 $f$ 一定有反函数。
+\end{exercise}

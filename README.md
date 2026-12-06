@@ -16,7 +16,7 @@ latexmk -cd -xelatex -outdir=build books/06-intermediate-algebra/main.tex
 
 ## 编译第 06 册中英文书稿
 
-英文电子稿覆盖已译的第 2–12 章和篇前的 Rule 110 说明。英文正文以 `-en.tex` 结尾，与中文正文放在同一个 `chapters/NN/` 目录，由 `main-en.tex` 编译。第 2–12 章已对照原书校对。中英文两版共用 TikZ 插图，坐标轴成稿线宽为 0.9 pt。第 5 章有三处题图因扫描细节模糊保留原图，题旁附有说明。按原书页码保存的原始识别文本位于 `source/ocr/`。
+英文电子稿覆盖已译的第 2–14 章和篇前的 Rule 110 说明。英文正文以 `-en.tex` 结尾，与中文正文放在同一个 `chapters/NN/` 目录，由 `main-en.tex` 编译。第 2–14 章已对照原书校对。中英文两版共用 TikZ 插图，坐标轴成稿线宽为 0.9 pt。第 5 章有三处题图因扫描细节模糊保留原图，题旁附有说明。按原书页码保存的原始识别文本位于 `source/ocr/`。
 
 本地使用 Python 3 和 XeLaTeX，从项目根目录运行下列命令。
 

@@ -84,9 +84,11 @@ def main():
             parser.exit(message=f"{label}已在预览中。\n")
 
         page = start_page(book, edition, destination) if destination else 1
-        chapter_numbers = "" if english else "\\AlgebraChineseChapterNumbers\n"
+        chapter_numbers = "" if english else "\\AlgebraPreviewChineseLabels\n"
         entry = build / "preview.tex"
         contents = rf"""\input{{../../shared/book-preamble}}
+\InputIfFileExists{{book-setup.tex}}{{}}{{}}
+\providecommand\AlgebraPreviewChineseLabels{{\AlgebraChineseChapterNumbers}}
 {book_references}\begin{{document}}
 {chapter_numbers}\mainmatter
 \setcounter{{chapter}}{{{number - 1}}}

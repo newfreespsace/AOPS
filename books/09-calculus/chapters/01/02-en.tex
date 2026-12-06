@@ -1,0 +1,191 @@
+% Printed pages 7–12 (source PDF pages 20–25).
+There are some special sets that consist of numbers. You’re almost certainly already familiar with these sets, but let’s discuss them with an eye towards what makes each of them special.
+
+We can start with the \textbf{positive integers}, which are our basic counting numbers:
+\[ \{1,2,3,4,\ldots\}. \]
+An average 3-year-old is pretty comfortable with positive integers (although he or she probably doesn’t yet know the word “integer”).
+
+\begin{sidenote}
+Some mathematicians call the positive integers the \textbf{natural numbers}, denoted by the symbol $\mathbb N$:
+\[ \mathbb N=\{1,2,3,4,\ldots\}. \]
+Other mathematicians consider 0 to be a natural number as well, so
+\[ \mathbb N=\{0,1,2,3,4,\ldots\}. \]
+Unfortunately, there is not general agreement in the mathematical community as to whether 0 should be a natural number or not. There is similar ambiguity about the terms \textbf{whole numbers} and \textbf{counting numbers}, which (depending on who you ask) each refer to the set $\{1,2,3,\ldots\}$ or the set $\{0,1,2,3,\ldots\}$.
+
+We will sidestep the issue by referring to the set $\{1,2,3,\ldots\}$ as “positive integers” and the set $\{0,1,2,3,\ldots\}$ as “nonnegative integers.”
+\end{sidenote}
+
+But positive integers, by themselves, have a lot of limitations. First of all, zero is missing. Second of all, we can’t always subtract: for instance, $1-3$ is undefined as a positive integer. So we include 0 and negative integers to get the entire set of \textbf{integers}, denoted by $\mathbb Z$:
+\[ \mathbb Z=\{\ldots,-4,-3,-2,-1,0,1,2,3,4,\ldots\}. \]
+Integers are a great improvement: now we can add and subtract, and we have 0. In fact, addition in $\mathbb Z$ satisfies these other nice axioms as well:
+\begin{itemize}
+\item \textbf{commutativity}: for any $a,b\in\mathbb Z$, $a+b=b+a$.
+\item \textbf{associativity}: for any $a,b,c\in\mathbb Z$, $(a+b)+c=a+(b+c)$.
+\item $\mathbb Z$ has an \textbf{additive identity element}, namely 0: for any $a\in\mathbb Z$, $a+0=0+a=a$.
+\item $\mathbb Z$ has \textbf{additive inverses}: for any $a\in\mathbb Z$, there exists $b\in\mathbb Z$ such that $a+b=b+a=0$. (Of course, $b=-a$.)
+\end{itemize}
+Of course, we know that $\mathbb Z$ has a second operation---multiplication---that is also commutative, associative, and has an identity element, 1. Additionally, the two operations together satisfy the \textbf{distributive property}:
+\[ \text{for any }a,b,c\in\mathbb Z,\quad a(b+c)=(ab)+(ac). \]
+However, we don’t have multiplicative inverses; that is, we can’t divide. For example, $2/3$ is undefined in $\mathbb Z$. To remedy this, we move up to the \textbf{rational numbers}, denoted by $\mathbb Q$ (for “quotient”).
+
+The elements of $\mathbb Q$ are ratios of integers:
+\[ \mathbb Q=\left\{\frac mn\mathrel{\Big|}m,n\in\mathbb Z\ \text{and}\ n\ne0\right\}. \]
+Note in particular that we don’t allow 0 in the denominator.
+
+However, this doesn’t tell the whole story, since a lot of these fractions are equal. For example, $\frac12=\frac24=\frac5{10}$, and in fact there are infinitely many fractions that represent each rational number. We don’t think of $\frac12$, $\frac24$, etc. as separate elements of $\mathbb Q$; rather they are different ways of representing the same number.
+
+The set $\mathbb Q$ together with the operations of addition and multiplication is what is called a \textbf{field}: we can add, subtract, multiply, and divide any two elements of $\mathbb Q$ (except that we can’t divide by 0, of course), and these operations satisfy all the nice properties that we want them to have (commutativity, associativity, and distributivity). So it seems like we have everything we need for our number system.
+
+But there’s still something fundamental missing from $\mathbb Q$. For instance:
+
+\begin{problem}{c01-05}
+Show that there is no number $x\in\mathbb Q$ such that $x^2=2$.
+\end{problem}
+\begin{solution}{c01-05}
+The proof that follows is one of the most famous examples in mathematics of \textbf{proof by contradiction}. Our strategy will be to assume that there is a number $x\in\mathbb Q$ such that $x^2=2$, and then show that this leads to a logical impossibility. This implies that the original assumption cannot be true.
+
+If $x\in\mathbb Q$, then we can write $x=p/q$, where $p$ and $q$ are integers that have no common factors (other than 1 and $-1$). We will show that this assumption leads to a contradiction. Note that $p$ and $q$ having no common factors means in particular that $p$ and $q$ are not both even. We will now prove that $p$ and $q$ in fact are both even, which is our logical impossibility.
+
+The fact that $x^2=2$ gives us $(p/q)^2=2$, so $p^2=2q^2$. But this means that $p$ is even, so let $p'=p/2$. Thus, we have $(2p')^2=2q^2$, which simplifies to $2(p')^2=q^2$. But this means that $q$ is even. Therefore, $p$ and $q$ are both even. This is our contradiction! Thus, our assumption was false, and there is no number $x\in\mathbb Q$ such that $x^2=2$.\qedhere
+\end{solution}
+
+Of course, when we extend our set of numbers to the \textbf{real numbers} (denoted $\mathbb R$), a solution to $x^2=2$ exists, namely $\sqrt2$. But what exactly are real numbers? In other words, how can we define numbers such as $\sqrt2$ using what we already have, which (for the moment) is just rational numbers?
+
+One idea starts with how we naturally think of $\sqrt2$, and that is as the positive number whose square is 2. Slightly more formally, we can “define” $\sqrt2$ as the positive solution to the equation $x^2-2=0$, which is an equation that only contains rational numbers. When we add all such numbers to the set $\mathbb Q$---that is, we include all numbers that are solutions to some polynomial equation with rational coefficients---we get the set of \textbf{algebraic numbers}, denoted $\overline{\mathbb Q}$. But $\overline{\mathbb Q}$ still lacks of lots of useful numbers, such as $\pi$, or indeed any other \textbf{transcendental number} that is not the solution of a polynomial equation with rational coefficients. So what can we do?
+
+Instead, we are motivated by the idea that we typically think of $\mathbb R$ as being equivalent to the “number line”: a line in which every point represents a real number, and in which every real number corresponds to a unique point on the line. When thinking of numbers as lying on a number line, we see that $\mathbb Q$, by itself, contains lots of “holes” on the line.
+
+For instance, to go back to our earlier example, we can think of the number $\sqrt2$ as the number that fills the hole between the sets $\{x\in\mathbb Q\mid x<0\text{ or }x^2<2\}$ and $\{x\in\mathbb Q\mid x>0\text{ and }x^2>2\}$. Note that we can very easily describe the above two sets just using rational numbers, and the sets contain only rational numbers. But the “hole” between them is the number $\sqrt2$. When we fill in all the numbers that create such holes in $\mathbb Q$ we get the real numbers $\mathbb R$.
+
+It is possible, with a lot of work, to make the construction of $\mathbb R$ rigorous. But for the purposes of our study of calculus in this book, it’s enough to think informally of the real numbers as all the points on the number line without any holes. The essential axiomatic fact about $\mathbb R$ that we’ll need for calculus is called \textbf{completeness}, which essentially means “no holes.” Before stating exactly what completeness is, we’ll need a few definitions:
+
+\begin{definitions}
+Let $S$ be a subset of $\mathbb R$.
+\AlgebraCalloutItem{A number $x\in\mathbb R$ is called an \textbf{upper bound} for $S$ if for all $y\in S$, we have $y\le x$. If an upper bound for $S$ exists, we say that $S$ is \textbf{bounded above}.}
+\AlgebraCalloutItem{A number $x\in\mathbb R$ is called a \textbf{lower bound} for $S$ if for all $y\in S$, we have $y\ge x$. If a lower bound for $S$ exists, we say that $S$ is \textbf{bounded below}.}
+\AlgebraCalloutItem{If $S$ has an upper bound and a lower bound, we say that $S$ is \textbf{bounded}.}
+\end{definitions}
+
+Some bounds are very special:
+\begin{definitions}
+Let $S$ be a subset of $\mathbb R$.
+\AlgebraCalloutItem{A number $x\in\mathbb R$ is called a \textbf{least upper bound} (or \textbf{supremum}) of $S$ if $x$ is an upper bound for $S$ and if for every $z\in\mathbb R$ such that $z$ is an upper bound of $S$, we have $x\le z$.}
+\AlgebraCalloutItem{A number $x\in\mathbb R$ is called a \textbf{greatest lower bound} (or \textbf{infimum}) of $S$ if $x$ is a lower bound for $S$ and if for every $z\in\mathbb R$ such that $z$ is a lower bound of $S$, we have $x\ge z$.}
+\end{definitions}
+
+In other words, an upper bound of a subset $S\subseteq\mathbb R$ is any number greater than or equal to all of the numbers in $S$. If we can find a smallest possible upper bound for $S$, then this number is the least upper bound of $S$. Similarly, a lower bound of $S$ is a number that is less than or equal to all of the numbers in $S$. If we can find a greatest possible lower bound for $S$, then this number is the greatest lower bound of $S$.
+
+\begin{problem}{c01-06}
+Suppose $S$ is a subset of $\mathbb R$. Show that if $S$ has a least upper bound, then this least upper bound is unique.
+\end{problem}
+\begin{solution}{c01-06}
+Suppose $x$ and $y$ are each least upper bounds of $S$. Then $x\le y$ (since $x$ is a least upper bound and $y$ is an upper bound), but also $y\le x$ (since $y$ is a least upper bound and $x$ is an upper bound). Since $x\le y$ and $y\le x$, we must have $x=y$. So the least upper bound is unique.\qedhere
+\end{solution}
+
+The least upper bound, or supremum, of a subset $S\subseteq\mathbb R$ is denoted $\sup S$ (if it exists). Similarly, the greatest lower bound, or infimum, of $S$ is denoted $\inf S$ (if it exists)---we will leave it as an exercise to prove that if it exists, it must be unique.
+
+We can now precisely say what it is that makes $\mathbb R$ “better” than $\mathbb Q$:
+
+\begin{important}
+$\mathbb R$ is \textbf{complete}, meaning that every nonempty subset $S\subseteq\mathbb R$ that has an upper bound has a least upper bound.
+\end{important}
+
+This may seem obscure, but it is \emph{the} fundamental property that distinguishes $\mathbb R$ from $\mathbb Q$. By way of example, let’s again look at $\sqrt2$ by considering the set
+\[ A=\{x\in\mathbb Q\mid x^2<2\}. \]
+As a subset of $\mathbb Q$, this subset certainly has an upper bound (2 is a trivial example of an upper bound of $A$), but it has no least upper bound: there is no single number in $\mathbb Q$ that is an upper bound of $A$, but smaller than all other upper bounds of $A$. However, as a subset of $\mathbb R$, the set $A$ has a least upper bound: $\sup A=\sqrt2$ because $\sqrt2$ is an upper bound of $A$ (that is, all numbers in $A$ are less than or equal to $\sqrt2$) and any other upper bound of $A$ must be greater than $\sqrt2$.
+
+The most important subsets of $\mathbb R$ that we will be regularly using are intervals:
+\begin{definitions}
+A subset $I$ of $\mathbb R$ is called an \textbf{interval} if, for any $a,b\in I$ and $x\in\mathbb R$ such that $a\le x\le b$, we have $x\in I$.
+\end{definitions}
+Informally, an interval $I$ is a subset of $\mathbb R$ without any “holes”---if $a$ and $b$ are in $I$, then all the numbers between $a$ and $b$ are also in $I$. Two types of intervals are most commonly used:
+
+\begin{definitions}
+Let $a\le b$ be any two real numbers. The \textbf{open interval} $(a,b)$ is defined as the set
+\[ (a,b)=\{x\in\mathbb R\mid a<x<b\}. \]
+The \textbf{closed interval} $[a,b]$ is defined as the set
+\[ [a,b]=\{x\in\mathbb R\mid a\le x\le b\}. \]
+\end{definitions}
+
+It is easy to check that open intervals and closed intervals are indeed intervals (we leave this as an exercise). We think of intervals as segments of the real line. Open intervals do not include the endpoints, but closed intervals do. We denote intervals on a number line as follows:
+\input{figures/ch01/intervals}
+
+Notice that we use an open circle to indicate that the endpoint of the interval is not included in the interval (as in the case of an open interval), and a filled-in circle to indicate that the endpoint of the interval is included in the interval (as in the case of a closed interval).
+
+If we set $a=b$ in our definition above, we get that $(a,a)=\varnothing$ and $[a,a]=\{a\}$. So the empty set is an open interval, and a single point is a closed interval. For technical reasons, the empty set is also a closed interval, even though it is not of the form $[a,b]$ for some $a\le b$. (One way around this technical loophole would be to allow $a>b$ in our definition of $[a,b]$.)
+
+We also often use the following notations for intervals that include one endpoint but not the other:
+\begin{align*}
+[a,b)&=\{x\in\mathbb R\mid a\le x<b\},\\
+(a,b]&=\{x\in\mathbb R\mid a<x\le b\}.
+\end{align*}
+Such intervals are referred to as \textbf{half-open intervals}.
+
+\begin{problem}{c01-07}
+Let $a\le b$ be any two real numbers.
+\begin{problemparts}
+\item What are $\sup[a,b]$ and $\inf[a,b]$?
+\item What are $\sup(a,b)$ and $\inf(a,b)$?
+\item Comparing your answers to (a) and (b), what is the distinguishing feature that differentiates $[a,b]$ from $(a,b)$?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-07}
+\leavevmode
+\begin{problemparts}
+\item If $x\in[a,b]$, then $a\le x\le b$. This immediately tells us that $a$ is a lower bound and $b$ is an upper bound. In particular, by definition $\sup[a,b]\le b$, since any upper bound (in particular $b$) is at least $\sup[a,b]$. On the other hand, $b\le\sup[a,b]$ since $b$ is in the set $[a,b]$. Thus $b=\sup[a,b]$. Similarly, $a=\inf[a,b]$.
+\item If $x\in(a,b)$, then $a<x<b$. As in part (a), this immediately tells us that $a$ is a lower bound and $b$ is an upper bound. Any real number less than $b$ (but greater than $a$) is in the interval, so no number less than $b$ can be an upper bound. Therefore, $\sup(a,b)\ge b$. But $\sup(a,b)\le b$ by definition (since $b$ is an upper bound), so $\sup(a,b)=b$. Similarly, $a=\inf(a,b)$.
+\item From (a) and (b), we see that $\sup[a,b]=\sup(a,b)=b$ and $\inf[a,b]=\inf(a,b)=a$. The difference is that in part (a), the supremum and infimum are elements of the interval, whereas in part (b), they are not. In other words, $\sup[a,b]\in[a,b]$ and $\inf[a,b]\in[a,b]$, but $\sup(a,b)\notin(a,b)$ and $\inf(a,b)\notin(a,b)$.\qedhere
+\end{problemparts}
+\end{solution}
+
+The last problem motivates a new definition:
+
+\begin{definitions}
+Let $S$ be a subset of $\mathbb R$. If $\sup S\in S$, we say that $\sup S$ is the \textbf{maximal element} of $S$ (or simply the \textbf{maximum} of $S$). If $\inf S\in S$, we say that $\inf S$ is the \textbf{minimal element} of $S$ (or simply the \textbf{minimum} of $S$).
+\end{definitions}
+As we saw in Problem~\ref{prob:c01-07}, although a bounded subset of $\mathbb R$ must have a supremum and an infimum, it need not have a maximum or minimum.
+
+We often use unbounded intervals too:
+
+\begin{definitions}
+Let $a,b\in\mathbb R$. We define the following intervals:
+\begin{alignat*}{2}
+[a,+\infty)&=\{x\in\mathbb R\mid a\le x\},&\qquad(a,+\infty)&=\{x\in\mathbb R\mid a<x\},\\
+(-\infty,b]&=\{x\in\mathbb R\mid x\le b\},&(-\infty,b)&=\{x\in\mathbb R\mid x<b\}.
+\end{alignat*}
+\end{definitions}
+
+\begin{warning}
+It is common to use just $\infty$ instead of $+\infty$, especially when the context is clear.
+\end{warning}
+\begin{important}
+The symbol $+\infty$ is read “positive infinity.” However, it is very important to not think of $+\infty$ as a number---rather, it is a conceptual symbol that vaguely means “arbitrarily large” or “growing without bound,” but whose specific meaning depends on its context.
+\end{important}
+
+Because we never think of $+\infty$ or $-\infty$ as a number, we don’t think of the interval as containing $+\infty$ or $-\infty$, and thus the “infinite” end of the interval is always open. In particular, we never would write $[a,+\infty]$. Nonetheless, the intervals $[a,+\infty)$ and $(-\infty,b]$ are closed intervals, because they contain their endpoint, even though they appear to be open at the unbounded end. The intervals $(a,+\infty)$ and $(-\infty,b)$ are open intervals, because they do not contain their endpoint.
+
+\begin{problem}{c01-08}
+Let $a\in\mathbb R$. What are $\sup[a,+\infty)$ and $\inf[a,+\infty)$?
+\end{problem}
+\begin{solution}{c01-08}
+By construction, the interval $[a,+\infty)$ has no upper bound, since it contains arbitrarily large elements. Thus $\sup[a,+\infty)$ is undefined. On the other hand, $\inf[a,+\infty)=a$ by the same argument that shows $\inf[a,b)=a$ for any $b>a$.\qedhere
+\end{solution}
+
+Finally, we can write the entire set of real numbers as an interval as $\mathbb R=(-\infty,+\infty)$. This interval is both open and closed. Indeed, the only two intervals that are both open and closed are $\varnothing$ and $\mathbb R$.
+
+\Exercises
+\begin{exercise}
+Let $S\subseteq\mathbb R$. Show that if $S$ has a greatest lower bound, then this greatest lower bound is unique.
+\end{exercise}
+\begin{exercise}
+Prove that for any $a<b$, the open interval $(a,b)$ and the closed interval $[a,b]$ are indeed intervals (using our original definition of interval). \CalculusHints{243}
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item Show that the intersection of any two intervals is an interval.
+\item Show that the union of any two intervals need not be an interval. \CalculusHints{123}
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+If $A,B$ are bounded intervals with $A\cap B\ne\varnothing$, then show that $\sup(A\cap B)=\min\{\sup A,\sup B\}$. \CalculusHints{113, 220}
+\end{exercise}

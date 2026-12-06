@@ -1,3 +1,109 @@
-% 13.1 Exponential Function Basics
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 413--416 页（PDF 第 432--435 页）。
+在表达式 $2^3$ 中，3 称为\textbf{指数}，2 称为\textbf{底数}。当 $a$ 为正的常数时，我们把函数 $f(x)=a^x$ 称为以 $a$ 为底的\textbf{指数函数}。
 
+\noindent
+\begin{minipage}[t]{.83\linewidth}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{\AlgebraParagraphSkip}
+\indent 设 $g(x)=2^x$。右表列出了几个 $x$ 值所对应的 $g(x)$。注意，随着 $x$ 不断增大，$g(x)$ 也不断增大。
+
+一般地，若 $f(x)=a^x$，且 $a>1$，则 $f(x)$ 随 $x$ 的增大而增大。更严格地说，如果只要 $x>y$ 就有 $f(x)>f(y)$，我们就称 $f$ 为\textbf{单调递增函数}。我们经常把“单调递增”简称为“递增”。
+\end{minipage}\hfill
+\begin{minipage}[t]{.14\linewidth}
+\centering
+\begin{tabular}[t]{@{}r|l@{}}$x$&$g(x)$\\\hline
+$-2$&$0.25$\\ $0$&$1$\\ $2$&$4$\\ $5$&$32$\\ $8$&$256$
+\end{tabular}
+\end{minipage}\par
+
+凡是 $a>1$ 的指数函数 $f(x)=a^x$ 都单调递增。要证明底数大于 1 的指数函数是递增函数，需要用到超出本书范围的工具。
+
+\begin{sidenote}
+要严格定义指数函数的输出，也需要更高级的工具。例如，考虑 $g(x)=2^x$。显然 $g(2)=4$，$g(5)=32$。当输入有理数时，我们也很容易定义 $g(x)$ 的值，例如 $g(3/2)=2^{3/2}=(2^3)^{1/2}=8^{1/2}=2\sqrt{2}$。可是 $g(\pi)$ 呢？我们写出 $g(\pi)=2^\pi$，但是怎样把 2 提到 $\pi$ 次幂呢？可以用 $2^{3.14}$ 来估计它，因为 3.14 是有理数，$2^{3.14}$ 可以求值。这还没有说明如何定义 $2^\pi$。要对所有实数 $x$ 定义 $g(x)=2^x$，我们必须借助更高级的工具。学习微积分时，你会学到这些工具。
+\end{sidenote}
+
+\Problems
+\begin{problem}{logs-01}
+设 $f(x)=2^x$，$g(x)=\left(\frac12\right)^x$。在同一个直角坐标系中画出 $f$ 和 $g$ 的图像。你注意到了什么有趣的现象吗？如果有，请说明两幅图像之间的关系。
+\end{problem}
+\begin{problem}{logs-02}
+设常数 $a>1$，且 $a^x=a^y$。一定有 $x=y$ 吗？为什么？
+\end{problem}
+\begin{problem}{logs-03}
+\begin{problemparts}
+\item 若 $5^{x^2-3}=25^x$，求 $x$。
+\item 若 $3^{27^t}=27^{3^t}$，求 $t$。
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{logs-01}
+\leavevmode\par
+\LogSideBySide{.31\linewidth}{
+选取不同的 $x$ 值，可以画出右侧的 $y=2^x$ 与 $y=\left(\frac12\right)^x$ 的图像。其中粗线表示 $y=2^x$。可以看出，$y=\left(\frac12\right)^x$ 的图像关于 $y$ 轴反射后，就是 $y=2^x$ 的图像。换句话说，$y=\left(\frac12\right)^x$ 图像上的每一点 $(a,b)$，都对应 $y=2^x$ 图像上的一点 $(-a,b)$，反过来也一样。要弄清原因，只需注意到 $g(x)=\left(\frac12\right)^x=(2^{-1})^x=2^{-x}=f(-x)$。因此，$g$ 的图像上每有一点 $(a,g(a))$，$f$ 的图像上就有一点 $(-a,f(-a))$（反过来也一样），两点的纵坐标相同，横坐标互为相反数。
+}{\AlgebraFitPlot{\linewidth}{\LogGrowthPlot}}
+\end{solution}
+
+上方 $y=2^x$ 的图像表现出我们所说的\textbf{指数增长}。当 $x$ 为负数时，$2^x$ 随 $x$ 增大而缓慢上升。但当 $x$ 为正数时，过了某一点，$2^x$ 就会随着 $x$ 增大而迅速飙升。所有 $a>1$ 的指数函数 $a^x$ 都有这种特征。即使 $a$ 非常接近 1，随着 $x$ 增大，$a^x$ 的值到某一时刻也会突然“爆发”。
+
+另一方面，若 $0<a<1$，$a^x$ 的变化就如 $y=\left(\frac12\right)^x$ 的图像所示。此时，随着 $x$ 增大，$a^x$ 逐渐减小。当 $x$ 变得很大时，$a^x$ 非常接近 0，却始终不会等于 0。这种现象称为\textbf{指数衰减}，我们将在第 13.6 节中进一步讨论。
+
+\begin{solution}{logs-02}
+设 $f(x)=a^x$。因为 $f$ 递增，所以任意满足 $x>y$ 的 $x$ 和 $y$ 都有 $f(x)>f(y)$。要检验当 $f(x)=f(y)$ 时是否一定有 $x=y$，就分别考察 $x>y$、$x<y$ 和 $x=y$ 三种情形。
+
+若 $x>y$，因为 $f$ 递增，一定有 $f(x)>f(y)$。因此，若 $x>y$，则 $a^x>a^y$。
+
+若 $x<y$，因为 $f$ 递增，一定有 $f(x)<f(y)$。因此，若 $x<y$，则 $a^x<a^y$。
+
+若 $x=y$，则 $f(x)=f(y)$，所以 $a^x=a^y$。
+
+$x>y$、$x<y$ 和 $x=y$ 三种情形必居其一，而前两种情形都不可能同时满足 $a^x=a^y$。所以若 $a^x=a^y$，$x$ 与 $y$ 之间唯一可能的关系就是 $x=y$。（注意，$a=1$ 时这个结论不成立。此时 $f(x)=a^x$ 就是 $f(x)=1$。）\qedhere
+\end{solution}
+
+用与问题 13.2 的解答类似的推理，可以证明若 $0<a<1$ 且 $a^x=a^y$，则 $x=y$。（你可以在练习中自己证明这一点。）
+
+\begin{important}
+若 $a$ 为正的常数，且 $a\ne1$、$a^x=a^y$，则 $x=y$。
+\end{important}
+
+我们来看看怎样用这个简单的事实解含有未知指数的方程。
+
+\begin{solution}{logs-03}[{\begin{problemparts}\item 求满足 $5^{x^2-3}=25^x$ 的所有 $x$。\item 求满足 $3^{27^t}=27^{3^t}$ 的所有 $t$。\end{problemparts}}]
+\begin{problemparts}
+\item 我们还不大熟悉怎样处理指数中的未知数，所以希望把这个方程转化成一个未知数不在指数中的方程。我们知道，由 $a^x=a^y$ 可得 $x=y$。因此，如果能把方程改写成两边底数相同的形式，就能得到更简单的方程。由于 $25=5^2$，我们有 $25^x=(5^2)^x=5^{2x}$，于是原方程变为
+\[
+  5^{x^2-3}=5^{2x}.
+\]
+两边底数相同，所以指数必相等。于是 $x^2-3=2x$。移项得到 $x^2-2x-3=0$，因式分解得到 $(x-3)(x+1)=0$，所以满足方程的两个 $x$ 值为 $x=3$ 和 $x=-1$。
+
+\begin{concept}
+如果方程中有常数的幂，只要有可能，把所有这些常数写成同一个底数的幂往往会有帮助。
+\end{concept}
+
+\item 首先注意到 $27=3^3$，因此两边都可以写成 3 的幂。具体来说，左边为 $3^{27^t}=3^{(3^3)^t}=3^{3^{3t}}$，右边为 $27^{3^t}=(3^3)^{3^t}=3^{3\cdot3^t}=3^{3^{t+1}}$，所以方程变为
+\[
+  3^{3^{3t}}=3^{3^{t+1}}.
+\]
+因为两边底数都是 3，所以两边指数必相等，即 $3^{3t}=3^{t+1}$。此时两边底数仍是 3，所以指数又必须相等。由此得到 $3t=t+1$，解得 $t=1/2$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\Exercises
+\begin{exercise}
+求满足 $16^t=8^{2-t}$ 的所有 $t$。
+\end{exercise}
+\begin{exercise}
+方程 $2^{x^2}=32^{3x+8}$ 有两个实数解。求这两个解的乘积。
+\end{exercise}
+\begin{exercise}
+若只要 $x>y$ 就有 $f(x)<f(y)$，则称函数 $f$ \textbf{单调递减}。设 $g(x)=a^x$，其中 $0<a<1$。
+\begin{problemparts}
+\item 证明 $g$ 单调递减。
+\item 证明若 $g(x)=g(y)$，则 $x=y$。
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+求 $3^{-x^2+2x+3}$ 的最大值。
+\end{exercise}
+\begin{exercise}
+求满足 $4^y-12\cdot2^y=-32$ 的所有 $y$。\mbox{\textbf{提示：}93}
+\end{exercise}

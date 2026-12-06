@@ -1,0 +1,68 @@
+% Printed pages 451--453 (source PDF pages 470--472).
+We call a function $f(x)=a^x$, where $a$ is a positive constant, an \textbf{exponential function} with base $a$. We say that a function $f$ is a \textbf{monotonically increasing function} if $f(x)>f(y)$ whenever $x>y$. If $a>1$, then the exponential function $f(x)=a^x$ is monotonically increasing.
+
+\begin{important}
+If $a$ is a positive constant such that $a\ne1$ and $a^x=a^y$, then $x=y$.
+\end{important}
+
+We write $x=\log_a b$, where $a$ and $b$ are positive and $a\ne1$, to indicate that $x$ is the power to which we must raise $a$ to get $b$. In other words, the equations
+\[
+  x=\log_a b\qquad\text{and}\qquad a^x=b
+\]
+are equivalent. We call the expression $\log_a b$ a \textbf{logarithm}, where $a$ is the \textbf{base} of the logarithm and $b$ is the \textbf{argument} of the logarithm. The logarithmic function $f(x)=\log_a x$ and the exponential function $g(x)=a^x$ are inverses of each other.
+
+Logarithms satisfy the following identities:
+\begin{important}
+\begin{align*}
+  \log_a a^p &= p,\\
+  \log_a b^c &= c\log_a b,\\
+  \log_{a^n}b^n &= \log_a b,\\
+  \log_a b+\log_a c &= \log_a bc,\\
+  \log_a b-\log_a c &= \log_a\frac bc,\\
+  (\log_a b)(\log_b c) &= \log_a c,\\
+  \frac{\log_a b}{\log_a c} &= \log_c b,\\
+  a^{\log_a x} &= x.
+\end{align*}
+\end{important}
+
+We use the letter $e$ to denote a special constant that equals the value that the expression $\left(1+\frac1n\right)^n$ approaches when $n$ is very large. This constant appears in many mathematical and scientific contexts, but we require calculus to fully understand many of the interesting properties of $e$. Since $e$ is so common in exponential and logarithmic expressions, the special notation $\ln$ is often used to denote the base $e$ logarithm.
+
+One place that $e$ often appears in science is in the study of radioactive decay. The \textbf{half-life} of a radioactive substance is the amount of time it takes for exactly half the radioactive substance to decay.
+\begin{important}
+If the half-life of a substance is $t_{1/2}$, and there is initially $N_0$ of the substance, then the amount remaining after a time $t$ is given by the function
+\[
+  f(t)=N_0\left(\frac12\right)^{t/t_{1/2}}.
+\]
+\end{important}
+
+\SummaryTopic{Things To Watch Out For!}
+\begin{itemize}
+\item Don't just perform algebraic manipulations blindly. Think about each step and make sure you know why it is valid.
+\item Graphs are excellent for providing intuition about a problem, but they shouldn't be used as a key part of a proof or a rigorous solution to a problem.
+\item When working with equations involving exponential expressions, watch out for special cases in which $-1$, 0, or 1 is the base.
+\item The logarithms in our sum and difference identities \emph{must have the same base}. For example, we cannot use the addition identity to combine the logarithms in the sum $\log_2 5+\log_3 6$.
+\item Be careful when you apply the laws of logarithms. Here are some common mistakes that students make when working with logarithms:
+\begin{bogussolution}
+\begin{align*}
+  \log_b(x+y)&=\log_b x+\log_b y,\\
+  \frac{\log_b x}{\log_b y}&=\log_b\frac xy,\\
+  \log_b x\log_b y&=\log_b xy.
+\end{align*}
+None of these are true in general!
+\end{bogussolution}
+\item When you solve a logarithmic equation, be on the lookout for extraneous solutions. The best way to avoid extraneous solutions is to check that your solutions satisfy the original equation.
+\item Formulas, particularly those involving logarithms, can be written in many different forms.
+\end{itemize}
+
+\SummaryTopic{Problem Solving Strategies}
+\begin{concept}
+\AlgebraCalloutItem{When working with an unusual expression in a problem, try to find ways to convert the problem into one involving expressions you know how to handle.}
+\AlgebraCalloutItem{If you have an equation with constants raised to powers, it's often helpful to write all those constants with the same base if possible.}
+\AlgebraCalloutItem{We can often evaluate logarithms by setting the logarithm equal to $x$, then writing the resulting equation in exponential form.}
+\AlgebraCalloutItem{Finding a common exponential base between two numbers $a$ and $b$ often helps compute $\log_a b$ more easily.}
+\AlgebraCalloutItem{Wishful thinking is an excellent problem solving tool. When stuck on a problem, ask yourself what, if it were true, would make the problem easier.}
+\AlgebraCalloutItem{Equations involving several logarithms are often solved by using logarithm identities to write the equation with a single logarithm.}
+\AlgebraCalloutItem{Many logarithmic equations can be solved by converting them into exponential equations, then solving the exponential equations.}
+\AlgebraCalloutItem{Just as our sum and difference identities can be used to combine logarithms, they can also be used to separate logarithms of products and quotients into easier to handle logarithms.}
+\AlgebraCalloutItem{If you have an expression containing a complicated exponent, take the logarithm of it to turn the exponent into a factor.}
+\end{concept}

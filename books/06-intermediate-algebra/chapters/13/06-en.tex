@@ -1,0 +1,239 @@
+% Printed pages 444--450 (source PDF pages 463--469).
+\Problems
+\begin{problem}{logs-33}
+Let $f(n)=\left(1+\frac1n\right)^n$ and $g(n)=1+\frac1{1!}+\frac1{2!}+\frac1{3!}+\cdots+\frac1{n!}$.
+\begin{problemparts}
+\item Evaluate $f(1)$, $f(2)$, $f(5)$, and $f(10)$. (Yes, you can use a calculator on this problem.)
+\item Evaluate $g(1)$, $g(2)$, $g(5)$, and $g(10)$.
+\item Use a calculator or computer to evaluate $f(n)$ and $g(n)$ for large values of $n$. Notice anything interesting?
+\end{problemparts}
+\end{problem}
+
+We start this section by introducing a special constant that, much like $\pi$, has a great many uses in mathematics and science.
+
+\begin{solution}{logs-33}[{Let $f(n)=\left(1+\frac1n\right)^n$ and $g(n)=1+\frac1{1!}+\frac1{2!}+\frac1{3!}+\cdots+\frac1{n!}$. Use a calculator or computer to evaluate $f(n)$ and $g(n)$ for large values of $n$. Notice anything interesting?}]
+The table below shows $f(n)$ and $g(n)$ to the nearest $10^{-8}$ for several values of $n$.
+\begin{center}
+\begin{tabular}{rrr}
+\multicolumn{1}{c}{$n$}&\multicolumn{1}{c}{$f(n)$}&\multicolumn{1}{c}{$g(n)$}\\\hline
+$1$        &$2.00000000$&$2.00000000$\\
+$2$        &$2.25000000$&$2.50000000$\\
+$5$        &$2.48832000$&$2.71666668$\\
+$10$       &$2.59374246$&$2.71828180$\\
+$100$      &$2.70481383$&$2.71828183$\\
+$1000$     &$2.71692393$&$2.71828183$\\
+$100000$   &$2.71826824$&$2.71828183$\\
+$10000000$ &$2.71828169$&$2.71828183$
+\end{tabular}
+\end{center}
+It looks like both $f(n)$ and $g(n)$ approach constant values as $n$ gets very large. Moreover, it looks like they might approach the same constant value.\qedhere
+\end{solution}
+
+In fact, $f(n)$ and $g(n)$ in Problem 13.33 do indeed approach the same constant value as $n$ gets very large. We call this constant $e$, a label given to this number by the great mathematician \textbf{Leonhard Euler}. (Euler is pronounced “oiler.”) Not until we have the tools of calculus can we really appreciate the many fascinating properties of $e$, but $e$ does appear in a great many scientific contexts. The base $e$ logarithm is also frequently used in mathematics and science. We call the base $e$ logarithm the \textbf{natural logarithm}. Rather than writing $\log_e$, we usually write $\ln$, so $\ln x=\log_e x$.
+
+\begin{warning}
+Many mathematicians will also write $\log$ without a base to indicate the natural logarithm. However, it is also common to write $\log$ without a base to indicate the base 10 logarithm. In fact, it's so common that such a logarithm is sometimes called the \textbf{common logarithm}. Because of the ambiguity surrounding the use of $\log$ without an indicated base, we will avoid doing so in this book. When you see it used in other sources, you'll have to use context to decide which of $\log_e$ and $\log_{10}$ is intended.
+\end{warning}
+
+The letter $e$ and exponential functions are frequently used to describe natural processes. One example is radioactive decay. A radioactive substance decays into non-radioactive substances over time. It does so following a process called \textbf{exponential decay}. Under exponential decay, the same proportion of a substance decays in any fixed time $t$. In other words, the fraction of a 100 gram sample of a radioactive substance that decays in 3 seconds is the same as the fraction of a 30 kilogram sample of the same substance that decays in 3 seconds.
+
+The \textbf{half-life} of a radioactive substance is the amount of time it takes for exactly half the radioactive substance to decay. Because the same proportion of a substance decays in any fixed time $t$, the half-life of a substance is the same no matter how much of the radioactive substance is present. So, if the half-life of a substance is 40 days and initially there are 400 grams of the substance, then after 40 days there will be 200 grams of radioactive substance remaining, and after another 40 days, there will be 100 grams, and so on.
+
+\Problems
+\begin{problem}{logs-34}
+Initially there are 8 grams of a radioactive material in a container. The half-life of the material is 2 days.
+\begin{problemparts}
+\item After how many days will there be 0.5 grams of radioactive material left in the container?
+\item Suppose there are $x$ grams of the radioactive material remaining after 5 days. Use the amounts of radioactive material remaining after 4 days and after 6 days to determine $x$. (Warning: The answer is not 1.5.)
+\item Let $f(x)$ be the number of grams of the substance that has not decayed after $x$ days. Graph $y=f(x)$.
+\item Let $t_1$, $t_2$, and $t_3$ be three amounts of time after the material is placed in the container such that $t_2-t_1=t_3-t_2$. (For example, we could have $t_1=2$ days, $t_2=3.5$ days, and $t_3=5$ days.) Let $f(x)$ be the function you found in part (c). Show that $f(t_2)/f(t_1)=f(t_3)/f(t_2)$.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-35}
+Suppose that a radioactive element has a half-life of $t_{1/2}$, and that we run an experiment in which we initially place $N_0$ atoms of this element in a container. After a time $t$, suppose there are $N_n$ atoms of the radioactive element remaining in the container. In this problem, we will show that
+\[
+  t\approx-t_{1/2}\cdot\frac{\ln(N_n/N_0)}{0.693}.
+\]
+(This formula frequently appears in science textbooks.)
+\begin{problemparts}
+\item Explain why $\left(\dfrac12\right)^{t/t_{1/2}}=\dfrac{N_n}{N_0}$.
+\item Take the natural logarithm of both sides of part (a) to show that $(t/t_{1/2})\ln(1/2)=\ln(N_n/N_0)$.
+\item Show that $t=-t_{1/2}\cdot\dfrac{\ln(N_n/N_0)}{\ln2}$.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-36}
+Explain why the formula $\left(\dfrac12\right)^{t/t_{1/2}}=\dfrac{N_n}{N_0}$ can be written as $N_n=N_0e^{-\lambda t}$, where $\lambda=\dfrac{\ln2}{t_{1/2}}$.
+\end{problem}
+\begin{problem}{logs-37}
+Dr.\ Curie took two measurements of a radioactive sample exactly 100 seconds apart. There were 403 grams of the sample in the first measurement and 83 grams remained undecayed in the second measurement.
+\begin{problemparts}
+\item Find the half-life of the sample.
+\item If she measures the sample a third time, 38 seconds after the second measurement, how many grams of undecayed material will there be in the sample?
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{logs-34}[{Initially there are 8 grams of a radioactive material in a container. The half-life of the material is 2 days.
+\begin{problemparts}
+\item After how many days will there be 0.5 grams of radioactive material left in the container?
+\item How much of the radioactive substance will remain after 5 days?
+\item Let $f(x)$ be the number of grams of the substance that has not decayed after $x$ days. Graph $y=f(x)$.
+\item Let $t_1$, $t_2$, and $t_3$ be three amounts of time after the material is placed in the container such that $t_2-t_1=t_3-t_2$. Let $f(x)$ be the function you found in part (c). Show that $f(t_2)/f(t_1)=f(t_3)/f(t_2)$.
+\end{problemparts}}]
+\begin{problemparts}
+\item Because the material has a half-life of 2 days, exactly half the material decays in 2 days. So, after two days, there are $8/2=4$ grams of the radioactive material remaining. Over the next two days, half the remaining radioactive material decays, leaving $4/2=2$ grams of the radioactive material. Two days later (6 days from the beginning), there is $2/2=1$ gram of radioactive material. Finally, two days later, which is 8 days from the beginning, there are $1/2=0.5$ grams of radioactive material.
+
+\item Above, we saw that after 4 days, there are 2 grams of radioactive material, and after 6 days, there is 1 gram of radioactive material. Let there be $x$ grams of radioactive material after 5 days. The same fraction of the remaining radioactive substance decays each day. So, the fraction of the radioactive substance that decays from day 4 to day 5, which is $(2-x)/2$, must equal the fraction of the radioactive substance that decays from day 5 to day 6, which is $(x-1)/x$. Therefore, we have
+\[
+  \frac{2-x}{2}=\frac{x-1}{x}.
+\]
+Cross-multiplying gives $2x-x^2=2x-2$, from which we find $x=\sqrt2$.
+
+\item \LogSideBySide{.26\linewidth}{
+Every 2 days, the amount of radioactive substance remaining is divided by 2. So, after $x$ days, the amount of radioactive substance remaining has been divided by 2 exactly $x/2$ times, and we have
+\[
+  f(x)=8\left(\frac12\right)^{x/2}.
+\]
+This is an exponential function! Its graph is shown at right.
+}{\AlgebraFitPlot{\linewidth}{\LogDecayPlot}}
+
+\item We can check that the function $f(x)$ satisfies our definition of exponential decay. Specifically, suppose that times $t_1$, $t_2$, and $t_3$ are equally spaced with $t_1<t_2<t_3$. Then, we have $t_2-t_1=t_3-t_2$, and
+\begin{align*}
+  \frac{f(t_2)}{f(t_1)}
+  &=\frac{8(\frac12)^{t_2/2}}{8(\frac12)^{t_1/2}}
+  =\left(\frac12\right)^{(t_2-t_1)/2},\\[3pt]
+  \frac{f(t_3)}{f(t_2)}
+  &=\frac{8(\frac12)^{t_3/2}}{8(\frac12)^{t_2/2}}
+  =\left(\frac12\right)^{(t_3-t_2)/2}.
+\end{align*}
+Because $t_2-t_1=t_3-t_2$, we have $f(t_2)/f(t_1)=f(t_3)/f(t_2)$. We can subtract both sides of this equation from 1 to give
+\[
+  1-\frac{f(t_2)}{f(t_1)}=1-\frac{f(t_3)}{f(t_2)},
+\]
+which means that the fraction of the sample that decays from time $t_1$ to time $t_2$ is the same as the fraction of the sample that decays from time $t_2$ to time $t_3$.\qedhere
+\end{problemparts}
+\end{solution}
+
+We still haven't seen $e$. But if you open a science text, you'll usually find $e$ in any discussion of exponential decay.
+
+\begin{solution}{logs-35}[{Suppose that a radioactive element has a half-life of $t_{1/2}$, and that we run an experiment in which we initially place $N_0$ atoms of this element in a container. After a time $t$, suppose there are $N_n$ atoms of the element remaining in the container. Show that
+\[
+  t\approx-t_{1/2}\cdot\frac{\ln(N_n/N_0)}{0.693}.
+\]}]
+We start with the definition of half-life. In any time period of length $t_{1/2}$, the number of atoms of the radioactive element is halved. In a time period of length $t$, there are $t/t_{1/2}$ time periods of length $t_{1/2}$. (For example, if $t_{1/2}=3$ days and $t=12$ days, then $12/3=4$ half-lives have transpired.) Therefore, the number of atoms of the radioactive element is halved $t/t_{1/2}$ times in a time period of $t$. So, we must have
+\[
+  \frac{N_n}{N_0}=\left(\frac12\right)^{t/t_{1/2}}.
+\]
+Taking the natural logarithm of both sides gets the $t/t_{1/2}$ out of the exponent, and introduces the $\ln(N_n/N_0)$ term that's in the formula we want to prove:
+\[
+  \ln\left(\frac{N_n}{N_0}\right)
+  =\ln\left(\frac12\right)^{t/t_{1/2}}
+  =\frac{t}{t_{1/2}}\ln\frac12.
+\]
+Solving for $t$ gives us
+\[
+  t=t_{1/2}\frac{\ln(N_n/N_0)}{\ln\frac12}.
+\]
+This looks close, but our desired formula has both a negative sign and that 0.693. Where did those come from? We pull out our calculator and find that $\ln\frac12\approx-0.693$. Aha! Now, we have our desired
+\[
+  t\approx-t_{1/2}\cdot\frac{\ln(N_n/N_0)}{0.693}.\qedhere
+\]
+\end{solution}
+
+You might be wondering why science books report a formula that relies on taking the natural logarithm of both sides of
+\[
+  \frac{N_n}{N_0}=\left(\frac12\right)^{t/t_{1/2}}.
+\]
+We might instead write the equation as $\frac{N_n}{N_0}=2^{-t/t_{1/2}}$, then take the base 2 logarithm of both sides to find
+\[
+  \log_2\left(\frac{N_n}{N_0}\right)=-\frac{t}{t_{1/2}}.
+\]
+This gives us a formula for $t$ without any constant to remember like the 0.693 in the previous formula we found.
+\begin{warning}
+Formulas, particularly those involving logarithms, can be written in many different forms.
+\end{warning}
+
+The reason we use $e$ and $\ln$ in so many formulas in math and science is because of many nice properties of the function $f(x)=e^x$ that we need calculus to explain.
+
+You certainly don't want to memorize all the different forms in which a formula can be written, but it's very important to be able to manipulate a formula from one form to another.
+
+\begin{solution}{logs-36}
+We can isolate $N_n$ by multiplying both sides by $N_0$ to give
+\[
+  N_n=N_0\left(\frac12\right)^{t/t_{1/2}}.
+\]
+Now, our task is to write the $\left(\frac12\right)^{t/t_{1/2}}$ term with $e$ as the base. We want $e$ as a base, so we write $1/2$ as a power of $e$. Specifically, we have $1/2=e^{\ln(1/2)}$, so we have
+\[
+  N_n=N_0\left(\frac12\right)^{t/t_{1/2}}
+  =N_0\left(e^{\ln(1/2)}\right)^{t/t_{1/2}}.
+\]
+We need a negative sign and $\ln2$, so we note that $\ln(1/2)=\ln1-\ln2=0-\ln2=-\ln2$, and we have
+\[
+  N_n=N_0\left(e^{-\ln2}\right)^{t/t_{1/2}}=N_0e^{-t(\ln2)/t_{1/2}}.
+\]
+Letting $\lambda=(\ln2)/t_{1/2}$, we have $N_n=N_0e^{-\lambda t}$.\qedhere
+\end{solution}
+
+Notice that taking the natural logarithm of this final formula gives us
+\[
+  \ln N_n=\ln(N_0e^{-\lambda t})=\ln N_0+\ln e^{-\lambda t}=\ln N_0-\lambda t,
+\]
+so
+\[
+  t=\frac{\ln N_n-\ln N_0}{-\lambda}
+  =-\frac{t_{1/2}\ln(N_n/N_0)}{\ln2},
+\]
+which is the formula we found back in Problem 13.35. Hopefully, this convinces you of the futility of memorizing all the different forms of these types of formulas. All of them can be derived from:
+\begin{important}
+If the half-life of a substance is $t_{1/2}$, and there is initially $N_0$ of the substance, then the amount remaining after a time $t$ is given by the function
+\[
+  f(t)=N_0\left(\frac12\right)^{t/t_{1/2}}.
+\]
+\end{important}
+
+\begin{solution}{logs-37}[{Dr.\ Curie took two measurements of a radioactive sample exactly 100 seconds apart. There were 403 grams of the radioactive sample in the first measurement and 83 grams remained undecayed in the second measurement. If she measures the sample a third time, 38 seconds after the second measurement, how many grams will remain undecayed in the sample?}]
+If we can find the half-life of the sample, we can determine what fraction of the sample remains radioactive 138 seconds after the first measurement (which is 38 seconds after the second measurement). We know that in 100 seconds, the initial sample of 403 grams of radioactive material decays to 83 grams. So, if $t_{1/2}$ is the half-life of the sample, then
+\[
+  \frac{83}{403}=\left(\frac12\right)^{100/t_{1/2}}.
+\]
+To get the variable out of the exponent, we take the natural logarithm of both sides (we could use any base for the logarithm). This gives us
+\[
+  \ln\frac{83}{403}
+  =\ln\left(\frac12\right)^{100/t_{1/2}}
+  =\frac{100}{t_{1/2}}\ln\frac12.
+\]
+Solving for $t_{1/2}$, we find
+\[
+  t_{1/2}=\frac{100\ln\frac12}{\ln\frac{83}{403}}\approx43.9\text{ seconds}.
+\]
+Now that we have the half-life, we can find the amount of the sample left in the third measurement. This measurement occurs when $t=100+38=138$, so the amount remaining is
+\[
+  403\left(\frac12\right)^{138/43.9}\approx45.6\text{ grams}.
+\]
+We can quickly sanity-check this answer. The half-life is approximately 43.9 seconds, so in the 38 seconds after Dr.\ Curie measured 83 radioactive grams remaining, we should expect a little less than half of this amount to decay. Indeed, the 45.6 grams we expect to remain is a bit more than half of 83 grams.
+
+Notice that we didn't have to rely on memorizing any formulas to solve the problem. We simply used the definition of half-life.\qedhere
+\end{solution}
+
+\Exercises
+\begin{exercise}
+There are 20 grams of a radioactive substance at the start of an experiment. In the first 10 minutes of the experiment, 15 grams of the substance decays.
+\begin{problemparts}
+\item What is the half-life of the substance?
+\item How much of the substance remains radioactive 24 minutes after the experiment starts?
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+Solve the equation $\dfrac{A}{B+Ce^{-kt}}=D$ for $t$ in terms of $A$, $B$, $C$, $D$, and $k$.
+\end{exercise}
+\begin{exercise}
+400 kilograms of a radioactive element is buried. The half-life of the element is 120.3 years. At the end of the year 2314, the buried material is unearthed, and 96.2 kilograms of the radioactive element remains. In what year is the material buried?
+\end{exercise}
+\begin{exercise}
+Find a real-valued function $f(t)$ that satisfies $f(t+2)=\frac19 f(t)$ for all real values of $t$.
+\end{exercise}
+\begin{exercise}
+Three grams of a radioactive substance is placed in a vial. Find the half-life of the substance if the number of grams of the substance remaining after $t$ seconds is $3e^{-5t}$.
+\end{exercise}
+\begin{exercise}
+Solve $y=\ln(2-e^y)-\ln3$ for $y$.
+\end{exercise}

@@ -1,3 +1,134 @@
-% 14.3 Radical Conjugates
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书印刷第 470--473 页（PDF 第 489--492 页）。
+在问题 14.11 的解答中，我们遇到了下面的乘积：
+\[
+  \left(\sqrt{\frac{980}{27}}+6\right)\left(\sqrt{\frac{980}{27}}-6\right)
+    =\frac{980}{27}-36=\frac8{27}.
+\]
+这启发我们，消去根式还有乘方以外的办法。本节将探讨怎样用平方差与立方差公式消去题目中的根式。
 
+本节有些题涉及分式的\textbf{分母有理化}，也就是把分式改写成分母为有理数的等值分式。例如，要把 $\frac1{\sqrt2}$ 的分母有理化，可以将分子和分母都乘以 $\sqrt2$：
+\[
+  \frac1{\sqrt2}=\frac1{\sqrt2}\cdot\frac{\sqrt2}{\sqrt2}=\frac{\sqrt2}{2}.
+\]
+
+\Problems
+\begin{problem}{rad-12}
+将 $\dfrac1{\sqrt7+\sqrt2}$ 的分母有理化。
+\end{problem}
+\begin{problem}{rad-13}
+求满足 $\dfrac{x+\sqrt{x^2-1}}{x-\sqrt{x^2-1}}+\dfrac{x-\sqrt{x^2-1}}{x+\sqrt{x^2-1}}=98$ 的所有实数 $x$。
+\end{problem}
+\begin{problem}{rad-14}
+求使 $\sqrt n-\sqrt{n-1}<0.01$ 成立的最小正整数 $n$。\ProblemSource{AHSME}
+\end{problem}
+\begin{problem}{rad-15}
+将 $\dfrac1{\sqrt[3]{3}-1}$ 的分母有理化。
+\end{problem}
+
+\begin{solution}{rad-12}
+我们要消去分母中的平方根。平方差公式 $(x+y)(x-y)=x^2-y^2$ 提供了一个通过平方消去两个平方根的办法。分母为 $\sqrt7+\sqrt2$，将分子和分母都乘以 $\sqrt7-\sqrt2$，得到
+\[
+  \frac1{\sqrt7+\sqrt2}=\frac1{\sqrt7+\sqrt2}\cdot\frac{\sqrt7-\sqrt2}{\sqrt7-\sqrt2}
+    =\frac{\sqrt7-\sqrt2}{(\sqrt7)^2-(\sqrt2)^2}
+    =\frac{\sqrt7-\sqrt2}{5}.\qedhere
+\]
+\end{solution}
+
+\begin{solution}{rad-13}
+将第一个分式的分子和分母都乘以 $x+\sqrt{x^2-1}$，可以消去分母中的平方根：
+\begin{align*}
+  \frac{x+\sqrt{x^2-1}}{x-\sqrt{x^2-1}}
+    &=\frac{x+\sqrt{x^2-1}}{x-\sqrt{x^2-1}}
+        \cdot\frac{x+\sqrt{x^2-1}}{x+\sqrt{x^2-1}}\\
+    &=\frac{(x+\sqrt{x^2-1})^2}{x^2-(x^2-1)}=(x+\sqrt{x^2-1})^2.
+\end{align*}
+同样，把原方程左边第二个分式的分母有理化，得
+\[
+  (x+\sqrt{x^2-1})^2+(x-\sqrt{x^2-1})^2=98.
+\]
+展开平方，得 $x^2+2x\sqrt{x^2-1}+x^2-1+x^2-2x\sqrt{x^2-1}+x^2-1=98$，所以 $4x^2=100$，解得 $x=\pm5$。\qedhere
+\end{solution}
+
+注意，前两道题都有关键一步，就是把形如 $\sqrt a+\sqrt b$ 的式子与形如 $\sqrt a-\sqrt b$ 的式子相乘。所得乘积不含根式：
+\[
+  (\sqrt a+\sqrt b)(\sqrt a-\sqrt b)=a-b.
+\]
+有时称 $\sqrt a+\sqrt b$ 与 $\sqrt a-\sqrt b$ 互为\textbf{共轭根式}。
+\begin{concept}
+遇到形如 $\sqrt a+\sqrt b$ 或 $\sqrt a-\sqrt b$ 的式子时，可以乘以它的共轭根式来消去根号，分别乘以 $\sqrt a-\sqrt b$ 或 $\sqrt a+\sqrt b$。
+\end{concept}
+
+当然，根式的系数是 1 以外的有理数时，这一方法也适用。例如，要将 $3/(3\sqrt5-2\sqrt2)$ 的分母有理化，可将分子和分母都乘以 $3\sqrt5+2\sqrt2$：
+\begin{align*}
+  \frac3{3\sqrt5-2\sqrt2}
+    &=\frac3{3\sqrt5-2\sqrt2}\cdot\frac{3\sqrt5+2\sqrt2}{3\sqrt5+2\sqrt2}\\
+    &=\frac{9\sqrt5+6\sqrt2}{(3\sqrt5)^2-(2\sqrt2)^2}
+      =\frac{9\sqrt5+6\sqrt2}{37}.
+\end{align*}
+乘以共轭根式的方法还可以用在分母有理化之外的问题中：
+
+\begin{solution}{rad-14}
+即使 $n$ 是完全平方数，我们也还没有很好的办法估计 $\sqrt n-\sqrt{n-1}$。不过，估计 $\sqrt n+\sqrt{n-1}$ 并不太难，尤其是 $n$ 为完全平方数时。因此，将不等式两边乘以 $\sqrt n+\sqrt{n-1}$，这样较小的一边就会变成 1，剩下
+\[
+  1<0.01(\sqrt n+\sqrt{n-1}).
+\]
+两边乘以 100，得到
+\[
+  100<\sqrt n+\sqrt{n-1}.
+\]
+若 $n\le50^2$，则 $\sqrt n\le50$ 且 $\sqrt{n-1}<50$，所以 $n\le50^2$ 时有 $\sqrt n+\sqrt{n-1}<100$。而当 $n=50^2+1$ 时，$\sqrt n>50$ 且 $\sqrt{n-1}=50$，于是 $\sqrt n+\sqrt{n-1}>100$。因此，满足不等式的最小 $n$ 值是 $n=50^2+1=2501$。\qedhere
+\end{solution}
+
+再看看“乘以共轭式”的办法对立方根是否也适用：
+
+\begin{solution}{rad-15}
+我们也许会先将分子和分母 $-1+\sqrt[3]{3}$ 都乘以 $-1-\sqrt[3]{3}$，希望“乘以共轭式”的办法对立方根依然有效。得到
+\[
+  \frac1{-1+\sqrt[3]{3}}
+  =\frac1{-1+\sqrt[3]{3}}\cdot\frac{-1-\sqrt[3]{3}}{-1-\sqrt[3]{3}}
+  =\frac{-1-\sqrt[3]{3}}{1-\sqrt[3]{9}}.
+\]
+嗯……看来效果不太好。可以再继续乘以 $1+\sqrt[3]{9}$，但这样会使分子更加繁杂，而且分母仍然不是有理数。
+
+我们退一步想想，为什么对平方根乘以共轭根式会奏效。前面已经看到，这是因为乘积 $(\sqrt a+\sqrt b)(\sqrt a-\sqrt b)$ 正是 $a-b$ 用平方差公式分解后的形式。
+
+现在遇到的是立方根。平方差公式能帮助我们处理平方根，立方差公式也许能帮助我们处理立方根。于是仿照问题 14.12 中使用平方差公式的方法，试用立方差公式 $x^3-y^3=(x-y)(x^2+xy+y^2)$。令 $x=\sqrt[3]{3}$，$y=1$，就得到 $3-1$ 的一个因式 $\sqrt[3]{3}-1$：
+\[
+  3-1=(\sqrt[3]{3}-1)(\sqrt[3]{9}+\sqrt[3]{3}+1).
+\]
+利用这个等式，可以把分母有理化：
+\[
+  \frac1{\sqrt[3]{3}-1}
+  =\frac1{\sqrt[3]{3}-1}\cdot\frac{\sqrt[3]{9}+\sqrt[3]{3}+1}{\sqrt[3]{9}+\sqrt[3]{3}+1}
+  =\frac{\sqrt[3]{9}+\sqrt[3]{3}+1}{3-1}
+  =\frac{\sqrt[3]{9}+\sqrt[3]{3}+1}{2}.\qedhere
+\]
+\end{solution}
+{\small\textbf{译者注：}解答首句中的 $-1+\sqrt[3]{3}$ 指分母，分子是 1。\par}
+
+\begin{algebraextra}
+下面有一个巧妙的证明，表明无理数的无理数次幂可能是有理数。考虑 $x=(\sqrt2)^{\sqrt2}$。若 $x$ 是有理数，我们就已经找到了所需的例子。若 $x$ 是无理数，就考虑 $x^{\sqrt2}$。这个数等于 $(\sqrt2)^{\sqrt2\cdot\sqrt2}=(\sqrt2)^2=2$。所以，$x$ 与 $x^{\sqrt2}$ 至少有一个是有理数。无论是哪种情形，都是一个无理数取无理数次幂后得到有理数的例子。（如果你好奇的话，$x$ 确实是无理数。）
+\end{algebraextra}
+
+\Exercises
+\begin{exercise}
+将下列各式的分母有理化：
+\begin{multicols}{2}
+\begin{problemparts}
+\item $\dfrac4{\sqrt{11}+3}$
+\item $\dfrac8{\sqrt[3]{5}+\sqrt[3]{3}}$
+\columnbreak
+\item $\dfrac{2\sqrt6}{\sqrt2+\sqrt3+\sqrt5}$ \ProblemSource{AHSME}
+\item $\dfrac{\sqrt{4+2\sqrt3}+\sqrt{4-2\sqrt3}}{\sqrt{4+2\sqrt3}-\sqrt{4-2\sqrt3}}$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+求乘积 $(\sqrt5+\sqrt6+\sqrt7)(\sqrt5+\sqrt6-\sqrt7)(\sqrt5-\sqrt6+\sqrt7)(-\sqrt5+\sqrt6+\sqrt7)$ 的值。\ProblemSource{AIME}
+\end{exercise}
+\begin{exercise}
+把 $\dfrac1{\sqrt2-\sqrt[3]{2}}$ 写成若干形如 $2^q$ 的项之和，其中 $q$ 为有理数。（例如，$2^1+2^{-1/3}+2^{8/5}$ 就是这种形式的和。）\ProblemSource{USAMTS}
+\end{exercise}
+\begin{exercise}
+不用计算器，证明 $\dfrac1{10}<\sqrt{101}-\sqrt{99}$。
+\end{exercise}

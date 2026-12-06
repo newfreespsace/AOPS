@@ -1,0 +1,177 @@
+% Printed pages 29–33 (source PDF pages 42–46), stopping at Review Problems.
+At this point, we have several classes of functions to work with: polynomial functions, square roots, and trigonometric functions. But there’s one more very important class of functions that we need.
+
+From your algebra and precalculus courses, you are familiar with exponentials and their inverses, logarithms:
+\[ a^r=b\quad\Longleftrightarrow\quad r=\log_a(b). \]
+For calculus, we will need a deeper understanding of these sorts of functions. In order to gain this understanding, let’s suppose that we were trying to construct an exponential function $f$ from scratch. What properties should it have? We can try to answer this question by looking at a common exponential function that we should be very familiar with:
+\[ f(x)=2^x. \]
+What properties does this have?
+
+\begin{problem}{c01-27}
+Let $f(x)=2^x$.
+\begin{problemparts}
+\item What is $f(0)$? What is $f(1)$?
+\item Write $f(a+b)$ in terms of $f(a)$ and $f(b)$.
+\item Write $f(-a)$ in terms of $f(a)$.
+\item Sketch a graph of $f$. What are the domain and range of $f$?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-27}
+\leavevmode
+\begin{problemparts}
+\item $f(0)=2^0=1$ and $f(1)=2^1=2$.
+\item This is a basic property of exponentials:
+\[ f(a+b)=2^{a+b}=2^a2^b=f(a)f(b). \]
+\item We have
+\[ f(-a)=2^{-a}=\frac{1}{2^a}=\frac{1}{f(a)}=f(a)^{-1}. \]
+We can also use the fact from part (b). We know that $f(a+(-a))=f(0)=1$, but on the other hand $f(a+(-a))=f(a)f(-a)$. So $f(a)f(-a)=1$, and thus $f(-a)=1/f(a)$.
+\item \CalculusBeside{%
+We sketch the graph of $y=2^x$ at right. Note that from part (a), we know that the graph must pass through the points $(0,1)$ and $(1,2)$.
+
+This graph seems to imply that the domain of $f$ is all of $\mathbb R$ and that the range of $f$ is the positive real numbers, but are these statements really true? Certainly there’s no problem describing $2^x$ if $x$ is a positive integer:
+\[ 2^x=\underbrace{2\cdot2\cdots\cdot2}_{x\text{ terms}}. \]
+}{\input{figures/ch01/exponential}}
+
+Further, if $x$ is a negative integer we have $2^x=\frac{1}{2^{-x}}$, and we know $2^0=1$, so $2^x$ is well-defined for any integer $x$. We can extend the function to reciprocals of nonzero integers by defining $2^{\frac1n}$ (for any nonzero integer $n$) to be the unique positive real number $b$ such that $b^n=2$. (The fact that such a number must exist and is unique is nontrivial to prove at this stage, so we will just assume that it exists.) Going further, we can extend the function to all rational numbers by letting
+\[ 2^{\frac mn}=(2^m)^{\frac1n}, \]
+for all integers $m$ and positive integers $n$. But what, for example, is $2^\pi$? How do we define this?
+
+So, at this point, although we may believe that the domain of $2^x$ is $\mathbb R$ and the range is positive real numbers, all we can definitively say is that the domain of $2^x$ contains $\mathbb Q$.\qedhere
+\end{problemparts}
+\end{solution}
+
+Notice that there’s nothing special about the “2” in our above discussion---we could just have easily worked with $f(x)=a^x$ for any positive real number $a$. The issue is that although it’s straightforward to define $a^x$ when $x$ is rational, it’s not obvious what to do when $x$ is irrational, and we’d like to have a function $a^x$ whose domain is all of $\mathbb R$.
+
+Let’s focus on what should be the properties of the function $a^x$. To simplify things a little bit, let’s assume that $a>1$. Then we want to have:
+\begin{itemize}
+\item $f(x)=a^x$ has domain $\mathbb R$ and range $(0,+\infty)$.
+\item $f(x)=a^x$ is \textbf{strictly increasing}: if $m<n$ then $a^m<a^n$.
+\item $a^{m+n}=a^ma^n$ for any real numbers $m$ and $n$.
+\end{itemize}
+
+\begin{problem}{c01-28}
+How do we need to alter the above list if $a=1$ or $0<a<1$?
+\end{problem}
+\begin{solution}{c01-28}
+If $a=1$, then the function is just the constant function $f(x)=1^x=1$. So the range is just the point $\{1\}$, and the function is constant, not increasing.
+
+If $a<1$, then the function should be \textbf{strictly decreasing} instead of strictly increasing: that is, if $m<n$, then $a^m>a^n$. The domain is still $\mathbb R$ and the range is still $(0,+\infty)$. This also follows from the fact that $a^x=\frac{1}{a^{-x}}=\left(\frac1a\right)^{-x}$ for all $x\in\mathbb R$, so the function $a^x$ is decreasing if and only if $\left(\frac1a\right)^x$ is increasing.
+
+In any case, the function should satisfy $a^{m+n}=a^ma^n$.\qedhere
+\end{solution}
+
+Using these properties, we can make an abstract definition of an “exponential” function:
+
+\begin{definitions}
+Let $f$ be a strictly increasing, strictly decreasing, or constant function with domain $\mathbb R$ that takes positive values. We say that $f$ is \textbf{exponential} if $f(x+y)=f(x)f(y)$ for all $x,y\in\mathbb R$.
+\end{definitions}
+
+We know that $a^0=1$ for any positive $a$, so we hope that our abstract exponential functions have this property too:
+
+\begin{problem}{c01-29}
+Suppose that $f$ is an exponential function.
+\begin{problemparts}
+\item Show that $f(0)=1$.
+\item Let $a=f(1)$. Show that $f(n)=a^n$ for any integer $n$.
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-29}
+We use a common technique:
+
+\begin{concept}
+When dealing with a functional equation, it often helps to plug in simple values to the equation, such as 0 or 1.
+\end{concept}
+\begin{problemparts}
+\item Set $y=0$ in the functional equation $f(x+y)=f(x)f(y)$. This gives us $f(x)=f(x)f(0)$. Since $f$ takes positive values, $f(x)$ is nonzero, so we can divide by it to get $1=f(0)$.
+\item We prove $f(n)=a^n$ for positive $n$ by induction. Note that $f(1)=a^1=a$ by definition, and if $f(k)=a^k$ for any positive integer $k$, then
+\[ f(k+1)=f(k)f(1)=(a^k)(a)=a^{k+1}. \]
+Thus $f(n)=a^n$ for all positive integers $n$. By part (a), $f(0)=1=a^0$. Finally, for negative integers $n$, we have $f(n)f(-n)=f(0)=1$, so
+\[ f(n)=\frac{1}{f(-n)}=\frac{1}{a^{-n}}=a^n.\qedhere \]
+\end{problemparts}
+\end{solution}
+
+We can extend Problem~\ref{prob:c01-29}, by essentially repeating the arguments from Problem~\ref{prob:c01-27}(d), to show that $f(x)=a^x$ for all \emph{rational} $x$. However, this does not prove that $f(x)=a^x$ for values of $x$ that are irrational. In fact, we haven’t even defined $a^x$ when $x$ is irrational. But $f$, by definition, has domain $\mathbb R$, so what we do is \emph{define} $a^x$ to equal $f(x)$ for the exponential function $f$ such that $f(1)=a$.
+
+There is one more fundamental exponential property that we will need, and that is
+\[ a^{rs}=(a^r)^s \]
+for all $r,s\in\mathbb R$. Unfortunately, this is quite difficult to prove using our current notion of exponential, so we will have to take it on faith (for now) that this is true, and defer the proof until Section~5.A.
+
+\begin{concept}
+The point of this discussion is that, for any positive $a$, we can consider $f(x)=a^x$ as a function whose domain is all of $\mathbb R$, and that this function has all of the nice properties that we expect exponentials to have.
+
+In Chapter 5, we will be able to define very precisely an exponential function, and prove all of these properties. However, we introduce the exponential function now, because we’d really like to be able to use it in examples throughout Chapters 2--4, even if we have to assume certain facts about the function that we cannot prove right now.
+\end{concept}
+
+There is one very special exponential function that we use throughout calculus. In fact, it is so special that it is usually called \emph{the} \textbf{exponential function}. It is the exponential with the special base $e$. The number $e$ can be defined as
+\[ e=1+\frac1{1!}+\frac1{2!}+\frac1{3!}+\frac1{4!}+\cdots. \]
+There are several issues with this “definition.” First of all, it’s not at all clear how to define rigorously the above infinite sum, but we will discuss such matters in Chapter 7. Second, even if we assume that the above number exists---and it does, it is approximately 2.71828---what’s so special about $e$? Unfortunately, we can’t say too much right now. You can see a little bit about why $e$ is special in Section~\IfRefUndefinedExpandable{sec:c01-a}{1.A}{\ref{sec:c01-a}}, but the real power of $e$ will have to wait until Chapter 3.
+
+\begin{definitions}
+The \textbf{exponential function}, denoted $\exp(x)$, is the exponential with base $e$:
+\[ \exp(x)=e^x, \]
+for all $x\in\mathbb R$.
+\end{definitions}
+
+Again, recall that this means that $\exp$ is the strictly increasing, positive-valued function satisfying $\exp(1)=e$ and $\exp(a+b)=\exp(a)\exp(b)$ for all $a,b\in\mathbb R$. We usually write it to look like an exponential, so we would write the above properties as $e^1=e$ and $e^{a+b}=e^ae^b$.
+
+Right now, this is mostly a tease. We’ll see why $\exp$ is a really nice function in Chapter 3, but we won’t be able to make the definition rigorous, or to prove facts about the exponential function, until Chapter 5.
+
+Exponential functions have inverses, called \textbf{logarithms}. For example,
+\[ 2^4=16\quad\Longleftrightarrow\quad\log_2 16=4. \]
+More generally, if $a$ is any positive real number and $x\in\mathbb R$, then
+\[ a^x=y\quad\Longleftrightarrow\quad\log_a y=x. \]
+And if we let $a$ be our special number $e$, then we have
+\[ e^x=y\quad\Longleftrightarrow\quad\log_e y=x. \]
+More abstractly, we defined the exponential function to be a strictly increasing function with domain $\mathbb R$ and range $(0,+\infty)$. Because it is strictly increasing, it has an inverse (you will explain why as an exercise). This allows us to define our “natural” logarithm function.
+
+\begin{definitions}
+The \textbf{natural logarithm} function $\log\colon(0,+\infty)\to\mathbb R$ is the inverse of the exponential function; that is, for any $x\in(0,+\infty)$ and $y\in\mathbb R$, we have
+\[ \log(x)=y\quad\Longleftrightarrow\quad x=e^y. \]
+\end{definitions}
+
+Note that we think of $\log$ as being $\log_e$; that is, a logarithm with “base” $e$.
+
+\begin{warning}
+Most calculus textbooks (and the AP Calculus Examination), and most calculators, use the notation $\ln$ for the natural logarithm function. But most mathematicians use $\log$, thus so shall we.
+\end{warning}
+
+Let’s verify that the $\log$ function has the properties that a good logarithm should have.
+
+\begin{problem}{c01-30}
+\begin{problemparts}
+\item What is $\log(1)$?
+\item Show that, if $a,b\in(0,+\infty)$, then $\log(ab)=\log(a)+\log(b)$.
+\item If $r\in\mathbb R$, then what is $\log(a^r)$?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-30}
+\leavevmode
+\begin{problemparts}
+\item Since $\exp(0)=1$, we have $\log(1)=0$.
+\item Let $A=\log(a)$ and $B=\log(b)$. Then $\exp(A)=a$ and $\exp(B)=b$, so $\exp(A+B)=(\exp A)(\exp B)=ab$. Therefore,
+\[ \log(ab)=A+B=\log(a)+\log(b). \]
+\item Let $A=\log(a)$. Then $\exp(A)=a$, so $\exp(rA)=e^{rA}=(e^A)^r=(\exp(A))^r=a^r$. Therefore, $\log(a^r)=rA=r\log(a)$.\qedhere
+\end{problemparts}
+\end{solution}
+
+So our $\log$ function behaves like a logarithm should.
+
+\Exercises
+\begin{exercise}
+For practice, simplify the following. (The goal is for these computations to become nearly automatic.)
+\begin{tasks}(4)
+\task $\log(e^5)$
+\task $\log(\sqrt{e})$
+\task $e^{2\log3}$
+\task $(e^{-(\log4)})^2$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item Write $\log_3(7)$ as an expression in terms of the natural log function.
+\item Assume $a$ and $b$ are positive and $a\ne1$. How do we write $\log_a b$ in terms of natural log?
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+Explain why if $f$ is a strictly increasing function, then $f$ must have an inverse function.
+\end{exercise}

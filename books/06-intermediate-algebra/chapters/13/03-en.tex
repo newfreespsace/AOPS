@@ -1,0 +1,383 @@
+% Printed pages 424--433 (source PDF pages 443--452).
+\LogSideBySide{.48\linewidth}{
+At right are exponential relationships sometimes referred to as \textbf{exponent laws}. In the next two sections, we use these laws to develop an analogous set of identities for logarithms, then put those identities to use.
+}{$\begin{array}{rl@{\quad}rl}
+\text{(i)}& x^m\cdot x^n=x^{m+n} & \text{(v)}& \left(\frac xy\right)^n=\frac{x^n}{y^n}\\[4pt]
+\text{(ii)}& \frac{x^m}{x^n}=x^{m-n} & \text{(vi)}& x^{-n}=\frac1{x^n}\\[4pt]
+\text{(iii)}& (x^m)^n=x^{mn} & \text{(vii)}& \left(\frac xy\right)^{-n}=\left(\frac yx\right)^n\\[4pt]
+\text{(iv)}& (xy)^m=x^my^m
+\end{array}$}
+
+\Problems
+\begin{problem}{logs-15}
+In this problem, we find all positive values of $x$ such that $(x)(x^{1/x})^3=\dfrac{x^x}{x}$. \ProblemSource{NYSML}
+\begin{problemparts}
+\item Use the exponent laws to simplify both sides, writing the equation in the form $x^{f(x)}=x^{g(x)}$.
+\item Use your equation from part (a) to find all values of $x$ that satisfy the original equation. Don't forget to check special cases!
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-16}
+\begin{problemparts}
+\item Evaluate $\log_2 8$, $\log_2 8^2$, $\log_2 8^3$, and $\log_2 8^4$.
+\item How do you think $\log_a b$ and $\log_a b^c$ are related?
+\item Let $\log_a b=x$ and $\log_a b^c=y$. Write these equations in exponential form.
+\item Use the exponential equations in part (c) to show that $y=cx$. Does this prove your intuition from part (b)?
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-17}
+Prove that if $a$ and $b$ are positive and $n$ is nonzero, then $\log_{a^n}b^n=\log_a b$.
+\end{problem}
+\begin{problem}{logs-18}
+\begin{problemparts}
+\item Evaluate $\log_3 9+\log_3 3$ and $\log_3 27$.
+\item Evaluate $\log_4 2+\log_4 64$ and $\log_4 128$.
+\item Take a guess as to how we might simplify $\log_a b+\log_a c$.
+\item Let $\log_a b=x$ and $\log_a c=y$. Write these equations in exponential form.
+\item Prove that $\log_a b+\log_a c=\log_a bc$.
+\item Evaluate $\log_6 2+\log_6 27+\log_6 4$.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-19}
+Prove that $\log_a b-\log_a c=\log_a\frac bc$.
+\end{problem}
+\begin{problem}{logs-20}
+\begin{problemparts}
+\item Evaluate $(\log_2 8)(\log_8 64)$.
+\item Evaluate $(\log_3 9)\left(\log_9\frac13\right)$.
+\item Use the first two parts as a guide to guess how we might simplify $(\log_a b)(\log_b c)$.
+\item Prove your guess.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-21}
+Prove that $\dfrac{\log_a b}{\log_a c}=\log_c b$.
+\end{problem}
+\begin{problem}{logs-22}
+Evaluate $\dfrac4{\log_{10}5}-\dfrac2{\log_4 5}$.
+\end{problem}
+\begin{problem}{logs-23}
+Evaluate $3^{\log_3 4}$.
+\end{problem}
+
+We start off by practicing with some of the exponent laws.
+
+\begin{solution}{logs-15}[{Find all positive values of $x$ such that $(x)(x^{1/x})^3=\dfrac{x^x}{x}$. \ProblemSource{NYSML}}]
+We start by simplifying both sides using the exponent laws. On the left, we have
+\[
+  x(x^{1/x})^3=x^1\cdot x^{\frac3x}=x^{\frac3x+1}.
+\]
+On the right, we have $\frac{x^x}{x}=x^{x-1}$, so our equation now is $x^{3/x+1}=x^{x-1}$. What's wrong with the following solution:
+\begin{bogussolution}
+Since the base on both sides is $x$, the exponents must be equal, so we must have $\frac3x+1=x-1$. Multiplying both sides by $x$, and then rearranging, gives $x^2-2x-3=0$, which has solutions $x=3$ and $x=-1$. Since $x$ must be positive, we discard the solution $x=-1$, so $x=3$ is the only solution to the original equation.
+\end{bogussolution}
+
+The Bogus Solution does correctly identify those values of $x$ for which the exponents are equal, and $x=3$ is a solution to the original equation. However, the solution is incomplete. There is a special case we must consider. Specifically, if $x$ is 1, then the equation $x^a=x^b$ does not require $a$ and $b$ to be equal. If $x=1$ in the original equation, then both sides equal 1, so $x=1$ is a solution. Therefore, the two solutions to our equation are $x=1$ and $x=3$.\qedhere
+\end{solution}
+
+In general, the case $x=1$ is not the only special case to worry about when dealing with an equation of the form $x^a=x^b$. If $x=0$, then $x^a=x^b$ for all positive numbers $a$ and $b$. If we restrict $a$ and $b$ to being integers, then if $x=-1$, we have $x^a=x^b$ when $a$ and $b$ are either both even or both odd.
+\begin{warning}
+When working with equations involving exponential expressions, watch out for special cases in which $-1$, 0, or 1 is the base.
+\end{warning}
+
+\begin{solution}{logs-16}[{Let $\log_a b=x$ and $\log_a b^c=y$. How are $x$ and $y$ related?}]
+We start by exploring various logarithms to look for a pattern:
+\begin{align*}
+\log_2 8&=\log_2 2^3=3,\\
+\log_2 8^2&=\log_2 2^6=6,\\
+\log_2 8^3&=\log_2 2^9=9,\\
+\log_2 8^4&=\log_2 2^{12}=12.
+\end{align*}
+\begin{concept}
+When trying to find a relationship between two expressions involving variables, experiment by choosing simple values for the variables. Sometimes, a clear pattern will emerge.
+\end{concept}
+We see that in each case, $\log_2 8^c$ is $c$ times $\log_2 8$. So, we guess that
+\[
+  \log_a b^c=c\log_a b.
+\]
+But how do we prove it? We don't have a lot of tools for working with logarithms, but we know a lot about exponents. So, we let
+\[
+x=\log_a b\qquad\text{and}\qquad y=\log_a b^c,
+\]
+and then write these equations in exponential form:
+\[
+a^x=b\qquad\text{and}\qquad a^y=b^c.
+\]
+We believe that $y=cx$. We can relate $x$ to $y$ by substituting our expression for $b$ in the first equation, $b=a^x$, into the second equation. This gives us
+\[
+  a^y=(a^x)^c=a^{cx}.
+\]
+Since the bases are the same in the equation $a^y=a^{cx}$, we have $y=cx$, as desired. (Note that we do not have to worry about the possibilities of $a$ being $-1$, 0, or 1 in the equation $a^y=a^{cx}$, because $a$ is the base of a logarithm in the problem.)\qedhere
+\end{solution}
+We have our first logarithmic identity:
+\begin{important}
+\[
+  \log_a b^c=c\log_a b.
+\]
+\end{important}
+This identity is a direct result of the exponent laws.
+\begin{concept}
+Most logarithmic identities are the result of the exponent laws. Therefore, we can usually prove logarithmic identities by converting them to exponential form and using our exponent laws.
+\end{concept}
+
+\begin{solution}{logs-17}
+This problem looks a lot like the last one, so we try the same strategy.
+\begin{concept}
+When facing a problem that is very similar to a problem that you have already solved, try using the tactics you used on the solved problem to tackle the new problem.
+\end{concept}
+We start with
+\[
+x=\log_a b\qquad\text{and}\qquad y=\log_{a^n}b^n.
+\]
+Converting these to exponential notation gives
+\[
+a^x=b\qquad\text{and}\qquad (a^n)^y=b^n.
+\]
+As we did in the previous problem, we substitute our expression for $b$ from the first equation into the second. We then have $(a^n)^y=(a^x)^n$. Because $(a^n)^y=a^{yn}$ and $(a^x)^n=a^{xn}$, we have $a^{yn}=a^{xn}$. Therefore, we have $xn=yn$, which means $x=y$.
+
+We also could have written this proof by raising both sides of $a^x=b$ to the $n$th power to give $(a^x)^n=b^n$, so $a^{xn}=b^n$, which tells us that $(a^n)^x=b^n$. The equation $(a^n)^x=b^n$ means that raising $a^n$ to the power of $x$ gives us $b^n$, which means $\log_{a^n}b^n=x$, so we have $\log_{a^n}b^n=\log_a b$.\qedhere
+\end{solution}
+\begin{concept}
+Your first solution to a problem often will not be the simplest solution. Reviewing your first solution will sometimes reveal new, quicker methods.
+\end{concept}
+
+\begin{solution}{logs-18}[{\begin{problemparts}\item Prove that $\log_a b+\log_a c=\log_a bc$.\item Evaluate $\log_6 2+\log_6 27+\log_6 4$.\end{problemparts}}]
+\begin{problemparts}
+\item Exponential form helped us so much in the last two problems that we try it again here. We let
+\[
+x=\log_a b\qquad\text{and}\qquad y=\log_a c.
+\]
+We wish to show that $\log_a bc=x+y$. We write our equations for $x$ and $y$ in exponential form:
+\[
+a^x=b\qquad\text{and}\qquad a^y=c.
+\]
+Since we are interested in the product $bc$, we multiply these two equations:
+\[
+  a^{x+y}=bc.
+\]
+Writing this equation in logarithmic form gives the desired
+\[
+  \log_a bc=x+y=\log_a b+\log_a c.
+\]
+Notice that this identity is just another way of writing the exponent law $a^{x+y}=a^x a^y$.
+
+\item As an example of how this identity helps us, consider the expression
+\[
+  \log_6 2+\log_6 27+\log_6 4.
+\]
+We can't easily evaluate any one of these logarithms. But when we use our new identity to combine them, we have
+\begin{align*}
+\log_6 2+\log_6 27+\log_6 4
+  &=\log_6(2)(27)+\log_6 4\\
+  &=\log_6(2)(27)(4)=\log_6 6^3=3.\qedhere
+\end{align*}
+\end{problemparts}
+\end{solution}
+
+You won't be surprised that there is an identity for the difference of two logarithms.
+\begin{solution}{logs-19}
+\emph{Solution 1: Use exponential form.} This looks so much like our previous identity that we figure we can use the same approach. We let
+\[
+x=\log_a b\qquad\text{and}\qquad y=\log_a c.
+\]
+We wish to show that $\log_a\frac bc=x-y$. We write our equations for $x$ and $y$ in exponential form:
+\[
+a^x=b\qquad\text{and}\qquad a^y=c.
+\]
+We want $b/c$, so we divide:
+\[
+  \frac{a^x}{a^y}=\frac bc.
+\]
+Since $\frac{a^x}{a^y}=a^{x-y}$, we have $a^{x-y}=\frac bc$. Writing this in logarithmic form, we have
+\[
+  \log_a\frac bc=x-y=\log_a b-\log_a c.
+\]
+\emph{Solution 2: Use our other logarithm identities.}
+\begin{concept}
+Once we have proved an identity, we can use it to prove new identities.
+\end{concept}
+We've already proved an identity that involves adding logarithms, and we wish to prove that
+\[
+  \log_a b-\log_a c=\log_a\frac bc.
+\]
+Therefore, if we can turn the subtraction sign in front of $\log_a c$ into an addition sign, we can use our addition identity. Fortunately, we can use our very first identity to write
+\[
+  -\log_a c=(-1)\log_a c=\log_a c^{-1}=\log_a\frac1c.
+\]
+So, we have
+\[
+  \log_a b-\log_a c=\log_a b+\log_a\frac1c
+  =\log_a(b)\left(\frac1c\right)=\log_a\frac bc.
+\]
+We also could have used the addition identity to deduce that $\log_a\frac bc+\log_a c=\log_a\left(\frac bc\cdot c\right)=\log_a b$, so $\log_a b-\log_a c=\log_a\frac bc$.\qedhere
+\end{solution}
+We can now combine sums and differences of logarithms that have the same base:
+\begin{important}
+\begin{align*}
+\log_a b+\log_a c&=\log_a bc,\\
+\log_a b-\log_a c&=\log_a\frac bc.
+\end{align*}
+\end{important}
+\begin{warning}
+The logarithms in our sum and difference identities \emph{must have the same base}. For example, we cannot use the addition identity to combine the logarithms in the sum
+\[
+  \log_2 5+\log_3 6.
+\]
+\end{warning}
+We have identities for adding and subtracting logs; what about multiplying them?
+
+\begin{solution}{logs-20}
+\begin{problemparts}
+\item Since $\log_2 8=3$ and $\log_8 64=2$, we have $(\log_2 8)(\log_8 64)=(2)(3)=6$.
+\item Since $\log_3 9=2$ and $\log_9\frac13=-\frac12$, we have $(\log_3 9)\left(\log_9\frac13\right)=(2)\left(-\frac12\right)=-1$.
+\item Our final result in the first part equals $\log_2 64$, and the answer in the second part equals $\log_3\frac13$:
+\begin{align*}
+(\log_2 8)(\log_8 64)&=\log_2 64,\\
+(\log_3 9)\left(\log_9\frac13\right)&=\log_3\frac13.
+\end{align*}
+Interesting! These both follow the pattern $(\log_a b)(\log_b c)=\log_a c$. Let's see if we can prove this identity.
+\item As usual, we shift to exponential notation. We let
+\[
+x=\log_a b\qquad\text{and}\qquad z=\log_b c.
+\]
+Therefore,
+\[
+a^x=b\qquad\text{and}\qquad b^z=c.
+\]
+We wish to show that $\log_a c=(\log_a b)(\log_b c)=xz$. Writing $\log_a c=xz$ in exponential form gives us $a^{xz}=c$. Since we want $a^{xz}$, we raise both sides of the equation $a^x=b$ to the $z$ power:
+\[
+  a^{xz}=b^z.
+\]
+However, we already know that $b^z=c$, so we have $a^{xz}=b^z=c$. Because $a^{xz}=c$, we have
+\[
+  \log_a c=xz=(\log_a b)(\log_b c),
+\]
+as desired.\qedhere
+\end{problemparts}
+\end{solution}
+One step that helped guide our proof was working backwards, writing the equation we wanted to prove, $\log_a c=xz$, in exponential form, $a^{xz}=c$. This gave us an equation to aim for when working with our exponential equations.
+\begin{concept}
+Working backwards can be very useful in guiding your exploration when trying to find a proof.
+\end{concept}
+
+We can use our multiplication identity to deal with dividing logarithms with the same base.
+\begin{solution}{logs-21}
+We know how to deal with the product of logarithms, so we multiply both sides of the identity we'd like to prove by $\log_a c$, which gives
+\[
+  \log_a b=(\log_c b)(\log_a c).
+\]
+But this is just the identity we proved in the previous problem! Because we have already proved that
+\[
+  (\log_c b)(\log_a c)=\log_a b,
+\]
+we can divide this equation by $\log_a c$ to get the desired $\dfrac{\log_a b}{\log_a c}=\log_c b$.\qedhere
+\end{solution}
+
+Once again, we worked backwards to find our solution. Then, we wrote our solution forwards, starting from the multiplication identity and ending with the division identity we wanted to prove.
+
+\begin{solution}{logs-22}
+We might start by writing the expression with a common denominator, which gives us
+\[
+  \frac4{\log_{10}5}-\frac2{\log_4 5}
+  =\frac{4\log_4 5-2\log_{10}5}{(\log_{10}5)(\log_4 5)}.
+\]
+But we don't have a good way to deal with the numerator or the denominator. None of our identities gets us anywhere. One reason we can't simplify the difference in the numerator is that the bases of the logarithms are different. However, in both cases, the argument (the number we are taking the logarithm of) is 5.
+
+We know how to simplify sums and differences of logarithms if their bases are the same, so we put our wishful thinking hat on and try to find a way to turn the arguments of our logarithms into bases.
+\begin{concept}
+Wishful thinking is an excellent problem solving tool. When stuck on a problem, ask yourself what, if it were true, would make the problem easier.
+\end{concept}
+
+We do have an identity that turns the argument of a logarithm into a base, $\dfrac{\log_a b}{\log_a c}=\log_c b$. This turns the argument of the denominator on the left side into the base of the right side. So, if we let $a=10$ and $c=5$, we have
+\[
+  \frac{\log_{10} b}{\log_{10}5}=\log_5 b.
+\]
+This is true for any value of $b$. Choosing $b=10$ gives us $\dfrac1{\log_{10}5}=\log_5 10$ because $\log_{10}10=1$. Similarly, letting $a=b$ in $\dfrac{\log_a b}{\log_a c}=\log_c b$ gives us
+\[
+  \frac1{\log_b c}=\log_c b.
+\]
+Applying this to our problem, we have $\dfrac1{\log_{10}5}=\log_5 10$ and $\dfrac1{\log_4 5}=\log_5 4$, so our expression is
+\[
+  \frac4{\log_{10}5}-\frac2{\log_4 5}=4\log_5 10-2\log_5 4.
+\]
+Now, we can use some of our other identities to evaluate the expression:
+\begin{align*}
+\frac4{\log_{10}5}-\frac2{\log_4 5}
+  &=4\log_5 10-2\log_5 4=\log_5 10^4-\log_5 4^2\\
+  &=\log_5\left(\frac{10^4}{4^2}\right)=\log_5 625=4.\qedhere
+\end{align*}
+\end{solution}
+
+Note that we discovered a new identity on the way to our solution:
+\begin{important}
+\[
+  \frac1{\log_b c}=\log_c b.
+\]
+\end{important}
+Actually, this isn't a new identity at all! As we saw, it's just a special case of an identity we already knew, $\dfrac{\log_a b}{\log_a c}=\log_c b$, which itself is just a rearrangement of another identity we already proved, $(\log_a c)(\log_c b)=\log_a b$. So, there's really no need to memorize all three identities. If you know this last identity, you can quickly produce the others when you need them.
+
+We finish our discovery of identities with an identity that involves both exponents and logarithms.
+\begin{solution}{logs-23}
+What makes this expression so complicated is the very unusual exponent. Rather than diving into our exponent and logarithm tools right away, we stop and think about what this expression means.
+\begin{concept}
+Don't be intimidated by unusual notation. Often, it represents a very simple idea.
+\end{concept}
+Here, we focus on what the exponent means. The expression $\log_3 4$ equals the power to which we must raise 3 in order to get 4. Therefore, when we raise 3 to this power, by definition, the result is 4.\qedhere
+\end{solution}
+Similarly, for any positive numbers $a$ and $x$ with $a\ne1$, the expression $\log_a x$ is the power to which we must raise $a$ to get $x$, so $a^{\log_a x}=x$.
+
+Putting all the identities we proved in this section in one place, we have:
+\begin{important}
+\begin{align*}
+  \log_a b^c &= c\log_a b,\\
+  \log_{a^n}b^n &= \log_a b,\\
+  \log_a b+\log_a c &= \log_a bc,\\
+  \log_a b-\log_a c &= \log_a\frac bc,\\
+  (\log_a b)(\log_b c) &= \log_a c,\\
+  \frac{\log_a b}{\log_a c} &= \log_c b,\\
+  a^{\log_a x} &= x.
+\end{align*}
+\end{important}
+Hopefully you understand these identities so well that you do not need to memorize them. After working with them for a while, and proving them on your own, they should become as clear to you as the exponent laws we listed at the start of the section. In fact, most of these are simply restatements of exponent laws in different forms.
+\begin{warning}
+Be careful when you apply the laws of logarithms. Here are some common mistakes that students make when working with logarithms:
+\begin{align*}
+\log_b(x+y)&=\log_b x+\log_b y,\\
+\frac{\log_b x}{\log_b y}&=\log_b\frac xy,\\
+(\log_b x)(\log_b y)&=\log_b xy.
+\end{align*}
+\textbf{None of these are true in general!}
+\end{warning}
+
+\Exercises
+\begin{exercise}
+Evaluate each of the following without a calculator:
+\begin{multicols}{2}
+\begin{problemparts}
+\item $\log_3(27^{2007})$
+\item $6^{\log_6 418}$
+\item $\log_2\frac23+\log_2 6$
+\columnbreak
+\item $(\log_2 5)(\log_5 12)+(\log_2 7)(\log_7\frac83)$
+\item $\dfrac{\log_2 125}{\log_2 25}$
+\item[(f)\AlgebraDifficultyStar] $\dfrac{2^{\log_4 108}}{2^{\log_4 3}}$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+Prove that $\log_b\frac1a=-\log_b a$.
+\end{exercise}
+\begin{exercise}
+If $c=\log_y b$, $c\ne0$, and $d=2\log_{y^3}(b^3)$, then find the value of $\frac dc$.
+\end{exercise}
+\begin{exercise}
+Prove that if $|a|\ne1$, $|c|\ne1$, $ac\ne0$, and we have both $a^x=c^q$ and $c^y=a^z$, then $xy=qz$.
+\end{exercise}
+\begin{exercise}
+To the nearest thousandth, $\log_{10}2$ is $0.301$ and $\log_{10}3$ is $0.477$. Which of the following is the best approximation of $\log_5 10$?
+\[
+  \frac87,\quad \frac97,\quad \frac{10}7,\quad \frac{11}7,\quad \frac{12}7.
+\]
+\ProblemSource{AHSME}
+\end{exercise}
+\begin{exercise}*
+Prove that $(\log_a b)(\log_c d)=(\log_c b)(\log_a d)$. \mbox{\textbf{Hints:} 249}
+\end{exercise}

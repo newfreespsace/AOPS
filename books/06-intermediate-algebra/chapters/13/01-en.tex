@@ -1,0 +1,109 @@
+% Printed pages 413--416 (source PDF pages 432--435).
+In the expression $2^3$, the 3 is called the \textbf{exponent} and the 2 is called the \textbf{base}. We call a function $f(x)=a^x$, where $a$ is a positive constant, an \textbf{exponential function} with base $a$.
+
+\noindent
+\begin{minipage}[t]{.83\linewidth}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{\AlgebraParagraphSkip}
+\indent Suppose $g(x)=2^x$. At right are values of $g(x)$ for several values of $x$. Notice that as $x$ gets larger and larger, so does $g(x)$.
+
+In general, if $f(x)=a^x$, where $a>1$, then $f(x)$ grows as $x$ grows. More formally, we say that a function $f$ is a \textbf{monotonically increasing function} if $f(x)>f(y)$ whenever $x>y$. Often we will just say the function is “increasing” rather than “monotonically increasing.”
+\end{minipage}\hfill
+\begin{minipage}[t]{.14\linewidth}
+\centering
+\begin{tabular}[t]{@{}r|l@{}}$x$&$g(x)$\\\hline
+$-2$&$0.25$\\ $0$&$1$\\ $2$&$4$\\ $5$&$32$\\ $8$&$256$
+\end{tabular}
+\end{minipage}\par
+
+All exponential functions $f(x)=a^x$ such that $a>1$ are monotonically increasing. Showing that exponential functions with base greater than 1 are increasing functions requires more advanced tools than we study in this book.
+
+\begin{sidenote}
+Rigorously defining the output of exponential functions requires more advanced tools, too. For example, consider $g(x)=2^x$. It's very clear that $g(2)=4$ and $g(5)=32$. We can also easily define the result when we input rational numbers to $g(x)$, such as $g(3/2)=2^{3/2}=(2^3)^{1/2}=8^{1/2}=2\sqrt{2}$. But what about $g(\pi)$? We have $g(\pi)=2^\pi$, but how do we raise 2 to the power of $\pi$? We could estimate it with $2^{3.14}$, which we can evaluate because 3.14 is rational. But this doesn't tell us how to define $2^\pi$. We have to rely on more advanced tools to define $g(x)=2^x$ for all real numbers $x$. You'll learn these tools when you study calculus.
+\end{sidenote}
+
+\Problems
+\begin{problem}{logs-01}
+Let $f(x)=2^x$ and $g(x)=\left(\frac12\right)^x$. Graph $f$ and $g$ on the same Cartesian plane. Notice anything interesting? If so, explain the relationship you see between the graphs.
+\end{problem}
+\begin{problem}{logs-02}
+Suppose that $a$ is a constant greater than 1 and that $a^x=a^y$. Must it be true that $x=y$? Why or why not?
+\end{problem}
+\begin{problem}{logs-03}
+\begin{problemparts}
+\item Find $x$ if $5^{x^2-3}=25^x$.
+\item Find $t$ if $3^{27^t}=27^{3^t}$.
+\end{problemparts}
+\end{problem}
+
+\begin{solution}{logs-01}
+\leavevmode\par
+\LogSideBySide{.31\linewidth}{
+By choosing various values of $x$, we produce the graphs of $y=2^x$ and $y=\left(\frac12\right)^x$ at right. The graph of $y=2^x$ is bold. We see that the graph of $y=2^x$ is the graph of $y=\left(\frac12\right)^x$ reflected over the $y$-axis. In other words, for any point $(a,b)$ on the graph of $y=\left(\frac12\right)^x$, there is a point $(-a,b)$ on the graph of $y=2^x$, and vice-versa. To see why this is the case, we note that $g(x)=\left(\frac12\right)^x=(2^{-1})^x=2^{-x}=f(-x)$. So, for each point $(a,g(a))$ on the graph of $g$, there is a point $(-a,f(-a))$ on the graph of $f$ (and vice versa) with the same $y$-coordinate, but opposite $x$-coordinate.
+}{\AlgebraFitPlot{\linewidth}{\LogGrowthPlot}}
+\end{solution}
+
+The graph of $y=2^x$ above exhibits what we call \textbf{exponential growth}. When $x$ is negative, the value of $2^x$ increases very slowly as $x$ increases. But when $x$ is positive, we reach a point where the value of $2^x$ skyrockets as $x$ increases. Every exponential function $a^x$ with $a>1$ exhibits this behavior. Even if $a$ is very close to 1, the value of $a^x$ will appear to “explode” at some point as $x$ increases.
+
+On the other hand, if $0<a<1$ in $a^x$, we have the behavior depicted by the graph of $y=\left(\frac12\right)^x$. In this case, as $x$ increases, the value of $a^x$ decreases. As $x$ gets very large, the value of $a^x$ gets very close to 0, but never equals 0. This behavior is called \textbf{exponential decay}, which we'll discuss more in Section 13.6.
+
+\begin{solution}{logs-02}
+Let $f(x)=a^x$. Because $f$ is increasing, we know that $f(x)>f(y)$ for any $x$ and $y$ such that $x>y$. So, to test if we must have $x=y$ when $f(x)=f(y)$, we consider what happens in each of the three possible cases, $x>y$, $x<y$, and $x=y$.
+
+If $x>y$, then we must have $f(x)>f(y)$ because $f$ is increasing. Therefore, if $x>y$, then $a^x>a^y$.
+
+If $x<y$, then we must have $f(x)<f(y)$ because $f$ is increasing. Therefore, if $x<y$, then $a^x<a^y$.
+
+If $x=y$, then $f(x)=f(y)$, so $a^x=a^y$.
+
+We must have either $x>y$, $x<y$, or $x=y$, and in the first two cases, we cannot also have $a^x=a^y$. So, if $a^x=a^y$, the only possible relationship between $x$ and $y$ is $x=y$. (Notice that this is not true if $a=1$. However, if $a=1$, then the function $f(x)=a^x$ is just $f(x)=1$.)\qedhere
+\end{solution}
+
+We can use similar reasoning to our solution in Problem 13.2 to show that if $0<a<1$ and $a^x=a^y$, then $x=y$. (You'll have a chance to do this on your own as an Exercise.)
+
+\begin{important}
+If $a$ is a positive constant such that $a\ne1$ and $a^x=a^y$, then $x=y$.
+\end{important}
+
+Let's see how this simple fact can be used to solve equations in which the variables are in exponents.
+
+\begin{solution}{logs-03}[{\begin{problemparts}\item Find all $x$ such that $5^{x^2-3}=25^x$.\item Find all $t$ such that $3^{27^t}=27^{3^t}$.\end{problemparts}}]
+\begin{problemparts}
+\item We don't know much about dealing with variables in exponents, so we'd like to convert this equation into one in which the variables are not in exponents. We know that $a^x=a^y$ implies $x=y$. So, if we can rewrite the equation such that the base is the same on both sides, then we can produce a simpler equation. Since $25=5^2$, we have $25^x=(5^2)^x=5^{2x}$, so our equation now is
+\[
+  5^{x^2-3}=5^{2x}.
+\]
+Since the base is the same on both sides, the exponents must be equal. So, we have $x^2-3=2x$. Rearranging gives $x^2-2x-3=0$ and factoring gives $(x-3)(x+1)=0$, so the two values of $x$ that satisfy the equation are $x=3$ and $x=-1$.
+
+\begin{concept}
+If you have an equation with constants raised to powers, it's often helpful to write all those constants with the same base if possible.
+\end{concept}
+
+\item Our first step is to note that $27=3^3$, so we can write each side as a power of 3. Specifically, on the left we have $3^{27^t}=3^{(3^3)^t}=3^{3^{3t}}$ and on the right, we have $27^{3^t}=(3^3)^{3^t}=3^{3\cdot3^t}=3^{3^{t+1}}$, so our equation is
+\[
+  3^{3^{3t}}=3^{3^{t+1}}.
+\]
+Because the base of both sides is 3, the exponents of both sides must be equal, which gives us $3^{3t}=3^{t+1}$. Again, the base of both sides is 3, so the exponents must be equal. This gives us $3t=t+1$, from which we find $t=1/2$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\Exercises
+\begin{exercise}
+Find all $t$ such that $16^t=8^{2-t}$.
+\end{exercise}
+\begin{exercise}
+The equation $2^{x^2}=32^{3x+8}$ has two real solutions. Find their product.
+\end{exercise}
+\begin{exercise}
+A function $f$ is \textbf{monotonically decreasing} if $f(x)<f(y)$ whenever $x>y$. Let $g(x)=a^x$, where $0<a<1$.
+\begin{problemparts}
+\item Show that $g$ is monotonically decreasing.
+\item Show that if $g(x)=g(y)$, then $x=y$.
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+Find the maximum value of $3^{-x^2+2x+3}$.
+\end{exercise}
+\begin{exercise}
+Find all values of $y$ such that $4^y-12\cdot2^y=-32$. \mbox{\textbf{Hints:} 93}
+\end{exercise}

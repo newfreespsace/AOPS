@@ -1,0 +1,311 @@
+% Printed pages 433--440 (source PDF pages 452--459).
+In this section, we use our logarithm identities to solve more challenging problems. In most of these problems, our main strategy is to use our identities to simplify expressions and equations. In fact, that's the main strategy for solving a great deal of algebra problems:
+
+\begin{concept}
+Use basic tools to simplify expressions and to convert complicated equations into simpler equations you know how to solve.
+\end{concept}
+
+Try using this strategy on the following problems.
+
+\Problems
+\begin{problem}{logs-24}
+In this problem, we find all values of $x$ such that $2\log_3(x+4)-\log_3(4x-11)=2$.
+\begin{problemparts}
+\item Use logarithm identities to write the left side as a single logarithm.
+\item Convert your equation from part (a) to exponential form, and solve the resulting equation.
+\item Confirm that your solutions satisfy the original equation.
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-25}
+Find all ordered pairs of real numbers $(x,y)$ that satisfy the system of equations
+\[
+  \begin{cases}
+    \displaystyle\log_{10}\left(\frac{x^3}{y^4}\right)=5,\\[3pt]
+    \log_{10}(x^2y^5)=11.
+  \end{cases}
+\]
+\end{problem}
+\begin{problem}{logs-26}
+Suppose that $3^x=12$. Find $9^{x-1}$.
+\end{problem}
+\begin{problem}{logs-27}
+Suppose I have a calculator that only computes base 10 logarithms. How can I use my calculator to compute $\log_2 3$?
+\end{problem}
+\begin{problem}{logs-28}
+In this problem, we find the largest real value of $b$ such that the solutions to the following equation are integers:
+\[
+  \left(\log_{2^{10}}x^{2b}\right)^2=\log_{2^{10}}x^4.
+\]
+\begin{problemparts}
+\item Rewrite the equation so that the logarithm terms are all $\log_2 x$ instead of $\log_{2^{10}}x^{2b}$ and $\log_{2^{10}}x^4$.
+\item Solve the problem. \ProblemSource{ARML}
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-29}
+The solutions to the system of equations
+\[
+  \begin{cases}
+    \log_{225}x+\log_{64}y=4,\\
+    \log_x225-\log_y64=1,
+  \end{cases}
+\]
+are $(x_1,y_1)$ and $(x_2,y_2)$. Find $\log_{30}(x_1y_1x_2y_2)$. \ProblemSource{AIME} \mbox{\textbf{Hints:} 47, 169}
+\end{problem}
+
+\begin{solution}{logs-24}[{Find all values of $x$ such that $2\log_3(x+4)-\log_3(4x-11)=2$.}]
+We use our logarithm identities to simplify the left side. First, we have $2\log_3(x+4)=\log_3(x+4)^2$, so our equation is $\log_3(x+4)^2-\log_3(4x-11)=2$. We now have a difference of logarithms with a common base, which we can write as
+\[
+  \log_3(x+4)^2-\log_3(4x-11)=\log_3\frac{(x+4)^2}{4x-11}.
+\]
+This makes our original equation $\log_3\frac{(x+4)^2}{4x-11}=2$. Writing this in exponential form, we have
+\[
+  \frac{(x+4)^2}{4x-11}=3^2=9.
+\]
+We know how to solve this equation. We multiply both sides by $4x-11$ and expand $(x+4)^2$ to give
+\[
+  x^2+8x+16=9(4x-11).
+\]
+Rearranging this equation gives $x^2-28x+115=0$. Factoring the quadratic yields $(x-23)(x-5)=0$, so the solutions are $x=23$ and $x=5$.
+
+We test these solutions by substituting them in the original equation. For $x=23$, we have
+\[
+  2\log_3 27-\log_3 81=2(3)-4=2,
+\]
+so this solution works. For $x=5$, we have
+\[
+  2\log_3 9-\log_3 9=2(2)-2=2,
+\]
+so this solution works, too.\qedhere
+\end{solution}
+
+Our first example exhibited two powerful strategies for solving equations involving logarithms:
+\begin{concept}
+Equations involving several logarithms are often solved by using logarithm identities to write the equation with a single logarithm.
+\end{concept}
+\begin{concept}
+Many logarithmic equations can be solved by converting them into exponential equations, then solving the exponential equations.
+\end{concept}
+
+However, we must be careful:
+\begin{warning}
+When you solve a logarithmic equation, be on the lookout for extraneous solutions. The best way to avoid extraneous solutions is to check that your solutions satisfy the original equation.
+\end{warning}
+For example, consider the equation $\log_2 x+\log_2(x+2)=3$. Combining the logarithms on the left gives $\log_2(x^2+2x)=3$, and converting to exponential form gives $x^2+2x=2^3=8$. Solving this equation gives $x=2$ and $x=-4$ as solutions. While $x=2$ does satisfy the original equation, the value $x=-4$ does not, because $\log_2(-4)$ and $\log_2(-2)$ are not defined. This extraneous solution is produced when we add $\log_2 x$ and $\log_2(x+2)$ to get $\log_2(x^2+2x)$. The expression $\log_2(x^2+2x)$ is defined for $x=-4$, even though $\log_2 x$ and $\log_2(x+2)$ are not.
+
+Another way we can be on the lookout for extraneous solutions when working with an equation like $\log_2 x+\log_2(x+2)=3$ is to start by determining those values of $x$ for which the expressions in the equation are defined. Since $\log_2 x$ is defined only for $x>0$ and $\log_2(x+2)$ is defined only for $x>-2$, we know that any valid solution must satisfy $x>0$.
+
+\begin{solution}{logs-25}
+\emph{Solution 1: Logarithm identities.} The mix of variables inside the logarithms is the chief obstacle, so we start by rewriting the system with the variables separated:
+\begin{align*}
+  \log_{10}x^3-\log_{10}y^4&=5,\\
+  \log_{10}x^2+\log_{10}y^5&=11.
+\end{align*}
+\begin{concept}
+Just as our sum and difference identities can be used to combine logarithms, they can also be used to separate logarithms of products and quotients into easier to handle logarithms.
+\end{concept}
+
+Unfortunately, we can't yet combine these equations to eliminate $x$ or $y$. However, we can use the identity $\log_a b^c=c\log_a b$ to write both equations in terms of $\log_{10}x$ and $\log_{10}y$. This gives us
+\begin{align*}
+  3\log_{10}x-4\log_{10}y&=5,\\
+  2\log_{10}x+5\log_{10}y&=11.
+\end{align*}
+Adding 5 times the first equation to 4 times the second eliminates $\log_{10}y$ and gives us $23\log_{10}x=69$, so $\log_{10}x=3$. Therefore, we have $x=10^3=1000$. Substituting this into either of our original equations gives $\log_{10}y=1$, so $y=10$. Therefore, the solution to our system of equations is $(x,y)=(1000,10)$.
+
+\emph{Solution 2: Convert to exponential form.} Exponential equations are often easier to work with than logarithmic equations, so we rewrite the system as
+\begin{align*}
+  \frac{x^3}{y^4}&=10^5,\\
+  x^2y^5&=10^{11}.
+\end{align*}
+Now, we can eliminate $y$ by taking the first equation to the fifth power and multiplying it by the second equation raised to the fourth power:
+\[
+  \left(\frac{x^3}{y^4}\right)^5(x^2y^5)^4=(10^5)^5\cdot(10^{11})^4.
+\]
+Simplifying both sides of this equation gives us $x^{23}=10^{69}$, so $x=10^3$. Substituting this value into the equation $x^2y^5=10^{11}$ and solving for $y$, we get $(x,y)=(1000,10)$.\qedhere
+\end{solution}
+
+\begin{solution}{logs-26}
+\emph{Solution 1: Exponential manipulation.} We are working with two different powers of 3, so we start by writing everything as a power of 3. We already have $3^x=12$. We write $9^{x-1}$ as $9^{x-1}=(3^2)^{x-1}=3^{2(x-1)}=3^{2x-2}$. If we can write this in terms of $3^x$, we can substitute $3^x=12$ to evaluate it. Fortunately, it's not hard to do so:
+\[
+  3^{2x-2}=\frac{3^{2x}}{3^2}=\frac{(3^x)^2}{9}=\frac{12^2}{9}=16.
+\]
+\emph{Solution 2: $x$ is a logarithm.} From $3^x=12$, we have $x=\log_3 12$. Substituting this into $9^{x-1}$ gives us
+\[
+  9^{\log_3 12-1}.
+\]
+We only have one tool in our bag of tricks for dealing with logarithms as exponents:
+\[
+  a^{\log_a b}=b.
+\]
+In order to use this identity, we must rewrite $9^{\log_3 12-1}$ so that the complicated exponential expression is in the form $a^{\log_a b}$. We must therefore have only a logarithm in the exponent, and the base of the exponential must be the same as the base of the logarithm. We could isolate the logarithm in the exponent first:
+\begin{align*}
+  9^{\log_3 12-1}
+  &=\frac{9^{\log_3 12}}{9^1}=\frac{(3^2)^{\log_3 12}}9
+    =\frac{3^{2\log_3 12}}9\\
+  &=\frac{3^{\log_3 144}}9=\frac{144}9=16.
+\end{align*}
+We could also note that $\log_3 12=\log_{3^2}12^2=\log_9 144$, so
+\[
+  9^{\log_3 12-1}
+  =\frac{9^{\log_3 12}}{9^1}=\frac{9^{\log_{3^2}12^2}}9
+  =\frac{9^{\log_9 144}}9=\frac{144}9=16.
+\]
+Or, we could use identities to write the exponent as a single logarithm:
+\begin{align*}
+  9^{\log_3 12-1}
+  &=9^{\log_3 12-\log_3 3}=9^{\log_3 4}=(3^2)^{\log_3 4}\\
+  &=3^{2\log_3 4}=3^{\log_3 16}=16.
+\end{align*}
+We also could have evaluated $9^{\log_3 4}$ by noting that $\log_3 4=\log_{3^2}4^2=\log_9 16$, so $9^{\log_3 4}=9^{\log_9 16}=16$.\qedhere
+\end{solution}
+
+\begin{solution}{logs-27}
+Because my calculator only understands base 10 logarithms, I can only compute numbers of the form $\log_{10}x$. However, I need to compute something that doesn't have any 10's at all! So, we look through all our logarithm tools in search of an identity that has a base on one side of the equation but doesn't have that base on the other side. Our division identity stands out:
+\[
+  \log_c b=\frac{\log_a b}{\log_a c}.
+\]
+We want $\log_2 3$, and our identity gives us the way to get it:
+\[
+  \log_2 3=\frac{\log_{10}3}{\log_{10}2}.
+\]
+So, to compute $\log_2 3$, I compute $\log_{10}3$ and $\log_{10}2$ with my calculator, then divide the former by the latter.\qedhere
+\end{solution}
+
+\begin{solution}{logs-28}[{Compute the largest real value of $b$ such that the solutions to the following equation are integers:
+\[
+  \left(\log_{2^{10}}x^{2b}\right)^2=\log_{2^{10}}x^4.
+\]
+\ProblemSource{ARML}}]
+The two logarithmic expressions are pretty complicated, so we start by looking for ways to simplify them. First, we can remove the exponents from the arguments, $x^{2b}$ and $x^4$, and we have
+\[
+  (2b\log_{2^{10}}x)^2=4\log_{2^{10}}x.
+\]
+Now, the two logarithm expressions are the same. We can simplify them both even further by noting that
+\[
+  \log_{2^{10}}x=\log_2 x^{1/10}=\frac1{10}\log_2 x,
+\]
+so our equation becomes
+\[
+  \left(\frac b5\log_2 x\right)^2=\frac25\log_2 x.
+\]
+We multiply both sides by 25 to get rid of the fractions, which gives us
+\[
+  b^2(\log_2 x)^2=10\log_2 x.
+\]
+Since the logarithm expressions are the same, we bring all terms to the left and factor the resulting expression to give
+\[
+  (b^2\log_2 x-10)\log_2 x=0.
+\]
+\begin{warning}
+Notice that we did not divide both sides by $\log_2 x$ to cancel out a factor of $\log_2 x$ from both sides of $b^2(\log_2 x)^2=10\log_2 x$. This is because $\log_2 x$ might be 0, in which case we cannot divide by it. Instead, we rearrange and factor, so that we don't lose track of the fact that the original equation is true when $\log_2 x=0$.
+\end{warning}
+The equation $(b^2\log_2 x-10)\log_2 x=0$ tells us that either $\log_2 x=0$, which gives $x=1$ no matter what $b$ is, or $b^2\log_2 x=10$. Isolating the logarithm gives $\log_2 x=10/b^2$, and converting this to exponential form gives
+\[
+  x=2^{10/b^2}.
+\]
+For any value of $b$ with $b>\sqrt{10}$, we have $0<10/b^2<1$, so we have $1<2^{10/b^2}<2$, which means $x$ is not an integer. However, when $b=\sqrt{10}$, we have $x=2$. Therefore, the largest value of $b$ for which all solutions to the original equation are integers is $b=\sqrt{10}$.\qedhere
+\end{solution}
+
+The key to our solution is using logarithm identities to simplify the logarithm expressions in the equation. In fact, this has been the key to most of the problems in this section:
+\begin{concept}
+When working with a complicated equation involving logarithms, try using logarithm identities to simplify the expressions involved. Common ways to do so are:
+\AlgebraCalloutItem{Simplify the bases or arguments of logarithms using the identities $\log_a b^c=c\log_a b$ and $\log_{a^n}b^n=\log_a b$.}
+\AlgebraCalloutItem{Combine logarithms of the same base with the sum, difference, or quotient identities.}
+\AlgebraCalloutItem{Break logarithms of products or quotients into simpler pieces with the sum or difference identities.}
+\end{concept}
+
+Our final two points seem to contradict each other. Here's where a little problem-solving savvy is required. We combine logarithms with our identities when the result is a simpler expression. For example, if we have $\log_2\frac{32}{7}+\log_2\frac74$, then using our addition identity cancels the 7s and gets rid of the fractions, leaving
+\[
+  \log_2\frac{32}{7}+\log_2\frac74
+  =\log_2\left(\frac{32}{7}\cdot\frac74\right)=\log_2 8=3.
+\]
+On the other hand, when confronted with $\log_{10}\frac{x^3}{y^4}$ in Problem 13.25, breaking the logarithm up gave us $3\log_{10}x-4\log_{10}y$, which has much simpler logarithms. Notice that we can also use our “breaking logarithms up for simplification” strategy to evaluate $\log_2\frac{32}{7}+\log_2\frac74$:
+\[
+  \log_2\frac{32}{7}+\log_2\frac74
+  =\log_2 32-\log_2 7+\log_2 7-\log_2 4=5-2=3.
+\]
+
+\begin{solution}{logs-29}[{The solutions to the system of equations
+\[
+  \begin{cases}
+    \log_{225}x+\log_{64}y=4,\\
+    \log_x225-\log_y64=1,
+  \end{cases}
+\]
+are $(x_1,y_1)$ and $(x_2,y_2)$. Find $\log_{30}(x_1y_1x_2y_2)$. \ProblemSource{AIME}}]
+First, we note that the logarithms in the second equation are the reciprocals of those in the first equation, so our system of equations is
+\begin{align*}
+  \log_{225}x+\log_{64}y&=4,\\
+  \frac1{\log_{225}x}-\frac1{\log_{64}y}&=1.
+\end{align*}
+Now, at least the logarithms are the same. Rather than continuing to write $\log_{225}x$ and $\log_{64}y$ over and over, we let $a=\log_{225}x$ and $b=\log_{64}y$ to make the algebraic manipulation simpler. Our system is now
+\begin{align*}
+  a+b&=4,\\
+  \frac1a-\frac1b&=1.
+\end{align*}
+This is a lot less difficult to deal with.
+\begin{concept}
+Substituting variables for complex expressions in equations can make the equations easier to solve.
+\end{concept}
+We solve the first equation for $a$ to find $a=4-b$. Substituting this in the second equation gives
+\[
+  \frac1{4-b}-\frac1b=1.
+\]
+Multiplying both sides by $(4-b)b$ gives $b-(4-b)=(4-b)b$, and rearranging gives $b^2-2b-4=0$. If we find $b$, then we can find $y$, since the equation $b=\log_{64}y$ tells us that $y=64^b$. Unfortunately, the roots of $b^2-2b-4=0$ are irrational. However, looking at the expression we seek,
+\[
+  \log_{30}x_1y_1x_2y_2,
+\]
+we see that we don't actually have to find $y_1$ and $y_2$. We only need their product.
+\begin{concept}
+Keep your eye on the ball. Sometimes we don't need to find the values of all the variables in a problem to solve the problem.
+\end{concept}
+Fortunately, we can find this product without ever finding the values of $b$ that satisfy $b^2-2b-4=0$. Suppose $b_1$ and $b_2$ are the solutions to this equation, so we have $y_1=64^{b_1}$ and $y_2=64^{b_2}$. Then, we have
+\[
+  y_1y_2=64^{b_1}64^{b_2}=64^{b_1+b_2}.
+\]
+Since $b_1$ and $b_2$ are the solutions to the equation $b^2-2b-4=0$, Vieta tells us that $b_1+b_2=-(-2)/1=2$. So, we have $y_1y_2=64^2$.
+
+Similarly, from $a=\log_{225}x$, we have $x=225^a$. Since $a=4-b$, we have $x=225^{4-b}$. So, from our two values of $b$, namely $b_1$ and $b_2$, we get two values of $x$, which we call $x_1$ and $x_2$, and we have
+\[
+  x_1x_2=225^{4-b_1}\cdot225^{4-b_2}=225^{8-(b_1+b_2)}=225^6.
+\]
+So, we have
+\[
+  \log_{30}x_1y_1x_2y_2=\log_{30}(64^2)(225^6)
+  =\log_{30}(2^{12}\cdot3^{12}\cdot5^{12})
+  =\log_{30}30^{12}=12.\qedhere
+\]
+\end{solution}
+
+\Exercises
+\begin{exercise}
+If $r$ and $s$ are the roots of $3x^2-16x+12=0$, then find $\log_2 r+\log_2 s$.
+\end{exercise}
+\begin{exercise}
+Given that $\log_{10}17=r$ and $\log_{10}2=s$, find the value of $\dfrac{\log_{10}\frac{1600}{17}}{\log_{10}136}$ in terms of $r$ and $s$.
+\end{exercise}
+\begin{exercise}
+Find all $t$ such that $2\log_3(1-5t)=\log_3(2t+5)+2$.
+\end{exercise}
+\begin{exercise}
+Let $x_1,x_2,\ldots,x_n$ be a geometric sequence of positive real numbers. Prove that for any positive number $b$, with $b\ne1$, the sequence $\log_b x_1,\log_b x_2,\ldots,\log_b x_n$ is an arithmetic sequence.
+\end{exercise}
+\begin{exercise}
+Suppose the ordered pair $(x,y)$ satisfies $\dfrac{\log_{10}(xy)}{\log_{10}\left(\frac xy\right)}=\dfrac12$. If $y$ is increased by $50\%$, by what fraction must $x$ be multiplied to keep this equation true? \ProblemSource{ARML}
+\end{exercise}
+\begin{exercise}
+A line $x=k$ intersects the graph of $y=\log_5 x$ and the graph of $y=\log_5(x+4)$. The distance between the points of intersection is $0.5$. Find $k$. \ProblemSource{AHSME}
+\end{exercise}
+\begin{exercise}
+For all integers $n$ greater than 1, define
+\[
+  a_n=\frac1{\log_n 2002}.
+\]
+Let $b=a_2+a_3+a_4+a_5$ and $c=a_{10}+a_{11}+a_{12}+a_{13}+a_{14}$. What is $b-c$? \ProblemSource{AMC 12} \mbox{\textbf{Hints:} 219}
+\end{exercise}
+\begin{exercise}
+Compute the integer $k$, where $k>2$, for which
+\[
+  \log_{10}(k-2)!+\log_{10}(k-1)!+2=2\log_{10}k!.
+\]
+\ProblemSource{ARML} \mbox{\textbf{Hints:} 86}
+\end{exercise}

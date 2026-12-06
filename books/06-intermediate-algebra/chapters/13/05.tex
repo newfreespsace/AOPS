@@ -1,3 +1,136 @@
-% 13.5 Switching Between Logs and Exponents
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 441--444 页（PDF 第 460--463 页）。
+前面有几道题，我们已经用过从对数形式转化为指数形式这一步。本节通过几道更有挑战性的题，重点讲解这个策略。我们还将介绍反过来的策略，即用对数化简复杂的幂式。
 
+\Problems
+\begin{problem}{logs-30}
+已知 $\log_{10}5\approx0.699$，$5^{2006}$ 有多少位？
+\end{problem}
+\begin{problem}{logs-31}
+本题证明 $a^{\log_b c}=c^{\log_b a}$。
+\begin{problemparts}
+\item 分别化简 $\log_a a^{\log_b c}$ 和 $\log_a c^{\log_b a}$。
+\item 利用 (a) 证明 $a^{\log_b c}=c^{\log_b a}$。
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-32}
+设正数 $p$ 和 $q$ 满足 $\log_9 p=\log_{12}q=\log_{16}(p+q)$。求 $q/p$ 的值。\ProblemSource{AHSME}
+\end{problem}
+
+\begin{solution}{logs-30}
+我们不可能直接算出 $5^{2006}$，因此需要找一种不用知道确切数值就能数位数的方法。有些大数的位数很容易数，例如 10 的幂。$10^{54}$ 是 1 后面接 54 个零，所以有 55 位。利用这一点，也可以数其他数的位数。例如，$3.5\times10^{63}$ 以“35”开头，后面接 62 个零（利用一个因子 10 把 3.5 变成 35，即 $3.5(10^{63})=35(10^{62})$）。
+
+所以，我们希望用 10 的幂表示 $5^{2006}$。这启发我们把 $\log_{10}5\approx0.699$ 写成指数形式，因为这样就能把 5 表示为 10 的幂：
+\[
+  10^{0.699}\approx5.
+\]
+因此
+\[
+  5^{2006}\approx(10^{0.699})^{2006}
+  =10^{(0.699)(2006)}=10^{1402.19}.
+\]
+这表明 $5^{2006}$ 介于 $10^{1402}$ 与 $10^{1403}$ 之间。因为 $10^{1402}$ 有 1403 位，而 $10^{1403}$ 是最小的 1404 位十进制正整数，所以 $5^{2006}$ 必有 1403 位。
+
+也可以对 $5^{2006}$ 取以 10 为底的对数来解题：
+\[
+  \log_{10}5^{2006}=2006\log_{10}5\approx(2006)(0.699)=1402.19.
+\]
+写成指数形式得 $5^{2006}\approx10^{1402.19}$，余下步骤与前面相同。\qedhere
+\end{solution}
+{\small\textbf{译者注：}原书将 $2006\times0.699=1402.194$ 写成了 $1402.19$。仅凭千分位近似值 $0.699$ 还不足以严格确定结果的位数。用更精确的近似值 $\log_{10}5\approx0.698970$，可验证 $1402<2006\log_{10}5<1403$。\par}
+
+问题 13.30 展示了怎样对一个数取以 10 为底的对数，以确定它在十进制下的位数。
+
+\begin{solution}{logs-31}[{证明 $a^{\log_b c}=c^{\log_b a}$。}]
+如果 $a^{\log_b c}$ 中的对数以 $a$ 为底，我们就知道怎样化简了。现在它的底数是 $b$，必须另想办法处理这个复杂的指数。至少我们有一个恒等式 $\log_x y^z=z\log_x y$，可以把指数变成乘积中的因子。这样，对 $a^{\log_b c}$ 取对数，就能把 $\log_b c$ 从指数中移出来。可是应该用什么底数呢？
+
+先试试用 $a$，因为
+\[
+  \log_a a^{\log_b c}=(\log_b c)(\log_a a)=\log_b c,
+\]
+结果很简单。再看看对 $c^{\log_b a}$ 取以 $a$ 为底的对数会怎样：
+\[
+  \log_a c^{\log_b a}=(\log_b a)(\log_a c).
+\]
+问题 13.20 已经证明 $(\log_b a)(\log_a c)=\log_b c$，因此
+\[
+  \log_a a^{\log_b c}=\log_b c=\log_a c^{\log_b a}.
+\]
+$\log_a x=\log_a y$ 当且仅当 $x=y$，所以上面的等式给出了要证明的 $a^{\log_b c}=c^{\log_b a}$。
+
+不过，刚才的证明遗漏了 $a$ 可能等于 1 的情形，那时无法取以 $a$ 为底的对数。如果 $a=1$，则 $a^{\log_b c}=1$，且 $c^{\log_b a}=c^{\log_b 1}=c^0=1$，所以仍有 $a^{\log_b c}=c^{\log_b a}$。还有一种办法可以绕开这个困难：对 $a^{\log_b c}$ 和 $c^{\log_b a}$ 取对数时可以任选底数。利用练习 13.3.6 中关于乘积的恒等式，得到
+\[
+  \log_d a^{\log_b c}=(\log_b c)(\log_d a)
+  =(\log_d c)(\log_b a)=\log_d c^{\log_b a}.
+\]
+最后一步反过来使用了对数恒等式 $\log_x y^n=n\log_x y$，把乘积 $(\log_b a)(\log_d c)$ 写成 $\log_d c^{\log_b a}$。在 $\log_d a^{\log_b c}=\log_d c^{\log_b a}$ 中，两个对数底数相同，所以真数也相同，即 $a^{\log_b c}=c^{\log_b a}$。\qedhere
+\end{solution}
+
+问题 13.31 给出了处理复杂指数的一种策略：
+\begin{concept}
+表达式含有复杂的指数时，可以对它取对数，把指数变成一个因子。
+\end{concept}
+\begin{warning}
+“取对数来移出复杂指数”的策略不适用于表达式的和或差。例如，
+\[
+\log_a(b^x+c^y)\qquad\text{不等于}\qquad x\log_a b+y\log_a c.
+\]
+\end{warning}
+
+\begin{solution}{logs-32}
+三个底数都不相同，真数 $p$、$q$ 和 $p+q$ 也不同。况且，这几个底数不能都写成同一个整数的幂。因此，没有显而易见的办法应用对数恒等式。
+
+前面的题遇到对数难以处理时，我们曾改用指数形式。这里也试试：从 $\log_9 p=\log_{12}q$ 出发，写成指数形式，得
+\[
+  9^{\log_{12}q}=p\qquad\text{或}\qquad 12^{\log_9 p}=q.
+\]
+这可不好办。也许从这里能找到解法，但这两个方程看起来相当棘手。
+
+以前我们曾引入新变量来简化复杂方程。这里也来试试：
+\[
+  x=\log_9 p=\log_{12}q=\log_{16}(p+q).
+\]
+这样就得到简单得多的指数方程：
+\[
+  9^x=p,\qquad 12^x=q,\qquad\text{和}\qquad16^x=p+q.
+\]
+不难看出，原方程变为 $9^x+12^x=16^x$，但这对求 $q/p$ 似乎没有帮助。试着用第二个方程除以第一个方程，就能得到 $q/p$ 的简单表达式：
+\[
+  \frac qp=\frac{12^x}{9^x}=\left(\frac43\right)^x.
+\]
+可是怎样求 $(4/3)^x$ 呢？
+
+还没有用到方程 $16^x=p+q$，我们想这里应该会用上它。与其他方程比较，发现 $16^x/12^x=(4/3)^x$，恰好是要求的量。于是用 $16^x=p+q$ 除以 $12^x=q$，得到
+\[
+  \left(\frac43\right)^x=\frac{p+q}{q}=\frac pq+1.
+\]
+所以
+\[
+  \frac qp=\frac pq+1.
+\]
+令 $t=\frac qp$，则 $t=\frac1t+1$，于是 $t^2-t-1=0$。由求根公式得
+\[
+  t=\frac{1\pm\sqrt5}{2}.
+\]
+因为 $\frac qp=\left(\frac43\right)^x>0$，所以必须有 $t>0$。而 $\frac{1-\sqrt5}{2}$ 为负，因此 $\frac qp$ 唯一可能的值是 $t=\frac{1+\sqrt5}{2}$。
+
+还可以把 $9^x+12^x=16^x$ 两边除以 $9^x$，得 $1+(4/3)^x=(4/3)^{2x}$，因为 $(16/9)^x=(4/3)^{2x}$。令 $t=(4/3)^x$，就得到了同一个二次方程。\qedhere
+\end{solution}
+
+回想原书第 382 页的神奇骆驼故事。在问题 13.32 中，变量 $x$ 就是一头神奇骆驼。我们始终没有求出 $x$，却用它把问题改写成更便于求解的形式，从而解出了这道题。
+
+\Exercises
+\begin{exercise}
+设 $\log_{10}xy^3=1$，$\log_{10}x^2y=1$。求 $\log_{10}xy$。\ProblemSource{AMC 12}
+\end{exercise}
+\begin{exercise}
+若 $60^a=3$ 且 $60^b=5$，求 $12^{(1-a-b)/[2(1-b)]}$。\ProblemSource{AHSME}
+\end{exercise}
+\begin{exercise}
+若 $\log_2 p=\log_3 r=\log_{36}17$，求 $pr$。\ProblemSource{Mandelbrot} \mbox{\textbf{提示：}67}
+\end{exercise}
+\begin{exercise}
+设 $a>b>0$。解方程 $(a^4-2a^2b^2+b^4)^{y-1}=(a-b)^{2y}(a+b)^{-2}$，用 $a$、$b$ 表示 $y$。
+\end{exercise}
+\begin{exercise}
+求满足 $x^{\log_{10}x}=\frac{x^3}{100}$ 的所有 $x$。\ProblemSource{AHSME}
+\end{exercise}

@@ -1,10 +1,23 @@
-% 本文件列出章名和节文件。各节正文在同目录的编号文件里。
-\AlgebraChapter{Radicals}
+\begingroup
+\AlgebraChineseLabels
+\tcbset{algebra box/.append style={unbreakable}}
+\newenvironment{radicalproof}{%
+  \begin{algebracallout}[width=\linewidth]{证明：}{%
+    \draw (7,-8) rectangle (14,-1);
+    \draw (8,-4.5) -- (10,-7) -- (15,0);
+  }%
+}{\end{algebracallout}}
+\input{figures/ch14/banner}
+\makeatletter
+\let\algebra@chaptergrid\RadicalsBanner
+\makeatother
+\AlgebraChapter[][我在思想上是激进派，在方法上是保守派。\enspace\mbox{\textup{——拉瑟福德·B. 海斯}}]{根式}
 \input{chapters/14/00-introduction}
 
-\AlgebraSection{Raising Radicals to Powers}{chapters/14/01}
-\AlgebraSection{Evaluating Expressions With Radicals}{chapters/14/02}
-\AlgebraSection{Radical Conjugates}{chapters/14/03}
-\AlgebraSection{Summary}{chapters/14/04}
+\AlgebraSection{用乘方消去根式}{chapters/14/01}
+\AlgebraSection{含根式的表达式求值}{chapters/14/02}
+\AlgebraSection{共轭根式}{chapters/14/03}
+\AlgebraSection{小结}{chapters/14/04}
 
 \input{chapters/14/chapter-end}
+\endgroup

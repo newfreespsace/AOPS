@@ -1,0 +1,117 @@
+% 原书印刷第 16–19 页（PDF 第 29–32 页）。
+\input{figures/ch01/graphs}
+
+\CalculusBeside{%
+你应该已经熟悉怎样画函数图像。例如，右图是 $y=x^2-2x-3$ 的图像。研究函数图像的几何性质是微积分的基石之一，全书都会用到函数图像。本节给出的图像定义可能比你熟悉的略正式一些，我们也将复习一次函数图像的重要基础知识。务必熟练掌握这些知识，因为随着本书的学习深入，你需要用到它们时几乎不假思索。
+
+函数图像画在\textbf{笛卡尔平面}上，如右图所示。笛卡尔平面是全体有序实数对构成的集合，也就是
+}{\CalculusParabola{}}
+\[ \{(x,y)\mid x,y\in\mathbb R\}. \]
+这个集合通常记作 $\mathbb R\times\mathbb R$ 或 $\mathbb R^2$。
+
+你在以前的数学学习中应该见过如下结论：点 $(x,y)$ 在函数 $f(x)$ 的图像上，当且仅当 $y=f(x)$。换言之，$f$ 的图像是所有满足 $x\in\Dom(f)$ 的点 $(x,f(x))$ 构成的集合。我们就把它作为图像的正式定义。
+
+\begin{definitions}
+实值函数 $f$ 的\textbf{图像}是集合
+\[ \{(x,f(x))\mid x\in\Dom(f)\}. \]
+\end{definitions}
+
+这个定义看起来也许有些奇怪：我们把图像定义成了一个\emph{集合}，而不是一个几何对象。不过，集合与函数是我们最能严谨处理的对象。当然，把图像画在笛卡尔平面上时，就是把它与某个几何对象对应起来。我们会用「图像」同时指有序对 $(x,f(x))$ 构成的集合，以及把这些有序对都画在笛卡尔平面上所得到的几何对象。
+
+先看函数图像的基本几何性质：
+
+\begin{problem}{c01-14}
+设 $f$ 为函数。解释为什么平面上的每条竖直线与 $f$ 的图像至多有一个交点。
+\end{problem}
+\begin{solution}{c01-14}
+对任意 $a\in\mathbb R$，平面上的竖直线 $x=a$ 是子集 $\{(a,y)\mid y\in\mathbb R\}$。然而，$f$ 的图像上横坐标为 $a$ 的点至多只有一个，即点 $(a,f(a))$。（这不过是换一种说法来表达函数对每个输入给出唯一输出。）因此，若 $a\in\Dom(f)$，竖直线 $x=a$ 就在点 $(a,f(a))$ 与 $f$ 的图像相交。当然，若 $a\notin\Dom(f)$，$f$ 的图像上就没有横坐标为 $a$ 的点，因此直线 $x=a$ 与 $f$ 的图像完全没有交点。\qedhere
+\end{solution}
+
+这叫作\textbf{竖直线检验}：
+
+\Needspace{6\baselineskip}
+\begin{important}
+\textbf{竖直线检验}：对任意函数 $f$，任何竖直线（即形如 $x=a$ 的直线，其中 $a\in\mathbb R$ 为常数）与 $f$ 的图像都至多有一个交点。反过来，如果笛卡尔平面的某个子集 $S$ 与某条竖直线 $x=a$ 有一个以上的交点，那么 $S$ 不可能是函数的图像。
+\end{important}
+
+\CalculusBeside{%
+竖直线检验反过来说的那一部分，从直观上也很清楚。若某条直线 $x=a$ 与 $S$ 相交于两个不同的点 $(a,b)$、$(a,c)$，则 $S$ 不可能是某个函数 $f$ 的图像。否则就需要同时有 $f(a)=b$ 和 $f(a)=c$，但 $f(a)$ 只能等于一个数。
+
+水平线没有这样的限制。例如，回头看看右边的抛物线 $y=x^2-2x-3$，有许多水平线与这条曲线有一个以上的交点。不过，若某个函数图像与每条水平线都至多有一个交点，它便有个很特殊的性质。
+}{\CalculusParabola{\foreach \y in {2,5.1}{\draw (-4.5,\y)--(7,\y);}}}
+
+\begin{problem}{c01-15}
+设 $f$ 是函数，并假定每条水平线 $y=b$ 与 $f$ 的图像至多有一个交点。证明 $f$ 有反函数 $f^{-1}$。
+\end{problem}
+\begin{solution}{c01-15}
+设直线 $y=b$ 与 $f$ 的图像交于 $(a,b)$。这个点在 $f$ 的图像上，所以按定义有 $b=f(a)$。因此，$f$ 的反函数必须把 $b$ 映回 $a$。这就指明了怎样定义反函数。
+
+定义函数 $g$ 如下：若直线 $y=b$ 与 $f$ 的图像交于 $(a,b)$，就令 $g(b)=a$。注意 $\Dom(g)=\Rng(f)$。由于这样的水平线与图像至多有一个交点，$g$ 的定义是明确的。按构造，任取 $a\in\Dom(f)$，都有 $g(f(a))=a$。此外，若 $b\in\Dom(g)$，则直线 $y=b$ 与 $f$ 的图像交于某点 $(a,b)$，从而 $f(g(b))=f(a)=b$。
+
+所以 $g=f^{-1}$。\qedhere
+\end{solution}
+
+由此得到：
+
+\begin{important}
+\textbf{水平线检验}：给定函数 $f$，若每条水平线（即形如 $y=b$ 的直线，其中 $b\in\mathbb R$ 为常数）与 $f$ 的图像至多有一个交点，则 $f$ 有反函数 $f^{-1}$。反过来，若某条水平线 $y=b$ 与 $f$ 的图像有一个以上的交点，则 $f$ 没有反函数。
+\end{important}
+
+水平线检验反过来说的那一部分尚未证明，我们把它留作练习。
+
+微积分中最基本也最重要的图形是直线。你应该已经会处理笛卡尔平面内的直线。具体地说，$f(x)=mx+b$ 的图像是过点 $(0,b)$ 且斜率为 $m$ 的直线。若 $m=0$，它就是水平线 $y=b$。注意，竖直线 $x=a$ 不是函数图像，因为它无法通过竖直线检验。
+
+反过来，给定平面内一条非竖直的直线 $\ell$，可以从中任取两个不同的点 $(x_1,y_1)$ 和 $(x_2,y_2)$。于是，直线的斜率为
+\[ m=\frac{y_2-y_1}{x_2-x_1}, \]
+从而 $\ell$ 是 $y=mx+b$ 的图像，其中 $(0,b)$ 是它与 $y$ 轴的交点。
+
+本节要讲的最后一项重要的作图技能，是识别并画出与原函数「相关」的函数图像。下面是个典型的题目：
+
+\begin{problem}{c01-16}
+\par\nobreak\noindent\CalculusBeside{%
+右图给出了函数 $f$ 的图像。请画出下列相关函数的大致图像（不必过分计较精度或比例，能看出整体形态即可）：
+\begin{problemparts}
+\item $g(x)=f(x+1)$
+\item $g(x)=f(x)+1$
+\item $g(x)=f(-x)$
+\item $g(x)=f(2x)$
+\item $g(x)=2f(x)$
+\end{problemparts}
+}{\AlgebraFitPlot{\linewidth}{\CalculusTransformPlot{}{1}{0}{1}{0}}}
+\end{problem}
+\begin{solution}{c01-16}
+解答的各幅图中，原来的 $f$ 的图像用点线表示，$g$ 的图像用较深的实线表示。
+\begin{problemparts}
+\item 注意，若 $(x,y)$ 在 $f$ 的图像上，则 $(x-1,y)$ 在 $g$ 的图像上，因为
+\[ g(x-1)=f((x-1)+1)=f(x)=y. \]
+也就是说，$g$ 图像上的每个点都在 $f$ 图像对应点的左方 1 个单位处。因此，$g$ 的图像就是 $f$ 的图像向左平移 1 个单位得到的，如下图 (a) 所示。
+\item 如果 $(x,y)$ 在 $f$ 的图像上，则 $(x,y+1)$ 在 $g$ 的图像上，因为 $g(x)=f(x)+1=y+1$。也就是说，$g$ 图像上的每个点都在 $f$ 图像对应点的上方 1 个单位处。因此，$g$ 的图像就是 $f$ 的图像向上平移 1 个单位得到的，如下图 (b) 所示。
+\CalculusTransformGroup{%
+  \CalculusTransformPanel{1}{-1}{1}{0}{a}\hspace{.018\linewidth}%
+  \CalculusTransformPanel{1}{0}{1}{1}{b}\hspace{.018\linewidth}%
+  \CalculusTransformPanel{-1}{0}{1}{0}{c}}
+\item 若 $(x,y)$ 在 $f$ 的图像上，则 $(-x,y)$ 在 $g$ 的图像上，因为 $g(-x)=f(x)=y$。于是，$f$ 图像上的每个点 $(x,y)$ 关于 $y$ 轴反射后，都得到 $g$ 图像上的点 $(-x,y)$。因此，$g$ 的图像就是 $f$ 的图像关于 $y$ 轴反射所得，如上图 (c) 所示。
+\item 若 $(x,y)$ 在 $f$ 的图像上，则 $(x/2,y)$ 在 $g$ 的图像上，因为 $g(x/2)=f(x)=y$。因此，$f$ 图像上的每个点 $(x,y)$ 都向着 $y$ 轴作水平方向的压缩，横向距离变为原来的一半，得到 $g$ 图像上的点 $(x/2,y)$。所以 $g$ 的图像就是 $f$ 的图像在水平方向上压缩到原来的一半得到的，如下图 (d) 所示。
+\CalculusTransformGroup{%
+  \CalculusTransformPanel{.5}{0}{1}{0}{d}\hspace{.05\linewidth}%
+  \CalculusTransformPanel{1}{0}{2}{0}{e}}
+\item 若 $(x,y)$ 在 $f$ 的图像上，则 $(x,2y)$ 在 $g$ 的图像上，因为 $g(x)=2f(x)=2y$。因此，$f$ 图像上的每个点 $(x,y)$ 到 $x$ 轴的竖直距离都伸长到原来的 2 倍，得到 $g$ 图像上的点 $(x,2y)$。所以，$g$ 的图像是 $f$ 的图像在竖直方向拉伸到 2 倍得到的，如上图 (e) 所示。\qedhere
+\end{problemparts}
+\end{solution}
+
+\Exercises
+\begin{exercise}
+证明若函数 $f$ 的图像与某条水平线 $y=b$ 有一个以上的交点，则 $f$ 不可能有反函数。（这是水平线检验中「反过来说」的部分。）
+\end{exercise}
+\begin{exercise}
+设 $f(x)=x^2-2x$，$g(x)=\sqrt{1-x}$。
+\begin{problemparts}
+\item 求 $f$ 和 $g$ 的定义域和值域。
+\item 求 $(f\circ g)(x)$、$(g\circ f)(x)$，以及它们的定义域和值域。
+\item 画出 $f(x)$ 和 $f(x-2)+3$ 的图像。
+\item 画出 $g(x)$、$4g(2x)$ 和 $-g(-3x+1)$ 的图像。
+\end{problemparts}
+\end{exercise}
+\begin{exercise}
+证明竖直线检验的逆命题成立。也就是说，若 $A\subset\mathbb R\times\mathbb R$ 通过竖直线检验，那么 $A$ 必是某个实值函数 $f$ 的图像。
+\end{exercise}

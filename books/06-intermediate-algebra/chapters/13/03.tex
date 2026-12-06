@@ -1,3 +1,385 @@
-% 13.3 Logarithmic Identities
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 424--433 页（PDF 第 443--452 页）。
+\LogSideBySide{.48\linewidth}{
+右侧列出幂的一些关系式，通常称为\textbf{幂的运算法则}。在接下来的两节中，我们将利用这些法则推导一组类似的对数恒等式，再用这些恒等式解题。
+}{$\begin{array}{rl@{\quad}rl}
+\text{(i)}& x^m\cdot x^n=x^{m+n} & \text{(v)}& \left(\frac xy\right)^n=\frac{x^n}{y^n}\\[4pt]
+\text{(ii)}& \frac{x^m}{x^n}=x^{m-n} & \text{(vi)}& x^{-n}=\frac1{x^n}\\[4pt]
+\text{(iii)}& (x^m)^n=x^{mn} & \text{(vii)}& \left(\frac xy\right)^{-n}=\left(\frac yx\right)^n\\[4pt]
+\text{(iv)}& (xy)^m=x^my^m
+\end{array}$}
 
+\Problems
+\begin{problem}{logs-15}
+本题求满足 $(x)(x^{1/x})^3=\dfrac{x^x}{x}$ 的所有正数 $x$。\ProblemSource{NYSML}
+\begin{problemparts}
+\item 用幂的运算法则化简两边，把方程写成 $x^{f(x)}=x^{g(x)}$ 的形式。
+\item 用 (a) 中所得方程求原方程的所有解。别忘了检查特殊情形！
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-16}
+\begin{problemparts}
+\item 求 $\log_2 8$、$\log_2 8^2$、$\log_2 8^3$ 和 $\log_2 8^4$ 的值。
+\item 你认为 $\log_a b$ 和 $\log_a b^c$ 有什么关系？
+\item 设 $\log_a b=x$，$\log_a b^c=y$。把这两个方程写成指数形式。
+\item 用 (c) 中的指数方程证明 $y=cx$。这是否证明了你在 (b) 中的猜想？
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-17}
+证明：若 $a$ 和 $b$ 为正数，且 $n$ 非零，则 $\log_{a^n}b^n=\log_a b$。
+\end{problem}
+\begin{problem}{logs-18}
+\begin{problemparts}
+\item 求 $\log_3 9+\log_3 3$ 和 $\log_3 27$ 的值。
+\item 求 $\log_4 2+\log_4 64$ 和 $\log_4 128$ 的值。
+\item 猜想怎样化简 $\log_a b+\log_a c$。
+\item 设 $\log_a b=x$，$\log_a c=y$。把这两个方程写成指数形式。
+\item 证明 $\log_a b+\log_a c=\log_a bc$。
+\item 求 $\log_6 2+\log_6 27+\log_6 4$ 的值。
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-19}
+证明 $\log_a b-\log_a c=\log_a\frac bc$。
+\end{problem}
+\begin{problem}{logs-20}
+\begin{problemparts}
+\item 求 $(\log_2 8)(\log_8 64)$ 的值。
+\item 求 $(\log_3 9)\left(\log_9\frac13\right)$ 的值。
+\item 根据前两问，猜想怎样化简 $(\log_a b)(\log_b c)$。
+\item 证明你的猜想。
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-21}
+证明 $\dfrac{\log_a b}{\log_a c}=\log_c b$。
+\end{problem}
+\begin{problem}{logs-22}
+求 $\dfrac4{\log_{10}5}-\dfrac2{\log_4 5}$ 的值。
+\end{problem}
+\begin{problem}{logs-23}
+求 $3^{\log_3 4}$ 的值。
+\end{problem}
+
+我们先练习使用几条幂的运算法则。
+
+\begin{solution}{logs-15}[{求满足 $(x)(x^{1/x})^3=\dfrac{x^x}{x}$ 的所有正数 $x$。\ProblemSource{NYSML}}]
+先用幂的运算法则化简两边。左边为
+\[
+  x(x^{1/x})^3=x^1\cdot x^{\frac3x}=x^{\frac3x+1}.
+\]
+右边为 $\frac{x^x}{x}=x^{x-1}$，所以方程变成 $x^{3/x+1}=x^{x-1}$。下面的解法错在哪里？
+\begin{bogussolution}
+由于两边的底数都是 $x$，指数必相等，因此 $\frac3x+1=x-1$。两边乘以 $x$，再移项整理，得到 $x^2-2x-3=0$，解得 $x=3$ 或 $x=-1$。因为 $x$ 必须为正，所以舍去 $x=-1$，于是 $x=3$ 是原方程的唯一解。
+\end{bogussolution}
+
+这个错误解法确实找出了使指数相等的 $x$ 值，$x=3$ 也是原方程的解。但这个解答并不完整，还必须考虑一个特例。如果 $x=1$，方程 $x^a=x^b$ 并不要求 $a$ 与 $b$ 相等。将 $x=1$ 代入原方程，两边都等于 1，所以 $x=1$ 也是一个解。因此，方程有两个解，$x=1$ 和 $x=3$。\qedhere
+\end{solution}
+
+一般来说，处理 $x^a=x^b$ 形式的方程时，还要注意 $x=1$ 之外的特例。如果 $x=0$，那么对任意正数 $a$ 和 $b$ 都有 $x^a=x^b$。如果把 $a$ 和 $b$ 限制为整数，那么当 $x=-1$ 时，只要 $a$ 和 $b$ 同为偶数或同为奇数，就有 $x^a=x^b$。
+\begin{warning}
+处理含有幂的方程时，要留意底数为 $-1$、0 或 1 的特殊情形。
+\end{warning}
+
+\begin{solution}{logs-16}[{设 $\log_a b=x$，$\log_a b^c=y$。$x$ 和 $y$ 有什么关系？}]
+先考察几个对数，寻找规律：
+\begin{align*}
+\log_2 8&=\log_2 2^3=3,\\
+\log_2 8^2&=\log_2 2^6=6,\\
+\log_2 8^3&=\log_2 2^9=9,\\
+\log_2 8^4&=\log_2 2^{12}=12.
+\end{align*}
+\begin{concept}
+要找出两个含变量的表达式之间的关系，可以选取简单的变量值试一试。有时就会发现明显的规律。
+\end{concept}
+可以看出，每种情形下 $\log_2 8^c$ 都是 $\log_2 8$ 的 $c$ 倍。所以猜想
+\[
+  \log_a b^c=c\log_a b.
+\]
+可是怎样证明呢？处理对数的工具我们知道得不多，却已经熟悉了不少幂的法则。因此，令
+\[
+x=\log_a b\qquad\text{和}\qquad y=\log_a b^c,
+\]
+再把两个方程写成指数形式：
+\[
+a^x=b\qquad\text{和}\qquad a^y=b^c.
+\]
+我们猜想 $y=cx$。把第一个方程给出的 $b=a^x$ 代入第二个方程，就可以把 $x$ 与 $y$ 联系起来，得到
+\[
+  a^y=(a^x)^c=a^{cx}.
+\]
+方程 $a^y=a^{cx}$ 的两边底数相同，所以 $y=cx$，正是要证的结论。（注意，在 $a^y=a^{cx}$ 中，无须担心 $a$ 等于 $-1$、0 或 1，因为 $a$ 是题中对数的底数。）\qedhere
+\end{solution}
+我们得到了第一个对数恒等式：
+\begin{important}
+\[
+  \log_a b^c=c\log_a b.
+\]
+\end{important}
+这个恒等式是幂的运算法则的直接推论。
+\begin{concept}
+大多数对数恒等式都源于幂的运算法则。因此，通常可以先把对数恒等式转化成指数形式，再用幂的运算法则证明。
+\end{concept}
+
+\begin{solution}{logs-17}
+本题与上一题很像，所以试用同样的策略。
+\begin{concept}
+遇到一道与已解过的题很相似的新题时，试着用原来解题的办法处理新题。
+\end{concept}
+先写出
+\[
+x=\log_a b\qquad\text{和}\qquad y=\log_{a^n}b^n.
+\]
+转化为指数形式，得
+\[
+a^x=b\qquad\text{和}\qquad (a^n)^y=b^n.
+\]
+像上一题那样，将第一个方程给出的 $b$ 的表达式代入第二个方程，得 $(a^n)^y=(a^x)^n$。由于 $(a^n)^y=a^{yn}$，$(a^x)^n=a^{xn}$，所以 $a^{yn}=a^{xn}$。由此得到 $xn=yn$，即 $x=y$。
+
+也可以这样证明：将 $a^x=b$ 两边取 $n$ 次幂，得 $(a^x)^n=b^n$，所以 $a^{xn}=b^n$，即 $(a^n)^x=b^n$。这表明 $a^n$ 的 $x$ 次幂为 $b^n$，即 $\log_{a^n}b^n=x$，所以 $\log_{a^n}b^n=\log_a b$。\qedhere
+\end{solution}
+{\small\textbf{译者注：}题中用到的两个对数均要求底数不等于 1，因此还需 $a\ne1$。\par}
+\begin{concept}
+最先想到的解法往往并非最简单的。回顾原解，有时会发现更快的新方法。
+\end{concept}
+
+\begin{solution}{logs-18}[{\begin{problemparts}\item 证明 $\log_a b+\log_a c=\log_a bc$。\item 求 $\log_6 2+\log_6 27+\log_6 4$ 的值。\end{problemparts}}]
+\begin{problemparts}
+\item 指数形式在前两题中发挥了很大作用，所以这里再试一次。令
+\[
+x=\log_a b\qquad\text{和}\qquad y=\log_a c.
+\]
+要证明 $\log_a bc=x+y$。将关于 $x$ 和 $y$ 的方程写成指数形式：
+\[
+a^x=b\qquad\text{和}\qquad a^y=c.
+\]
+我们关心乘积 $bc$，因此把两个等式相乘：
+\[
+  a^{x+y}=bc.
+\]
+将这个等式写成对数形式，便得
+\[
+  \log_a bc=x+y=\log_a b+\log_a c.
+\]
+注意，这个恒等式就是幂的运算法则 $a^{x+y}=a^x a^y$ 的另一种写法。
+
+\item 为了说明这个恒等式的用处，考虑表达式
+\[
+  \log_6 2+\log_6 27+\log_6 4.
+\]
+这三个对数单独计算都不容易。不过用新得到的恒等式把它们合并，就有
+\begin{align*}
+\log_6 2+\log_6 27+\log_6 4
+  &=\log_6(2)(27)+\log_6 4\\
+  &=\log_6(2)(27)(4)=\log_6 6^3=3.\qedhere
+\end{align*}
+\end{problemparts}
+\end{solution}
+
+你大概已经猜到了，两个对数的差也有一个恒等式。
+\begin{solution}{logs-19}
+\emph{解法一：用指数形式。} 这个恒等式与前一个很相似，可以采用同样的方法。令
+\[
+x=\log_a b\qquad\text{和}\qquad y=\log_a c.
+\]
+要证明 $\log_a\frac bc=x-y$。把关于 $x$ 和 $y$ 的等式写成指数形式：
+\[
+a^x=b\qquad\text{和}\qquad a^y=c.
+\]
+我们需要 $b/c$，所以将两式相除：
+\[
+  \frac{a^x}{a^y}=\frac bc.
+\]
+因为 $\frac{a^x}{a^y}=a^{x-y}$，所以 $a^{x-y}=\frac bc$。将它写成对数形式，得到
+\[
+  \log_a\frac bc=x-y=\log_a b-\log_a c.
+\]
+\emph{解法二：用其他对数恒等式。}
+\begin{concept}
+证明了一个恒等式之后，就可以用它证明新的恒等式。
+\end{concept}
+我们已经证明了一个关于对数相加的恒等式，现在要证明
+\[
+  \log_a b-\log_a c=\log_a\frac bc.
+\]
+如果能把 $\log_a c$ 前面的减号变成加号，就可以用对数相加的恒等式。借助第一个恒等式，恰好可以写出
+\[
+  -\log_a c=(-1)\log_a c=\log_a c^{-1}=\log_a\frac1c.
+\]
+因此
+\[
+  \log_a b-\log_a c=\log_a b+\log_a\frac1c
+  =\log_a(b)\left(\frac1c\right)=\log_a\frac bc.
+\]
+还可以直接由对数相加的恒等式得到 $\log_a\frac bc+\log_a c=\log_a\left(\frac bc\cdot c\right)=\log_a b$，所以 $\log_a b-\log_a c=\log_a\frac bc$。\qedhere
+\end{solution}
+现在我们可以合并同底对数的和与差：
+\begin{important}
+\begin{align*}
+\log_a b+\log_a c&=\log_a bc,\\
+\log_a b-\log_a c&=\log_a\frac bc.
+\end{align*}
+\end{important}
+\begin{warning}
+和与差的恒等式中的对数\emph{必须有相同的底数}。例如，不能用相加的恒等式合并下列和中的两个对数：
+\[
+  \log_2 5+\log_3 6.
+\]
+\end{warning}
+我们已经有了对数加减的恒等式，对数相乘又怎样呢？
+
+\begin{solution}{logs-20}
+\begin{problemparts}
+\item 因为 $\log_2 8=3$、$\log_8 64=2$，所以 $(\log_2 8)(\log_8 64)=(2)(3)=6$。
+\item 因为 $\log_3 9=2$、$\log_9\frac13=-\frac12$，所以 $(\log_3 9)\left(\log_9\frac13\right)=(2)\left(-\frac12\right)=-1$。
+\item 第一问的结果等于 $\log_2 64$，第二问的结果等于 $\log_3\frac13$：
+\begin{align*}
+(\log_2 8)(\log_8 64)&=\log_2 64,\\
+(\log_3 9)\left(\log_9\frac13\right)&=\log_3\frac13.
+\end{align*}
+有意思！这两式都符合 $(\log_a b)(\log_b c)=\log_a c$ 的形式。我们试着证明这个恒等式。
+\item 和往常一样，转向指数形式。令
+\[
+x=\log_a b\qquad\text{和}\qquad z=\log_b c.
+\]
+因此
+\[
+a^x=b\qquad\text{和}\qquad b^z=c.
+\]
+要证明 $\log_a c=(\log_a b)(\log_b c)=xz$。把 $\log_a c=xz$ 写成指数形式，得 $a^{xz}=c$。为了得到 $a^{xz}$，对 $a^x=b$ 的两边取 $z$ 次幂：
+\[
+  a^{xz}=b^z.
+\]
+而我们已知 $b^z=c$，所以 $a^{xz}=b^z=c$。由 $a^{xz}=c$ 得
+\[
+  \log_a c=xz=(\log_a b)(\log_b c),
+\]
+这正是所要证明的。\qedhere
+\end{problemparts}
+\end{solution}
+证明中起到指引作用的一步是逆向推理，把待证等式 $\log_a c=xz$ 写成指数形式 $a^{xz}=c$。这样，在处理已知的指数等式时，我们就有了明确的目标。
+\begin{concept}
+寻找证明时，从结论往回推往往能为探索指明方向。
+\end{concept}
+
+可以用对数相乘的恒等式处理同底对数相除的问题。
+\begin{solution}{logs-21}
+我们知道怎样处理两个对数的乘积，因此把待证恒等式的两边乘以 $\log_a c$，得到
+\[
+  \log_a b=(\log_c b)(\log_a c).
+\]
+这正是上一题已经证明的恒等式！因为我们已经证明
+\[
+  (\log_c b)(\log_a c)=\log_a b,
+\]
+所以可以把两边除以 $\log_a c$，得到所需的 $\dfrac{\log_a b}{\log_a c}=\log_c b$。\qedhere
+\end{solution}
+
+我们又是从结论反推找到解法，再把解答按正向顺序写出，从对数相乘的恒等式推到所要证明的相除恒等式。
+
+\begin{solution}{logs-22}
+可以先试着通分，得到
+\[
+  \frac4{\log_{10}5}-\frac2{\log_4 5}
+  =\frac{4\log_4 5-2\log_{10}5}{(\log_{10}5)(\log_4 5)}.
+\]
+可是分子、分母都没有好办法处理，现有的恒等式也用不上。分子的差无法化简，一个原因是两个对数的底数不同。不过，两个对数的真数（取对数的那个数）都是 5。
+
+同底对数的和与差我们会化简，于是不妨先想想怎样才能如愿，把这两个对数的真数变成底数。
+\begin{concept}
+设想自己需要的条件，是一种很好的解题方法。解题遇到困难时，问问自己：如果什么条件成立，问题就会变得更容易？
+\end{concept}
+
+我们确实有一个能把对数的真数变为底数的恒等式 $\dfrac{\log_a b}{\log_a c}=\log_c b$。它把左边分母中的真数变成了右边的底数。令 $a=10$，$c=5$，得到
+\[
+  \frac{\log_{10} b}{\log_{10}5}=\log_5 b.
+\]
+这对任意 $b$ 都成立。取 $b=10$，由于 $\log_{10}10=1$，可得 $\dfrac1{\log_{10}5}=\log_5 10$。同样，在 $\dfrac{\log_a b}{\log_a c}=\log_c b$ 中令 $a=b$，得到
+\[
+  \frac1{\log_b c}=\log_c b.
+\]
+用到本题中，得到 $\dfrac1{\log_{10}5}=\log_5 10$ 和 $\dfrac1{\log_4 5}=\log_5 4$，因此原式为
+\[
+  \frac4{\log_{10}5}-\frac2{\log_4 5}=4\log_5 10-2\log_5 4.
+\]
+现在可以用其他恒等式求值：
+\begin{align*}
+\frac4{\log_{10}5}-\frac2{\log_4 5}
+  &=4\log_5 10-2\log_5 4=\log_5 10^4-\log_5 4^2\\
+  &=\log_5\left(\frac{10^4}{4^2}\right)=\log_5 625=4.\qedhere
+\end{align*}
+\end{solution}
+{\small\textbf{译者注：}文中“任意 $b$”指使对数有定义的任意正数 $b$。\par}
+
+注意，在解题过程中我们发现了一个新恒等式：
+\begin{important}
+\[
+  \frac1{\log_b c}=\log_c b.
+\]
+\end{important}
+其实它算不上新恒等式！我们已经看到，它只是已知恒等式 $\dfrac{\log_a b}{\log_a c}=\log_c b$ 的一个特例，而这条恒等式又是由已经证明的 $(\log_a c)(\log_c b)=\log_a b$ 变形得到的。因此，三个恒等式没有必要全记。只要知道最后一个，需要时就可以迅速推出另外两个。
+
+最后，我们来发现一个同时涉及幂和对数的恒等式。
+\begin{solution}{logs-23}
+这个表达式看起来复杂，是因为指数很不寻常。我们先想一想这个式子的含义，再考虑要用哪些幂与对数的工具。
+\begin{concept}
+不要被陌生的记号吓住，它们表达的往往是很简单的意思。
+\end{concept}
+这里要关注指数的含义。$\log_3 4$ 就是使 3 的这个次幂等于 4 的指数。因此按定义，将 3 提到这个次幂，结果便是 4。\qedhere
+\end{solution}
+同样，对于任意正数 $a$ 和 $x$，只要 $a\ne1$，$\log_a x$ 就是使 $a$ 的这个次幂等于 $x$ 的指数，所以 $a^{\log_a x}=x$。
+
+把本节证明的恒等式集中列在一起：
+\begin{important}
+\begin{align*}
+  \log_a b^c &= c\log_a b,\\
+  \log_{a^n}b^n &= \log_a b,\\
+  \log_a b+\log_a c &= \log_a bc,\\
+  \log_a b-\log_a c &= \log_a\frac bc,\\
+  (\log_a b)(\log_b c) &= \log_a c,\\
+  \frac{\log_a b}{\log_a c} &= \log_c b,\\
+  a^{\log_a x} &= x.
+\end{align*}
+\end{important}
+希望你能把这些恒等式理解透彻，自然就不必死记。用过一段时间，并亲自证明过之后，它们应该会像本节开头列出的幂的运算法则一样清楚。事实上，其中大多数只不过是幂的运算法则换了一种写法。
+\begin{warning}
+运用对数的运算法则时要小心。下面是一些常见错误：
+\begin{align*}
+\log_b(x+y)&=\log_b x+\log_b y,\\
+\frac{\log_b x}{\log_b y}&=\log_b\frac xy,\\
+(\log_b x)(\log_b y)&=\log_b xy.
+\end{align*}
+\textbf{这些等式一般都不成立！}
+\end{warning}
+
+\Exercises
+\begin{exercise}
+不使用计算器，求下列各式的值：
+\begin{multicols}{2}
+\begin{problemparts}
+\item $\log_3(27^{2007})$
+\item $6^{\log_6 418}$
+\item $\log_2\frac23+\log_2 6$
+\columnbreak
+\item $(\log_2 5)(\log_5 12)+(\log_2 7)(\log_7\frac83)$
+\item $\dfrac{\log_2 125}{\log_2 25}$
+\item[(f)\AlgebraDifficultyStar] $\dfrac{2^{\log_4 108}}{2^{\log_4 3}}$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+证明 $\log_b\frac1a=-\log_b a$。
+\end{exercise}
+\begin{exercise}
+若 $c=\log_y b$、$c\ne0$ 且 $d=2\log_{y^3}(b^3)$，求 $\frac dc$ 的值。
+\end{exercise}
+\begin{exercise}
+证明：若 $|a|\ne1$、$|c|\ne1$、$ac\ne0$，且 $a^x=c^q$、$c^y=a^z$，则 $xy=qz$。
+\end{exercise}
+\begin{exercise}
+精确到千分位，$\log_{10}2$ 为 $0.301$，$\log_{10}3$ 为 $0.477$。以下哪个数最接近 $\log_5 10$？
+\[
+  \frac87,\quad \frac97,\quad \frac{10}7,\quad \frac{11}7,\quad \frac{12}7.
+\]
+\ProblemSource{AHSME}
+\end{exercise}
+\begin{exercise}*
+证明 $(\log_a b)(\log_c d)=(\log_c b)(\log_a d)$。\mbox{\textbf{提示：}249}
+\end{exercise}

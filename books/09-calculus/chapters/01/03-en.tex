@@ -1,0 +1,154 @@
+% Printed pages 13–16 (source PDF pages 26–29), stopping at Section 1.4.
+A \textbf{function} is a mathematical device that associates an input with a unique output. For example, we write
+\[ f(x)=3x-5 \]
+to mean the function which, for any given input $x\in\mathbb R$, outputs the real number $3x-5$. The $x$ in our function definition above is a \textbf{dummy variable} that takes the place of the input. This dummy variable can be anything, so
+\[ f(x)=3x-5,\qquad f(t)=3t-5,\qquad f(\xi)=3\xi-5 \]
+are all representations of the same function.
+
+More formally:
+
+\begin{definitions}
+A \textbf{function} $f$ from a set $A$ to a set $B$, denoted $f\colon A\to B$, associates to each $a\in A$ an element $f(a)\in B$. The set $A$ is called the \textbf{domain} of $f$ and the set $B$ is called the \textbf{codomain} of $f$. We let $\Dom(f)$ denote the domain of $f$ and $\Cod(f)$ denote the codomain of $f$.
+\end{definitions}
+
+In calculus, the codomain of our functions will almost always be $\mathbb R$, and you can assume that a function has codomain $\mathbb R$ unless otherwise specified. Such a function is called \textbf{real-valued} for the obvious reason. If we don’t explicitly specify a domain, then it is understood that a function has as its domain the largest subset of $\mathbb R$ for which the function definition makes sense. For example, the function $f(x)=\sqrt{x}$ has domain $[0,+\infty)$, since we cannot (in $\mathbb R$) take the square root of a negative number. However, sometimes (depending on the situation) we may find it convenient to consider a function whose domain is a subset of its “allowed” domain.
+
+There is another point to make about $f(x)=\sqrt{x}$. Even though the codomain of this function is $\mathbb R$ (as it will be for virtually all functions we consider in this book), the function only actually outputs values that are nonnegative real numbers; that is, $f(x)\ge0$ for all $x\in\Dom(f)$. To indicate this, we say that the \textbf{range} of $f$ is $[0,+\infty)$.
+
+\begin{definitions}
+The \textbf{range} of a real-valued function $f$, denoted $\Rng(f)$, is the set of values that $f$ outputs; that is,
+\[ \Rng(f)=\{y\in\mathbb R\mid y=f(x)\text{ for some }x\in\Dom(f)\}=\{f(x)\mid x\in\Dom(f)\}. \]
+\end{definitions}
+
+As a simple example:
+
+\begin{problem}{c01-09}
+Find the domain and range of the function $f(x)=\dfrac{1}{\sqrt{x^2-1}}$.
+\end{problem}
+\begin{solution}{c01-09}
+There are two conditions on the domain of $f$. First, since we can only take the square root of a nonnegative number, we must have $x^2-1\ge0$. But we also cannot have a denominator equal to zero, so we must have $x^2-1>0$. This means that $x^2>1$, so $x>1$ or $x<-1$. Thus, the domain is $(-\infty,-1)\cup(1,+\infty)$.
+
+Since the denominator can be any positive real number, the range is $(0,+\infty)$.\qedhere
+\end{solution}
+
+We can perform various operations on real-valued functions:
+\begin{itemize}
+\item We can add two functions $f$ and $g$:
+\[ (f+g)(x)=f(x)+g(x). \]
+Note that this is only valid at $x$ where both $f$ and $g$ are defined, so $\Dom(f+g)=\Dom(f)\cap\Dom(g)$. Similarly we can subtract, multiply, and divide:
+\[ (f-g)(x)=f(x)-g(x),\quad (fg)(x)=f(x)g(x),\quad (f/g)(x)=f(x)/g(x). \]
+All of these have the same domain as $f+g$, with the exception of $f/g$ that has the added restriction that $g(x)\ne0$.
+\item We can multiply a function $f$ by a constant $c\in\mathbb R$:
+\[ (cf)(x)=c\cdot f(x). \]
+It is clear that $\Dom(cf)=\Dom(f)$.
+\item We can compose two functions:
+\[ (f\circ g)(x)=f(g(x)). \]
+Note that, for $(f\circ g)(x)$ to be defined, we must have $x\in\Dom(g)$ and $g(x)\in\Dom(f)$. Notice also that the order of the functions is important: $f\circ g$ is in general not the same as $g\circ f$.
+\end{itemize}
+
+As we progress through the text we will see additional operations that we can perform on functions.
+
+Composition also gives us a new notion:
+
+\begin{definitions}
+Let $f$ be a real-valued function. A real-valued function $g$ is called an \textbf{inverse} of $f$ if $f(g(x))=x$ for all $x\in\Dom(g)$ and $g(f(x))=x$ for all $x\in\Dom(f)$. We denote this by $g=f^{-1}$.
+\end{definitions}
+
+Notice that if $g$ is an inverse of $f$, then $f$ is also an inverse of $g$, by the symmetry of the definition. Further, since $f$ and $g$ essentially “undo” each other, the result of the next problem should make sense:
+
+\begin{problem}{c01-10}
+Show that if $g$ is an inverse of $f$, then $\Dom(f)=\Rng(g)$ and $\Dom(g)=\Rng(f)$.
+\end{problem}
+\begin{solution}{c01-10}
+Since $g(f(x))=x$ for all $x\in\Dom(f)$, we see that $x\in\Dom(f)$ implies that $x\in\Rng(g)$. So $\Dom(f)\subseteq\Rng(g)$. On the other hand, if $y\in\Rng(g)$, then $y=g(x)$ for some $x\in\Dom(g)$, and thus $f(y)=f(g(x))=x$. In particular, $y\in\Dom(f)$, so $\Rng(g)\subseteq\Dom(f)$. Combining these two subset inclusions gives us $\Dom(f)=\Rng(g)$.
+
+By the symmetry of the definition of inverse, we also have that $f$ is an inverse of $g$, and thus the previous argument shows that $\Dom(g)=\Rng(f)$.\qedhere
+\end{solution}
+
+The next problem shows that we can refer to “the” inverse of $f$ rather than “an” inverse of $f$:
+
+\begin{problem}{c01-11}
+Show that if $f^{-1}$ exists, then it is unique; that is, show that if $g$ and $h$ are both inverses of $f$, then $g=h$.
+\end{problem}
+\begin{solution}{c01-11}
+By Problem~\ref{prob:c01-10}, we know that $\Dom(g)=\Rng(f)=\Dom(h)$. Let $x$ be an element in the shared domain of $g$ and $h$; we will show that $g(x)=h(x)$. Since $x\in\Rng(f)$, there is some $y\in\Dom(f)$ such that $f(y)=x$. But then
+\[ g(x)=g(f(y))=y=h(f(y))=h(x). \]
+So $g(x)=h(x)$ for all $x$ in their (shared) domain, and thus the functions are equal.\qedhere
+\end{solution}
+
+There are a couple more definitions regarding functions that will be useful for us to have later on. In particular, it’s useful to have a way to describe what happens to a set when we apply a function at each point in the set, and it’s useful to describe all the points that get mapped to a certain set.
+
+\begin{definitions}
+Let $f$ be a function and $A\subseteq\Dom(f)$. The \textbf{image} of $A$ under $f$, denoted $f(A)$, is
+\[ f(A)=\{y\in\Cod(f)\mid y=f(x)\text{ for some }x\in A\}. \]
+Let $B\subseteq\Cod(f)$. The \textbf{preimage} of $B$ under $f$, denoted $f^{-1}(B)$, is
+\[ f^{-1}(B)=\{x\in\Dom(f)\mid f(x)\in B\}. \]
+\end{definitions}
+
+Informally, the image of $A$ is the set where $A$ “gets sent to,” and the preimage of $B$ is the set “that gets sent to” $B$. Notice that, by definition, $f(\Dom(f))=\Rng(f)$ and $f^{-1}(\Rng(f))=\Dom(f)$.
+
+\begin{warning}
+Note that $f^{-1}$ has two different but related meanings. If $f$ has an inverse, and $x\in\Rng(f)$, then $f^{-1}(x)$ denotes the image of $x$ under the inverse function of $f$. On the other hand, if $B\subseteq\Cod(f)$, then $f^{-1}(B)$ denotes the preimage of $B$ under $f$; we do not require that $f$ have an inverse in order to define $f^{-1}(B)$. In the former, $x$ is a number, whereas in the latter, $B$ is a subset.
+\end{warning}
+
+Here is an example of this notation:
+
+\begin{problem}{c01-12}
+Let $f(x)=x^2-3$.
+\begin{problemparts}
+\item Find $f((0,3))$ and $f([0,3])$.
+\item Find $f^{-1}((1,2))$.
+\item Find $f^{-1}((-5,-4))$.
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-12}
+\leavevmode
+\begin{problemparts}
+\item Note that $f(0)=-3$ and $f(3)=6$. Furthermore, we see that $f$ is “continuously” increasing from $-3$ to 6 as we increase $x$ from 0 to 3. Thus we should have that $f((0,3))=(-3,6)$ and $f([0,3])=[-3,6]$. We have somewhat cheated a little here: the word “continuously” is not well-defined, and is certainly not rigorous. But if you glance ahead a little bit, you’ll see that this is the topic of the next chapter.
+\item If $x^2-3=1$, then $x^2=4$, so $x=\pm2$. Also, if $x^2-3=2$, then $x^2=5$, so $x=\pm\sqrt5$. Thus,
+\[ f^{-1}((1,2))=(-\sqrt5,-2)\cup(2,\sqrt5). \]
+This shows that the preimage of an interval, even using a “nice” function like $x^2-3$, does not necessarily have to be an interval.
+\item There is no value of $x$ such that $-5<f(x)<-4$, since $f(x)\ge-3$ for all $x\in\mathbb R$. Hence $f^{-1}((-5,-4))=\varnothing$. More generally, if $B$ contains no values in $\Rng(f)$, then $f^{-1}(B)=\varnothing$.\qedhere
+\end{problemparts}
+\end{solution}
+
+Images and preimages are not necessarily inverse operations, despite their suggestive notation. The next problem is trickier than it looks:
+
+\begin{problem}{c01-13}
+\begin{problemparts}
+\item Let $f$ be a function and $A\subset\Dom(f)$. What is the relationship between $A$ and $f^{-1}(f(A))$?
+\item Let $f$ be a function and $B\subset\Cod(f)$. What is the relationship between $B$ and $f(f^{-1}(B))$?
+\item Let $f$ be a function and $B\subset\Rng(f)$. What is the relationship between $B$ and $f(f^{-1}(B))$?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c01-13}
+\leavevmode
+\begin{problemparts}
+\item If $x\in A$, then by definition $f(x)\in f(A)$. And since $x$ is an element that gets mapped into $f(A)$, we have $x\in f^{-1}(f(A))$. This means that $A\subseteq f^{-1}(f(A))$, since every element of $A$ is also an element of $f^{-1}(f(A))$.
+
+However, if we try to reverse this argument, it doesn’t work. Indeed, consider the example $f(x)=x^2$ and $A=[0,2]$. Then $f(A)=f([0,2])=[0,4]$, and $f^{-1}(f(A))=f^{-1}([0,4])=[-2,2]$, which is strictly larger than the original set $A$. Thus, all we can say is that $A\subseteq f^{-1}(f(A))$.
+\item If $y\in f(f^{-1}(B))$, then by definition there is some $x\in f^{-1}(B)$ such that $f(x)=y$. But, again by definition, $x\in f^{-1}(B)$ means that $f(x)\in B$, and since $y=f(x)$ this means $y\in B$. Hence, every element in $f(f^{-1}(B))$ is also in $B$, and thus $f(f^{-1}(B))\subseteq B$. As in part (a), the converse is not true: for example, take $f(x)=x^2$ and $B=[-4,4]$. Then $f^{-1}(B)=[-2,2]$ and $f(f^{-1}(B))=f([-2,2])=[0,4]\subset B$. Thus all we can say is $f(f^{-1}(B))\subseteq B$.
+\item The reason that the converse fails in part (b) is that $B$ might contain elements that are not in the range of $f$. But if $B\subseteq\Rng(f)$, then every element $y\in B$ satisfies $y=f(x)$ for some $x\in\Dom(f)$. Then we have $x\in f^{-1}(B)$, and thus $y=f(x)\in f(f^{-1}(B))$. This proves that $B\subseteq f(f^{-1}(B))$, and this combined with part (b) gives us $B=f(f^{-1}(B))$.\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{warning}
+Images and preimages often behave in “unintuitive” ways. Be careful when working with them!
+\end{warning}
+
+\Exercises
+\begin{exercise}
+Find the domain of $f(x)=\dfrac{x-2}{\sqrt{x^2-7x+12}}$.
+\end{exercise}
+\begin{exercise}
+Find the domain and range of $f(x)=|2x-3|+5$.
+\end{exercise}
+\begin{exercise}
+Can a function have domain $\varnothing$? Can a function have range $\varnothing$? Explain your answers. \CalculusHints{229}
+\end{exercise}
+\begin{exercise}
+Show that if $A\subseteq B$ and $f$ is a function whose domain includes $B$, then $f(A)\subseteq f(B)$. If $A$ is a proper subset, that is if $A\subset B$, must we have $f(A)\subset f(B)$?
+\end{exercise}
+\begin{exercise}*
+If $f$ is a function with inverse $f^{-1}$, and $y\in\Rng(f)$, what is the relationship between $f^{-1}(y)$ and $f^{-1}(\{y\})$? \CalculusHints{103}
+\end{exercise}

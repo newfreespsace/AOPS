@@ -1,0 +1,10 @@
+% 原书 PDF 第 4、14 页。无刻度的三个完整正弦周期。
+\newcommand\CalculusSineBanner{%
+  \AlgebraFitPlot{.87\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=.67cm,y=1.27cm]
+      \draw[algebra axis,->] ({-3*pi-.15},0) -- ({3*pi+.27},0);
+      \draw[algebra axis,->] (0,-.96) -- (0,1.03);
+      \draw plot[domain=-3*pi:3*pi,samples=150] (\x,{sin(\x r)});
+    \end{tikzpicture}%
+  }%
+}

@@ -1,3 +1,298 @@
-% 13.2 Introduction to Logarithms
-% 在下一行填写本节内容。题目和练习的写法见 README.md。
+% 原书第 416--423 页（PDF 第 435--442 页）。
+底数大于 1 的指数函数单调递增。这个事实除了能帮助我们解方程，还揭示了这类函数的一个重要性质。
 
+\Problems
+\begin{problem}{logs-04}
+设 $f(x)=a^x$，其中 $a$ 为常数，且 $a>1$。证明 $f(x)$ 存在反函数。（如果你不记得什么是反函数，请阅读第 2.4 节，再回来尝试这道题。）
+\end{problem}
+\begin{problem}{logs-05}
+设 $g(x)=2^x$。求 $g^{-1}(32)$。
+\end{problem}
+
+\begin{solution}{logs-04}[{设 $f(x)=a^x$，其中 $a$ 为常数，且 $a>1$。证明 $f(x)$ 存在反函数。}]
+如果一个函数的任意两个不同输入都不会得到相同的输出，那么它就有反函数。因为 $f$ 递增，所以若 $x_1>x_2$，就有 $f(x_1)>f(x_2)$。换句话说，如果 $f$ 的两个输入不相等，它们对应的输出也不可能相等。因此，$f$ 必有反函数。\qedhere
+\end{solution}
+\begin{solution}{logs-05}
+前一题告诉我们，$g$ 有反函数。$g^{-1}(32)$ 的值，就是使 $g(x)=32$ 的输入。因此，我们要找的是使 $2^x=32$ 的 $x$。换句话说，$g^{-1}(32)$ 就是 2 的多少次幂等于 32 的那个指数。因为 $32=2^5$，所以 $g^{-1}(32)=5$。\qedhere
+\end{solution}
+
+指数函数的反函数非常常见，有一个专门的名称，叫作\textbf{对数函数}。为了对对数有个初步认识，我们来看一个具体的指数函数及其反函数。我们用
+\[
+  x=\log_2 32
+\]
+表示 2 的 $x$ 次幂等于 32。换句话说，下面两个方程等价：
+\[
+  x=\log_2 32\qquad\text{和}\qquad 2^x=32.
+\]
+由于 $2^5=32$，所以
+\[
+  \log_2 32=5.
+\]
+使用这个记号，就可以把 $f(x)=2^x$ 的反函数写成 $f^{-1}(x)=\log_2 x$。
+
+就像 2 是 $2^5$ 的底数一样，2 也是对数 $\log_2 32$ 的\textbf{底数}。对数的底数必须是正数，且不能等于 1。在 $\log_2 32$ 中，32 有时称为这个对数的\textbf{真数}。$\log_2 32=5$ 读作“以 2 为底 32 的对数等于 5”，意思是“把 2 提到 5 次幂就得到 32”。
+
+接下来我们会看到，理解对数，很大程度上要靠熟练地在对数形式 $\log_a b=c$ 和指数形式 $a^c=b$ 之间转换。
+
+\begin{important}
+若 $a>0$、$b>0$ 且 $a\ne1$，则
+\[
+  \log_a b=c\qquad\text{和}\qquad a^c=b
+\]
+等价。
+\end{important}
+
+在本书中，我们只对正底数定义对数，并且排除 1。（要弄清为什么排除 1，试着想一想 $\log_1 1$ 等于多少。对任意实数 $y$ 都有 $1^y=1$，所以 $\log_1 x$ 不能成为函数。）我们还把每个对数函数的定义域和值域都限制在实数范围内。
+
+\Problems
+\begin{problem}{logs-06}
+求下列各式的值：
+\begin{multicols}{2}
+\begin{problemparts}
+\item $\log_2 4$
+\item $\log_2 8$
+\item $\log_2 16$
+\item $\log_a a^p$，其中 $a>0$ 且 $a\ne1$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+\begin{problem}{logs-07}
+\begin{problemparts}
+\item 求 $f(x)=2^x$ 的定义域和值域。
+\item 求 $g(x)=\log_2 x$ 的定义域和值域。
+\item 在同一个直角坐标系中画出 $f$ 和 $g$ 的图像。
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-08}
+若 $\log_5 a=\log_5 b$，是否一定有 $a=b$？
+\end{problem}
+\begin{problem}{logs-09}
+解下列不等式：
+\begin{problemparts}
+\item $\log_4(2x-3)>2$
+\item $\log_{1/5}x>3$
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-10}
+\begin{problemparts}
+\item 求 $h(x)=\log_{1/2}x$ 的定义域。
+\item 求 $g(x)=\log_{1/2}(\log_5 x)$ 的定义域。
+\item 求 $f(x)=\log_{1/2}(\log_5(\log_{1/3}x))$ 的定义域。
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-11}
+设 $x=\log_4 128$。
+\begin{problemparts}
+\item 求 $4^x$ 的值。
+\item 求 $2^x$ 的值。
+\item 求 $x$。
+\end{problemparts}
+\end{problem}
+\begin{problem}{logs-12}
+求下列各式的值：
+\begin{multicols}{3}
+\begin{problemparts}
+\item $\log_{16}8$
+\item $\log_{3/2}4/9$
+\item $\log_{3\sqrt3}243$
+\end{problemparts}
+\end{multicols}
+\end{problem}
+\begin{problem}{logs-13}
+设 $a$ 和 $b$ 为常数，且 $f(x)=ax^b$，$f(3)=14$，$f(27)=686$。求 $a$ 和 $b$。
+\end{problem}
+\begin{problem}{logs-14}
+有多少个正整数有序数对 $(x,y)$ 同时满足 $y\le5-x$ 和 $y\ge\log_2 x$？
+\end{problem}
+
+我们先练习计算几个简单的对数。
+
+\begin{solution}{logs-06}
+\begin{problemparts}
+\item 因为 $2^2=4$，所以 $\log_2 4=\log_2 2^2=2$。
+\item 因为 $2^3=8$，所以 $\log_2 8=\log_2 2^3=3$。
+\item 因为 $2^4=16$，所以 $\log_2 16=\log_2 2^4=4$。
+\item 将 $a$ 提到 $p$ 次幂得到 $a^p$，所以 $\log_a a^p=p$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{important}
+若 $a>0$ 且 $a\ne1$，则
+\[
+  \log_a a^p=p.
+\]
+\end{important}
+
+要进一步了解一个新函数，可以求它的定义域和值域，再画出它的图像。
+
+\begin{solution}{logs-07}
+\begin{problemparts}
+\item 2 可以取任意实数次幂，所以 $f(x)=2^x$ 的定义域是全体实数。2 的任何次幂都为正，所以 $2^x$ 的值域里没有非正数。只要选取足够小的负数 $x$，就能让 $2^x$ 取任意接近 0 的正值。例如，当 $x=-20$ 时，$2^x=2^{-20}=1/2^{20}\approx0.000000954$。这已经相当小了。想象一下 $x=-200$ 时 $2^x$ 有多小。因此，$f$ 的值域是全体正实数。
+
+\item 因为 $g(x)=\log_2 x$ 是 $f(x)$ 的反函数，所以 $g$ 的定义域是 $f$ 的值域，$g$ 的值域是 $f$ 的定义域。因此，$g$ 的定义域是全体正实数，值域是全体实数。也可以从 $\log_2 x$ 的含义看出这一点，它等于使 2 的这个次幂等于 $x$ 的指数。因为 2 可以取任意实数次幂，所以值域是全体实数。同样，$\log_2 x$ 的定义域由所有可写成 2 的某个次幂的数组成。正如刚刚讨论的，所有正实数都可以表示为 2 的某个次幂。所以 $g$ 的定义域是全体正实数。
+
+\item \LogSideBySide{.30\linewidth}{
+选取几个 $x$ 值，就可以画出右侧的 $y=2^x$ 和 $y=\log_2 x$。注意，两幅图像关于直线 $y=x$ 对称。这正是意料之中的，因为 $f(x)=2^x$ 和 $g(x)=\log_2 x$ 互为反函数。
+}{\AlgebraFitPlot{\linewidth}{\LogInversePlot}}
+\end{problemparts}
+\end{solution}
+\begin{solution}{logs-08}
+设两个对数都等于 $x$。由 $x=\log_5 a$ 可知 $5^x=a$。同样，由 $x=\log_5 b$ 可知 $5^x=b$。因此 $a=5^x=b$。\qedhere
+\end{solution}
+\begin{solution}{logs-09}
+\begin{problemparts}
+\item 如果 $\log_4(2x-3)$ 大于 2，那么 $2x-3$ 等于 4 的某个大于 2 的次幂。因为函数 $4^y$ 递增，所以将 4 提到任意大于 2 的次幂，结果都大于 $4^2$。因此 $2x-3>4^2$。解这个不等式，得到 $x>19/2$。
+
+也可以沿用问题 13.8 的解法。先用一个变量表示对数，令 $y=\log_4(2x-3)$。写成指数形式，得 $4^y=2x-3$。因为 $y>2$，所以 $4^y>16$。因此 $2x-3>16$，仍得 $x>19/2$。
+
+\item 在 (a) 中，我们把 $\log_4(2x-3)>2$ 改写为 $2x-3>4^2$。于是，我们可能会想到这样做：
+
+\begin{bogussolution}
+因为 $\log_{1/5}x>3$，所以 $x>(1/5)^3$，即 $x>1/125$。
+\end{bogussolution}
+
+乍看之下没问题。但我们来检验一下。如果解真的是 $x>1/125$，那么 $x=1$ 应该满足不等式。然而 $\log_{1/5}1=0$，显然不大于 3。我们哪里出了错？
+
+错误在于只顾把对数不等式改写成指数形式，却没有思考这个不等式的含义。
+
+\begin{warning}
+不要盲目进行代数变形。想清楚每一步，确保自己知道它为什么成立。
+\end{warning}
+
+如果 $\log_{1/5}x>3$，那么必须把 $1/5$ 提到某个大于 3 的次幂，才能得到 $x$。由于 $1/5$ 小于 1，将它提到大于 3 的次幂，得到的数比 $(1/5)^3$ 小。因此一定有 $x<(1/5)^3$，即 $x<1/125$。
+
+我们还没做完，检验一下就知道原因了。考虑把小于 $1/125$ 的数代入原不等式 $\log_{1/5}x>3$，就会发现 $x$ 为非正数时对数无定义，所以必须有 $x>0$。因此，不等式的完整解为 $0<x<1/125$。
+
+和 (a) 一样，也可以用变量表示对数。令 $y=\log_{1/5}x$，得 $(1/5)^y=x$，所给不等式为 $y>3$。由于 $1/5$ 介于 0 与 1 之间，所以 $(1/5)^y<(1/5)^3$，即 $x<(1/5)^3=1/125$。再结合对数的定义域要求 $x>0$，仍得 $0<x<1/125$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{logs-10}[{求 $f(x)=\log_{1/2}(\log_5(\log_{1/3}x))$ 的定义域。}]
+可以从以 $1/3$ 为底的对数入手，由内向外推，也可以从以 $1/2$ 为底的对数入手，由外向内推。这里我们由外向内推，你可以试着由内向外求解。
+
+令 $h(x)=\log_{1/2}x$，它的定义域是全体正数。再考察 $g(x)=\log_{1/2}(\log_5 x)$。已知 $\log_{1/5}x$ 的定义域是全体正数，因此要使 $\log_{1/2}(\log_5 x)$ 有定义，$\log_5 x$ 的输出就必须为正。$\log_5 x$ 的输出为正，当且仅当 $x$ 是 5 的某个正指数幂。因为 $5^0=1$，且 $5^y$ 是递增函数，所以大于 1 的实数都是 5 的正指数幂。因此，$g(x)=\log_{1/2}(\log_5 x)$ 的定义域是 $(1,+\infty)$。
+
+最后考察 $f(x)=\log_{1/2}(\log_5(\log_{1/3}x))$，即 $f(x)=g(\log_{1/3}x)$。已知 $g$ 的定义域是 $(1,+\infty)$，所以要能求出 $g(\log_{1/3}x)$，就必须把 $x$ 限制在满足 $\log_{1/3}x>1$ 的范围内。$\log_{1/3}x>1$ 表示把 $1/3$ 提到一个大于 1 的次幂才能得到 $x$。将 $1/3$ 提到大于 1 的次幂，得到的数小于 $(1/3)^1$，故 $x<\frac13$。所以 $f$ 的定义域为 $(0,1/3)$。
+
+可以这样检验答案：若 $0<x<\frac13$，则 $\log_{1/3}x>1$，所以 $\log_5(\log_{1/3}x)>0$。因为 $\log_5(\log_{1/3}x)$ 为正，我们可以取它以任意正数为底的对数。\qedhere
+\end{solution}
+{\small\textbf{译者注：}上文最后一句中的正底数仍需满足底数不等于 1。\par}
+
+现在我们对对数函数的性质有了初步认识，再来计算几个具体的对数。
+
+\begin{solution}{logs-11}[{计算 $\log_4 128$。}]
+令 $x=\log_4 128$。我们还不大熟悉怎样处理方程中的对数，所以先把方程转化成指数形式：
+\[
+  4^x=128.
+\]
+这个方程我们会解。把 4 和 128 都写成以 2 为底的幂，得 $(2^2)^x=2^7$，即 $2^{2x}=2^7$。两边底数相同，所以指数必相同。因此 $2x=7$，得 $x=7/2$。\qedhere
+\end{solution}
+\begin{concept}
+求对数的值时，常常可以先令对数等于 $x$，再把得到的方程写成指数形式。
+\end{concept}
+
+这样处理后，就可以沿用解指数方程的办法，把题中的常数写成同底数的幂。原来的对数题也可以一开始就这样处理，从而得到
+\[
+  \log_4 128=\log_{2^2}2^7.
+\]
+现在不难看出，必须把 $2^2$ 提到 $7/2$ 次幂才会得到 $2^7$，所以 $\log_4 128=\log_{2^2}2^7=7/2$。
+
+\begin{concept}
+把 $a$ 和 $b$ 表示为同底数的幂，往往能简化 $\log_a b$ 的计算。
+\end{concept}
+
+再来做几道练习。
+
+\begin{solution}{logs-12}
+\begin{problemparts}
+\item 令 $x=\log_{16}8$，于是 $16^x=8$。将常数写成同底数的幂，得 $(2^4)^x=2^3$，即 $2^{4x}=2^3$。因此 $4x=3$，得 $x=3/4$。
+
+也可以直接注意到 $\log_{16}8=\log_{2^4}2^3$，而 $2^4$ 要提到 $3/4$ 次幂才能得到 $2^3$，所以 $\log_{16}8=3/4$。
+
+\item 令 $x=\log_{3/2}4/9$，则 $(3/2)^x=4/9=(2/3)^2=(3/2)^{-2}$。因此 $x=-2$。
+
+\item 令 $x=\log_{3\sqrt3}243$，则 $(3\sqrt3)^x=243$。因为 $3\sqrt3=3\cdot3^{1/2}=3^{3/2}$，且 $243=3^5$，所以方程为 $3^{3x/2}=3^5$。因此 $3x/2=5$，得 $x=10/3$。\qedhere
+\end{problemparts}
+\end{solution}
+
+\begin{solution}{logs-13}
+由 $f(3)=14$ 和 $f(27)=686$，得到方程组
+\[
+  \begin{cases}a\cdot3^b=14,\\a\cdot27^b=686.\end{cases}
+\]
+用第二个方程除以第一个方程，消去 $a$，得到 $27^b/3^b=49$。左边两个底数都是 3 的幂，因此可把左边化简为 $27^b/3^b=(3^3)^b/3^b=3^{3b}/3^b=3^{2b}$，于是方程变成 $3^{2b}=49$。两边开平方，得 $3^b=\pm7$。$3^b=-7$ 不可能成立，所以只剩 $3^b=7$。接下来呢？这只告诉我们 3 的 $b$ 次幂是 7。不借助计算器或计算机，我们无法算出这个指数，但可以把它写成对数 $b=\log_3 7$。
+
+因为 $3^b=7$，把它代入上面的方程 $a\cdot3^b=14$，便得 $a=14/3^b=2$。\qedhere
+\end{solution}
+
+\begin{solution}{logs-14}[{有多少个正整数数对 $(x,y)$ 同时满足 $y\le5-x$ 和 $y\ge\log_2 x$？}]
+\emph{解法一：分类讨论。} 满足 $y\le5-x$ 的正整数数对并不多，因为当 $x\ge5$ 时，没有正整数 $y$ 满足 $y\le5-x$。因此，只需依次考察 $x=1$、2、3、4。
+
+当 $x=1$ 时，有 $y\le4$ 且 $y\ge\log_2 1=0$，因此 $y$ 为正整数的解有 4 个，分别为 $(x,y)=(1,1)$、$(1,2)$、$(1,3)$、$(1,4)$。
+
+当 $x=2$ 时，不等式为 $y\le3$ 和 $y\ge1$，因此有 3 个解，分别为 $(x,y)=(2,1)$、$(2,2)$、$(2,3)$。
+
+当 $x=3$ 时，不等式为 $y\le2$ 和 $y\ge\log_2 3$。因为 $2^1=2$、$2^2=4$，所以必须把 2 提到介于 1 和 2 之间的次幂才能得到 3。于是 $2>\log_2 3$，即 $(x,y)=(3,2)$ 同时满足两个不等式。此时有 1 个解。
+
+当 $x=4$ 时，不等式为 $y\le1$ 和 $y\ge2$，此时无解。
+
+这样一共有 $4+3+1=8$ 个解。
+
+\begin{concept}
+并非每道题都有简洁的解法。有时需要分几种情况才能求出答案。
+\end{concept}
+
+\LogSideBySide{.29\linewidth}{
+\emph{解法二：画图。} 把两个不等式表示在右图中。$y\le5-x$ 所表示的区域由图中的斜线和直线下方的区域组成。$y\ge\log_2 x$ 所表示的区域由 $y=\log_2 x$ 的图像及其上方的阴影区域组成。同时满足两个不等式的点，位于深色阴影区域内，或位于 $y=5-x$ 和 $y=\log_2 x$ 的实线部分。
+}{\AlgebraFitPlot{\linewidth}{\LogLatticePlot}}
+可以看到，位于最深的阴影区或图中实线上的格点（坐标为整数的点），横纵坐标都为正的共有 8 个。图中以粗点标出了这些点。因此，同时满足这两个不等式的正整数有序数对共有 8 个。\qedhere
+\end{solution}
+
+第一种解法比第二种更严谨。图像能很好地引导我们找到答案，但不能充当证明。例如，上面 $y=\log_2 x$ 的图像看起来经过 $(2,1)$。要对答案完全有把握，不能单凭图像的外观来判断。我们应当检验 $(2,1)$ 是否满足方程 $y=\log_2 x$，以确认图像经过这一点。同样，$y=\log_2 x$ 的图像看起来从 $(3,1)$ 和 $(3,2)$ 之间穿过。图上虽然一目了然，分类讨论的解法却更充分地解释了原因。
+
+\begin{concept}
+处理不熟悉的方程或不等式时，画图往往有帮助。
+\end{concept}
+\begin{warning}
+图像很适合帮助我们对问题形成直观认识，但不应成为证明或严谨解答的关键依据。
+\end{warning}
+
+\Exercises
+\begin{exercise}
+求下列各式的值：
+\begin{multicols}{3}
+\begin{problemparts}
+\item $\log_4 256$
+\item $\log_3\frac19$
+\item $\log_{125}5$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+求下列各式的值：
+\begin{multicols}{3}
+\begin{problemparts}
+\item $\log_{125}25$
+\item $\log_{2\sqrt2}16$
+\item $\log_{1/3}9$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}
+解方程 $3\cdot2^x-9=14$。
+\end{exercise}
+\begin{exercise}
+解方程 $\log_2(x^2-2x-7)=3$。
+\end{exercise}
+\begin{exercise}
+求下列各函数的定义域和值域：
+\begin{multicols}{2}
+\begin{problemparts}
+\item $f(x)=\log_{1/5}x$
+\item $g(x)=\log_6(\log_{1/5}x)$
+\end{problemparts}
+\end{multicols}
+\end{exercise}
+\begin{exercise}*
+设 $f(x)=\log_3(x-1)$，$g(x)=\sqrt{\frac{x}{x-1}}$。求 $g(f(x))$ 的定义域。\mbox{\textbf{提示：}68}
+\end{exercise}
