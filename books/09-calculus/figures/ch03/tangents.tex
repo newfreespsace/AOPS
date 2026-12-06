@@ -1,0 +1,116 @@
+% 印刷第 56–60、64 页（原书 PDF 第 71–75、78 页）。
+\newcommand\CalculusOpenerCurve[1]{.45*(#1-1.4)^3-.23*(#1-1.4)+1.87}
+\newcommand\CalculusDerivativeOpener{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=1cm,y=.92cm]
+      \CalculusAxes{-.44}{3.4}{-.22}{3.68}
+      \draw plot[domain=-.4:2.98,samples=61] (\x,{\CalculusOpenerCurve{\x}});
+      \draw (1.72,{2.21595+1.4035*(1.72-2.5)}) -- (3.1,{2.21595+1.4035*(3.1-2.5)});
+      \fill (2.5,{\CalculusOpenerCurve{2.5}}) circle (1.3pt)
+        node[above left] {$(a,f(a))$};
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusAreaOpener{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=1cm,y=.92cm]
+      \fill[AlgebraTeal!19] (.95,0) --
+        plot[domain=.95:2.69,samples=45] (\x,{\CalculusOpenerCurve{\x}}) -- (2.69,0) -- cycle;
+      \CalculusAxes{-.44}{3.4}{-.22}{3.68}
+      \draw plot[domain=-.4:2.98,samples=61] (\x,{\CalculusOpenerCurve{\x}});
+      \foreach \position/\point in {.95/a,2.69/b} {
+        \draw (\position,{\CalculusOpenerCurve{\position}}) -- (\position,0) node[below] {$\point$};
+      }
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusCircleTangent{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot]
+      \draw (0,0) circle (1);
+      \node[above left] at (130:1) {$C$};
+      \draw (36:1) ++(126:.8) -- ++(306:1.6) node[right] {$\ell$};
+      \fill (36:1) circle (1.3pt) node[right] {$P$};
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusParabolaTangent{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=.88cm,y=.85cm]
+      \CalculusAxes{-2.06}{2.26}{-.98}{4.64}
+      \draw plot[domain=-1.98:1.98,samples=61] (\x,{\x*\x});
+      \draw (0,-1) -- (1.98,2.96);
+      \fill (1,1) circle (1.3pt) node[right] {$(1,1)$};
+      \node[left] at (1.9,3.78) {$y=x^2$};
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusCubicCrossings{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=.94cm,y=.48cm]
+      \CalculusAxes{-.78}{3.3}{-.7}{5.9}
+      \draw[AlgebraDark] plot[domain=-.72:1.57,samples=61] (\x,{(\x)^3+\x});
+      \foreach \slope in {-.52,0,1.1,1.7} {
+        \draw (-.67,{2-1.67*\slope}) -- (2.15,{2+1.15*\slope});
+      }
+      \fill (1,2) circle (1.3pt);
+      \draw (1.05,1.87) -- (1.31,.94) node[below right,inner sep=1pt] {$(1,2)$};
+      \node[right] at (1.62,4.25) {$y=x^3+x$};
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusCubicTangent{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=.54cm,y=.31cm]
+      \CalculusAxes{-3.7}{2.25}{-13}{5.7}
+      \draw plot[domain=-2.22:1.52,samples=61] (\x,{(\x)^3+\x});
+      \draw (-2.49,-11.96) -- (1.65,4.6);
+      \fill (1,2) circle (1.3pt) node[right] {$(1,2)$};
+      \fill (-2,-10) circle (1.3pt) node[left,inner sep=1pt] {$(-2,-10)$};
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusSecantCurve[1]{.66+.41*(#1+.4)^2}
+\newcommand\CalculusSecantLine[1]{%
+  \pgfmathsetmacro{\secantSlope}{.41*(1.37+#1+.8)}%
+  \draw (0,{\CalculusSecantCurve{1.37}-1.37*\secantSlope}) --
+    (3.09,{\CalculusSecantCurve{1.37}+(3.09-1.37)*\secantSlope});
+  \draw plot[domain=-.34:3.09,samples=50] (\x,{\CalculusSecantCurve{\x}});
+  \fill (1.37,{\CalculusSecantCurve{1.37}}) circle (1.3pt) node[below right] {$P$};
+  \fill (#1,{\CalculusSecantCurve{#1}}) circle (1.3pt) node[below right] {$Q$};
+}
+\newcommand\CalculusSecantSequence{%
+  \foreach \endpoint in {2.76,2.19,1.81}{%
+    \begin{minipage}[c]{.31\linewidth}
+      \centering
+      \AlgebraFitPlot{\linewidth}{%
+        \begin{tikzpicture}[algebra plot,x=.95cm,y=.71cm]
+          \CalculusAxes{-.33}{3.45}{-.44}{5.83}
+          \CalculusSecantLine{\endpoint}
+        \end{tikzpicture}%
+      }%
+    \end{minipage}\hspace{.014\linewidth}%
+  }%
+}
+\newcommand\CalculusSecantTriangle[3]{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=.92cm,y=.73cm]
+      \CalculusAxes{-.32}{3.9}{-.37}{5.83}
+      \CalculusSecantLine{2.63}
+      \draw (1.37,{\CalculusSecantCurve{1.37}}) --
+        node[above] {$#2$} (2.63,{\CalculusSecantCurve{1.37}}) --
+        node[right] {$#3$} (2.63,{\CalculusSecantCurve{2.63}});
+      \node[above left,inner sep=1.5pt] at (1.37,{\CalculusSecantCurve{1.37}}) {$(a,f(a))$};
+      \node[above left,inner sep=1.5pt] at (2.63,{\CalculusSecantCurve{2.63}}) {$#1$};
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusCubeRoot{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=.55cm,y=.81cm]
+      \CalculusAxes{-3.5}{4.04}{-1.82}{1.94}
+      \draw plot[domain=-1.5:1.5,samples=65] ({(\x)^3},\x);
+      \node[below] at (3.13,1.38) {$y=\sqrt[3]{x}$};
+    \end{tikzpicture}%
+  }%
+}

@@ -1,0 +1,342 @@
+% 原书印刷第 65–72 页（PDF 第 79–81、84–88 页，第 82–83 页为重复扫描）。
+本节开始探究导数的一些基本代数性质。我们要整理常见函数（如多项式函数、三角函数和指数函数）的导数，再建立一套代数法则，用来计算更复杂的函数的导数。希望学完本章时，你会发现求导已经成了一件很熟练的事。
+
+从导数的一条基本代数性质开始。
+
+\begin{problem}{c03-09}
+设 $f$ 和 $g$ 都可导。证明 $(f+g)'=f'+g'$。
+\end{problem}
+\begin{solution}{c03-09}
+极限具有这条性质，而导数是用极限定义的，因而导数也有这条性质并不奇怪。直接运用相应的极限运算法则即可证明：
+\begin{align*}
+(f+g)'(x)&=\lim_{h\to0}\frac{(f+g)(x+h)-(f+g)(x)}h\\
+&=\lim_{h\to0}\frac{f(x+h)+g(x+h)-f(x)-g(x)}h\\
+&=\lim_{h\to0}\left(\frac{f(x+h)-f(x)}h+\frac{g(x+h)-g(x)}h\right)\\
+&=\lim_{h\to0}\left(\frac{f(x+h)-f(x)}h\right)
++\lim_{h\to0}\left(\frac{g(x+h)-g(x)}h\right)\\
+&=f'(x)+g'(x).\qedhere
+\end{align*}
+\end{solution}
+
+下面的结论也成立。
+
+\begin{important}
+设 $f$ 是可导函数，$c\in\mathbb R$，则 $(cf)'=c(f')$。
+\end{important}
+
+证明与问题~\ref{prob:c03-09} 的解答很相似，细节留作练习。
+
+\begin{concept}
+前面的结果表明，求导是\textbf{线性的}。函数和的导数等于各函数导数的和，常数因子也可以从求导运算中「提出来」。
+\end{concept}
+
+用极限定义求导有些繁琐。我们想整理一张常用导数表，就从几个简单的函数开始。
+
+\begin{problem}{c03-10}
+设 $f(x)=x^n$，其中 $n$ 是整数。求 $f'(x)$。
+\end{problem}
+\begin{solution}{c03-10}
+先看 $n$ 为正整数的情形。把 $x^n$ 代入导数的极限定义：
+\[
+f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h
+=\lim_{h\to0}\frac{(x+h)^n-x^n}h.
+\]
+用二项式定理展开分子中的 $(x+h)^n$：
+\[
+f'(x)=\lim_{h\to0}
+\frac{\bigl(x^n+\binom n1 x^{n-1}h+\binom n2 x^{n-2}h^2+\cdots+h^n\bigr)-x^n}h.
+\]
+接下来化简。注意，分子中的两项 $x^n$ 相消，剩下的每一项都至少含有一个因子 $h$，于是可以约去分母中的 $h$：
+\[
+f'(x)=\lim_{h\to0}\left(\binom n1 x^{n-1}+\binom n2 x^{n-2}h+\cdots+h^{n-1}\right).
+\]
+除了第一项，其余各项都含有因子 $h$，所以当 $h$ 趋近于 $0$ 时，这些项的极限都是 $0$。只剩下第一项，而 $\binom n1=n$，所以
+\[
+f'(x)=nx^{n-1}.
+\]
+用微分记法，这个结果可以写作
+\begin{important}
+若 $n$ 是正整数，则
+\[
+\frac{d}{dx}x^n=nx^{n-1}.
+\]
+\end{important}
+注意，当 $n=1$ 时，得到 $\dfrac d{dx}x=1$。从 $y=x$ 的图像来看，这完全说得通。图像就是一条斜率为 $1$ 的直线，所以它在任何一点的切线斜率都应为 $1$。
+
+当 $n=0$ 时，函数就是常值函数 $f(x)=x^0=1$。再次使用导数的极限定义：
+\begin{align*}
+f'(x)&=\lim_{h\to0}\frac{f(x+h)-f(x)}h\\
+&=\lim_{h\to0}\frac{1-1}h\\
+&=\lim_{h\to0}0=0.
+\end{align*}
+所以 $\dfrac{d}{dx}1=0$。这在图像上也说得通：$y=1$ 的图像是一条水平直线，处处斜率为 $0$。还要注意，这个函数在 $x\ne0$ 时也满足先前的公式：
+\[
+\frac{d}{dx}1=\frac{d}{dx}x^0=0x^{-1}=0.
+\]
+
+最后考虑函数 $f(x)=x^{-m}$，其中 $m$ 是正整数。我们仍然尝试用极限定义：
+\[
+f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h
+=\lim_{h\to0}\frac{\frac1{(x+h)^m}-\frac1{x^m}}h.
+\]
+把分子中的两个分式相减，得到
+\[
+f'(x)=\lim_{h\to0}\frac{\frac{x^m-(x+h)^m}{(x(x+h))^m}}h
+=\lim_{h\to0}\frac{x^m-(x+h)^m}{h(x(x+h))^m}.
+\]
+和刚才一样，用二项式定理展开分子，消去 $x^m$ 项，再把剩下各项除以 $h$。得到
+\[
+f'(x)=\lim_{h\to0}
+\frac{-\bigl(\binom m1 x^{m-1}+\binom m2 x^{m-2}h+\cdots+h^{m-1}\bigr)}
+{(x(x+h))^m}.
+\]
+现在代入 $h=0$，分子中除第一项外的各项都消失，分母变成 $x^{2m}$。所以
+\[
+f'(x)=\frac{-mx^{m-1}}{x^{2m}}=-\frac m{x^{m+1}}=-mx^{-m-1}.
+\]
+注意，这与正整数指数时得到的是同一个公式！\qedhere
+\end{solution}
+
+\begin{important}
+若 $n$ 是整数，则
+\[
+\frac{d}{dx}x^n=nx^{n-1}.
+\]
+可以这样记：「把指数移到前面当系数，再把原来的指数减去 $1$。」
+\end{important}
+
+现在把前两道题的结果结合起来，就能很快求出任意多项式函数的导数，甚至可以处理含负指数幂的「多项式」。
+
+\begin{problem}{c03-11}
+求下列函数的导数：
+\begin{problemparts}
+\item $f(x)=x^3-2x^2+6x-9$
+\item $f(x)=3x^{11}-5x^9+188x$
+\item $f(x)=\dfrac5{x^7}-\dfrac2x+3-8x^4$
+\item $f(x)=(2x+3)^3$
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-11}
+\begin{problemparts}
+\item 这一问写出所有步骤，看看每一步可以怎样做。
+\begin{align*}
+f'(x)&=(x^3-2x^2+6x-9)'\\
+&=(x^3)'+(-2x^2)'+(6x)'+(-9)' &&\text{（由问题~\ref{prob:c03-09}）}\\
+&=(x^3)'-2(x^2)'+6(x)'-9(1)' &&\text{（由问题~\ref{prob:c03-09} 后的重点框）}\\
+&=3x^2-2(2x)+6(1)-9(0) &&\text{（由问题~\ref{prob:c03-10}）}\\
+&=3x^2-4x+6.
+\end{align*}
+熟悉这个过程后，就可以直接写出：
+\[
+(x^3-2x^2+6x-9)'=3x^2-4x+6.
+\]
+\item 这次省略大部分中间步骤：
+\[
+(3x^{11}-5x^9+188x)'=3(11x^{10})-5(9x^8)+188(1)
+=33x^{10}-45x^8+188.
+\]
+\item 负指数也一样，仍然使用同一条法则。
+\[
+(5x^{-7}-2x^{-1}+3-8x^4)'=-35x^{-8}+2x^{-2}-32x^3.
+\]
+\begin{warning}
+一个常见错误是把本该减小的指数增大，尤其是指数为负数时。例如：
+\[
+(5x^{-7})'\ne-35x^{-6}.
+\]
+一定要把指数\emph{减去} $1$。本例中，指数从 $-7$ 变为 $-8$：
+\[
+(5x^{-7})'=-35x^{-8}.
+\]
+\end{warning}
+\item 小心！很容易误写成下面这样：
+\begin{bogussolution}
+\[
+\frac{d}{dx}(2x+3)^3=3(2x+3)^2.
+\]
+\end{bogussolution}
+我们还没有能直接对 $(2x+3)^3$ 这类式子求导的法则，目前只会对 $cx^n$ 这样的单项式求导。所以先用二项式定理把 $(2x+3)^3$ 展开成单项式的和：
+\[
+(2x+3)^3=(2x)^3+3(2x)^2(3)+3(2x)(3)^2+3^3=8x^3+36x^2+54x+27.
+\]
+现在就可以求导了：
+\[
+f'(x)=(8x^3+36x^2+54x+27)'=24x^2+72x+54.
+\]
+注意，它\emph{不等于} $3(2x+3)^2=3(4x^2+12x+9)=12x^2+36x+27$。导数恰好是 $3(2x+3)^2$ 的两倍。下一节将继续探究这个有趣的现象。\qedhere
+\end{problemparts}
+\end{solution}
+
+我们已经知道怎样求函数和的导数，以及函数的常数倍的导数。那么，怎样求两个函数的乘积的导数呢？
+
+\begin{problem}{c03-12}
+设 $f$ 和 $g$ 都是可导函数。用 $f$、$g$、$f'$ 和 $g'$ 表示 $(fg)'$。
+\end{problem}
+\begin{solution}{c03-12}
+许多人会脱口而出：
+\begin{bogussolution}
+\[
+(fg)'=(f')(g').
+\]
+\end{bogussolution}
+可惜，事情没那么简单。在绝大多数例子中，上面的「公式」都不成立。例如，设 $f(x)=x^2$，$g(x)=x^3$。那么 $(fg)'=(x^5)'=5x^4$，而 $(f')(g')=(x^2)'(x^3)'=(2x)(3x^2)=6x^3$，所以显然有 $(fg)'\ne(f')(g')$。
+
+那该怎么办呢？回到极限定义！
+\[
+(fg)'(x)=\lim_{h\to0}\frac{(fg)(x+h)-(fg)(x)}h
+=\lim_{h\to0}\frac{f(x+h)g(x+h)-f(x)g(x)}h.
+\]
+糟了，这个式子似乎没有什么简便的化简方法。
+
+我们得用一点代数技巧。为了让式子中出现与导数定义相似的项，可以在分子中添上两个仔细选好的式子：
+\begin{align*}
+(fg)'(x)&=\lim_{h\to0}\frac{f(x+h)g(x+h)-f(x)g(x)}h\\
+&=\lim_{h\to0}\frac{f(x+h)g(x+h)-f(x+h)g(x)+f(x+h)g(x)-f(x)g(x)}h.
+\end{align*}
+这样就容易把各项分组了：
+\begin{align*}
+(fg)'(x)&=\lim_{h\to0}\frac{f(x+h)g(x+h)-f(x+h)g(x)+f(x+h)g(x)-f(x)g(x)}h\\
+&=\lim_{h\to0}\left(\frac{f(x+h)(g(x+h)-g(x))}h
++\frac{g(x)(f(x+h)-f(x))}h\right).
+\end{align*}
+再把这个式子拆开，就更清楚了：
+\[
+(fg)'(x)=\lim_{h\to0}f(x+h)\frac{g(x+h)-g(x)}h
++\lim_{h\to0}g(x)\frac{f(x+h)-f(x)}h.
+\]
+现在可以看出，上面两个分式的极限正是 $f$ 和 $g$ 的导数！又因为 $\displaystyle\lim_{h\to0}f(x+h)=f(x)$（别忘了，$f$ 可导，所以它一定连续），所以
+\[
+(fg)'(x)=f(x)g'(x)+g(x)f'(x).\qedhere
+\]
+\end{solution}
+
+\begin{important}
+导数的\textbf{乘积法则}。若 $f$ 和 $g$ 都是可导函数，则
+\[
+(fg)'=f'g+fg'.
+\]
+\end{important}
+
+可以用刚才那个错误解法的例子快速检验这条法则。若 $f(x)=x^2$，$g(x)=x^3$，则 $(fg)(x)=x^5$，所以 $(fg)'(x)=5x^4$。用乘积法则也得到：
+\[
+(fg)'(x)=f'(x)g(x)+f(x)g'(x)=(2x)(x^3)+(x^2)(3x^2)=2x^4+3x^4=5x^4.
+\]
+
+商的导数也有一个类似的公式（可惜稍微复杂一点）。
+
+\begin{important}
+导数的\textbf{商法则}。若 $f$ 和 $g$ 都是可导函数，则
+\[
+\left(\frac fg\right)'=\frac{f'g-fg'}{g^2}.
+\]
+\end{important}
+
+这个公式的证明留作练习。
+
+继续补充我们的导数表。接下来是三角函数。
+
+\begin{problem}{c03-13}
+求 $\dfrac{d}{dx}(\sin x)$。
+\end{problem}
+\begin{solution}{c03-13}
+设 $f(x)=\sin x$。还是用极限定义：
+\[
+f'(x)=\lim_{h\to0}\frac{\sin(x+h)-\sin(x)}h.
+\]
+乍看之下，这个式子很难处理，不过可以用正弦的和角公式展开 $\sin(x+h)$，得到
+\[
+f'(x)=\lim_{h\to0}\frac{\sin x\cos h+\sin h\cos x-\sin x}h.
+\]
+提出 $\sin x$ 和 $\cos x$ 后，就更容易计算了：
+\[
+f'(x)=\sin x\left(\lim_{h\to0}\frac{\cos h-1}h\right)
++\cos x\left(\lim_{h\to0}\frac{\sin h}h\right).
+\]
+好在我们知道这些三角函数的极限。回顾问题~\ref{prob:c02-08}，有 $\displaystyle\lim_{h\to0}\frac{\sin h}h=1$。用类似的方法可以证明 $\displaystyle\lim_{h\to0}\frac{\cos h-1}h=0$（有兴趣的话，可以自己推导）。代入这两个结果，就有 $f'(x)=\cos x$。\qedhere
+\end{solution}
+
+类似的计算可以得到 $\dfrac{d}{dx}(\cos x)=-\sin x$。（注意负号！）这个计算留作练习。然后就能用乘积和商的求导法则来计算其他三角函数的导数。我们做一个例子。
+
+\begin{problem}{c03-14}
+求 $\dfrac{d}{dx}\tan x$。
+\end{problem}
+\begin{solution}{c03-14}
+只要把正切写成商，再应用商法则即可：
+\begin{align*}
+\frac{d}{dx}\tan x&=\frac{d}{dx}\left(\frac{\sin x}{\cos x}\right)\\
+&=\frac{(\sin x)'(\cos x)-(\sin x)(\cos x)'}{\cos^2x}\\
+&=\frac{\cos^2x+\sin^2x}{\cos^2x}\\
+&=\frac1{\cos^2x}=\sec^2x.\qedhere
+\end{align*}
+\end{solution}
+
+其余三角函数的导数也很容易求出：
+
+\begin{important}
+\begin{align*}
+\frac{d}{dx}(\sin x)&=\cos x &
+\frac{d}{dx}(\sec x)&=\sec x\tan x\\
+\frac{d}{dx}(\cos x)&=-\sin x &
+\frac{d}{dx}(\csc x)&=-\csc x\cot x\\
+\frac{d}{dx}(\tan x)&=\sec^2x &
+\frac{d}{dx}(\cot x)&=-\csc^2x
+\end{align*}
+\end{important}
+
+正割、余割和余切的导数留作练习。
+
+导数表上还要加上另外两类基本函数，即指数函数和对数函数。可惜我们还没有证明这两个求导公式所需的工具，现在只能先给出结果，等学到本书后面的内容时再证明。
+
+下面这个导数揭示了数 $e$ 之所以特殊的一个重要原因：
+\[
+\frac{d}{dx}e^x=e^x.
+\]
+也就是说，$e^x$ 的导数就是它本身！事实上，满足 $f'=f$ 的函数只有 $f(x)=ce^x$（其中 $c$ 是任意常数），不过这一点很难证明。第 9 章学习微分方程时，我们会再来看这个问题。
+
+以 $e$ 为底的指数函数导数很简洁，相应地，自然对数函数的导数也很简洁：
+\[
+\frac{d}{dx}(\log x)=\frac1x.
+\]
+事实上，自然对数的一种\emph{定义}办法，就是把它看成一个导数为 $1/x$ 的函数。（第 5 章会进一步讨论。）
+
+\begin{sidenote}
+从这段讨论可以看出微积分为什么不太好学。我们想引入 $\exp$ 和 $\log$ 之类的函数，因为它们能带来许多有趣的例子，可是我们又不得不先接受这些函数的一些性质，等学到后面才能给出严格证明。如果更严格一点，遇到每个结论都先证明，就得等到本书后面很远的地方才能谈 $\exp$、$\log$ 和三角函数。在现阶段，我们大体上只能使用多项式，也就没有多少有趣的题目和例子可研究了。所以，本书先把某些事实「规定」下来，等手头有了更多微积分工具，再回过头来仔细研究它们（具体是在第 5 章）。
+\end{sidenote}
+
+\Exercises
+\begin{exercise}
+证明对任意可导函数 $f$ 和实数 $c$，都有 $(cf)'=c(f')$。
+\end{exercise}
+\begin{exercise}
+求下列各式的导数：
+\begin{tasks}(4)
+\task $4x^3+3x-8-2x^{-2}$
+\task $(3x^2+2)^5$
+\task $(x^2+1)\sin x$
+\task $\cos2x$
+\task $e^{2x}$
+\task $(5\log x)(1+\tan x)$
+\task $\log x^3$
+\task $x^2e^x(\sec x)$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item 证明：设 $g$ 是可导函数，则
+\[
+\frac{d}{dx}\left(\frac1{g(x)}\right)=-\frac{g'(x)}{(g(x))^2}
+\]
+对任意满足 $g(x)\ne0$ 的 $x\in\Dom(g)$ 成立。
+\item 证明商法则：若 $f$ 和 $g$ 都是可导函数，且 $g(x)\ne0$，则
+\[
+\left(\frac fg\right)'(x)=\frac{g(x)f'(x)-f(x)g'(x)}{(g(x))^2}.
+\]
+\end{problemparts}
+\CalculusHints{276}
+\end{exercise}
+\begin{exercise}
+证明 $\dfrac{d}{dx}(\cos x)=-\sin x$。
+\end{exercise}
+\begin{exercise}
+利用正弦和余弦的导数以及乘积法则和商法则，求正割、余割和余切的导数。
+\end{exercise}

@@ -1,0 +1,60 @@
+% 原书印刷第 82–83 页（PDF 第 97–98 页），止于复习题前。
+下面汇总本章得到的求导法则和常用导数。你应当掌握以下各项，并练习到求导像做加法或乘法一样容易。
+
+\SummaryTopic{定义}
+\[
+f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h
+\]
+
+\SummaryTopic{线性}
+\begin{align*}
+(f+g)'(x)&=f'(x)+g'(x)\\
+(cf)'(x)&=cf'(x)
+\end{align*}
+
+\SummaryTopic{乘积法则}
+\[
+(fg)'(x)=f'(x)g(x)+f(x)g'(x)
+\]
+
+\SummaryTopic{商法则}
+\[
+\left(\frac fg\right)'(x)=\frac{f'(x)g(x)-f(x)g'(x)}{(g(x))^2}
+\]
+
+\SummaryTopic{反函数求导法则}
+\[
+(f^{-1})'(x)=\frac1{f'(f^{-1}(x))}
+\]
+
+\SummaryTopic{单项式}
+\[
+\frac{d}{dx}x^n=nx^{n-1}
+\]
+
+\SummaryTopic{三角函数}
+\begin{align*}
+\frac{d}{dx}(\sin x)&=\cos x &
+\frac{d}{dx}(\cos x)&=-\sin x\\
+\frac{d}{dx}(\tan x)&=\sec^2x &
+\frac{d}{dx}(\cot x)&=-\csc^2x\\
+\frac{d}{dx}(\sec x)&=\sec x\tan x &
+\frac{d}{dx}(\csc x)&=-\csc x\cot x
+\end{align*}
+
+\SummaryTopic{指数函数与自然对数}
+\[
+\frac{d}{dx}(e^x)=e^x
+\qquad
+\frac{d}{dx}(\log x)=\frac1x
+\]
+
+\SummaryTopic{链式法则}
+\[
+(g\circ f)'(x)=g'(f(x))f'(x)
+\]
+
+\textbf{拉格朗日中值定理}　若 $f$ 在 $[a,b]$ 上连续，在 $(a,b)$ 上可导，则存在 $c\in(a,b)$，使得
+\[
+f'(c)=\frac{f(b)-f(a)}{b-a}.
+\]

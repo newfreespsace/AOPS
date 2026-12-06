@@ -1,0 +1,342 @@
+% Printed pages 65–72 (source PDF pages 79–81 and 84–88; 82–83 are duplicate scans).
+In this section, we’ll start to explore some of the basic algebraic properties of the derivative. Our goal is to develop a catalog of derivatives of common functions (such as polynomials, trig functions, and exponentials), and a series of algebraic rules to compute derivatives of more complicated functions. Hopefully, by the end of this chapter, you’ll find that calculating derivatives is a very routine process.
+
+We’ll start with a basic algebraic property of the derivative:
+
+\begin{problem}{c03-09}
+Let $f$ and $g$ be differentiable functions. Show that $(f+g)'=f'+g'$.
+\end{problem}
+\begin{solution}{c03-09}
+This property is true for limits, and since the derivative is defined as a limit, we shouldn’t be too surprised that this property is true for derivatives as well. The proof is a straightforward application of the corresponding rules for limits:
+\begin{align*}
+(f+g)'(x)&=\lim_{h\to0}\frac{(f+g)(x+h)-(f+g)(x)}h\\
+&=\lim_{h\to0}\frac{f(x+h)+g(x+h)-f(x)-g(x)}h\\
+&=\lim_{h\to0}\left(\frac{f(x+h)-f(x)}h+\frac{g(x+h)-g(x)}h\right)\\
+&=\lim_{h\to0}\left(\frac{f(x+h)-f(x)}h\right)
++\lim_{h\to0}\left(\frac{g(x+h)-g(x)}h\right)\\
+&=f'(x)+g'(x).\qedhere
+\end{align*}
+\end{solution}
+
+It is also true that:
+
+\begin{important}
+Let $f$ be a differentiable function, and $c\in\mathbb R$. Then $(cf)'=c(f')$.
+\end{important}
+
+The proof is very similar to the solution to Problem~\ref{prob:c03-09}, and we will leave the details as an exercise.
+
+\begin{concept}
+The previous results mean that the derivative is \textbf{linear}. The derivative of a sum of functions is just the sum of the derivatives of the functions, and we can “factor out” a constant factor from a derivative.
+\end{concept}
+
+The limit definition of derivative is somewhat cumbersome to use. We’d like to build a catalog of common derivatives. So let’s start with some simple functions.
+
+\begin{problem}{c03-10}
+Let $f(x)=x^n$, where $n$ is an integer. Find $f'(x)$.
+\end{problem}
+\begin{solution}{c03-10}
+First, let’s look at the case where $n$ is a positive integer. We just plug $x^n$ into our limit definition of derivative:
+\[
+f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h
+=\lim_{h\to0}\frac{(x+h)^n-x^n}h.
+\]
+We can expand the $(x+h)^n$ term in the numerator using the Binomial Theorem:
+\[
+f'(x)=\lim_{h\to0}
+\frac{\bigl(x^n+\binom n1 x^{n-1}h+\binom n2 x^{n-2}h^2+\cdots+h^n\bigr)-x^n}h.
+\]
+Now we want to simplify. Notice that the $x^n$ terms cancel in the numerator. Then, every remaining term has at least one factor of $h$, so we can divide by the $h$ in the denominator:
+\[
+f'(x)=\lim_{h\to0}\left(\binom n1 x^{n-1}+\binom n2 x^{n-2}h+\cdots+h^{n-1}\right).
+\]
+Every term except for the first term has a factor of $h$, so when we take the limit as $h$ approaches 0, these terms are all 0. Thus we’re just left with the first term, and since $\binom n1=n$, we have
+\[
+f'(x)=nx^{n-1}.
+\]
+We’ll state this result using differential notation:
+\begin{important}
+If $n$ is a positive integer, then
+\[
+\frac{d}{dx}x^n=nx^{n-1}.
+\]
+\end{important}
+Notice that when $n=1$, we get $\dfrac d{dx}x=1$. This makes perfect sense when we think about the graph of $y=x$: the graph is just a line with slope 1, so the tangent line to this graph should have slope 1 everywhere.
+
+When $n=0$, the function is just the constant function $f(x)=x^0=1$. We can again use the limit definition of derivative:
+\begin{align*}
+f'(x)&=\lim_{h\to0}\frac{f(x+h)-f(x)}h\\
+&=\lim_{h\to0}\frac{1-1}h\\
+&=\lim_{h\to0}0=0.
+\end{align*}
+So $\dfrac{d}{dx}1=0$. This also makes graphical sense: the graph of $y=1$ is a horizontal line, which has slope 0 at every point. Note also that this function satisfies our earlier formula (for $x\ne0$):
+\[
+\frac{d}{dx}1=\frac{d}{dx}x^0=0x^{-1}=0.
+\]
+
+Finally, we consider the function $f(x)=x^{-m}$ where $m$ is a positive integer. We again try to use our limit definition:
+\[
+f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h
+=\lim_{h\to0}\frac{\frac1{(x+h)^m}-\frac1{x^m}}h.
+\]
+We can simplify the numerator by subtracting the fractions:
+\[
+f'(x)=\lim_{h\to0}\frac{\frac{x^m-(x+h)^m}{(x(x+h))^m}}h
+=\lim_{h\to0}\frac{x^m-(x+h)^m}{h(x(x+h))^m}.
+\]
+As we did before, we use the Binomial Theorem to expand the numerator, cancel the $x^m$ term, and divide the rest of the terms by $h$. This leaves:
+\[
+f'(x)=\lim_{h\to0}
+\frac{-\bigl(\binom m1 x^{m-1}+\binom m2 x^{m-2}h+\cdots+h^{m-1}\bigr)}
+{(x(x+h))^m}.
+\]
+If we now plug in $h=0$, all of the terms except for the first disappear from the numerator, and the denominator becomes $x^{2m}$. So we have:
+\[
+f'(x)=\frac{-mx^{m-1}}{x^{2m}}=-\frac m{x^{m+1}}=-mx^{-m-1}.
+\]
+Notice that this is the same formula that we got for positive integer exponents!\qedhere
+\end{solution}
+
+\begin{important}
+If $n$ is an integer, then
+\[
+\frac{d}{dx}x^n=nx^{n-1}.
+\]
+We can think of this as “moving the exponent to the front as a constant, and then decreasing the exponent by 1.”
+\end{important}
+
+We can now combine the results of the previous two problems to instantly compute the derivative of any polynomial function, even a “polynomial” with negative powers.
+
+\begin{problem}{c03-11}
+Compute the derivatives of the following functions:
+\begin{problemparts}
+\item $f(x)=x^3-2x^2+6x-9$
+\item $f(x)=3x^{11}-5x^9+188x$
+\item $f(x)=\dfrac5{x^7}-\dfrac2x+3-8x^4$
+\item $f(x)=(2x+3)^3$
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-11}
+\begin{problemparts}
+\item We’ll work out all the steps of this one, just so it’s clear what we’re allowed to do.
+\begin{align*}
+f'(x)&=(x^3-2x^2+6x-9)'\\
+&=(x^3)'+(-2x^2)'+(6x)'+(-9)' &&\text{(by Problem~\ref{prob:c03-09})}\\
+&=(x^3)'-2(x^2)'+6(x)'-9(1)' &&\text{(by the box after Problem~\ref{prob:c03-09})}\\
+&=3x^2-2(2x)+6(1)-9(0) &&\text{(by Problem~\ref{prob:c03-10})}\\
+&=3x^2-4x+6.
+\end{align*}
+Once you’ve mastered the process, there’s no need to be so pedantic. Just immediately write:
+\[
+(x^3-2x^2+6x-9)'=3x^2-4x+6.
+\]
+\item This time, we’ll omit most of the intermediate steps:
+\[
+(3x^{11}-5x^9+188x)'=3(11x^{10})-5(9x^8)+188(1)
+=33x^{10}-45x^8+188.
+\]
+\item Negative exponents are no problem: we just use the same rule.
+\[
+(5x^{-7}-2x^{-1}+3-8x^4)'=-35x^{-8}+2x^{-2}-32x^3.
+\]
+\begin{warning}
+A very common mistake, particularly with negative exponents, is increasing the exponent when you should be decreasing it. For example:
+\[
+(5x^{-7})'\ne-35x^{-6}.
+\]
+Make sure that you \emph{decrease} the exponent by 1---in this example, from $-7$ to $-8$:
+\[
+(5x^{-7})'=-35x^{-8}.
+\]
+\end{warning}
+\item Be careful! It’s tempting to do this:
+\begin{bogussolution}
+\[
+\frac{d}{dx}(2x+3)^3=3(2x+3)^2.
+\]
+\end{bogussolution}
+But we don’t have a rule (yet) for taking the derivative of things like $(2x+3)^3$. We can only take derivatives of monomial terms like $cx^n$. So we need to first expand $(2x+3)^3$ into a sum of monomial terms, using the Binomial Theorem:
+\[
+(2x+3)^3=(2x)^3+3(2x)^2(3)+3(2x)(3)^2+3^3=8x^3+36x^2+54x+27.
+\]
+Now we can take the derivative:
+\[
+f'(x)=(8x^3+36x^2+54x+27)'=24x^2+72x+54.
+\]
+Note that this is \emph{not} equal to $3(2x+3)^2=3(4x^2+12x+9)=12x^2+36x+27$. But the derivative is exactly twice $3(2x+3)^2$. We’ll see more of this interesting property in the next section.\qedhere
+\end{problemparts}
+\end{solution}
+
+We know how to take derivatives of sums of functions and of constant multiples of functions. What about derivatives of products of functions?
+
+\begin{problem}{c03-12}
+Let $f$ and $g$ be differentiable functions. Find a formula for $(fg)'$ in terms of $f$, $g$, $f'$, and $g'$.
+\end{problem}
+\begin{solution}{c03-12}
+Many people are tempted to say:
+\begin{bogussolution}
+\[
+(fg)'=(f')(g').
+\]
+\end{bogussolution}
+Sorry, but it’s not that simple. In the vast majority of examples, the above “formula” is not true. For example, let $f(x)=x^2$ and $g(x)=x^3$. Then $(fg)'=(x^5)'=5x^4$, but $(f')(g')=(x^2)'(x^3)'=(2x)(3x^2)=6x^3$, so clearly $(fg)'\ne(f')(g')$.
+
+What do we do instead? We go back to our limit definition!
+\[
+(fg)'(x)=\lim_{h\to0}\frac{(fg)(x+h)-(fg)(x)}h
+=\lim_{h\to0}\frac{f(x+h)g(x+h)-f(x)g(x)}h.
+\]
+Uh-oh. There doesn’t seem to be any nice way to simplify this.
+
+We’ll have to use some algebraic slight-of-hand. We want to force into our expression some terms that look more like the terms in the definition of derivative, so let’s insert a couple of carefully-chosen expressions into the numerator:
+\begin{align*}
+(fg)'(x)&=\lim_{h\to0}\frac{f(x+h)g(x+h)-f(x)g(x)}h\\
+&=\lim_{h\to0}\frac{f(x+h)g(x+h)-f(x+h)g(x)+f(x+h)g(x)-f(x)g(x)}h.
+\end{align*}
+This allows us to conveniently group the terms:
+\begin{align*}
+(fg)'(x)&=\lim_{h\to0}\frac{f(x+h)g(x+h)-f(x+h)g(x)+f(x+h)g(x)-f(x)g(x)}h\\
+&=\lim_{h\to0}\left(\frac{f(x+h)(g(x+h)-g(x))}h
++\frac{g(x)(f(x+h)-f(x))}h\right).
+\end{align*}
+It’s even more clear what’s going on if we break it up further:
+\[
+(fg)'(x)=\lim_{h\to0}f(x+h)\frac{g(x+h)-g(x)}h
++\lim_{h\to0}g(x)\frac{f(x+h)-f(x)}h.
+\]
+Now we see that the limits of the fraction above are just the derivatives of $f$ and $g$! And since $\displaystyle\lim_{h\to0}f(x+h)=f(x)$ (remember, $f$ must be continuous, since it is differentiable), we conclude that
+\[
+(fg)'(x)=f(x)g'(x)+g(x)f'(x).\qedhere
+\]
+\end{solution}
+
+\begin{important}
+The \textbf{Product Rule} for derivatives: if $f$ and $g$ are differentiable functions, then
+\[
+(fg)'=f'g+fg'.
+\]
+\end{important}
+
+We can quickly check this with our bogus example from earlier. If $f(x)=x^2$ and $g(x)=x^3$, then $(fg)(x)=x^5$, so $(fg)'(x)=5x^4$. On the other hand, the Product Rule gives:
+\[
+(fg)'(x)=f'(x)g(x)+f(x)g'(x)=(2x)(x^3)+(x^2)(3x^2)=2x^4+3x^4=5x^4.
+\]
+
+There is a similar (but, alas, somewhat uglier) formula for the derivative of a quotient:
+
+\begin{important}
+The \textbf{Quotient Rule} for derivatives: if $f$ and $g$ are differentiable functions, then
+\[
+\left(\frac fg\right)'=\frac{f'g-fg'}{g^2}.
+\]
+\end{important}
+
+We will leave the proof of this formula as an exercise.
+
+Let’s continue building our library of derivatives. Next up is trig functions:
+
+\begin{problem}{c03-13}
+Compute $\dfrac{d}{dx}(\sin x)$.
+\end{problem}
+\begin{solution}{c03-13}
+Let $f(x)=\sin x$. Again, we’ll use the limit definition:
+\[
+f'(x)=\lim_{h\to0}\frac{\sin(x+h)-\sin(x)}h.
+\]
+At first, this looks intractable, but we can break up $\sin(x+h)$ using the sine angle-addition formula. This gives us:
+\[
+f'(x)=\lim_{h\to0}\frac{\sin x\cos h+\sin h\cos x-\sin x}h.
+\]
+This is easier to work with when we factor out the $\sin x$ and $\cos x$ terms:
+\[
+f'(x)=\sin x\left(\lim_{h\to0}\frac{\cos h-1}h\right)
++\cos x\left(\lim_{h\to0}\frac{\sin h}h\right).
+\]
+Fortunately, we know those trig limits. Recall from Problem~\ref{prob:c02-08} that $\displaystyle\lim_{h\to0}\frac{\sin h}h=1$. A similar method can be used to show that $\displaystyle\lim_{h\to0}\frac{\cos h-1}h=0$ (we will leave the details for you to work out if you like). So, plugging these in, we have that $f'(x)=\cos x$.\qedhere
+\end{solution}
+
+A similar calculation will show that $\dfrac{d}{dx}(\cos x)=-\sin x$. (Note the minus sign!) We will leave this calculation as an exercise. Then, we can use the rules for derivatives of products and quotients to compute the derivatives of the other trig functions. We will do one as an example:
+
+\begin{problem}{c03-14}
+Compute $\dfrac{d}{dx}\tan x$.
+\end{problem}
+\begin{solution}{c03-14}
+This is a simple matter of writing tangent as a quotient and then applying the Quotient Rule:
+\begin{align*}
+\frac{d}{dx}\tan x&=\frac{d}{dx}\left(\frac{\sin x}{\cos x}\right)\\
+&=\frac{(\sin x)'(\cos x)-(\sin x)(\cos x)'}{\cos^2x}\\
+&=\frac{\cos^2x+\sin^2x}{\cos^2x}\\
+&=\frac1{\cos^2x}=\sec^2x.\qedhere
+\end{align*}
+\end{solution}
+
+We can easily compute the derivatives of the remaining trig functions:
+
+\begin{important}
+\begin{align*}
+\frac{d}{dx}(\sin x)&=\cos x &
+\frac{d}{dx}(\sec x)&=\sec x\tan x\\
+\frac{d}{dx}(\cos x)&=-\sin x &
+\frac{d}{dx}(\csc x)&=-\csc x\cot x\\
+\frac{d}{dx}(\tan x)&=\sec^2x &
+\frac{d}{dx}(\cot x)&=-\csc^2x
+\end{align*}
+\end{important}
+
+We will leave the computations of the derivatives of $\sec$, $\csc$, and $\cot$ as exercises.
+
+There are a couple of other basic functions that we will want in our derivative catalog, namely exponentials and logarithms. Unfortunately, we don’t yet have the tools to prove these derivatives, so for now we will just have to tell you what they are; later in the book we will be able to prove them.
+
+One derivative hints at a large part of the reason why the number $e$ is special:
+\[
+\frac{d}{dx}e^x=e^x.
+\]
+That is, $e^x$ is its own derivative! In fact, $f(x)=ce^x$ (where $c$ is any constant) are the only functions for which $f'=f$, although this is hard to prove. We’ll revisit this concept later in Chapter 9 when we study differential equations.
+
+The flip side of $e$ being nice is that the natural logarithm function has a nice derivative too:
+\[
+\frac{d}{dx}(\log x)=\frac1x.
+\]
+In fact, one way that we can \emph{define} the natural logarithm is as a function whose derivative is $1/x$. (We’ll discuss this more in Chapter 5.)
+
+\begin{sidenote}
+In this discussion, we’re seeing a bit of why calculus is a tough subject to learn. We want to have functions like $\exp$ and $\log$ because they create lots of interesting examples, but we’re forced to assume lots of facts about these functions that we can’t rigorously prove until later. If we took a more strict approach and proved everything as we go, then we wouldn’t be able to talk about $\exp$, $\log$, and trigonometric functions until much later in the book; we’d essentially be limited to polynomials at this stage, and we wouldn’t have many interesting problems and examples to play with. So, in this book, we choose to “decree” certain facts for now, with the idea of re-examining them later in the book (specifically, in Chapter 5) when we have more tools in our calculus toolbox.
+\end{sidenote}
+
+\Exercises
+\begin{exercise}
+Prove that $(cf)'=c(f')$ for any differentiable function $f$ and real number $c$.
+\end{exercise}
+\begin{exercise}
+Compute the derivatives of the following:
+\begin{tasks}(4)
+\task $4x^3+3x-8-2x^{-2}$
+\task $(3x^2+2)^5$
+\task $(x^2+1)\sin x$
+\task $\cos2x$
+\task $e^{2x}$
+\task $(5\log x)(1+\tan x)$
+\task $\log x^3$
+\task $x^2e^x(\sec x)$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item Prove that if $g$ is a differentiable function, then
+\[
+\frac{d}{dx}\left(\frac1{g(x)}\right)=-\frac{g'(x)}{(g(x))^2}
+\]
+for any $x\in\Dom(g)$ such that $g(x)\ne0$.
+\item Prove the Quotient Rule: if $f$ and $g$ are differentiable functions, and $g(x)\ne0$, then:
+\[
+\left(\frac fg\right)'(x)=\frac{g(x)f'(x)-f(x)g'(x)}{(g(x))^2}.
+\]
+\end{problemparts}
+\CalculusHints{276}
+\end{exercise}
+\begin{exercise}
+Prove that $\dfrac{d}{dx}(\cos x)=-\sin x$.
+\end{exercise}
+\begin{exercise}
+Use the derivatives of $\sin$ and $\cos$, together with the Product and Quotient Rules, to find the derivatives for the trigonometric functions $\sec$, $\csc$, and $\cot$.
+\end{exercise}

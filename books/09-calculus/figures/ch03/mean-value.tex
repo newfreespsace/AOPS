@@ -1,0 +1,56 @@
+% 印刷第 78–79、86 页（原书 PDF 第 94–95、101 页）。
+\newcommand\CalculusRolleGraph[1]{%
+  \AlgebraFitPlot{#1}{%
+    \begin{tikzpicture}[algebra plot,x=1cm,y=.8cm]
+      \CalculusAxes{-.22}{3.65}{-.36}{2.45}
+      \draw plot[domain=.34:2.58,samples=41] (\x,{2-.66*(\x-1.46)^2});
+      \draw (.34,2) -- (2.58,2);
+      \foreach \position/\height/\point in {.34/1.172/a,1.46/2/c,2.58/1.172/b} {
+        \draw[dashed] (\position,\height) -- (\position,0) node[below] {$\point$};
+        \fill (\position,\height) circle (1.25pt);
+      }
+    \end{tikzpicture}%
+  }%
+}
+\newcommand\CalculusMaximumExceptions{%
+  \begin{minipage}{.29\linewidth}
+  \centering
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=1cm,y=.79cm]
+      \CalculusAxes{-.23}{3.65}{-.37}{3.01}
+      \draw plot[domain=.65:2.76,samples=41] (\x,{.8+.39*(\x-.65)^2});
+      \foreach \position/\height/\point in {.65/.8/a,2.76/2.536/b} {
+        \draw[dashed] (\position,\height) -- (\position,0) node[below] {$\point$};
+        \fill (\position,\height) circle (1.25pt);
+      }
+    \end{tikzpicture}%
+  }%
+  \end{minipage}\hspace{.07\linewidth}%
+  \begin{minipage}{.29\linewidth}
+  \centering
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=1cm,y=.79cm]
+      \CalculusAxes{-.23}{3.65}{-.37}{3.01}
+      \draw (.65,1.66) -- (1.32,2.49) -- (2.76,.84);
+      \foreach \position/\height/\point in {.65/1.66/a,2.76/.84/b} {
+        \draw[dashed] (\position,\height) -- (\position,0) node[below] {$\point$};
+        \fill (\position,\height) circle (1.25pt);
+      }
+    \end{tikzpicture}%
+  }%
+  \end{minipage}%
+}
+\newcommand\CalculusMeanValueGraph{%
+  \AlgebraFitPlot{\linewidth}{%
+    \begin{tikzpicture}[algebra plot,x=1cm,y=.8cm]
+      \CalculusAxes{-.22}{4.35}{-1.3}{2.22}
+      \draw plot[domain=.8:3.2,samples=61] (\x,{.66*\x-1.45+.69*(\x-.8)*(3.2-\x)-.13*(\x-.8)*(3.2-\x)*(\x-2)});
+      \draw[dashed] (.8,-.922) -- (3.2,.662);
+      % The derivative equals the secant slope at x = 1.868.
+      \draw (.44,{.66*.44-.445}) -- (3.18,{.66*3.18-.445});
+      \fill (.8,-.922) circle (1.25pt) node[below] {$(a,f(a))$};
+      \fill (3.2,.662) circle (1.25pt) node[right] {$(b,f(b))$};
+      \fill (1.868,.789) circle (1.25pt) node[above left,inner sep=1.5pt] {$(c,f(c))$};
+    \end{tikzpicture}%
+  }%
+}

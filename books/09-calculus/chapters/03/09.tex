@@ -1,0 +1,41 @@
+% 原书印刷第 86–87 页（PDF 第 101–102 页）。
+\CalculusBeside[.31\linewidth]{%
+\begin{problem}{c03-42}
+\textbf{拉格朗日中值定理}　设 $f$ 在 $[a,b]$ 上连续，在 $(a,b)$ 上可导。证明存在一点 $c\in(a,b)$，使得
+\[
+f'(c)=\frac{f(b)-f(a)}{b-a}.
+\]
+\end{problem}
+}{\CalculusMeanValueGraph}
+
+\begin{solution}{c03-42}
+回想一下，$\dfrac{f(b)-f(a)}{b-a}$ 是经过 $(a,f(a))$ 和 $(b,f(b))$ 的割线的斜率，这条割线在图中以虚线表示。中值定理断言，在 $y=f(x)$ 的图像上存在一点 $(c,f(c))$，该处的切线与经过 $(a,f(a))$ 和 $(b,f(b))$ 的割线平行，如图所示。还要注意，若 $f(a)=f(b)$，则中值定理给出 $f'(c)=0$，这正是罗尔定理。
+
+为了应用罗尔定理，我们想构造一个满足 $g(a)=g(b)$ 的新函数 $g$。该怎样构造，乍看并不明显。不妨取 $g(a)=f(a)$，再设法使 $g(b)=g(a)=f(a)$。一种简单的办法是试着作如下线性「修正」：
+\[
+g(x)=f(x)-(x-a)(\text{某个数}),
+\]
+注意 $g(a)=f(a)+(a-a)(\text{某个数})=f(a)$。代入 $x=b$，得到
+\[
+g(b)=f(b)-(b-a)(\text{某个数}).
+\]
+为了使 $g(b)=g(a)=f(a)$，「某个数」必须取 $\dfrac{f(b)-f(a)}{b-a}$，这恰好是经过 $(a,f(a))$ 和 $(b,f(b))$ 的割线的斜率。因此，新函数为
+\[
+g(x)=f(x)-\frac{f(b)-f(a)}{b-a}(x-a).
+\]
+\begin{samepage}
+注意，$g$ 在 $[a,b]$ 上连续，因为它是连续函数 $f(x)$ 和 $(x-a)$ 的线性组合。另外，
+\[
+g'(x)=f'(x)-\frac{f(b)-f(a)}{b-a},
+\]
+所以 $g$ 在 $(a,b)$ 上可导。还可以验证 $g(a)=f(a)$，且
+\[
+g(b)=f(b)-\frac{f(b)-f(a)}{b-a}(b-a)=f(a),
+\]
+故 $g(a)=g(b)$。因此可以对 $g$ 应用罗尔定理，得到一点 $c\in(a,b)$，使得 $g'(c)=0$。最后，
+\[
+f'(c)=g'(c)+\frac{f(b)-f(a)}{b-a}=\frac{f(b)-f(a)}{b-a},
+\]
+这就是要证的结论。\qedhere
+\end{samepage}
+\end{solution}

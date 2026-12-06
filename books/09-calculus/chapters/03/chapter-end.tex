@@ -1,0 +1,112 @@
+% 原书印刷第 83–84 页（PDF 第 98–99 页）。
+\ReviewProblems
+\phantomsection\addcontentsline{toc}{section}{\AlgebraReviewLabel}
+\begin{chapterproblem}
+求下列各式的导数：
+\begin{tasks}(5)
+\task*(2) $\dfrac1{(2x+3)^3}$
+\task $\sqrt{x^3+e^x}$
+\task $\log(\sin x\cos x)$
+\task $\sqrt[3]{1+\sqrt{x+\sqrt{e^x}}}$
+\task*(2) $axe^{-bx}$，其中 $a$ 和 $b$ 都是实数
+\task $e^{-x^2}$
+\task $\sin^{-1}x^2$
+\task $\sin^3x$
+\end{tasks}
+\end{chapterproblem}
+\begin{chapterproblem}
+求图像 $y=(x-1)^3+2$ 在点 $(3,10)$ 处的切线方程。
+\end{chapterproblem}
+\begin{chapterproblem}
+设 $f(x)=x^2-6x+10$，定义域为 $[3,+\infty)$。求 $(f^{-1})'(2)$。
+\end{chapterproblem}
+\begin{chapterproblem}
+求曲线 $y^2=x^3-3x+1$ 在点 $(2,\sqrt3)$ 处的切线。
+\end{chapterproblem}
+\begin{chapterproblem}
+定义
+\[
+f^*(a)=\lim_{h\to0}\frac{f(a+h)-f(a-h)}{2h}.
+\]
+证明：若 $f'(a)$ 存在，则 $f^*(a)$ 也存在，且 $f^*(a)=f'(a)$。
+\end{chapterproblem}
+\Needspace{7\baselineskip}
+\begin{chapterproblem}
+\begin{problemparts}
+\item 证明：若 $f,g,h$ 都可导，则
+\[
+(fgh)'=f'gh+fg'h+fgh'.
+\]
+\CalculusHints{191}
+\item 设 $f_1,f_2,\ldots,f_k$ 都可导。求 $(f_1f_2\cdots f_k)'$ 的公式。
+\CalculusHints{226}
+\end{problemparts}
+\end{chapterproblem}
+\begin{chapterproblem}
+找一个使中值定理结论不成立的连续函数 $f$。也就是说，找一个连续函数 $f$ 和两个数 $a<b$，使 $[a,b]\subseteq\Dom(f)$，但不存在 $c\in(a,b)$ 满足
+\[
+f'(c)=\frac{f(b)-f(a)}{b-a}.
+\]
+\CalculusHints{249}
+\end{chapterproblem}
+\begin{chapterproblem}
+设 $f(x)=1+x+x^2+\cdots+x^{100}$。求 $f'(1)$。
+\ProblemSource{HMMT}
+\CalculusHints{208}
+\end{chapterproblem}
+
+\ChallengeProblems
+\phantomsection\addcontentsline{toc}{section}{\AlgebraChallengeLabel}
+\begin{chapterproblem}
+设 $a$ 为正实数。求 $\dfrac{d}{dx}a^x$ 和 $\dfrac{d}{dx}\log_a(x)$。
+\CalculusHints{274}
+\end{chapterproblem}
+\textit{译者注}　题中对数的底还须满足 $a\ne1$。
+
+\begin{chapterproblem}
+设 $f(x)=x^3+ax+b$，其中 $a\ne b$。已知 $f$ 的图像在 $x=a$ 和 $x=b$ 处的切线互相平行，求 $f(1)$。
+\ProblemSource{HMMT}
+\CalculusHints{166, 42}
+\end{chapterproblem}
+\begin{chapterproblem}
+回想一下，如果 $f(-x)=f(x)$，就称 $f$ 为\emph{偶函数}。如果 $f(-x)=-f(x)$，就称 $f$ 为\emph{奇函数}。证明：若 $f$ 为奇函数，则 $f'$ 为偶函数。若 $f$ 为偶函数，则 $f'$ 为奇函数。
+\end{chapterproblem}
+\begin{chapterproblem}
+设函数 $f(x)-f(2x)$ 在 $x=1$ 处的导数为 $5$，在 $x=2$ 处的导数为 $7$。求 $f(x)-f(4x)$ 在 $x=1$ 处的导数。
+\ProblemSource{HMMT}
+\CalculusHints{22, 213}
+\end{chapterproblem}
+\begin{chapterproblem}
+我们用 $f^{(k)}(x)$ 表示对 $f(x)$ 连续求导 $k$ 次的结果。证明：若 $f(x)$ 是 $n$ 次多项式，则 $f^{(n)}(x)=c$，其中 $c$ 为非零常数。
+\CalculusHints{140}
+\end{chapterproblem}
+\Needspace{8\baselineskip}
+\begin{chapterproblem}
+若多项式函数 $f(x)$ 可以写成
+\[
+f(x)=(x-r)^m h(x)
+\]
+其中 $h(x)$ 是多项式且 $h(r)\ne0$，就说 $r$ 是 $f(x)$ 的根，\textbf{重数}为 $m$。
+\begin{problemparts}
+\item 证明：若 $r$ 是 $f$ 的 $m$ 重根，则 $r$ 是 $f'$ 的 $(m-1)$ 重根。
+\item 证明：对所有 $1\le k<m$，都有 $f^{(k)}(r)=0$。
+\end{problemparts}
+\end{chapterproblem}
+\textit{译者注}　若 $m=1$，(a) 中的「重数为零」表示 $f'(r)\ne0$。
+
+\begin{chapterproblem}
+设 $f$ 和 $g$ 都是可导函数。
+\begin{problemparts}
+\item 证明
+\[
+(fg)''=f''g+2f'g'+fg''.
+\]
+\item[(b)\AlgebraDifficultyStar] 推广 (a)，证明对任意正整数 $n$，
+\[
+(fg)^{(n)}=\sum_{k=0}^n\binom nk f^{(k)}g^{(n-k)}.
+\]
+这称为\textbf{莱布尼茨公式}。
+\CalculusHints{33, 127}
+\end{problemparts}
+\end{chapterproblem}
+\textit{译者注}　公式要求 $f$ 和 $g$ 在 (a) 中二阶可导，在 (b) 中 $n$ 阶可导。

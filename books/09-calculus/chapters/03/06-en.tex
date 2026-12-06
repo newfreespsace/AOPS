@@ -1,0 +1,94 @@
+% Printed pages 80–82 (source PDF pages 96–97); printed page 80 is missing.
+\textit{Editorial note.} The source scan omits printed page 80, including the opening of Section~3.6 and the start of Problem~3.24. The scan resumes with the solution, where $f$ is the upper semicircle $f(x)=\sqrt{1-x^2}$.
+
+\begin{problem}{c03-24}
+\textit{The problem statement is on missing printed page 80.}
+\end{problem}
+\begin{solution}{c03-24}
+We can now use the Chain Rule to take the derivative of $f(x)=(1-x^2)^{1/2}$:
+\[
+f'(x)=\frac12(1-x^2)^{-1/2}(-2x)=-\frac{x}{\sqrt{1-x^2}}.
+\]
+We now see that
+\[
+f'\left(\frac{\sqrt2}2\right)=-\frac{\sqrt2/2}{\sqrt{1/2}}=-1,
+\]
+so that the slope of the tangent line to the circle at the point $(\tfrac{\sqrt2}2,\tfrac{\sqrt2}2)$ is $-1$, as we expect.\qedhere
+\end{solution}
+
+But a simpler way of finding this derivative is to just take the derivative directly of the equation that implicitly defines the circle. Specifically, we start with
+\[
+x^2+(f(x))^2=1
+,
+\]
+and we take the derivative of both sides:
+\[
+\frac{d}{dx}(x^2+(f(x))^2)=\frac{d}{dx}(1).
+\]
+Since the derivative is linear, we can break up the left side into a sum of derivatives. We also note that $\dfrac{d}{dx}(x^2)=2x$ and $\dfrac{d}{dx}(1)=0$, so we have
+\[
+2x+\frac{d}{dx}((f(x))^2)=0.
+\]
+How do we take the derivative of that remaining term? We can use the Chain Rule! This gives us
+\[
+2x+2(f(x))(f'(x))=0.
+\]
+Now we solve for the derivative:
+\[
+f'(x)=-\frac{2x}{2f(x)}=-\frac{x}{f(x)}.
+\]
+Now we see, for example, that at the point $(\tfrac{\sqrt2}2,\tfrac{\sqrt2}2)$ the derivative is $-\dfrac{\sqrt2/2}{\sqrt2/2}=-1$, just as before.
+
+More typically, equations that implicitly define functions are written in terms of $x$ and $y$. Thus, we would write the circle as
+\[
+x^2+y^2=1
+,
+\]
+and implicitly differentiate to get $2x+2yy'=0$, from which we could solve to get $y'=-\dfrac{x}{y}$.
+
+\begin{concept}
+The main thing to keep in mind when performing implicit differentiation is that taking the derivative (with respect to $x$) of any term containing a “$y$” is going to result in a $y'$ term being introduced. In other words, $\dfrac{d}{dx}y=y'$.
+\end{concept}
+
+Here is a somewhat more complicated example:
+
+\begin{problem}{c03-25}
+Find the equation for the tangent line to the curve $3y^2-6xy+2x^3-5y=2$ at the point $(2,1)$.
+\end{problem}
+\begin{solution}{c03-25}
+First, it’s a good idea to verify that $(2,1)$ is on the curve, which we can do by plugging $(x,y)=(2,1)$ into the equation:
+\[
+3(1)^2-6(2)(1)+2(2)^3-5(1)=3-12+16-5=2.
+\]
+
+Next, we compute the derivative of the equation that implicitly defines the curve. Again, the idea is simple: whenever we have a term with a $y$ in it, we have to apply the Chain Rule to get a $y'$ term. Thus we get
+\[
+6yy'-6xy'-6y+6x^2-5y'=0.
+\]
+Don’t forget to differentiate the constant on the right side as well (to get $0$). We could solve this for $y'$ in terms of $x$ and $y$, but in this problem it’s simpler to plug in $(x,y)=(2,1)$ right away to get the slope of the tangent at $(2,1)$:
+\[
+6y'-12y'-6+24-5y'=0,
+\]
+so $y'=\frac{18}{11}$. Thus, in point-slope form, the equation of the tangent line is
+\[
+y-1=\frac{18}{11}(x-2).\qedhere
+\]
+\end{solution}
+
+\Exercises
+\begin{exercise}
+Find the slope of the tangent line to the hyperbola $x^2-y^2=1$ at the point $(2,\sqrt3)$.
+\end{exercise}
+\begin{exercise}
+Find the equation of the tangent line to the curve $y^3-3xy^2+x^2-xy=6$ at the point $(-1,1)$.
+\end{exercise}
+\begin{exercise}
+Find $\dfrac{dy}{dx}$ if $x^2+y=\log(y^2-1)$.
+\end{exercise}
+\begin{exercise}
+Find the slope of the tangent line to the curve $x\sin(x+y)=y\cos(x-y)$ at the point $(0,\tfrac\pi2)$.
+\end{exercise}
+\begin{exercise}
+Assume that $\dfrac{d}{d\theta}\sin\theta=\cos\theta$ and that $\dfrac{d}{d\theta}\cos\theta$ is continuous. Use implicit differentiation to prove that $\dfrac{d}{d\theta}\cos\theta=-\sin\theta$.
+\CalculusHints{258}
+\end{exercise}

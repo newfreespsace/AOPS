@@ -1,0 +1,307 @@
+% 原书印刷第 72–77 页（PDF 第 88–93 页）。
+在问题~\ref{prob:c03-11}(d) 中，我们已经看到
+\[
+\frac{d}{dx}(2x+3)^3=6(2x+3)^2,
+\]
+不过，我们得先用二项式定理展开 $(2x+3)^3$，再逐项求导。我们想找一种更快的办法来求这类导数。
+
+来看另一个例子。
+
+\begin{problem}{c03-15}
+我们的目标是找一种简便办法求出
+\[
+\frac{d}{dx}(x^2+1)^5
+\]
+要求\emph{不使用}二项式定理。
+\begin{problemparts}
+\item 先用较长的办法计算：用二项式定理展开 $(x^2+1)^5$，然后求导。
+\item (a) 的结果能分解成简洁的因式乘积吗？
+\item 设 $f(x)=(x^2+1)$，$g(x)=x^5$。把函数 $(x^2+1)^5$ 写成 $f$ 和 $g$ 的复合。
+\item 你能通过代数变形，用 $f$、$f'$、$g$ 和 $g'$ 表示这个复合函数的导数吗？
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-15}
+先看下面这个错误解法。
+\begin{bogussolution}
+\[
+\frac{d}{dx}(x^2+1)^5=5(x^2+1)^4.
+\]
+\end{bogussolution}
+这个等式不成立。$\dfrac{d}{dx}x^5=5x^4$ 这条法则不能直接用来求更复杂的式子的幂的导数。
+\begin{problemparts}
+\item 考虑函数 $h(x)=(x^2+1)^5$。当然可以先用二项式定理把它展开成多项式，再求导：
+\[
+h(x)=x^{10}+5x^8+10x^6+10x^4+5x^2+1,
+\]
+于是
+\[
+h'(x)=10x^9+40x^7+60x^5+40x^3+10x.
+\]
+\item (a) 的答案有点复杂，尤其是和一开始那个简洁的式子相比。不过，仔细观察就会发现，上面的多项式可以分解成很简洁的形式：
+\[
+h'(x)=10x(x^8+4x^6+6x^4+4x^2+1)=10x(x^2+1)^4.
+\]
+这个式子简洁多了，而且似乎与原来的 $h(x)=(x^2+1)^5$ 有联系。
+\item 令 $f(x)=(x^2+1)$，$g(x)=x^5$，则 $h(x)=(g\circ f)(x)=g(f(x))=(x^2+1)^5$。也就是说，$h$ 是 $g$ 与 $f$ 的复合。
+\item 如果一开始想得太简单，把 $(x^2+1)^5$ 当成 $x^5$ 来求导，就可能误以为导数是 $5(x^2+1)^4$。前面的计算表明，这个式子少了一个因子 $2x$，实际的导数是
+\[
+h'(x)=10x(x^2+1)^4.
+\]
+多出来的因子 $2x$ 从哪里来？想一想，看看括号里的式子，就会发现一个有趣的巧合：
+\[
+\frac{d}{dx}(x^2+1)=2x.
+\]
+这可不是巧合！可以把 $h'(x)$ 拆成
+\[
+h'(x)=10x(x^2+1)^4=(2x)(5(x^2+1)^4).
+\]
+第一个因子正是 $f'(x)$。第二个因子是 $g'(f(x))$：把 $f(x)=(x^2+1)$ 代入 $g'(x)=5x^4$，就得到 $g'(f(x))=5(x^2+1)^4$。\qedhere
+\end{problemparts}
+\end{solution}
+
+根据问题~\ref{prob:c03-15} 的计算，我们提出如下猜想。
+
+\begin{important}
+设 $f$ 和 $g$ 都是可导函数。如果 $(g\circ f)$ 存在，则
+\[
+(g\circ f)'(x)=g'(f(x))f'(x).
+\]
+这就是\textbf{链式法则}。
+\end{important}
+
+从 $(g\circ f)$ 的导数的极限定义出发，可以看出链式法则为什么成立：
+\[
+(g\circ f)'(x)=\lim_{h\to0}\frac{g(f(x+h))-g(f(x))}h.
+\]
+为了让式子中出现 $f'(x)$，我们希望在某个分子里得到 $f(x+h)-f(x)$。于是给上述极限中的式子乘以 $\dfrac{f(x+h)-f(x)}{f(x+h)-f(x)}=1$。当然，这只有在 $f(x+h)-f(x)\ne0$ 时才成立，因此暂且假设当 $h$ 非零且充分接近 $0$ 时，$f(x+h)\ne f(x)$。于是
+\begin{align*}
+(g\circ f)'(x)&=\lim_{h\to0}\left(\frac{g(f(x+h))-g(f(x))}{f(x+h)-f(x)}
+\cdot\frac{f(x+h)-f(x)}h\right)\\
+&=\left(\lim_{h\to0}\frac{g(f(x+h))-g(f(x))}{f(x+h)-f(x)}\right)
+\left(\lim_{h\to0}\frac{f(x+h)-f(x)}h\right).
+\end{align*}
+第二个因子正是 $f'(x)$ 的定义式，所以
+\[
+(g\circ f)'(x)=\left(\lim_{h\to0}\frac{g(f(x+h))-g(f(x))}{f(x+h)-f(x)}\right)f'(x).
+\]
+因此，要证明链式法则，只需再证明
+\begin{equation}
+\lim_{h\to0}\frac{g(f(x+h))-g(f(x))}{f(x+h)-f(x)}=g'(f(x)).
+\tag{$\star$}\label{eq:c03-chain-limit}
+\end{equation}
+这看起来很合理。当 $f(x+h)$ 趋近于 $f(x)$ 时，\eqref{eq:c03-chain-limit} 左边的分式是连接 $(f(x),g(f(x)))$ 与 $(f(x+h),g(f(x+h)))$ 的割线的斜率，所以当 $h$ 趋近于 $0$ 时，它的极限应当是 $g$ 在 $f(x)$ 处的导数 $g'(f(x))$。
+
+事实上，只要假设对充分接近 $0$ 的非零 $h$ 都有 $f(x+h)\ne f(x)$，\eqref{eq:c03-chain-limit} 就成立，不过证明需要略显繁琐的 $\delta$-$\epsilon$ 论证。我们也还没有处理 $h$ 可以任意接近 $0$ 却仍有 $f(x+h)=f(x)$ 的情形。这些都能解决，从而给出链式法则的严格证明。不过，证明比较讲究技巧，就留到 3.A 节再做。
+
+用微分记法往往更容易记住链式法则。令 $u=f(x)$，把 $g(f(x))$ 写成 $g(u)$。链式法则就写成
+\[
+\frac{dg}{dx}=\frac{dg}{du}\cdot\frac{du}{dx}.
+\]
+例如，考虑问题~\ref{prob:c03-15} 中的函数 $(x^2+1)^5$。令 $u=x^2+1$，把它写成 $g(u)=u^5$。应用链式法则，得到
+\begin{align*}
+\frac{dg}{dx}&=\frac{dg}{du}\cdot\frac{du}{dx}
+=\frac{d}{du}(u^5)\cdot\frac{d}{dx}(x^2+1)\\
+&=5u^4\cdot2x\\
+&=5(x^2+1)^4\cdot2x=10x(x^2+1)^4.
+\end{align*}
+特别留意最后一步。最终答案只用 $x$ 表示，里面不再出现 $u$。用这种记法来想链式法则有个好处：可以把它直观地记成两个「分式」$dg/du$ 和 $du/dx$ 相乘时，「约去 $du$」。
+
+\begin{warning}
+$dg/du$ 和 $du/dx$ 并非真正的分式。这种记法恰好便于理清链式法则中的各个因子。
+\end{warning}
+
+实际计算时，我们通常用不着费事写出 $dg/dx$ 或 $(g\circ f)'$ 等记号。熟练运用链式法则以后，一行就能写完：
+\[
+((x^2+1)^5)'=5(x^2+1)^4(x^2+1)'=5(x^2+1)^4(2x)=10x(x^2+1)^4.
+\]
+
+\begin{problem}{c03-16}
+求下列导数：
+\begin{problemparts}
+\item $\dfrac{d}{dx}(2x^2-5x)^3$
+\item $\dfrac{d}{dx}\dfrac1{(1-x^4)^2}$
+\item $\dfrac{d}{dx}((x^3-1)^2+9x)^6$
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-16}
+这几问都可以直接使用链式法则。
+\begin{problemparts}
+\item 令 $f(x)=2x^2-5x$，$g(x)=x^3$。所求导的函数就是 $g(f(x))$。由链式法则，得
+\[
+\frac{d}{dx}(2x^2-5x)^3=g'(f(x))f'(x)=3(2x^2-5x)^2(4x-5).
+\]
+\item 把函数写成 $(1-x^4)^{-2}$，然后应用链式法则：
+\[
+((1-x^4)^{-2})'=-2(1-x^4)^{-3}(-4x^3)=\frac{8x^3}{(1-x^4)^3}.
+\]
+\item 两次应用链式法则：
+\begin{align*}
+(((x^3-1)^2+9x)^6)'&=6((x^3-1)^2+9x)^5((x^3-1)^2+9x)'\\
+&=6((x^3-1)^2+9x)^5(2(x^3-1)(x^3-1)'+9)\\
+&=6((x^3-1)^2+9x)^5(2(x^3-1)(3x^2)+9)\\
+&=6((x^3-1)^2+9x)^5(6x^2(x^3-1)+9).\qedhere
+\end{align*}
+\end{problemparts}
+\end{solution}
+
+链式法则也同样适用于「特殊」函数。下一题的部分计算会用到引入 $u$ 的记法。
+
+\begin{problem}{c03-17}
+求下列函数的导数：
+\begin{problemparts}
+\item $\cos(4x)$
+\item $e^{x^3}$
+\item $\log(\sin x)$
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-17}
+\begin{problemparts}
+\item 把函数写成 $\cos(u)$，其中 $u=4x$。导数为
+\[
+(\cos(u))'\cdot\frac{du}{dx}=(-\sin(u))\cdot\frac{d}{dx}(4x)=-4\sin(u)=-4\sin(4x).
+\]
+要留意最后一步：最终答案要用原变量表示，不能留有为使用链式法则而临时引入的变量或函数。等你熟悉这类计算，就可以省略中间步骤，直接写成
+\[
+\frac{d}{dx}(\cos(4x))=-4\sin(4x).
+\]
+\item 写成 $e^u$，其中 $u=x^3$。于是
+\[
+(e^{x^3})'=(e^u)'=e^u\cdot\frac{du}{dx}=e^u\cdot3x^2=3x^2e^{x^3}.
+\]
+\item 这里把各步写在一起，省去 $u$：
+\[
+\frac{d}{dx}\log(\sin x)=\frac1{\sin x}\cdot\frac{d}{dx}(\sin x)
+=\frac{\cos x}{\sin x}=\cot x.\qedhere
+\]
+\end{problemparts}
+\end{solution}
+
+链式法则的一个简洁应用是推导反函数的求导公式。
+
+\begin{problem}{c03-18}
+求 $f$ 的反函数的导数 $(f^{-1}(x))'$，并确定它在哪些点有定义。
+\end{problem}
+\begin{solution}{c03-18}
+由反函数的定义，我们知道 $f(f^{-1}(x))=x$，所以
+\[
+\frac{d}{dx}f(f^{-1}(x))=\frac{d}{dx}(x)=1.
+\]
+另一方面，由链式法则，
+\[
+1=\frac{d}{dx}f(f^{-1}(x))=f'(f^{-1}(x))(f^{-1}(x))'.
+\]
+因此，若 $f'$ 非零，就有
+\[
+(f^{-1}(x))'=\frac1{f'(f^{-1}(x))}.\qedhere
+\]
+\end{solution}
+
+\begin{important}
+\textbf{反函数求导法则}。若函数 $f$ 有反函数 $f^{-1}$，则
+\[
+(f^{-1}(x))'=\frac1{f'(f^{-1}(x))}
+\]
+在满足 $f'(f^{-1}(x))\ne0$ 的各点成立。
+\end{important}
+
+有了这个结果，我们就能求出更多函数的导数。其中一个特别重要的例子如下（到第 5 章就会看到它的重要性）。
+
+\begin{problem}{c03-19}
+求 $\dfrac{d}{dx}(\sin^{-1}x)$。
+\end{problem}
+\begin{solution}{c03-19}
+由反函数求导法则及 $\dfrac{d}{dx}(\sin x)=\cos x$，有
+\[
+\frac{d}{dx}(\sin^{-1}x)=\frac1{\cos(\sin^{-1}x)}.
+\]
+对任意 $x\in(-1,1)$，都有 $\cos(\sin^{-1}x)=\sqrt{1-x^2}$。这里取正平方根，因为 $\sin^{-1}x\in(-\tfrac\pi2,\tfrac\pi2)$。因此
+\[
+\frac{d}{dx}(\sin^{-1}x)=\frac1{\sqrt{1-x^2}}.\qedhere
+\]
+\end{solution}
+
+下面这个求导公式留作练习：
+\[
+\frac{d}{dx}(\tan^{-1}x)=\frac1{1+x^2}
+.
+\]
+到第 5 章，我们也会看到它的重要性。
+
+\begin{problem}{c03-20}
+求 $\dfrac{d}{dx}\sqrt{x}$。
+\end{problem}
+\begin{solution}{c03-20}
+把 $\sqrt{x}$ 看作 $f(x)=x^2$ 在正实数范围内的反函数。$f'(x)=2x$，由反函数求导法则，得
+\[
+\frac{d}{dx}\sqrt{x}=\frac1{2\sqrt{x}}.
+\]
+注意，若把原函数写成 $\sqrt{x}=x^{1/2}$，就能看出这个结论与幂函数的求导法则一致：
+\[
+\frac{d}{dx}x^{1/2}=\frac12x^{-1/2}.\qedhere
+\]
+\end{solution}
+
+用同样的思路，可以证明以下结论。过程留作练习。
+
+\begin{important}
+对任意有理数 $r$，都有
+\[
+\frac{d}{dx}x^r=rx^{r-1}.
+\]
+\end{important}
+
+事实上，无论 $r$ 是有理数还是无理数，这个结论都成立。来看下面的计算。
+
+\begin{problem}{c03-21}
+\begin{problemparts}
+\item 回想第 1 章曾假定，对任意 $a,b\in\mathbb R$ 都有 $(e^a)^b=e^{ab}$。利用这个等式证明，对任意 $x>0$ 及 $r\in\mathbb R$，都有 $x^r=\exp(r\log x)$。
+\item 利用 (a) 证明 $\dfrac{d}{dx}x^r=rx^{r-1}$。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-21}
+\begin{problemparts}
+\item 回想一下，$\exp$ 与 $\log$ 互为反函数，所以 $x=\exp(\log x)$。因此
+\[
+x^r=(e^{\log x})^r=e^{r\log x}=\exp(r\log x).
+\]
+\item 由链式法则及 $\dfrac{d}{dx}e^x=e^x$，得
+\begin{align*}
+\frac{d}{dx}x^r&=\frac{d}{dx}\exp(r\log x)\\
+&=\exp(r\log x)\cdot(r\log x)'\\
+&=\exp(r\log x)\cdot\frac rx\\
+&=x^r\cdot\frac rx=rx^{r-1}.\qedhere
+\end{align*}
+\end{problemparts}
+\end{solution}
+
+\Exercises
+\begin{exercise}
+求下列函数的导数：
+\begin{tasks}(4)
+\task $(3x^4+x)^5$
+\task $\sqrt{x^2-1}$
+\task $\log(x^3+\cos x)$
+\task $\sin\sqrt{x}$
+\task $e^{-2x^2}$
+\task $\sin^{-1}\theta^2$
+\task $\sqrt{1+(x^2+1)^3}$
+\task $e^{e^x}$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+已知 $\dfrac{d}{dx}e^x=e^x$，证明 $\dfrac{d}{dx}(\log x)=\dfrac1x$。
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item 设 $n$ 为非零整数。证明 $\dfrac{d}{dx}x^{1/n}=\dfrac1n x^{(1/n-1)}$。
+\item 设 $q$ 为非零有理数。利用 (a) 证明 $\dfrac{d}{dx}x^q=qx^{q-1}$。
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+求 $\dfrac{d}{dx}(\tan^{-1}x)$。最终答案中不得含有三角函数。
+\end{exercise}
+\begin{exercise}*
+$f$ 的导数的导数称为 $f$ 的\textbf{二阶导数}，记作 $f''$。一个非零实系数多项式 $f(x)$ 满足 $f(x)=f'(x)f''(x)$。求 $f(x)$ 的首项系数。
+\ProblemSource{HMMT}
+\CalculusHints{261}
+\end{exercise}

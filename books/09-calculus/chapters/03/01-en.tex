@@ -1,0 +1,86 @@
+% Printed pages 57–59 (source PDF pages 72–74), ending before Section 3.2.
+\CalculusBeside[.17\linewidth]{%
+Our first task is to decide what we mean by “tangent.” We can think back to plane geometry: given a circle $C$ and a point $P$ on $C$, there is a unique line $\ell$ through $P$ that does not intersect $C$ at another point. This is called the \textbf{tangent line} to $C$ at $P$. Every other line through $P$ will also intersect the circle at some other point; such lines are called \textbf{secant lines}.
+
+Let’s provisionally use this as our definition of a tangent line to the graph of a function:
+}{\CalculusCircleTangent}
+
+\begingroup
+\renewcommand\AlgebraDefinitionsLabel{Provisional Definition \#1:}
+\begin{definitions}
+A \textbf{tangent line} to the graph of $y=f(x)$ at the point $(a,f(a))$, where $a$ is in the domain of $f$, is a line $\ell$ passing through $(a,f(a))$ that does not intersect the graph at any other point.
+\end{definitions}
+\endgroup
+
+Let’s try this provisional definition with a simple function:
+
+\begin{problem}{c03-01}
+Let $f(x)=x^2$. Find a “tangent line” (under our provisional definition above) to the graph $y=f(x)$ at the point $(1,1)$.
+\end{problem}
+\begin{solution}{c03-01}
+Any line (other than a vertical line) through $(1,1)$ will satisfy the equation $(y-1)=m(x-1)$, where $m$ is the slope of the line. So $y=mx+(1-m)$. We want to find $m$ such that the point $(1,1)$ is the only intersection of $y=x^2$ and $y=mx+(1-m)$. This means that $(x,y)=(1,1)$ is the only solution to the system of equations
+\begin{align*}
+y&=x^2,\\
+y&=mx+(1-m).
+\end{align*}
+Eliminating $y$ gives us $x^2-mx+(m-1)=0$, which is a quadratic equation in $x$. Clearly $x=1$ is a solution to this equation (as we already know), but it will have another solution if the discriminant is positive. So for $x=1$ to be the only solution, we must have $m^2-4(m-1)=0$. This simplifies to $(m-2)^2=0$, so $m=2$. (Note that for all other values of $m$, the discriminant is positive, so there are two solutions.) Therefore, the slope of the tangent line is $m=2$, and the equation of the line is $y=2x-1$.\qedhere
+\end{solution}
+
+\CalculusBeside[.24\linewidth]{%
+We can sketch a picture of this, as shown to the right, to convince ourselves that we did the right thing. It does indeed look like the correct tangent line. This all looks fine, but it seems like a lot of trouble to go through just to find a tangent line. Another issue is that there is another line that intersects $y=x^2$ only at the point $(1,1)$, and that is the line $x=1$. We didn’t get that line in our solution above because its slope is undefined. (Remember our “other than a vertical line” qualifier in the first sentence of our solution to Problem~\ref{prob:c03-01}.)
+
+Moreover, we can see that in any graph $y=f(x)$, the line $x=a$ will intersect the graph in only one point, namely $(a,f(a))$. This is the Vertical Line Test for graphs of functions: there is only one $y$-value for each possible $x$-value in the domain.
+
+We can revise our provisional definition to exclude vertical tangent lines:
+}{\CalculusParabolaTangent}
+
+\begingroup
+\renewcommand\AlgebraDefinitionsLabel{Provisional Definition \#2:}
+\begin{definitions}
+A \textbf{tangent line} to the graph of $y=f(x)$ at the point $(a,f(a))$, where $a$ is in the domain of $f$, is a line $\ell$, not parallel to the $y$-axis, passing through $(a,f(a))$ that does not intersect the graph at any other point.
+\end{definitions}
+\endgroup
+
+But there’s a more significant flaw, as we’ll see with a slightly more complicated example:
+
+\begin{problem}{c03-02}
+Find the equation of the tangent line to the graph of $y=x^3+x$ at the point $(1,2)$.
+\end{problem}
+\begin{solution}{c03-02}
+A non-vertical line through $(1,2)$ has the equation $(y-2)=m(x-1)$. So we are looking for a value of $m$ that gives only the solution $(x,y)=(1,2)$ to the system
+\begin{align*}
+y&=x^3+x,\\
+y&=mx+(2-m).
+\end{align*}
+Setting the two equations equal gives $x^3+(1-m)x+(m-2)=0$. We know that $x=1$ is always a solution, so we can factor the equation and get $(x-1)(x^2+x-(m-2))=0$. We need the cubic to have no other roots, so either the quadratic has the double root $x=1$, or the quadratic has no roots (since we want $x=1$ to be the only root of the original cubic). The only monic quadratic with double root $x=1$ is $x^2-2x+1$, which clearly does not match our quadratic, so the only possibility is for the quadratic to have no root.
+
+Thus, we need the discriminant of the quadratic to be negative. The discriminant is $1+4(m-2)$, which is negative when $m<\tfrac74$. So any line with slope less than $\tfrac74$ through $(1,2)$ intersects the graph of $y=x^3+x$ only at the point $(1,2)$.\qedhere
+\end{solution}
+
+\CalculusBeside[.24\linewidth]{%
+This is a bad state of affairs. We have a whole range of “tangent” lines. Worse, none of these lines really look like good candidates for a tangent line, as they all “cross” the graph, as shown in the diagram to the right. If we think back to our original circle example, the tangent line through a point on a circle just “touches” the circle without “crossing” it. We’d like that property to be true of more general tangents to graphs.
+}{\CalculusCubicCrossings}
+
+We can see a little bit of what’s really going on here if we look at the value of $m$ that makes our quadratic $x^2+x-(m-2)$ also have a root of $x=1$. Plugging in $x=1$ gives $2-(m-2)=0$, so $m=4$. If we draw the line with slope 4 through the point $(1,2)$, which is the line $y=4x-2$, then we get the picture at left below. This looks like what we should have as our “tangent line” to $y=x^3+x$ at $(1,2)$: it just “touches” the curve at $(1,2)$, but doesn’t cross it. However, this line has the unfortunate property that it intersects the curve at another point, namely $(-2,-10)$, as shown in the picture to the left below. Should we be worried about this?
+
+\noindent
+\begin{minipage}[c]{.2\linewidth}
+\centering\CalculusCubicTangent
+\end{minipage}\hfill
+\begin{minipage}[c]{.77\linewidth}
+The number of words that appear inside quotation marks in the last two paragraphs is a sign that we’re being too vague. So we’ll try to define precisely what a tangent line is, but as we’ve seen, this is not easy.
+
+However, what is easy to define is a secant line:
+
+\begin{definitions}
+A \textbf{secant line} of the graph $y=f(x)$ is any line that intersects the graph in at least two distinct points.
+\end{definitions}
+\end{minipage}\par
+
+So given two points $P=(a,f(a))$ and $Q=(b,f(b))$ on the graph of $y=f(x)$, with $a\ne b$, the line $\overleftrightarrow{PQ}$ is a secant line. Unless the graph of $y=f(x)$ is a line---that is, unless $f(x)$ is a linear polynomial or a constant---we expect that there will be infinitely many secant lines through $P$. However, if $Q$ is very close to $P$, then the secant line $\overleftrightarrow{PQ}$ is very close to what we want to be the tangent line at $P$. In fact, as $Q$ approaches $P$, then the secant line approaches the tangent line:
+
+\begin{center}
+\CalculusSecantSequence
+\end{center}
+
+“Approaches”\dots\ this sounds like a job for a limit!

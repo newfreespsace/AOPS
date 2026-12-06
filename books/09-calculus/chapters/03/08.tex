@@ -1,0 +1,94 @@
+% 原书印刷第 84–86 页（PDF 第 99–101 页），止于 3.B 节前。
+\begin{problem}{c03-41}
+证明：若函数 $f$ 和 $g$ 都可导，且对实数 $a$，$(g\circ f)(a)$ 有定义，则
+\[
+(g\circ f)'(a)=g'(f(a))f'(a).
+\]
+\end{problem}
+
+\begin{sidenote}
+下面的论证主要依据 [Sp，第 10 章]。这个结论还有其他证法，但在我见过的证法中，[Sp] 的论证最为简洁。
+\end{sidenote}
+
+\begin{solution}{c03-41}
+和原书第 73 页一样，从 $(g\circ f)'(a)$ 的极限定义出发：
+\[
+(g\circ f)'(a)=\lim_{h\to0}\frac{g(f(a+h))-g(f(a))}h.
+\]
+我们想让上式右边出现 $f'(a)$，看来需要在分子里引入 $f(a+h)-f(a)$。所以把式子乘以它。当然，既然乘了它，就还得除以它：
+\begin{equation}
+\frac{g(f(a+h))-g(f(a))}h=\frac{g(f(a+h))-g(f(a))}{f(a+h)-f(a)}
+\cdot\frac{f(a+h)-f(a)}h.
+\tag{3.1}\label{eq:c03-chain-product}
+\end{equation}
+这样一来，\eqref{eq:c03-chain-product} 中第二个分式在 $h\to0$ 时的极限就是 $f'(a)$。但如果某个 $h\ne0$ 满足 $f(a+h)-f(a)=0$，就有麻烦了。此时第一个分式的分母为 $0$，所以 \eqref{eq:c03-chain-product} 中的表达式在这个 $h$ 处没有定义。
+
+为了更准确地说明问题所在及解决办法，先定义
+\[
+r(h)=\frac{g(f(a+h))-g(f(a))}{f(a+h)-f(a)}.
+\]
+这就是 \eqref{eq:c03-chain-product} 右边的第一个分式。我们想证明 $\displaystyle\lim_{h\to0}r(h)=g'(f(a))$。问题是，只要 $f(a+h)=f(a)$，$r(h)$ 就没有定义。因为求的是极限，$h=0$ 时没有定义无关紧要。但如果某个 $h\ne0$ 也没有定义，就需要处理。我们的办法是把 $r$ 的定义中所有满足 $f(a+h)=f(a)$ 的「空洞」填起来。具体来说，将 $r(h)$ 扩充成一个新函数 $\rho(h)$：
+\[
+\rho(h)=
+\begin{cases}
+\dfrac{g(f(a+h))-g(f(a))}{f(a+h)-f(a)} &\text{若 } f(a+h)\ne f(a),\\[8pt]
+g'(f(a)) &\text{若 } f(a+h)=f(a).
+\end{cases}
+\]
+用 $g'(f(a))$ 填上这些「空洞」后，$\rho$ 就没有空洞了。
+
+现在来证明 $\displaystyle\lim_{h\to0}\rho(h)=g'(f(a))$。也就是说，对任意 $\epsilon>0$，都要找到 $\delta>0$，使得
+\begin{equation}
+0<|h|<\delta\quad\Longrightarrow\quad|\rho(h)-g'(f(a))|<\epsilon.
+\tag{3.2}\label{eq:c03-rho-limit}
+\end{equation}
+由导数的定义，我们知道
+\begin{equation}
+\lim_{k\to0}\frac{g(f(a)+k)-g(f(a))}k=g'(f(a)),
+\tag{3.3}\label{eq:c03-outer-limit}
+\end{equation}
+因而可以选取 $\zeta>0$，使得
+\begin{equation}
+0<|k|<\zeta\quad\Longrightarrow\quad
+\left|\frac{g(f(a)+k)-g(f(a))}k-g'(f(a))\right|<\epsilon,
+\tag{3.4}\label{eq:c03-outer-bound}
+\end{equation}
+又因为 $f$ 在 $a$ 处连续，所以可以选取 $\delta>0$，使得
+\begin{equation}
+0<|x|<\delta\quad\Longrightarrow\quad |f(a+x)-f(a)|<\zeta.
+\tag{3.5}\label{eq:c03-inner-bound}
+\end{equation}
+
+我们断言这个 $\delta$ 就能满足 \eqref{eq:c03-rho-limit}。任取满足 $0<|h|<\delta$ 的 $h$。若 $f(a+h)=f(a)$，按定义，$\rho(h)=g'(f(a))$（这就是拿来填「空洞」的值），所以显然有
+\[
+|\rho(h)-g'(f(a))|=|g'(f(a))-g'(f(a))|=0<\epsilon,
+\]
+符合要求。如果 $f(a+h)\ne f(a)$，由 \eqref{eq:c03-inner-bound} 可知 $0<|f(a+h)-f(a)|<\zeta$。在 \eqref{eq:c03-outer-bound} 中用 $f(a+h)-f(a)$ 代替 $k$，就得到
+\begin{equation}
+\left|\frac{g(f(a)+(f(a+h)-f(a)))-g(f(a))}{f(a+h)-f(a)}-g'(f(a))\right|<\epsilon.
+\tag{3.6}\label{eq:c03-composite-bound}
+\end{equation}
+而 \eqref{eq:c03-composite-bound} 中的分式正是 $\rho(h)$：
+\[
+\frac{g(f(a)+(f(a+h)-f(a)))-g(f(a))}{f(a+h)-f(a)}
+=\frac{g(f(a+h))-g(f(a))}{f(a+h)-f(a)}=\rho(h).
+\]
+于是，\eqref{eq:c03-composite-bound} 化为
+\[
+|\rho(h)-g'(f(a))|<\epsilon,
+\]
+这就是 \eqref{eq:c03-rho-limit} 所要证明的不等式。因此，我们证明了 $\displaystyle\lim_{h\to0}\rho(h)=g'(f(a))$。
+
+现在可以证明链式法则了。注意，对所有 $h\ne0$，都可以把 \eqref{eq:c03-chain-product} 改写为
+\[
+\frac{g(f(a+h))-g(f(a))}h=\left(\rho(h)\cdot\frac{f(a+h)-f(a)}h\right),
+\]
+因为当 $f(a+h)\ne f(a)$ 时，这个等式与 \eqref{eq:c03-chain-product} 相同，而当 $f(a+h)=f(a)$ 时，上式两边都是 $0$。现在终于可以算出 $g\circ f$ 的导数：
+\begin{align*}
+(g\circ f)'(a)&=\lim_{h\to0}\frac{g(f(a+h))-g(f(a))}h\\
+&=\lim_{h\to0}\left(\rho(h)\cdot\frac{f(a+h)-f(a)}h\right)\\
+&=\left(\lim_{h\to0}\rho(h)\right)
+\cdot\left(\lim_{h\to0}\frac{f(a+h)-f(a)}h\right)\\
+&=g'(f(a))f'(a).\qedhere
+\end{align*}
+\end{solution}

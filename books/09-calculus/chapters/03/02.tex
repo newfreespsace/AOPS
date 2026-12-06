@@ -1,0 +1,254 @@
+% 原书印刷第 59–65 页（PDF 第 74–79 页），缺印刷第 63 页。
+我们来把上一节末尾的直观讨论变得严谨一些。
+
+\begin{problem}{c03-03}
+设 $P=(a,f(a))$ 是图像 $y=f(x)$ 上的一点。我们想求曲线在点 $P$ 处的切线斜率。
+\begin{problemparts}
+\item 设 $Q=(b,f(b))$ 是曲线上的另一点（因此 $b\ne a$）。求割线 $\overleftrightarrow{PQ}$ 的斜率。
+\item 令 $b=a+h$，其中 $h\ne0$，于是 $Q=(a+h,f(a+h))$。重做 (a)，用 $a$ 和 $h$ 表示斜率。
+\item 用极限来描述，$Q$「趋近」于 $P$ 是什么意思？
+\item 用极限写出图像在 $P$ 处的切线斜率。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-03}
+\leavevmode\par\nobreak
+\CalculusBeside[.32\linewidth]{%
+\begin{problemparts}
+\item 从割线 $\overleftrightarrow{PQ}$ 入手，其中 $Q=(b,f(b))$ 是与 $P$ 不同的点。照常用纵坐标之差除以横坐标之差，得到 $\overleftrightarrow{PQ}$ 的斜率。
+\[
+\overleftrightarrow{PQ}\text{ 的斜率}=\frac{f(b)-f(a)}{b-a}.
+\]
+\item 我们用 $Q$ 相对于 $P$ 的位置来表示 $Q$，省去「新」的横坐标 $b$。具体说，取一个非零实数 $h$，令 $b=a+h$，于是 $Q=(a+h,f(a+h))$。斜率的表达式就变为
+\[
+\overleftrightarrow{PQ}\text{ 的斜率}=\frac{f(a+h)-f(a)}{(a+h)-a}=\frac{f(a+h)-f(a)}h.
+\]
+\end{problemparts}
+}{\CalculusSecantTriangle{(b,f(b))}{b-a}{f(b)-f(a)}}
+
+\CalculusBeside[.33\linewidth]{%
+\begin{problemparts}[start=3]
+\item 当 $Q$ 趋近于 $P$ 时，$h$ 趋近于 $0$，割线 $\overleftrightarrow{PQ}$「趋近」于 $P$ 处的切线。最后这句话，即割线「趋近」于切线，含义还不明确，但 $h$ 趋近于 $0$ 的含义是明确的。这就是极限！
+\item 我们可以这样\emph{定义} $P$ 处的切线：它经过 $P$，斜率等于 $Q$ 趋近于 $P$ 时割线 $\overleftrightarrow{PQ}$ 的斜率的极限。于是
+\[
+P\text{ 处的切线斜率}=\lim_{h\to0}\frac{f(a+h)-f(a)}h.
+\]
+\end{problemparts}
+}{\CalculusSecantTriangle{(a+h,f(a+h))}{h}{f(a+h)-f(a)}}
+\end{solution}
+
+概括起来，我们得到了函数图像切线的如下定义（这回终于是正式定义了！）。
+
+\begin{definitions}
+若下列极限存在，则曲线 $y=f(x)$ 在点 $P=(a,f(a))$ 处的\textbf{切线}是经过 $P$ 且斜率等于该极限的直线。
+\[
+\lim_{h\to0}\frac{f(a+h)-f(a)}h
+.
+\]
+\end{definitions}
+
+\Needspace{10\baselineskip}
+这个极限在微积分中十分基本，所以有一个专门的名称。
+
+\begin{definitions}
+若下列极限存在，就称它为函数 $f$ 在 $a$ 处的\textbf{导数}，记作 $f'(a)$。
+\[
+f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h
+.
+\]
+如果这个极限存在，就说 $f$ \textbf{在 $\symbf{a}$ 处可导}。如果 $f$ 在其定义域内的每一点都可导，就说 $f$ \textbf{可导}。
+\end{definitions}
+
+\emph{按定义}，只要导数 $f'(a)$ 和切线斜率都有定义，$f'(a)$ 就等于图像在 $(a,f(a))$ 处的切线斜率。
+
+注意，我们也可以这样定义：
+\[
+f'(a)=\lim_{b\to a}\frac{f(b)-f(a)}{b-a},
+\]
+它与先前的导数定义给出完全相同的值。不过，像 $\displaystyle\lim_{h\to0}$ 这样，当变量趋近于 $0$ 时，极限通常更容易计算。导数的定义还有一些略有不同的写法，你会在练习中探究其中几种。
+
+回到前面的例子。
+
+\begin{problem}{c03-04}
+设 $f(x)=x^2$。求图像 $y=f(x)$ 在点 $(1,1)$ 处的切线。
+\end{problem}
+\begin{solution}{c03-04}
+按定义，这条直线的斜率为 $f'(1)$，所以我们计算
+\[
+f'(1)=\lim_{h\to0}\frac{f(1+h)-f(1)}h
+=\lim_{h\to0}\frac{(h+1)^2-1}{h}.
+\]
+当 $h\ne0$ 时，可以化简这个式子：
+\[
+\frac{(h+1)^2-1}h=\frac{h^2+2h}h=h+2,
+\]
+因此
+\[
+f'(1)=\lim_{h\to0}(h+2)=2.
+\]
+所以切线斜率为 $2$，且经过 $(1,1)$。因此它是 $y=2x-1$ 的图像。\qedhere
+\end{solution}
+
+除了逐点考察导数，我们也常把 $f$ 的导数看成一个函数。
+
+\begin{definitions}
+函数 $f$ 的\textbf{导函数}是函数 $f'$。对 $f$ 的定义域中使右侧极限存在的每个 $x$，都有
+\[
+f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h
+.
+\]
+\end{definitions}
+
+再回到前面的另一个例子。
+
+\begin{problem}{c03-05}
+求 $f(x)=x^3+x$ 的导函数。
+\end{problem}
+\begin{solution}{c03-05}
+写出这个极限：
+\begin{align*}
+f'(x)&=\lim_{h\to0}\frac{f(x+h)-f(x)}h\\
+&=\lim_{h\to0}\frac{((x+h)^3+(x+h))-(x^3+x)}h\\
+&=\lim_{h\to0}\frac{(x^3+3x^2h+3xh^2+h^3+x+h)-(x^3+x)}h\\
+&=\lim_{h\to0}\frac{3x^2h+3xh^2+h^3+h}h\\
+&=\lim_{h\to0}(3x^2+3xh+h^2+1)\\
+&=3x^2+1.\qedhere
+\end{align*}
+\end{solution}
+
+现在回到问题~\ref{prob:c03-02}，立刻可以看出，$f(x)=x^3+x$ 的图像在 $(1,2)$ 处的切线斜率为 $f'(1)=3(1)^2+1=4$，所以该处的切线为 $y=4x-2$。
+
+$f(x)$ 的导数有许多不同的记法：
+\[
+f'(x)\qquad Df(x)\qquad \dot f(x)\qquad
+\frac{df}{dx}\qquad\frac{d}{dx}f(x)
+\]
+我们通常用第一种记法。第二种称为\textbf{算子记法}，本书用不到它。第三种记法（在函数符号上方加一点）常见于物理，本书后面也用不到。最后两种称为\textbf{微分记法}，本章稍后还会用到。无论是否给函数取了名字，都可以用这些记法。例如，若 $f(x)=\sin x+x^3$，以下各式都表示 $f$ 的导数。
+\[
+f'(x),\ (\sin x+x^3)',\ \frac{df}{dx},\ \frac{d}{dx}f(x),\
+\frac{d}{dx}(\sin x+x^3)
+\]
+
+有了一个可用的定义，导数仍然可能不存在。给定函数 $f$ 和它的定义域中的实数 $a$，$f'(a)$ 没有定义的情形大致有三种。下面三道题将分别探究这些情形。
+
+\begin{problem}{c03-06}
+设函数 $f$ 在 $a$ 处可导（即 $f'(a)$ 有定义）。用 $f(a)$ 和 $f'(a)$ 表示 $\displaystyle\lim_{h\to0}f(a+h)$，并说明为什么由此可知 $f$ 在 $a$ 处一定连续。
+\end{problem}
+\begin{solution}{c03-06}
+从 $\displaystyle\lim_{h\to0}f(a+h)$ 出发，通过代数变形把 $f'(a)$ 的定义引进来：
+\begin{align*}
+\lim_{h\to0}f(a+h)
+&=\lim_{h\to0}(f(a+h)-f(a)+f(a))\\
+&=\lim_{h\to0}\left(\frac{f(a+h)-f(a)}h\cdot h+f(a)\right)\\
+&=\lim_{h\to0}\left(\frac{f(a+h)-f(a)}h\right)\cdot\lim_{h\to0}h+\lim_{h\to0}f(a).
+\end{align*}
+最后一行的第一个极限正是 $f'(a)$ 的定义式。根据 $f$ 在 $a$ 处可导的假设，它一定存在。计算式中的其余极限，得到
+\[
+\lim_{h\to0}f(a+h)=f'(a)\cdot0+f(a)=f(a).
+\]
+因此，$\displaystyle\lim_{h\to0}f(a+h)=f(a)$。这正等价于 $\displaystyle\lim_{x\to a}f(x)=f(a)$，所以 $f$ 在 $a$ 处连续。\qedhere
+\end{solution}
+
+由问题~\ref{prob:c03-06} 可知以下基本事实。
+
+\begin{concept}
+可导必连续。也就是说，只有当 $f$ 在 $a$ 处连续时，$f'(a)$ 才有定义。如果 $f$ 在 $a$ 处不连续，那么 $f'(a)$ 就没有定义。
+\end{concept}
+
+\begin{important}
+连续不一定可导。
+\end{important}
+
+下一道题给出了一个连续却并非处处可导的函数。
+
+\begin{problem}{c03-07}
+设 $f(x)=|x|$ 为绝对值函数。
+\begin{problemparts}
+\item 当 $x>0$ 时，$f'(x)$ 是多少？
+\item 当 $x<0$ 时，$f'(x)$ 是多少？
+\item 试着计算 $f'(0)$，验证它没有定义。
+\item 结合 $f$ 的图像，解释为什么 $f'(0)$ 没有定义。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-07}
+\begin{problemparts}
+\item 如果 $x>0$，那么 $f(x)=|x|=x$。因此，只考虑充分接近 $0$ 的 $h$，使得 $x+h>0$，就可以写成
+\[
+f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h
+=\lim_{h\to0}\frac{|x+h|-|x|}h
+=\lim_{h\to0}\frac{(x+h)-x}h
+=\lim_{h\to0}\frac hh=1.
+\]
+因此，对所有 $x>0$，都有 $f'(x)=1$。
+\end{problemparts}
+\renewcommand\qedsymbol{}
+\end{solution}
+
+\textit{译者注}　底本缺印刷第 63 页，问题~\ref{prob:c03-07} 的后续解答待补。
+
+\begin{problem}{c03-08}
+设 $f(x)=\sqrt[3]{x}$。
+\begin{problemparts}
+\item 用导数的定义解释为什么 $f'(0)$ 没有定义。
+\item 结合 $f$ 的图像解释为什么 $f'(0)$ 没有定义。
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-08}
+\begin{problemparts}
+\item 我们可以尝试用导数的定义计算 $f'(0)$：
+\[
+f'(0)=\lim_{h\to0}\frac{f(h)-f(0)}h=\lim_{h\to0}\frac{\sqrt[3]{h}}h
+=\lim_{h\to0}\frac1{\sqrt[3]{h^2}}.
+\]
+但这个极限不存在。当 $h\to0$ 时，分母可以任意小，所以分式可以任意大。（我们可以写成 $\displaystyle\lim_{h\to0}\frac1{\sqrt[3]{h^2}}=+\infty$，第 6 章会进一步讨论。）
+\item
+\CalculusBeside[.29\linewidth]{%
+右图画出了 $y=\sqrt[3]{x}$ 的图像及其在 $(0,0)$ 处的「切线」。从几何上看，自然会把竖直直线 $x=0$ 当作切线。但回想一下，我们的切线定义排除了竖直直线，因为按定义，$f'(x)$ 是 $x$ 处的切线斜率，而竖直直线的斜率没有定义。因此 $f'(0)$ 没有定义。
+}{\CalculusCubeRoot}
+\end{problemparts}
+\end{solution}
+
+\begin{concept}
+如果图像 $y=f(x)$ 在 $(a,f(a))$ 处有一条竖直的「切线」，那么 $f'(a)$ 没有定义。
+\end{concept}
+
+下面总结前三道题中出现的不可导情形。
+
+\begin{important}
+给定函数 $f$ 和数 $a\in\Dom f$，导数 $f'(a)$ 没有定义的原因主要有三种：
+\AlgebraCalloutItem{$f$ 在 $a$ 处不连续}
+\AlgebraCalloutItem{$f$ 的图像在 $(a,f(a))$ 处有尖角}
+\AlgebraCalloutItem{$f$ 的图像在 $(a,f(a))$ 处有竖直切线}
+\end{important}
+
+偶尔也会遇到更特殊的原因，使 $f'(a)$ 没有定义。不过，你平时遇到的例子几乎都属于以上三类。
+
+\Exercises
+\begin{exercise}
+用导数的极限定义求下列函数的导数：
+\begin{tasks}(2)
+\task $f(x)=c$，其中 $c$ 为任意实数
+\task $f(x)=2x$
+\end{tasks}
+\begin{tasks}[start=3](3)
+\task $f(x)=x^2-3x$
+\task $f(x)=(x-1)^3$
+\task $f(x)=\dfrac1{2x}$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+求曲线 $y=x^4+3$ 在点 $(1,4)$ 处的切线方程。
+\end{exercise}
+\begin{exercise}
+求 $f(x)=\dfrac{x^2}2$ 的图像在点 $(2,2)$ 处的切线方程。
+\end{exercise}
+\begin{exercise}
+找一个定义域为 $\mathbb R$ 的函数 $f$，使它在整个 $\mathbb R$ 上连续，但在 $x=0$ 和 $x=1$ 处均不可导。
+\end{exercise}
+\begin{exercise}*
+假设我们把导数定义为
+\[
+f'(a)=\lim_{h\to0}\frac{f(a)-f(a-h)}h.
+\]
+这与先前的定义等价吗？为什么？
+\CalculusHints{93, 282}
+\end{exercise}

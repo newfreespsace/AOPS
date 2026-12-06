@@ -1,0 +1,94 @@
+% Printed pages 84–86 (source PDF pages 99–101), ending before Section 3.B.
+\begin{problem}{c03-41}
+Prove that if $f$ and $g$ are differentiable functions, and if $a\in\mathbb R$ is such that $(g\circ f)(a)$ exists, then
+\[
+(g\circ f)'(a)=g'(f(a))f'(a).
+\]
+\end{problem}
+
+\begin{sidenote}
+The argument presented below is largely based on the argument in [Sp, Chapter 10]. There are other ways to prove this, but I find the argument in [Sp] to be the nicest I’ve seen.
+\end{sidenote}
+
+\begin{solution}{c03-41}
+We start as we did on page 73, with the limit definition of $(g\circ f)'(a)$:
+\[
+(g\circ f)'(a)=\lim_{h\to0}\frac{g(f(a+h))-g(f(a))}h.
+\]
+We want an $f'(a)$ term to appear on the right side of the above, thus it appears that we’ll need to have $f(a+h)-f(a)$ in the numerator. So let’s multiply by it. Of course, if we multiply by it, we have to divide by it too:
+\begin{equation}
+\frac{g(f(a+h))-g(f(a))}h=\frac{g(f(a+h))-g(f(a))}{f(a+h)-f(a)}
+\cdot\frac{f(a+h)-f(a)}h.
+\tag{3.1}\label{eq:c03-chain-product}
+\end{equation}
+This is nice: the second fraction in \eqref{eq:c03-chain-product} has limit $f'(a)$ as $h\to0$. But we have a problem if some $h\ne0$ satisfies $f(a+h)-f(a)=0$. If this occurs, then the expression in \eqref{eq:c03-chain-product} is not defined at that $h$, because the denominator of the first term is 0.
+
+To be a little more precise about what the problem is here and how to fix it, suppose we define
+\[
+r(h)=\frac{g(f(a+h))-g(f(a))}{f(a+h)-f(a)}.
+\]
+This is the first fraction on the right side of \eqref{eq:c03-chain-product}. We’d like to be able to show that $\displaystyle\lim_{h\to0}r(h)=g'(f(a))$. The problem is that $r(h)$ is undefined wherever $f(a+h)=f(a)$. This is not an issue at $h=0$, because we’re taking a limit, but it is an issue if this happens at any $h\ne0$. So what we’ll do is use some “spackle” and fill in the “holes” in the definition of $r$ that occur where $f(a+h)=f(a)$. Specifically, we extend $r(h)$ to a new function $\rho(h)$ by:
+\[
+\rho(h)=
+\begin{cases}
+\dfrac{g(f(a+h))-g(f(a))}{f(a+h)-f(a)} &\text{if } f(a+h)\ne f(a),\\[8pt]
+g'(f(a)) &\text{if } f(a+h)=f(a).
+\end{cases}
+\]
+Now $\rho$ doesn’t have any holes, since we’ve filled the holes with the value $g'(f(a))$.
+
+We now show that $\displaystyle\lim_{h\to0}\rho(h)=g'(f(a))$. This means that for any $\epsilon>0$, we need to be able to find $\delta>0$ such that
+\begin{equation}
+0<|h|<\delta\quad\Longrightarrow\quad|\rho(h)-g'(f(a))|<\epsilon.
+\tag{3.2}\label{eq:c03-rho-limit}
+\end{equation}
+However, we know by definition that
+\begin{equation}
+\lim_{k\to0}\frac{g(f(a)+k)-g(f(a))}k=g'(f(a)),
+\tag{3.3}\label{eq:c03-outer-limit}
+\end{equation}
+which means that we can choose $\zeta>0$ such that
+\begin{equation}
+0<|k|<\zeta\quad\Longrightarrow\quad
+\left|\frac{g(f(a)+k)-g(f(a))}k-g'(f(a))\right|<\epsilon,
+\tag{3.4}\label{eq:c03-outer-bound}
+\end{equation}
+and we know that $f$ is continuous at $a$, so we can choose $\delta>0$ such that
+\begin{equation}
+0<|x|<\delta\quad\Longrightarrow\quad |f(a+x)-f(a)|<\zeta.
+\tag{3.5}\label{eq:c03-inner-bound}
+\end{equation}
+
+We claim that this is the $\delta$ that satisfies \eqref{eq:c03-rho-limit}. To see why, let $h$ be given such that $0<|h|<\delta$. If $f(a+h)=f(a)$, then by definition $\rho(h)=g'(f(a))$ (remember, this is the “spackle”), so clearly
+\[
+|\rho(h)-g'(f(a))|=|g'(f(a))-g'(f(a))|=0<\epsilon,
+\]
+as needed. On the other hand, if $f(a+h)\ne f(a)$, then we use \eqref{eq:c03-inner-bound} to get $0<|f(a+h)-f(a)|<\zeta$. Then, plugging $f(a+h)-f(a)$ in for $k$ in \eqref{eq:c03-outer-bound}, we get
+\begin{equation}
+\left|\frac{g(f(a)+(f(a+h)-f(a)))-g(f(a))}{f(a+h)-f(a)}-g'(f(a))\right|<\epsilon.
+\tag{3.6}\label{eq:c03-composite-bound}
+\end{equation}
+But that fraction in \eqref{eq:c03-composite-bound} is just $\rho(h)$:
+\[
+\frac{g(f(a)+(f(a+h)-f(a)))-g(f(a))}{f(a+h)-f(a)}
+=\frac{g(f(a+h))-g(f(a))}{f(a+h)-f(a)}=\rho(h).
+\]
+Thus, \eqref{eq:c03-composite-bound} becomes
+\[
+|\rho(h)-g'(f(a))|<\epsilon,
+\]
+which is what we needed to establish in \eqref{eq:c03-rho-limit}. Therefore, we have shown that $\displaystyle\lim_{h\to0}\rho(h)=g'(f(a))$.
+
+Now we can prove the Chain Rule. We modify \eqref{eq:c03-chain-product} by observing that, for all $h\ne0$, we have
+\[
+\frac{g(f(a+h))-g(f(a))}h=\left(\rho(h)\cdot\frac{f(a+h)-f(a)}h\right),
+\]
+because if $f(a+h)\ne f(a)$, this is the same expression that we had in \eqref{eq:c03-chain-product}, and if $f(a+h)=f(a)$, then both sides of the above are $0$. Thus, we can now finally complete the computation of the derivative of $g\circ f$:
+\begin{align*}
+(g\circ f)'(a)&=\lim_{h\to0}\frac{g(f(a+h))-g(f(a))}h\\
+&=\lim_{h\to0}\left(\rho(h)\cdot\frac{f(a+h)-f(a)}h\right)\\
+&=\left(\lim_{h\to0}\rho(h)\right)
+\cdot\left(\lim_{h\to0}\frac{f(a+h)-f(a)}h\right)\\
+&=g'(f(a))f'(a).\qedhere
+\end{align*}
+\end{solution}

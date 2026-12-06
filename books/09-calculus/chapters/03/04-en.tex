@@ -1,0 +1,307 @@
+% Printed pages 72–77 (source PDF pages 88–93).
+In Problem~\ref{prob:c03-11}(d), we saw that
+\[
+\frac{d}{dx}(2x+3)^3=6(2x+3)^2,
+\]
+although computing this required us first to expand $(2x+3)^3$ using the Binomial Theorem and then take the derivative of each monomial. We’d like a quicker way to compute such a derivative.
+
+Let’s look at another example:
+
+\begin{problem}{c03-15}
+Our goal is to find an easy way to compute
+\[
+\frac{d}{dx}(x^2+1)^5
+\]
+\emph{without} applying the Binomial Theorem.
+\begin{problemparts}
+\item First compute it the long way, by expanding $(x^2+1)^5$ using the Binomial Theorem and then taking the derivative.
+\item Does your answer from part (a) factor nicely?
+\item Let $f(x)=(x^2+1)$ and $g(x)=x^5$. Write the function $(x^2+1)^5$ as a composition of $f$ and $g$.
+\item Can you algebraically manipulate the derivative of the composition to write it in terms of $f$, $f'$, $g$, and $g'$?
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-15}
+Before we begin, note the following incorrect solution:
+\begin{bogussolution}
+\[
+\frac{d}{dx}(x^2+1)^5=5(x^2+1)^4.
+\]
+\end{bogussolution}
+This is not correct; we cannot take our $\dfrac{d}{dx}x^5=5x^4$ rule and directly apply it to more complicated expressions raised to a power.
+\begin{problemparts}
+\item Consider the function $h(x)=(x^2+1)^5$. We can certainly compute its derivative by expanding it into a polynomial using the Binomial Theorem:
+\[
+h(x)=x^{10}+5x^8+10x^6+10x^4+5x^2+1,
+\]
+and hence
+\[
+h'(x)=10x^9+40x^7+60x^5+40x^3+10x.
+\]
+\item Our answer from part (a) is somewhat ugly, especially compared to the relatively nice expression that we started with. But, if you’re observant, you might notice that the above polynomial factors quite nicely:
+\[
+h'(x)=10x(x^8+4x^6+6x^4+4x^2+1)=10x(x^2+1)^4.
+\]
+That’s a lot nicer, and it seems related to our original $h(x)=(x^2+1)^5$.
+\item If we set $f(x)=(x^2+1)$ and $g(x)=x^5$, then $h(x)=(g\circ f)(x)=g(f(x))=(x^2+1)^5$; that is, $h$ is the composition of $g$ and $f$.
+\item At the beginning, if we had been naive and treated $(x^2+1)^5$ as if it were $x^5$, then we might have made the bogus conclusion that its derivative is $5(x^2+1)^4$. As we saw, this is incorrect, by a factor of $2x$, as the actual derivative is
+\[
+h'(x)=10x(x^2+1)^4.
+\]
+Where did the extra factor of $2x$ come from? Hmmm\dots\ if we look at what’s inside the parenthesis, we see the interesting coincidence that
+\[
+\frac{d}{dx}(x^2+1)=2x.
+\]
+That’s no coincidence! We can break up $h'(x)$ as follows:
+\[
+h'(x)=10x(x^2+1)^4=(2x)(5(x^2+1)^4).
+\]
+We see that the first term is just $f'(x)$. The second term is $g'(f(x))$: we plug $f(x)=(x^2+1)$ into $g'(x)=5x^4$ to get $g'(f(x))=5(x^2+1)^4$.\qedhere
+\end{problemparts}
+\end{solution}
+
+Based on our work on Problem~\ref{prob:c03-15}, our conjecture is:
+
+\begin{important}
+If $f$ and $g$ are differentiable functions, and if $(g\circ f)$ exists, then
+\[
+(g\circ f)'(x)=g'(f(x))f'(x).
+\]
+This is known as the \textbf{Chain Rule}.
+\end{important}
+
+We can get some idea of why the Chain Rule is true by looking at the limit definition of the derivative of $(g\circ f)$:
+\[
+(g\circ f)'(x)=\lim_{h\to0}\frac{g(f(x+h))-g(f(x))}h.
+\]
+Since we know that we want an $f'(x)$ term to appear, we expect that we’ll need to have $f(x+h)-f(x)$ in the numerator somewhere. So let’s multiply the above limit by $\dfrac{f(x+h)-f(x)}{f(x+h)-f(x)}=1$. Of course, this is only valid if $f(x+h)-f(x)\ne0$, so for the moment assume that $f(x+h)\ne f(x)$ for sufficiently small nonzero $h$. Then we have
+\begin{align*}
+(g\circ f)'(x)&=\lim_{h\to0}\left(\frac{g(f(x+h))-g(f(x))}{f(x+h)-f(x)}
+\cdot\frac{f(x+h)-f(x)}h\right)\\
+&=\left(\lim_{h\to0}\frac{g(f(x+h))-g(f(x))}{f(x+h)-f(x)}\right)
+\left(\lim_{h\to0}\frac{f(x+h)-f(x)}h\right).
+\end{align*}
+This second term is just the definition of $f'(x)$, so we have
+\[
+(g\circ f)'(x)=\left(\lim_{h\to0}\frac{g(f(x+h))-g(f(x))}{f(x+h)-f(x)}\right)f'(x).
+\]
+So all we have left to do to establish the Chain Rule is to show that
+\begin{equation}
+\lim_{h\to0}\frac{g(f(x+h))-g(f(x))}{f(x+h)-f(x)}=g'(f(x)).
+\tag{$\star$}\label{eq:c03-chain-limit}
+\end{equation}
+This seems plausible: as $f(x+h)$ approaches $f(x)$, the fraction on the left side of \eqref{eq:c03-chain-limit} is the slope of the secant line from $(f(x),g(f(x)))$ to $(f(x+h),g(f(x+h)))$, so its limit as $h$ approaches 0 should be the derivative of $g$ at $f(x)$, which is $g'(f(x))$.
+
+In fact, \eqref{eq:c03-chain-limit} is true provided we make the assumption that $f(x+h)\ne f(x)$ for sufficiently small nonzero $h$, but the proof is a somewhat tedious $\delta$-$\epsilon$ argument. We also have not addressed the issue of what happens if $f(x+h)=f(x)$ for values of $h$ arbitrarily close to 0. We can fix these issues and get a rigorous proof of the Chain Rule, but the proof is rather technical, so we will defer the proof to Section 3.A.
+
+It is often easier to remember the Chain Rule using differential notation. To do so, we write $g(f(x))=g(u)$, so that $u=f(x)$. Then the Chain Rule is
+\[
+\frac{dg}{dx}=\frac{dg}{du}\cdot\frac{du}{dx}.
+\]
+For example, consider the function in Problem~\ref{prob:c03-15}, $(x^2+1)^5$. We’ll write this as $g(u)=u^5$, where $u=x^2+1$. Then, applying the Chain Rule, we have
+\begin{align*}
+\frac{dg}{dx}&=\frac{dg}{du}\cdot\frac{du}{dx}
+=\frac{d}{du}(u^5)\cdot\frac{d}{dx}(x^2+1)\\
+&=5u^4\cdot2x\\
+&=5(x^2+1)^4\cdot2x=10x(x^2+1)^4.
+\end{align*}
+Note especially the final step: we want our final answer to be solely in terms of $x$ and not have any $u$ terms. The advantage of thinking of the Chain Rule using this notation is that we can informally remember the Chain Rule as “canceling the $du$ terms” when we multiply the “fractions” $dg/du$ and $du/dx$.
+
+\begin{warning}
+$dg/du$ and $du/dx$ are not really fractions. It’s just a notation that happens to be very convenient for keeping track of the Chain Rule.
+\end{warning}
+
+In practice, we usually won’t go to all the trouble to write out $dg/dx$ or $(g\circ f)'$ or anything like that. Once you become adept with the Chain Rule, you’ll just write the whole calculation out on one line, like so:
+\[
+((x^2+1)^5)'=5(x^2+1)^4(x^2+1)'=5(x^2+1)^4(2x)=10x(x^2+1)^4.
+\]
+
+\begin{problem}{c03-16}
+Compute the following derivatives:
+\begin{problemparts}
+\item $\dfrac{d}{dx}(2x^2-5x)^3$
+\item $\dfrac{d}{dx}\dfrac1{(1-x^4)^2}$
+\item $\dfrac{d}{dx}((x^3-1)^2+9x)^6$
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-16}
+All of these are straightforward applications of the Chain Rule.
+\begin{problemparts}
+\item Let $f(x)=2x^2-5x$ and $g(x)=x^3$. Then our function is $g(f(x))$, so by the Chain Rule, we have:
+\[
+\frac{d}{dx}(2x^2-5x)^3=g'(f(x))f'(x)=3(2x^2-5x)^2(4x-5).
+\]
+\item Write the function as $(1-x^4)^{-2}$. Then apply the Chain Rule:
+\[
+((1-x^4)^{-2})'=-2(1-x^4)^{-3}(-4x^3)=\frac{8x^3}{(1-x^4)^3}.
+\]
+\item We apply the Chain Rule twice:
+\begin{align*}
+(((x^3-1)^2+9x)^6)'&=6((x^3-1)^2+9x)^5((x^3-1)^2+9x)'\\
+&=6((x^3-1)^2+9x)^5(2(x^3-1)(x^3-1)'+9)\\
+&=6((x^3-1)^2+9x)^5(2(x^3-1)(3x^2)+9)\\
+&=6((x^3-1)^2+9x)^5(6x^2(x^3-1)+9).\qedhere
+\end{align*}
+\end{problemparts}
+\end{solution}
+
+The Chain Rule works equally well with “special” functions too. As part of the next problem, we will use the “$u$” notation for the Chain Rule computation.
+
+\begin{problem}{c03-17}
+Compute the derivatives of the following functions:
+\begin{problemparts}
+\item $\cos(4x)$
+\item $e^{x^3}$
+\item $\log(\sin x)$
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-17}
+\begin{problemparts}
+\item Write the function as $\cos(u)$, where $u=4x$. Then the derivative is
+\[
+(\cos(u))'\cdot\frac{du}{dx}=(-\sin(u))\cdot\frac{d}{dx}(4x)=-4\sin(u)=-4\sin(4x).
+\]
+Note the importance of the final step: make sure that the final answer is in terms of the original variable, and does not contain any temporary variable or function that we introduced to help our Chain Rule calculation. Eventually you will get proficient at this type of computation, and you won’t need all the intermediate steps---you can just write
+\[
+\frac{d}{dx}(\cos(4x))=-4\sin(4x).
+\]
+\item Write as $e^u$ where $u=x^3$. Then
+\[
+(e^{x^3})'=(e^u)'=e^u\cdot\frac{du}{dx}=e^u\cdot3x^2=3x^2e^{x^3}.
+\]
+\item We’ll consolidate the steps without using $u$:
+\[
+\frac{d}{dx}\log(\sin x)=\frac1{\sin x}\cdot\frac{d}{dx}(\sin x)
+=\frac{\cos x}{\sin x}=\cot x.\qedhere
+\]
+\end{problemparts}
+\end{solution}
+
+One neat application of the Chain Rule is the formula for the derivative of an inverse function.
+
+\begin{problem}{c03-18}
+Find $(f^{-1}(x))'$, the derivative of the inverse function of $f$, and determine where it is defined.
+\end{problem}
+\begin{solution}{c03-18}
+Of course, we know that $f(f^{-1}(x))=x$, by definition, so
+\[
+\frac{d}{dx}f(f^{-1}(x))=\frac{d}{dx}(x)=1.
+\]
+But by the Chain Rule,
+\[
+1=\frac{d}{dx}f(f^{-1}(x))=f'(f^{-1}(x))(f^{-1}(x))'.
+\]
+Thus, assuming that $f'$ is nonzero, we have
+\[
+(f^{-1}(x))'=\frac1{f'(f^{-1}(x))}.\qedhere
+\]
+\end{solution}
+
+\begin{important}
+The \textbf{Inverse Function Rule}: if $f$ is a function with inverse $f^{-1}$, then
+\[
+(f^{-1}(x))'=\frac1{f'(f^{-1}(x))}
+\]
+wherever $f'(f^{-1}(x))\ne0$.
+\end{important}
+
+This result opens up a lot more derivative computations for us. A particularly important one (whose importance we will see in Chapter 5) is:
+
+\begin{problem}{c03-19}
+Compute $\dfrac{d}{dx}(\sin^{-1}x)$.
+\end{problem}
+\begin{solution}{c03-19}
+By the Inverse Function Rule, and since $\dfrac{d}{dx}(\sin x)=\cos x$, we have
+\[
+\frac{d}{dx}(\sin^{-1}x)=\frac1{\cos(\sin^{-1}x)}.
+\]
+But for any $x\in(-1,1)$, we have $\cos(\sin^{-1}x)=\sqrt{1-x^2}$, where we take the positive square root since $\sin^{-1}x\in(-\tfrac\pi2,\tfrac\pi2)$. Thus,
+\[
+\frac{d}{dx}(\sin^{-1}x)=\frac1{\sqrt{1-x^2}}.\qedhere
+\]
+\end{solution}
+
+We will leave it as an exercise to compute
+\[
+\frac{d}{dx}(\tan^{-1}x)=\frac1{1+x^2}
+,
+\]
+the importance of which we will also see in Chapter 5.
+
+\begin{problem}{c03-20}
+Compute $\dfrac{d}{dx}\sqrt{x}$.
+\end{problem}
+\begin{solution}{c03-20}
+Think of $\sqrt{x}$ as the inverse function of $f(x)=x^2$ when $x$ is a positive real number. Therefore $f'(x)=2x$, and we can use the Inverse Function Rule, giving:
+\[
+\frac{d}{dx}\sqrt{x}=\frac1{2\sqrt{x}}.
+\]
+Note that if we had written our initial function as $\sqrt{x}=x^{1/2}$, then this is consistent with our exponent derivative rule:
+\[
+\frac{d}{dx}x^{1/2}=\frac12x^{-1/2}.\qedhere
+\]
+\end{solution}
+
+We can use the same general process, which we will leave as an exercise, to show:
+
+\begin{important}
+For any rational number $r$,
+\[
+\frac{d}{dx}x^r=rx^{r-1}.
+\]
+\end{important}
+
+In fact, the result is true for any real number $r$, rational or irrational, as we can see with the following computation:
+
+\begin{problem}{c03-21}
+\begin{problemparts}
+\item Recall that in Chapter 1, we assumed that $(e^a)^b=e^{ab}$ for any $a,b\in\mathbb R$. Using this, show that $x^r=\exp(r\log x)$ for any $x>0$ and $r\in\mathbb R$.
+\item Use this to prove that $\dfrac{d}{dx}x^r=rx^{r-1}$.
+\end{problemparts}
+\end{problem}
+\begin{solution}{c03-21}
+\begin{problemparts}
+\item We recall that $x=\exp(\log x)$, since $\exp$ and $\log$ are inverses. Thus
+\[
+x^r=(e^{\log x})^r=e^{r\log x}=\exp(r\log x).
+\]
+\item By the Chain Rule, and the fact that $\dfrac{d}{dx}e^x=e^x$, we have
+\begin{align*}
+\frac{d}{dx}x^r&=\frac{d}{dx}\exp(r\log x)\\
+&=\exp(r\log x)\cdot(r\log x)'\\
+&=\exp(r\log x)\cdot\frac rx\\
+&=x^r\cdot\frac rx=rx^{r-1}.\qedhere
+\end{align*}
+\end{problemparts}
+\end{solution}
+
+\Exercises
+\begin{exercise}
+Compute the derivatives of the following functions:
+\begin{tasks}(4)
+\task $(3x^4+x)^5$
+\task $\sqrt{x^2-1}$
+\task $\log(x^3+\cos x)$
+\task $\sin\sqrt{x}$
+\task $e^{-2x^2}$
+\task $\sin^{-1}\theta^2$
+\task $\sqrt{1+(x^2+1)^3}$
+\task $e^{e^x}$
+\end{tasks}
+\end{exercise}
+\begin{exercise}
+Assuming that $\dfrac{d}{dx}e^x=e^x$, prove that $\dfrac{d}{dx}(\log x)=\dfrac1x$.
+\end{exercise}
+\begin{exercise}
+\begin{problemparts}
+\item Let $n$ be a nonzero integer. Show that $\dfrac{d}{dx}x^{1/n}=\dfrac1n x^{(1/n-1)}$.
+\item Let $q$ be a nonzero rational number. Use part (a) to show that $\dfrac{d}{dx}x^q=qx^{q-1}$.
+\end{problemparts}
+\end{exercise}
+\begin{exercise}*
+Compute $\dfrac{d}{dx}(\tan^{-1}x)$. Your final answer should not contain any trig functions.
+\end{exercise}
+\begin{exercise}*
+The derivative of the derivative of $f$ is called the \textbf{second derivative} of $f$, denoted $f''$. A nonzero polynomial $f(x)$ with real coefficients has the property that $f(x)=f'(x)f''(x)$. What is the leading coefficient of $f(x)$?
+\ProblemSource{HMMT}
+\CalculusHints{261}
+\end{exercise}

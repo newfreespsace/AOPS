@@ -1,0 +1,70 @@
+% Printed pages 78–79 (source PDF pages 94–95); the continuation on printed page 80 is missing.
+Consider a continuous function defined on a closed interval $[a,b]$. By our work in Chapter 2, we know that this function must attain a maximum at some point $c\in[a,b]$. What do we know about the derivative at this point? Looking at a sample sketch should give us some idea. We see that the graph tends to “flatten out” at its maximum, and thus the tangent line at the point $(c,f(c))$ is horizontal.
+
+\begin{center}
+\CalculusRolleGraph{.28\linewidth}
+\end{center}
+
+This gives us a conjecture:
+
+\begin{problem}{c03-22}
+Let $f$ be a continuous function on a closed interval $[a,b]$, and let $c\in(a,b)$ be a point at which $f$ attains its maximum on $[a,b]$. Show that if $f$ is differentiable at $c$, then $f'(c)=0$.
+\end{problem}
+
+Before we present the solution, note that there are a couple of subtle yet important conditions in this problem. First, $f$ might attain its maximum at one of the endpoints of $[a,b]$, and there’s no reason to expect that $f'=0$ at these points, as the diagram on the left below shows. Second, $f$ might not be differentiable at its maximum, as the diagram on the right below shows.
+
+\begin{center}
+\CalculusMaximumExceptions
+\end{center}
+
+\begin{solution}{c03-22}
+Let $c\in(a,b)$ be the point where $f$ attains its maximum. We write the definition of the derivative $f'(c)$:
+\[
+f'(c)=\lim_{h\to0}\frac{f(c+h)-f(c)}h.
+\]
+Assuming that $h$ is small enough so that $c+h\in[a,b]$, what do we know about the numerator of the above fraction? Since $f(c)$ is the maximum value that $f$ attains, we know that $f(c+h)\le f(c)$; in other words, the numerator is negative or zero. But the denominator is positive for $h>0$ and negative for $h<0$. Thus, by considering only positive values of $h$, we see that $f'(c)\le0$, and by considering only negative $h$, we see that $f'(c)\ge0$. Thus, the only possibility is $f'(c)=0$.\qedhere
+\end{solution}
+
+Of course, essentially the same argument works for the minimum value of $f$ on $[a,b]$. We thus have the following theorem:
+
+\begin{important}
+Let $f$ be a continuous function on $[a,b]$.
+\AlgebraCalloutItem{If $f$ attains its maximum at $c\in(a,b)$, and $f$ is differentiable at $c$, then $f'(c)=0$.}
+\AlgebraCalloutItem{If $f$ attains its minimum at $d\in(a,b)$, and $f$ is differentiable at $d$, then $f'(d)=0$.}
+\end{important}
+
+Once again, remember the important “exceptions” to the above theorem: $f$ might not be differentiable at its minimum or maximum, and the minimum or maximum might occur at one of the endpoints of the interval.
+
+If we change the conditions slightly to remove these exceptions, we get a very useful theorem:
+
+\begin{problem}{c03-23}
+Let $f$ be a function that is continuous on $[a,b]$ and differentiable on $(a,b)$, such that $f(a)=f(b)$. Show that there exists some $c\in(a,b)$ such that $f'(c)=0$.
+\end{problem}
+\begin{solution}{c03-23}
+Suppose $c\in(a,b)$ is such that $f$ attains its maximum on $[a,b]$ at $c$. Then we can apply Problem~\ref{prob:c03-22} (since $f$ is differentiable at all points on $(a,b)$) and conclude that $f'(c)=0$. Similarly, suppose $c\in(a,b)$ is such that $f$ attains its minimum on $[a,b]$ at $c$. Again we can conclude that $f'(c)=0$. What is the only other possibility? That’s if both the minimum and the maximum occur at the endpoints. But since $f(a)=f(b)$, this means that the function is constant on $[a,b]$, and thus $f'=0$ everywhere!
+
+So in all cases, $f'(c)=0$ for some $c\in(a,b)$.\qedhere
+\end{solution}
+
+This result is known as:
+
+\begin{important}
+\textbf{Rolle’s Theorem:} If $f$ is continuous on $[a,b]$ and differentiable on $(a,b)$, and $f(a)=f(b)$, then there exists $c\in(a,b)$ such that $f'(c)=0$.
+\end{important}
+
+\CalculusBeside[.28\linewidth]{%
+Again, the easiest way to remember Rolle’s Theorem is to keep the picture to the right in mind---if a continuous function on $[a,b]$ starts and ends at the same value $f(a)=f(b)$, then it must “flatten out” at some point $c$ with $f'(c)=0$. It’s a very nice theorem, but it’s pretty specific: it only works if $f(a)=f(b)$. We’d like a more general version that works on any differentiable function on an interval.
+}{\CalculusRolleGraph{\linewidth}}
+
+\CalculusBeside[.32\linewidth]{%
+Let’s consider an arbitrary function that’s continuous on $[a,b]$ and differentiable on $(a,b)$, as shown at right. If we tilt our head and pretend that the $x$-axis runs through $(a,f(a))$ and $(b,f(b))$, we get the idea that we should be able to find a point $c\in(a,b)$ such that the tangent line through $(c,f(c))$ is parallel to our new “$x$-axis.”
+
+What does this really mean? It means that the tangent line through $(c,f(c))$ is parallel to the line through $(a,f(a))$ and $(b,f(b))$. And, of course, “parallel” means that the two lines have the same slope. If we put it all together, we have that
+}{\CalculusMeanValueGraph}
+
+\[
+f'(c)=\text{slope of line through }(a,f(a))\text{ and }(b,f(b))
+=\frac{f(b)-f(a)}{b-a}.
+\]
+
+\textit{Editorial note.} The source scan omits printed page 80. The Mean Value Theorem is stated in Section~3.7 and proved in Section~3.B. The companion solutions confirm that Exercise~3.5.1 asks about a continuous function on $[a,b]$ with $f'=0$ on $(a,b)$, from which one must deduce that $f$ is constant.

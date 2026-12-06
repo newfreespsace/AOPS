@@ -1,0 +1,112 @@
+% Printed pages 83–84 (source PDF pages 98–99).
+\ReviewProblems
+\phantomsection\addcontentsline{toc}{section}{\AlgebraReviewLabel}
+\begin{chapterproblem}
+Compute the derivatives of the following:
+\begin{tasks}(5)
+\task*(2) $\dfrac1{(2x+3)^3}$
+\task $\sqrt{x^3+e^x}$
+\task $\log(\sin x\cos x)$
+\task $\sqrt[3]{1+\sqrt{x+\sqrt{e^x}}}$
+\task*(2) $axe^{-bx}$ where $a$ and $b$ are real
+\task $e^{-x^2}$
+\task $\sin^{-1}x^2$
+\task $\sin^3x$
+\end{tasks}
+\end{chapterproblem}
+\begin{chapterproblem}
+Find the equation of the tangent line to the graph $y=(x-1)^3+2$ at the point $(3,10)$.
+\end{chapterproblem}
+\begin{chapterproblem}
+Let $f(x)=x^2-6x+10$ with domain $[3,+\infty)$. Find $(f^{-1})'(2)$.
+\end{chapterproblem}
+\begin{chapterproblem}
+Find the tangent line to the curve $y^2=x^3-3x+1$ at the point $(2,\sqrt3)$.
+\end{chapterproblem}
+\begin{chapterproblem}
+Define
+\[
+f^*(a)=\lim_{h\to0}\frac{f(a+h)-f(a-h)}{2h}.
+\]
+Show that if $f'(a)$ exists, then so does $f^*(a)$, and $f^*(a)=f'(a)$.
+\end{chapterproblem}
+\Needspace{7\baselineskip}
+\begin{chapterproblem}
+\begin{problemparts}
+\item Show that if $f,g,h$ are differentiable functions, then
+\[
+(fgh)'=f'gh+fg'h+fgh'.
+\]
+\CalculusHints{191}
+\item Suppose $f_1,f_2,\ldots,f_k$ are differentiable functions. Find a formula for $(f_1f_2\cdots f_k)'$.
+\CalculusHints{226}
+\end{problemparts}
+\end{chapterproblem}
+\begin{chapterproblem}
+Find a continuous function $f$ for which the Mean Value Theorem fails. That is, find a continuous function $f$ and $a<b$ with $[a,b]\subseteq\Dom(f)$, such that there does not exist $c\in(a,b)$ satisfying
+\[
+f'(c)=\frac{f(b)-f(a)}{b-a}.
+\]
+\CalculusHints{249}
+\end{chapterproblem}
+\begin{chapterproblem}
+Let $f(x)=1+x+x^2+\cdots+x^{100}$. Find $f'(1)$.
+\ProblemSource{HMMT}
+\CalculusHints{208}
+\end{chapterproblem}
+
+\ChallengeProblems
+\phantomsection\addcontentsline{toc}{section}{\AlgebraChallengeLabel}
+\begin{chapterproblem}
+Let $a$ be a positive real number. Find $\dfrac{d}{dx}a^x$ and $\dfrac{d}{dx}\log_a(x)$.
+\CalculusHints{274}
+\end{chapterproblem}
+\textit{Editorial note.} The logarithm in the second part requires $a\ne1$.
+
+\begin{chapterproblem}
+Let $f(x)=x^3+ax+b$, with $a\ne b$, and suppose that the tangent lines to the graph of $f$ at $x=a$ and $x=b$ are parallel. Find $f(1)$.
+\ProblemSource{HMMT}
+\CalculusHints{166, 42}
+\end{chapterproblem}
+\begin{chapterproblem}
+Recall that a function $f$ is \emph{even} if $f(-x)=f(x)$ and is \emph{odd} if $f(-x)=-f(x)$. Prove that if $f$ is odd, then $f'$ is even, and that if $f$ is even, then $f'$ is odd.
+\end{chapterproblem}
+\begin{chapterproblem}
+Suppose the function $f(x)-f(2x)$ has derivative 5 at $x=1$ and derivative 7 at $x=2$. Find the derivative of $f(x)-f(4x)$ at $x=1$.
+\ProblemSource{HMMT}
+\CalculusHints{22, 213}
+\end{chapterproblem}
+\begin{chapterproblem}
+We write $f^{(k)}(x)$ to mean taking the derivative of $f(x)$ $k$ times. Prove that if $f(x)$ is a degree $n$ polynomial, then $f^{(n)}(x)=c$ where $c$ is a nonzero constant.
+\CalculusHints{140}
+\end{chapterproblem}
+\Needspace{8\baselineskip}
+\begin{chapterproblem}
+A polynomial function $f(x)$ has a root $r$ with \textbf{multiplicity} $m$ if
+\[
+f(x)=(x-r)^m h(x)
+\]
+for some polynomial $h(x)$ with $h(r)\ne0$.
+\begin{problemparts}
+\item Prove that if $f$ has root $r$ with multiplicity $m$, then $f'$ has root $r$ with multiplicity $m-1$.
+\item Prove that $f^{(k)}(r)=0$ for all $1\le k<m$.
+\end{problemparts}
+\end{chapterproblem}
+\textit{Editorial note.} For $m=1$, a multiplicity of zero in part (a) means $f'(r)\ne0$.
+
+\begin{chapterproblem}
+Suppose $f$ and $g$ are differentiable functions.
+\begin{problemparts}
+\item Show that
+\[
+(fg)''=f''g+2f'g'+fg''.
+\]
+\item[(b)\AlgebraDifficultyStar] Generalize part (a) to show that for any positive integer $n$,
+\[
+(fg)^{(n)}=\sum_{k=0}^n\binom nk f^{(k)}g^{(n-k)}.
+\]
+This is called the \textbf{Leibniz Rule}.
+\CalculusHints{33, 127}
+\end{problemparts}
+\end{chapterproblem}
+\textit{Editorial note.} The formulas require $f$ and $g$ to have derivatives through order $2$ in (a) and through order $n$ in (b).

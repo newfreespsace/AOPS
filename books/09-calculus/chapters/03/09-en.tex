@@ -1,0 +1,41 @@
+% Printed pages 86–87 (source PDF pages 101–102).
+\CalculusBeside[.31\linewidth]{%
+\begin{problem}{c03-42}
+\textbf{The Mean Value Theorem:} Let $f$ be a continuous function on $[a,b]$ that is differentiable on $(a,b)$. Show that there exists a point $c\in(a,b)$ such that
+\[
+f'(c)=\frac{f(b)-f(a)}{b-a}.
+\]
+\end{problem}
+}{\CalculusMeanValueGraph}
+
+\begin{solution}{c03-42}
+Recall that the expression $\dfrac{f(b)-f(a)}{b-a}$ is the slope of the secant line between $(a,f(a))$ and $(b,f(b))$, shown by the dashed line in the picture to the right. The Mean Value Theorem asserts that there is a point $(c,f(c))$ on the graph of $y=f(x)$ such that the tangent line at $(c,f(c))$ is parallel to the secant line from $(a,f(a))$ to $(b,f(b))$, as in the picture at right. Also note that if $f(a)=f(b)$, then the Mean Value Theorem asserts that $f'(c)=0$; in other words, we just have Rolle’s Theorem.
+
+We’d like to define a new function $g$ with $g(a)=g(b)$ in order to apply Rolle’s Theorem. It’s not immediately clear how we might do this. We might as well take $g(a)=f(a)$, and then we will aim for $g(b)=g(a)=f(a)$. A simple approach is to try to have some sort of linear “correction” of the form
+\[
+g(x)=f(x)-(x-a)(\text{something}),
+\]
+noting that $g(a)=f(a)+(a-a)(\text{something})=f(a)$. Plugging in $x=b$ gives
+\[
+g(b)=f(b)-(b-a)(\text{something}).
+\]
+We want $g(b)=g(a)=f(a)$, so we need the “something” to be $\dfrac{f(b)-f(a)}{b-a}$, which happens to be the slope of the secant line from $(a,f(a))$ to $(b,f(b))$. Therefore, our new function is
+\[
+g(x)=f(x)-\frac{f(b)-f(a)}{b-a}(x-a).
+\]
+\begin{samepage}
+Notice that $g$ is continuous on $[a,b]$ (since it is a linear combination of the continuous functions $f(x)$ and $(x-a)$), and that
+\[
+g'(x)=f'(x)-\frac{f(b)-f(a)}{b-a},
+\]
+so $g$ is differentiable on $(a,b)$. Also we verify that $g(a)=f(a)$ and
+\[
+g(b)=f(b)-\frac{f(b)-f(a)}{b-a}(b-a)=f(a),
+\]
+so $g(a)=g(b)$. Thus, we may apply Rolle’s Theorem to $g$ and find a point $c\in(a,b)$ such that $g'(c)=0$. Finally,
+\[
+f'(c)=g'(c)+\frac{f(b)-f(a)}{b-a}=\frac{f(b)-f(a)}{b-a},
+\]
+as desired.\qedhere
+\end{samepage}
+\end{solution}
