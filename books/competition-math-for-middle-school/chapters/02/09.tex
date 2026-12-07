@@ -1,0 +1,41 @@
+\CompetitionAnchor{2.9}
+% 原书印刷第 97 页，PDF 第 111 页。
+你也许已经见过杨辉三角，知道怎样写出它。第一行只写一个 1。往下每一行都以 1 开头，其余数字由上一行相邻两个数相加得到：
+\CompetitionPascalRows{第 }{ 行}{依此类推（见原书第 365 页）。}
+
+接下来看看组合数与杨辉三角之间的关系。
+
+\noindent\textbf{先来看一道见过的题：}\par
+在下图的方格网中，从左上角出发，每一步只能向下或向右。有多少条路径可以到达每个网格点？
+\CompetitionPascalPaths
+
+这些数应该能在杨辉三角中认出来。
+
+\noindent\textbf{例：}\enspace 一枚均匀硬币抛七次。反面朝上的次数为 $0,1,2,3,4,5,6,7$ 时，各有多少种结果？\par
+\noindent\textbf{解答：}\enspace 一次反面也没有的结果只有 1 种，反面恰有一次是 7 种，三次是 21 种，依此类推。我们其实是在算 $7C0$、$7C1$、$7C2$、……、$7C0$。答案依次是 $1,7,21,35,35,21,7,1$。是不是很眼熟？\par
+\textit{译者注：原文的「三次是 21 种」应为「两次是 21 种」，末项 $7C0$ 应为 $7C7$。}\par
+% 原书印刷第 98 页，PDF 第 112 页。
+\CompetitionTopic{杨辉三角}
+杨辉三角里有不少意想不到的规律，值得你自己去探索。也许最有用的是每一行与组合数的关系。
+
+如果你还没有看出这个关系，请求出下面每个组合数的值。
+\CompetitionPascalCombinations{依此类推。}
+
+能迅速写出杨辉三角，对解答下面这样的题很有帮助。
+
+\noindent\textbf{例：}\enspace 一枚均匀硬币抛七次。至少有五次反面朝上的结果有多少种？\par
+\noindent\textbf{解答：}\enspace 要求的是 $\binom75+\binom76+\binom77$，即杨辉三角第 7 行最后三个数（也等于最前面三个数）的和：$21+7+1=29$。\par
+
+\noindent\textbf{例：}\enspace 计算 $\binom55+\binom54+\binom53+\binom52+\binom51+\binom50$。\par
+\noindent\textbf{解答：}\enspace 这些是杨辉三角第 5 行的数。可以将这一行的数逐一相加，不过，知道第 $n$ 行的和等于 $2^n$ 更有用。它就是抛硬币 $n$ 次的所有可能结果的\emph{总数}。\par
+% 原书印刷第 99 页，PDF 第 113 页。
+\CompetitionPractice{练习：杨辉三角}
+\CompetitionProblem{2.071}{求 $\binom{10}{0}+\binom{10}{1}+\binom{10}{2}+\cdots+\binom{10}{10}$ 的和。}
+\CompetitionProblem{2.171}{杰克抛六枚均匀硬币。正面朝上的枚数为奇数的结果有多少种？}
+\CompetitionProblem{2.271}{若 $\binom95+\binom96=\binom ab$，求 $a+b$。}
+\textit{译者注：这里意在用杨辉三角中相邻两项的递推关系确定 $a$、$b$。单凭等式无法唯一确定这两个数。}\par
+\CompetitionProblem{2.371}{抛 $n$ 枚硬币，正面朝上的枚数少于 3 的结果有 22 种。求 $n$。}
+\CompetitionProblem{2.471}{附近比萨店的外送优惠允许从 9 种配料中最多选 5 种。若每种配料最多选一次，有多少种配料搭配？}
+\CompetitionProblem{2.571}{在一档游戏节目里，你可以从其他十位选手中最多选四位当队友，但他们会和你平分奖金（如果觉得自己一个人也能表现得很好，也可以谁都不选）。选队友共有多少种方法？}
+\CompetitionProblem{2.671}{抛十枚硬币。正面朝上的枚数为 3 的正倍数的结果有多少种？}
+\CompetitionFigureProblem{2.771}{从图中的 C 开始，每次连到当前字母下方的两个字母之一，连起五个字母拼成 COUNT。数一数一共有多少种不同的连法。}{\CompetitionCountLetters}

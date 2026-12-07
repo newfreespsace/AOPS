@@ -1,0 +1,44 @@
+\CompetitionAnchor{2.3}
+% Source printed page 70, PDF page 84.
+\CompetitionBeside[.24\linewidth]{\CompetitionBowlingPins}{How many bowling pins are set up in a standard bowling lane? Draw the pattern of pins.}
+
+If a fifth row is added, how many total pins will there be? What if there were 100 rows of pins!?
+
+Lets look for a pattern to see if we can solve this without adding every row of pins. Several ways to explain how to count the number of pins in $n$ rows of bowling pins are described below.
+
+\noindent\textbf{Method 1:} (See also p.54). Find the average number of pins in each row, then multiply by the number of rows. Consider 12 rows of pins: There will be $1+2+\cdots+11+12$ pins. The mean of all of these numbers is the same as the median. We can find the mean by adding the first and the last numbers and dividing by 2.\par
+
+The mean for the first 12 positive integers is $\dfrac{1+12}{2}=6.5$.
+
+If we multiply this by the number of terms (12), we get:
+\[12\cdot\frac{1+12}{2}=12(6.5)=78.\]
+
+To find the sum of the first $n$ positive integers, we can find their average: $(n+1)/2$ and multiply by the number of integers $n$. This gives us the general formula for the sum of the first $n$ positive integers:
+\[1+2+3+\cdots+(n-1)+n=\frac{n(n+1)}2.\]
+
+For your reference, the sum of the first $n$ positive integers is called a \textbf{triangular number} (for obvious reasons).
+% Source printed page 71, PDF page 85.
+\CompetitionBeside[.28\linewidth]{\CompetitionPairedPins}{\noindent\textbf{Method 2:} Think of it geometrically:\par See if you can figure out how this diagram relates to the previous formula.}
+
+To count the number of white pins in the diagram above, there are 4 pins in each of 5 rows and we only want to count half of them: $(4\cdot5)/2=10$. If there were $n$ pins in each row, there would be $n+1$ rows, and we would only want to count half of them. We get the same general formula as before.
+
+To find the $n$th triangular number: $T_n=\dfrac{n(n+1)}{2}$.
+
+\noindent\textbf{Method 3:} The handshake problem (similar and related). 12 strangers meet to go bowling. If everyone shakes everyone else's hand exactly once, how many handshakes have occurred?\par
+
+Here is one way to look at the problem: The first person who enters the room shakes no one's hand. The 2nd person shakes the first person's hand (1). The 3rd person shakes 2 hands, and so forth until the 12th person shakes 11 hands. This gives us:
+\[1+2+3+\cdots+11=\frac{11(12)}2=66\text{ handshakes}.\]
+
+Alternatively, each of the twelve people shakes 11 other people's hands. This would appear to be $11(12)$ handshakes, but we have counted each handshake twice. Al shaking Bob's hand is the same as Bob shaking Al's hand, so we must divide by 2.
+
+\CompetitionProblem{2.720}{Write the general formula for the number of handshakes that occur when $n$ people shake hands, which is slightly different from the ``bowling pin'' formula.}
+% Source printed page 72, PDF page 86.
+\CompetitionPractice{Practice: Bowling Pins and Handshakes.}
+\CompetitionFigureProblem{2.920}{How many straight lines will it take to connect all five points shown to each of the other 4?}{\CompetitionFivePoints}
+\CompetitionProblem{2.030}{How many straight lines will it take to connect 30 points if each pair of points is connected by one line and no line passes through more than 2 points?}
+\CompetitionProblem{2.130}{A volleyball league has 16 teams. Each season, every team plays every other team exactly once. How many games are played in one season?}
+\CompetitionProblem{2.230}{Mark is stacking cans at the paint store. He starts with a row of 20 paint cans and adds rows of $19,18,17,\ldots$ until there is just one can atop the giant stack. How many cans will Mark need to complete his stack?}
+\CompetitionProblem{2.330}{The first figure below is made of three toothpicks, each one unit long. The second figure is made from 9 of the same toothpicks. How many toothpicks will be needed to create the 16th figure? \CompetitionToothpickTriangles}
+\CompetitionProblem{2.430}{There are 2 diagonals in a square. A pentagon has 5 diagonals. A hexagon has 9 diagonals. How many diagonals there are in a polygon with 15 sides?}
+\CompetitionProblem{2.530}{Several couples arrive at a dinner party. Each person at the party shakes the hand of every other person, not including his or her spouse. If there were a total of 112 handshakes, how many couples attended the party?}
+\CompetitionProblem{2.630}{What is the largest prime factor of $1+2+3+\cdots+59+60$?}

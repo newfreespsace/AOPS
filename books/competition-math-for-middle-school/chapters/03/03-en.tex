@@ -1,0 +1,29 @@
+\CompetitionAnchor{3.3}
+% Source printed page 114, PDF page 128.
+Most of the problems we have done so far could be completed in one of two different ways: by computing the probability of compound events, or by counting favorable and total outcomes.
+
+For example, in the piggy bank example (p. 111), we could have computed the number of ways to choose five coins from a bank of ten: $10C5=252$. There are $5C2=10$ ways to choose two nickels and $5C3=10$ ways to choose three quarters for a total of $10\cdot10=100$ ways to choose two nickels and three quarters. This gives us the same probability we calculated before:
+\[\frac{5C2\cdot5C3}{10C5}=\frac{10\cdot10}{252}=\frac{100}{252}=\frac{25}{63}.\]
+
+Sometimes, computing compound probabilities is not useful, and counting methods must be used. This is most often true in problems which involve \textbf{casework} (see section 2.5).
+
+\noindent\textbf{Example:}\enspace Oleg rolls a standard die three times. What is the probability that the third roll is greater than the sum of the first two rolls?\par
+\noindent\textbf{Reasoning:}\enspace We know that there are $6^3=216$ possible outcomes for three rolls of a standard die. Now we must count the number of ways in which the third roll would be greater than the sum of the first two. Remember to keep organized:\par
+
+If the last roll is a six, the first two rolls could be:
+\[(1,1),\ (1,2),\ (1,3),\ (1,4),\ (2,1),\ (2,2),\ (2,3),\ (3,1),\ (3,2),\ (4,1).\]
+If the last roll is a five, the first two rolls could be:
+\[(1,1),\ (1,2),\ (1,3),\ (2,1),\ (2,2),\ (3,1).\]
+If the last roll is a four we have: $(1,1)$, $(1,2)$, $(2,1)$.
+\par
+And for three we have: $(1,1)$.
+\par
+This gives us a total of 20 out of 216 rolls, or $\dfrac5{54}$.
+% Source printed page 115, PDF page 129.
+\CompetitionPractice{Practice: Casework and Probability.}
+\CompetitionProblem{3.030}{Three numbers are selected at random and without replacement from a bag containing each of the numbers 1 through 9. What is the probability that the three numbers are consecutive integers?}
+\CompetitionFigureProblem{3.130}{Four of the vertices of a regular octagon are selected at random and connected to form a quadrilateral. What is the probability that the quadrilateral will be a rectangle?}{\CompetitionProbabilityOctagon}
+\CompetitionProblem{3.230}{An organization is choosing colors for the stripes on its flag. The flag has three horizontal stripes and a vertical stripe as shown. If the color of each of the four stripes is selected at random from the colors red, blue, and green. What is the probability that no two stripes of the same color share an edge? \CompetitionStripeFlag}
+\CompetitionProblem{3.330}{Three numbers are selected at random and without replacement from a bag containing each of the numbers 1 through 9. What is the probability that all three share a common factor greater than 1?}
+\CompetitionProblem{3.430}{Three of the vertices of a regular heptagon are connected to form a triangle. What is the probability that the triangle formed is isosceles?}
+\CompetitionFigureProblem{3.530}{Each of the 6 faces of a cube is painted either white or black with equal probability. What is the probability that no two black faces share an edge?}{\CompetitionProbabilityCube}

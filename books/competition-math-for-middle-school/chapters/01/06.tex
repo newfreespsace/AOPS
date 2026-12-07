@@ -1,0 +1,176 @@
+\CompetitionAnchor{1.6}
+% 原书印刷第 35 页，PDF 第 49 页。
+形如 $ax^2+bx+c$（$a\ne0$）的三项式叫作二次三项式。
+
+\CompetitionTopic{因式分解}
+\noindent\textbf{公因式：}\enspace 分解多项式时，首先找各项的最大公因式。例如，可从 $4x^2-16x$ 中提取 $4x$，得到 $4x(x-4)$。\par
+\noindent\textbf{三项式：}\enspace 形如 $ax^2+bx+c$ 的三项式如果可以分解为两个二项式的积，$a=1$ 时最容易分解。看下面的例子：\par
+\[(x-3)(x+5)=x^2+2x-15.\]
+注意：$-3+5=2$（即一次项系数 $b$），$-3(5)=-15$（即常数项 $c$）。
+
+把 $(x+j)(x+k)$ 乘开，得到 $x^2+(j+k)x+jk$。
+
+利用这一点，很容易分解二次项系数为 1 的三项式。
+
+\noindent\textbf{例：}\enspace 分解因式：$x^2+7x-18$。\par
+\noindent\textbf{解答：}\enspace 要把 $x^2+7x-18$ 分解为 $(x+j)(x+k)$，须令 $j$ 与 $k$ 的积为 $-18$、和为 7。18 的正因数对有 1 与 18、2 与 9、3 与 6。因为 $-2\cdot9=-18$，$-2+9=7$，所以 $x^2+7x-18=(x-2)(x+9)$。\par
+\noindent\textbf{例：}\enspace 分解因式：$x^2-6x+8$。\par
+\noindent\textbf{解答：}\enspace 要找两个数，积为 8，和为 $-6$。8 的正因数对有 1 与 8、2 与 4。把 2 和 4 都取成负数即可：\par
+\[x^2-6x+8=(x-2)(x-4).\]
+\CompetitionTopic{理解检查：分别分解因式}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.001}{$x^2-9x+20$}
+}{
+  \CompetitionProblem{1.101}{$x^2-25x-84$}
+}
+% 原书印刷第 36 页，PDF 第 50 页。
+\CompetitionTopic{因式分解：完全平方式}
+若 $ax^2+bx+c$ 没有可提取的公因式，且 $a\ne1$，应先看它是不是完全平方式。认出完全平方式需要一些练习。
+
+\noindent\textbf{例：}\enspace 分解因式：$4x^2+12x+9$。\par
+\noindent\textbf{解答：}\enspace 若 $a$ 和 $c$ 都是完全平方数，三项式有可能是完全平方式。本题得到 $(2x+3)^2$。记得快速验算，确认中间一项也对得上。\par
+\CompetitionTopic{理解检查：分别分解因式}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.201}{$9x^2+6x+1$}
+}{
+  \CompetitionProblem{1.301}{$49x^2-126x+81$}
+}
+\CompetitionTopic{平方差的因式分解}
+平方差很容易辨认。$a^2-b^2$ 可以分解为 $(a+b)(a-b)$。
+
+\noindent\textbf{例：}\enspace 分解因式：$4x^2-81$。\par
+\noindent\textbf{解答：}\enspace 这显然是平方差，可以分解成 $(2x+9)(2x-9)$。\par
+\CompetitionPractice{练习：因式分解}
+把各式分解到底。
+
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.401}{$121x^2-1$}
+}{
+  \CompetitionProblem{1.501}{$25x^2-9$}
+}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.601}{$8x^2y-24xy$}
+}{
+  \CompetitionProblem{1.701}{$2x^2-14x+24$}
+}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.801}{$4x^2-36$}
+}{
+  \CompetitionProblem{1.901}{$7a^2-28a+28$}
+}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.011}{$x^4-81$}
+}{
+  \CompetitionProblem{1.111}{$x^4-5x^2+4$}
+}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.211}{$a^2-6ab+9b^2$}
+}{
+  \CompetitionProblem{1.311}{$30-25c+5c^2$}
+}
+% 原书印刷第 37 页，PDF 第 51 页。
+\CompetitionTopic{较复杂的因式分解}
+若 $ax^2+bx+c$ 没有可提取的公因式，$a\ne1$，又不是完全平方式，分解就要难一些。如果它能够分解，有个好办法，即使遇到较难的三项式，也能很快处理：
+
+\noindent\textbf{第一步：学会分组分解。}\par
+\noindent\textbf{例：}\enspace 分解因式：$6x^2-3x-8x+4$。\par
+\noindent\textbf{解答：}\enspace 前两项 $6x^2-3x$ 可以分解为 $3x(2x-1)$，后两项 $-8x+4$ 可以分解为 $-4(2x-1)$，所以 $6x^2-3x-8x+4=3x(2x-1)-4(2x-1)$。你看得出它为什么等于 $(3x-4)(2x-1)$ 吗？试着用分配律展开 $(3x-4)(2x-1)$，确认自己理解了最后一步。\par
+\[\begin{aligned}
+(3x-4)(2x-1)&=3x(2x-1)-4(2x-1),\\
+3x(2x-1)-4(2x-1)&=(3x-4)(2x-1).
+\end{aligned}\]
+现在再加一步：
+
+\noindent\textbf{例：}\enspace 分解因式：$6x^2-23x-18$。\par
+\noindent\textbf{解答：}\enspace 不少题可以轻松地用试算检验做出来，但这道题不太容易试出来（至少我觉得不容易）。把 $-23x$ 拆成两项，就能仿照上一例处理。关键是找两个数，使它们的积等于 $ac=6(-18)=-108$，和等于 $b=-23$。108 的正因数对是 1 与 108、2 与 54、3 与 36、4 与 27、6 与 18、9 与 12。取 4 和 $-27$，改写原式，再分组分解：\par
+\begin{align*}
+6x^2-23x-18&=6x^2-27x+4x-18\\
+&=3x(2x-9)+2(2x-9)\\
+&=(3x+2)(2x-9).
+\end{align*}
+% 原书印刷第 38 页，PDF 第 52 页。
+\CompetitionPractice{练习：因式分解}
+\CompetitionProblem{1.021}{将 $16x^2-38x-5$ 分解到底。}
+\CompetitionProblem{1.121}{一个长方形的周长为 16 厘米，面积为 8 平方厘米。求对角线的长度。（见 5.3 节。）}
+\CompetitionProblem{1.221}{两数的平方差是 80，和是 16。大数减小数得多少？}
+\CompetitionProblem{1.321}{将 $256x^8-1$ 分解到底。}
+\CompetitionProblem{1.421}{解方程：$\dfrac{2x^2-5x-12}{2x+3}=9$。}
+\CompetitionFigureProblem{1.521}{两圆内切于 $A$。大圆的直径 $AB$ 交小圆于 $C$。阴影部分的面积为 $9\pi$ 平方厘米，$BC=4$ 厘米。两圆的半径之和是多少？}{\CompetitionTangentCircles}
+\CompetitionProblem{1.621}{一个长方形的对角线长 $\sqrt{46}$ 厘米，面积是 9 平方厘米。求周长。（见 5.3 节。）}
+\CompetitionProblem{1.721}{两个正数的和为 6，平方和为 22。它们的倒数之和是多少？用分数表示答案。}
+\CompetitionProblem{1.821}{把 $2^{20}-1$ 完全分解为质因数。}
+\CompetitionProblem{1.921}{正整数 $a$、$b$ 满足 $(a+\sqrt b)^2=9+4\sqrt5$，求 $(a+\sqrt b)^3$。（见 1.7 节。）}
+% 原书印刷第 39 页，PDF 第 53 页。
+\CompetitionTopic{因式分解法解二次方程}
+若 $ab=0$，则 $a$、$b$ 至少有一个为零。同理，若 $(a+b)(c+d)=0$，则 $a+b=0$ 与 $c+d=0$ 至少有一个成立。
+
+\noindent\textbf{例：}\enspace 解方程：$x^2-3x-54=0$。\par
+\noindent\textbf{解答：}\enspace 将方程左边分解，得 $(x-9)(x+6)=0$。因此 $x-9=0$ 或 $x+6=0$，即 $x=9$ 或 $x=-6$。\par
+\noindent\textbf{例：}\enspace 解方程：$6x^2=7x+3$。\par
+\noindent\textbf{解答：}\enspace 用因式分解法解二次方程时，先要让方程的一边为零，所以两边同减 $7x+3$，得 $6x^2-7x-3=0$。分解得 $(2x-3)(3x+1)=0$，于是 $2x-3=0$ 或 $3x+1=0$。\par
+所以 $x=\frac32$ 或 $x=-\frac13$。
+
+\noindent\textbf{例：}\enspace 一个长方形的宽比长的 10 倍少 1 厘米。如果面积是 60 平方厘米，求周长。\par
+\noindent\textbf{解答：}\enspace 设两种边长为 $x$ 和 $10x-1$。由 $x(10x-1)=60$ 得 $10x^2-x=60$，即 $10x^2-x-60=0$。分解得 $(5x+12)(2x-5)=0$，于是有两个解：\par
+\[x=\frac52\quad\text{与}\quad x=-\frac{12}{5}.\]
+只有正解符合题意。较长的边长为 $10\cdot\frac52-1=24$，所以周长为 53 厘米。
+
+% 原书印刷第 40 页，PDF 第 54 页。
+\CompetitionTopic{解二次方程：求根公式}
+二次方程 $ax^2+bx+c=0$ 的解叫作\textbf{根}。有时候无法用因式分解求解。若二次方程的根是无理数（有时即使根为有理数），最简单的求解办法也是用求根公式。满足 $ax^2+bx+c=0$ 的根 $x$ 可由\textbf{求根公式}给出：
+
+\[x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}.\]
+求根公式的推导在网上很容易找到。推导中的代数变形很漂亮，用的是一种叫作配方法的方法。我强烈建议仔细复习推导过程。书里非背不可的公式不多，求根公式就是其中之一，另外还有海伦公式和少数几个求面积、体积的公式。
+
+\noindent\textbf{例：}\enspace 解方程：$2x^2-4x=7$。\par
+\noindent\textbf{解答：}\enspace 先在等式两边减去 7，得 $2x^2-4x-7=0$。快速检查它能否分解。确认不能分解后，把 $a=2$、$b=-4$、$c=-7$ 代入求根公式：\par
+\begin{align*}
+x&=\frac{-(-4)\pm\sqrt{(-4)^2-4(2)(-7)}}{2(2)}
+=\frac{4\pm\sqrt{16+56}}4\\
+&=\frac{4\pm\sqrt{72}}4=\frac{4\pm6\sqrt2}4=1\pm\frac{3\sqrt2}{2}.
+\end{align*}
+方程的解为 $x=1+\dfrac{3\sqrt2}{2}$ 和 $x=1-\dfrac{3\sqrt2}{2}$。
+
+% 原书印刷第 41 页，PDF 第 55 页。
+\CompetitionTopic{解二次方程：应用题}
+许多需要解二次方程的题，都要先列一个方程组。已知两数的积，还知道两数之间的另一种关系（例如它们的和或差）。
+
+\noindent\textbf{例：}\enspace 瑞安忘记了爸爸生日是几月几日。爸爸给了他两个关于日期数字的提示：日数比月数的两倍大 10，月数和日数的积等于出生年份的末两位 72。瑞安的爸爸是哪一天出生的？\par
+\noindent\textbf{解答：}\enspace （我知道，这题大概可以试出来，不过这里要用二次方程解。）用 $d$ 表示日数，$m$ 表示月数，需求解下列方程组：\par
+\[\begin{aligned}d&=10+2m\\dm&=72.\end{aligned}\]
+和解一次方程组一样，把 $10+2m$ 代入第二式中的 $d$：
+
+\[(10+2m)m=72,\quad\text{即}\quad10m+2m^2=72.\]
+两边同除以 2，调整各项顺序并移项，得：
+
+\[m^2+5m-36=0.\]
+这里用因式分解最容易：$(m+9)(m-4)=0$。
+
+只有正解 $m=4$ 符合题意。把它代回原来任一方程，解得 $d=18$。瑞安爸爸的出生日期是 4/18/72，即 1972 年 4 月 18 日。
+
+本题虽然用不着求根公式，但也可以用它解方程 $m^2+5m-36=0$。
+
+% 原书印刷第 42 页，PDF 第 56 页。
+\CompetitionTopic{根的和与积}
+来看下面这个二次方程的两根之和与两根之积：
+
+\[0=10x^2-29x-21=(5x+3)(2x-7).\]
+两根是 $x=-\dfrac35$ 和 $x=\dfrac72$。
+
+它们的\textbf{和}为 $-\dfrac35+\dfrac72=\dfrac{29}{10}$，即 $-\dfrac ba$。它们的\textbf{积}为 $-\dfrac35\left(\dfrac72\right)=-\dfrac{21}{10}$，即 $\dfrac ca$。
+
+这个关系对任何二次方程都成立，可以简化许多与二次方程的根有关的题目的计算。
+
+\noindent\textbf{例：}\enspace 二次方程 $3x^2-7x-18=0$ 的两根是 $m$ 和 $n$。求这两根的倒数之和。\par
+\noindent\textbf{解答：}\enspace 由 $\dfrac1m+\dfrac1n=\dfrac{m+n}{mn}$ 可知，只需要求两根之和和两根之积。两根之和为 $-\dfrac ba=\dfrac73$，两根之积为 $\dfrac ca=\dfrac{-18}{3}=-6$，所以 $\dfrac{m+n}{mn}=\dfrac{7/3}{-6}=\dfrac73\left(-\dfrac16\right)=-\dfrac7{18}$。\par
+\CompetitionPractice{练习：根的和与积}
+\CompetitionProblem{1.631}{求方程 $9x^2-7x+1=0$ 的两根之和。}
+\CompetitionProblem{1.731}{方程 $2x^2+1=5x$ 的两个解是 $j$ 和 $k$。$(j-1)(1-k)$ 的值是多少？}
+% 原书印刷第 43 页，PDF 第 57 页。
+\CompetitionTopic{二次方程应用题}
+\CompetitionProblem{1.031}{两数的积为 9，和为 12。求大数减小数所得的差，用最简根式表示。}
+\CompetitionProblem{1.131}{一个长方形的面积为 10 平方厘米，长比宽的三倍多 1 厘米。用最简分数表示周长。}
+\CompetitionFigureProblem{1.231}{如图，用总长 48 英尺的围栏围成三个全等的长方形畜栏，总面积为 72 平方英尺。整个围场的周长是多少？}{\CompetitionPens{0}}
+\CompetitionFigureProblem{1.331}{仍用 48 英尺的围栏围成畜栏，但这次围场靠着一座现有谷仓。各畜栏的总面积为 144 平方英尺。谷仓与围场相接的那一边长多少？}{\CompetitionPens{1}}
+\CompetitionFigureProblem{1.431}{一张照片宽 4.25 英寸、高 7.75 英寸，装入相框后，四周边框的宽度均为 $x$ 英寸。如果阴影边框的面积为 45 平方英寸，求 $x$。}{\CompetitionPhotoFrame}
+\CompetitionProblem{1.531}{肯德里克以每小时 $x$ 英里的速率骑车上学，用了 $x+15$ 分钟。他家离学校 5.4 英里，他骑车去学校要多少分钟？}

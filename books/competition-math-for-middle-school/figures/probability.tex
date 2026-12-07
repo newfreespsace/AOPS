@@ -1,0 +1,144 @@
+% Chapter 3 illustrations shared by both editions.
+% Printed page 110: labels run clockwise from the upper-left sector.
+\newcommand\CompetitionProductSpinners{%
+  \begin{tikzpicture}[font=\small]
+    \foreach \x/\a/\b/\c/\d/\angle in {0/1/-2/3/-4/13,1.77/0/-1/2/-3/205}{
+      \begin{scope}[xshift=\x cm]
+        \draw (0,0) circle[radius=.69cm];
+        \draw (-.69,0)--(.69,0) (0,-.69)--(0,.69);
+        \node at (-.30,.31) {$\a$};
+        \node at (.30,.31) {$\b$};
+        \node at (.30,-.31) {$\c$};
+        \node at (-.30,-.31) {$\d$};
+        \fill (0,0) circle[radius=1pt];
+        \draw[->,semithick] (0,0)--(\angle:.62);
+      \end{scope}
+    }
+  \end{tikzpicture}%
+}
+% Printed page 115.
+\newcommand\CompetitionProbabilityOctagon{%
+  \begin{tikzpicture}
+    \draw (22.5:1.1)
+      \foreach \angle in {67.5,112.5,157.5,202.5,247.5,292.5,337.5}{-- (\angle:1.1)}
+      -- cycle;
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionStripeFlag{%
+  \begin{center}
+  \begin{tikzpicture}[x=1.04cm,y=.65cm]
+    \draw (0,0) rectangle (3,3);
+    \draw (.8,0)--(.8,3) (.8,1)--(3,1) (.8,2)--(3,2);
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionProbabilityCube{%
+  \begin{tikzpicture}
+    \draw (0,0) rectangle (1.3,1.3);
+    \draw (0,0)--(-.43,.43)--(-.43,1.73)--(.87,1.73)--(1.3,1.3);
+    \draw (-.43,1.73)--(0,1.3);
+  \end{tikzpicture}%
+}
+% Printed page 119.
+\newcommand\CompetitionStarCircles{%
+  \begin{tikzpicture}
+    \foreach \a [count=\i from 0] in {90,18,306,234,162}
+      \coordinate (v\i) at (\a:1.14);
+    \draw (v0)--(v2)--(v4)--(v1)--(v3)--cycle;
+    \foreach \i in {0,...,4}
+      \filldraw[fill=white] (v\i) circle[radius=.17cm];
+  \end{tikzpicture}%
+}
+% Printed pages 121–123.
+\newcommand\CompetitionQuarterSegment{%
+  \begin{center}
+  \begin{tikzpicture}[x=1.32cm,y=.42cm,font=\small]
+    \draw (0,0)--(4,0);
+    \foreach \a [count=\x from 0] in {A,X,Y,Z,B}{
+      \filldraw[fill=white] (\x,0) circle[radius=1.5pt] node[below=2pt] {$\a$};
+    }
+    \foreach \x in {.5,1.5,2.5,3.5}
+      \draw (\x,-.13)--(\x,.13);
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionProbabilityRings[1]{%
+  \begin{tikzpicture}[x=.21cm,y=.21cm]
+    \foreach \radius [count=\i] in {#1}{
+      \ifodd\i
+        \filldraw[fill=AlgebraTeal!31] (0,0) circle[radius=\radius];
+      \else
+        \filldraw[fill=white] (0,0) circle[radius=\radius];
+      \fi
+    }
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionBusGraph[2]{%
+  \begin{center}
+  \begin{tikzpicture}[x=.73cm,y=.73cm,font=\small]
+    \fill[AlgebraTeal!29] (1,0)--(5,4)--(5,0)--cycle;
+    \AlgebraFunctionGrid{0}{5}{0}{5}
+    \draw (0,0) rectangle (5,5);
+    \draw[algebra plot] (1,0)--(5,4);
+    \draw[algebra axis] (5,0)--(0,0)--(0,5);
+    \foreach \n in {0,...,5}{
+      \pgfmathtruncatemacro\personminute{40+\n}
+      \pgfmathtruncatemacro\busminute{45+\n}
+      \draw[algebra axis] (\n,0)--++(0,-.075)
+        node[below,font=\scriptsize,inner sep=1.5pt] {6:\personminute};
+      \draw[algebra axis] (0,\n)--++(-.075,0)
+        node[left,font=\scriptsize,inner sep=1.5pt] {6:\busminute};
+    }
+    \node at (2.5,-.84) {#1};
+    \node[rotate=90] at (-1.48,2.5) {#2};
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionNumberSumGraph{%
+  \begin{center}
+  \begin{tikzpicture}[x=.67cm,y=.67cm,font=\small]
+    \fill[AlgebraTeal!29] (1,3)--(1,4)--(4,4)--(4,1)--(3,1)--cycle;
+    \AlgebraFunctionGrid{1}{4}{1}{4}
+    \draw (1,1) rectangle (4,4);
+    \draw[algebra plot] (1,3)--(3,1);
+    \draw[algebra axis] (4,1)--(1,1)--(1,4);
+    \foreach \n in {1,...,4}{
+      \draw[algebra axis] (\n,1)--++(0,-.079) node[below,inner sep=1pt] {\n};
+      \draw[algebra axis] (1,\n)--++(-.079,0) node[left,inner sep=1pt] {\n};
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionTriangleRegion{%
+  \begin{tikzpicture}[font=\small]
+    \coordinate (A) at (0,2.40);
+    \coordinate (B) at (0,0);
+    \coordinate (C) at (1.45,0);
+    \coordinate (X) at ($(A)!.6!(C)$);
+    \filldraw[fill=AlgebraTeal!31] (B)--(X)--(C)--cycle;
+    \draw (A)--(B)--(C)--cycle;
+    \draw (.15,0)--(.15,.15)--(0,.15);
+    \node[above,inner sep=1pt] at (A) {$A$};
+    \node[below left,inner sep=1pt] at (B) {$B$};
+    \node[right,inner sep=1pt] at (C) {$C$};
+    \node[above right,inner sep=1pt] at (X) {$X$};
+  \end{tikzpicture}%
+}
+% Printed pages 125–126.
+\newcommand\CompetitionCalculatorKeys{%
+  \begin{tikzpicture}[x=.56cm,y=.56cm,font=\normalsize]
+    \foreach \x in {0,1,2}
+      \foreach \y in {0,1,2}{
+        \pgfmathtruncatemacro\digit{1+\x+3*\y}
+        \draw ({\x-.43},{\y-.43}) rectangle ({\x+.43},{\y+.43});
+        \node at (\x,\y) {\digit};
+      }
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionNestedCircles{%
+  \begin{tikzpicture}
+    \draw (0,0) circle[radius=1.08];
+    \filldraw[fill=AlgebraTeal!31] (-.015,.035) circle[radius=.80];
+    \filldraw[fill=white] (-.19,.26) circle[radius=.34];
+  \end{tikzpicture}%
+}

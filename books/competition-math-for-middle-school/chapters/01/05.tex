@@ -1,0 +1,119 @@
+\CompetitionAnchor{1.5}
+% 原书印刷第 31 页，PDF 第 45 页。
+即使从未听过\textbf{分配律}这个名字，你可能也已经用了好多年。你怎样心算 $7(103)$？
+
+我会这样算：$7(100)+7(3)=700+21=721$。
+
+这就是分配律：$7(100+3)=7(100)+7(3)$。对任意数 $a$、$b$、$c$，都有
+
+\[a(b+c)=ab+ac.\]
+最常见的错误出现在用负数乘括号时：
+
+\noindent\textbf{例：}\enspace 化简 $4x-3(x-2)$。\par
+\noindent\textbf{解答：}\enspace 把 $-3$ 分别乘 $x$ 和 $-2$。按照减去一个数等于加上它的相反数，可以写成：\par
+\[4x+(-3)[x+(-2)].\]
+其实不必写这么复杂。稍加练习，就能自然地直接把负数乘进去：$4x-3(x-2)=4x-3x+6=x+6$。
+
+\CompetitionPractice{练习：用分配律展开并化简}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.070}{$3a-4(2-a)$}
+}{
+  \CompetitionProblem{1.170}{$8x-(3+5x)$}
+}
+\CompetitionProblem{1.270}{从 $3a-b$ 中减去 $3b-4a$。}
+\CompetitionTopic{分配律与多项式}
+用一个几何例子，最容易说明多项式乘法中的分配律。
+
+\noindent\textbf{例：}\enspace 用两种方法求下图的面积。\par
+\CompetitionAreaGrid
+% 原书印刷第 32 页，PDF 第 46 页。
+\CompetitionTopic{分配律与多项式}
+上一例可以直接计算：
+
+\[(2+3)(7+5)=(5)(12)=60.\]
+也可以分别求出四块小长方形的面积，再将它们相加：
+
+\[(2+3)(7+5)=2(7)+2(5)+3(7)+3(5)=60.\]
+这就是分配律。用字母表示为：
+
+\[(a+b)(c+d)=a(c+d)+b(c+d)=ac+ad+bc+bd.\]
+\noindent\textbf{例：}\enspace 计算 $(2x-3)(4x-1)$。\par
+\noindent\textbf{解答：}
+\begin{align*}
+(2x-3)(4x-1)&=2x(4x)+2x(-1)-3(4x)-3(-1)\\
+&=8x^2-2x-12x+3=8x^2-14x+3.
+\end{align*}
+乘以三项式或项数更多的多项式时，可以想成把每一项分别乘进去：
+
+\begin{align*}
+&(2x-3y)(4x-2y-5)\\
+&=2x(4x-2y+5)-3y(4x-2y+5)\\
+&=8x^2-4xy+10x-12xy+6y^2-15y\\
+&=8x^2+10x-16xy-15y+6y^2.
+\end{align*}
+\textit{译者注：上式首行括号内的常数印为 $-5$。要与后续展开一致，该常数应为 $+5$。}
+\CompetitionTopic{理解检查：展开并化简}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.370}{$(3a-4)(2a-3)$}
+}{
+  \CompetitionProblem{1.470}{$(8x-1)(x+3)$}
+}
+\CompetitionProblem{1.570}{$(8a-2b-3)(a+2b)$}
+\CompetitionTopic{乘法公式}
+许多竞赛题涉及分配律的两种特殊情形。如果能很快心算，像下面这样的题就容易得多。先把以下各式乘开，再找一找有没有捷径：
+
+\[\begin{array}{ll}
+\textbf{1.}\ (a-5)(a+5)&\textbf{2.}\ (x-5)^2\\
+\textbf{3.}\ (6x-7)(6x+7)&\textbf{4.}\ (3x+1)^2\\
+\textbf{5.}\ (2a-9)(2a+9)&\textbf{6.}\ (xy-4)^2
+\end{array}\]
+% 原书印刷第 33 页，PDF 第 47 页。
+\CompetitionTopic{平方差}
+前面的第 1、3、5 题都得到一个平方差：
+
+\[(a+b)(a-b)=a^2-b^2.\]
+计算 $(6x+5y)(6x-5y)$ 时，可以很快看出首项为 $(6x)^2$，末项为 $(5y)(-5y)$，中间两项 $5y(6)$ 和 $6(-5y)$ 互相抵消：
+
+\[(6x+5y)(6x-5y)=36x^2-25y^2.\]
+\textit{译者注：原书叙述中的两个中间项都漏了因数 $x$，上式的展开结果正确。}
+前面第 1、3、5 题的答案分别为 $a^2-25$、$36x^2-49$ 和 $4a^2-81$。
+
+\CompetitionTopic{完全平方}
+前面的第 2、4、6 题是完全平方，都可按下式展开：
+
+\[(a+b)^2=a^2+2ab+b^2.\]
+计算 $(6x-5y)^2$ 时，可以很快看出首、末两项分别为 $(6x)^2$ 和 $(-5y)^2$，中间一项为 $2(6x)(-5y)$：
+
+\[(6x-5y)^2=36x^2-60xy+25y^2.\]
+前面第 2、4、6 题的答案分别为 $x^2-10x+25$、$9x^2+6x+1$ 和 $x^2y^2-8xy+16$。
+
+\CompetitionTopic{理解检查：分别展开并化简}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.080}{$(a-7)(a+3)$}
+}{
+  \CompetitionProblem{1.180}{$(y-11)^2$}
+}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.280}{$(2x-3)(2x+3)$}
+}{
+  \CompetitionProblem{1.380}{$(3x+1)(2x-5)$}
+}
+\CompetitionTwoProblems{
+  \CompetitionProblem{1.480}{$(2a+b)^2$}
+}{
+  \CompetitionProblem{1.580}{$(a+2)(a+9)(a-2)$}
+}
+% 原书印刷第 34 页，PDF 第 48 页。
+\CompetitionTopic{联系：倒数之和}
+只要求出两数的积 $ab$ 和它们的和 $a+b$，就能求出两数的倒数之和：
+
+\[\frac{a+b}{ab}=\frac a{ab}+\frac b{ab}=\frac1b+\frac1a.\]
+\noindent\textbf{例：}\enspace 两个正数的积为 9，平方和为 31。它们的倒数之和是多少？\par
+\noindent\textbf{解答：}\enspace 已知 $ab=9$、$a^2+b^2=31$。求 $a+b$ 时，利用 $(a+b)^2=a^2+2ab+b^2$。把 31 代入 $a^2+b^2$，把 9 代入 $ab$，得到 $a^2+2ab+b^2=49$，所以 $(a+b)^2=49$。于是 $a+b=\pm\sqrt{49}$。题目说两数均为正数，所以 $a+b=7$。由此可得：\par
+\[\frac1a+\frac1b=\frac{a+b}{ab}=\frac79.\]
+\CompetitionPractice{练习：应用}
+\CompetitionProblem{1.090}{正方形的面积为 50 平方厘米。把长增加 4 厘米，宽减少 4 厘米，所得长方形的面积是多少？}
+\CompetitionProblem{1.190}{两数之和为 5，积为 2。这两个数的平方和是多少？}
+\CompetitionProblem{1.290}{若 $ab=7$、$bc=5$、$a+c=4$，求 $a+b+c$。}
+\CompetitionFigureProblem{1.390}{长方形的面积为 216 平方厘米。它的短边有多长？}{\CompetitionFactorRectangle}
+\CompetitionProblem{1.490}{两个正整数的积为 $999{,}996$。它们的和最小是多少？}

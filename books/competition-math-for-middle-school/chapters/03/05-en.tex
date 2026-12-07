@@ -1,0 +1,28 @@
+\CompetitionAnchor{3.5}
+% Source printed page 118, PDF page 132.
+It is often easiest to compute the probability of what we do not want. Subtracting this from 1 gives us the probability of what we do want.
+
+\noindent\textbf{Example:}\enspace The chance of rain for each of the next five days is $25\%$. What is the probability that it will rain at least once in the next five days? Express your answer to the nearest tenth of a percent.\par
+
+\noindent\textbf{Reasoning:}\enspace We only need to calculate the probability that it will not rain at all. If there is a $25\%$ chance of rain for each of the next five days, there is a $75\%$ chance that it will not rain, or $3/4$ for each of five days:\par
+\[\left(\frac34\right)^5=\frac{243}{1024}\approx23.7\%\quad\text{or}\quad(0.75)^5=0.2373\ldots\approx23.7\%.\]
+
+\par\noindent\textit{Editor's note: The calculation treats rain on different days as independent. The question asks for the complement, which is $1-(3/4)^5\approx76.3\%$.}\par
+
+\noindent\textbf{Example:}\enspace You hold the Q in a game of Scrabble, and need a U to be able to make a word. There are 9 letters left in the bag and two are U's. If you select four letters at random, what is the probability that you will get at least one U?\par
+
+\noindent\textbf{Reasoning:}\enspace It is easier to compute the probability that you will not get a U. Beginning with two U's and seven letters which are not U's, we get the probability of not drawing a U as:\par
+\[\frac79\cdot\frac68\cdot\frac57\cdot\frac46=\frac5{18}.\]
+This means: $1-\dfrac5{18}=\dfrac{13}{18}$ of the time you \emph{would} draw a U.
+
+With counting techniques: there are a total of $9C4=126$ combinations of four letters and $7C4=35$ combinations which do not include a U, which means the probability of not drawing a U is $35/126=5/18$. This leaves a $13/18$ probability of drawing the U.
+% Source printed page 119, PDF page 133.
+\CompetitionPractice{Complementary Counting and Probability:}
+\CompetitionProblem{3.050}{You are rolling a pair of dice to see who goes first in a board game. You only need to beat a 4 to win the chance to go first. What is the probability that you will roll greater than a 4?}
+\CompetitionProblem{3.150}{The digits 1 through 4 are randomly arranged to create a four-digit number. What is the probability that the number formed is not divisible by 4?}
+\CompetitionProblem{3.250}{Three coins are flipped. What is the probability of flipping at least one heads and at least one tails?}
+\CompetitionProblem{3.350}{A pair of standard dice is rolled, and the product of the digits is calculated. What is the probability that the product is even?}
+\CompetitionProblem{3.450}{For any date in history, Luke can quickly tell you what day of the week it was. You choose three dates at random and Luke tells you the day of the week for each. What is the probability that at least two of the dates occurred on the same day of the week?}
+\CompetitionProblem{3.550}{There are nine blocks in a bag: three red, three white, and three blue. Three blocks are selected at random and without replacement. What is the probability that at least two of the blocks will be different colored?}
+\CompetitionProblem{3.650}{The first nine letters of the alphabet are randomly placed into three equal piles of three letters each. What is the probability that the letters A and B end up in different piles?}
+\CompetitionFigureProblem{3.750}{If the digits 1 through 5 are randomly arranged so that one digit fills each of the five circles, what is the probability that at least two consecutive integers will be connected by a line segment?}{\CompetitionStarCircles}

@@ -1,0 +1,99 @@
+\CompetitionAnchor{2.6}
+% 原书印刷第 78 页，PDF 第 92 页。
+\CompetitionTopic{阶乘}
+你可能见过数学题里出现一个感叹号，心想：「\emph{这个}数有什么好惊叹的？」
+
+$4!$ 可不是在大喊\textbf{「四！！！」}。这个感叹号表示\textbf{阶乘}。
+
+$n!$ 表示所有不大于 $n$ 的正整数的积：
+\[n(n-1)(n-2)(n-3)\cdots(3)(2)(1).\]
+
+看几个例子就明白了：
+\begin{align*}
+5!&=5\cdot4\cdot3\cdot2\cdot1=120.\\
+10!&=10\cdot9\cdot8\cdot7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1=3{,}628{,}800.\\
+15!&=15\cdot14\cdot\ldots\cdot3\cdot2\cdot1=1{,}307{,}674{,}368{,}000.
+\end{align*}
+
+可以看出，阶乘增长得很快！题目很少要求直接算出很大的阶乘，不过懂得化简含阶乘的除式很重要，尤其是在数字较大时。
+
+\CompetitionTopic{理解检查：化简}
+\begin{multicols}{3}
+  \CompetitionProblem{2.070}{$\dfrac{25!}{24!}$}
+  \columnbreak
+  \CompetitionProblem{2.170}{$\dfrac{5!}{10}$}
+  \columnbreak
+  \CompetitionProblem{2.270}{$\dfrac{20\cdot19!}{20!}$}
+\end{multicols}
+
+\noindent\textbf{例：}\enspace 把数字 2、3、4、5、6 重新排列，可以组成多少个不同的正整数？\par
+\noindent\textbf{解答：}\enspace 第一位有 5 种选法。选定第一位后，第二位有 4 种选法，第三位有 3 种，十位有 2 种，最后剩下的数字放在个位。因此共有 $5!=120$ 个正整数。\par
+% 原书印刷第 79 页，PDF 第 93 页。
+\CompetitionTopic{排列}
+\textbf{排列}要考虑元素的先后顺序。
+
+\noindent\textbf{例：}\enspace 五名学生参加赛跑。由其中三人分获第一、第二、第三名，共有多少种可能？\par
+\noindent\textbf{解答：}\enspace 第一名有 5 种可能，第二名有剩下的 4 种可能，第三名有 3 种。因此前三名共有 $5\cdot4\cdot3=60$ 种排法。\par
+
+\CompetitionBeside[.20\linewidth]{\CompetitionPentagonLogo}{\noindent\textbf{例：}\enspace 一个组织要给标志中的三个五边形配色。他们选出了 7 种候选颜色，打算让三个五边形颜色互不相同。从 7 种颜色中选 3 种，每个五边形用一种，可得到多少种标志？}
+\noindent\textbf{解答：}\enspace 第一个五边形可选 7 种颜色中的任意一种，第二个可选剩下的 6 种中的一种，最后一个可选剩下的 5 种中的一种。这一标志共有 $7\cdot6\cdot5=210$ 种配色。\par
+
+计算\textbf{排列数}有一个公式，需要先认识记号。$P(n,r)$ 和 $nPr$ 都表示从 $n$ 个不同对象中取 $r$ 个并排出顺序的方法数。
+
+例如，从五位选手中排出前三名的方法数，可写为 $5P3$ 或 $P(5,3)=5\cdot4\cdot3=60$。
+
+\[\textbf{公式：}\quad nPr=P(n,r)=\frac{n!}{(n-r)!}.\]
+
+看懂了吗？现在真可以把公式忘掉了……用你已经懂的方法做题，不必死背公式。不过，要记得 $P(7,2)$ 这个记号的意思。
+% 原书印刷第 80 页，PDF 第 94 页。
+\CompetitionTopic{排列：字母排列}
+最常见的排列题可能就是字母排列。还有许多题也可以转化成字母排列来解。
+
+\noindent\textbf{例：}\enspace 重新排列单词 BEAST 的字母，可以得到多少个不同的五字母「单词」（字母排列）？\par
+\noindent\textbf{解答：}\enspace 第一位有 5 个字母可选，第二位剩 4 个，第三位剩 3 个，第四位剩 2 个，末位只剩 1 个。所以有 $P(5,5)=5!=5\cdot4\cdot3\cdot2\cdot1=120$ 个「单词」。\par
+
+\noindent\textbf{例：}\enspace 重新排列单词 ALGEBRA 的字母，可以得到多少个不同的七字母「单词」？\par
+\noindent\textbf{解答：}\enspace 这题难一点。注意，有两个 A。别着急，先假设它们是不同的，分别记为 $\mathrm{A}_1$ 和 $\mathrm{A}_2$。\par
+\[P(7,7)=7!=7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1=5{,}040\text{（个「单词」）}.\]
+
+不过，我们数多了。$\mathrm{A}_1\mathrm{LGEBRA}_2$ 和 $\mathrm{A}_2\mathrm{LGEBRA}_1$ 是同一个「单词」，正如 $\mathrm{A}_1\mathrm{A}_2\mathrm{LEGBR}$ 和 $\mathrm{A}_2\mathrm{A}_1\mathrm{LEGBR}$ 也是同一个。去掉重复计数要除以这些 A 的排列数，这里就是 $2!=2$。
+\[\frac{P(7,7)}2=\frac{7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1}{2}=2{,}520\text{（个「单词」）}.\]
+
+这个想法可用于多种题型，本章后面还会讲到其中一些。
+% 原书印刷第 81 页，PDF 第 95 页。
+\CompetitionPractice{练习：排列}
+\CompetitionTwoProblems{\CompetitionProblem{2.080}{求 $P(10,3)$。}}{\CompetitionProblem{2.180}{求 $8P6$。}}
+\CompetitionProblem{2.280}{在一种三位数彩票的开奖中，把编号为 1 至 6 的六个球放入摇奖机，每次随机抽出一个球，抽后不放回。抽出的号码依次组成一个三位数。能得到多少个不同的三位数？}
+\CompetitionProblem{2.380}{将五本不同的书从左到右排在书架上，有多少种排法？}
+\CompetitionProblem{2.480}{学生会的八名成员要选出主席、副主席和秘书各一人。共有多少种不同的选法？}
+\CompetitionProblem{2.580}{你在给下一学年的选修课填志愿，必须按喜好排出前五志愿。你感兴趣的课有七门，从中选五门并排序，有多少种填法？}
+\CompetitionProblem{2.680}{求单词 WORD 的字母的不同排列数。}
+\CompetitionProblem{2.780}{求单词 LADDER 的字母的不同排列数。}
+\CompetitionProblem{2.880}{求单词 ICICLE 的字母的不同排列数。}
+\CompetitionProblem{2.980}{求单词 COOKBOOK 的字母的不同排列数。}
+\CompetitionProblem{2.090}{求单词 BOOKKEEPER 的字母的不同排列数。}
+% 原书印刷第 82 页，PDF 第 96 页。
+\CompetitionTopic{有限制条件的排列}
+排列问题有时会因附加限制而变得复杂。
+
+\noindent\textbf{例：}\enspace 含有 1 至 5 各数字的五位\emph{偶数}有多少个？\par
+\noindent\textbf{解答：}\enspace 偶数的条件要求末位只能是 2 或 4，所以个位有两种选法。选定 2 或 4 后，十位可以从剩下的 4 个数字中选，百位有 3 种选法，千位有 2 种，万位有 1 种：\par
+\[2(4!)=2\cdot4\cdot3\cdot2\cdot1=48.\]
+
+\noindent\textbf{例：}\enspace 单词 COUNTING 的字母排列中，有多少种含有连续的两个 N？\par
+\noindent\textbf{解答：}\enspace 题目要求两个 N 连在一起，那就把它们捆在一起，当作一个字母来处理。现在只需要数 $\mathrm{COU}\underline{\mathrm{NN}}\mathrm{TIG}$ 中各个单位的排列数。共有 7 个单位，得到 $P(7,7)=7!=5{,}040$。\par
+
+\noindent\textbf{例：}\enspace 单词 EXAMPLE 的字母排列中，有多少种使字母 A 和 M 相邻？\par
+\noindent\textbf{解答：}\enspace 乍一看，这与上一题相同，但 A 和 M 可以排成 AM 或 MA，而且还有两个 E。把 A 和 M 捆在一起，得到 $\mathrm{EX}\underline{\mathrm{AM}}\mathrm{PLE}$，共六个「字母」，其中两个是 E。这六个单位有 $6!$ 种排法，但两个 E 相同，所以要除以 2。再乘以 2，因为捆在一起的部分可排成 AM 或 MA。最终又得 $6!=720$。\par
+% 原书印刷第 83 页，PDF 第 97 页。
+\CompetitionPractice{练习：有限制条件的排列}
+\CompetitionProblem{2.001}{单词 FOOT 的字母排列中，有多少种含有连续的两个 O？}
+\CompetitionProblem{2.101}{单词 RECIPE 的字母排列中，有多少种含有连续的两个 E？}
+\CompetitionProblem{2.201}{单词 START 的字母排列中，有多少种以 T 开头？}
+\CompetitionProblem{2.301}{单词 BEGIN 的字母排列中，有多少种以元音字母开头？}
+\CompetitionProblem{2.401}{单词 BEGINNING 的字母排列中，有多少种以 N 开头？}
+\CompetitionProblem{2.501}{数字 1 至 6 的不同排列中，有多少种使 1 在 2 的左边？}
+\CompetitionProblem{2.601}{七名学生在台上排成一列。如果莫莉一定要挨着凯蒂站，这些学生从左到右有多少种排法？}
+\CompetitionProblem{2.701}{单词 ORDERED 的字母排列中，有多少种包含相连的字母串 RED？}
+\CompetitionProblem{2.801}{单词 ORDERED 的字母排列中，有多少种首字母与末字母相同？}
+\CompetitionProblem{2.901}{楼前有 9 个停车位，供 6 名老师和校长停车。校长总是占用 3 个有阴凉的车位之一。7 辆车共有多少种停法？}

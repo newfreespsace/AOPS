@@ -1,0 +1,108 @@
+\CompetitionAnchor{1.9}
+% Source printed page 52, PDF page 66.
+A \textbf{sequence} is an ordered list of terms, for example:
+
+$1,3,5,7,9$ is a sequence of five terms with a common difference of 2. If a sequence is infinite, we usually indicate that the sequence continues forever with three dots: $4,7,10,13,\ldots$ is an infinite arithmetic sequence with a common difference of 3.
+
+A sequence is called an \textbf{arithmetic sequence} if the difference between consecutive terms is always the same.
+
+We are often asked to find the $n$th term of an arithmetic sequence, labeled $a_n$. You may see an arithmetic sequence labeled: $a_1,a_2,a_3,a_4,\ldots,a_n$. This is just a way of labeling the first term $a_1$, the second term $a_2$ and so forth until the $n$th term is $a_n$.
+
+Finding an expression which can be used to represent the $n$th terms is often intuitive, and important for solving most problems involving an arithmetic sequence.
+
+Consider the arithmetic sequence: $4,11,18,25,\ldots$
+
+The sequence has a common difference of 7, starting with 4. The 2nd term is $1\cdot7=7$ more than 4. The 3rd term is $2\cdot7=14$ more than 4. Following the pattern, the 29th term will be $28\cdot7=196$ more than 4. The $n$th term will be $(n-1)7$ more than 4.
+
+The formula for the $n$th term $a_n$ of an arithmetic sequence beginning with $a_1$ with common difference $d$ is:
+
+\[a_n=a_1+(n-1)d.\]
+Like most formulas, the one above is only useful if you understand it. Work to understand how it works rather than simply trying to memorize it.
+
+% Source printed page 53, PDF page 67.
+\CompetitionTopic{Arithmetic Sequences:}
+There are several additional properties of arithmetic sequences which can be useful in solving problems.
+
+If we are looking for the common difference given two terms $a_x$ and $a_y$, subtract $a_x$ from $a_y$ to find the total difference, then subtract $x$ from $y$ to determine how many times the common difference has been added. The common difference $d$ in a sequence is:
+
+\[d=\frac{a_y-a_x}{y-x}.\]
+\noindent\textbf{Example:}\enspace Find the common difference in an arithmetic sequence if the 3rd term is 18 and the 11th term is 44.\par
+\noindent\textbf{Reasoning:}\enspace The common difference has been added 8 times to get from the 3rd to the 11th term, and the difference between the terms is $44-18=26$. This gives us a common difference of $26/8=3.25$.\par
+The median of a finite arithmetic sequence can be found using the first and last terms. This allows us to find some terms quickly. For example, if we are given the 11th and 17th terms of an arithmetic sequence and asked for the 14th term, it will be the average of the 11th and 17th terms (because the 14th term is the median of terms 11 through 17). Note also that the \textbf{mean and median of a finite arithmetic sequence are equal}.
+
+\noindent\textbf{Example:}\enspace The 20th term of an arithmetic sequence is 19 and the 50th term is 44. What is the 35th term of the sequence?\par
+\noindent\textbf{Reasoning:}\enspace The 35th term is the median of the sequence between the 20th and 50th terms, so we find the mean of 19 and 44:\par
+\[\frac{19+44}{2}=31.5.\]
+% Source printed page 54, PDF page 68.
+\CompetitionTopic{Arithmetic Series:}
+An \textbf{arithmetic series} is the sum of an arithmetic sequence. You will learn more about triangular numbers in chapter 2.3, but we will introduce them here as they relate to arithmetic series. Consider the sum of the first 100 positive integers:
+
+\[1+2+3+4+\cdots+100.\]
+Before you reach for your calculator and start plugging away, consider the mean of the first 100 integers. It is the same as the median:
+
+\[\frac{1+100}{2}=50.5.\]
+If you know there are 100 terms, then the sum of the first 100 terms is just 100 times their average:
+
+\[100\cdot\frac{1+100}{2}=100\cdot50.5=5{,}050.\]
+The same is true for any arithmetic series. To find the sum of the terms, we find the average of the terms and multiply by the number of terms:
+
+\[a_1+a_2+a_3+\cdots+a_n=n\cdot\frac{a_1+a_n}{2}.\]
+Sometimes finding the number of terms is tricky.
+
+\noindent\textbf{Example:}\enspace Solve for $x$ if $x=-9+7+23+39+\cdots+279$.\par
+\noindent\textbf{Reasoning:}\enspace To find the number of terms, first find the common difference (16). Add 25 to every term to make the first term 16 and we get $16+32+\cdots+304$. Dividing this by 16 we get $1+2+\cdots+19$, so there are 19 terms (there are many other ways to do this).\par
+The average is $\dfrac{-9+279}{2}=135$. Multiply by 19 terms to get $135\cdot19=2{,}565$.
+
+If you prefer to use a formula for this operation, find one on your own and be sure to check that it works.
+
+% Source printed page 55, PDF page 69.
+\CompetitionTopic{Geometric Sequences:}
+A \textbf{geometric sequence} is one in which consecutive terms form a common ratio, for example:
+
+$6,12,24,48,\ldots$ is a geometric sequence with a common ratio of $12/6=2$.
+
+$4,6,9,\dfrac{27}{2},\dfrac{81}{4},\ldots$ has a common ratio of $\dfrac64$, or $\dfrac32$.
+
+For a geometric series with first term $a$ and common ratio $r$: $a,ar,ar^2,ar^3,ar^4,\ldots$, the $n$th term will be $ar^{n-1}$.
+
+\noindent\textbf{Example:}\enspace The 10th term of the geometric sequence that begins $54,36,24,16,\ldots$ can be expressed $\dfrac{2^a}{3^b}$. Find the positive difference between $a$ and $b$.\par
+\noindent\textbf{Reasoning:}\enspace Find the common ratio first: $36/54=2/3$. The 10th term will be $54(2/3)^9$:\par
+\[54\left(\frac23\right)^9=2\cdot3^3\cdot\frac{2^9}{3^9}=\frac{2^{10}}{3^6},\quad\text{so }a-b=4.\]
+The median of a finite geometric sequence of positive numbers is called the \textbf{geometric mean}. The geometric mean of two numbers $a$ and $b$ is the square root of their product: $\sqrt{ab}$.
+
+For example, in the sequence $a,ar,ar^2,ar^3,ar^4$, the median (obviously $ar^2$ here) can be found by:
+
+\[\sqrt{a\cdot ar^4}=ar^2.\]
+\textit{Editor’s note: The middle term agrees with the geometric mean of the endpoints when there are an odd number of terms. For an even number of terms, the median as defined in Section 1.8 is the arithmetic mean of the middle two terms.}
+\noindent\textbf{Example:}\enspace A geometric sequence has 99 terms, beginning with 12 and ending with 147. What is the 50th term in the sequence?\par
+% Source printed page 56, PDF page 70.
+\noindent\textbf{Reasoning:}\enspace In a 99-term sequence, the 50th term is the median or middle number, which is the geometric mean of 12 and 147:\par
+\[\sqrt{12\cdot147}=\sqrt{2\cdot2\cdot3\cdot3\cdot7\cdot7}=2\cdot3\cdot7=42.\]
+\CompetitionTopic{Geometric Series:}
+A sum of terms in geometric sequence is called a \textbf{geometric series}.
+
+\noindent\textbf{Example:}\enspace Find the sum: $\dfrac13+\dfrac1{3^2}+\dfrac1{3^3}+\dfrac1{3^4}+\cdots$.\par
+\noindent\textbf{Reasoning:}\enspace We can multiply $x=\dfrac13+\dfrac1{3^2}+\dfrac1{3^3}+\dfrac1{3^4}+\cdots$ by $\dfrac13$ to get $\dfrac13x=\dfrac1{3^2}+\dfrac1{3^3}+\dfrac1{3^4}+\dfrac1{3^5}+\cdots$. Subtract this equation from the original to get $\dfrac23x=\dfrac13$, so $x=\dfrac12$.\par
+Try the same process again with variables to find a formula for the sum of terms in a geometric series where $a$ is the first term and $r$ is the common ratio:
+
+\begin{align*}
+x&=a+ar+ar^2+\cdots &&\text{Multiply by the common ratio $r$.}\\
+rx&=ar+ar^2+ar^3+\cdots &&\text{Subtract the second equation from the first.}\\
+x-rx&=a &&\text{Factor out the $x$.}\\
+x(1-r)&=a &&\text{Divide by $(1-r)$.}\\
+x&=\frac{a}{1-r} &&\text{Now we have a formula!}
+\end{align*}
+To find the sum of a geometric series, divide the first term by $(1-r)$, where $r$ is the common ratio. Do not memorize this formula until you can do the math without it.
+
+\textit{Editor’s note: The formula here is for an infinite geometric series with $|r|<1$.}
+% Source printed page 57, PDF page 71.
+\CompetitionPractice{Practice: Sequences and Series.}
+\CompetitionProblem{1.061}{Find the sum of the first 1,000 positive odd integers.}
+\CompetitionProblem{1.161}{The 5th term of an arithmetic sequence is 18 and the 9th term is 24. What is the 99th term?}
+\CompetitionProblem{1.261}{The sum of the first three terms of an arithmetic sequence is 20 and the sum of the next three terms is 25. What is the first term in the sequence? Express your answer as a common fraction in simplest terms.}
+\CompetitionProblem{1.361}{What is the positive difference between the fifth term of the geometric sequence that begins $16,24,\ldots$ and the fifth term of the arithmetic sequence that begins $16,24,\ldots$?}
+\CompetitionProblem{1.461}{How many geometric sequences of two or more positive integers begin with 1 and end with 1,024?}
+\CompetitionProblem{1.561}{Brandy has counted the number of freckles she has each year since she turned 7, when she had only 5 freckles. She turns 17 today and has 245 freckles. If the number of freckles she has can be approximated by a geometric sequence, about how many freckles did she have on her 12th birthday?}
+\CompetitionProblem{1.661}{Find the perimeter of the smallest triangle whose integer side lengths form a geometric sequence whose common ratio $r$ is not equal to 1. (See p.178).}
+\CompetitionProblem{1.761}{Simplify $\dfrac1{2^1}+\dfrac1{2^2}+\dfrac1{2^3}+\dfrac1{2^4}+\cdots+\dfrac1{2^{10}}$.}
+\CompetitionProblem{1.861}{Find the sum of $\dfrac25+\dfrac4{25}+\dfrac8{125}+\dfrac{16}{625}+\cdots$.}

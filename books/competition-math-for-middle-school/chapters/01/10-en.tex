@@ -1,0 +1,27 @@
+\CompetitionAnchor{1.10}
+% Source printed page 58, PDF page 72.
+There are many uses for substitution outside of solving a systems of equations.
+
+\noindent\textbf{Example:}\enspace \textbf{Nested square roots.}\par
+\[\text{Simplify:}\quad \sqrt{6+\sqrt{6+\sqrt{6+\cdots}}}.\]
+\noindent\textbf{Reasoning:}\enspace Let
+\[x=\sqrt{6+\sqrt{6+\sqrt{6+\cdots}}},\quad\text{then}\quad x^2=6+\sqrt{6+\sqrt{6+\cdots}}.\]
+We can substitute $\sqrt{6+\sqrt{6+\sqrt{6+\cdots}}}$ for $x$ to get $x^2=6+x$, giving us the quadratic $x^2-x-6=0$, which we factor: $(x-3)(x+2)=0$. The principal or positive solution $x=3$ is assumed. The solution $x=-2$ is extraneous.\par
+\noindent\textbf{Example:}\enspace \textbf{Continued Fractions.}\par
+\[\text{Simplify:}\quad \cfrac{1}{2+\cfrac{1}{2+\cfrac{1}{2+\cdots}}}.\]
+\noindent\textbf{Reasoning:}\enspace Let
+\[x=\cfrac{1}{2+\cfrac{1}{2+\cfrac{1}{2+\cdots}}}.\]
+Substituting, we get $x=\dfrac{1}{2+x}$ or $2x+x^2=1$.
+
+This gives us the quadratic $x^2+2x-1=0$. We use the quadratic formula (p. 40) to solve for the roots, which gives us $x=\sqrt2-1$ (and an extraneous negative solution).
+
+% Source printed page 59, PDF page 73.
+\CompetitionPractice{Practice: Using Substitution.}
+\CompetitionProblem{1.071}{Simplify $0.\overline9$.}
+\CompetitionProblem{1.171}{Simplify $\cfrac{5}{6+\cfrac{5}{6+\cfrac{5}{6+\cdots}}}$.}
+\CompetitionProblem{1.271}{Simplify $20+\sqrt{20+\sqrt{20+\sqrt{20+\cdots}}}$.}
+\CompetitionProblem{1.371}{Simplify $3+\cfrac{1}{3+\cfrac{1}{3+\cfrac{1}{3+\cdots}}}$.}
+\CompetitionProblem{1.471}{The formula for the sum of the powers of 2 from $2^0$ to $2^n$ is $2^0+2^1+2^2+\cdots+2^n=2^{n+1}-1$. Write a formula which could be used to find the sum of the powers of $a^0$ through $a^n$ in terms of $a$ and $n$.}
+\CompetitionProblem{1.571}{Simplify $1+\cfrac{3}{2+\cfrac{3}{1+\cfrac{3}{2+\cfrac{3}{1+\cdots}}}}$.}
+\CompetitionProblem{1.671}{The cube root of what number can be expressed as the following continued radical? \[2\sqrt{3\sqrt{2\sqrt{3\sqrt{2\cdots}}}}\]}
+\CompetitionProblem{1.771}{Simplify $1+\cfrac{1}{1+\cfrac{2}{1+\cfrac{1}{1+\cfrac{2}{1+\cdots}}}}$.}

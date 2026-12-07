@@ -1,0 +1,26 @@
+\CompetitionAnchor{3.4}
+% Source printed page 116, PDF page 130.
+Probability problems often require careful counting of combinations. In the case where objects are grouped, it is often easiest to divide the number of ways to form a group using the given restrictions by the total number of groups that can be formed without restrictions.
+
+\noindent\textbf{Example:}\enspace Five boys and seven girls, are randomly assigned to three groups of four students each. What is the probability that one of the three groups will be all girls?\par
+\noindent\textbf{Reasoning:}\enspace There are $12C4=495$ ways to select 4 students from a group of 12. There are $7C4=35$ ways to select 4 of the 7 girls. The probability of a randomly formed group consisting of all girls is therefore $35/495=7/99$. Because there are 3 groups formed, the probability of any one of those groups consisting of all girls is:\par
+\[3\cdot\frac7{99}=\frac{21}{99}=\frac7{33}.\]
+
+This problem could have also been solved using compound probability by finding the probability of one group having four girls and then multiplying by three:
+\[\frac7{12}\cdot\frac6{11}\cdot\frac5{10}\cdot\frac49\cdot3=\frac7{99}\cdot3=\frac7{33}.\]
+
+\noindent\textbf{Example:}\enspace The 26 letters of the alphabet are placed on tiles and randomly separated into two equal piles. What is the probability that the word MATH can be found in one of the two piles?\par
+\noindent\textbf{Reasoning:}\enspace First, we consider the number of 13-letter piles selected from 26 letters: $26C13=10{,}400{,}600$. Then we consider the number of those piles that contain the letters MATH. This leaves room in the group for 9 more letters selected from a set of 22, or $22C9=$\par
+% Source printed page 117, PDF page 131.
+$497{,}420$. Dividing and simplifying gives us $11/230$. There are two piles of letters, so the probability of MATH being in one of the two piles is twice that:
+\[2\cdot\frac{11}{230}=\frac{11}{115}.\]
+
+Using compound probability is more difficult here and I would not recommend it. The math looks like this when we use compound probability:
+\[13C4\cdot\frac4{26}\cdot\frac3{25}\cdot\frac2{24}\cdot\frac1{23}\cdot2=\frac{11}{115}.\]
+
+\CompetitionPractice{Practice: Counting Combinations.}
+\CompetitionProblem{3.040}{The thirteen diamonds are separated from a standard deck of cards. What is the probability that all three face cards (KQJ) are in a set of five randomly selected cards from this set?}
+\CompetitionProblem{3.140}{Three students are randomly selected from a group of twelve that includes twins Billy and Adam. What is the probability that Adam is selected but Billy is not?}
+\CompetitionProblem{3.240}{A youth basketball team consists of 12 players. If they are randomly divided into 4 groups of 3 players each for passing drills, what is the probability that the 2 girls on the team will be placed in the same group?}
+\CompetitionProblem{3.340}{The digits 1 through 9 are divided into three sets of three digits. What is the probability that the product of one of the sets is odd?}
+\CompetitionProblem{3.440}{There are 3 vegetarians in a class of 20 students. If 3 students are chosen at random, what is the probability that exactly one of the 3 is a vegetarian?}

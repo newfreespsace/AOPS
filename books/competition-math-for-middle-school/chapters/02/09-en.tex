@@ -1,0 +1,41 @@
+\CompetitionAnchor{2.9}
+% Source printed page 97, PDF page 111.
+Perhaps you already recognize and know how to create Pascal's triangle. Begin at the top with a 1. Each row begins with a 1, and each number is the sum of the two above it:
+\CompetitionPascalRows{row }{}{etc. (see p. 365).}
+
+There is a nice relationship between combinations and Pascal's triangle that we will explore.
+
+\noindent\textbf{Let's begin with a problem we have seen before:}\par
+How many paths can we trace to each vertex on the grid below, starting from the top left and moving only down and to the right?
+\CompetitionPascalPaths
+
+You should recognize these numbers from Pascal's triangle.
+
+\noindent\textbf{Example:}\enspace A fair coin is flipped seven times. How many outcomes show $0,1,2,3,4,5,6$, and $7$ tails?\par
+\noindent\textbf{Reasoning:}\enspace There is just one way to flip zero tails, 7 ways to flip one tails, 21 for three, etc. We are just computing $7C0$, $7C1$, $7C2$ \ldots{} $7C0$. The answers are: $1,7,21,35,35,21,7$, and $1$. Look familiar?\par
+\textit{Editor's note: ``21 for three'' should read ``21 for two,'' and the last combination is $7C7$.}\par
+% Source printed page 98, PDF page 112.
+\CompetitionTopic{Pascal's Triangle:}
+There are some surprising patterns to be found in Pascal's triangle that I encourage you to research. Perhaps the most useful is the relationship between rows and combinations.
+
+Compute the value of each combination below if you have not already recognized this relationship.
+\CompetitionPascalCombinations{etc.}
+
+It is useful to be able to construct Pascal's Triangle quickly for problems like the following:
+
+\noindent\textbf{Example:}\enspace A fair coin is flipped 7 times. How many ways are there to flip at least five tails?\par
+\noindent\textbf{Reasoning:}\enspace We need $\binom75+\binom76+\binom77$, which is the sum of the last three (or first three) entries in row 7 of Pascal's triangle: $21+7+1=29$.\par
+
+\noindent\textbf{Example:}\enspace Compute $\binom55+\binom54+\binom53+\binom52+\binom51+\binom50$.\par
+\noindent\textbf{Reasoning:}\enspace This is row 5 of Pascal's triangle. We could add the numbers in the row, but it is more useful to know that the sum of the entries in row $n$ is equal to $2^n$. It is the \emph{total} number of possible outcomes for a coin flipped $n$ times.\par
+% Source printed page 99, PDF page 113.
+\CompetitionPractice{Practice: Pascal's Triangle.}
+\CompetitionProblem{2.071}{Find the sum of $\binom{10}{0}+\binom{10}{1}+\binom{10}{2}+\cdots+\binom{10}{10}$.}
+\CompetitionProblem{2.171}{Jack tosses six fair coins. How many ways are there to flip an odd number of heads?}
+\CompetitionProblem{2.271}{Find $a+b$ if $\binom95+\binom96=\binom ab$.}
+\textit{Editor's note: The intended pair comes from two neighboring entries in Pascal's triangle. The equality alone does not determine $a$ and $b$.}\par
+\CompetitionProblem{2.371}{There are 22 ways to flip fewer than 3 heads when $n$ coins are tossed. Find $n$.}
+\CompetitionProblem{2.471}{A delivery special from the local pizza restaurant allows you to choose up to 5 toppings from a list of 9 to add to your pizza. How many combinations of toppings are available if double toppings are not allowed?}
+\CompetitionProblem{2.571}{On a game show, you are offered the chance to select up to four of the ten other contestants to be on your team, but they will share the winnings (you don't have to pick anyone if you think you can do well all by yourself). How many combinations of teammates can you select?}
+\CompetitionProblem{2.671}{Ten coins are flipped. How many ways can the number of heads showing be a positive multiple of 3?}
+\CompetitionFigureProblem{2.771}{Count the number of different ways the word COUNT can be spelled by connecting five letters in the diagram shown, starting with the letter C and always connecting a letter to one of the two below it.}{\CompetitionCountLetters}

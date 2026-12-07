@@ -1,0 +1,92 @@
+\CompetitionAnchor{2.7}
+% Source printed page 84, PDF page 98.
+Consider the following examples:
+
+\noindent\textbf{Example:}\enspace There are six scrabble letters left in the bag at the end of the game (FHJSU and Y). If you reach in and grab two letters, how many different pairs of letters are possible?\par
+\noindent\textbf{Reasoning:}\enspace There are six possible letters to choose from. The first letter you pick can be any one of six letters, and the second can be any one of the remaining five. 6 times 5 appears to give us 30 choices, however, the order in which we choose the letters is not important (FH is the same as HF). We divide by the number of ways we can arrange the chosen letters ($2!=2$) to get $30/2=15$ possible pairs of letters.\par
+
+\noindent\textbf{Example:}\enspace Remy wants to offer 3 sodas at his snack stand. He has a list of 8 sodas to choose from. How many combinations of 3 sodas are possible?\par
+\noindent\textbf{Reasoning:}\enspace There are $8\cdot7\cdot6$ possible ways to select three sodas in order, and $3\cdot2\cdot1$ possible ways to order the three selected sodas (selecting Coke, Sprite, and Root Beer is the same as Sprite, Root Beer, and Coke). Dividing out the duplicate outcomes gives us:\par
+\[\frac{8\cdot7\cdot6}{3\cdot2\cdot1}=56\text{ combinations of sodas}.\]
+
+\noindent\textbf{Example:}\enspace Roger has won a contest at the fair, and gets to choose four different prizes from a set of nine. How many combinations of four prizes can he choose from a set of nine?\par
+\noindent\textbf{Reasoning:}\enspace There are $9\cdot8\cdot7\cdot6$ possible ways to select four prizes in order, and $4\cdot3\cdot2\cdot1$ possible orders. Dividing, we get:\par
+\[\frac{9\cdot8\cdot7\cdot6}{4\cdot3\cdot2\cdot1}=126\text{ prize combinations}.\]
+% Source printed page 85, PDF page 99.
+\CompetitionTopic{Combinations:}
+The primary difference between \textbf{combinations} and permutations is that with combinations, \emph{order does not matter}. There is a formula for combinations and some notation which we must consider. $C(n,r)$ asks for the number of ways $n$ things can be taken $r$ at a time.
+
+For example, choosing four prizes from a set of nine is expressed:
+\[C(9,4)=\frac{9\cdot8\cdot7\cdot6}{4\cdot3\cdot2\cdot1}=126.\]
+
+\[\text{The formula for $C(n,r)$:}\qquad C(n,r)=\frac{n!}{r!(n-r)!}.\]
+
+\noindent\textbf{Notation:}\enspace $C(n,r)$ is also notated $\binom nr$ or $nCr$ and is often called the ``choose'' function, for example $9C4$ is read ``nine choose four''. I will use all three notations interchangeably so that you can become familiar with each.\par
+
+\CompetitionTopic{Check for Understanding:}
+\CompetitionProblem{2.011}{Find $6C2$.}
+\CompetitionProblem{2.111}{Find $C(6,4)$.}
+\CompetitionProblem{2.211}{Find the value of $C(85,25)$ subtracted from $C(85,60)$.}
+\CompetitionProblem{2.311}{How many different sets of three books can be chosen from a shelf of 20?}
+\CompetitionProblem{2.411}{Eight people are asked to select a leadership team of three members. How many different leadership teams are possible?}
+% Source printed page 86, PDF page 100.
+\CompetitionTopic{Paths on a Grid:}
+Tracing routes across grids is a great way to show how combinations can arise in less obvious problems.
+
+\noindent\textbf{Example:}\enspace Tracing the lines starting from point $A$ on the unit grid below, how many distinct 7-unit paths are there from $A$ to $B$?\par
+\CompetitionRouteGrid{4}{3}{}
+
+\noindent\textbf{Reasoning (1):}\enspace Take any path and represent it as series of moves, either U (up) or R (right). Every unique 7-unit path consists of four R's and three U's. The question then becomes: How many ways can we rearrange the letters RRRRUUU:\par
+\[\frac{7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1}{(3\cdot2\cdot1)(4\cdot3\cdot2\cdot1)}=35.\]
+
+\noindent\textbf{Reasoning (2):}\enspace We must move up 3 times in 7 moves. $7C3=35$ possible combinations of up moves. Think of this as choosing where to place the three U's in 7 blanks, then filling the remaining blanks with R's.\par
+
+\noindent\textbf{Reasoning (3):}\enspace We can also show this by counting the number of ways there are to get to each point.\par
+\CompetitionCountedPaths
+
+While not recommended for this problem, this technique is useful for more complex patterns where the grid is irregular or incomplete.
+% Source printed page 87, PDF page 101.
+\CompetitionTopic{Combinations: Beyond Casework.}
+Combinations and the ``choose'' function offer shortcuts for many other seemingly complex problems.
+
+\noindent\textbf{Example:}\enspace How many distinct rectangles can be formed by tracing the lines on the grid below?\par
+\CompetitionCountingGrid{6}{3}
+\noindent\textbf{Reasoning:}\enspace This would be a casework nightmare, so we look for a better way. Each rectangle requires that we choose two horizontal and two vertical lines. There are $4C2=6$ ways to choose two horizontal lines and $7C2=21$ ways to choose two vertical lines, which gives us $21\cdot6=126$ rectangles. Good thing we didn't need to count them using casework techniques!\par
+
+\noindent\textbf{Example:}\enspace How many distinct triangles can be formed by connecting three of the points below?\par
+\CompetitionTwoDotRows
+\noindent\textbf{Reasoning:}\enspace It is tempting to say that there are 11 points and we can choose any three, so $11C3=165$ possible triangles. Unfortunately, if we choose three points that are on the same row, they will not form a triangle. There are $5C3=10$ ways to select three points on the top row, and $6C3=20$ ways to select three points on the bottom row. When we subtract these from the total, we find that there are 135 triangles which can be formed.\par
+
+If a problem looks too difficult for casework, there is likely a counting shortcut that can be applied.
+% Source printed page 88, PDF page 102.
+\CompetitionPractice{Practice: Beyond Casework}
+\CompetitionProblem{2.511}{How many distinct triangles can be traced along the lines in the diagram below? \CompetitionTriangleFan}
+\CompetitionProblem{2.611}{John walks six blocks on a city grid of sidewalks to his favorite deli for lunch: three blocks north and three blocks west. He never uses the exact same path on his return to work. If John always stays on city sidewalks and goes six blocks each way, how many different ways can John walk to the deli and back?}
+\CompetitionFigureProblem{2.711}{Twelve points are arranged into six rows of four points each in the shape of a six-pointed star. How many ways can three of these points be connected to form a triangle?}{\CompetitionStarDots}
+\CompetitionProblem{2.811}{How many pentagons can be formed by tracing the lines of the figure below? \CompetitionPentagonLattice}
+\CompetitionFigureProblem{2.911}{A regular dodecahedron has 12 pentagonal faces, 20 vertices, and 30 edges. How many of the triangles which can be formed by connecting three of its vertices have at least one side within the dodecahedron?}{\CompetitionDodecahedron}
+% Source printed page 89, PDF page 103.
+\CompetitionTopic{Complementary Counting}
+Complementary counting involves counting what we don't want and then subtracting it from the total.
+
+\noindent\textbf{Example:}\enspace Paul flips a fair coin eight times. In how many ways can he flip at least two heads?\par
+\noindent\textbf{Reasoning:}\enspace It is possible to figure out how many ways Paul can flip two, three, four, five, six, seven, or eight heads:\par
+\[\binom82+\binom83+\binom84+\binom85+\binom86+\binom87+\binom88=247.\]
+It is much easier to figure out the total number of outcomes ($2^8$) and subtract the number of ways he can flip zero or one heads: $8C0=1$ and $8C1=8$.
+\[2^8-1-8=247.\]
+
+\noindent\textbf{Example:}\enspace Corey and Tony are friends on the same basketball team. There are eight players on the team. How many starting lineups of five players include Corey, Tony, or both?\par
+\noindent\textbf{Reasoning:}\enspace Again, it requires a bit of computation to figure out how many teams include just Corey, just Tony, or both Corey and Tony. Instead, begin by considering how many starting lineups are possible without restrictions (choosing 5 from a team of 8: $8C5=56$ ways). Subtract lineups that do not include Corey or Tony (choosing a team of 5 from the remaining 6 players: $6C5=6$ ways). Better still, we can choose one of the 6 remaining players to join Corey and Tony on the bench in $6C1=6$ ways.\par
+\[\binom85-\binom65=56-6=50\text{ starting lineups}.\]
+
+We are really trying to count what we don't want, which is often easier to find and subtract from the total.
+% Source printed page 90, PDF page 104.
+\CompetitionPractice{Practice: Complementary Counting.}
+\CompetitionProblem{2.021}{How many positive two-digit integers use two different digits?}
+\CompetitionProblem{2.121}{There are seven parking spaces in a row which must be assigned to four co-workers. How many ways can the spaces be assigned if at least two of the assigned spaces must be adjacent?}
+\CompetitionProblem{2.221}{How many different ways can six friends stand in line at the movies if Alice and David refuse to stand next to each other?}
+\CompetitionProblem{2.321}{How many positive integers less than 50 are \emph{not} divisible by 3 or 5?}
+\CompetitionProblem{2.421}{A fair coin is flipped ten times. How many ways are there to flip \emph{more} heads than tails?}
+\CompetitionProblem{2.521}{An octahedral die (8 faces) with sides numbered 1 through 8 is rolled twice and the product of the two rolls is computed. How many different rolls produce a product that is composite?}
+\CompetitionProblem{2.621}{Five lines are drawn so that each intersects the other four, but no three lines intersect at the same point. Each of the points of intersection is then connected to every other point of intersection. How many triangles are formed which have three of the points of intersection as vertices?}
+\CompetitionProblem{2.721}{How many ten-unit paths are there between $A$ and $B$ which \emph{do not} pass through $X$? \CompetitionRouteGrid{6}{4}{\fill (2,2) circle[radius=1.35pt] node[above right,inner sep=1pt] {$X$};}}

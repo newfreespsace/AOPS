@@ -1,0 +1,123 @@
+% Source printed pages 10–13, 31, 34, 38, and 43 (PDF pages 24–27, 45, 48, 52, 57).
+\newcommand\CompetitionAxes{%
+  \AlgebraFunctionGrid{-11}{11}{-11}{11}%
+  \draw[algebra axis,<->] (-11,0)--(11,0) node[below right,inner sep=1pt] {$x$};
+  \draw[algebra axis,<->] (0,-11)--(0,11) node[above,inner sep=1pt] {$y$};
+  \node[below left,inner sep=1pt] at (0,0) {$O$};
+  \foreach \n in {-10,-8,-6,-4,-2,2,4,6,8,10}{%
+    \node[below,fill=white,inner sep=.65pt] at (\n,0) {$\n$};
+    \node[left,fill=white,inner sep=.65pt] at (0,\n) {$\n$};
+  }%
+}
+\newcommand\CompetitionLineTable{%
+  \par\Needspace{9\baselineskip}%
+  \begin{center}
+  \begin{tabular}[c]{c}
+    $y=\dfrac12x+4$\\[1mm]
+    $(x,y)$\\ \cline{1-1}
+    $(-6,1)$\\ $(-4,2)$\\ $(-2,3)$\\
+    $(0,4)$\\ $(2,5)$\\ $(4,6)$\\ $(6,7)$
+  \end{tabular}\qquad
+  \begin{tikzpicture}[x=.246cm,y=.246cm,baseline=(current bounding box.center),font=\scriptsize]
+    \CompetitionAxes
+    \draw[algebra plot,<->] (-11,-1.5)--(11,9.5);
+    \foreach \x/\y in {-6/1,-4/2,-2/3,0/4,2/5,4/6,6/7}
+      \fill[AlgebraDark] (\x,\y) circle[radius=1.15pt];
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionSlopeExamples{%
+  \begin{center}
+  \begin{tabular}{cccc}
+  \begin{tikzpicture}[scale=.32,baseline=(current bounding box.south)]
+    \AlgebraFunctionGrid{-3}{3}{-3}{3}
+    \draw[algebra plot,<->] (-3,-3)--(3,3);
+  \end{tikzpicture}&
+  \begin{tikzpicture}[scale=.32,baseline=(current bounding box.south)]
+    \AlgebraFunctionGrid{-4}{4}{-3}{3}
+    \draw[algebra plot,<->] (-4,{4/3})--(4,{-4/3});
+  \end{tikzpicture}&
+  \begin{tikzpicture}[scale=.32,baseline=(current bounding box.south)]
+    \AlgebraFunctionGrid{-2}{2}{-3}{3}
+    \draw[algebra plot,<->] (-1.5,3)--(1.5,-3);
+  \end{tikzpicture}&
+  \begin{tikzpicture}[scale=.32,baseline=(current bounding box.south)]
+    \AlgebraFunctionGrid{-3}{3}{-4}{4}
+    \draw[algebra plot,<->] ({-8/3},-4)--({8/3},4);
+  \end{tikzpicture}\\[1mm]
+  $m=1$ & $m=-\dfrac13$ & $m=-2$ & $m=\dfrac32$
+  \end{tabular}
+  \end{center}%
+}
+\newcommand\CompetitionBeside[3][.48\linewidth]{%
+  \par\Needspace{14\baselineskip}\noindent
+  \begin{minipage}[c]{\dimexpr.96\linewidth-#1\relax}#3\end{minipage}\hfill
+  \begin{minipage}[c]{#1}\centering#2\end{minipage}\par
+}
+\newcommand\CompetitionInterceptPlot{%
+  \begin{tikzpicture}[x=.23cm,y=.23cm,font=\scriptsize]
+    \CompetitionAxes
+    \draw[algebra plot,<->] (-7.2,11)--(11,{-25/6});
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionThreeLines{%
+  \begin{center}
+  \begin{tikzpicture}[x=.245cm,y=.245cm,font=\scriptsize]
+    \CompetitionAxes
+    \draw[algebra plot,<->] (-11,{31/3}) node[above left] {1} -- (11,{-13/3});
+    \draw[algebra plot,<->] (-11,2.25) node[left] {2} -- (11,7.75);
+    \draw[algebra plot,<->] (-11,{-20/3}) node[left] {3} -- (11,{2/3});
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionAreaGrid{%
+  \begin{center}
+  \begin{tikzpicture}[x=.36cm,y=.36cm,font=\small]
+    \draw (0,0) rectangle (12,5) (7,0)--(7,5) (0,3)--(12,3);
+    \node[above] at (3.5,5) {$7\,\mathrm{cm}$};
+    \node[above] at (9.5,5) {$5\,\mathrm{cm}$};
+    \node[left] at (0,4) {$2\,\mathrm{cm}$};
+    \node[left] at (0,1.5) {$3\,\mathrm{cm}$};
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionFactorRectangle{%
+  \begin{center}
+  \begin{tikzpicture}[font=\small]
+    \draw (0,0) rectangle (3.15,1.75);
+    \node[above] at (1.575,1.75) {$x+3$};
+    \node[rotate=90,above] at (0,.875) {$x-3$};
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionTangentCircles{%
+  \begin{center}
+  \begin{tikzpicture}[x=.42cm,y=.42cm,font=\small]
+    \filldraw[fill=AlgebraTeal!24] (3.125,0) circle[radius=3.125];
+    \filldraw[fill=white] (1.125,0) circle[radius=1.125];
+    \draw[dashed] (0,0)--(2.25,0);
+    \draw (2.25,0)--(6.25,0) node[midway,above] {$4\,\mathrm{cm}$};
+    \node[left] at (0,0) {$A$};
+    \node[below right,inner sep=1pt] at (2.25,0) {$C$};
+    \node[right] at (6.25,0) {$B$};
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionPens[1]{%
+  \begin{center}
+  \begin{tikzpicture}[x=.57cm,y=.57cm]
+    \draw (0,0) rectangle (3,4.2) (0,1.4)--(3,1.4) (0,2.8)--(3,2.8);
+    \ifnum#1=1\relax
+      \draw[line width=1.15pt] (3.38,0)--(3,0)--(3,4.2)--(3.38,4.2);
+    \fi
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionPhotoFrame{%
+  \begin{center}
+  \begin{tikzpicture}[x=.42cm,y=.42cm]
+    \filldraw[fill=AlgebraTeal!24] (0,0) rectangle (5.55,9.05);
+    \filldraw[fill=white] (.65,.65) rectangle (4.9,8.4);
+  \end{tikzpicture}
+  \end{center}%
+}

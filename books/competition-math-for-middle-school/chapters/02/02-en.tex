@@ -1,0 +1,31 @@
+\CompetitionAnchor{2.2}
+% Source printed page 67, PDF page 81.
+A \textbf{Venn diagram} can be used to organize counting problems where some items are included in multiple groups and others are excluded.
+
+\noindent\textbf{Example:}\enspace In science classroom: 19 students have a brother, 15 students have a sister, 7 students have both a brother and a sister, and 6 students don't have any siblings at all. How many students are in the classroom?\par
+\noindent\textbf{Reasoning:}\enspace When you fill-in a Venn diagram to solve a problem, work from the inside out. First we fill-in a 7 where the two regions overlap. Then we can fill-in 12 students who only have a brother (19 minus the 7 we already accounted for) and 8 students who only have a sister. Six students have no siblings for a total of $7+12+8+6=33$ students.\par
+\CompetitionSiblingsVenn{Brother}{Sister}{Neither: 6}
+
+\noindent\textbf{Example:}\enspace On a survey of 40 Raleigh students, 14 students responded that they like Duke, 18 students responded that they like UNC, and 11 students do not like Duke or UNC. How many students like both Duke and UNC?\par
+\noindent\textbf{Reasoning:}\enspace This problem can be approached with a diagram, but it can also be solved logically. Drawing the diagram will help you understand the logic: there are 40 students, but $14+18+11=43$, so there must be three students who got counted twice. These are the three students in the overlapping portion of the Venn diagram who like both Duke and UNC.\par
+% Source printed page 68, PDF page 82.
+\CompetitionTopic{Three-Set Venn Diagrams:}
+Using more than two sets can be more difficult.
+
+\noindent\textbf{Example:}\enspace Every student who applied for admission to a veterinary school has at least one pet: 30 have a cat, 28 have a dog and 26 have fish. If 13 students have fish and a cat, 15 students have fish and a dog, 11 students have both a cat and a dog, and 4 students have a cat, a dog, and fish. How many students applied to veterinary school? Begin at the center of the diagram below and work your way out to get:\par
+\CompetitionPetVenn{Cat}{Dog}{Fish}
+
+Using a Venn diagram is easy enough (there are 49 students), but you can also use some basic reasoning. Google \emph{inclusion-exclusion principal} for more information as we only give a general idea of the principal below.
+
+30 have cats + 28 have a dog + 26 have fish = 84 owners. Students who own two (or more) different animals were counted multiple times, so we subtract them: $84-13-15-11=45$. This seems right, but it is different from the answer we got with the diagram. Notice that when we subtracted students with two pets, we subtracted the students who have all three pets three times (we actually wanted to subtract them twice). Add these 4 students back to get 49.
+
+\CompetitionBeside[.29\linewidth]{\CompetitionVennMultiplicity}{In a three-set Venn diagram, notice how many times each group gets counted when we add the total members of all three sets:}
+% Source printed page 69, PDF page 83.
+\CompetitionPractice{Practice: Venn Diagrams.}
+\CompetitionProblem{2.020}{At the pound there are 40 dogs. If 22 dogs have spots and 30 dogs have short hair, what is the fewest number of dogs that can have short hair and spots?}
+\CompetitionProblem{2.120}{Ten friends go out to dinner together: 7 order an appetizer, 5 order a soup, and 4 order a salad. If everyone orders something, but no one orders exactly two things, how many people order all three things?}
+\CompetitionProblem{2.220}{How many of the first 729 positive integers are perfect squares, cubes, or both?}
+\CompetitionProblem{2.320}{All squares are both rectangles and rhombuses. All rhombuses and rectangles are parallelograms. On a sheet of paper Josh draws 19 rectangles, 15 rhombuses, and 7 squares. How many parallelograms did Josh draw?}
+\CompetitionProblem{2.420}{How many of the smallest 1,000 positive integers are divisible by 5, 6, and/or 7?}
+\CompetitionProblem{2.520}{Students were surveyed on their preference for tea. Three-fourths of the students surveyed like sweet tea, three-fifths of the students surveyed like unsweetened tea, and one sixth of the students do not like either. What is the fewest number of students surveyed who could like both sweet and unsweetened tea?}
+\CompetitionProblem{2.620}{An auto dealership sells expensive foreign automobiles. You are looking for a black convertible Porsche. The lot has 50 cars that meet at least one of your criteria: 18 Porsches, 25 black cars, and 16 convertibles. There are 3 black convertibles, 4 black Porsches, and 5 convertible Porsches. How many black convertible Porsches are there?}

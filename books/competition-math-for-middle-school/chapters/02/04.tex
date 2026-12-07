@@ -1,0 +1,37 @@
+\CompetitionAnchor{2.4}
+% 原书印刷第 73 页，PDF 第 87 页。
+这里来数一数掷骰子、抛硬币等试验有多少种可能结果。
+
+\noindent\textbf{例：}\par
+\begin{enumerate}
+\item \textbf{下列试验各有多少种可能结果？}
+\begin{quote}
+抛一枚硬币。\par 抛两枚硬币。\par 抛十枚硬币。
+\end{quote}
+\item \textbf{下列试验各有多少种可能结果？}
+\begin{quote}
+掷一颗标准六面骰子。\par 掷两颗骰子。\par 抛两枚硬币并掷一颗骰子。
+\end{quote}
+\end{enumerate}
+
+按照\textbf{乘法计数原理}，如果完成第一件事有 $m$ 种方法，在每种方法下完成第二件事都有 $n$ 种方法，那么完成这两件事共有 $mn$ 种方法。
+
+\noindent\textbf{解答：} \textbf{第 1 题：} $2$、$2^2=4$、$2^{10}=1{,}024$。\par \textbf{第 2 题：} $6$、$6^2=36$、$2^2\cdot6=24$。\par
+
+\noindent\textbf{例：}\enspace 一个袋子里有面值为 1、5、10、25 美分的硬币各一枚。另一个袋子里有面值为 1、5、10 美元的纸币各一张。随机取一枚硬币和一张纸币，总金额有多少种可能？\par
+\noindent\textbf{解答：}\enspace 硬币有 4 种选法，纸币有 3 种选法，所以总金额有 $4\cdot3=12$ 种可能。\par
+
+\noindent\textbf{例：}\enspace 一家三明治店的肉丸长面包三明治有两种大小，可以加奶酪或不加，还可从 5 种面包中任选一种。一共能点到多少种不同的肉丸三明治？\par
+\noindent\textbf{解答：}\enspace 大小有 2 种选择，奶酪有加或不加 2 种选择，面包有 5 种选择，共有 $2\cdot2\cdot5=20$ 种不同的三明治。\par
+% 原书印刷第 74 页，PDF 第 88 页。
+\noindent\textbf{例：}\enspace 连续掷一颗标准六面骰子三次，按先后顺序把点数写成一个三位数。能得到多少个不同的、比 400 大的数？\par
+\noindent\textbf{解答：}\enspace 第一次可以掷出 4、5、6 中的任意一个。后两次每次都可以掷出骰子上的六个数字中的任意一个。因此能组成大于 400 的三位数的掷法共有 $3\cdot6\cdot6=108$ 种。\par
+
+\CompetitionPractice{练习：计算结果的种数}
+\CompetitionProblem{2.930}{一颗标准骰子掷三次，有多少种可能结果？}
+\CompetitionProblem{2.040}{一家男式牛仔裤厂提供 3 种款式、8 种腰围、10 种裤腿内侧长度和 2 种颜色。他们生产多少种不同的男式牛仔裤？}
+\CompetitionProblem{2.140}{一枚硬币抛七次，有多少种可能结果？}
+\CompetitionProblem{2.240}{只用数字 5、6、7、8，允许重复使用，能组成多少个不同的四位数？}
+\CompetitionProblem{2.340}{只用数字 1 和 2，可以组成多少个十位数？}
+\CompetitionProblem{2.440}{只用数字 1 和 0，可以组成多少个十位数？}
+\CompetitionProblem{2.540}{马里奥的比萨店有三种尺寸，另有 9 种配料供选。一个比萨可选任意数量的配料，从一种也不加到九种全加都可以。这家店有多少种不同的比萨可点？}

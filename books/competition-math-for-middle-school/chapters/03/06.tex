@@ -1,0 +1,40 @@
+\CompetitionAnchor{3.6}
+% 原书印刷第 121 页，PDF 第 135 页。
+本节大多数题都要求会求图形的长度、面积，甚至立体图形的体积。如果你对大部分面积公式还不熟悉，就先复习 5.4 节，再回来读这一节。
+
+几何概率中要度量的结果，与我们至今数过的结果不同。「有利结果」对应的是一段长度或一块面积。
+
+\Needspace{8\baselineskip}
+\noindent\textbf{例：}\enspace 在线段 $AB$ 上随机选取一点。该点到 $AB$ 中点的距离同时小于它到 $A$、$B$ 两端点的距离的概率是多少？\par
+\noindent\textbf{解答：}\enspace 把线段 $AB$ 四等分。\par
+\CompetitionQuarterSegment
+$AX$ 或 $ZB$ 上的点更靠近端点，$XZ$ 上的点则更靠近中点。由于 $XZ$ 的长度是 $AB$ 的一半，随机选取的点更靠近中点的概率为 $1/2$。
+\par\noindent\textit{译者注：在 $X$ 和 $Z$ 处，到相应端点和到中点的距离相等。这两个边界点不影响概率。}\par
+
+\CompetitionBeside[.23\linewidth]{\CompetitionProbabilityRings{6,4}}{\noindent\textbf{例：}\enspace 在半径为 6 厘米的圆内随机选一点。这个点落在半径为 4 厘米的小圆以外的阴影区域内的概率是多少？}
+\noindent\textbf{解答：}\enspace 只需求两个圆的面积。保留 $\pi$，小圆的面积是 $16\pi$，大圆的面积是 $36\pi$，所以阴影面积为 $36\pi-16\pi=20\pi$。选到阴影区域内的点的概率为\par
+\[\frac{20\pi}{36\pi}=\frac59.\]
+% 原书印刷第 122 页，PDF 第 136 页。
+\Needspace{7\baselineskip}
+\CompetitionTopic{几何概率}
+有些应用题不容易看出是几何概率问题。当一道概率题看起来有数不清的可能结果时，画图是一种有用的解题方法。
+
+\noindent\textbf{例：}\enspace 每天，公共汽车都会在 6:45 到 6:50 之间的某个随机时刻到达你家附近的车站。你每天在 6:40 到 6:45 之间的某个随机时刻到站，并一直等到车来。等车时间少于 4 分钟的概率是多少？用百分数表示。\par
+
+\noindent\textbf{解答：}\enspace 以你到站的时间为横坐标，公共汽车到站的时间为纵坐标，画出图像。把等候时间少于 4 分钟的区域涂上阴影。\par
+\CompetitionBusGraph{你到站的时间}{公交车到站的时间}
+整幅图的面积为 25 平方单位，阴影三角形的面积为 8 平方单位。所以等候少于 4 分钟的概率为 $8/25$，即 $32\%$。
+
+\noindent\textbf{例：}\enspace 在 1 和 4 之间随机选取两个数（不一定是整数）。这两个数的和大于 4 的概率是多少？用最简分数表示。\par
+% 原书印刷第 123 页，PDF 第 137 页。
+\noindent\textbf{解答：}\enspace 再画一个坐标图，把满足 $x+y>4$ 的区域涂上阴影。\par
+\CompetitionNumberSumGraph
+阴影面积占总面积的 $7/9$，所以概率是 $7/9$。
+
+\Needspace{7\baselineskip}
+\CompetitionPractice{练习：几何概率}
+\CompetitionProblem{3.070}{长方形 $ABCD$ 中，$AB=1$，$BC=2$。在长方形内随机选一点 $X$。三角形 $ABX$ 的面积大于三角形 $BCX$ 面积的两倍的概率是多少？}
+\CompetitionFigureProblem{3.170}{图中同心圆的半径分别为 3、4、5、6 厘米。在最大的圆内随机选一点，选到阴影区域内的点的概率是多少？}{\CompetitionProbabilityRings{6,5,4,3}}
+\CompetitionFigureProblem{3.270}{在直角三角形 $ABC$ 内随机选一点。已知 $AX=3$、$CX=2$，该点落在阴影区域内的概率是多少？}{\CompetitionTriangleRegion}
+\CompetitionProblem{3.370}{在边长为 3 的正方形 $ABCD$ 内随机选一点 $X$。四边形 $ABXD$ 的面积大于 4 平方单位的概率是多少？}
+\CompetitionProblem{3.470}{三角形有一条边长为 5 厘米。在 0 和 10 之间随机选取两个数（不一定是整数）。这两个数能作为这个三角形的另外两条边长的概率是多少？（见原书第 178 页。）}

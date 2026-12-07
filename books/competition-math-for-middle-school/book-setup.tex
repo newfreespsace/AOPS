@@ -1,0 +1,78 @@
+% This book prints its own exercise numbers, with the three digits reversed.
+\newcommand\CompetitionProblem[2]{%
+  \par\Needspace{3\baselineskip}%
+  \noindent\textbf{#1}\enspace #2\par
+}
+\newcommand\CompetitionTwoProblems[2]{%
+  \par\Needspace{4\baselineskip}\noindent
+  \begin{minipage}[t]{.48\linewidth}#1\end{minipage}\hfill
+  \begin{minipage}[t]{.48\linewidth}#2\end{minipage}\par
+}
+\newcommand\CompetitionFigureProblem[3]{%
+  \par\noindent
+  \begin{minipage}[c]{.69\linewidth}\CompetitionProblem{#1}{#2}\end{minipage}\hfill
+  \begin{minipage}[c]{.28\linewidth}\centering#3\end{minipage}\par
+}
+\newcommand\CompetitionTopic[1]{\par\Needspace{4\baselineskip}\subsection*{#1}}
+\newcommand\CompetitionPractice[1]{%
+  \begingroup
+    \renewcommand\AlgebraExercisesLabel{#1}%
+    \Exercises
+  \endgroup
+}
+\newcommand\CompetitionReview[1]{%
+  \begingroup
+    \renewcommand\AlgebraReviewLabel{#1}%
+    \ReviewProblems
+  \endgroup
+}
+\newcommand\CompetitionContentsGroup[3]{%
+  \par\Needspace{4\baselineskip}\medskip\noindent
+  \textbf{#1}\dotfill\textbf{#2}\par
+  \ifstrempty{#3}{}{\CompetitionContentsNote{#3}}%
+}
+\newcommand\CompetitionContentsRow[3]{%
+  \par\Needspace{3\baselineskip}\noindent
+  #1\dotfill #2\par
+  \ifstrempty{#3}{}{\CompetitionContentsNote{#3}}%
+}
+\newcommand\CompetitionContentsNote[1]{%
+  {\setlength\leftskip{2em}\setlength\emergencystretch{2em}\noindent #1\par}%
+}
+\newcommand\CompetitionContentsLink[2]{\hyperlink{competition.#1}{#2}}
+\newcommand\CompetitionAnchor[1]{\hypertarget{competition.#1}{}}
+\newcommand\CompetitionOutline[5]{%
+  \clearpage\chapter*{#1}\markboth{#1}{#1}%
+  \pdfbookmark[0]{#1}{competition-outline-#4}%
+  {\small\noindent #2\par}%
+  \begingroup
+    \setlength\parskip{3pt plus .5pt}%
+    \input{#5}%
+    \CompetitionContentsRow{\textit{#3}}{#4}{}%
+  \endgroup
+}
+\newcommand\CompetitionCover[3]{%
+  \hypersetup{pageanchor=false}\thispagestyle{empty}%
+  \begin{center}
+    {\large\sffamily\bfseries\color{AlgebraTeal} Art of Problem Solving\par}
+    \vspace{10mm}
+    {\fontsize{29}{35}\selectfont\bfseries\color{AlgebraDark}#1\par}
+    \vspace{5mm}
+    {\color{AlgebraTeal}\rule{.58\linewidth}{.8pt}\par}
+    \vspace{8mm}
+    \begin{minipage}{.88\linewidth}\raggedleft
+      \textit{#2}\par #3
+    \end{minipage}\par
+    \vfill
+    \includegraphics[width=.85\linewidth,height=.53\textheight,keepaspectratio]{figures/cover-photo.png}\par
+    \vspace{5mm}
+    J. Batterson
+  \end{center}
+  \clearpage\hypersetup{pageanchor=true}
+}
+
+\usepackage{cancel,xurl}
+\input{figures/algebra}
+\input{figures/rectangle}
+\input{figures/counting}
+\input{figures/probability}

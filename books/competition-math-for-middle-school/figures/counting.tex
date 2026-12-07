@@ -1,0 +1,428 @@
+% Chapter 2 illustrations shared by both editions.
+\usetikzlibrary{calc}
+% Printed page 65: each group includes just one of the two corner posts.
+\newcommand\CompetitionFencePosts{%
+  \begin{center}
+  \begin{tikzpicture}[x=.29cm,y=.29cm,font=\small]
+    \foreach \n in {1,...,20}{
+      \fill (\n,10) circle[radius=1.35pt];
+      \fill ({\n-1},0) circle[radius=1.35pt];
+    }
+    \foreach \n in {1,...,10}{
+      \fill (0,\n) circle[radius=1.35pt];
+      \fill (20,{\n-1}) circle[radius=1.35pt];
+    }
+    \draw (10.5,10) ellipse[x radius=10,y radius=.8];
+    \draw (9.5,0) ellipse[x radius=10,y radius=.8];
+    \draw (0,5.5) ellipse[x radius=.77,y radius=5];
+    \draw (20,4.5) ellipse[x radius=.77,y radius=5];
+    \node[above] at (10.5,10.8) {20};
+    \node[below] at (9.5,-.8) {20};
+    \node[left] at (-.77,5.5) {10};
+    \node[right] at (20.77,4.5) {10};
+  \end{tikzpicture}
+  \end{center}%
+}
+% Printed pages 67–68.
+\newcommand\CompetitionSiblingsVenn[3]{%
+  \begin{center}
+  \begin{tikzpicture}[font=\small]
+    \draw (-.78,0) ellipse[x radius=1.55cm,y radius=.82cm];
+    \draw (.78,0) ellipse[x radius=1.55cm,y radius=.82cm];
+    \node[left] at (-1.92,.61) {#1};
+    \node[right] at (1.92,.61) {#2};
+    \node[right] at (2.2,-.55) {#3};
+    \node at (-1.35,0) {12};
+    \node at (0,0) {7};
+    \node at (1.35,0) {8};
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionThreeVennCircles{%
+  \draw (-.62,.40) circle[radius=1.02];
+  \draw (.62,.40) circle[radius=1.02];
+  \draw (0,-.68) circle[radius=1.02];
+}
+\newcommand\CompetitionPetVenn[3]{%
+  \begin{center}
+  \begin{tikzpicture}[font=\small]
+    \CompetitionThreeVennCircles
+    \node[left] at (-1.63,.60) {#1};
+    \node[right] at (1.63,.60) {#2};
+    \node[below left] at (-.70,-1.46) {#3};
+    \node at (-.98,.64) {10};
+    \node at (.98,.64) {6};
+    \node at (0,.84) {7};
+    \node at (-.62,-.30) {9};
+    \node at (.62,-.30) {11};
+    \node at (0,-.01) {4};
+    \node at (0,-1.19) {2};
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionVennMultiplicity{%
+  \begin{tikzpicture}[scale=.70,font=\small]
+    \CompetitionThreeVennCircles
+    \foreach \x/\y/\n in {-.98/.64/1,.98/.64/1,0/.84/2,-.62/-.30/2,.62/-.30/2,0/-.01/3,0/-1.19/1}
+      \node at (\x,\y) {$\times\n$};
+  \end{tikzpicture}%
+}
+% Printed pages 70–72.
+\newcommand\CompetitionBowlingPins{%
+  \begin{tikzpicture}[x=.50cm,y=.45cm]
+    \foreach \row in {0,...,3}
+      \foreach \col in {0,...,\row}
+        \draw ({\col-\row/2},-\row) circle[radius=5.25pt];
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionPairedPins{%
+  \begin{tikzpicture}[x=.48cm,y=.42cm]
+    \foreach \row in {0,...,4}{
+      \foreach \col in {0,...,3}{
+        \ifnum\col<\row
+          \draw ({\col-\row/2},-\row) circle[radius=5pt];
+        \else
+          \filldraw[fill=AlgebraTeal!28] ({\col-\row/2},-\row) circle[radius=5pt];
+        \fi
+      }
+    }
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionFivePoints{%
+  \begin{tikzpicture}[scale=.56]
+    \foreach \x/\y in {-2/0,-1/.75,0/1.14,1/.75,2/0}
+      \fill (\x,\y) circle[radius=1.45pt];
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionToothpickTriangles{%
+  \begin{center}
+  \begin{tikzpicture}[x=.43cm,y=.43cm]
+    \foreach \order/\shift in {1/0,2/1.8,3/4.5,4/8.2}{
+      \pgfmathtruncatemacro\lastrow{\order-1}
+      \begin{scope}[shift={(\shift,{\lastrow*.43})}]
+        \foreach \row in {0,...,\lastrow}{
+          \pgfmathtruncatemacro\lastcol{\lastrow-\row}
+          \foreach \col in {0,...,\lastcol}
+            \draw ({\col+\row/2},{-\row*.866}) -- ++(1,0) -- ++(-.5,.866) -- cycle;
+        }
+      \end{scope}
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+% Printed pages 75–77.
+\newcommand\CompetitionTriangleStar{%
+  \begin{tikzpicture}[x=.76cm,y=.658cm]
+    \draw (0,2)--(-1.5,-1)--(1.5,-1)--cycle;
+    \draw (0,-2)--(-1.5,1)--(1.5,1)--cycle;
+    \draw (-1,0)--(1,0) (-.5,-1)--(.5,1) (-.5,1)--(.5,-1);
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionTriangleSizes{%
+  \begin{center}
+  \begin{tikzpicture}[x=.63cm,y=.63cm,font=\small]
+    \foreach \shift/\n/\count in {0/1/12,3/2/6,7/3/2}{
+      \begin{scope}[shift={(\shift,0)}]
+        \draw (0,0)--(\n,0)--({\n/2},{\n*.866})--cycle;
+        \ifnum\n>1
+          \pgfmathtruncatemacro\inner{\n-1}
+          \foreach \i in {1,...,\inner}{
+            \draw ({\i/2},{.866*\i}) -- ({\n-\i/2},{.866*\i});
+            \draw (\i,0) -- ({(\n+\i)/2},{.866*(\n-\i)});
+            \draw (\i,0) -- ({\i/2},{.866*\i});
+          }
+        \fi
+        \node[right] at ({\n*.83},{\n*.41}) {\count};
+      \end{scope}
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionTriangleDirections{%
+  \begin{center}
+  \begin{tikzpicture}[x=.57cm,y=.57cm,font=\small]
+    \foreach \shift/\n/\direction/\count in {0/1/-1/6,2.1/1/1/6,4.2/2/-1/3,7.2/2/1/3,10.2/3/1/1,14.1/3/-1/1}{
+      \draw (\shift,{-.433*\n*\direction}) -- ++(\n,0) --
+        ({\shift+\n/2},{.433*\n*\direction}) -- cycle;
+      \node[right] at ({\shift+\n},0) {\count};
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionFourByFourDots{%
+  \foreach \x in {0,...,3}
+    \foreach \y in {0,...,3}
+      \fill (\x,\y) circle[radius=1.25pt];
+}
+\newcommand\CompetitionDotGrid{%
+  \begin{tikzpicture}[x=.50cm,y=.50cm]
+    \CompetitionFourByFourDots
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionSquareSizes{%
+  \begin{center}
+  \begin{tikzpicture}[x=.50cm,y=.50cm,font=\small]
+    \CompetitionFourByFourDots
+    \foreach \x/\side/\angle/\count in {4.8/1/0/9,7/2/0/4,10.2/3/0/1,13.7/1.414/45/4,16.8/2.236/26.565/2}{
+      \begin{scope}[shift={(\x,1.5)},rotate=\angle]
+        \draw ({-\side/2},{-\side/2}) rectangle ({\side/2},{\side/2});
+      \end{scope}
+      \node at (\x,1.5) {\count};
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionOctagonTriangles{%
+  \begin{center}
+  \begin{tikzpicture}[scale=.83]
+    \foreach \offset/\a/\b/\c in {0/157.5/247.5/292.5,2.8/112.5/22.5/337.5}{
+      \begin{scope}[shift={(\offset,0)}]
+        \draw (22.5:1.1) \foreach \angle in {67.5,112.5,157.5,202.5,247.5,292.5,337.5}{-- (\angle:1.1)} -- cycle;
+        \filldraw[fill=AlgebraTeal!26] (\a:1.1)--(\b:1.1)--(\c:1.1)--cycle;
+      \end{scope}
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionReviewGrid{%
+  \begin{tikzpicture}[x=.77cm,y=.29cm]
+    \draw[step=1] (0,0) grid (2,3);
+  \end{tikzpicture}%
+}
+% Printed page 79.
+\newcommand\CompetitionPentagonLogo{%
+  \begin{tikzpicture}[x=.54cm,y=.54cm,line join=round]
+    \draw (0,0)--(-.95,-.69)--(-1.90,0)--(-1.54,1.12)--(-.36,1.12)--cycle;
+    \draw (0,0)--(.95,-.69)--(1.90,0)--(1.54,1.12)--(.36,1.12)--cycle;
+    \draw (0,0)--(-.95,-.69)--(-.59,-1.81)--(.59,-1.81)--(.95,-.69)--cycle;
+  \end{tikzpicture}%
+}
+% Printed pages 86–90.
+\newcommand\CompetitionCountingGrid[2]{%
+  \begin{center}
+  \begin{tikzpicture}[x=.55cm,y=.55cm]
+    \draw[step=1] (0,0) grid (#1,#2);
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionRouteGrid[3]{%
+  \begin{center}
+  \begin{tikzpicture}[x=.60cm,y=.60cm,font=\small]
+    \draw[step=1] (0,0) grid (#1,#2);
+    \fill (0,0) circle[radius=1.35pt] node[below left,inner sep=1pt] {$A$};
+    \fill (#1,#2) circle[radius=1.35pt] node[above right,inner sep=1pt] {$B$};
+    #3%
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionCountedPaths{%
+  \begin{center}
+  \begin{tikzpicture}[x=.65cm,y=.65cm,font=\small]
+    \draw[step=1] (0,0) grid (4,3);
+    \foreach \x in {0,...,4} \node[below] at (\x,0) {1};
+    \foreach \y in {1,...,3} \node[left] at (0,\y) {1};
+    \foreach \y/\values in {1/{2,3,4,5},2/{3,6,10,15},3/{4,10,20,35}}
+      \foreach \n [count=\x] in \values
+        \node[above left,inner sep=1pt] at (\x,\y) {\n};
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionTwoDotRows{%
+  \begin{center}
+  \begin{tikzpicture}[x=.56cm,y=.54cm]
+    \foreach \x in {0,...,5} \fill (\x,0) circle[radius=1.45pt];
+    \foreach \x in {0,...,4} \fill ({\x+.5},1) circle[radius=1.45pt];
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionTriangleFan{%
+  \begin{center}
+  \begin{tikzpicture}[x=.68cm,y=.54cm]
+    \coordinate (L) at (-4,2.7);
+    \coordinate (R) at (4,2.7);
+    \coordinate (V) at (0,0);
+    \foreach \t in {.5,.625,.75,.875,1}{
+      \draw (L) -- ($(R)!\t!(V)$);
+      \draw (R) -- ($(L)!\t!(V)$);
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionStarDots{%
+  \begin{tikzpicture}[x=.54cm,y=.47cm]
+    \foreach \x/\y in {0/3,-1.5/2,-.5/2,.5/2,1.5/2,-1/1,1/1,-1.5/0,-.5/0,.5/0,1.5/0,0/-1}
+      \fill (\x,\y) circle[radius=1.45pt];
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionPentagonLattice{%
+  \begin{center}
+  \begin{tikzpicture}[scale=.71,line join=round]
+    \draw (90:2.3)--(162:2.3)--(234:2.3)--(306:2.3)--(18:2.3)--cycle;
+    \begin{scope}
+      \clip (90:2.3)--(162:2.3)--(234:2.3)--(306:2.3)--(18:2.3)--cycle;
+      \foreach \angle in {0,72,144,216,288}
+        \draw[rotate=\angle] (-2.5,-1.37)--(2.5,-1.37) (-2.5,-.91)--(2.5,-.91);
+    \end{scope}
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionDodecahedron{%
+  \begin{tikzpicture}[x=.0117cm,y=-.0117cm,line join=round,font=\small]
+    \coordinate (a) at (84,83);
+    \coordinate (b) at (169,69);
+    \coordinate (c) at (276,162);
+    \coordinate (p) at (176,112);
+    \fill[AlgebraTeal!30] (a)--(b)--(c)--cycle;
+    \draw (a)--(b)--(229,106)--(c)--(253,236)--(210,303)--(126,306)--(57,289)--(19,214)--(27,137)--cycle;
+    \draw (27,137)--(76,165)--(97,269)--(57,289);
+    \draw (76,165)--(p)--(252,184)--(208,280)--(97,269);
+    \draw (b)--(p) (252,184)--(c) (208,280)--(210,303) (a)--(c);
+    \draw[dashed] (a)--(100,125)--(77,197)--(125,249)--(193,211)--(181,137)--(229,106)
+      (77,197)--(19,214) (125,249)--(126,306) (193,211)--(253,236) (181,137)--(p);
+    \node[above left,inner sep=1pt] at (a) {$A$};
+    \node[above,inner sep=1pt] at (b) {$B$};
+    \node[right,inner sep=1pt] at (c) {$C$};
+  \end{tikzpicture}%
+}
+% Printed pages 91–92.
+\newcommand\CompetitionMouseMaze{%
+  \begin{center}
+  \begin{tikzpicture}[x=.83cm,y=.65cm]
+    \draw (0,0) rectangle (6,3.15);
+    \foreach \x in {.48,1.80,3.12,4.44}
+      \foreach \y in {.37,1.31,2.25}
+        \filldraw[fill=AlgebraTeal!23] (\x,\y) rectangle ++(1.05,.63);
+    \begin{scope}[shift={(.24,.22)},scale=.23]
+      \fill[AlgebraDark] (0,0) ellipse[x radius=.46,y radius=.23];
+      \fill[AlgebraDark] (.28,0)--(.64,.05)--(.30,.22)--cycle;
+      \fill[AlgebraDark] (.16,.17) circle[radius=.11];
+      \draw[AlgebraDark,line width=.45pt] (-.39,.02) to[out=150,in=-45] (-.82,.49);
+    \end{scope}
+    \begin{scope}[shift={(5.68,2.80)},scale=.25]
+      \filldraw[fill=AlgebraTeal!26] (0,0)--(.79,0)--(.79,.44)--(.50,.61)--(0,.25)--cycle;
+      \draw (0,.25)--(.79,.25);
+    \end{scope}
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionDominoExamples[2]{%
+  \begin{center}
+  \begin{tikzpicture}[x=.46cm,y=.46cm,font=\small]
+    \foreach \shift in {0,5,10}{
+      \begin{scope}[shift={(\shift,0)}]
+        \draw[step=1] (0,0) grid (3,4);
+      \end{scope}
+    }
+    \begin{scope}[shift={(5,0)}]
+      \filldraw[fill=AlgebraTeal!27] (0,3) rectangle (2,4) (1,1) rectangle (2,3) (2,0) rectangle (3,2);
+      \draw (1.55,2)--(1.84,2) (2.55,1)--(2.84,1) (1,3.16)--(1,3.84);
+      \node[below] at (1.5,0) {#1};
+    \end{scope}
+    \begin{scope}[shift={(10,0)}]
+      \filldraw[fill=AlgebraTeal!27] (0,3) rectangle (2,4) (0,1) rectangle (1,3) (1,0) rectangle (3,1);
+      \draw (.15,2)--(.85,2) (1,3.16)--(1,3.84) (2,.16)--(2,.84);
+      \node[below] at (1.5,0) {#2};
+    \end{scope}
+  \end{tikzpicture}
+  \end{center}%
+}
+% Printed pages 93–95.
+\newcommand\CompetitionMoneyDividers[1]{%
+  \begin{center}
+  \begin{tikzpicture}[font=\small]
+    \coordinate (slot) at (0,0);
+    \foreach \symbol in {#1}{
+      \if p\symbol
+        \draw[line width=.9pt] (slot) ++(.07,-.60)--++(0,1.20);
+        \coordinate (slot) at ($(slot)+(.16,0)$);
+      \else
+        \draw (slot) ++(.04,-.49) rectangle ++(.48,.98);
+        \node at ($(slot)+(.28,0)$) {\$};
+        \coordinate (slot) at ($(slot)+(.60,0)$);
+      \fi
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionDoughnutDividers{%
+  \begin{center}
+  \begin{tikzpicture}
+    \foreach \x in {0,.16,.32} \draw[line width=.9pt] (\x,-.58)--(\x,.58);
+    \foreach \x in {.94,1.80,2.66,3.52,4.38,5.24}{
+      \filldraw[fill=AlgebraTeal!27] (\x,0) circle[radius=.33];
+      \filldraw[fill=white] (\x,0) circle[radius=.13];
+    }
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionDotDividers[2]{%
+  \begin{tikzpicture}[x=.20cm,y=.27cm,baseline=(current bounding box.center)]
+    \foreach \x in {1,...,#1} \fill (\x,0) circle[radius=1.48pt];
+    \foreach \x in {#2} \draw[line width=.75pt] ({\x+.5},-.55)--({\x+.5},.55);
+  \end{tikzpicture}%
+}
+% Printed pages 97–99.
+\newcommand\CompetitionPascalRows[3]{%
+  \begin{center}
+  \begin{tikzpicture}[x=.45cm,y=.42cm,font=\small]
+    \foreach \row/\values in {0/{1},1/{1,1},2/{1,2,1},3/{1,3,3,1},4/{1,4,6,4,1},5/{1,5,10,10,5,1},6/{1,6,15,20,15,6,1},7/{1,7,21,35,35,21,7,1}}{
+      \foreach \n [count=\col from 0] in \values
+        \node at ({\col-\row/2},-\row) {\n};
+      \node[right] at ({\row/2+.65},-\row) {\itshape #1\row#2};
+    }
+  \end{tikzpicture}\par
+  #3%
+  \end{center}%
+}
+\newcommand\CompetitionPascalPaths{%
+  \begin{center}
+  \begin{tikzpicture}[x=.64cm,y=.64cm,font=\scriptsize]
+    \draw[step=1] (0,-5) grid (5,0);
+    \foreach \n in {0,...,5} \node[above] at (\n,0) {1};
+    \foreach \n in {1,...,5} \node[left] at (0,-\n) {1};
+    \foreach \row/\values in {1/{2,3,4,5,6},2/{3,6,10,15,21},3/{4,10,20,35,56},4/{5,15,35,70,126},5/{6,21,56,126,252}}
+      \foreach \n [count=\col] in \values
+        \node[above left,inner sep=.9pt] at (\col,-\row) {\n};
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionPascalCombinations[1]{%
+  \begin{center}
+  \begin{tikzpicture}[x=.72cm,y=1.02cm]
+    \foreach \row in {0,...,4}
+      \foreach \col in {0,...,\row}
+        \node at ({\col-\row/2},-\row) {$\displaystyle\binom{\row}{\col}$};
+  \end{tikzpicture}\par
+  #1%
+  \end{center}%
+}
+\newcommand\CompetitionCountLetters{%
+  \begin{tikzpicture}[x=.53cm,y=.51cm]
+    \foreach \letter [count=\row from 0] in {C,O,U,N,T}
+      \foreach \col in {0,...,\row}
+        \node at ({\col-\row/2},-\row) {\letter};
+  \end{tikzpicture}%
+}
+% Printed pages 100–101.
+\newcommand\CompetitionTetrahedralDice{%
+  \begin{tikzpicture}[x=.0108cm,y=-.0108cm,line join=round]
+    \draw (177,39)--(125,168)--(254,139)--cycle;
+    \filldraw[fill=white] (204,134)--(122,228)--(205,286)--(275,216)--cycle;
+    \draw (204,134)--(205,286);
+    \filldraw[fill=white] (98,205)--(28,291)--(61,362)--(181,310)--cycle;
+    \draw (98,205)--(61,362);
+    \filldraw[fill=white] (124,328)--(25,429)--(156,472)--(171,397)--cycle;
+    \draw (124,328)--(156,472);
+    \foreach \x/\y in {176/211,224/192,228/225,247/212,114/270,123/304,102/404}
+      \fill (\x,\y) ellipse[x radius=7,y radius=9];
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionIsometricDots{%
+  \begin{tikzpicture}[x=.57cm,y=.494cm]
+    \foreach \x in {0,...,3}{
+      \fill (\x,0) circle[radius=1.45pt];
+      \fill (\x,2) circle[radius=1.45pt];
+    }
+    \foreach \x in {.5,1.5,2.5} \fill (\x,1) circle[radius=1.45pt];
+  \end{tikzpicture}%
+}

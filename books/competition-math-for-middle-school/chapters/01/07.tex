@@ -1,0 +1,105 @@
+\CompetitionAnchor{1.7}
+% 原书印刷第 44 页，PDF 第 58 页。
+指数用来表示重复相乘。例如，$2^3$ 表示 $2\cdot2\cdot2$。
+
+\noindent\textbf{乘法：}\enspace 化简 $2^3\cdot2^4\cdot2^2$。\par
+可以先展开，再写成一个幂：
+
+\[2^3\cdot2^4\cdot2^2=2\cdot2\cdot2\cdot2\cdot2\cdot2\cdot2\cdot2\cdot2=2^9.\]
+当然，要化简 $5^{19}\cdot5^{20}$，这样写就不划算了。不过你应该看得出，乘积展开后一共有 39 个 5：
+
+\[5^{19}\cdot5^{20}=5\cdot5\cdot5\cdots5=5^{39}.\]
+法则是指数相加：$a^x\cdot a^y=a^{x+y}$。
+
+注意别犯这个常见错误：$7^4\cdot7^2$ \emph{不}等于 $49^6$。
+
+\noindent\textbf{除法：}\enspace 化简 $\dfrac{3^6}{3^4}$。\par
+展开后约分（$3/3=1$）：
+
+\[\frac{3^6}{3^4}=\frac{\cancel{3}\cdot\cancel{3}\cdot\cancel{3}\cdot\cancel{3}\cdot3\cdot3}{\cancel{3}\cdot\cancel{3}\cdot\cancel{3}\cdot\cancel{3}}=3^2.\]
+这个办法同样适用于较小的指数。指数大得多时，怎样化简？可以看出，除法中应当把指数相减：
+
+\[\frac{7^{34}}{7^{29}}=7^{34-29}=7^5.\]
+如果分母的指数更大呢？
+
+\[\frac{7^{29}}{7^{34}}=\frac{\cancel{7\cdots7\cdot7}}{\cancel{7\cdots7\cdot7}\cdot7\cdot7\cdot7\cdot7\cdot7}=\frac1{7^5}=7^{29-34}=7^{-5}.\]
+由此可以理解\textbf{负整数指数}：
+
+\[a^{-x}=\frac1{a^x},\quad\text{且}\quad\frac1{a^{-x}}=\frac1{\left(\dfrac1{a^x}\right)}=1\cdot\frac{a^x}{1}=a^x.\]
+% 原书印刷第 45 页，PDF 第 59 页。
+\CompetitionTopic{指数运算法则}
+用指数运算法则，很容易看出 $a^0=1$。因为 $\dfrac{a^x}{a^x}=a^{x-x}=a^0=1$。这对任意非零的 $a$ 都成立（$0^0$ 没有定义）。
+
+\noindent\textbf{例：}\enspace 解方程：$3^x+4^x=2$。\par
+\noindent\textbf{解答：}\enspace 这道题靠的是看出规律。如果用已学过的方法似乎很难解一道题，它很可能藏着一个窍门。此处只要想到非零数的 0 次幂等于 1，就能立刻看出答案 $x=0$。\par
+\noindent\textbf{幂的乘方：}\enspace 化简 $(2^3)^5$。\par
+再次展开：
+
+\[(2^3)^5=(2^3)(2^3)(2^3)(2^3)(2^3)=2^{3\cdot5}=2^{15},\]
+由此得到法则：
+
+\[(a^x)^y=a^{xy}.\]
+\noindent\textbf{例：}\enspace 化简 $[(x^3)^3]^3$。\par
+\noindent\textbf{解答：}\enspace 从内往外依次计算：\par
+\[(x^{3\cdot3})^3=x^{3\cdot3\cdot3}=x^{27}.\]
+\CompetitionTopic{式子看起来古怪时}
+数学好就好在法则并不是随意编出来的。即使式子看上去更绕，法则仍然适用。
+
+\noindent\textbf{例：}\enspace 化简 $[(2x^4)^{-4}]^{\frac14}$。\par
+\noindent\textbf{解答：}
+\[(2^{1(-4)}x^{4(-4)})^{\frac14}=2^{-4\cdot\frac14}x^{-16\cdot\frac14}=2^{-1}x^{-4}=\frac1{2x^4}.\]
+% 原书印刷第 46 页，PDF 第 60 页。
+\CompetitionTopic{分数指数：平方根与其他根式}
+学过指数运算法则后，你应该看得出 $9^{\frac12}\cdot9^{\frac12}=9^{\frac12+\frac12}=9^1=9$。这说明 $9^{\frac12}=3$。你可能更熟悉下面的写法：
+
+\[9^{\frac12}=\sqrt9=3.\]
+求数 $a$ 的\textbf{平方根}，就是找一个数 $x$ 使 $x^2=a$。求数 $a$ 的\textbf{立方根}，就是找一个数 $x$ 使 $x^3=a$。你多半熟悉 $\sqrt{25}=5$、$\sqrt{121}=11$ 这样的算术平方根，也可能熟悉 $\sqrt[3]{125}=5$、$\sqrt[3]{216}=6$ 这样的立方根。参加竞赛时，至少熟记到 $20^2$ 的完全平方数和到 $10^3$ 的完全立方数很有帮助（见原书附录第 364 页）。
+
+\CompetitionTopic{平方根：相乘与化简}
+容易看出 $\sqrt9\cdot\sqrt9=9$，$\sqrt4\cdot\sqrt9=6$。下面这个式子就没有那么直观：$\sqrt2\cdot\sqrt8=\sqrt{2\cdot8}=\sqrt{16}=4$。
+
+\noindent\textbf{法则：}\enspace $\sqrt a\cdot\sqrt b=\sqrt{ab}$。\par
+这个法则对化简二次根式也很重要。
+
+\noindent\textbf{例：}\enspace 化简 $\sqrt{48}$。\par
+\noindent\textbf{解答：}\enspace $\sqrt{48}=\sqrt{16\cdot3}=\sqrt{16}\cdot\sqrt3=4\sqrt3$。\par
+\noindent\textbf{例：}\enspace 化简 $\sqrt{1+2+3+4+\cdots+24}$。\par
+\noindent\textbf{解答：}
+\begin{align*}
+\sqrt{1+2+3+4+\cdots+24}&=\sqrt{\frac{24\cdot25}{2}}\quad\text{（见原书第 70 页）}\\
+&=\sqrt{3\cdot4\cdot25}=\sqrt4\cdot\sqrt{25}\cdot\sqrt3=10\sqrt3.
+\end{align*}
+% 原书印刷第 47 页，PDF 第 61 页。
+\CompetitionTopic{平方根：相除与分母有理化}
+容易看出 $\dfrac{\sqrt9}{\sqrt{36}}=\dfrac36=\dfrac12$，$\dfrac{\sqrt{64}}{\sqrt{81}}=\dfrac89$。下面的式子就没有那么直观：$\dfrac{\sqrt{20}}{\sqrt5}=\sqrt{\dfrac{20}{5}}=\sqrt4=2$。
+
+法则为 $\dfrac{\sqrt a}{\sqrt b}=\sqrt{\dfrac ab}$。
+
+这个法则对化简二次根式也很重要。
+
+\noindent\textbf{例：}\enspace 化简 $\dfrac{\sqrt{48}}{\sqrt{15}}$。\par
+\noindent\textbf{解答：}\enspace $\dfrac{\sqrt{48}}{\sqrt{15}}=\sqrt{\dfrac{16}{5}}=\dfrac{\sqrt{16}}{\sqrt5}=\dfrac4{\sqrt5}$。通常这还不算化简到底。惯例是把分数的\emph{分母有理化}。\par
+\noindent\textbf{例：}\enspace 将各式的分母有理化。\par
+\[\textbf{1.}\quad\frac4{\sqrt5}\qquad\textbf{2.}\quad\frac5{2+\sqrt5}.\]
+\noindent\textbf{解答：}\par
+\begin{enumerate}
+\item 同乘 $\dfrac{\sqrt5}{\sqrt5}$，消去分母中的 $\sqrt5$：
+\[\frac4{\sqrt5}\cdot\frac{\sqrt5}{\sqrt5}=\frac{4\sqrt5}{5}.\]
+\item 同乘 $\dfrac{2-\sqrt5}{2-\sqrt5}$。$2-\sqrt5$ 称为 $2+\sqrt5$ 的\textbf{共轭式}，两者相乘得到平方差：
+\[\frac{5(2-\sqrt5)}{(2+\sqrt5)(2-\sqrt5)}=\frac{5(2-\sqrt5)}{4-5}
+=\frac{10-5\sqrt5}{-1}=5\sqrt5-10.\]
+
+\end{enumerate}
+% 原书印刷第 48 页，PDF 第 62 页。
+\CompetitionPractice{练习：指数与根式}
+\CompetitionProblem{1.041}{化简 $[2(n^2)^{-2}]^2$。}
+\CompetitionProblem{1.141}{化简 $\sqrt{\dfrac{13}{56}}\cdot\sqrt{\dfrac{7}{26}}$。}
+\CompetitionProblem{1.241}{解方程：$\sqrt[6]{x}=\sqrt[3]{5^2}$。}
+\CompetitionProblem{1.341}{任意正多面体的每条棱长都乘以 $\sqrt[3]3$，体积就变为原来的三倍。一个正多面体的体积是棱长为 12 厘米的同形正多面体的三分之一。求它的棱长，用最简根式表示答案。}
+\CompetitionProblem{1.441}{化简 $\dfrac1{\sqrt1+\sqrt2}+\dfrac1{\sqrt2+\sqrt3}+\cdots+\dfrac1{\sqrt{49}+\sqrt{50}}$。}
+\CompetitionProblem{1.541}{解方程：$2^x=(4^{\frac13}\cdot16^{\frac34})^3$。}
+\CompetitionProblem{1.641}{在使 $\sqrt[3]n$ 和 $\sqrt[4]n$ 都为整数的正整数 $n$ 中，取大于 1 的最小值，求 $\sqrt n$。}
+\CompetitionProblem{1.741}{一个长方体三个不同方向的面的面积分别为 12、16、27 平方厘米。它的体积是多少？}
+\CompetitionProblem{1.841}{一个直角三角形的边长之比为 $(x):(x+1):(x+3)$。用最简根式表示三角形的面积。（见 5.3 节。）}
+\textit{译者注：边长之比只能确定三角形的形状。若 $x$、$x+1$、$x+3$ 表示实际边长，则面积可以确定。}
+\CompetitionProblem{1.941}{若 $5^n=2$，求 $25^{2n+1}$ 的值。}

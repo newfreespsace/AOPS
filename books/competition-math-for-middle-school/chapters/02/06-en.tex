@@ -1,0 +1,99 @@
+\CompetitionAnchor{2.6}
+% Source printed page 78, PDF page 92.
+\CompetitionTopic{Factorials:}
+You may have seen an exclamation point in a math problem at some point and wondered, ``What is so exciting about \emph{that} number?''
+
+No, $4!$ does not mean \textbf{``FOUR!!!''}, that exclamation point is \textbf{factorial notation}.
+
+The expression $n!$ represents the product of all positive integers less than or equal to $n$:
+\[n(n-1)(n-2)(n-3)\cdots(3)(2)(1).\]
+
+Examples make this clear:
+\begin{align*}
+5!&=5\cdot4\cdot3\cdot2\cdot1=120.\\
+10!&=10\cdot9\cdot8\cdot7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1=3{,}628{,}800.\\
+15!&=15\cdot14\cdot\ldots\cdot3\cdot2\cdot1=1{,}307{,}674{,}368{,}000.
+\end{align*}
+
+You can see that factorials can get big fast! You will rarely be asked to compute large factorials, but knowing how to simplify division with factorials is important, particularly when larger numbers are involved.
+
+\CompetitionTopic{Check for Understanding: Simplify.}
+\begin{multicols}{3}
+  \CompetitionProblem{2.070}{$\dfrac{25!}{24!}$}
+  \columnbreak
+  \CompetitionProblem{2.170}{$\dfrac{5!}{10}$}
+  \columnbreak
+  \CompetitionProblem{2.270}{$\dfrac{20\cdot19!}{20!}$}
+\end{multicols}
+
+\noindent\textbf{Example:}\enspace How many different positive integers can be formed by re-arranging the digits 2, 3, 4, 5, and 6?\par
+\noindent\textbf{Reasoning:}\enspace There are 5 choices for the first digit. After selecting the first digit, there are 4 choices left for the second digit, 3 for the third, 2 for the tens digit, and the remaining number is used as the units digit. This gives us $5!=120$ positive integers.\par
+% Source printed page 79, PDF page 93.
+\CompetitionTopic{Permutations:}
+A \textbf{permutation} is an arrangement in which order matters.
+
+\noindent\textbf{Example:}\enspace Five students are running a race. In how many ways can the three of five students place 1st, 2nd, and 3rd?\par
+\noindent\textbf{Reasoning:}\enspace 5 students can win, leaving 4 who can place second and then 3 for third place. This makes $5\cdot4\cdot3=60$ ways that students can place 1st, 2nd, and 3rd.\par
+
+\CompetitionBeside[.20\linewidth]{\CompetitionPentagonLogo}{\noindent\textbf{Example:}\enspace An organization is choosing colors for the three pentagons in its logo. They have narrowed their choice to 7 colors, and want to have three different colors in their logo. How many possible logos can be created by choosing three of the seven colors and using one for each pentagon?}
+\noindent\textbf{Reasoning:}\enspace The first pentagon can be one of seven different colors, the second can be any one of six, and there are five colors which remain for the final pentagon. $7\cdot6\cdot5=210$ ways to color the logo.\par
+
+There is a formula for \textbf{permutations} and some notation which we must consider. Both $P(n,r)$ and $nPr$ ask for the number of $n$ things taken $r$ at a time in order.
+
+For example, five people in a race taking three places is represented by $5P3$ or $P(5,3)=5\cdot4\cdot3=60$.
+
+\[\textbf{The Formula:}\quad nPr=P(n,r)=\frac{n!}{(n-r)!}.\]
+
+Got that? Now, you can really forget this\ldots{} apply what you know, don't memorize a formula. You should, however, remember what the notation $P(7,2)$ means.
+% Source printed page 80, PDF page 94.
+\CompetitionTopic{Permutations: Letter Arrangements.}
+Perhaps the most commonly asked questions requiring the use of permutations involve letter arrangements. Many more problems can be solved by modeling the situation as an arrangement of letters.
+
+\noindent\textbf{Example:}\enspace How many different five-letter ``words'' (letter arrangements) can be formed by rearranging the letters in the word BEAST?\par
+\noindent\textbf{Reasoning:}\enspace There are 5 letters to choose from for the first spot, leaving 4 for the second, 3 for the third, 2 for the fourth, and there is 1 remaining for the end of the word: $P(5,5)=5!=5\cdot4\cdot3\cdot2\cdot1=120$ ``words''.\par
+
+\noindent\textbf{Example:}\enspace How many different seven-letter ``words'' can be formed by rearranging the letters in the word ALGEBRA?\par
+\noindent\textbf{Reasoning:}\enspace This is more difficult. Notice that there are two A's. No need to panic, just pretend for a moment that the A's are different. We'll call one of the them $\mathrm{A}_1$ and the other $\mathrm{A}_2$.\par
+\[P(7,7)=7!=7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1=5{,}040\ \text{``words''}.\]
+
+However, we over-counted. $\mathrm{A}_1\mathrm{LGEBRA}_2$ is the same as $\mathrm{A}_2\mathrm{LGEBRA}_1$, just like $\mathrm{A}_1\mathrm{A}_2\mathrm{LEGBR}$ is the same as $\mathrm{A}_2\mathrm{A}_1\mathrm{LEGBR}$. To eliminate the extra cases, we need to divide by the ways that the A's can be arranged, which in this case is just $2!=2$.
+\[\frac{P(7,7)}2=\frac{7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1}{2}=2{,}520\ \text{``words''}.\]
+
+This concept can be applied to a variety of problems, some of which are discussed later in this chapter.
+% Source printed page 81, PDF page 95.
+\CompetitionPractice{Practice: Permutations.}
+\CompetitionTwoProblems{\CompetitionProblem{2.080}{Find $P(10,3)$.}}{\CompetitionProblem{2.180}{Find $8P6$.}}
+\CompetitionProblem{2.280}{For the pick 3 lottery, six balls numbered 1 through 6 are placed in a hopper and randomly selected one at a time without replacement to create a three-digit number. How many different three-digit numbers can be created?}
+\CompetitionProblem{2.380}{How many ways can five different books be ordered on a shelf from left to right?}
+\CompetitionProblem{2.480}{The eight members of student council are asked to select a leadership team: president, vice-president, and secretary. How many different leadership teams are possible?}
+\CompetitionProblem{2.580}{You are ranking your elective class choices for the upcoming school year. You must rank your top 5 selections in order of preference. How many ways can you rank 5 of the 7 electives that interest you?}
+\CompetitionProblem{2.680}{Find the number of arrangements of the letters in the word WORD.}
+\CompetitionProblem{2.780}{Find the number of arrangements of the letters in the word LADDER.}
+\CompetitionProblem{2.880}{Find the number of arrangements of the letters in the word ICICLE.}
+\CompetitionProblem{2.980}{Find the number of arrangements of the letters in the word COOKBOOK.}
+\CompetitionProblem{2.090}{Find the number of arrangements of the letters in the word BOOKKEEPER.}
+% Source printed page 82, PDF page 96.
+\CompetitionTopic{Permutations with Restrictions:}
+Sometimes permutation problems are complicated by restrictions.
+
+\noindent\textbf{Example:}\enspace How many \emph{even} five-digit numbers contain each of the digits 1 through 5?\par
+\noindent\textbf{Reasoning:}\enspace The restriction requires that the last digit be either a 2 or a 4. This allows two choices for the units digit. After selecting either a 2 or a 4, there are 4 remaining digits for the tens place, 3 for the hundreds, 2 for the thousands, and 1 for the ten-thousands place:\par
+\[2(4!)=2\cdot4\cdot3\cdot2\cdot1=48.\]
+
+\noindent\textbf{Example:}\enspace How many of the arrangements of the letters in the word COUNTING contain a double-N?\par
+\noindent\textbf{Reasoning:}\enspace The restriction requires that the N's be grouped together, so we do just that: treat them as a single letter. Now we just count the number of ways to arrange the letters $\mathrm{COU}\underline{\mathrm{NN}}\mathrm{TIG}$. There are 7 letters, so we get $P(7,7)=7!=5{,}040$.\par
+
+\noindent\textbf{Example:}\enspace In how many of the arrangements of the letters in the word EXAMPLE are the letters A and M adjacent to each other?\par
+\noindent\textbf{Reasoning:}\enspace At first, this appears to be the same situation as the previous problem, however, the letters A and M may appear as AM or MA. Additionally, we have two E's. Group the A and the M. This gives us six ``letters'' with two E's: $\mathrm{EX}\underline{\mathrm{AM}}\mathrm{PLE}$. There are $6!$ ways to arrange these, but we must divide by 2 to account for the two E's. Then we multiply by 2 because the M can be ordered AM or MA. This gets us right back to $6!=720$.\par
+% Source printed page 83, PDF page 97.
+\CompetitionPractice{Practice: Permutations with Restrictions.}
+\CompetitionProblem{2.001}{How many arrangements of the letters in the word FOOT include a double-O?}
+\CompetitionProblem{2.101}{How many arrangements of the letters in the word RECIPE include a double-E?}
+\CompetitionProblem{2.201}{How many arrangements of the letters in the word START begin with a T?}
+\CompetitionProblem{2.301}{How many arrangements of the letters in the word BEGIN start with a vowel?}
+\CompetitionProblem{2.401}{How many arrangements of the letters in the word BEGINNING have an N at the beginning?}
+\CompetitionProblem{2.501}{How many of the distinct arrangements of the digits 1 through 6 have the 1 to the left of the 2?}
+\CompetitionProblem{2.601}{Seven students line up on stage. If Molly insists on standing next to Katie, how many different ways are there to arrange the students on stage from left to right?}
+\CompetitionProblem{2.701}{How many arrangements of the letters in the word ORDERED include the word RED?}
+\CompetitionProblem{2.801}{How many arrangements of the letters in the word ORDERED begin and end with the same letter?}
+\CompetitionProblem{2.901}{There are nine parking spots in front of the building for six teachers and the principal. If the principal always gets one of the three shady spots, how many ways can all seven cars be parked in the lot?}

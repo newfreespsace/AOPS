@@ -1,0 +1,40 @@
+\CompetitionAnchor{3.6}
+% Source printed page 121, PDF page 135.
+Most of the problems in this unit require that you know how to compute lengths, areas, and even volumes of figures in space. If you are not familiar with at least most of the area formulas, review section 5.4 first and come back to this section later.
+
+Geometric probability involves counting outcomes that are different from the outcomes we have counted so far. Instead of objects or events, the ``favorable outcomes'' consist of lengths or areas.
+
+\Needspace{8\baselineskip}
+\noindent\textbf{Example:}\enspace A point is selected at random on line segment $AB$. What is the probability that the point will be closer to the midpoint of $AB$ than to either $A$ or $B$?\par
+\noindent\textbf{Reasoning:}\enspace Divide segment $AB$ into fourths.\par
+\CompetitionQuarterSegment
+Any point on $AX$ or $ZB$ is closer to an endpoint, while any point on $XZ$ is closer to the midpoint. Since $XZ$ is half the length of $AB$, the probability of a randomly selected point being closer to the midpoint is $1/2$.
+\par\noindent\textit{Editor's note: At $X$ and $Z$ the distances are equal. These two boundary points do not affect the probability.}\par
+
+\CompetitionBeside[.23\linewidth]{\CompetitionProbabilityRings{6,4}}{\noindent\textbf{Example:}\enspace A point is selected at random within a circle of radius $6\,\mathrm{cm}$. What is the probability that the point lies in the shaded area outside of the small circle of radius $4\,\mathrm{cm}$?}
+\noindent\textbf{Reasoning:}\enspace We only need to calculate the areas of the two circles, leaving the areas in terms of pi we have the small circle of area $16\pi$, and the large circle of area $36\pi$, which makes the shaded area $36\pi-16\pi=20\pi$. The probability that the point is selected within this region is:\par
+\[\frac{20\pi}{36\pi}=\frac59.\]
+% Source printed page 122, PDF page 136.
+\Needspace{7\baselineskip}
+\CompetitionTopic{Geometric Probability.}
+Some word problems are not easily recognized as geometric probability problems. When a problem appears to have countless possible outcomes, graphing can be a useful tool for solving probability problems.
+
+\noindent\textbf{Example:}\enspace The bus comes to a stop near your house every day at a random time between 6:45 and 6:50. You arrive at the bus stop at a random time between 6:40 and 6:45 every day and wait until the bus comes. What is the probability that you wait less than 4 minutes for the bus to arrive? Express your answer as a percent.\par
+
+\noindent\textbf{Reasoning:}\enspace Set up a graph with your arrival time graphed against the arrival time of the bus. Shade the area where your wait time is less than 4 minutes.\par
+\CompetitionBusGraph{You Arrive}{Bus Arrives}
+The whole graph has an area of 25 units, and the shaded triangle is 8 units$^2$. Your probability of waiting less than 4 minutes is $8/25$ or $32\%$.
+
+\noindent\textbf{Example:}\enspace What is the probability that two (not necessarily integer) numbers selected at random between 1 and 4 have a sum greater than 4? Express your answer as a common fraction in simplest form.\par
+% Source printed page 123, PDF page 137.
+\noindent\textbf{Reasoning:}\enspace Set up a graph again, shading the area in which $x+y>4$.\par
+\CompetitionNumberSumGraph
+The shaded area represents $7/9$ of the whole so the probability is $7/9$.
+
+\Needspace{7\baselineskip}
+\CompetitionPractice{Practice: Geometric Probability.}
+\CompetitionProblem{3.070}{In rectangle $ABCD$, $AB=1$ and $BC=2$. Point $X$ is selected at random within the rectangle. What is the probability that the area of triangle $ABX$ is more than twice the area of triangle $BCX$?}
+\CompetitionFigureProblem{3.170}{Concentric circles have radii of 3, 4, 5, and $6\,\mathrm{cm}$. What is the probability that a random point selected within the large circle is in one of the shaded regions?}{\CompetitionProbabilityRings{6,5,4,3}}
+\CompetitionFigureProblem{3.270}{A point is randomly selected inside the right triangle $ABC$. What is the probability that it will fall within the shaded region if $AX=3$ and $CX=2$?}{\CompetitionTriangleRegion}
+\CompetitionProblem{3.370}{Point $X$ is selected at random within square $ABCD$ of side length 3. What is the probability that quadrilateral $ABXD$ has an area greater than 4 square units?}
+\CompetitionProblem{3.470}{One side of a triangle is $5\,\mathrm{cm}$ long. Two (not necessarily integer) numbers are randomly selected between 0 and 10. What is the probability that the two numbers can be the other two sides of the triangle (see p. 178).}

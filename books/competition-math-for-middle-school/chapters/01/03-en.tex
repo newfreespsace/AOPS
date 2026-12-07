@@ -1,0 +1,98 @@
+\CompetitionAnchor{1.3}
+% Source printed page 16, PDF page 30.
+Often it is necessary to write two or more equations to represent the relationships between multiple variables. Solving for the variables in these equations is called solving a system of equations. There are two common techniques used when solving a system of equations: \textbf{substitution} and \textbf{elimination}.
+
+\noindent\textbf{Substitution:}\enspace You have probably already used substitution many times. The simplest case of substitution involves problems like the following:\par
+\noindent\textbf{Example:}\enspace Evaluate $2a-3b+7c$ for $a=5$, $b=4$, and $c=-3$.\par
+\noindent\textbf{Solution:}\enspace In this case, we just substitute $(5)$ for $a$, $(4)$ for $b$, and $(-3)$ for $c$ to get $2(5)-3(4)+7(-3)=-23$.\par
+A second simple case where substitution is used occurs where we are solving for one variable, given the value of another:
+
+\noindent\textbf{Example:}\enspace What is the value of $x$ in the equation $y=2x-4$ when $y=7$?\par
+\noindent\textbf{Solution:}\enspace Substituting, we get $7=2x-4$, or $x=11/2$.\par
+The same process is used when two equations are given. Although this looks more complicated, the process is the same.
+
+\noindent\textbf{Example:}\enspace What is the value of $y$ in the equation $y=2x-4$ when $x=y-5$?\par
+\noindent\textbf{Solution:}\enspace Substituting $(y-5)$ for $x$ in the first equation, we get $y=2(y-5)-4$. Solving for $y$ we get $y=14$. If we are interested in knowing the value of $x$ as well, we can then substitute $y=14$ into either equation to get $x=9$.\par
+% Source printed page 17, PDF page 31.
+\CompetitionTopic{Systems of Equations: Substitution.}
+Sometimes equations will not be as simple.
+
+\noindent\textbf{Example:}\enspace Find $x+y$ if $x+3y=4$ and $x-2y=-4$.\par
+\noindent\textbf{Reasoning:}\enspace We can use substitution to solve this system of equations, but we first need to solve for one of the variables. In the first equation it is easy to solve for $x$: $x=-3y+4$. We can substitute $(-3y+4)$ for $x$ in the second equation: $(-3y+4)-2y=-4$. Solving for $y$ we get $-5y=-8$, or $y=8/5$. We can substitute $8/5$ for $y$ in either equation (I used the first) to get $x+3(8/5)=4$, which gives us $x=-4/5$. Therefore, $x+y=(-4/5)+(8/5)=4/5$.\par
+\CompetitionTopic{Systems of Equations: Elimination.}
+The addition property of equality states:
+
+\[\text{if } a=b,\ \text{then } a+c=b+c.\]
+Similarly, if $a=b$, and $c=d$, then $a+c=b+d$. See if you can figure out how this helps us solve a system of equations like this one:
+
+\[\begin{aligned}2x+5y&=-4\\3x-5y&=19.\end{aligned}\]
+When we add the equations above, the $+5y$ and the $-5y$ cancel each other out, leaving us with:
+
+\[\begin{array}{rrcl} &2x+5y&=&-4\\+&3x-5y&=&19\\\hline&5x&=&15\end{array}\]
+This gives us $x=3$. Substituting into either of the two equations, we get $y=-2$. It deserves mentioning that the solution of a system of equations is the point of intersection for the graphs of the two equations: $(3,-2)$ is the point of intersection for the graphs of the equations above. Linear equations which are parallel have no solution unless they coincide, in which they have infinite solutions.
+
+% Source printed page 18, PDF page 32.
+\CompetitionTopic{Systems of Equations: Elimination.}
+Equations usually need to be manipulated before being added so that one variable will be eliminated.
+
+\noindent\textbf{Example:}\enspace What are the coordinates of the point of intersection for the graphs of the following equations?\par
+\[\begin{aligned}2x+3y&=21\\3x-4y&=-45.\end{aligned}\]
+\noindent\textbf{Reasoning:}\enspace We will manipulate the equations so that when added, the $x$ variable will be eliminated:\par
+\[\begin{gathered}3(2x+3y=21)\\-2(3x-4y=-45).\end{gathered}\]
+Multiplying gives us the following equations which are added to eliminate the $x$ variable:
+
+\[\begin{array}{rcl}6x+9y&=&63\\-6x+8y&=&90\\\hline 17y&=&153\\y&=&9\end{array}\]
+Plugging $9$ into either equation for $y$ and solving for $x$ gives us $x=-3$. The lines intersect at $(-3,9)$.
+
+\noindent\textbf{Example:}\enspace Three chocolate bars and five lollipops cost \$3.70, while four chocolate bars and two lollipops cost \$3.30. How much will it cost to buy one of each?\par
+\noindent\textbf{Reasoning:}\enspace We will write and solve a system of equations:\par
+\[\begin{alignedat}{2}4(3c+5l=3.70)&\quad\Rightarrow\quad&12c+20l&=14.80\\-3(4c+2l=3.30)&&-12c-6l&=-9.90\\&&14l&=4.90\\&&l&=0.35.\end{alignedat}\]
+Plugging in \$0.35 for the cost of a lollipop, we get \$0.65 for the cost of a chocolate bar, or \$1.00 for one of each. Always look for shortcuts. In the problem above, if we add the original equations we get $7c+7l=7$, or $c+l=1$ (which is what we were asked to find).
+
+% Source printed page 19, PDF page 33.
+\CompetitionTopic{Systems of Equations: Common Word Problems}
+\noindent\textbf{$d=rt$ Example:}\enspace Kelly and Jason are going out for a run. Kelly leaves two minutes before Jason. If Kelly runs seven miles an hour and Jason runs nine miles per hour, how long will it take for Jason to catch up to Kelly?\par
+\noindent\textbf{Reasoning:}\enspace If we call the amount of time in minutes Jason runs $t$, we call the time Kelly runs $(t+2)$. The distance Kelly has run $t$ minutes after Jason begins is given by the equation $d=7\left(\frac{t+2}{60}\right)$, and for Jason: $d=9\left(\frac{t}{60}\right)$. When Jason catches Kelly, the distance they have each run will be equal, so we can solve $7\left(\frac{t+2}{60}\right)=9\left(\frac{t}{60}\right)$ for $t$ to get 7 minutes. Note that the conversion from minutes to hours ($t/60$) was not actually necessary here, but it is always good to be cautious when dealing with units.\par
+\noindent\textbf{Upstream/Downstream Example:}\enspace Paddling upstream, Jake can travel at a rate of $3\,\mathrm{mph}$ relative to the shore. Paddling downstream, Jake can travel $8\,\mathrm{mph}$ relative to the shore. How fast can Jake paddle in still water?\par
+\noindent\textbf{Reasoning:}\enspace We will use $p$ to represent the speed at which Jake can paddle in still water, and $c$ to represent the speed of the river current. Paddling downstream, Jake’s speed is the sum of his paddling speed and the speed of the current $(p+c)$. Traveling upstream his speed is $(p-c)$. This gives us the equations:\par
+\[\begin{aligned}p+c&=8\\ p-c&=3.\end{aligned}\]
+Solving the system using elimination gives us $p=5.5\,\mathrm{mph}$.
+
+% Source printed page 20, PDF page 34.
+\CompetitionTopic{Systems of Equations: Common Word Problems}
+\noindent\textbf{Age Example:}\enspace Today, Pamela is four times as old as her brother Thomas. In eight years, Pamela will only be twice as old as Thomas. How many years from now will Pamela be three times as old as Thomas?\par
+\noindent\textbf{Reasoning:}\enspace We will label the current ages of Pamela and Thomas $p$ and $t$. In eight years, their respective ages will be $p+8$ and $t+8$. This allows us to write the system of equations:\par
+\[\begin{aligned}p&=4t\\p+8&=2(t+8).\end{aligned}\]
+Solving the system, we get their current ages: 4 and 16 years. We want to determine how many years it will take for Pamela to be three times Thomas’s age (we could guess-and-check quickly, but let’s do the math). Using $x$ to represent the number of years it will take for Pamela to be 3 times Thomas’ age:
+
+\[\begin{aligned}p+x&=3(t+x)\\16+x&=3(4+x).\end{aligned}\]
+Solving for $x$ gives us 2 years (Thomas is 6, Pamela is 18).
+
+\noindent\textbf{Three Equations and Three Variables:}\enspace Find $(x,y,z)$ for:\par
+\[\begin{aligned}2x+y+z&=9\\x+2y+z&=6\\3x+3y-z&=24.\end{aligned}\]
+The goal is to create two equations with two variables. Adding the first and third equations eliminates the $z$ variable. Adding the second and third equations also eliminates $z$. This leaves us with the two equations:
+
+\[\begin{aligned}5x+4y&=33\\4x+5y&=30.\end{aligned}\]
+Solve this system for $x$ and $y$, and plug the values in to get $z$. Complete this one your own. The solution is $(5,2,-3)$.
+
+% Source printed page 21, PDF page 35.
+\CompetitionTopic{Systems of Equations: Cheating the System.}
+Often, there is no need to write a system of equations if a little common sense will work:
+
+\noindent\textbf{Example:}\enspace A cycling shop has bicycles and tricycles. If the shop currently has 42 cycles with a total of 90 wheels in its inventory, how many tricycles does the shop have?\par
+\noindent\textbf{Reasoning:}\enspace Begin by assuming they have all bicycles. If they had nothing but bicycles, there would be 84 wheels. We need 6 more wheels. Add a wheel to each of six bicycles to get a total of 6 tricycles.\par
+\noindent\textbf{Example:}\enspace Bradley scores 34 points in a basketball game by making 12 baskets. If each basket was worth either 2 or 3 points, how many three-pointers did Bradley make?\par
+\noindent\textbf{Reasoning:}\enspace Like the cycle problem, we begin by assuming Bradley only made two-point shots. Twelve baskets would give him 24 points. We need 10 more points, so he must have made 10 three-point shots.\par
+\noindent\textbf{Example:}\enspace Melinda needed to mail a package. She used \$0.02 stamps and \$0.10 stamps to mail the package. If she used 15 stamps worth \$.78, how many \$0.10 stamps did she use?\par
+\noindent\textbf{Reasoning:}\enspace If she used fifteen \$0.02 stamps they would be worth \$0.30, so we need \$0.48 more. Exchanging a \$0.02 for a \$0.10 adds \$0.08, so we need $48/8=6$ \$0.10 stamps.\par
+\noindent\textbf{Try It!}\enspace In a parking lot there are motorcycles and cars. You count 104 wheels, and your friend counts 30 vehicles. How many cars are there? The answer is at the bottom of the next page.\par
+\textit{Editor’s note: The next page of this scan does not show the answer. There are 22 cars.}
+% Source printed page 22, PDF page 36.
+\CompetitionPractice{Practice: Systems of Equations.}
+\CompetitionProblem{1.030}{The sum of two numbers is 20 and their difference is 5. What is the smaller of the two numbers?}
+\CompetitionProblem{1.130}{Shannon has a pocket full of quarters and dimes. If she has 18 coins for a total of \$2.40, how many quarters does she have?}
+\CompetitionProblem{1.230}{In 2005, a man and his son were looking at a collection of paintings. The young boy looked at the dates on two paintings and noticed that the first year was exactly twice the second. His father noticed that the second painting was exactly three times the age of the first. How old was the first painting in 2005?}
+\CompetitionProblem{1.330}{Working together: Al, Bob, and Carl can lift 240 pounds. Bob, Carl, and Dan can lift 250 pounds. Carl, Dan, and Al can lift 260 pounds, and Al, Bob and Dan can lift 270 pounds. How many pounds can all four men lift if they work together? (Find the trick!)}
+\CompetitionProblem{1.430}{Kenny is playing on the mall escalator. He can run up the down escalator in 30 seconds, and it takes him 6 seconds to run up the up escalator. How many seconds would it take Kenny to run up the flight of stairs that is between the escalators?}
+\CompetitionProblem{1.530}{Shane thinks of three integers. Added two at a time, their sums are 37, 41, and 44. What is the product of the three integers?}
+\CompetitionProblem{1.630}{Four neighbors go to purchase letters to spell their house numbers at a local hardware store. Each letter is priced separately. The first neighbor (who lives in house number one) purchases the letters ONE for \$2. The second neighbor buys TWO for \$3, and the third pays \$5 for the letters to spell ELEVEN. How much will the letters in the word TWELVE cost the fourth neighbor?}

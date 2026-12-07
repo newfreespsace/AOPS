@@ -1,0 +1,109 @@
+\CompetitionAnchor{3.1}
+% Source printed page 104, PDF page 118.
+Probability is the \textbf{ratio of favorable outcomes to total possible outcomes}. If we can count outcomes, it is usually easy to express probability as a ratio from 0 (impossible) to 1 (certain).
+
+\par\noindent\textit{Editor's note: This counting rule assumes equally likely elementary outcomes.}\par
+
+\noindent\textbf{Example:}\enspace What is the probability of flipping heads with a fair coin?\par
+\noindent\textbf{Reasoning:}\enspace Heads is one of two equally likely outcomes, so the probability is $1/2$ or $50\%$.\par
+
+\noindent\textbf{Example:}\enspace A positive integer less than 100 is selected at random. What is the probability that the integer is odd?\par
+\noindent\textbf{Reasoning:}\enspace There are 99 positive integers less than 100 and 50 of them are odd, so the probability of selecting an odd integer is $50/99$.\par
+
+\noindent\textbf{Example:}\enspace What is the probability of rolling a 6 with a pair of standard six-faced dice?\par
+\noindent\textbf{Reasoning:}\enspace There are five ways to roll a 6: $(1,5)$, $(2,4)$, $(3,3)$, $(4,2)$, and $(5,1)$. There are $6^2=36$ ($(1,1),(1,2),(1,3),\ldots,(6,5),(6,6)$) possible outcomes when a pair of dice is rolled. The probability of rolling a 6 with a pair of dice is $5/36$.\par
+
+\noindent\textbf{Example:}\enspace All of the arrangements of the letters in the word ALGEBRA are written on a list, and one of the arrangements is selected at random. What is the probability that the selected arrangement contains a double-A?\par
+\noindent\textbf{Reasoning:}\enspace There are $(7!)/2=2{,}520$ ways to arrange the letters in the word ALGEBRA, and $6!$ arrangements which include a double-A (see p. 80 for a full explanation). This gives us a probability of:\par
+\[\frac{6\cdot5\cdot4\cdot3\cdot2}{7\cdot6\cdot5\cdot4\cdot3}=\frac27.\]
+% Source printed page 105, PDF page 119.
+\CompetitionTopic{Probability: Compound Events.}
+\noindent\textbf{Dependent and Independent Events.}\par
+While most probability problems you will encounter can be solved using counting methods from chapter 2, many will be easier to solve by calculating the probability of multiple events.
+
+Two events are \textbf{independent} if the result of the first has no effect on the second. If two events are \textbf{dependent}, then the result of the first affects the outcome of the second.
+
+If the probability of an event occurring is $P(A)$, and the probability of a second event occurring is $P(B)$, then the probability that both events will occur is:
+\[P(A\text{ and }B)=P(A)\cdot P(B).\]
+\par\noindent\textit{Editor's note: The product of the two unconditional probabilities applies to independent events. For dependent events the second factor is $P(B\mid A)$, as in the draws without replacement below.}\par
+
+If two events are mutually exclusive (meaning that both cannot happen, for example, the probability of rolling a 7 or an 11 with a pair of standard dice), we calculate the sum of the probabilities:
+\[P(A\text{ or }B)=P(A)+P(B).\]
+
+Many probability problems involve blind selection of objects. If objects are selected \textbf{with replacement}, the events are treated as independent of one another. Selections of objects \textbf{without replacement} are dependent events.
+
+If you have not already done so, you should review chapter 2 before beginning this chapter. While many of the problems can be solved without counting techniques, the techniques learned in chapter 2 are essential to many probability problems, and useful in almost all of them.
+% Source printed page 106, PDF page 120.
+\CompetitionTopic{Probability: Using Compound Events.}
+On this page we will use three examples to demonstrate an approach which involves calculating probability as a series of multiple events.
+
+\noindent\textbf{Four green blocks and three red blocks are placed in a bag and selected at random.}\par
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting two red blocks without replacement?\par
+\noindent\textbf{Reasoning:}\enspace The probability of selecting a red block is $3/7$. Once a red block is drawn, only 2 of 6 blocks which remain in the bag are red, making the probability of the second block being red $2/6$:\par
+\[\frac37\cdot\frac26=\frac17.\]
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting a green block then a red block with replacement?\par
+\noindent\textbf{Reasoning:}\enspace The probability of selecting a green block is $4/7$. Once it is replaced, the probability of the second block being red is $3/7$, therefore:\par
+\[\frac47\cdot\frac37=\frac{12}{49}.\]
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting three blocks of the same color without replacement?\par
+{\setlength\emergencystretch{2em}\noindent\textbf{Reasoning:}\enspace We must calculate the probability of selecting three greens $P(GGG)$ or three reds $P(RRR)$ separately, then add these probabilities:\par}
+\[P(GGG)=\frac47\cdot\frac36\cdot\frac25=\frac4{35},\qquad P(RRR)=\frac37\cdot\frac26\cdot\frac15=\frac1{35}.\]
+Therefore, $P(GGG\text{ or }RRR)=\dfrac4{35}+\dfrac1{35}=\dfrac5{35}=\dfrac17$.
+% Source printed page 107, PDF page 121.
+\CompetitionTopic{Probability: Using Counting Techniques.}
+On this page we see that counting techniques can be used to solve the examples from the previous page. You should be able to use both techniques interchangeably, but most students favor one over the other.
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting two red blocks without replacement?\par
+\noindent\textbf{Reasoning:}\enspace There are $7C2$ ways to select two blocks from the bag (without replacement), or 21 combinations of two blocks without restrictions. There are $3C2=3$ ways to choose two of the three red blocks:\par
+\[\frac3{21}=\frac17.\]
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting a green block then a red block with replacement?\par
+\noindent\textbf{Reasoning:}\enspace There are 7 ways to choose the first block and 7 ways to choose the second, for a total of $7^2=49$ ways to choose two of the seven blocks (with replacement). There are $4C1=4$ ways to choose a green block first and $3C1=3$ ways to choose a red block second, which gives us a probability of:\par
+\[\frac{4\cdot3}{49}=\frac{12}{49}.\]
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting three blocks of the same color without replacement?\par
+\noindent\textbf{Reasoning:}\enspace There are $7C3=35$ ways to select three blocks from the bag (without replacement). There are $4C3=4$ ways to select three green blocks and $3C3=1$ way to choose three red blocks:\par
+\[\text{Therefore,}\quad P(GGG\text{ or }RRR)=\frac{4+1}{35}=\frac5{35}=\frac17.\]
+% Source printed page 108, PDF page 122.
+\CompetitionTopic{Replacement: Card Problems.}
+You should be familiar with a standard deck of cards, which consists of 52 cards in four suits: Spades and Clubs (black) and Hearts and Diamonds (red), with 13 cards in each suit: Ace, 2, 3, 4, 5, 6, 7, 8, 9, 10, Jack, Queen, and King.
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting an Ace from a standard shuffled deck?\par
+\noindent\textbf{Reasoning:}\enspace There are 4 Aces out of 52 cards, so the probability of selecting an Ace is $4/52$ or $1/13$.\par
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting a heart then a club from a standard shuffled deck with replacement?\par
+\noindent\textbf{Reasoning:}\enspace The probability of selecting a heart first is $13/52$. The heart is returned to the deck, so the probability of selecting a club second remains $13/52$, therefore $P(\text{Heart then Club})$ is:\par
+\[\frac{13}{52}\cdot\frac{13}{52}=\frac14\cdot\frac14=\frac1{16}.\]
+
+\noindent\textbf{Example:}\enspace What is the probability of selecting two aces from a standard shuffled deck without replacement?\par
+\noindent\textbf{Reasoning:}\enspace The probability of selecting an Ace first is $4/52$ or $1/13$, after which there will be 3 aces left in a 51-card deck, so the probability of selecting an ace second is $3/51$ or $1/17$:\par
+\[\frac1{13}\cdot\frac1{17}=\frac1{221}.\]
+
+I am more comfortable treating \emph{these} problems as compound events. Learning when to use counting and when to use compound probability takes practice.
+% Source printed page 109, PDF page 123.
+\Needspace{8\baselineskip}
+\CompetitionPractice{Practice: Card Problems.}
+For the following problems, assume you are using a standard deck of cards as described on the previous page.
+
+\CompetitionProblem{3.100}{What is the probability of selecting a heart from a shuffled deck of cards?}
+\CompetitionProblem{3.200}{What is the probability of selecting three red cards in a row with replacement?}
+\CompetitionProblem{3.300}{What is the probability of selecting two cards from different suits with replacement?}
+\CompetitionProblem{3.400}{What is the probability that the top two cards of a shuffled deck are both face cards? (Kings, Queens, and Jacks are all face cards.)}
+\CompetitionProblem{3.500}{What is the probability that the top four cards of a shuffled deck are all of the same suit?}
+\CompetitionProblem{3.600}{What is the probability that the top card in a shuffled deck is a red Ace, and the second card is a spade?}
+\CompetitionProblem{3.700}{What is the probability that the top card in a shuffled deck is an Ace (of any color), and the second card is a spade? The Ace may be the Ace of spades.}
+\CompetitionProblem{3.800}{What is the probability that the top two cards in a shuffled deck are an Ace (of any suit) and a spade? The Ace of spades cannot be used to satisfy both requirements.}
+\CompetitionProblem{3.900}{What is the probability that the top two cards in a shuffled deck are consecutive cards of the same suit? (The Ace can be high or low).}
+% Source printed page 110, PDF page 124.
+\CompetitionPractice{Practice: More Probability Basics.}
+\CompetitionProblem{3.010}{A fair coin is flipped three times, and each flip comes up heads. What is the probability that the next flip will also be heads?}
+\CompetitionProblem{3.110}{You roll a pair of dice; one red and the other green. What is the probability of rolling a five on the red die and an even number on the green die?}
+\CompetitionProblem{3.210}{For a lottery drawing, a set of balls numbered 1 through 9 is placed in each of three bins. One ball is selected from each bin. What is the probability that all three digits drawn will be odd?}
+\CompetitionProblem{3.310}{For a randomly selected phone number, what is the probability that the last three digits are all the same?}
+\CompetitionProblem{3.410}{What is the probability of rolling each of the numbers 1 through 6 in any order in six rolls of a standard die?}
+\CompetitionProblem{3.510}{A dot is added to each face of two standard dice. What is the probability of rolling an 8 with the modified pair of dice?}
+\CompetitionProblem{3.610}{For three randomly selected positive integers, what is the probability that the sum of the units digits is even?}
+\CompetitionProblem{3.710}{Six students are randomly seated in the first row of a classroom. What is the probability that from left to right they are in order from oldest to youngest?}
+\CompetitionFigureProblem{3.810}{Each spinner below is divided into four equal sectors. Each is spun once, and the product of the spins is calculated. What is the probability that the product is positive?}{\CompetitionProductSpinners}

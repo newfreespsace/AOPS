@@ -1,0 +1,92 @@
+\CompetitionAnchor{2.7}
+% 原书印刷第 84 页，PDF 第 98 页。
+先看下面几个例子。
+
+\noindent\textbf{例：}\enspace 一局拼字游戏结束时，袋中还剩 F、H、J、S、U、Y 六个字母块。伸手摸出两个，有多少种不同的字母对？\par
+\noindent\textbf{解答：}\enspace 有六个字母可选。第一个可以选这六个中的任意一个，第二个可以选剩下的五个中的任意一个。6 乘 5 看起来得到 30 种选法，但选出字母的先后并不重要（FH 和 HF 是同一对）。除以所选两个字母的排列数 $2!=2$，得 $30/2=15$ 种字母对。\par
+
+\noindent\textbf{例：}\enspace 雷米想在小吃摊上卖三种汽水。他手头有八种汽水可选。任选三种，有多少种搭配？\par
+\noindent\textbf{解答：}\enspace 按顺序选出三种汽水有 $8\cdot7\cdot6$ 种方法，同样的三种汽水有 $3\cdot2\cdot1$ 种排列顺序（选可乐、雪碧、根汁汽水，与选雪碧、根汁汽水、可乐相同）。除去重复计数，得到：\par
+\[\frac{8\cdot7\cdot6}{3\cdot2\cdot1}=56\text{（种搭配）}.\]
+
+\noindent\textbf{例：}\enspace 罗杰在集市的一场比赛中获胜，可以从九种奖品中选四种不同的奖品。他有多少种选法？\par
+\noindent\textbf{解答：}\enspace 按顺序选四种奖品有 $9\cdot8\cdot7\cdot6$ 种方法。同样的四种奖品有 $4\cdot3\cdot2\cdot1$ 种排列顺序。相除得：\par
+\[\frac{9\cdot8\cdot7\cdot6}{4\cdot3\cdot2\cdot1}=126\text{（种选法）}.\]
+% 原书印刷第 85 页，PDF 第 99 页。
+\CompetitionTopic{组合}
+\textbf{组合}与排列的主要区别是：组合\emph{不考虑顺序}。组合数有计算公式，也有相应的记号。$C(n,r)$ 表示从 $n$ 个不同对象中取出 $r$ 个的方法数。
+
+例如，从九种奖品中选四种的方法数可写为
+\[C(9,4)=\frac{9\cdot8\cdot7\cdot6}{4\cdot3\cdot2\cdot1}=126.\]
+
+\[\text{$C(n,r)$ 的计算公式为}\qquad C(n,r)=\frac{n!}{r!(n-r)!}.\]
+
+\noindent\textbf{记号：}\enspace $C(n,r)$ 也可写成 $\binom nr$ 或 $nCr$，常读作「$n$ 选 $r$」。例如 $9C4$ 读作「九选四」。书中会交替使用这三种记法，方便你熟悉它们。\par
+
+\CompetitionTopic{理解检查}
+\CompetitionProblem{2.011}{求 $6C2$。}
+\CompetitionProblem{2.111}{求 $C(6,4)$。}
+\CompetitionProblem{2.211}{求 $C(85,60)-C(85,25)$ 的值。}
+\CompetitionProblem{2.311}{从书架上的 20 本书里选三本，有多少种选法？}
+\CompetitionProblem{2.411}{八个人中要选三人组成领导小组。有多少种不同的选法？}
+% 原书印刷第 86 页，PDF 第 100 页。
+\CompetitionTopic{方格网中的路径}
+数方格网中的路径，可以说明一些看起来与组合无关的问题怎样用组合求解。
+
+\noindent\textbf{例：}\enspace 从下图单位方格网中的 $A$ 点出发，沿网格线到达 $B$ 点。长为 7 个单位的不同路径有多少条？\par
+\CompetitionRouteGrid{4}{3}{}
+
+\noindent\textbf{解法一：}\enspace 任取一条路径，把它写成一连串动作，用 U 表示向上走一步，用 R 表示向右走一步。每条长为 7 个单位的路径都由四个 R 和三个 U 组成。于是问题变成了：字母 RRRRUUU 有多少种排法？\par
+\[\frac{7\cdot6\cdot5\cdot4\cdot3\cdot2\cdot1}{(3\cdot2\cdot1)(4\cdot3\cdot2\cdot1)}=35.\]
+
+\noindent\textbf{解法二：}\enspace 七步中必须有三步向上，所以向上走的步数位置有 $7C3=35$ 种选法。可以想象有七个空位，从中选三个填 U，其余都填 R。\par
+
+\noindent\textbf{解法三：}\enspace 也可以数出到达每个点的路径数。\par
+\CompetitionCountedPaths
+
+这道题无须用此方法。不过，遇到形状更复杂、不规则或缺了一部分的方格网，这种方法就很有用。
+% 原书印刷第 87 页，PDF 第 101 页。
+\CompetitionTopic{组合：分类讨论之外的方法}
+许多看起来很复杂的问题，也可以借助组合和组合数找到捷径。
+
+\noindent\textbf{例：}\enspace 沿着下图的网格线，可以画出多少个不同的长方形？\par
+\CompetitionCountingGrid{6}{3}
+\noindent\textbf{解答：}\enspace 逐类数会很麻烦，来找一个更省力的办法。确定一个长方形，要选两条横线和两条竖线。两条横线有 $4C2=6$ 种选法，两条竖线有 $7C2=21$ 种选法，因此共有 $21\cdot6=126$ 个长方形。幸好不用一类一类地数！\par
+
+\noindent\textbf{例：}\enspace 连接下图中的三个点，可以组成多少个不同的三角形？\par
+\CompetitionTwoDotRows
+\noindent\textbf{解答：}\enspace 很容易想到，一共有 11 个点，任取三个便有 $11C3=165$ 种选法。不过，三个点若全在同一排，就不能组成三角形。在上排选三个点有 $5C3=10$ 种选法，在下排选三个点有 $6C3=20$ 种选法。从总数中减掉这两部分，发现可以组成 135 个三角形。\par
+
+如果一道题分类数起来太难，很可能有便捷的计数办法。
+% 原书印刷第 88 页，PDF 第 102 页。
+\CompetitionPractice{练习：分类讨论之外的方法}
+\CompetitionProblem{2.511}{沿下图的线，可以画出多少个不同的三角形？\CompetitionTriangleFan}
+\CompetitionProblem{2.611}{约翰沿网格状的城市人行道走六个街区，去他最喜欢的熟食店吃午饭。熟食店在向北三个街区、再向西三个街区的位置。他回单位时绝不完全沿去时的原路返回。若他只走人行道，去程和回程各走六个街区，往返路径共有多少种选法？}
+\CompetitionFigureProblem{2.711}{十二个点排成六角星形，有六排点，每排四个。选三个点相连组成三角形，有多少种选法？}{\CompetitionStarDots}
+\CompetitionProblem{2.811}{沿下图中的线，可以画出多少个五边形？\CompetitionPentagonLattice}
+\CompetitionFigureProblem{2.911}{正十二面体有 12 个五边形面、20 个顶点和 30 条棱。从它的顶点中选三个连成三角形，其中有多少个三角形至少有一条边穿过十二面体的内部？}{\CompetitionDodecahedron}
+% 原书印刷第 89 页，PDF 第 103 页。
+\CompetitionTopic{补集计数}
+用补集计数时，先数不符合条件的情况，再从总数中减去它们。
+
+\noindent\textbf{例：}\enspace 保罗抛一枚均匀硬币八次。至少有两次正面朝上的结果有多少种？\par
+\noindent\textbf{解答：}\enspace 可以分别数出恰好有二、三、四、五、六、七、八次正面朝上的结果数：\par
+\[\binom82+\binom83+\binom84+\binom85+\binom86+\binom87+\binom88=247.\]
+先求所有结果的总数 $2^8$，再分别减去没有正面和恰好一次正面的结果数 $8C0=1$ 和 $8C1=8$，会容易得多。
+\[2^8-1-8=247.\]
+
+\noindent\textbf{例：}\enspace 科里和托尼是同一支篮球队的队友，也是朋友。全队有八名队员。五人首发阵容中至少有他们中的一人，有多少种选法？\par
+\noindent\textbf{解答：}\enspace 同样，如果分别数只有科里、只有托尼、两人都有的阵容，要算上好几步。可以先数没有限制的首发阵容，从 8 人中选 5 人有 $8C5=56$ 种选法。再减去既没有科里也没有托尼的阵容，也就是从剩下的 6 人中选 5 人，有 $6C5=6$ 种选法。也可以从剩下的 6 人中选一位与科里、托尼一起坐替补席，得到 $6C1=6$ 种选法。\par
+\[\binom85-\binom65=56-6=50\text{（种首发阵容）}.\]
+
+这里实际数的是不符合条件的情况。这些情况往往更容易数，再从总数中减去即可。
+% 原书印刷第 90 页，PDF 第 104 页。
+\CompetitionPractice{练习：补集计数}
+\CompetitionProblem{2.021}{十位和个位数字互不相同的两位正整数有多少个？}
+\CompetitionProblem{2.121}{一排七个停车位中要给四名同事各分配一个。若分出去的车位至少有两个相邻，一共有多少种分配方法？}
+\CompetitionProblem{2.221}{六个朋友在电影院排成一列。若艾丽斯和戴维不肯挨着站，有多少种不同的排法？}
+\CompetitionProblem{2.321}{小于 50 的正整数中，有多少个既\emph{不能}被 3 整除，也不能被 5 整除？}
+\CompetitionProblem{2.421}{一枚均匀硬币抛十次。正面朝上的次数\emph{多于}反面朝上的次数的结果有多少种？}
+\CompetitionProblem{2.521}{一颗八面体骰子的面编号为 1 至 8。掷两次，计算两次点数的积。乘积为合数的结果有多少种？}
+\CompetitionProblem{2.621}{画五条直线，使任意两条都相交，任意三条不交于同一点。把所有交点两两相连。有多少个三角形的三个顶点都是这些交点？}
+\CompetitionProblem{2.721}{从 $A$ 到 $B$，长度为 10 个单位且\emph{不}经过 $X$ 的路径有多少条？\CompetitionRouteGrid{6}{4}{\fill (2,2) circle[radius=1.35pt] node[above right,inner sep=1pt] {$X$};}}
