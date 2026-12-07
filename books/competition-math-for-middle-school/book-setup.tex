@@ -30,29 +30,36 @@
     \ReviewProblems
   \endgroup
 }
-\newcommand\CompetitionContentsGroup[3]{%
+\makeatletter
+\newcommand\CompetitionMainMatter{\clearpage\@mainmattertrue}
+\makeatother
+
+\newcommand\CompetitionAnchor[1]{\label{competition:#1}}
+\newcommand\CompetitionTextAnchor[1]{\phantomsection\CompetitionAnchor{#1}}
+\newcommand\CompetitionPage[1]{\pageref{competition:#1}}
+\newcommand\CompetitionContentsTitle[2]{%
+  \ifstrempty{#1}{#2}{\hyperref[competition:#1]{#2}\dotfill\CompetitionPage{#1}}%
+}
+\NewDocumentCommand\CompetitionContentsGroup{O{} m m}{%
   \par\Needspace{4\baselineskip}\medskip\noindent
-  \textbf{#1}\dotfill\textbf{#2}\par
+  \textbf{\CompetitionContentsTitle{#1}{#2}}\par
   \ifstrempty{#3}{}{\CompetitionContentsNote{#3}}%
 }
-\newcommand\CompetitionContentsRow[3]{%
+\NewDocumentCommand\CompetitionContentsRow{O{} m m}{%
   \par\Needspace{3\baselineskip}\noindent
-  #1\dotfill #2\par
+  \CompetitionContentsTitle{#1}{#2}\par
   \ifstrempty{#3}{}{\CompetitionContentsNote{#3}}%
 }
 \newcommand\CompetitionContentsNote[1]{%
   {\setlength\leftskip{2em}\setlength\emergencystretch{2em}\noindent #1\par}%
 }
-\newcommand\CompetitionContentsLink[2]{\hyperlink{competition.#1}{#2}}
-\newcommand\CompetitionAnchor[1]{\hypertarget{competition.#1}{}}
-\newcommand\CompetitionOutline[5]{%
-  \clearpage\chapter*{#1}\markboth{#1}{#1}%
-  \pdfbookmark[0]{#1}{competition-outline-#4}%
-  {\small\noindent #2\par}%
+\newcommand\CompetitionOutline[4]{%
+  \clearpage\chapter*{#2}\markboth{#2}{#2}%
+  \pdfbookmark[0]{#2}{competition-outline-#1}%
   \begingroup
     \setlength\parskip{3pt plus .5pt}%
-    \input{#5}%
-    \CompetitionContentsRow{\textit{#3}}{#4}{}%
+    \input{#3}%
+    \CompetitionContentsRow{\textit{#4}}{}%
   \endgroup
 }
 \newcommand\CompetitionCover[3]{%
