@@ -2,12 +2,13 @@
 % Source printed page 118, PDF page 132.
 It is often easiest to compute the probability of what we do not want. Subtracting this from 1 gives us the probability of what we do want.
 
-\noindent\textbf{Example:}\enspace The chance of rain for each of the next five days is $25\%$. What is the probability that it will rain at least once in the next five days? Express your answer to the nearest tenth of a percent.\par
+\noindent\textbf{Example:}\enspace The chance of rain for each of the next five days is $25\%$. Assume that rain on different days is independent. What is the probability that it will rain at least once in the next five days? Express your answer to the nearest tenth of a percent.\par
 
 \noindent\textbf{Reasoning:}\enspace We only need to calculate the probability that it will not rain at all. If there is a $25\%$ chance of rain for each of the next five days, there is a $75\%$ chance that it will not rain, or $3/4$ for each of five days:\par
 \[\left(\frac34\right)^5=\frac{243}{1024}\approx23.7\%\quad\text{or}\quad(0.75)^5=0.2373\ldots\approx23.7\%.\]
+The probability of rain on at least one of the five days is therefore $1-(3/4)^5\approx76.3\%$.
 
-\par\noindent\textit{Editor's note: The calculation treats rain on different days as independent. The question asks for the complement, which is $1-(3/4)^5\approx76.3\%$.}\par
+\CompetitionErratum{Editor's note: The original left independence across days unstated and stopped at the probability of no rain. The assumption and the requested complement have both been added.}
 
 \noindent\textbf{Example:}\enspace You hold the Q in a game of Scrabble, and need a U to be able to make a word. There are 9 letters left in the bag and two are U's. If you select four letters at random, what is the probability that you will get at least one U?\par
 
@@ -22,7 +23,8 @@ With counting techniques: there are a total of $9C4=126$ combinations of four le
 \CompetitionProblem{3.150}{The digits 1 through 4 are randomly arranged to create a four-digit number. What is the probability that the number formed is not divisible by 4?}
 \CompetitionProblem{3.250}{Three coins are flipped. What is the probability of flipping at least one heads and at least one tails?}
 \CompetitionProblem{3.350}{A pair of standard dice is rolled, and the product of the digits is calculated. What is the probability that the product is even?}
-\CompetitionProblem{3.450}{For any date in history, Luke can quickly tell you what day of the week it was. You choose three dates at random and Luke tells you the day of the week for each. What is the probability that at least two of the dates occurred on the same day of the week?}
+\CompetitionProblem{3.450}{For any date in history, Luke can quickly tell you what day of the week it was. You choose three dates at random, with their weekdays independent and uniformly distributed over the seven days of the week. Luke tells you the day of the week for each. What is the probability that at least two of the dates occurred on the same day of the week?}
+\CompetitionErratum{Editor's note: The original did not specify how dates were sampled. The revised question gives the independent, uniform distribution of weekdays used for the calculation.}
 \CompetitionProblem{3.550}{There are nine blocks in a bag: three red, three white, and three blue. Three blocks are selected at random and without replacement. What is the probability that at least two of the blocks will be different colored?}
 \CompetitionProblem{3.650}{The first nine letters of the alphabet are randomly placed into three equal piles of three letters each. What is the probability that the letters A and B end up in different piles?}
 \CompetitionFigureProblem{3.750}{If the digits 1 through 5 are randomly arranged so that one digit fills each of the five circles, what is the probability that at least two consecutive integers will be connected by a line segment?}{\CompetitionStarCircles}

@@ -63,17 +63,17 @@ $6,12,24,48,\ldots$ is a geometric sequence with a common ratio of $12/6=2$.
 
 $4,6,9,\dfrac{27}{2},\dfrac{81}{4},\ldots$ has a common ratio of $\dfrac64$, or $\dfrac32$.
 
-For a geometric series with first term $a$ and common ratio $r$: $a,ar,ar^2,ar^3,ar^4,\ldots$, the $n$th term will be $ar^{n-1}$.
+For a geometric sequence with first term $a$ and common ratio $r$: $a,ar,ar^2,ar^3,ar^4,\ldots$, the $n$th term will be $ar^{n-1}$.
 
 \noindent\textbf{Example:}\enspace The 10th term of the geometric sequence that begins $54,36,24,16,\ldots$ can be expressed $\dfrac{2^a}{3^b}$. Find the positive difference between $a$ and $b$.\par
 \noindent\textbf{Reasoning:}\enspace Find the common ratio first: $36/54=2/3$. The 10th term will be $54(2/3)^9$:\par
 \[54\left(\frac23\right)^9=2\cdot3^3\cdot\frac{2^9}{3^9}=\frac{2^{10}}{3^6},\quad\text{so }a-b=4.\]
-The median of a finite geometric sequence of positive numbers is called the \textbf{geometric mean}. The geometric mean of two numbers $a$ and $b$ is the square root of their product: $\sqrt{ab}$.
+For a finite geometric sequence of positive numbers with an odd number of terms, the middle term is the \textbf{geometric mean} of the first and last terms. With an even number of terms, the median is the arithmetic mean of the two middle terms. The geometric mean of two numbers $a$ and $b$ is the square root of their product: $\sqrt{ab}$.
 
 For example, in the sequence $a,ar,ar^2,ar^3,ar^4$, the median (obviously $ar^2$ here) can be found by:
 
 \[\sqrt{a\cdot ar^4}=ar^2.\]
-\textit{Editor’s note: The middle term agrees with the geometric mean of the endpoints when there are an odd number of terms. For an even number of terms, the median as defined in Section 1.8 is the arithmetic mean of the middle two terms.}
+\CompetitionErratum{Editor's note: The original called the sequence a series in the $n$th-term formula and treated the median of every finite positive geometric sequence as a geometric mean. The terminology and the odd- and even-term cases have been corrected.}
 \noindent\textbf{Example:}\enspace A geometric sequence has 99 terms, beginning with 12 and ending with 147. What is the 50th term in the sequence?\par
 % Source printed page 56, PDF page 70.
 \noindent\textbf{Reasoning:}\enspace In a 99-term sequence, the 50th term is the median or middle number, which is the geometric mean of 12 and 147:\par
@@ -83,7 +83,7 @@ A sum of terms in geometric sequence is called a \textbf{geometric series}.
 
 \noindent\textbf{Example:}\enspace Find the sum: $\dfrac13+\dfrac1{3^2}+\dfrac1{3^3}+\dfrac1{3^4}+\cdots$.\par
 \noindent\textbf{Reasoning:}\enspace We can multiply $x=\dfrac13+\dfrac1{3^2}+\dfrac1{3^3}+\dfrac1{3^4}+\cdots$ by $\dfrac13$ to get $\dfrac13x=\dfrac1{3^2}+\dfrac1{3^3}+\dfrac1{3^4}+\dfrac1{3^5}+\cdots$. Subtract this equation from the original to get $\dfrac23x=\dfrac13$, so $x=\dfrac12$.\par
-Try the same process again with variables to find a formula for the sum of terms in a geometric series where $a$ is the first term and $r$ is the common ratio:
+Try the same process again with variables to find a formula for the sum of an infinite geometric series with first term $a$ and common ratio $r$ satisfying $|r|<1$:
 
 \begin{align*}
 x&=a+ar+ar^2+\cdots &&\text{Multiply by the common ratio $r$.}\\
@@ -92,9 +92,9 @@ x-rx&=a &&\text{Factor out the $x$.}\\
 x(1-r)&=a &&\text{Divide by $(1-r)$.}\\
 x&=\frac{a}{1-r} &&\text{Now we have a formula!}
 \end{align*}
-To find the sum of a geometric series, divide the first term by $(1-r)$, where $r$ is the common ratio. Do not memorize this formula until you can do the math without it.
+To find the sum of an infinite geometric series with $|r|<1$, divide the first term by $(1-r)$. Do not memorize this formula until you can do the math without it.
 
-\textit{Editor’s note: The formula here is for an infinite geometric series with $|r|<1$.}
+\CompetitionErratum{Editor's note: The original stated the formula for geometric series in general. The text now specifies an infinite geometric series with $|r|<1$.}
 % Source printed page 57, PDF page 71.
 \CompetitionPractice{Practice: Sequences and Series.}
 \CompetitionProblem{1.061}{Find the sum of the first 1,000 positive odd integers.}

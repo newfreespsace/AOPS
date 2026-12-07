@@ -23,9 +23,10 @@ Once again, this is useful for small exponents, but what about simplifying much 
 And if the exponent in the denominator is larger?
 
 \[\frac{7^{29}}{7^{34}}=\frac{\cancel{7\cdots7\cdot7}}{\cancel{7\cdots7\cdot7}\cdot7\cdot7\cdot7\cdot7\cdot7}=\frac1{7^5}=7^{29-34}=7^{-5}.\]
-This leads us to an understanding of \textbf{negative exponents}:
+This gives the rule for \textbf{negative integer exponents}, for $a\ne0$ and positive integer $x$:
 
 \[a^{-x}=\frac1{a^x},\quad\text{and}\quad\frac1{a^{-x}}=\frac1{\left(\dfrac1{a^x}\right)}=1\cdot\frac{a^x}{1}=a^x.\]
+\CompetitionErratum{Editor's note: The original omitted the restriction on the base for negative exponents. The added condition $a\ne0$ keeps the denominators nonzero.}
 % Source printed page 45, PDF page 59.
 \CompetitionTopic{Exponents: Rules for exponents.}
 Using our rules for exponents, it is easy to see why $a^0=1$. Consider $\dfrac{a^x}{a^x}=a^{x-x}=a^0=1$. This is true for any value of $a$, except when $a=0$ ($0^0$ is undefined).
@@ -36,30 +37,33 @@ Using our rules for exponents, it is easy to see why $a^0=1$. Consider $\dfrac{a
 Expanding again:
 
 \[(2^3)^5=(2^3)(2^3)(2^3)(2^3)(2^3)=2^{3\cdot5}=2^{15},\]
-which leads us to the rule:
+which gives the power-of-a-power rule. For a positive base $a$, the same rule also applies to the fractional exponents used later in this section:
 
 \[(a^x)^y=a^{xy}.\]
 \noindent\textbf{Example:}\enspace Simplify $[(x^3)^3]^3$.\par
 \noindent\textbf{Reasoning:}\enspace Working from the inside out we get:\par
 \[(x^{3\cdot3})^3=x^{3\cdot3\cdot3}=x^{27}.\]
 \CompetitionTopic{When things look weird:}
-The great thing about math is that the rules are not just made-up. They always work, even when things look more confusing.
+The great thing about math is that the rules are not just made-up. They work under their stated conditions, even when the expressions look more complicated.
 
-\noindent\textbf{Example:}\enspace Simplify $[(2x^4)^{-4}]^{\frac14}$.\par
+\Needspace{9\baselineskip}
+\noindent\textbf{Example:}\enspace Simplify $[(2x^4)^{-4}]^{\frac14}$ for $x\ne0$.\par
 \noindent\textbf{Reasoning:}
 \[(2^{1(-4)}x^{4(-4)})^{\frac14}=2^{-4\cdot\frac14}x^{-16\cdot\frac14}=2^{-1}x^{-4}=\frac1{2x^4}.\]
+\CompetitionErratum{Editor's note: The original stated the power rule without qualification. The text now specifies a positive base for fractional exponents and adds $x\ne0$ in this example, so the negative power is defined.}
 % Source printed page 46, PDF page 60.
 \CompetitionTopic{Fractional Exponents: Square Roots and other radicals.}
 Having worked on our rules for exponents, you should be able to see that $9^{\frac12}\cdot9^{\frac12}=9^{\frac12+\frac12}=9^1=9$, which suggests that $9^{\frac12}=3$. You are probably more familiar with a different way of writing this:
 
 \[9^{\frac12}=\sqrt9=3.\]
-Taking the \textbf{square root} of a number $a$ asks us to find a number $x$ such that $x^2=a$. Finding the \textbf{cube root} of a number $a$ asks us to find a number $x$ such that $x^3=a$. You are probably very familiar with square roots like $\sqrt{25}=5$ or $\sqrt{121}=11$, and perhaps even cube roots like $\sqrt[3]{125}=5$ and $\sqrt[3]{216}=6$. It is useful in competitions to know your perfect squares at least to $20^2$ and cubes to $10^3$ (see appendix p. 364).
+The \textbf{principal square root} $\sqrt a$ of a nonnegative number $a$ is the nonnegative number $x$ such that $x^2=a$. Finding the \textbf{cube root} of a number $a$ asks us to find a number $x$ such that $x^3=a$. You are probably very familiar with square roots like $\sqrt{25}=5$ or $\sqrt{121}=11$, and perhaps even cube roots like $\sqrt[3]{125}=5$ and $\sqrt[3]{216}=6$. It is useful in competitions to know your perfect squares at least to $20^2$ and cubes to $10^3$ (see appendix p. 364).
 
 \CompetitionTopic{Square Roots: Multiplying and Simplifying.}
 It is obvious that $\sqrt9\cdot\sqrt9=9$ and $\sqrt4\cdot\sqrt9=6$, but slightly less obvious that $\sqrt2\cdot\sqrt8=\sqrt{2\cdot8}=\sqrt{16}=4$.
 
-\noindent\textbf{The rule:}\enspace $\sqrt a\cdot\sqrt b=\sqrt{ab}$.\par
+\noindent\textbf{The rule:}\enspace If $a\ge0$ and $b\ge0$, then $\sqrt a\cdot\sqrt b=\sqrt{ab}$.\par
 This is important for simplifying square roots as well:
+\CompetitionErratum{Editor's note: The original characterized $\sqrt a$ by $x^2=a$ alone. The definition now specifies the nonnegative root, and the product rule states the conditions on the radicands over the reals.}
 
 \noindent\textbf{Example:}\enspace Simplify $\sqrt{48}$.\par
 \noindent\textbf{Solution:}\enspace $\sqrt{48}=\sqrt{16\cdot3}=\sqrt{16}\cdot\sqrt3=4\sqrt3$.\par
@@ -73,7 +77,8 @@ This is important for simplifying square roots as well:
 \CompetitionTopic{Square Roots: Dividing and Rationalizing.}
 It is obvious that $\dfrac{\sqrt9}{\sqrt{36}}=\dfrac36=\dfrac12$ and $\dfrac{\sqrt{64}}{\sqrt{81}}=\dfrac89$, but slightly less obvious that $\dfrac{\sqrt{20}}{\sqrt5}=\sqrt{\dfrac{20}{5}}=\sqrt4=2$.
 
-The rule: $\dfrac{\sqrt a}{\sqrt b}=\sqrt{\dfrac ab}$.
+If $a\ge0$ and $b>0$, then $\dfrac{\sqrt a}{\sqrt b}=\sqrt{\dfrac ab}$.
+\CompetitionErratum{Editor's note: The original omitted the conditions for the quotient rule. The added bounds make the square roots real and the denominator nonzero.}
 
 This is also very important for simplifying square roots.
 
@@ -95,11 +100,12 @@ This is also very important for simplifying square roots.
 \CompetitionProblem{1.041}{Simplify $[2(n^2)^{-2}]^2$.}
 \CompetitionProblem{1.141}{Simplify $\sqrt{\dfrac{13}{56}}\cdot\sqrt{\dfrac{7}{26}}$.}
 \CompetitionProblem{1.241}{Solve for $x$: $\sqrt[6]{x}=\sqrt[3]{5^2}$.}
-\CompetitionProblem{1.341}{You can triple the volume of any regular polyhedron by multiplying each of its edge lengths by $\sqrt[3]3$. What is the edge length of a polyhedron whose volume is one-third that of a polyhedron of edge length $12\,\mathrm{cm}$? Express your answer in simplest radical form.}
+\CompetitionProblem{1.341}{You can triple the volume of any regular polyhedron by multiplying each of its edge lengths by $\sqrt[3]3$. What is the edge length of a regular polyhedron whose volume is one-third that of a similar regular polyhedron of edge length $12\,\mathrm{cm}$? Express your answer in simplest radical form.}
+\CompetitionErratum{Editor's note: The original did not relate the shapes of the two polyhedra. The text now specifies similar regular polyhedra, so the volume ratio determines the edge-length ratio.}
 \CompetitionProblem{1.441}{Simplify $\dfrac1{\sqrt1+\sqrt2}+\dfrac1{\sqrt2+\sqrt3}+\cdots+\dfrac1{\sqrt{49}+\sqrt{50}}$.}
 \CompetitionProblem{1.541}{Solve for $x$: $2^x=(4^{\frac13}\cdot16^{\frac34})^3$.}
 \CompetitionProblem{1.641}{Given that $n$ is the least positive integer greater than 1 for which $\sqrt[3]n$ and $\sqrt[4]n$ are both integers, find $\sqrt n$.}
 \CompetitionProblem{1.741}{The surfaces of a rectangular prism have areas of $12\,\mathrm{cm}^2$, $16\,\mathrm{cm}^2$, and $27\,\mathrm{cm}^2$. What is the volume of the prism?}
-\CompetitionProblem{1.841}{The side lengths of a right triangle are in the ratio $(x):(x+1):(x+3)$. Express the area of the triangle in simplest radical form. (See section 5.3).}
-\textit{Editor’s note: A ratio determines the triangle’s shape only. The area is determined if $x$, $x+1$, and $x+3$ are the actual side lengths.}
+\CompetitionProblem{1.841}{The side lengths of a right triangle are $x$, $x+1$, and $x+3$. Express the area of the triangle in simplest radical form. (See section 5.3).}
+\CompetitionErratum{Editor's note: The original gave $x$, $x+1$, and $x+3$ as a ratio. They are now given as actual lengths, so the area is determined as in the answer key.}
 \CompetitionProblem{1.941}{If $5^n=2$, what is the value of $25^{2n+1}$?}

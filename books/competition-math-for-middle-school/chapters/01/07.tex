@@ -23,9 +23,10 @@
 如果分母的指数更大呢？
 
 \[\frac{7^{29}}{7^{34}}=\frac{\cancel{7\cdots7\cdot7}}{\cancel{7\cdots7\cdot7}\cdot7\cdot7\cdot7\cdot7\cdot7}=\frac1{7^5}=7^{29-34}=7^{-5}.\]
-由此可以理解\textbf{负整数指数}：
+由此可以理解\textbf{负整数指数}。当 $a\ne0$、$x$ 为正整数时，
 
 \[a^{-x}=\frac1{a^x},\quad\text{且}\quad\frac1{a^{-x}}=\frac1{\left(\dfrac1{a^x}\right)}=1\cdot\frac{a^x}{1}=a^x.\]
+\CompetitionErratum{译者注：原书未注明负指数公式的底数条件。现补上 $a\ne0$，以保证分母不为零。}
 % 原书印刷第 45 页，PDF 第 59 页。
 \CompetitionTopic{指数运算法则}
 用指数运算法则，很容易看出 $a^0=1$。因为 $\dfrac{a^x}{a^x}=a^{x-x}=a^0=1$。这对任意非零的 $a$ 都成立（$0^0$ 没有定义）。
@@ -36,29 +37,31 @@
 再次展开：
 
 \[(2^3)^5=(2^3)(2^3)(2^3)(2^3)(2^3)=2^{3\cdot5}=2^{15},\]
-由此得到法则：
+由此得到幂的乘方法则。对正底数 $a$，也可以将它用于本节后面的分数指数：
 
 \[(a^x)^y=a^{xy}.\]
 \noindent\textbf{例：}\enspace 化简 $[(x^3)^3]^3$。\par
 \noindent\textbf{解答：}\enspace 从内往外依次计算：\par
 \[(x^{3\cdot3})^3=x^{3\cdot3\cdot3}=x^{27}.\]
 \CompetitionTopic{式子看起来古怪时}
-数学好就好在法则并不是随意编出来的。即使式子看上去更绕，法则仍然适用。
+数学好就好在法则并不是随意编出来的。即使式子看上去更绕，只要满足各法则的适用条件，就可以照常计算。
 
-\noindent\textbf{例：}\enspace 化简 $[(2x^4)^{-4}]^{\frac14}$。\par
+\noindent\textbf{例：}\enspace 化简 $[(2x^4)^{-4}]^{\frac14}$，其中 $x\ne0$。\par
 \noindent\textbf{解答：}
 \[(2^{1(-4)}x^{4(-4)})^{\frac14}=2^{-4\cdot\frac14}x^{-16\cdot\frac14}=2^{-1}x^{-4}=\frac1{2x^4}.\]
+\CompetitionErratum{译者注：原书把幂的乘方法则写成无条件适用。现注明分数指数情形采用正底数，并在本例补上 $x\ne0$，使负次幂有定义。}
 % 原书印刷第 46 页，PDF 第 60 页。
 \CompetitionTopic{分数指数：平方根与其他根式}
 学过指数运算法则后，你应该看得出 $9^{\frac12}\cdot9^{\frac12}=9^{\frac12+\frac12}=9^1=9$。这说明 $9^{\frac12}=3$。你可能更熟悉下面的写法：
 
 \[9^{\frac12}=\sqrt9=3.\]
-求数 $a$ 的\textbf{平方根}，就是找一个数 $x$ 使 $x^2=a$。求数 $a$ 的\textbf{立方根}，就是找一个数 $x$ 使 $x^3=a$。你多半熟悉 $\sqrt{25}=5$、$\sqrt{121}=11$ 这样的算术平方根，也可能熟悉 $\sqrt[3]{125}=5$、$\sqrt[3]{216}=6$ 这样的立方根。参加竞赛时，至少熟记到 $20^2$ 的完全平方数和到 $10^3$ 的完全立方数很有帮助（见原书附录第 364 页）。
+非负数 $a$ 的\textbf{算术平方根} $\sqrt a$ 是满足 $x^2=a$ 的非负数 $x$。求数 $a$ 的\textbf{立方根}，就是找一个数 $x$ 使 $x^3=a$。你多半熟悉 $\sqrt{25}=5$、$\sqrt{121}=11$ 这样的算术平方根，也可能熟悉 $\sqrt[3]{125}=5$、$\sqrt[3]{216}=6$ 这样的立方根。参加竞赛时，至少熟记到 $20^2$ 的完全平方数和到 $10^3$ 的完全立方数很有帮助（见原书附录第 364 页）。
 
 \CompetitionTopic{平方根：相乘与化简}
 容易看出 $\sqrt9\cdot\sqrt9=9$，$\sqrt4\cdot\sqrt9=6$。下面这个式子就没有那么直观：$\sqrt2\cdot\sqrt8=\sqrt{2\cdot8}=\sqrt{16}=4$。
 
-\noindent\textbf{法则：}\enspace $\sqrt a\cdot\sqrt b=\sqrt{ab}$。\par
+\noindent\textbf{法则：}\enspace 若 $a\ge0$、$b\ge0$，则 $\sqrt a\cdot\sqrt b=\sqrt{ab}$。\par
+\CompetitionErratum{译者注：原书只用 $x^2=a$ 说明 $\sqrt a$。现明确根式取非负的根，并补上实数范围内乘法公式要求的被开方数条件。}
 这个法则对化简二次根式也很重要。
 
 \noindent\textbf{例：}\enspace 化简 $\sqrt{48}$。\par
@@ -73,7 +76,8 @@
 \CompetitionTopic{平方根：相除与分母有理化}
 容易看出 $\dfrac{\sqrt9}{\sqrt{36}}=\dfrac36=\dfrac12$，$\dfrac{\sqrt{64}}{\sqrt{81}}=\dfrac89$。下面的式子就没有那么直观：$\dfrac{\sqrt{20}}{\sqrt5}=\sqrt{\dfrac{20}{5}}=\sqrt4=2$。
 
-法则为 $\dfrac{\sqrt a}{\sqrt b}=\sqrt{\dfrac ab}$。
+若 $a\ge0$、$b>0$，则 $\dfrac{\sqrt a}{\sqrt b}=\sqrt{\dfrac ab}$。
+\CompetitionErratum{译者注：原书未注明除法公式的条件。现补上 $a\ge0$ 和 $b>0$，以保证两根式在实数范围内有定义且分母非零。}
 
 这个法则对化简二次根式也很重要。
 
@@ -95,11 +99,12 @@
 \CompetitionProblem{1.041}{化简 $[2(n^2)^{-2}]^2$。}
 \CompetitionProblem{1.141}{化简 $\sqrt{\dfrac{13}{56}}\cdot\sqrt{\dfrac{7}{26}}$。}
 \CompetitionProblem{1.241}{解方程：$\sqrt[6]{x}=\sqrt[3]{5^2}$。}
-\CompetitionProblem{1.341}{任意正多面体的每条棱长都乘以 $\sqrt[3]3$，体积就变为原来的三倍。一个正多面体的体积是棱长为 12 厘米的同形正多面体的三分之一。求它的棱长，用最简根式表示答案。}
+\CompetitionProblem{1.341}{任意正多面体的每条棱长都乘以 $\sqrt[3]3$，体积就变为原来的三倍。一个正多面体的体积是棱长为 12 厘米、与它相似的正多面体的三分之一。求它的棱长，用最简根式表示答案。}
+\CompetitionErratum{译者注：原题未说明两个多面体的关系。现明确两者为相似的正多面体，棱长之比才可由体积之比确定。}
 \CompetitionProblem{1.441}{化简 $\dfrac1{\sqrt1+\sqrt2}+\dfrac1{\sqrt2+\sqrt3}+\cdots+\dfrac1{\sqrt{49}+\sqrt{50}}$。}
 \CompetitionProblem{1.541}{解方程：$2^x=(4^{\frac13}\cdot16^{\frac34})^3$。}
 \CompetitionProblem{1.641}{在使 $\sqrt[3]n$ 和 $\sqrt[4]n$ 都为整数的正整数 $n$ 中，取大于 1 的最小值，求 $\sqrt n$。}
 \CompetitionProblem{1.741}{一个长方体三个不同方向的面的面积分别为 12、16、27 平方厘米。它的体积是多少？}
-\CompetitionProblem{1.841}{一个直角三角形的边长之比为 $(x):(x+1):(x+3)$。用最简根式表示三角形的面积。（见 5.3 节。）}
-\textit{译者注：边长之比只能确定三角形的形状。若 $x$、$x+1$、$x+3$ 表示实际边长，则面积可以确定。}
+\CompetitionProblem{1.841}{一个直角三角形的三条边长分别为 $x$、$x+1$ 和 $x+3$。用最简根式表示三角形的面积。（见 5.3 节。）}
+\CompetitionErratum{译者注：原题把 $x$、$x+1$、$x+3$ 写成边长之比。现改为实际边长，以确定面积并与书末解答一致。}
 \CompetitionProblem{1.941}{若 $5^n=2$，求 $25^{2n+1}$ 的值。}

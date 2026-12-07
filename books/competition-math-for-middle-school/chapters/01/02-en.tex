@@ -53,16 +53,16 @@ Alternatively, you can also use the same point and slope in the equation $y=mx+b
 
 % Source printed page 14, PDF page 28.
 \CompetitionTopic{Standard Form:}
-The \textbf{standard form} of a linear equation is $Ax+By=C$. In correct standard form, $A>0$, and there is no common divisor of $A$, $B$, and $C$. There are some nice properties of an equation written in standard form. For example, you can simply set $x$ to zero and solve for $y$ to get the $y$-intercept: $(C/B)$, and vice-versa to get the $x$-intercept: $(C/A)$.
+The \textbf{standard form} of a linear equation is $Ax+By=C$, with $A$ and $B$ not both zero. For rational coefficients, we usually choose integers $A$, $B$, and $C$ with no common divisor greater than 1, and take the first nonzero coefficient among $A$ and $B$ to be positive. If $B\ne0$, set $x=0$ and solve for the $y$-intercept $C/B$. If $A\ne0$, set $y=0$ and solve for the $x$-intercept $C/A$.
 
-The slope is easy to recognize as well. Prove to yourself that $-(A/B)$ will always give the slope of an equation written in standard form by solving the standard form equation for $y$ (convert it into slope-intercept form).
+The slope is easy to recognize as well. When $B$ is nonzero, verify that $-(A/B)$ gives the slope by solving the standard form equation for $y$ (convert it into slope-intercept form).
 
 Perhaps most importantly, standard form is how most linear equations are written on competition questions and answer choices.
 
 \CompetitionTopic{Parallel and Perpendicular Lines:}
-Two lines with the same slope are parallel.
+Two distinct lines with the same slope are parallel.
 
-Two lines are perpendicular if the products of their slopes is equal to $-1$. In other words, perpendicular slopes are negative reciprocals of each other.
+If both slopes are defined, the two lines are perpendicular exactly when the product of their slopes is $-1$. In this case the slopes are negative reciprocals of each other. A horizontal line and a vertical line are also perpendicular.
 
 \CompetitionTopic{Horizontal and Vertical Lines:}
 The slope of a horizontal line is zero. The slope of a vertical line is undefined (because the denominator of the slope is zero and division by zero is undefined).
@@ -71,7 +71,7 @@ A horizontal line will be of the form $y=k$ (where $k$ is some constant), for ex
 
 A vertical line will be of the form $x=k$, for example, $x=4$ is a vertical line passing through the $x$-axis at $(4,0)$.
 
-\textit{Editor’s note: These formulas with $B$ in the denominator require $B\ne0$. Distinct lines of the same slope are parallel. The product criterion requires both slopes to be defined.}
+\CompetitionErratum{Editor's note: The original required $A>0$. The revised sign convention includes horizontal lines. The intercept and slope formulas now specify nonzero denominators. The parallel-line rule now requires distinct lines, and the perpendicular-line rule specifies defined slopes and includes the horizontal--vertical case.}
 % Source printed page 15, PDF page 29.
 \CompetitionPractice{Practice: Linear Equations.}
 \CompetitionProblem{1.020}{What is the slope of the line that passes through $(-9,9)$ and the origin $(0,0)$?}
@@ -83,5 +83,5 @@ A vertical line will be of the form $x=k$, for example, $x=4$ is a vertical line
 \CompetitionProblem{1.620}{If the graphs of the lines $2x-5y=7$ and $10x+by=7$ are perpendicular, what is the value of $b$?}
 \CompetitionProblem{1.720}{Write the standard form of the equation which has the $x$ and $y$-intercepts of the equation $y=\frac49x-8$ switched.}
 \CompetitionProblem{1.820}{What length of the graph of $y=\frac43x-8$ is within the 4th quadrant? (See section 5.3).}
-\CompetitionProblem{1.920}{Integral coordinates $x$ and $y$ are selected such that $0\le x\le y\le5$. How many distinct values of $m$ are possible if the graph of the equation $y=mx$ passes through the point $(x,y)$?}
-\textit{Editor’s note: The stated inequalities allow $(x,y)=(0,0)$, which lies on every line $y=mx$. Requiring $x>0$ makes the set of possible slopes finite.}
+\CompetitionProblem{1.920}{Integral coordinates $x$ and $y$ are selected such that $0<x\le y\le5$. How many distinct values of $m$ are possible if the graph of the equation $y=mx$ passes through the point $(x,y)$?}
+\CompetitionErratum{Editor's note: The original bound $0\le x$ admits $(0,0)$, which lies on every line $y=mx$. The bound is now $0<x$, in line with the answer key's count of ratios $y/x$.}

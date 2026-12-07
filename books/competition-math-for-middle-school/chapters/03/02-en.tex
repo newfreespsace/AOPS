@@ -8,7 +8,8 @@ Many problems are best solved using a combination of techniques which involve bo
 Second, we find the number of ways to arrange the $1$-$1$-$X$. The probability of rolling $1$-$1$-$X$ is the same as the probability of rolling $1$-$X$-$1$ or $X$-$1$-$1$ (consider each of the three dice as distinguishable in some way, like being different colors or rolled in order). We triple the probability to get:
 \[\frac5{216}\cdot3=\frac{15}{216}=\frac5{72}.\]
 
-\noindent\textbf{Example:}\enspace Lisa shakes her piggy bank which contains 5 quarters and 5 nickels until 5 coins fall out. Assuming nickels and quarters fall out with equal probability, what is the probability that the sum of the change that has fallen out is \$0.85?\par
+\noindent\textbf{Example:}\enspace Lisa shakes her piggy bank which contains 5 quarters and 5 nickels until 5 coins fall out. Assuming that at each draw every remaining coin is equally likely to fall out, what is the probability that the sum of the change that has fallen out is \$0.85?\par
+\CompetitionErratum{Editor's note: The original assigned equal probability to the two denominations. The revised model makes individual remaining coins equally likely on each draw, as in the solution.}
 \noindent\textbf{Reasoning:}\enspace The only way for five Nickels ($N$) and Quarters ($Q$) to add up to \$0.85 is with three Quarters and two Nickels. Begin by computing $P(QQQNN)$:\par
 \[\frac5{10}\cdot\frac49\cdot\frac38\cdot\frac57\cdot\frac46=\frac5{126}.\]
 However, there are $5C2=10$ ways to arrange $QQQNN$, each has an equal probability of occurring:
@@ -38,7 +39,9 @@ There are two other equally likely possibilities: $P(RHR)$ and $P(RRH)$, so we t
 \CompetitionProblem{3.020}{Hriday attempts five free-throws at practice. If Hriday has a $40\%$ chance of making each free-throw, what is the probability that he will make exactly three of the five shots?}
 \CompetitionProblem{3.120}{A homeroom has 7 boys and 5 girls. The homeroom teacher randomly selects two representatives to serve on student council. What is the probability that the teacher selects one boy and one girl?}
 \CompetitionProblem{3.220}{Jeremy has found a way to flip a coin so that tails lands face up twice as often as heads. What is the probability of Jeremy flipping more tails than heads in three coin flips using this method?}
-\CompetitionProblem{3.320}{The school cafeteria has chocolate chip cookies and oatmeal cookies for dessert. What is the probability that exactly 3 of the next 5 students in line will select chocolate chip cookies if everyone selects a cookie, and students prefer chocolate to oatmeal 2 to 1?}
-\CompetitionProblem{3.420}{If the probability of rain on any given day in February is $40\%$, what is the probability that for a given week in February there will be exactly three rainy days? Express your answer to the nearest percent.}
+\CompetitionProblem{3.320}{The school cafeteria has chocolate chip cookies and oatmeal cookies for dessert. What is the probability that exactly 3 of the next 5 students in line will select chocolate chip cookies if each student independently selects a cookie with odds of 2 to 1 in favor of chocolate chip?}
+\CompetitionErratum{Editor's note: The original supplied the preference ratio. The revised question applies the ratio to each student and specifies independent choices.}
+\CompetitionProblem{3.420}{If each day in February has a $40\%$ chance of rain and rain on different days is independent, what is the probability that for a given week in February there will be exactly three rainy days? Express your answer to the nearest percent.}
+\CompetitionErratum{Editor's note: The original gave only the daily probability. The independence assumption now stated in the question is the one used in the answer key.}
 \CompetitionProblem{3.520}{A drawer contains 7 blue socks and 5 black socks. Four socks are randomly selected from the drawer. What is the probability that a pair of blue socks and a pair of black socks can be made from the 4 socks drawn?}
 \CompetitionProblem{3.620}{In six rolls of a standard die, what is the probability that the same number will be rolled exactly five times?}

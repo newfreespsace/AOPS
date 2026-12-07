@@ -8,8 +8,8 @@ Geometric probability involves counting outcomes that are different from the out
 \noindent\textbf{Example:}\enspace A point is selected at random on line segment $AB$. What is the probability that the point will be closer to the midpoint of $AB$ than to either $A$ or $B$?\par
 \noindent\textbf{Reasoning:}\enspace Divide segment $AB$ into fourths.\par
 \CompetitionQuarterSegment
-Any point on $AX$ or $ZB$ is closer to an endpoint, while any point on $XZ$ is closer to the midpoint. Since $XZ$ is half the length of $AB$, the probability of a randomly selected point being closer to the midpoint is $1/2$.
-\par\noindent\textit{Editor's note: At $X$ and $Z$ the distances are equal. These two boundary points do not affect the probability.}\par
+Points on $AX$ or $ZB$ other than $X$ and $Z$ are closer to an endpoint. Points strictly between $X$ and $Z$ are closer to the midpoint. At $X$ and $Z$, the distances to the midpoint and the nearer endpoint are equal. Since $XZ$ is half the length of $AB$, the probability of a randomly selected point being closer to the midpoint is $1/2$.
+\CompetitionErratum{Editor's note: The original included $X$ and $Z$ in the intervals defined by strict distance comparisons. The text now treats them separately as points of equal distance.}
 
 \CompetitionBeside[.23\linewidth]{\CompetitionProbabilityRings{6,4}}{\noindent\textbf{Example:}\enspace A point is selected at random within a circle of radius $6\,\mathrm{cm}$. What is the probability that the point lies in the shaded area outside of the small circle of radius $4\,\mathrm{cm}$?}
 \noindent\textbf{Reasoning:}\enspace We only need to calculate the areas of the two circles, leaving the areas in terms of pi we have the small circle of area $16\pi$, and the large circle of area $36\pi$, which makes the shaded area $36\pi-16\pi=20\pi$. The probability that the point is selected within this region is:\par
@@ -19,7 +19,8 @@ Any point on $AX$ or $ZB$ is closer to an endpoint, while any point on $XZ$ is c
 \CompetitionTopic{Geometric Probability.}
 Some word problems are not easily recognized as geometric probability problems. When a problem appears to have countless possible outcomes, graphing can be a useful tool for solving probability problems.
 
-\noindent\textbf{Example:}\enspace The bus comes to a stop near your house every day at a random time between 6:45 and 6:50. You arrive at the bus stop at a random time between 6:40 and 6:45 every day and wait until the bus comes. What is the probability that you wait less than 4 minutes for the bus to arrive? Express your answer as a percent.\par
+\noindent\textbf{Example:}\enspace The bus comes to a stop near your house every day at a random time between 6:45 and 6:50. You arrive at the bus stop at a random time between 6:40 and 6:45 every day and wait until the bus comes. Assume the two arrival times are independent and each is uniform over its interval. What is the probability that you wait less than 4 minutes for the bus to arrive? Express your answer as a percent.\par
+\CompetitionErratum{Editor's note: The original said only that the arrival times were random. The added uniformity and independence make the rectangle's area ratio give the probability.}
 
 \noindent\textbf{Reasoning:}\enspace Set up a graph with your arrival time graphed against the arrival time of the bus. Shade the area where your wait time is less than 4 minutes.\par
 \CompetitionBusGraph{You Arrive}{Bus Arrives}

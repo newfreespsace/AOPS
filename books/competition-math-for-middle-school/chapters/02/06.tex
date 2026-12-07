@@ -5,8 +5,11 @@
 
 $4!$ 可不是在大喊\textbf{「四！！！」}。这个感叹号表示\textbf{阶乘}。
 
-$n!$ 表示所有不大于 $n$ 的正整数的积：
+\Needspace{8\baselineskip}
+若 $n$ 为正整数，则 $n!$ 表示所有不大于 $n$ 的正整数的积：
 \[n(n-1)(n-2)(n-3)\cdots(3)(2)(1).\]
+另约定 $0!=1$。
+\CompetitionErratum{译者注：原书只写了乘到 1 的情形。现注明该写法适用于正整数，并补上正文中的 $0!$ 约定。}
 
 看几个例子就明白了：
 \begin{align*}
@@ -84,7 +87,8 @@ $n!$ 表示所有不大于 $n$ 的正整数的积：
 \noindent\textbf{解答：}\enspace 题目要求两个 N 连在一起，那就把它们捆在一起，当作一个字母来处理。现在只需要数 $\mathrm{COU}\underline{\mathrm{NN}}\mathrm{TIG}$ 中各个单位的排列数。共有 7 个单位，得到 $P(7,7)=7!=5{,}040$。\par
 
 \noindent\textbf{例：}\enspace 单词 EXAMPLE 的字母排列中，有多少种使字母 A 和 M 相邻？\par
-\noindent\textbf{解答：}\enspace 乍一看，这与上一题相同，但 A 和 M 可以排成 AM 或 MA，而且还有两个 E。把 A 和 M 捆在一起，得到 $\mathrm{EX}\underline{\mathrm{AM}}\mathrm{PLE}$，共六个「字母」，其中两个是 E。这六个单位有 $6!$ 种排法，但两个 E 相同，所以要除以 2。再乘以 2，因为捆在一起的部分可排成 AM 或 MA。最终又得 $6!=720$。\par
+\noindent\textbf{解答：}\enspace 乍一看，这与上一题相同，但 A 和 M 可以排成 AM 或 MA，而且还有两个 E。把 A 和 M 捆在一起，得到 $\mathrm{EX}\underline{\mathrm{AM}}\mathrm{PLE}$，共六个「字母」，其中两个是 E。这六个单位有 $6!$ 种排法，但两个 E 相同，所以要除以 2。再乘以 2，因为捆在一起的 A 和 M 可排成 AM 或 MA。最终又得 $6!=720$。\par
+\CompetitionErratum{译者注：原书把可以排成 AM 或 MA 的对象写成单个 M。现改为捆在一起的 A 和 M。}
 % 原书印刷第 83 页，PDF 第 97 页。
 \CompetitionPractice{练习：有限制条件的排列}
 \CompetitionProblem{2.001}{单词 FOOT 的字母排列中，有多少种含有连续的两个 O？}

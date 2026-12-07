@@ -5,8 +5,10 @@ You may have seen an exclamation point in a math problem at some point and wonde
 
 No, $4!$ does not mean \textbf{``FOUR!!!''}, that exclamation point is \textbf{factorial notation}.
 
-The expression $n!$ represents the product of all positive integers less than or equal to $n$:
+For a positive integer $n$, the expression $n!$ represents the product of all positive integers less than or equal to $n$:
 \[n(n-1)(n-2)(n-3)\cdots(3)(2)(1).\]
+By convention, $0!=1$.
+\CompetitionErratum{Editor's note: The original defined factorial by multiplying down to 1. The text now specifies the positive-integer case and adds the convention for $0!$.}
 
 Examples make this clear:
 \begin{align*}
@@ -84,7 +86,8 @@ Sometimes permutation problems are complicated by restrictions.
 \noindent\textbf{Reasoning:}\enspace The restriction requires that the N's be grouped together, so we do just that: treat them as a single letter. Now we just count the number of ways to arrange the letters $\mathrm{COU}\underline{\mathrm{NN}}\mathrm{TIG}$. There are 7 letters, so we get $P(7,7)=7!=5{,}040$.\par
 
 \noindent\textbf{Example:}\enspace In how many of the arrangements of the letters in the word EXAMPLE are the letters A and M adjacent to each other?\par
-\noindent\textbf{Reasoning:}\enspace At first, this appears to be the same situation as the previous problem, however, the letters A and M may appear as AM or MA. Additionally, we have two E's. Group the A and the M. This gives us six ``letters'' with two E's: $\mathrm{EX}\underline{\mathrm{AM}}\mathrm{PLE}$. There are $6!$ ways to arrange these, but we must divide by 2 to account for the two E's. Then we multiply by 2 because the M can be ordered AM or MA. This gets us right back to $6!=720$.\par
+\noindent\textbf{Reasoning:}\enspace At first, this appears to be the same situation as the previous problem, however, the letters A and M may appear as AM or MA. Additionally, we have two E's. Group the A and the M. This gives us six ``letters'' with two E's: $\mathrm{EX}\underline{\mathrm{AM}}\mathrm{PLE}$. There are $6!$ ways to arrange these, but we must divide by 2 to account for the two E's. Then we multiply by 2 because the A and M in the block can be ordered AM or MA. This gets us right back to $6!=720$.\par
+\CompetitionErratum{Editor's note: The original referred to M alone when describing the two orders. The text now specifies the A and M in the block.}
 % Source printed page 83, PDF page 97.
 \CompetitionPractice{Practice: Permutations with Restrictions.}
 \CompetitionProblem{2.001}{How many arrangements of the letters in the word FOOT include a double-O?}

@@ -1,8 +1,8 @@
 \CompetitionAnchor{3.1}
 % Source printed page 104, PDF page 118.
-Probability is the \textbf{ratio of favorable outcomes to total possible outcomes}. If we can count outcomes, it is usually easy to express probability as a ratio from 0 (impossible) to 1 (certain).
+When the elementary outcomes are finite in number and equally likely, the probability of an event is the \textbf{ratio of favorable outcomes to total possible outcomes}. If we can count outcomes, it is usually easy to express probability as a ratio from 0 (impossible) to 1 (certain).
 
-\par\noindent\textit{Editor's note: This counting rule assumes equally likely elementary outcomes.}\par
+\CompetitionErratum{Editor's note: The original stated the counting rule without a condition. The text now requires a finite number of equally likely elementary outcomes.}
 
 \noindent\textbf{Example:}\enspace What is the probability of flipping heads with a fair coin?\par
 \noindent\textbf{Reasoning:}\enspace Heads is one of two equally likely outcomes, so the probability is $1/2$ or $50\%$.\par
@@ -23,9 +23,12 @@ While most probability problems you will encounter can be solved using counting 
 
 Two events are \textbf{independent} if the result of the first has no effect on the second. If two events are \textbf{dependent}, then the result of the first affects the outcome of the second.
 
-If the probability of an event occurring is $P(A)$, and the probability of a second event occurring is $P(B)$, then the probability that both events will occur is:
+If events $A$ and $B$ are independent, the probability that both occur is
 \[P(A\text{ and }B)=P(A)\cdot P(B).\]
-\par\noindent\textit{Editor's note: The product of the two unconditional probabilities applies to independent events. For dependent events the second factor is $P(B\mid A)$, as in the draws without replacement below.}\par
+In general, if $P(A)>0$, then
+\[P(A\text{ and }B)=P(A)\cdot P(B\mid A),\]
+where $P(B\mid A)$ is the probability of $B$ given that $A$ occurs.
+\CompetitionErratum{Editor's note: The original multiplied $P(A)$ by $P(B)$ without a condition. The text now requires independence for that formula and states the conditional product rule used below for draws without replacement.}
 
 If two events are mutually exclusive (meaning that both cannot happen, for example, the probability of rolling a 7 or an 11 with a pair of standard dice), we calculate the sum of the probabilities:
 \[P(A\text{ or }B)=P(A)+P(B).\]
@@ -101,9 +104,12 @@ For the following problems, assume you are using a standard deck of cards as des
 \CompetitionProblem{3.010}{A fair coin is flipped three times, and each flip comes up heads. What is the probability that the next flip will also be heads?}
 \CompetitionProblem{3.110}{You roll a pair of dice; one red and the other green. What is the probability of rolling a five on the red die and an even number on the green die?}
 \CompetitionProblem{3.210}{For a lottery drawing, a set of balls numbered 1 through 9 is placed in each of three bins. One ball is selected from each bin. What is the probability that all three digits drawn will be odd?}
-\CompetitionProblem{3.310}{For a randomly selected phone number, what is the probability that the last three digits are all the same?}
+\CompetitionProblem{3.310}{Suppose the last three digits of a randomly selected phone number are independent, each uniformly distributed from 0 through 9. What is the probability that all three digits are the same?}
+\CompetitionErratum{Editor's note: The original left the distribution of the final digits unspecified. The revised question states the independent, uniform digit model used in the answer key.}
 \CompetitionProblem{3.410}{What is the probability of rolling each of the numbers 1 through 6 in any order in six rolls of a standard die?}
 \CompetitionProblem{3.510}{A dot is added to each face of two standard dice. What is the probability of rolling an 8 with the modified pair of dice?}
-\CompetitionProblem{3.610}{For three randomly selected positive integers, what is the probability that the sum of the units digits is even?}
-\CompetitionProblem{3.710}{Six students are randomly seated in the first row of a classroom. What is the probability that from left to right they are in order from oldest to youngest?}
+\CompetitionProblem{3.610}{Three positive integers are sampled so that their units digits are independent and each uniformly distributed from 0 through 9. What is the probability that the sum of the units digits is even?}
+\CompetitionErratum{Editor's note: The original did not give a sampling distribution for the positive integers. The revised question specifies the unit-digit distribution and independence needed for the calculation.}
+\CompetitionProblem{3.710}{Six students of distinct ages are randomly seated in the first row of a classroom. What is the probability that from left to right they are in order from oldest to youngest?}
+\CompetitionErratum{Editor's note: The original allowed age ties. The added condition gives exactly one seating order from oldest to youngest.}
 \CompetitionFigureProblem{3.810}{Each spinner below is divided into four equal sectors. Each is spun once, and the product of the spins is calculated. What is the probability that the product is positive?}{\CompetitionProductSpinners}

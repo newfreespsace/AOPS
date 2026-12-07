@@ -14,6 +14,10 @@
   \begin{minipage}[c]{.28\linewidth}\centering#3\end{minipage}\par
 }
 \newcommand\CompetitionTopic[1]{\par\Needspace{4\baselineskip}\subsection*{#1}}
+\newcommand\CompetitionErratum[1]{%
+  \par\nobreak
+  {\interlinepenalty=10000\relax\noindent\textit{#1}\par}%
+}
 \newcommand\CompetitionPractice[1]{%
   \begingroup
     \renewcommand\AlgebraExercisesLabel{#1}%
