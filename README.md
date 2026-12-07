@@ -100,7 +100,7 @@ git push origin main
 ## 按需填写其他部分
 
 - 每章的 `00-introduction.tex` 和 `00-introduction-en.tex` 分别填写中英文章导言，`chapter-end.tex` 和 `chapter-end-en.tex` 分别填写中英文复习题与挑战题。章末题接续章内引导题的编号。
-- `chapters/NN/chapter.tex` 和同目录的 `chapter-en.tex` 分别管理两版的章标题和节文件。章首默认使用 TikZ 网格图，可用 `\AlgebraChapter[figures/your-banner.pdf][可选引言]{章名}` 指定图和引言。
+- `chapters/NN/chapter.tex` 和同目录的 `chapter-en.tex` 分别管理两版的章标题和节文件。章首按本册扫描件排版，见[项目规则](PROJECT_RULES.md)。原书有横幅和引言时，可按本册样式使用 `\AlgebraChapter[figures/your-banner.pdf][可选引言]{章名}` 指定。
 - 每册的 `main.tex` 集中配置书名、作者、标签语言和可选的参考资料、提示及索引。在 `problemhint` 环境里填提示后，可用 `\HintRef{提示的键}` 从题目引用它。
 
 版式依据和对照页见 [PROJECT_RULES.md](PROJECT_RULES.md)。
