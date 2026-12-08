@@ -1,0 +1,126 @@
+\CompetitionAnchor{4.2}
+% Source printed page 137, PDF page 151.
+Finding the prime factorization of a number is key to many number theory problems.
+
+\noindent\textbf{Testing to see if a number is prime:}\enspace If we want to know if 401 is prime, do we need to test to see if the following numbers are factors: 4? 7? 10? 13? 23?
+
+When we are checking to determine whether a number is prime or not, we only need to check prime factors. There is no need to check for divisibility by composite numbers like 4 and 10 because if 4 were a factor, 2 would be a factor. If 10 were a factor, 2 and 5 would both also be factors.
+
+We don't need to check all primes, only those which are at most the square root of the number we are checking. For example, when testing to determine whether or not 401 is prime, we only need to test primes up to 19. If 23 were a factor, it would have to be multiplied by a number less than 20.
+
+\noindent\textbf{To determine whether an integer $n>1$ is prime:}\par
+Check for divisibility by primes at most $\sqrt n$, starting from least to greatest.
+\CompetitionErratum{Editor's note: The original says “less than” the square root. The test must include equality, since the square of a prime would otherwise pass the test.}
+
+\noindent\textbf{Example:}\enspace Is 181 prime?\par
+
+Check in your head using divisibility rules: 2, 3, 5, and 11. Check 7 and 13 on paper if you need to. Make sure you understand why you do not need to check numbers like 4 and 17 as factors. (181 is prime.)
+
+\CompetitionPractice{Check for Understanding}
+\CompetitionProblem{4.030}{Which of the following are primes? If a number is not prime, name its prime factors: 287, 391, 503.}
+\CompetitionProblem{4.130}{The number 13 is prime, and when its digits are reversed, 31 is also prime. Besides 13 and 31, how many other 2-digit primes also satisfy this condition?}
+
+% Source printed page 138, PDF page 152.
+\CompetitionTopic{The Fundamental Theorem of Arithmetic}
+The fundamental theorem of arithmetic states that every integer greater than 1 has a unique prime factorization, apart from the order of the factors. For example, $5{,}544=2^3\cdot3^2\cdot7\cdot11$. There is no other way to factor $5{,}544$ into a product of primes.
+\CompetitionErratum{Editor's note: The original says “every positive integer.” The usual statement applies to integers greater than 1. The integer 1 corresponds to the empty product.}
+
+To find the prime factorization of a number, it is often easiest to create a factor tree. If you remember your divisibility rules this should be easy:
+
+\noindent\textbf{Examples:}\enspace Use a factor tree to find the prime factorization of each:
+\CompetitionFactorTrees
+
+\CompetitionPractice{Check for Understanding}
+\CompetitionProblem{4.530}{Write the prime factorization of each number below using exponents and placing the prime factors in order from least to greatest. \[440\qquad432\qquad209\]}
+\CompetitionProblem{4.630}{Write the prime factorization of each number below. These three numbers all have something in common. Can you tell what it is? \[441\qquad256\qquad576\]}
+
+With practice, you will no longer need to construct a factor tree to find the prime factorization of most numbers. Try writing the factors down as you do the division in your head.
+
+% Source printed page 139, PDF page 153.
+\CompetitionTopic{Perfect Squares}
+441, 256, and 576 (from the previous practice problem 4.630) are all perfect squares. If a number is a perfect square, each of the prime factors will have an even exponent in its prime factorization.
+
+\noindent\textbf{Example:}\enspace What perfect square is represented by $3^4\cdot5^2$?\par
+\noindent\textbf{Reasoning:}\enspace $3^4\cdot5^2=(3^2\cdot5)^2=45^2$.\par
+
+\CompetitionPractice{Check for Understanding}
+\noindent What perfect squares are represented below?
+\[\textbf{4.730}\enspace5^4\qquad\textbf{4.830}\enspace2^4\cdot3^2\qquad\textbf{4.930}\enspace2^2\cdot3^6\cdot5^2\]
+
+\CompetitionTopic{Counting Factors}
+One way to count the number of \textbf{factors (divisors)} that a number has is to list them.
+
+\noindent\textbf{Examples:}\par
+\[
+\begin{array}{ccc}
+\underline{40:} & \underline{96:} & \underline{196:}\\
+1\times40 & 1\times96 & 1\times196\\
+2\times20 & 2\times48 & 2\times98\\
+4\times10 & 3\times32 & 4\times49\\
+5\times8 & 4\times24 & 7\times28\\
+ & 6\times16 & 14^2\\
+ & 8\times12 &
+\end{array}
+\]
+When you list factors, list them in pairs and go from least to greatest. There is a nice relationship between the prime factorization of a number and its number of factors (also called divisors). For example, look at the prime factorization of 40: $40=2^3\cdot5$.
+
+Every factor of 40 can be written as a product of 2's and 5's.
+\[
+\begin{array}{llll}
+1=2^0\cdot5^0 & 2=2^1\cdot5^0 & 4=2^2\cdot5^0 & 8=2^3\cdot5^0\\
+5=2^0\cdot5^1 & 10=2^1\cdot5^1 & 20=2^2\cdot5^1 & 40=2^3\cdot5^1
+\end{array}
+\]
+Note that each factor of 40 can be formed by pairing 0, 1, 2, or 3 twos with 0 or 1 five.
+
+% Source printed page 140, PDF page 154.
+\noindent\textbf{Factor Counting:}\enspace If you are only asked \emph{how many} factors a number has, there is an easy shortcut.
+
+\noindent\textbf{Example:}\enspace How many factors does 56 have?\par
+\noindent\textbf{Reasoning:}\enspace First find the prime factorization: $56=2^3\cdot7^1$. Each factor can have either 0, 1, 2, or 3 twos. Each factor can have 0 or 1 seven. This means that 56 has 4 choices for the number of twos and 2 choices for the number of sevens in each of its factors, for a total of $4\cdot2=8$ factors.\par
+
+\noindent\textbf{Example:}\enspace How many factors does $240=2^4\cdot3^1\cdot5^1$ have?\par
+\noindent\textbf{Reasoning:}\enspace Add 1 to each exponent in the prime factorization and multiply: $(4+1)(1+1)(1+1)=20$ factors.\par
+
+\CompetitionPractice{Practice: Factor Counting}
+\CompetitionProblem{4.040}{How many factors (divisors) does each number have? \[\begin{array}{ll}72=2^3\cdot3^2&180=2^2\cdot3^2\cdot5^1\\210=2^1\cdot3^1\cdot5^1\cdot7^1&112=2^4\cdot7^1\end{array}\]}
+\CompetitionProblem{4.140}{What is the smallest positive integer that has exactly 6 factors?}
+\CompetitionProblem{4.240}{What is the smallest positive integer that has exactly 10 factors?}
+\CompetitionProblem{4.340}{How many positive integers are less than 100 and have an odd number of factors?}
+\CompetitionProblem{4.440}{If $a$ and $b$ represent distinct positive integers which have exactly 3 factors each, how many different products $ab$ are less than $1{,}000$?}
+\CompetitionProblem{4.540}{What is the prime factorization of the smallest positive integer that has exactly 31 factors?}
+\CompetitionProblem{4.640}{Find all five 2-digit positive integers which have exactly 12 factors.}
+
+% Source printed page 141, PDF page 155.
+\CompetitionTopic{Trickier Factor Counting: Odds, Evens, and Squares}
+
+\noindent\textbf{Example:}\enspace How many odd numbers are factors of 240?\par
+\noindent\textbf{Reasoning:}\enspace We will begin by looking at the prime factorization of 240:\par
+\[240=2^4\cdot3^1\cdot5^1.\]
+Any number multiplied by 2 is even, so the odd factors are the ones that have no 2's in their prime factorization. We can only use the 3's and 5's as factors for a total of $2\cdot2=4$ factors: 1, 3, 5, and 15.
+
+\noindent\textbf{Example:}\enspace How many even numbers are factors of 240?\par
+\noindent\textbf{Reasoning:}\enspace This is a case where complementary counting makes the most sense. Count the total number of factors (20) and subtract the number of odd factors (4) from above for a total of 16 even factors. This is much easier than counting all of the factors that include a two.\par
+
+\noindent\textbf{Example:}\enspace How many perfect squares are factors of 360?\par
+\noindent\textbf{Reasoning:}\enspace Again, look at the prime factorization:\par
+\[360=2^3\cdot3^2\cdot5^1.\]
+We need to find factors that include only even powers of 2, 3, and 5: $2^0$ or $2^2$ and $3^0$ or $3^2$. $5^1$ cannot be part of the prime factorization of a perfect square. This gives us $2\cdot2=4$ perfect square factors:
+\[2^0=1,\qquad 2^2=4,\qquad 3^2=9,\qquad 2^2\cdot3^2=36.\]
+Notice that this is simply a matter of multiplying the number of choices for 2's and 3's in the prime factorization of a perfect square factor. Do not forget to include 1 when counting perfect squares.
+
+% Source printed page 142, PDF page 156.
+\CompetitionPractice{Practice: Factors}
+\CompetitionProblem{4.050}{How many of the factors of 480 are even?}
+\CompetitionProblem{4.150}{How many of the factors of 900 are odd?}
+\CompetitionProblem{4.250}{How many of the factors of 440 are even?}
+\CompetitionProblem{4.350}{How many of the factors of $1{,}296$ are perfect squares?}
+\CompetitionProblem{4.450}{If a number $n$ has exactly 7 factors, how many factors does $n^2$ have?}
+\CompetitionProblem{4.550}{How many 3-digit integers have exactly 3 factors?}
+\CompetitionProblem{4.650}{The number $n$ is a multiple of 7 and has 5 factors. How many factors does $3n$ have?}
+\CompetitionProblem{4.750}{The number $p$ is a multiple of 6 and has 9 factors. How many factors does $10p$ have?}
+\CompetitionProblem{4.850}{How many perfect squares less than 400 have more than three factors?}
+\CompetitionProblem{4.950}{What is the smallest positive integer that has exactly 18 factors?}
+\CompetitionProblem{4.060}{What is the smallest positive integer that has exactly 16 factors and is not divisible by 6?}
+\CompetitionProblem{4.160}{What is the least positive \emph{odd} integer that has exactly 12 factors?}
+\CompetitionProblem{4.260}{Distinct positive integers $a$ and $b$ have 5 and 6 factors respectively. What is the smallest possible product $ab$ if $a$ and $b$ are relatively prime? (Being relatively prime means that they do not have any factors in common other than 1.)}

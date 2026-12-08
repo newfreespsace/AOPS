@@ -1,0 +1,147 @@
+\CompetitionAnchor{4.1}
+% 原书印刷第 130 页，PDF 第 144 页。
+\textbf{质数}是大于 1 的整数，它的正因数只有 1 和它本身。大于 1 且有两个以上正因数的整数是合数。要找出 1 到 100 之间的所有质数，请完成下面的练习。
+
+\CompetitionErratum{译者注：原书将质数定义为「因数只有 1 和它本身的非负整数」。现明确排除 1，与筛法的第 1 步一致。}
+
+\textbf{埃拉托斯特尼筛法}是一种寻找质数的古老算法。我们用筛法找出小于 100 的所有质数。
+
+仿照下图画一个表格，或者把图复制下来，再按以下步骤操作。
+
+\begin{enumerate}[label=\textbf{\arabic*:},leftmargin=*]
+\item 把 1 所在的格子\textbf{全部涂黑}。1 既不是质数，也不是合数。
+\item 从 4 开始，用斜线 \texttt{\textbackslash} 划去 2 的所有倍数。2 是第一个质数。
+\item 从 6 开始，用斜线 \texttt{/} 划去 3 的所有倍数。3 是质数。
+\item 4 的所有倍数都是 2 的倍数，所以第 2 步已经划去它们。
+\item 从 10 开始，在 5 的所有倍数上\textbf{画方框}。5 是质数。
+\item 6 的倍数应该已经在第 2、3 步画上了叉。
+\item 从 14 开始，把 7 的所有倍数\textbf{圈起来}。7 是质数。
+\item 8 的倍数在第 2 步已经划去。
+\item 9 的倍数在第 3 步已经划去。
+\item 10 的倍数在第 2、5 步已经标过。
+\end{enumerate}
+\CompetitionErratum{译者注：原书把两条斜线 \texttt{\textbackslash} 和 \texttt{/} 的英文名称写反了。这里沿用图中应画的符号。}
+
+所有剩下的数都是质数。
+
+你在 1 到 100 之间找到了多少个质数？
+
+最小的 50 个质数列在原书附录中（原书 PDF 第 378 页）。
+
+% 原书印刷第 131 页，PDF 第 145 页。
+\Needspace{15cm}
+\CompetitionTopic{埃拉托斯特尼筛法}
+\CompetitionSieve
+\noindent\textit{小于 100 的质数：}\\
+$2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97$。
+
+% 原书印刷第 132 页，PDF 第 146 页。
+\CompetitionTopic{整除判别法}
+判断一个数能否被 2、3、4、5、6、8、9 或 10 整除，有一些简单的技巧。
+
+\noindent\textbf{一个数能被下列各数整除的判别方法：}\par
+\begin{enumerate}[label=\textbf{\arabic*:},start=2,leftmargin=*,nosep]
+\item 这个数是偶数。
+\item 各位数字之和能被 3 整除。
+\item 末两位数字组成的数能被 4 整除。
+\item 个位数字是 5 或 0。
+\item 这个数\emph{既}能被 2 整除\emph{又}能被 3 整除（即它是 3 的偶数倍）。
+\item 对于 7，没有特别好用的技巧，直接做除法即可。
+\item 末三位数字组成的数能被 8 整除。
+\item 各位数字之和能被 9 整除。
+\item 个位数字是 0。
+\item 我们将在第 \CompetitionPage{eleven-rule} 页学到这个判别法。它稍复杂一些。
+\end{enumerate}
+
+上面的大多数整除判别法都可以在网上查到证明，我鼓励你去找一找。
+
+4 和 8 的整除判别法值得再解释一下。
+
+\textbf{4} 能整除 100，因此也能整除 $87{,}300$ 和 $65{,}498{,}200$ 这样的大数。这样就容易明白，判断一个数能否被 4 整除，只要看末两位。
+
+\textbf{8} 能整除 $1{,}000$。道理和 4 一样，判断一个数能否被 8 整除，只要看末三位。实际上，8 还能整除 200，所以有时可以再简化。比如，要判断 $98{,}656$ 能否被 8 整除，很容易看出 $98{,}600$ 能被 8 整除。因此，如果百位数字是偶数，只要看末两位。
+
+\CompetitionPractice{检查理解}
+\CompetitionProblem{4.100}{下列哪些数是 $3{,}435{,}864$ 的因数？
+\[2\quad3\quad4\quad5\quad6\quad8\quad9\quad10\]}
+\CompetitionProblem{4.200}{下列哪些数是 $123{,}456{,}780$ 的因数？
+\[2\quad3\quad4\quad5\quad6\quad8\quad9\quad10\]}
+
+% 原书印刷第 133 页，PDF 第 147 页。
+\CompetitionTopic{较难的整除问题}
+\noindent\textbf{例：}\enspace 能同时被 2、3、4、5、6、8、9 和 10 整除的最小四位数是多少？\par
+\noindent\textbf{分析：}\enspace 这个数的个位必须是 0。要使数尽量小，先试首位为 1。各位数字之和必须是 9 的倍数，最小可能值为 9，此时末三位数字之和必须为 8。$1{,}080$ 是能同时被 2、3、4、5、6、8、9 和 10 整除的最小四位整数。\par
+\CompetitionErratum{译者注：原书说各位数字之和必须为 9。实际只要求是 9 的倍数。各位数字之和为 9 的最小候选数 $1{,}080$ 符合条件，而比它小且末位为 0 的四位数，各位数字之和只能是 1 至 8。}
+
+\noindent\textbf{另解：}\enspace 考察所求数的质因数分解。要能被 2 整除，需要一个因数 2（$2$）。要能被 3 整除，需要一个因数 3（$2\cdot3$）。要能被 4 整除，再添一个 2（$2^2\cdot3$）。要能被 5 整除，再添一个 5（$2^2\cdot3\cdot5$）。这个数已经能被 6 整除。要能被 8 整除，还要添一个 2（$2^3\cdot3\cdot5$）。要能被 9 整除，还要添一个 3。这样得到的数能同时被 2、3、4、5、6、8、9 和 10 整除（$2^3\cdot3^2\cdot5=360$）。题目要求四位整数，所以把 360 乘 3，得到 $1{,}080$。\par
+
+\noindent\textbf{例：}\enspace 只用数字 1 和 2，能组成的同时被 3 和 8 整除的最小整数是多少？\par
+\noindent\textbf{分析：}\enspace 个位必须是 2。12 和 22 都不合要求，所以要找一个能被 8 整除的三位数。$112/8=14$，但 112 不能被 3 整除。122、212 和 222 又都不能被 8 整除。于是要找一个末三位为 112 的四位数，而且各位数字之和是 3 的倍数。唯一合要求的四位数是 $2{,}112$（各位数字之和要等于 6），所以它就是最小的。\par
+
+\noindent\textbf{先试做，再看解答：}\par
+一个数的各位数字都是 8，并且能被 9 整除。满足这个条件的最小正整数是多少？
+
+% 原书印刷第 134 页，PDF 第 148 页。
+\noindent\textbf{解答：}\par
+能被 9 整除的数，各位数字之和必须能被 9 整除。如果这个整数只由 8 组成，至少要有 9 个 8，数字之和才能被 9 整除。所以只由 8 组成且能被 9 整除的最小整数是 $888{,}888{,}888$。
+
+\CompetitionPractice{练习：整除}
+\CompetitionProblem{4.500}{一个正整数只由数字 2 和 3 组成，且两种数字至少各有一个。能同时被 2 和 3 整除的最小这样的正整数是多少？}
+\CompetitionProblem{4.600}{能\emph{同时}被 8 和 9 整除的最小五位整数是多少？}
+
+\CompetitionTopic{11 的整除判别法}
+\CompetitionTextAnchor{eleven-rule}
+一般的数学课很少讲 11 的整除判别法。
+
+\noindent\textbf{练习：}\par
+请先花一点时间，把下面几个数分别乘以 11。
+\[
+\begin{array}{r}504\\ \times 11\\\hline\end{array}
+\qquad
+\begin{array}{r}1723\\ \times 11\\\hline\end{array}
+\qquad
+\begin{array}{r}ABCD\\ \times 11\\\hline\end{array}
+\]
+你应该能从各位数字中发现一些规律。在最后一个例子中，进位前各数位上的和如下。
+\CompetitionElevenPlaceValues{万位}{千位}{百位}{十位}{个位}
+每隔一位取一项相加，得到的两个和相等。
+\[A+(B+C)+D\quad\text{和}\quad(A+B)+(C+D).\]
+\CompetitionErratum{译者注：原书把图中的各项称为乘积的各位数字。由于 $A+B$ 等和可能大于 9，图中列出的是进位前各数位上的和。}
+
+证明 11 的整除判别法（以及许多其他判别法）要用到模运算，本章稍后将介绍它（见第 \CompetitionPage{mod-divisibility} 页）。
+
+% 原书印刷第 135 页，PDF 第 149 页。
+\noindent\textbf{怎样判断一个数能否被 11 整除：}\par
+将各位数字隔位分成两组，分别求和，再求这两个和的差。如果差是 0 或能被 11 整除，原数就能被 11 整除。
+
+\noindent\textbf{例：}\enspace 不用计算器，判断下列各数能否被 11 整除。
+\[\textbf{1.}\ 495\qquad\textbf{2.}\ 9{,}835\qquad\textbf{3.}\ 14{,}806\qquad\textbf{4.}\ 918{,}291.\]
+\noindent\textbf{分析：}\par
+\noindent 495 能被 11 整除，因为 $(4+5)-9=0$。\par
+\noindent $9{,}835$ 不能被 11 整除，因为 $(9+3)-(8+5)=-1$。\par
+\noindent $14{,}806$ 能被 11 整除，因为 $(1+8+6)-(4+0)=11$。\par
+\noindent $918{,}291$ 能被 11 整除，因为 $(9+8+9)-(1+2+1)=22$。\par
+
+\CompetitionPractice{练习：被 11 整除}
+\CompetitionProblem{4.010}{下列哪些数能被 11 整除？
+\[3{,}951\qquad907{,}654\qquad14{,}256\]}
+\CompetitionProblem{4.110}{在 $89{,}\underline{\phantom{0}}43$ 的空格中填入哪个数字，能使这个数被 11 整除？}
+\CompetitionProblem{4.210}{哪个五位数是 11 的倍数，而且各位数字都是 2 或 3？}
+\CompetitionProblem{4.310}{11 的最大的五位数倍数是多少？}
+\CompetitionProblem{4.410}{11 的三位数倍数中，个位数字为 2 的有多少个？}
+\CompetitionProblem{4.510}{求 $1{,}234{,}567$ 除以 11 的余数。}
+\CompetitionProblem{4.610}{求大于 $90{,}000$ 且能被 11 整除的最小正整数。}
+
+% 原书印刷第 136 页，PDF 第 150 页。
+\CompetitionPractice{练习：整除与质数}
+\CompetitionProblem{4.020}{在 $45{,}2\underline{\phantom{0}}8$ 的空格中填入哪个数字，能使这个数同时被 3 和 8 整除？}
+\CompetitionProblem{4.120}{小于 $1{,}000$ 且各位数字都是 2 或 4 的 3 的正倍数有多少个？}
+\CompetitionProblem{4.220}{$360$ 能同时被 8 和 9 整除。小于 360 且同样能被 8 和 9 整除的正整数有多少个？}
+\CompetitionProblem{4.320}{只用数字 1、2、3，且每种数字至少用一次，能组成的同时被 8 和 9 整除的最小整数是多少？}
+\CompetitionProblem{4.420}{只用数字 2 组成一个能同时被 9 和 11 整除的整数，需要用\emph{多少个} 2？}
+\CompetitionErratum{译者注：书末答案给出最少需要的个数 18。实际上，任取 18 的一个正倍数作为数字个数都可以。}
+\CompetitionProblem{4.520}{数字 1、2、3、4 各用一次，组成所有能被 8 整除的四位数。求这些数的和。}
+\CompetitionProblem{4.620}{在数 $ABC$ 中，不同字母代表\emph{不同}的数字。若 $ABC$、$CAB$、$BCA$ 都能被 6 和 9 整除，求 $ABC+CAB+BCA$。}
+\CompetitionProblem{4.720}{把 0 至 9 各用一次组成十位整数。求其中能同时被 8、9、10 和 11 整除的最大数。}
+\CompetitionProblem{4.820}{$456{,}564{,}465{,}645$ 除以 6 的余数是多少？}
+\CompetitionProblem{4.920}{用两个 5 和两个 6，可以组成四个能被 11 整除的四位数。这四个数的和是多少？}

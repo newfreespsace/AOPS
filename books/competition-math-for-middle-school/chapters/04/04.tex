@@ -1,0 +1,117 @@
+\CompetitionAnchor{4.4}
+% 原书印刷第 155 页，PDF 第 169 页。
+我们有十根手指和十个脚趾，这大概是我们的记数系统采用十个数字的原因。
+
+在这种使用十个数字的记数系统里：
+\begin{itemize}[nosep,leftmargin=*]
+\item 小数点左边第一位是\emph{个位}（$10^0$）。
+\item 第二位是\emph{十位}（$10^1$）。
+\item 第三位是\emph{百位}（$10^2$）。
+\item 依此类推。
+\end{itemize}
+在十进制里，
+\[352=3(10^2)+5(10^1)+2(10^0)=300+50+2.\]
+
+\noindent\textbf{例：}\enspace 假设我们生来有六根手指和六个脚趾，便用六个数字来记数。那么，我们记出来的数会是什么样子？\par
+\begin{enumerate}[nosep,leftmargin=*]
+\item 我们会用多少个数字？其中最大的数字是什么？
+\item 三位数的三个数位分别表示什么？
+\item 试着把 12 写成六进制，再试试 37。
+\end{enumerate}
+
+\noindent\textbf{分析：}\par
+\begin{enumerate}[leftmargin=*]
+\item 我们有十根手指和十个脚趾，就用了十个数字（0 至 9）。如果人类有六根手指和六个脚趾，大概就会用六个数字（0 至 5）。
+\item 三个数位所对应的位值会是 1、6、36，取代个位、十位、百位所对应的 1、10、100。
+\item 用六进制表示十二，要在位值为 6 的一位写 2。两个 6 等于 12，所以十二在六进制里写成「20」。要表示 37，就要在位值为 36 的一位写 1、位值为 6 的一位写 0、位值为 1 的一位写 1。因此，十进制里的 37，在六进制里写成 101。
+\end{enumerate}
+
+% 原书印刷第 156 页，PDF 第 170 页。
+\CompetitionTopic{不同进位制的记法}
+用下标注明一个数采用的进位制。例如，$123_4$ 表示「四进制的 123」，也就是 $1(4^2)+2(4^1)+3(4^0)$。$123_4$ 等于 $27_{10}$。
+
+没有下标时，默认采用十进制。
+
+\noindent\textbf{例：}\enspace $415_6$ 对应哪个十进制整数？\par
+\noindent\textbf{分析：}\enspace 换算时，最方便的想法是把十进制的位值 1、10、100、1000 等换成六进制的位值 1、6、36 等。\par
+$415_6$ 表示 $4(36)+1(6)+5(1)=144+6+5=155$。
+
+\CompetitionPractice{练习：不同的进位制}
+\CompetitionProblem{4.071}{怎样把 $5\cdot8^6+2\cdot8^2$ 写成八进制数？}
+\CompetitionProblem{4.171}{二进制数 $10{,}000_2$ 中，1 所在数位的位值是多少？}
+\CompetitionProblem{4.271}{把下列各数化为十进制。\[\textbf{a.}\ 215_6\qquad\textbf{b.}\ 101_2\qquad\textbf{c.}\ 777_8.\]}
+\CompetitionProblem{4.371}{能表示为三位六进制数的最大十进制数是多少？}
+\CompetitionProblem{4.471}{用三进制表示 $242_{10}$，需要几位数字？}
+\CompetitionProblem{4.571}{把 $222_8$ 化为四进制数。}
+\CompetitionProblem{4.671}{怎样把 $9^6$ 写成三进制数？}
+\CompetitionProblem{4.771}{把 $0.24_5$ 写成十进制小数，结果是什么？}
+
+% 原书印刷第 157 页，PDF 第 171 页。
+\CompetitionTopic{不同进位制下的基本运算}
+学习其他进位制有一个好处，它能帮助我们理解十进制中一些习以为常的运算。
+
+\noindent\textbf{例：}\enspace 完成下面的练习，找出把一个五进制数乘以 5 的简便方法。\par
+\begin{enumerate}[label=\textbf{\alph*.},leftmargin=*,nosep]
+\item 把 14 和 70 化为五进制数。
+\item 把 21 和 105 化为五进制数。
+\item 你发现了什么？
+\item 用五进制计算 $10_5\cdot43_5$。
+\item 同样的方法对任意进位制都管用吗？
+\item 试算 $100_6\cdot13_6$。
+\end{enumerate}
+
+在十进制里，一个非负整数乘以 10，只须在末尾添上一个 0。这个道理适用于任意大于 1 的整数底数。五进制非负整数乘以 5，只须在末尾添上一个 0。乘以 25（$100_5$）就添两个 0，乘以 125（$1000_5$）就添三个 0，依此类推。
+\CompetitionErratum{译者注：原书说「任意正整数底数」，并用「加上一个 0」来描述。这里明确底数至少为 2，并说明在非负整数的数码末尾添 0。}
+
+\noindent\textbf{例：}\enspace 完成下面的练习，找出不同进位制下做加法的简便方法。\par
+\begin{enumerate}[label=\textbf{\alph*.},leftmargin=*]
+\item 把 $112_6$ 和 $23_6$ 化为十进制数，再相加。
+\item 把和化回六进制。
+\item 计算：$\begin{array}{r}112_6\\+\,23_6\\\hline\end{array}$
+\item 计算：$\begin{array}{r}145_6\\+\,42_6\\\hline\end{array}$。这道题难在哪里？
+\end{enumerate}
+不同进位制的\textbf{加法算法}都是一样的。上例中要记住，六进制没有「7」这个数字。7 在六进制写作 11，所以本位写 1，向前一位进 1。
+\[
+\begin{array}{r}
+\overset{\scriptscriptstyle 11\phantom{0}}{145}{}_6\\
++\,42_6\\\hline
+231_6
+\end{array}
+\]
+
+% 原书印刷第 158 页，PDF 第 172 页。
+\noindent\textbf{例：}\enspace 完成下面的练习，找出不同进位制下做减法的简便方法。\par
+\begin{enumerate}[label=\textbf{\alph*.},leftmargin=*]
+\item 把 $154_6$ 和 $23_6$ 化为十进制数，再相减。
+\item 把差化回六进制。
+\item 计算：$\begin{array}{r}154_6\\-\,23_6\\\hline\end{array}$
+\item 计算：$\begin{array}{r}212_6\\-\,34_6\\\hline\end{array}$。这道题难在哪里？
+\end{enumerate}
+\CompetitionErratum{译者注：原书第三个小问也标为 d。现按 a 至 d 依次编号。}
+
+不同进位制的\textbf{减法算法}也一样。上例中，要记住从前一位借来一个单位后，本位增加的是 6。和十进制一样，减法可以用加法来验算。
+\[
+\begin{array}{r}
+\overset{\scriptscriptstyle 168}{\cancel{212}}{}_6\\
+-\,34_6\\\hline
+134_6
+\end{array}
+\qquad
+\begin{array}{r}
+\multicolumn{1}{l}{\text{用加法验算：}}\\
+\overset{\scriptscriptstyle 11\phantom{0}}{134}{}_6\\
++\,34_6\\\hline
+212_6
+\end{array}
+\]
+注意，我在退位的时候偷了个小懒，直接写了 8，省去了把它写成 $12_6$ 的步骤。
+
+\Needspace{6\baselineskip}
+\CompetitionPractice{练习：不同的进位制}
+用算式所用的进位制写出答案。
+\CompetitionTwoProblems{\CompetitionProblem{4.081}{$25_8\cdot10_8$}}{\CompetitionProblem{4.181}{$436_8\cdot1{,}000_8$}}
+\CompetitionTwoProblems{\CompetitionProblem{4.281}{$333_8+333_8$}}{\CompetitionProblem{4.381}{$333_6+333_6$}}
+\CompetitionTwoProblems{\CompetitionProblem{4.481}{$333_4+333_4$}}{\CompetitionProblem{4.581}{$567_8-456_8$}}
+\CompetitionTwoProblems{\CompetitionProblem{4.681}{$213_6-144_6$}}{\CompetitionProblem{4.781}{$100_6(113_6-45_6)$}}
+\CompetitionProblem{4.881}{$10000_2-1011_2$（试着直接用二进制计算）。}
+\CompetitionProblem{4.981}{计算 $444_9-11111_3$，用九进制写出答案。}

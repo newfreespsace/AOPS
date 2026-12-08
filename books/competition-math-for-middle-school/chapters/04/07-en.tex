@@ -1,0 +1,105 @@
+\CompetitionAnchor{4.7}
+% Source printed page 167, PDF page 181.
+We have already learned to use the concepts behind modular arithmetic to solve several types of problems.
+
+\Needspace{7\baselineskip}
+\noindent\textbf{Example:}\enspace What is the units digit of $468^{357}$?\par
+\noindent\textbf{Reasoning:}\par
+The units digit repeats in blocks of 4 ($8,4,2,6$). Any number ending in 8 which is raised to the 4th, 8th, 12th, 16th, 20th, \ldots, 352nd, and 356th power will always end in the same digit (6).
+
+Since $468^{356}$ ends in a 6, then $468^{357}$ must end in an 8, which is the next digit in the repeating pattern.
+
+\noindent\textbf{Example:}\enspace In the decimal expansion of two-sevenths, what is the hundredth digit to the right of the decimal point?\par
+\noindent\textbf{Reasoning:}\enspace The decimal repeats in blocks of six. The 6th, 12th, 18th, 24th, 30th, \ldots, 90th, and 96th digits are all the same.\par
+
+Since two-sevenths is just $0.\overline{285714}$, we can see that if the 96th digit is a 4, the hundredth digit must be a 7 (four decimal places later).
+
+\noindent\textbf{Example:}\enspace It is currently 5 o'clock. What time will it be $1{,}000$ hours from now?\par
+\noindent\textbf{Reasoning:}\enspace The pattern repeats every 12 hours. You know that in 12 hours it will be 5 o'clock. In 24, 36, 48, 60, \ldots, 984, and 996 hours it will be 5 o'clock again. Therefore, in $1{,}000$ hours it will be 4 hours later or 9 o'clock. All we needed was the remainder of $1{,}000$ divided by 12. Asking for the time $1{,}000$ hours from now is equivalent to asking for the time 4 hours from now.\par
+
+% Source printed page 168, PDF page 182.
+\CompetitionTopic{Modular Arithmetic}
+What we have been doing in problems like these is called \textbf{modular arithmetic}, and revolves around the use of remainders.
+
+The \textbf{modulus} is the positive integer used as the divisor (abbreviated mod). In the examples above it is the length of the repeating block. Two numbers are considered \textbf{congruent} if they leave the same remainder when divided by the modulus.
+\CompetitionErratum{Editor's note: The original defines the modulus by the length of the repeating block. That is its role in the preceding examples. In the congruence definition, the modulus is the positive divisor.}
+
+\noindent\textbf{Notation:}\enspace 13 is congruent to 1 modulo 12 (because both 1 and 13 leave a remainder of 1 when divided by 12). The notation looks like this: $13\equiv1\pmod{12}$. For modulus 12, only the numbers 0 through 11 are needed as remainders, because $12\equiv0\pmod{12}$.
+
+The symbol $\equiv$ means “is congruent to,” not “is equal to,” because the numbers $-12,0,12,24,36$, etc. are all congruent when we use modulus 12. Two numbers $a$ and $b$ are congruent modulo $m$ if their difference $(a-b)$ is divisible by $m$.
+
+\noindent\textbf{Example:}\enspace What are the five smallest positive integers greater than 5 which are congruent to 3 modulo 5?\par
+\noindent\textbf{Reasoning:}\enspace All we need to do is add multiples of 5 to the smallest integer greater than 5 which is congruent to 3 modulo 5: 8, 13, 18, 23, and 28 are all congruent to $3\pmod 5$. We can see that the remainder of each of the numbers above when divided by 5 is 3.\par
+
+Consider the clock problem from the previous page. On a standard clock, the time will be the same every 12 hours. This means that in $1{,}000$ hours, the time will be the same as it is in 4 hours, or $58{,}732$ hours. Each leaves a remainder of 4 when divided by 12:
+\[58{,}732\equiv1{,}000\equiv4\pmod{12}.\]
+
+% Source printed page 169, PDF page 183.
+\CompetitionPractice{Check for Understanding}
+Find the remainder of each modulo 12:
+\[\textbf{1.}\ 100\qquad \textbf{2.}\ 1{,}100\qquad \textbf{3.}\ 3{,}300.\]
+
+There are a few properties in modular arithmetic which can make solving problems easier. Hopefully you found that $100\equiv4\pmod{12}$, meaning 100 leaves a remainder of 4 when divided by 12. We can use this to solve for $1{,}100$ modulo 12. $1{,}100$ is just 11 hundreds, so there will be 11 remainders of 4, adding up to 44. Of course, we cannot have a remainder of 44 when dividing by 12. Dividing out the remaining 12's leaves a remainder of 8.
+
+We can see that $3{,}300$ is just $3(1{,}100)$ and creates three remainders of 8, or 24. If $1{,}100\equiv8\pmod{12}$, then
+\[3(1{,}100)\equiv3\cdot8=24\equiv0\pmod{12}.\]
+
+\noindent\textbf{Two important general formulas:}\par
+For $a\equiv x\pmod N$ and $b\equiv y\pmod N$, $a+b\equiv x+y\pmod N$.
+
+For $a\equiv x\pmod N$ and $b\equiv y\pmod N$, $ab\equiv xy\pmod N$.
+
+\noindent\textbf{Example:}\enspace Every 12 hours, Parker's standard clock advances 19 hours. If Parker's clock is correct at 6 a.m. on the morning of June 1st, what time will his clock read at 6 a.m. on the morning of July 1st?\par
+\noindent\textbf{Reasoning:}\enspace There are 30 days in June, for a total of 60 twelve-hour periods. $19\equiv7\pmod{12}$ and $60\equiv0\pmod{12}$. We can see then that\par
+\[19\cdot60\equiv7\cdot0=0\pmod{12}.\]
+At the beginning of July, Parker's clock will be correct and will read 6 o'clock again.
+
+\noindent\textbf{In a 31-day month:}\enspace The math looks like this: $19\equiv7\pmod{12}$ and $62\equiv2\pmod{12}$, which gives us:
+\[19\cdot62\equiv7\cdot2=14\equiv2\pmod{12}.\]
+Parker's clock would be two hours fast on the dial, reading 8 o'clock.
+
+% Source printed page 170, PDF page 184.
+\CompetitionTopic{Modular Arithmetic Applications}
+Modular arithmetic helps explain some of the complex patterns we find in more difficult problems.
+
+\Needspace{7\baselineskip}
+\noindent\textbf{Example:}\enspace What is the remainder when $3^1+3^3+3^5+\cdots+3^{29}$ is divided by 8?\par
+\noindent\textbf{Reasoning:}\enspace We will look at some remainders using mod 8:\par
+\begin{align*}
+3^1&\equiv3\pmod 8\\
+3^2&=3\cdot3=9\equiv1\pmod 8\\
+3^3&=3\cdot3^2\equiv3\cdot1=3\pmod 8\\
+3^5&=3^2\cdot3^3\equiv1\cdot3=3\pmod 8.
+\end{align*}
+We can continue in this way to show that every odd power of 3 is congruent to $3\pmod 8$. Adding the first 15 odd powers of 3 gives us:
+\[3^1+3^3+3^5+\cdots+3^{29}\equiv3\cdot15\equiv5\pmod 8.\]
+The remainder is therefore 5.
+
+\Needspace{9\baselineskip}
+\CompetitionTextAnchor{mod-divisibility}
+\noindent\textbf{Example:}\enspace Prove the divisibility rule for 11 (p.~\CompetitionPage{eleven-rule}).\par
+\noindent\textbf{Reasoning:}\enspace Look at the first few place values modulo 11:\par
+\begin{align*}
+10^0&=1\equiv1\pmod{11}\\
+10^1&=10\equiv-1\pmod{11}\\
+10^2&=100\equiv1\pmod{11}\\
+10^3&=10^1\cdot10^2\equiv(-1)\cdot1=-1\pmod{11}.
+\end{align*}
+We can continue in this way to show that every odd power of 10 is congruent to $-1$ modulo 11, and even powers are congruent to 1 modulo 11, or $10^n\equiv(-1)^n\pmod{11}$. A number written in base 10 is divisible by 11 if and only if it is congruent to 0 modulo 11. For a decimal integer $M$ with digits $a_0$ through $a_n$ (starting at the units place), we have:
+\begin{align*}
+M&=a_0(10^0)+a_1(10^1)+\cdots+a_{n-1}(10^{n-1})+a_n(10^n)\\
+ &\equiv a_0(-1)^0+a_1(-1)^1+\cdots+a_{n-1}(-1)^{n-1}+a_n(-1)^n\pmod{11}\\
+ &\equiv a_0-a_1+a_2-a_3+a_4-a_5+\cdots+a_n(-1)^n\pmod{11}.
+\end{align*}
+Therefore, a number is divisible by 11 exactly when the sum of the even-indexed digits minus the sum of the odd-indexed digits is divisible by 11. This is a good demonstration of the power of modular arithmetic.
+\CompetitionErratum{Editor's note: The original derivation begins with a multiple of 11 and states only one direction. The displayed congruence holds for any decimal integer, proving both directions. The parity refers to the positions of the digits.}
+
+% Source printed page 171, PDF page 185.
+\CompetitionPractice{Practice: Modular Arithmetic}
+\CompetitionProblem{4.032}{What is the $1{,}896{,}253$rd digit in the decimal expansion of $\dfrac1{41}=0.\overline{02439}$?}
+\CompetitionProblem{4.132}{During her history class, Priyanka writes her name over and over again on a sheet of paper. She completes 955 letters before the paper is taken away by her teacher and she is reminded to pay attention in class. What is the last letter she writes?}
+\CompetitionProblem{4.232}{The 350 sixth graders at Ligon Middle School stand in a big circle. They count off to form groups, starting with Katy and working to the left. They count off from 1 to 8 and then repeat until everyone has a number, and students who share the same number form a group. If Meera wants to be in the same group as Katy, what is the fewest number of places to Katy's right that she should stand?}
+\CompetitionProblem{4.332}{What is the remainder when $(1+2+3+\cdots+48)^{49}$ is divided by 50?}
+\CompetitionProblem{4.432}{What is the smallest positive integer multiple of 31 that leaves a remainder of 1 when divided by 13?}
+\CompetitionProblem{4.532}{Your digital clock is broken. To set the minutes, when you push the \texttt{>} button the minute value jumps ahead by 7 minutes, and when you push \texttt{<}, the minutes value goes back by 7 minutes. The time says 6:56 and when you push \texttt{>}, the time says 6:03. From 6:03, what is the fewest number of times you can push either button to get the clock to read 6:04?}
+\CompetitionProblem{4.632}{Craig is planting rows of trees in an orchard. If he plants all of his trees in 14 equal rows there will be 1 tree leftover. Planting them in 15 equal rows leaves 2 extra trees. Given that Craig has over 200 trees, what is the fewest number of trees he could have?}

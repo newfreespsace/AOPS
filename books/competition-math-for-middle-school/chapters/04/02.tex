@@ -1,0 +1,126 @@
+\CompetitionAnchor{4.2}
+% 原书印刷第 137 页，PDF 第 151 页。
+求一个数的质因数分解，是解决许多数论问题的关键。
+
+\noindent\textbf{判断一个数是不是质数：}\enspace 要判断 401 是不是质数，下面这些数有必要逐一检验吗？4？7？10？13？23？
+
+判断一个数是不是质数时，只须检验它能否被质数整除。像 4 和 10 这样的合数无须检验，因为如果 4 是因数，2 也一定是因数。如果 10 是因数，那么 2 和 5 也都是因数。
+
+我们无须检验所有质数，只须检验不超过待检验数的平方根的质数。例如，要判断 401 是不是质数，只须检验到 19。如果 23 是因数，那么与它配对的另一个因数一定小于 20。
+
+\noindent\textbf{怎样判断大于 1 的整数 $n$ 是不是质数：}\par
+从小到大，逐个检验 $n$ 能否被不大于 $\sqrt n$ 的质数整除。
+\CompetitionErratum{译者注：原书写的是「小于」平方根。应把等于平方根的质数也列入检验，否则质数的平方会被误判为质数。}
+
+\noindent\textbf{例：}\enspace 181 是质数吗？\par
+
+先用整除判别法心算，检验 2、3、5、11。必要时再笔算检验 7 和 13。想清楚为什么无须检验 4 和 17 这样的数。（181 是质数。）
+
+\CompetitionPractice{检查理解}
+\CompetitionProblem{4.030}{下列哪些数是质数？如果一个数不是质数，请写出它的质因数。287，391，503。}
+\CompetitionProblem{4.130}{13 是质数，把它的两位数字颠倒后得到的 31 也是质数。除 13 和 31 外，还有多少个两位质数满足这个条件？}
+
+% 原书印刷第 138 页，PDF 第 152 页。
+\CompetitionTopic{算术基本定理}
+算术基本定理指出，每个大于 1 的整数都能分解成质数的乘积。若不计因数的顺序，这样的分解是唯一的。例如，$5{,}544=2^3\cdot3^2\cdot7\cdot11$。$5{,}544$ 没有别的质因数分解方式。
+\CompetitionErratum{译者注：原书写的是「每个正整数」。定理的通常表述适用于大于 1 的整数，1 对应空乘积。}
+
+求质因数分解时，画因数树通常最方便。如果你还记得整除判别法，这样做应该很容易。
+
+\noindent\textbf{例：}\enspace 用因数树对下面两个数分别作质因数分解。
+\CompetitionFactorTrees
+
+\CompetitionPractice{检查理解}
+\CompetitionProblem{4.530}{将下列各数分解质因数，用幂的形式书写，并将质因数从小到大排列。\[440\qquad432\qquad209\]}
+\CompetitionProblem{4.630}{写出下列各数的质因数分解。这三个数有一个共同点，你能看出来吗？\[441\qquad256\qquad576\]}
+
+熟练以后，分解大多数数时就无须再画因数树了。试试一边心算除法，一边把因数写下来。
+
+% 原书印刷第 139 页，PDF 第 153 页。
+\CompetitionTopic{完全平方数}
+上一道练习 4.630 里的 441、256 和 576 都是完全平方数。如果一个数是完全平方数，那么它的质因数分解中，每个质因数的指数都是偶数。
+
+\noindent\textbf{例：}\enspace $3^4\cdot5^2$ 表示哪个完全平方数？\par
+\noindent\textbf{分析：}\enspace $3^4\cdot5^2=(3^2\cdot5)^2=45^2$。\par
+
+\CompetitionPractice{检查理解}
+\noindent 下面各式分别表示哪个完全平方数？
+\[\textbf{4.730}\enspace5^4\qquad\textbf{4.830}\enspace2^4\cdot3^2\qquad\textbf{4.930}\enspace2^2\cdot3^6\cdot5^2\]
+
+\CompetitionTopic{计算因数个数}
+计算一个数的\textbf{因数（约数）}个数，一种方法是把它们列出来。
+
+\noindent\textbf{例：}\par
+\[
+\begin{array}{ccc}
+\underline{40:} & \underline{96:} & \underline{196:}\\
+1\times40 & 1\times96 & 1\times196\\
+2\times20 & 2\times48 & 2\times98\\
+4\times10 & 3\times32 & 4\times49\\
+5\times8 & 4\times24 & 7\times28\\
+ & 6\times16 & 14^2\\
+ & 8\times12 &
+\end{array}
+\]
+列举因数时，将它们两两配对，按每对中较小的因数从小到大列出。一个数的质因数分解与它的因数（也称约数）个数有一个有趣的关系。以 40 为例，它的质因数分解是 $40=2^3\cdot5$。
+
+40 的每个因数都可以写成 2 的幂与 5 的幂的乘积。
+\[
+\begin{array}{llll}
+1=2^0\cdot5^0 & 2=2^1\cdot5^0 & 4=2^2\cdot5^0 & 8=2^3\cdot5^0\\
+5=2^0\cdot5^1 & 10=2^1\cdot5^1 & 20=2^2\cdot5^1 & 40=2^3\cdot5^1
+\end{array}
+\]
+注意，40 的任一因数，都可以用 0、1、2 或 3 个 2 与 0 或 1 个 5 相乘得到。
+
+% 原书印刷第 140 页，PDF 第 154 页。
+\noindent\textbf{计算因数个数：}\enspace 如果只问一个数\emph{有多少个}因数，有一种简单的算法。
+
+\noindent\textbf{例：}\enspace 56 有多少个因数？\par
+\noindent\textbf{分析：}\enspace 先分解质因数：$56=2^3\cdot7^1$。每个因数可以有 0、1、2 或 3 个 2，也可以有 0 或 1 个 7。因数中 2 的个数有 4 种选法，7 的个数有 2 种选法，所以 56 共有 $4\cdot2=8$ 个因数。\par
+
+\noindent\textbf{例：}\enspace $240=2^4\cdot3^1\cdot5^1$ 有多少个因数？\par
+\noindent\textbf{分析：}\enspace 把质因数分解中的每个指数加 1，再相乘，得到 $(4+1)(1+1)(1+1)=20$ 个因数。\par
+
+\CompetitionPractice{练习：计算因数个数}
+\CompetitionProblem{4.040}{下列各数分别有多少个因数（约数）？\[\begin{array}{ll}72=2^3\cdot3^2&180=2^2\cdot3^2\cdot5^1\\210=2^1\cdot3^1\cdot5^1\cdot7^1&112=2^4\cdot7^1\end{array}\]}
+\CompetitionProblem{4.140}{恰有 6 个因数的最小正整数是多少？}
+\CompetitionProblem{4.240}{恰有 10 个因数的最小正整数是多少？}
+\CompetitionProblem{4.340}{小于 100 且因数个数为奇数的正整数有多少个？}
+\CompetitionProblem{4.440}{不同正整数 $a$、$b$ 各恰有 3 个因数。小于 $1{,}000$ 的不同乘积 $ab$ 有多少个？}
+\CompetitionProblem{4.540}{恰有 31 个因数的最小正整数的质因数分解是什么？}
+\CompetitionProblem{4.640}{找出恰有 12 个因数的全部五个两位正整数。}
+
+% 原书印刷第 141 页，PDF 第 155 页。
+\CompetitionTopic{较难的因数计数：奇数、偶数和完全平方数}
+
+\noindent\textbf{例：}\enspace 240 有多少个奇因数？\par
+\noindent\textbf{分析：}\enspace 先看 240 的质因数分解。\par
+\[240=2^4\cdot3^1\cdot5^1.\]
+任一整数乘 2 都是偶数，所以奇因数的质因数分解中没有 2。只用 3 和 5 作质因数，共得到 $2\cdot2=4$ 个因数，即 1、3、5 和 15。
+
+\noindent\textbf{例：}\enspace 240 有多少个偶因数？\par
+\noindent\textbf{分析：}\enspace 这时适合用补集计数。从因数总数（20）中减去刚才求得的奇因数个数（4），得到 16 个偶因数。这比直接数所有含有质因数 2 的因数容易得多。\par
+
+\noindent\textbf{例：}\enspace 360 有多少个因数是完全平方数？\par
+\noindent\textbf{分析：}\enspace 还是先看质因数分解。\par
+\[360=2^3\cdot3^2\cdot5^1.\]
+我们要找的是 2、3、5 的指数都是偶数的因数。2 可以取 $2^0$ 或 $2^2$，3 可以取 $3^0$ 或 $3^2$。$5^1$ 不可能出现在完全平方数的质因数分解中。这样得到 $2\cdot2=4$ 个完全平方数因数。
+\[2^0=1,\qquad 2^2=4,\qquad 3^2=9,\qquad 2^2\cdot3^2=36.\]
+注意，只须把完全平方数因数的质因数分解中，2 的指数的选法数与 3 的指数的选法数相乘。数完全平方数时别忘了算上 1。
+
+% 原书印刷第 142 页，PDF 第 156 页。
+\CompetitionPractice{练习：因数}
+\CompetitionProblem{4.050}{480 有多少个偶因数？}
+\CompetitionProblem{4.150}{900 有多少个奇因数？}
+\CompetitionProblem{4.250}{440 有多少个偶因数？}
+\CompetitionProblem{4.350}{$1{,}296$ 有多少个因数是完全平方数？}
+\CompetitionProblem{4.450}{如果 $n$ 恰有 7 个因数，那么 $n^2$ 有多少个因数？}
+\CompetitionProblem{4.550}{恰有 3 个因数的三位整数有多少个？}
+\CompetitionProblem{4.650}{$n$ 是 7 的倍数，有 5 个因数。$3n$ 有多少个因数？}
+\CompetitionProblem{4.750}{$p$ 是 6 的倍数，有 9 个因数。$10p$ 有多少个因数？}
+\CompetitionProblem{4.850}{小于 400 且因数多于 3 个的完全平方数有多少个？}
+\CompetitionProblem{4.950}{恰有 18 个因数的最小正整数是多少？}
+\CompetitionProblem{4.060}{恰有 16 个因数且不能被 6 整除的最小正整数是多少？}
+\CompetitionProblem{4.160}{恰有 12 个因数的最小正\emph{奇数}是多少？}
+\CompetitionProblem{4.260}{不同正整数 $a$、$b$ 分别有 5 个、6 个因数。如果 $a$、$b$ 互质，$ab$ 的最小可能值是多少？（互质指两数只有公因数 1。）}

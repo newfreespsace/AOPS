@@ -1,0 +1,123 @@
+\newcommand\CompetitionSieve{%
+  \par\begin{center}
+  \begin{tikzpicture}[x=.88cm,y=1.2cm]
+    \draw (0,0) grid (10,10);
+    \foreach \column in {0,...,9}{%
+      \foreach \digit in {1,...,10}{%
+        \pgfmathtruncatemacro{\entry}{10*\column+\digit}
+        \node[rotate=90] at (\column+.5,\digit-.5) {\entry};%
+      }%
+    }%
+  \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionElevenPlaceValues[5]{%
+  \par\begin{center}
+  \begin{tikzpicture}[x=2cm]
+    \foreach \place/\value/\caption in {0/A/{#1},1/A+B/{#2},2/B+C/{#3},3/C+D/{#4},4/D/{#5}}{%
+      \node at (\place,0) {$\value$};
+      \node[anchor=west,rotate=-57,font=\small\itshape] at (\place,-.36) {\caption};
+    }%
+  \end{tikzpicture}
+  \end{center}%
+}
+
+\newcommand\CompetitionFactorTrees{%
+  \par\begin{center}
+    \begin{tikzpicture}[x=1cm,y=.62cm,every node/.style={inner sep=1.5pt}]
+      \node (n120) at (0,0) {$120$};
+      \node[anchor=west] at (n120.east) {$=2^3\cdot3\cdot5$};
+      \node (n12) at (-.65,-1) {$12$};
+      \node (n10) at (.65,-1) {$10$};
+      \node (n4a) at (-1,-2) {$4$};
+      \node (n3) at (-.30,-2) {$3$};
+      \node (n2a) at (.30,-2) {$2$};
+      \node (n5) at (1,-2) {$5$};
+      \node (n2b) at (-1.30,-3) {$2$};
+      \node (n2c) at (-.70,-3) {$2$};
+      \draw (n12.north) -- (n120.south) -- (n10.north)
+            (n4a.north) -- (n12.south) -- (n3.north)
+            (n2a.north) -- (n10.south) -- (n5.north)
+            (n2b.north) -- (n4a.south) -- (n2c.north);
+
+      \node (n448) at (4.4,0) {$448$};
+      \node[anchor=west] at (n448.east) {$=2^6\cdot7$};
+      \node (n16) at (3.7,-1) {$16$};
+      \node (n28) at (5.1,-1) {$28$};
+      \node (n8) at (3.27,-2) {$8$};
+      \node (n2d) at (4.10,-2) {$2$};
+      \node (n2e) at (4.69,-2) {$2$};
+      \node (n14) at (5.51,-2) {$14$};
+      \node (n4b) at (2.92,-3) {$4$};
+      \node (n2f) at (3.61,-3) {$2$};
+      \node (n2g) at (5.17,-3) {$2$};
+      \node (n7) at (5.86,-3) {$7$};
+      \node (n2h) at (2.63,-4) {$2$};
+      \node (n2i) at (3.21,-4) {$2$};
+      \draw (n16.north) -- (n448.south) -- (n28.north)
+            (n8.north) -- (n16.south) -- (n2d.north)
+            (n2e.north) -- (n28.south) -- (n14.north)
+            (n4b.north) -- (n8.south) -- (n2f.north)
+            (n2g.north) -- (n14.south) -- (n7.north)
+            (n2h.north) -- (n4b.south) -- (n2i.north);
+    \end{tikzpicture}
+  \end{center}%
+}
+\newcommand\CompetitionFactorVenn[5]{%
+  \begin{tikzpicture}
+    \draw (-.72,0) ellipse[x radius=1.45cm,y radius=1cm];
+    \draw (.72,0) ellipse[x radius=1.45cm,y radius=1cm];
+    \draw (-1.83,.65) -- (-2.00,.85) node[above left,inner sep=1pt] {$#1$};
+    \draw (1.83,.65) -- (2.00,.85) node[above right,inner sep=1pt] {$#2$};
+    \node at (-1.45,0) {$#3$};
+    \node at (0,0) {$#4$};
+    \node at (1.45,0) {$#5$};
+  \end{tikzpicture}%
+}
+\newcommand\CompetitionFactorPairExample{%
+  \par\begin{center}
+    \begin{minipage}[c]{.40\linewidth}
+    \centering
+    $\begin{aligned}
+      84&=2\cdot2\cdot3\cdot7\\
+      140&=2\cdot2\cdot5\cdot7
+    \end{aligned}$
+    \end{minipage}%
+    \begin{minipage}[c]{.48\linewidth}
+    \centering\CompetitionFactorVenn{84}{140}{3}{2\cdot2\cdot7}{5}
+    \end{minipage}
+  \end{center}%
+}
+\newcommand\CompetitionFactorTripleExample[2]{%
+  \par\begin{center}
+    \begin{minipage}[c]{.40\linewidth}
+    \centering
+    $\begin{aligned}
+      36&=2\cdot2\cdot3\cdot3\\
+      48&=2\cdot2\cdot2\cdot2\cdot3\\
+      90&=2\cdot3\cdot3\cdot5
+    \end{aligned}$\par
+    \medskip #1\par #2
+    \end{minipage}%
+    \begin{minipage}[c]{.48\linewidth}
+    \centering
+    \begin{tikzpicture}[scale=1.3,rotate=180]
+      \CompetitionThreeVennCircles
+      \node at (0,-1.97) {$36$};
+      \node at (1.80,.12) {$48$};
+      \node at (-1.80,.12) {$90$};
+      \node at (.62,-.30) {$2$};
+      \node at (-.62,-.30) {$3$};
+      \node at (0,-.01) {$2\cdot3$};
+      \node at (.98,.64) {$2\cdot2$};
+      \node at (-.98,.64) {$5$};
+    \end{tikzpicture}
+    \end{minipage}
+  \end{center}%
+}
+\newcommand\CompetitionDecimalDivision[3]{%
+  \overset{\phantom{#1\,}\scriptstyle #3}{#1\,\big)\mkern-6mu\overline{\mkern4mu #2}}%
+}
+\newcommand\CompetitionParadeCar{%
+  \includegraphics[width=\linewidth]{figures/number-theory-parade-car.png}%
+}

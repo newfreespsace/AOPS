@@ -1,0 +1,221 @@
+\CompetitionAnchor{4.3}
+% Source printed page 143, PDF page 157.
+\CompetitionTopic{Product of the Factors}
+Now that you can count the number of factors of any natural number (positive integer) quickly, let's find a quick way to find the product of those factors.
+
+Begin again by making a list of all factors of 96, and 196:
+\[\begin{array}{cc}
+\underline{96:}&\underline{196:}\\
+1\times96&1\times196\\
+2\times48&2\times98\\
+3\times32&4\times49\\
+4\times24&7\times28\\
+6\times16&14^2\\
+8\times12&
+\end{array}\]
+It is easy to see that the factors come in pairs (except for perfect squares, we will discuss this in a moment).
+
+\noindent\textbf{Fill in the blanks to complete the sentences below:}\par
+\CompetitionProblem{4.070}{96 has \rule{1.5em}{.4pt} factors, which can be divided into \rule{1.5em}{.4pt} pairs, and the product of each pair is \rule{1.5em}{.4pt}. Therefore, the product of all of the \emph{pairs} is \rule{1.5em}{.4pt} to the \rule{1.5em}{.4pt} power.}
+\CompetitionProblem{4.170}{196 has \rule{1.5em}{.4pt} factors. Since each pair of factors has a product of \rule{1.5em}{.4pt}, we can replace every factor with the number \rule{1.5em}{.4pt} without changing the product. Therefore, the product of the factors of 196 is \rule{1.5em}{.4pt} to the \rule{1.5em}{.4pt} power.}
+
+If you have learned to use fractional exponents (section 1.7), the products of the factors can be written as:
+\begin{align*}
+96^{12/2}&=96^6=(2^5\cdot3)^6=2^{30}\cdot3^6,\\
+196^{9/2}&=(196^{1/2})^9=(\sqrt{196})^9=14^9=2^9\cdot7^9.
+\end{align*}
+Try to come up with a general formula before you continue.
+
+% Source printed page 144, PDF page 158.
+The \textbf{product of the factors} for a number $n$ with $x$ factors can be expressed as:
+\[n^{x/2}.\]
+
+Try not to memorize a formula without understanding it. Continue to use logical reasoning like the statements on the previous page until you understand the formula. Once you understand it, there is no need to memorize.
+
+\noindent\textbf{Example:}\enspace Find the product of the factors of 40, then 225.\par
+\noindent\textbf{Reasoning:}\enspace 40 is not a perfect square. Its prime factorization is $2^3\cdot5$, so 40 has 8 factors. The product of each pair of factors is 40, so the product of the four pairs is $40^4$, which equals $(2^3\cdot5)^4=2^{12}\cdot5^4$.\par
+
+225 is a perfect square. Its prime factorization is $3^2\cdot5^2$, so it has 9 factors. Think of each of these factors as the square root of 225 (15) so the product of the factors of 225 is $15^9$, which equals $3^9\cdot5^9$.
+
+\CompetitionPractice{Practice: Product of the Factors}
+\CompetitionProblem{4.080}{Write the prime factorization of the product of the factors of 45.}
+\CompetitionProblem{4.180}{A number $a$ has $2b$ factors. What is the product of the factors of $a$ in terms of $a$ and $b$?}
+\CompetitionProblem{4.280}{The product of the factors of 30 is equal to $2^x\cdot3^x\cdot5^x$. Find $x$.}
+\CompetitionProblem{4.380}{The product of what number's factors can be expressed as $3^3$?}
+\CompetitionProblem{4.480}{The product of the factors of 54 is divided by the product of the factors of 36. Write the result as a common fraction in simplest form.}
+
+% Source printed page 145, PDF page 159.
+\CompetitionTopic{Sum of the Factors}
+One of my favorite number theory tricks involves finding the sum of the factors of a number. The explanation requires that you understand the distributive property. If you do not already understand distribution, I suggest you read the unit on distribution (section 1.5) in the Algebra chapter of this book.
+
+\noindent\textbf{Example:}\enspace What is the sum of the factors of 20? (This one is easy to check by listing them all out.)\par
+\noindent\textbf{Reasoning:}\enspace First, as usual, we need the prime factorization:\par
+\[20=2^2\cdot5.\]
+Take a look at what happens when we distribute the sum of the powers of 2 to the sum of the powers of 5:
+\begin{align*}
+(2^0+2^1+2^2)(5^0+5^1)&=(1+2+4)(1+5)\\
+&=1(1+5)+2(1+5)+4(1+5)\\
+&=1+5+2+10+4+20=42.
+\end{align*}
+Distribution gives us every factor! Of course, we don't need to distribute to find the sum of the factors. Skip the distribution:
+\[(1+2+4)(1+5)=(7)(6)=42.\]
+This is much more important with bigger numbers.
+
+\noindent\textbf{Examples:}\enspace Find the sum of the factors of each.
+\[\textbf{1.}\ 108=2^2\cdot3^3\qquad
+\textbf{2.}\ 378=2\cdot3^3\cdot7\qquad
+\textbf{3.}\ 408=2^3\cdot3\cdot17.\]
+\begin{align*}
+108:\quad &(1+2+4)(1+3+9+27)=(7)(40)=280\\
+378:\quad &(1+2)(1+3+9+27)(1+7)=(3)(40)(8)=960\\
+408:\quad &(1+2+4+8)(1+3)(1+17)=1{,}080.
+\end{align*}
+
+% Source printed page 146, PDF page 160.
+\CompetitionPractice{Practice: Sum of the Factors}
+\CompetitionProblem{4.090}{Find the sum of the factors for each: 50, 405, and 210.}
+\CompetitionProblem{4.190}{Which single-digit integer has a greater factor sum: 6, 8, or 9?}
+\CompetitionProblem{4.290}{Find the sum of the factors of each number below and look for a pattern to determine the sum of the factors of $2^{30}$. \[\textbf{a.}\ 64\qquad\textbf{b.}\ 128\qquad\textbf{c.}\ 256\qquad\textbf{d.}\ 2^{30}\]}
+\CompetitionProblem{4.390}{The sum of the factors of what perfect cube is 400?}
+\CompetitionProblem{4.490}{What is the average of all the factors of 48? Express your answer as a decimal rounded to the nearest tenth.}
+\CompetitionProblem{4.590}{What is the least positive integer whose factor sum exceeds 100?}
+\CompetitionProblem{4.690}{The sum of the factors of $2\cdot3\cdot5\cdot7\cdot11$ is divided by the number of factors in $2^{11}\cdot3^7\cdot5^5\cdot7^3\cdot11^2$. What is the result?}
+\CompetitionProblem{4.790}{What is the sum of the factors of 496?}
+
+\CompetitionTopic{Perfect/Abundant/Deficient}
+The terms perfect, abundant, and deficient refer to the factor sum of a number.
+
+The numbers 6 and 28 are the two smallest \emph{perfect} numbers. Try to discover the property that makes these numbers perfect. Is 496 also a perfect number?
+
+There are very few perfect numbers. Most numbers are either \emph{abundant} or \emph{deficient}. If 30 is abundant and 35 is deficient, do you think that 100 is abundant or deficient? Try to find out on your own before reading ahead.
+
+% Source printed page 147, PDF page 161.
+A \textbf{perfect number} is one whose factor sum is equal to twice the number. Another way of saying this is that the sum of a number's \textbf{proper divisors} (factors other than itself) is equal to the number.
+
+The number 6 is perfect because the sum of its factors is 12. 28 is the second smallest perfect number and 496 is the third smallest perfect number. There are some very cool properties of perfect numbers which are beyond the scope of this text, but I would encourage you to do some research on perfect numbers and Mersenne primes.
+
+You can probably guess what abundant and deficient mean.
+
+An \textbf{abundant number} is a number whose factor sum is greater than twice the number.
+
+A \textbf{deficient number} is a number whose factor sum is less than twice the number.
+
+The number 100 is abundant because its factor sum (217) is greater than 200.
+
+\CompetitionPractice{Practice: Perfect/Abundant/Deficient}
+\CompetitionProblem{4.001}{Is 40 perfect, abundant, or deficient?}
+\CompetitionProblem{4.101}{Are all prime numbers abundant or deficient?}
+\CompetitionProblem{4.201}{Are all powers of 2 abundant or deficient?}
+\CompetitionProblem{4.301}{Are all multiples of 6 (greater than 6) abundant or deficient?}
+\CompetitionProblem{4.401}{The prime factorization of $8{,}128$ is $2^6\cdot127$. Is $8{,}128$ perfect, abundant, or deficient?}
+
+% Source printed page 148, PDF page 162.
+\CompetitionTopic{GCF and LCM}
+GCF stands for \textbf{Greatest Common Factor}.
+
+The Greatest Common Factor (also called Greatest Common Divisor or GCD) for a pair or set of positive integers is the largest number that is a factor of each.
+
+LCM stands for \textbf{Least Common Multiple}.
+
+The Least Common Multiple for a pair or set of positive integers is the smallest positive integer for which each number is a factor.
+\CompetitionErratum{Editor's note: The original defines the LCM as the “smallest integer.” It must be the smallest \emph{positive} common multiple. Both definitions here are given for the positive integers used in the examples.}
+
+GCF and LCM should be taught extensively in your regular math class, so I only include a brief explanation of GCF and LCM and a technique that I have rarely seen taught.
+
+Sometimes the GCF and LCM are obvious:
+
+\noindent\textbf{Example:}\enspace What is the GCF for the following pairs?\par
+\[\textbf{a.}\ 15,35\qquad \textbf{b.}\ 40,50\qquad \textbf{c.}\ 36,54.\]
+The GCFs are 5, 10, and 18. If you missed the third GCF, make sure you understand why you missed it.
+
+\noindent\textbf{Example:}\enspace What is the LCM for the following pairs?\par
+\[\textbf{a.}\ 4,6\qquad \textbf{b.}\ 10,12\qquad \textbf{c.}\ 24,40.\]
+The LCMs are 12, 60, and 120. If you missed any of these, you probably just haven't worked with numbers long enough to have the number sense required to do these in your head.
+
+It is not always this easy. What if you were asked to find the GCF and LCM of 84 and 140? You may not be able to get the answer to this one in your head, even with excellent number sense.
+
+% Source printed page 149, PDF page 163.
+\CompetitionTopic{GCF and LCM: Venn Diagrams}
+\textbf{Venn Diagrams} (section 2.2) are a great way to solve GCF and LCM problems.
+
+\noindent\textbf{Example:}\enspace Use a Venn diagram to find the GCF and LCM between 84 and 140.\par
+\CompetitionFactorPairExample
+
+\noindent\textbf{GCF}\par
+Prime factors shared by both numbers, with their common multiplicities, are placed in the overlapping area. The product of these numbers is the GCF. It should be clear to you from the diagram that no number larger than $2\cdot2\cdot7=28$ is a factor of both 84 and 140.
+\CompetitionErratum{Editor's note: The original says the entries in the overlap represent “all of the common factors.” They are the shared prime factors, including repeated occurrences. Every common factor is a divisor of their product.}
+
+\noindent\textbf{LCM}\par
+The product of all the numbers in the diagram gives us the LCM (420). Again from the diagram it is clear that 140 goes into 420 three times and that 84 goes into 420 five times.
+
+\noindent\textbf{Example:}\enspace Use a Venn diagram to find the GCF and LCM for 36, 48, and 90.\par
+\CompetitionFactorTripleExample{The GCF is 6.}{The LCM is 720.}
+
+With a little practice this becomes very quick and easy.
+
+% Source printed page 150, PDF page 164.
+\CompetitionPractice{Practice}
+Use a Venn diagram to find the GCF and LCM for each pair or set of numbers.
+\CompetitionProblem{4.011}{45 and 60}
+\CompetitionProblem{4.111}{80 and 112}
+\CompetitionProblem{4.211}{28, 42, and 105}
+
+\CompetitionTopic{The product of the GCF and the LCM}
+\noindent\textbf{Example:}\enspace Find the GCF and LCM for 45 and 105.\par
+\noindent Now, multiply the GCF by the LCM.\\ Finally, multiply $45\cdot105$.\\ What do you notice?
+
+Consider why this works before reading ahead. Looking at the Venn diagram may help.
+\begin{center}
+\CompetitionFactorVenn{45}{105}{3}{3\cdot5}{7}
+\end{center}
+
+The product of a \emph{pair} of numbers is equal to the product of their GCF and LCM. For more than two numbers, this need not hold.
+\CompetitionErratum{Editor's note: The original says the identity does not hold for more than two numbers. It is not a general identity in that case, although it still holds for some sets, such as $2,3,5$.}
+
+\CompetitionPractice{Practice: GCF and LCM}
+\CompetitionProblem{4.311}{The product of two numbers is 315 and their GCF is 3. What is their LCM?}
+\CompetitionProblem{4.411}{The GCF for a pair of numbers is 18, and the LCM is 180. If one of the numbers is 90, what is the other number?}
+\CompetitionProblem{4.511}{The GCF of two distinct perfect squares is 4, and their product is $3{,}600$. What is the least positive difference between the two perfect squares?}
+
+% Source printed page 151, PDF page 165.
+\CompetitionPractice{Practice: GCF and LCM}
+\CompetitionProblem{4.021}{You are buying cups, plates, and napkins for a school picnic. Cups come in packs of 24, plates come in packs of 30, and napkins come in packs of 100. What is the least number of packs of napkins you will need to buy if you want to buy the exact same number of cups, plates, and napkins?}
+\CompetitionProblem{4.121}{Janice and Kiera begin jogging around a track, starting at the finish line and going the same direction. Janice completes a lap every 78 seconds, while Kiera takes 90 seconds to complete each lap. At the end of their workout, they cross the finish line together in a whole number of minutes for the first time. How many more laps did Janice run than Kiera?}
+\CompetitionProblem{4.221}{Ken gets his hair cut every 20 days. Larry gets his cut every 26 days. Ken and Larry get their hair cut on the same Tuesday. What day of the week is it the next time they get their hair cut on the same day?}
+\CompetitionProblem{4.321}{Positive integers $a$, $b$, and $c$ satisfy the conditions below. What is the least possible value of $\operatorname{LCM}(a,b,c)$? \[\begin{aligned}\operatorname{GCF}(a,b,c)&=1\\\operatorname{GCF}(a,b)&=3\\\operatorname{GCF}(a,c)&=4\\\operatorname{GCF}(b,c)&=5\end{aligned}\]}
+\CompetitionProblem{4.421}{Kinsie has 80 chocolate chips, 112 pecans, and 128 M\&Ms. She wants to bake a batch of giant cookies using all of the toppings she has. What is the greatest number of identical cookies she can make?}
+\CompetitionProblem{4.521}{Including the endpoints, how many lattice points (points on the coordinate plane whose $x$ and $y$ coordinates are both integers) are on the line segment which connects $(126,162)$ to the origin?}
+
+% Source printed page 152, PDF page 166.
+\CompetitionTopic{Factorials and Factor Tricks}
+Many of the same skills we have been using apply to problems which involve factorials. If you are not already familiar with factorial notation, refer to section 2.6 of this text and come back to this section.
+
+\noindent\textbf{Example:}\enspace Find the sum of the factors of $(5!)$.\par
+\noindent\textbf{Reasoning:}\enspace Begin with the prime factorization of $(5!)$: $5!=5\cdot4\cdot3\cdot2=2^3\cdot3\cdot5$, so the sum of the factors is $(1+2+4+8)(1+3)(1+5)=360$.\par
+
+Often, problems involving factorials will require that you find the power of a particular factor.
+
+\noindent\textbf{Example:}\enspace Find the largest power of 3 that divides $(9!)$.\par
+\noindent\textbf{Reasoning:}\enspace We are looking for the power of 3 in the prime factorization of $(9!)$. Instead of trying to write out the entire prime factorization, we only need to look for powers of 3. There are three numbers in $9\cdot8\cdot7\cdot6\cdot5\cdot4\cdot3\cdot2$ which contribute 3 as a factor: 3, 6, and 9. 3 and 6 each contribute one 3, while 9 contributes two 3's for a total of four 3's. Our answer is therefore $3^4$.\par
+
+\noindent\textbf{Example:}\enspace Find the largest power of 3 that divides $(99!)$.\par
+\noindent\textbf{Reasoning:}\enspace This is a little harder: Every multiple of 3 contributes one three, but every multiple of 9 contributes at least two 3's, every multiple of 27 contributes at least three 3's, and 81 contributes four 3's. The counting is easier than it looks. There are 33 multiples of 3 (that's thirty-three 3's). There are 11 multiples of 9. This adds 11 more threes. Do you see why this is not 22 more? We have already counted one of the 3's in each multiple of 9. There are three multiples of 27 (three more 3's) and one multiple of 81 (one more 3) for a total of $33+11+3+1=48$ threes, or $3^{48}$.\par
+\CompetitionErratum{Editor's note: The original says multiples of 9 and 27 contribute exactly two and three factors of 3, respectively. Those counts are lower bounds. The original counting method uses one additional factor for each successive power of 3.}
+
+% Source printed page 153, PDF page 167.
+\CompetitionPractice{Practice: Factorials}
+\CompetitionProblem{4.031}{Simplify: $\dfrac{12!}{11!}+\dfrac{10!}{9!}+\dfrac{8!}{7!}+\dfrac{6!}{5!}+\dfrac{4!}{3!}+\dfrac{2!}{1!}$.}
+\CompetitionProblem{4.131}{How many positive integers are factors of $(7!)$?}
+\CompetitionProblem{4.231}{Find the sum of the factors of $(7!)$.}
+\CompetitionProblem{4.331}{What is the LCM of $6!$ and 600?}
+\CompetitionProblem{4.431}{What is the largest prime factor of $(100!)$?}
+\CompetitionProblem{4.531}{Find the largest power of 6 that divides $(18!)$.}
+\CompetitionProblem{4.631}{What is the LCM of $6!$, 216, and 300?}
+\CompetitionProblem{4.731}{In the prime factorization of $2{,}500!$, what is the power of 7?}
+\CompetitionProblem{4.831}{Find the smallest positive integer value of $n$ for which $2^{15}$ divides $(n!)$.}
+\CompetitionProblem{4.931}{Find the smallest positive integer value of $n$ for which $3^{15}$ divides $(n!)$.}
+\CompetitionProblem{4.041}{When $125!$ is written as an integer, how many zeros does it end with?}
+\CompetitionProblem{4.141}{Find the largest integer $n$ where $n^2$ is a factor of $(10!)$.}
+\CompetitionProblem{4.241}{Find the largest prime factor of $(17!+18!)$.}
+\CompetitionProblem{4.341}{If $n!$ ends in exactly 100 zeros, what is the greatest possible value of $n$?}
+\CompetitionProblem{4.441}{In a non-leap year, the number of minutes in February is equal to $n!$. What is $n$?}

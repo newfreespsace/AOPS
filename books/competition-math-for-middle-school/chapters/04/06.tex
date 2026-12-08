@@ -1,0 +1,102 @@
+\CompetitionAnchor{4.6}
+% 原书印刷第 163 页，PDF 第 177 页。
+使用分数和小数时，有一些规律值得掌握。
+
+有一个简单的方法，可以判断一个分数化成小数后是\textbf{循环小数}还是\textbf{有限小数}。先用计算器把几个常见分数化成小数。遇到循环小数，就在循环节上方画一条横线。
+\[
+\renewcommand{\arraystretch}{1.9}
+\begin{array}{ccccc}
+\dfrac12={}&\dfrac13={}&\dfrac14={}&\dfrac15={}&\dfrac16={}\\
+\dfrac59={}&\dfrac{24}{99}={}&\dfrac{817}{999}={}&\dfrac{2}{999}={}&\dfrac{71}{999}={}\\
+\dfrac27={}&\dfrac37={}&\dfrac47={}&\dfrac57={}&\dfrac67={}
+\end{array}
+\]
+
+\CompetitionTopic{笔算分数化小数}
+笔算时，最常用的方法是用分子除以分母。
+\[
+\frac12=\CompetitionDecimalDivision{2}{1.0}{0.5}
+\qquad \frac23=\CompetitionDecimalDivision{3}{2.0}{0.\overline{6}}
+\qquad \frac4{13}=\CompetitionDecimalDivision{13}{4.000000}{0.\overline{307692}}
+\]
+
+\CompetitionTopic{有限小数与循环小数}
+一个分数约为最简分数后，小数展开为有限小数的充要条件是分母不含 2 和 5 以外的质因数。
+\CompetitionErratum{译者注：原书只写出了必要条件。这个条件也充分，因为形如 $2^a5^b$ 的分母一定能整除某个 10 的幂。}
+
+\noindent\textbf{例：}\enspace 判断下列哪些分数可以写成有限小数，然后用计算器检验。
+\[\frac1{30}\qquad\frac78\qquad\frac3{125}\qquad\frac5{24}\qquad7\qquad\frac3{48}\]
+
+% 原书印刷第 164 页，PDF 第 178 页。
+\CompetitionTopic{分母为 9、99 等的分数}
+若一个正真分数的分母是 9、99、999 等，那么把它化成循环小数后，循环节就是分子所写的数字。位数不足时，在前面补 0。
+\CompetitionErratum{译者注：原书重复写了「在分母中」，也没有限定分数的范围。这里所述的规则适用于下列例子中的正真分数。}
+\[
+\renewcommand{\arraystretch}{1.9}
+\begin{array}{rl@{\qquad}rl}
+\dfrac59&=0.\overline5 &\dfrac{24}{99}&=0.\overline{24}\\
+\dfrac{817}{999}&=0.\overline{817} &\dfrac{1}{999}&=0.\overline{001}\\
+\dfrac7{11}&=\dfrac{63}{99}=0.\overline{63} &\dfrac4{33}&=\dfrac{12}{99}=0.\overline{12}
+\end{array}
+\]
+\Needspace{9\baselineskip}
+\CompetitionPractice{练习}
+把各分数化成小数（不用计算器）。
+\[
+\renewcommand{\arraystretch}{1.9}
+\begin{array}{lll}
+\textbf{4.012}\ \dfrac{41}{99}={} &\textbf{4.112}\ \dfrac2{99}={} &\textbf{4.212}\ \dfrac{71}{999}={}\\
+\textbf{4.312}\ \dfrac2{33}={} &\textbf{4.412}\ \dfrac5{111}={} &\textbf{4.512}\ \dfrac2{37}={}
+\end{array}
+\]
+
+\textbf{把循环小数化成分数}，需要用到一些基础代数。下面要换算的这个小数你可能已经很熟悉了。（另见第 1.071 题。）
+\begin{align*}
+x&=0.\overline5\\
+10x&=5.\overline5\\
+10x-x&=5.\overline5-0.\overline5\\
+9x&=5\\
+x&=\frac59.
+\end{align*}
+\noindent\textbf{例：}\enspace 把下列各数化成分数。
+\[\textbf{1.}\ x=0.\overline{24}\qquad\textbf{2.}\ x=0.1\overline{25}\qquad\textbf{3.}\ x=0.01\overline3.\]
+先自己逐题试一试，再往下读。
+
+% 原书印刷第 165 页，PDF 第 179 页。
+\noindent\textbf{分析：}\par
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*]
+\item 应该能看出 $x=0.\overline{24}$ 等于 $\dfrac{24}{99}=\dfrac8{33}$。
+\item 如果 $x=0.1\overline{25}$，那么 $10x=1.\overline{25}$，$1000x=125.\overline{25}$。
+\[1000x-10x=125.\overline{25}-1.\overline{25}.\]
+$990x=124$，所以 $x=\dfrac{124}{990}=\dfrac{62}{495}$。
+\item 第三题有一个好用的简便方法。
+如果 $x=0.01\overline3$，那么 $100x=1.\overline3$，也就是 $100x=1\dfrac13$。由于 $100x=\dfrac43$，两边除以 100，得到 $x=\dfrac4{300}=\dfrac1{75}$。
+\end{enumerate}
+多练一练，你就能用这个方法很快地把几乎任何循环小数化成分数。
+
+\CompetitionTopic{分母为 7 的分数}
+分母为 7 的这些分数化成小数后，循环节有个有趣的规律。这些年来，我遇到过好几道竞赛题，记得这个性质就会简单很多。
+\[
+\renewcommand{\arraystretch}{1.9}
+\begin{array}{ccc}
+\dfrac17=0.\overline{142857}&\dfrac27=0.\overline{285714}&\dfrac37=0.\overline{428571}\\
+\dfrac47=0.\overline{571428}&\dfrac57=0.\overline{714285}&\dfrac67=0.\overline{857142}
+\end{array}
+\]
+有些网页专门介绍 $142{,}857$，它被称为循环数。你可以查一查 $142{,}857$ 和其他循环数的性质。
+
+% 原书印刷第 166 页，PDF 第 180 页。
+\CompetitionPractice{练习：分数与小数}
+以下各题请\emph{不用计算器}求解。
+\CompetitionProblem{4.022}{$\dfrac1{256}$ 化成小数后，最后一位数字是多少？}
+\CompetitionProblem{4.122}{$\dfrac5{33}$ 化成小数后，小数点后第 59 位数字是多少？}
+\CompetitionProblem{4.222}{计算 $0.\overline{07}+0.0\overline{07}$，把结果写成最简分数。}
+\CompetitionProblem{4.322}{要使 $\dfrac n{168}$ 化成有限小数，$n$ 的最小正值是多少？}
+\CompetitionErratum{译者注：原题未限定 $n$ 是整数。书末解答取正整数分子，得到 21。若允许 $n$ 非整数，取 $n=168/10^k$（$k$ 为正整数）可得到任意小的正值。}
+\CompetitionProblem{4.422}{计算 $\dfrac1{37}+\dfrac19+\dfrac13$，把结果写成小数，并在循环节上方画横线。}
+\CompetitionProblem{4.522}{$\dfrac{110}{111}$ 的小数展开中，循环节有几位数字？}
+
+以下各题\emph{可以}使用计算器。
+\CompetitionProblem{4.622}{将两个三位整数并排写成一个六位整数。较大的数写在前面所得的六位数，是较小的数写在前面所得六位数的六倍。求这两个三位整数之和。}
+\CompetitionErratum{译者注：原文写作 “six times greater than”。书末解答将它理解为「是……的六倍」，译文沿用这一解释。}
+\CompetitionProblem{4.722}{凯尔茜写了一个六位整数。迈克尔把个位数字移到最前面，保持其余五位数字的顺序不变（例如，把 $123{,}456$ 写成 $612{,}345$）。如果迈克尔写出的整数是凯尔茜所写整数的五倍，那么迈克尔写的是哪个数？}

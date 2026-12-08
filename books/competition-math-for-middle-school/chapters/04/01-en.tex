@@ -1,0 +1,151 @@
+\CompetitionAnchor{4.1}
+% Source printed page 130, PDF page 144.
+A \textbf{Prime Number} is an integer greater than 1 whose only positive factors are 1 and itself. Integers greater than 1 with more than two positive factors are composite. To find all of the prime numbers between 1 and 100, complete the following exercise:
+
+\CompetitionErratum{Editor's note: The original definition says “a whole number whose only factors are 1 and itself.” The definition now explicitly excludes 1, as the first step of the sieve requires.}
+
+The \textbf{Sieve of Eratosthenes} is an ancient algorithm used to identify prime numbers. We will use a sieve to find all of the prime numbers less than 100.
+
+Create or copy the diagram below and perform the following operations:
+
+\begin{enumerate}[label=\textbf{\arabic*:},leftmargin=*]
+\item Cross out 1 by \textbf{Shading} in the box completely. One is neither prime nor composite.
+\item Use a \textbf{Slash} \texttt{\textbackslash} to cross out all multiples of 2, starting with 4. Two is the first prime number.
+\item Use a \textbf{Slash} \texttt{/} to cross out all multiples of 3 starting with 6. Three is prime.
+\item Multiples of 4 have been crossed out already when we did \#2, all multiples of 4 are multiples of 2.
+\item Draw a \textbf{Square} on all multiples of 5 starting with 10. Five is prime.
+\item Multiples of 6 should be X'd already (from \#2 and \#3).
+\item \textbf{Circle} all multiples of 7 starting with 14. Seven is prime.
+\item Multiples of 8 were crossed out already when we did \#2.
+\item Multiples of 9 were crossed out already when we did \#3.
+\item Multiples of 10 were done when we did \#2 and \#5.
+\end{enumerate}
+\CompetitionErratum{Editor's note: The original calls \texttt{\textbackslash} a forward slash and \texttt{/} a backward slash. The marks themselves are reproduced here.}
+
+All of the remaining numbers are prime.
+
+How many primes did you discover between 1 and 100?
+
+A list of the smallest 50 primes can be found in the appendix of the original book (PDF page 378).
+
+% Source printed page 131, PDF page 145.
+\Needspace{15cm}
+\CompetitionTopic{\textit{Sieve of Eratosthenes}}
+\CompetitionSieve
+\noindent\textit{Primes less than 100:}\\
+$2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97$.
+
+% Source printed page 132, PDF page 146.
+\CompetitionTopic{Divisibility Rules}
+There are some easy tricks you can use to determine if a number is divisible by 2, 3, 4, 5, 6, 8, 9 and 10.
+
+\noindent\textbf{A number is divisible by:}\par
+\begin{enumerate}[label=\textbf{\arabic*:},start=2,leftmargin=*,nosep]
+\item If it is even.
+\item If the sum of its digits is divisible by 3.
+\item If the number formed by the last 2 digits is divisible by 4.
+\item If the ones digit is 5 or 0.
+\item If it is divisible by 2 \emph{and} 3 (all even multiples of 3).
+\item There is no \emph{good} trick for 7, just do the division.
+\item If the number formed by the last 3 digits is divisible by 8.
+\item If the sum of the digits is divisible by 9.
+\item If the last digit is a 0.
+\item We will learn this trick on p.~\CompetitionPage{eleven-rule}. It is more complicated.
+\end{enumerate}
+
+Most of the proofs for the divisibility rules above are available online, and I encourage you to look them up.
+
+The divisibility rules for 4 and 8 deserve clarification:
+
+\textbf{Four} divides 100 evenly, so four divides large numbers like $87{,}300$ and $65{,}498{,}200$. This makes it easy to understand why you only need to look to the last two digits to determine divisibility by four.
+
+\textbf{Eight} divides $1{,}000$ evenly. For the same reason as four, you only need to look at the last three digits to determine divisibility by 8. In fact, 8 divides 200, so the rule is even simpler. When determining if $98{,}656$ is divisible by 8, it is easy to see that $98{,}600$ is divisible by 8, so in the case where the hundreds digit is even, you only need to look at the last two digits.
+
+\CompetitionPractice{Check for Understanding}
+\CompetitionProblem{4.100}{Which of the following are factors of $3{,}435{,}864$?
+\[
+2\quad3\quad4\quad5\quad6\quad8\quad9\quad10
+\]}
+\CompetitionProblem{4.200}{Which of the following are factors of $123{,}456{,}780$?
+\[
+2\quad3\quad4\quad5\quad6\quad8\quad9\quad10
+\]}
+
+% Source printed page 133, PDF page 147.
+\CompetitionTopic{More Difficult Divisibility Problems}
+\noindent\textbf{Example:}\enspace What is the smallest 4-digit number that is divisible by 2, 3, 4, 5, 6, 8, 9, and 10?\par
+\noindent\textbf{Reasoning:}\enspace The number must end in a zero. Let's assume that to be the smallest it should start with a 1. Since the digits must add up to a multiple of 9, the smallest possible digit sum is 9, and the last three digits must then add up to 8. $1{,}080$ is the smallest four-digit integer divisible by 2, 3, 4, 5, 6, 8, 9, and 10.\par
+\CompetitionErratum{Editor's note: The original says the digits must add up to 9. Their sum need only be a multiple of 9. The smallest candidate with digit sum 9, $1{,}080$, works, and the only smaller candidates ending in 0 have digit sums from 1 through 8.}
+
+\noindent\textbf{Alternate Solution:}\enspace Consider the prime factorization of the result. You need a 2 for divisibility by 2 ($2$), a 3 for divisibility by 3 ($2\cdot3$), another 2 for divisibility by 4 ($2^2\cdot3$), and a 5 for divisibility by 5 ($2^2\cdot3\cdot5$). This number is already divisible by 6. Another 2 must be included for divisibility by 8 ($2^3\cdot3\cdot5$), and another 3 for divisibility by 9. The resulting number is divisible by 2, 3, 4, 5, 6, 8, 9, and 10 ($2^3\cdot3^2\cdot5=360$). We were asked for a four-digit integer, so we need to multiply 360 by 3 to get $1{,}080$.\par
+
+\noindent\textbf{Example:}\enspace Using only 1's and 2's, what is the smallest integer you can create which is divisible by both 3 and 8?\par
+\noindent\textbf{Reasoning:}\enspace The units digit must be a 2. Since 12 and 22 don't work, we need a 3-digit number that is divisible by 8. $112/8=14$, but it is not divisible by 3. Unfortunately, 122, 212, and 222 are not divisible by 8. We must go to a 4-digit number that ends in 112 and whose digit sum is a multiple of 3. The only 4-digit number that works is $2{,}112$ (we want the sum of the digits to be 6), so it is the smallest.\par
+
+\noindent\textbf{Answer before reading the solution:}\par
+The digits of a number are all 8's, and it is divisible by 9. What is the least positive integer that fits this description?
+
+% Source printed page 134, PDF page 148.
+\noindent\textbf{Solution:}\par
+The divisibility rule for nine is that the sum of the digits must be divisible by 9. If the integer consists only of 8's, there must be nine of them for the sum to be divisible by 9. $888{,}888{,}888$ is the smallest integer consisting entirely of 8's which is divisible by 9.
+
+\CompetitionPractice{Practice: Divisibility}
+\CompetitionProblem{4.500}{What is the smallest positive integer that is divisible by 2 and 3 that consists entirely of 2's and 3's, with at least one of each?}
+\CompetitionProblem{4.600}{What is the smallest five-digit integer divisible both by 8 \emph{and} by 9?}
+
+\CompetitionTopic{Divisibility Rule: Eleven}
+\CompetitionTextAnchor{eleven-rule}
+The divisibility rule for 11 is seldom taught in regular classes.
+
+\noindent\textbf{Practice:}\par
+First, take a moment to multiply several numbers by 11:
+\[
+\begin{array}{r}504\\ \times 11\\\hline\end{array}
+\qquad
+\begin{array}{r}1723\\ \times 11\\\hline\end{array}
+\qquad
+\begin{array}{r}ABCD\\ \times 11\\\hline\end{array}
+\]
+You should see some patterns with the digits. In the final example, the place values receive these sums before carrying:
+\CompetitionElevenPlaceValues{ten-thousands}{thousands}{hundreds}{tens}{ones}
+If you add the alternating entries you get the same result.
+\[A+(B+C)+D\quad\text{and}\quad(A+B)+(C+D).\]
+\CompetitionErratum{Editor's note: The original calls the entries digits. The displayed sums are the contributions before carrying, since sums such as $A+B$ can be greater than 9.}
+
+The proof of the divisibility rule for 11 (and many others) uses modular arithmetic, which we will introduce later in this chapter (see p.~\CompetitionPage{mod-divisibility}).
+
+% Source printed page 135, PDF page 149.
+\noindent\textbf{To find out if a number is divisible by eleven:}\par
+Sum the alternating digits. Subtract these two sums. If the result is zero or is divisible by 11, the number is divisible by 11.
+
+\noindent\textbf{Examples:}\enspace Determine if each number is divisible by 11 without a calculator:
+\[\textbf{1.}\ 495\qquad\textbf{2.}\ 9{,}835\qquad\textbf{3.}\ 14{,}806\qquad\textbf{4.}\ 918{,}291.\]
+\noindent\textbf{Reasoning:}\par
+\noindent 495 is divisible by 11 because $(4+5)-9=0$.\par
+\noindent $9{,}835$ is not divisible by 11 because $(9+3)-(8+5)=-1$.\par
+\noindent $14{,}806$ is divisible by 11 because $(1+8+6)-(4+0)=11$.\par
+\noindent $918{,}291$ is divisible by 11 because $(9+8+9)-(1+2+1)=22$.\par
+
+\CompetitionPractice{Practice: Divisibility by 11}
+\CompetitionProblem{4.010}{Which of the following is/are divisible by 11?
+\[3{,}951\qquad907{,}654\qquad14{,}256\]}
+\CompetitionProblem{4.110}{What digit could fill in the blank to make $89{,}\underline{\phantom{0}}43$ divisible by 11?}
+\CompetitionProblem{4.210}{What five-digit multiple of 11 consists entirely of 2's and 3's?}
+\CompetitionProblem{4.310}{What is the largest five-digit multiple of 11?}
+\CompetitionProblem{4.410}{How many three-digit multiples of 11 end in a 2?}
+\CompetitionProblem{4.510}{Find the remainder when $1{,}234{,}567$ is divided by 11.}
+\CompetitionProblem{4.610}{Find the smallest positive integer greater than $90{,}000$ that is divisible by 11.}
+
+% Source printed page 136, PDF page 150.
+\CompetitionPractice{Practice: Divisibility and Primes}
+\CompetitionProblem{4.020}{What digit could be used to fill in the blank to make $45{,}2\underline{\phantom{0}}8$ divisible by both 3 and 8?}
+\CompetitionProblem{4.120}{How many positive multiples of 3 less than $1{,}000$ use only the digits 2 and/or 4?}
+\CompetitionProblem{4.220}{$360$ is divisible by both 8 and 9. How many positive integers less than 360 are also divisible by both 8 and 9?}
+\CompetitionProblem{4.320}{Using only the digits 1, 2, and 3 with at least one of each, what is the smallest integer that can be created which is divisible by 8 and 9?}
+\CompetitionProblem{4.420}{Using only the digit 2, \emph{how many} 2's must be used to create an integer that is divisible by both 9 and 11?}
+\CompetitionErratum{Editor's note: The answer key gives the smallest possible number of digits, 18. Any positive multiple of 18 also works.}
+\CompetitionProblem{4.520}{What is the sum of all 4-digit multiples of 8 which use each of the digits 1, 2, 3, and 4 exactly once?}
+\CompetitionProblem{4.620}{For the number $ABC$, each distinct letter represents a \emph{different} digit. If $ABC$, $CAB$, and $BCA$ are all divisible by 6 and 9, find the value of $ABC+CAB+BCA$.}
+\CompetitionProblem{4.720}{Each of the digits 0 through 9 is used exactly once to create a ten-digit integer. Find the greatest ten-digit number which uses each digit once and is divisible by 8, 9, 10, and 11.}
+\CompetitionProblem{4.820}{What is the remainder when $456{,}564{,}465{,}645$ is divided by 6?}
+\CompetitionProblem{4.920}{Using two 5's and two 6's, it is possible to create four 4-digit numbers which are divisible by 11. What is the sum of these four numbers?}

@@ -1,0 +1,105 @@
+\CompetitionAnchor{4.7}
+% 原书印刷第 167 页，PDF 第 181 页。
+我们已经用到过模运算背后的思路，解决了几类问题。
+
+\Needspace{7\baselineskip}
+\noindent\textbf{例：}\enspace $468^{357}$ 的个位数字是多少？\par
+\noindent\textbf{分析：}\par
+个位数字每四项循环一次（$8,4,2,6$）。任何个位为 8 的数，它的第 4、8、12、16、20、……、352、356 次幂的个位都是 6。
+
+因为 $468^{356}$ 的个位是 6，所以 $468^{357}$ 的个位一定是循环中接下来的数字 8。
+
+\noindent\textbf{例：}\enspace $\dfrac27$ 化成小数后，小数点右边第 100 位数字是多少？\par
+\noindent\textbf{分析：}\enspace 小数每六位重复一次。第 6、12、18、24、30、……、90、96 位数字都相同。\par
+
+因为 $\dfrac27=0.\overline{285714}$，所以第 96 位是 4，再往后四位就是第 100 位，数字是 7。
+
+\noindent\textbf{例：}\enspace 现在是 5 点。再过 $1{,}000$ 小时，钟面上是几点？\par
+\noindent\textbf{分析：}\enspace 钟面每 12 小时重复一次。过 12 小时还是 5 点。过 24、36、48、60、……、984、996 小时也都是 5 点。所以，$1{,}000$ 小时后就是从 5 点再过 4 小时，也就是 9 点。我们只须知道 $1{,}000$ 除以 12 的余数。问 $1{,}000$ 小时后几点，就相当于问 4 小时后几点。\par
+
+% 原书印刷第 168 页，PDF 第 182 页。
+\CompetitionTopic{模运算}
+这类问题用到的就是\textbf{模运算}，它处理的是余数。
+
+\textbf{模}是用作除数的正整数，记号中写作 mod。在上面的例子里，模等于循环的长度。两个整数被同一个模除所得余数相同，就称它们\textbf{同余}。
+\CompetitionErratum{译者注：原书把模定义为循环长度。这是模在前面例子中的作用。在同余的定义中，模是作除数的正整数。}
+
+\noindent\textbf{记号：}\enspace 13 与 1 模 12 同余（因为 1 和 13 除以 12 都余 1），写成 $13\equiv1\pmod{12}$。以 12 为模时，只需用 0 至 11 作为余数，因为 $12\equiv0\pmod{12}$。
+
+符号 $\equiv$ 表示「同余」。例如，$-12,0,12,24,36$ 等数彼此并不相等，但以 12 为模时，它们都同余。如果 $m$ 能整除 $a-b$，就称 $a$ 与 $b$ 模 $m$ 同余。
+
+\noindent\textbf{例：}\enspace 大于 5 且与 3 模 5 同余的最小五个正整数是什么？\par
+\noindent\textbf{分析：}\enspace 先找到大于 5 且与 3 模 5 同余的最小整数，再依次加上 5 的倍数。8、13、18、23 和 28 都与 3 模 5 同余。可以看出，这五个数除以 5 都余 3。\par
+
+回想前面的时钟问题。普通钟面上的时刻每 12 小时重复一次。所以过 $1{,}000$ 小时、过 4 小时或过 $58{,}732$ 小时，钟面显示都相同。这些数除以 12 都余 4。
+\[58{,}732\equiv1{,}000\equiv4\pmod{12}.\]
+
+% 原书印刷第 169 页，PDF 第 183 页。
+\CompetitionPractice{检查理解}
+求下列各数除以 12 的余数。
+\[\textbf{1.}\ 100\qquad \textbf{2.}\ 1{,}100\qquad \textbf{3.}\ 3{,}300.\]
+
+模运算有几条性质，可以让解题更容易。你应该已经求出 $100\equiv4\pmod{12}$，意思是 100 除以 12 余 4。由此就能求 $1{,}100$ 除以 12 的余数。$1{,}100$ 是 11 个 100，11 个余数 4 相加得 44。当然，除以 12 的余数不可能是 44。再从 44 中去掉 12 的整倍数，就余 8。
+
+同样，$3{,}300$ 等于 $3(1{,}100)$，于是有三个余数 8，相加得 24。由 $1{,}100\equiv8\pmod{12}$ 得
+\[3(1{,}100)\equiv3\cdot8=24\equiv0\pmod{12}.\]
+
+\noindent\textbf{两个重要的通用公式：}\par
+若 $a\equiv x\pmod N$ 且 $b\equiv y\pmod N$，则 $a+b\equiv x+y\pmod N$。
+
+若 $a\equiv x\pmod N$ 且 $b\equiv y\pmod N$，则 $ab\equiv xy\pmod N$。
+
+\noindent\textbf{例：}\enspace 实际每过 12 小时，帕克的钟就往前走 19 小时。如果 6 月 1 日早上 6 时这只钟显示准确，那么 7 月 1 日早上 6 时它会显示几点？\par
+\noindent\textbf{分析：}\enspace 六月有 30 天，一共有 60 个 12 小时。$19\equiv7\pmod{12}$，$60\equiv0\pmod{12}$。所以\par
+\[19\cdot60\equiv7\cdot0=0\pmod{12}.\]
+到 7 月 1 日早上，帕克的钟又会准确显示 6 点。
+
+\noindent\textbf{如果一个月有 31 天：}\enspace 算法如下。由 $19\equiv7\pmod{12}$ 和 $62\equiv2\pmod{12}$，得到
+\[19\cdot62\equiv7\cdot2=14\equiv2\pmod{12}.\]
+帕克的钟在钟面上显示快了两小时，指向 8 点。
+
+% 原书印刷第 170 页，PDF 第 184 页。
+\CompetitionTopic{模运算的应用}
+模运算可以帮助我们解释较难题目中的一些复杂规律。
+
+\Needspace{7\baselineskip}
+\noindent\textbf{例：}\enspace $3^1+3^3+3^5+\cdots+3^{29}$ 除以 8 的余数是多少？\par
+\noindent\textbf{分析：}\enspace 先看几个 3 的幂除以 8 的余数。\par
+\begin{align*}
+3^1&\equiv3\pmod 8\\
+3^2&=3\cdot3=9\equiv1\pmod 8\\
+3^3&=3\cdot3^2\equiv3\cdot1=3\pmod 8\\
+3^5&=3^2\cdot3^3\equiv1\cdot3=3\pmod 8.
+\end{align*}
+照这样继续下去，就能说明 3 的每个正奇数次幂都与 3 模 8 同余。把前 15 个奇数次幂相加，得到
+\[3^1+3^3+3^5+\cdots+3^{29}\equiv3\cdot15\equiv5\pmod 8.\]
+所以余数是 5。
+
+\Needspace{9\baselineskip}
+\CompetitionTextAnchor{mod-divisibility}
+\noindent\textbf{例：}\enspace 证明 11 的整除判别法（第 \CompetitionPage{eleven-rule} 页）。\par
+\noindent\textbf{分析：}\enspace 先看前几个十进制位值模 11 的同余式。\par
+\begin{align*}
+10^0&=1\equiv1\pmod{11}\\
+10^1&=10\equiv-1\pmod{11}\\
+10^2&=100\equiv1\pmod{11}\\
+10^3&=10^1\cdot10^2\equiv(-1)\cdot1=-1\pmod{11}.
+\end{align*}
+照这个方法，可以说明 10 的奇数次幂都与 $-1$ 模 11 同余，偶数次幂都与 1 模 11 同余，也就是 $10^n\equiv(-1)^n\pmod{11}$。一个十进制数能被 11 整除，当且仅当它与 0 模 11 同余。对十进制整数 $M$，从个位开始将各位数字记为 $a_0$ 至 $a_n$，则
+\begin{align*}
+M&=a_0(10^0)+a_1(10^1)+\cdots+a_{n-1}(10^{n-1})+a_n(10^n)\\
+ &\equiv a_0(-1)^0+a_1(-1)^1+\cdots+a_{n-1}(-1)^{n-1}+a_n(-1)^n\pmod{11}\\
+ &\equiv a_0-a_1+a_2-a_3+a_4-a_5+\cdots+a_n(-1)^n\pmod{11}.
+\end{align*}
+因此，一个数能被 11 整除，当且仅当偶数下标的各位数字之和减去奇数下标的各位数字之和能被 11 整除。这个例子说明了模运算的作用。
+\CompetitionErratum{译者注：原书从 11 的倍数出发，只写出了一个方向。所列同余式适用于任意十进制整数，因而可以证明两个方向。这里的奇偶指数字所在数位的下标。}
+
+% 原书印刷第 171 页，PDF 第 185 页。
+\CompetitionPractice{练习：模运算}
+\CompetitionProblem{4.032}{$\dfrac1{41}=0.\overline{02439}$ 的小数点后第 $1{,}896{,}253$ 位数字是多少？}
+\CompetitionProblem{4.132}{历史课上，普里扬卡在一张纸上反复写自己的名字 Priyanka。她写完 955 个字母后，老师收走了纸，提醒她专心听课。她写下的最后一个字母是什么？}
+\CompetitionProblem{4.232}{利根中学六年级的 350 名学生站成一个大圆圈，要通过报数来分组。从凯蒂开始，向左依次从 1 报到 8，再从 1 开始，直到每个人都有一个号码。号码相同的学生为一组。米拉想和凯蒂分在同一组，她最少要站在凯蒂右边第几个位置？}
+\CompetitionProblem{4.332}{$(1+2+3+\cdots+48)^{49}$ 除以 50 的余数是多少？}
+\CompetitionProblem{4.432}{31 的正整数倍中，除以 13 余 1 的最小值是多少？}
+\CompetitionProblem{4.532}{你的电子钟坏了。调分钟时，按一下 \texttt{>}，分钟数就增加 7；按一下 \texttt{<}，分钟数就减少 7。钟显示 6:56 时按一下 \texttt{>}，就会显示 6:03。从 6:03 开始，任意使用这两个按钮，最少按几次才能使钟显示 6:04？}
+\CompetitionProblem{4.632}{克雷格在果园里分行栽树。若平均分成 14 行，会剩 1 棵；若平均分成 15 行，会剩 2 棵。已知他有超过 200 棵树，他最少可能有多少棵树？}

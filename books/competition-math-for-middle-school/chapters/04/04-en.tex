@@ -1,0 +1,117 @@
+\CompetitionAnchor{4.4}
+% Source printed page 155, PDF page 169.
+We have ten fingers and ten toes, which is probably why we have a number system which uses ten digits.
+
+With our ten-digit numbering system:
+\begin{itemize}[nosep,leftmargin=*]
+\item The first digit left of the decimal point is the \emph{ones} place ($10^0$).
+\item The second digit is the \emph{tens} place ($10^1$).
+\item The third digit is the \emph{hundreds} place ($10^2$).
+\item Etc.
+\end{itemize}
+In our base ten system:
+\[352=3(10^2)+5(10^1)+2(10^0)=300+50+2.\]
+
+\noindent\textbf{Example:}\enspace Suppose we were born with 6 fingers and toes, and we based our numbering system on six digits. What would our numbers look like then?\par
+\begin{enumerate}[nosep,leftmargin=*]
+\item How many digits would we use? What would the largest digit be?
+\item What would the first three digits in a 3-digit number represent?
+\item Try to write the number 12 in base 6. Try 37.
+\end{enumerate}
+
+\noindent\textbf{Reasoning:}\par
+\begin{enumerate}[leftmargin=*]
+\item With ten fingers and toes, we use ten digits (0 through 9). If humans had six fingers and toes, we would probably use six digits (0 through 5).
+\item Instead of ones, tens, and hundreds, the digits would represent ones, sixes, and thirty-sixes.
+\item In base 6, the number twelve would require a two in the sixes place. Two sixes equals 12, so the representation of twelve in base 6 would be “20.” To write 37, we need a one in the thirty-sixes place, a 0 in the sixes place, and a 1 in the ones place. The number represented as 37 in base-10 would be written as 101 using a base-6 numbering system.
+\end{enumerate}
+
+% Source printed page 156, PDF page 170.
+\CompetitionTopic{Notation of different bases}
+To represent a number in a different base, a subscript is used. For example, $123_4$ means “123 base 4,” or $1(4^2)+2(4^1)+3(4^0)$. $123_4$ is equal to $27_{10}$.
+
+If there is no subscript, it is assumed that you are using base 10 notation.
+
+\noindent\textbf{Example:}\enspace What base 10 integer is represented by $415_6$?\par
+\noindent\textbf{Reasoning:}\enspace The easiest way to think about the conversion is to convert “ones, tens, hundreds, thousands\ldots” into “ones, sixes, thirty-sixes, etc.” (for base 6).\par
+$415_6$ means $4(36)+1(6)+5(1)=144+6+5=155$.
+
+\CompetitionPractice{Practice: Different Bases}
+\CompetitionProblem{4.071}{How would you represent $5\cdot8^6+2\cdot8^2$ as a base 8 numeral?}
+\CompetitionProblem{4.171}{In base 2, what is the place value of the 1 in $10{,}000_2$?}
+\CompetitionProblem{4.271}{Find the base 10 value of each: \[\textbf{a.}\ 215_6\qquad\textbf{b.}\ 101_2\qquad\textbf{c.}\ 777_8.\]}
+\CompetitionProblem{4.371}{What is the largest base 10 number that can be represented as a 3-digit number in base 6?}
+\CompetitionProblem{4.471}{How many digits would it take to represent $242_{10}$ in base 3?}
+\CompetitionProblem{4.571}{Convert $222_8$ to base 4.}
+\CompetitionProblem{4.671}{How would you represent $9^6$ as a base-3 numeral?}
+\CompetitionProblem{4.771}{What is the base-10 decimal representation of $0.24_5$?}
+
+% Source printed page 157, PDF page 171.
+\CompetitionTopic{Simple arithmetic in different number bases}
+Part of the reason why it is good to study other number bases is that it helps us to understand some of the simple things we have taken for granted in our own number system.
+
+\noindent\textbf{Example:}\enspace Complete the following exercises to find an easy way to multiply a base 5 number by 5:\par
+\begin{enumerate}[label=\textbf{\alph*.},leftmargin=*,nosep]
+\item Convert 14 and 70 to base 5.
+\item Convert 21 and 105 to base 5.
+\item What do you notice?
+\item Solve in base 5: $10_5\cdot43_5$.
+\item Will the same method work in any base?
+\item Try $100_6\cdot13_6$.
+\end{enumerate}
+
+In base ten, we can multiply a whole number by ten just by appending a zero. The same principle applies in any integer base greater than 1. Multiplying a base-5 whole number by 5 can be done by simply appending a zero. Multiplying a base-5 whole number by 25 ($100_5$) will append two zeros, multiplying by 125 ($1000_5$) will append three, etc.
+\CompetitionErratum{Editor's note: The original says “any (positive integer) base” and “adding a zero.” Here the base is at least 2, and appending zeros applies to whole-number numerals.}
+
+\noindent\textbf{Example:}\enspace Complete the following exercises to find an easy way to add numerals in different bases.\par
+\begin{enumerate}[label=\textbf{\alph*.},leftmargin=*]
+\item Convert $112_6$ and $23_6$ to base 10 and add them.
+\item Convert the sum back to base 6.
+\item Add: $\begin{array}{r}112_6\\+\,23_6\\\hline\end{array}$
+\item Add: $\begin{array}{r}145_6\\+\,42_6\\\hline\end{array}$ What makes this problem harder?
+\end{enumerate}
+The \textbf{addition algorithm} (method) in different number bases works the same. In the example above, you must remember that there is no “7” in base 6. “7” is written as 11 in base 6, so you write a 1 and carry a 1.
+\[
+\begin{array}{r}
+\overset{\scriptscriptstyle 11\phantom{0}}{145}{}_6\\
++\,42_6\\\hline
+231_6
+\end{array}
+\]
+
+% Source printed page 158, PDF page 172.
+\noindent\textbf{Example:}\enspace Complete the following exercises to find an easy way to subtract numerals in different bases.\par
+\begin{enumerate}[label=\textbf{\alph*.},leftmargin=*]
+\item Convert $154_6$ and $23_6$ to base 10 and subtract.
+\item Convert the difference back to base 6.
+\item Subtract: $\begin{array}{r}154_6\\-\,23_6\\\hline\end{array}$
+\item Subtract: $\begin{array}{r}212_6\\-\,34_6\\\hline\end{array}$ What makes this harder?
+\end{enumerate}
+\CompetitionErratum{Editor's note: The original labels the third instruction “d.” The labels here follow the sequence a through d.}
+
+The \textbf{subtraction algorithm} (method) in different number bases works the same. In the example above, you must remember that when you “borrow,” you are not borrowing 10, you are borrowing 6. As in base 10, we can check our subtraction with addition.
+\[
+\begin{array}{r}
+\overset{\scriptscriptstyle 168}{\cancel{212}}{}_6\\
+-\,34_6\\\hline
+134_6
+\end{array}
+\qquad
+\begin{array}{r}
+\multicolumn{1}{l}{\text{Check with addition:}}\\
+\overset{\scriptscriptstyle 11\phantom{0}}{134}{}_6\\
++\,34_6\\\hline
+212_6
+\end{array}
+\]
+When I borrow for subtraction, notice that I cheat a little and write 8 instead of $12_6$.
+
+\Needspace{6\baselineskip}
+\CompetitionPractice{Practice: Different Bases}
+Answer each in the number base used.
+\CompetitionTwoProblems{\CompetitionProblem{4.081}{$25_8\cdot10_8$}}{\CompetitionProblem{4.181}{$436_8\cdot1{,}000_8$}}
+\CompetitionTwoProblems{\CompetitionProblem{4.281}{$333_8+333_8$}}{\CompetitionProblem{4.381}{$333_6+333_6$}}
+\CompetitionTwoProblems{\CompetitionProblem{4.481}{$333_4+333_4$}}{\CompetitionProblem{4.581}{$567_8-456_8$}}
+\CompetitionTwoProblems{\CompetitionProblem{4.681}{$213_6-144_6$}}{\CompetitionProblem{4.781}{$100_6(113_6-45_6)$}}
+\CompetitionProblem{4.881}{$10000_2-1011_2$ (try it without converting to base 10).}
+\CompetitionProblem{4.981}{Subtract: $444_9-11111_3$. Write your answer in base 9.}

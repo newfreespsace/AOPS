@@ -1,0 +1,102 @@
+\CompetitionAnchor{4.6}
+% Source printed page 163, PDF page 177.
+There are some patterns that you should recognize when using fractions and decimals.
+
+There is an easy way to determine whether a fraction represents a \textbf{repeating} or a \textbf{terminating} decimal. First, let's use our calculators to determine the decimal expansion of some common fractions. Use bar notation for decimals that repeat.
+\[
+\renewcommand{\arraystretch}{1.9}
+\begin{array}{ccccc}
+\dfrac12={}&\dfrac13={}&\dfrac14={}&\dfrac15={}&\dfrac16={}\\
+\dfrac59={}&\dfrac{24}{99}={}&\dfrac{817}{999}={}&\dfrac{2}{999}={}&\dfrac{71}{999}={}\\
+\dfrac27={}&\dfrac37={}&\dfrac47={}&\dfrac57={}&\dfrac67={}
+\end{array}
+\]
+
+\CompetitionTopic{Converting by hand}
+The most common method used to convert a fraction into a decimal by hand is to divide the numerator by the denominator:
+\[
+\frac12=\CompetitionDecimalDivision{2}{1.0}{0.5}
+\qquad \frac23=\CompetitionDecimalDivision{3}{2.0}{0.\overline{6}}
+\qquad \frac4{13}=\CompetitionDecimalDivision{13}{4.000000}{0.\overline{307692}}
+\]
+
+\CompetitionTopic{Terminating/Repeating Decimals}
+The decimal expansion of a fraction in simplest form will terminate if and only if the denominator contains no prime factors other than 2 or 5.
+\CompetitionErratum{Editor's note: The original states only the necessary condition. It is sufficient as well, since a denominator of the form $2^a5^b$ divides a power of 10.}
+
+\noindent\textbf{Examples:}\enspace Figure out which of the following can be represented by terminating decimals before checking your answers with a calculator:
+\[\frac1{30}\qquad\frac78\qquad\frac3{125}\qquad\frac5{24}\qquad7\qquad\frac3{48}\]
+
+% Source printed page 164, PDF page 178.
+\CompetitionTopic{Ninths, Ninety-Ninths, etc.}
+The repeating block of a positive proper fraction whose denominator is 9, 99, 999, etc. will be the numerator. Use leading zeros where necessary.
+\CompetitionErratum{Editor's note: The original repeats “in the denominator” and gives no restriction on the fraction. The rule as stated applies to the positive proper fractions shown here.}
+\[
+\renewcommand{\arraystretch}{1.9}
+\begin{array}{rl@{\qquad}rl}
+\dfrac59&=0.\overline5 &\dfrac{24}{99}&=0.\overline{24}\\
+\dfrac{817}{999}&=0.\overline{817} &\dfrac{1}{999}&=0.\overline{001}\\
+\dfrac7{11}&=\dfrac{63}{99}=0.\overline{63} &\dfrac4{33}&=\dfrac{12}{99}=0.\overline{12}
+\end{array}
+\]
+\Needspace{9\baselineskip}
+\CompetitionPractice{Practice}
+Express as a decimal (without using a calculator):
+\[
+\renewcommand{\arraystretch}{1.9}
+\begin{array}{lll}
+\textbf{4.012}\ \dfrac{41}{99}={} &\textbf{4.112}\ \dfrac2{99}={} &\textbf{4.212}\ \dfrac{71}{999}={}\\
+\textbf{4.312}\ \dfrac2{33}={} &\textbf{4.412}\ \dfrac5{111}={} &\textbf{4.512}\ \dfrac2{37}={}
+\end{array}
+\]
+
+\textbf{Converting a repeating decimal into a fraction} requires some basic algebra. Here is an easy conversion of a decimal that you may already recognize. (See also problem 1.071.)
+\begin{align*}
+x&=0.\overline5\\
+10x&=5.\overline5\\
+10x-x&=5.\overline5-0.\overline5\\
+9x&=5\\
+x&=\frac59.
+\end{align*}
+\noindent\textbf{Examples:}\enspace Convert the following to common fractions:
+\[\textbf{1.}\ x=0.\overline{24}\qquad\textbf{2.}\ x=0.1\overline{25}\qquad\textbf{3.}\ x=0.01\overline3.\]
+Try each of these on your own before continuing.
+
+% Source printed page 165, PDF page 179.
+\noindent\textbf{Reasoning:}\par
+\begin{enumerate}[label=\textbf{\arabic*.},leftmargin=*]
+\item You should recognize $x=0.\overline{24}$ as $\dfrac{24}{99}=\dfrac8{33}$.
+\item If $x=0.1\overline{25}$ then $10x=1.\overline{25}$ and $1000x=125.\overline{25}$.
+\[1000x-10x=125.\overline{25}-1.\overline{25}.\]
+$990x=124$, so $x=\dfrac{124}{990}=\dfrac{62}{495}$.
+\item There is a nice shortcut I will use for the third example:
+If $x=0.01\overline3$, then $100x=1.\overline3$, which means that $100x=1\dfrac13$. Since $100x=\dfrac43$, dividing by 100 gives us $x=\dfrac4{300}=\dfrac1{75}$.
+\end{enumerate}
+With practice, you can use this method to quickly convert just about any repeating decimal into a common fraction.
+
+\CompetitionTopic{Sevenths}
+There is a nice pattern to the repeating block of the sevenths. Over the years I have seen several competition problems which are much simpler if you can remember this property.
+\[
+\renewcommand{\arraystretch}{1.9}
+\begin{array}{ccc}
+\dfrac17=0.\overline{142857}&\dfrac27=0.\overline{285714}&\dfrac37=0.\overline{428571}\\
+\dfrac47=0.\overline{571428}&\dfrac57=0.\overline{714285}&\dfrac67=0.\overline{857142}
+\end{array}
+\]
+There are web pages dedicated to $142{,}857$, which is called a cyclic number. I encourage you to do some research on the properties of $142{,}857$ and other cyclic numbers.
+
+% Source printed page 166, PDF page 180.
+\CompetitionPractice{Practice: Fractions and Decimals}
+Solve each \emph{without a calculator}.
+\CompetitionProblem{4.022}{What is the last digit in the decimal expansion of $\dfrac1{256}$?}
+\CompetitionProblem{4.122}{What is the 59th digit in the decimal expansion of $\dfrac5{33}$?}
+\CompetitionProblem{4.222}{Add $0.\overline{07}+0.0\overline{07}$. Express the result as a fraction in simplest form.}
+\CompetitionProblem{4.322}{What is the least positive value of $n$ that will make the decimal expansion of $\dfrac n{168}$ a terminating decimal?}
+\CompetitionErratum{Editor's note: The original does not specify that $n$ is an integer. The solution uses a positive integer numerator and gives 21. If noninteger $n$ is allowed, $n=168/10^k$ for positive integers $k$ gives arbitrarily small positive values.}
+\CompetitionProblem{4.422}{Add $\dfrac1{37}+\dfrac19+\dfrac13$. Express the result as a decimal using bar notation.}
+\CompetitionProblem{4.522}{How many digits long is the repeating block of the decimal expansion of $\dfrac{110}{111}$?}
+
+You \emph{may} use a calculator for the following problems.
+\CompetitionProblem{4.622}{A six-digit integer is formed by placing two 3-digit integers side by side. If the larger of the two integers is placed ahead of the smaller integer, the number formed is six times greater than if the smaller integer is placed ahead of the larger one. What is the sum of the two 3-digit integers?}
+\CompetitionErratum{Editor's note: The solution interprets “six times greater than” as “six times as large as.”}
+\CompetitionProblem{4.722}{Kelsey writes a 6-digit integer. Michael copies the integer but places the units digit first, maintaining the order of the remaining five digits (for example, $123{,}456$ becomes $612{,}345$). If Michael's integer is five times Kelsey's, what is Michael's integer?}
