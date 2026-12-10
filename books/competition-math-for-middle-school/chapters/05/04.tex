@@ -1,0 +1,71 @@
+\CompetitionAnchor{5.4}
+% 原书印刷第 204 页，PDF 第 218 页。
+下面的大部分面积公式你可能已经学过。这里列出最重要的几个，供你复习。
+
+\noindent\textbf{平行四边形：} $A=bh$。
+
+\CompetitionTwoProblems{\noindent\textbf{三角形：} $A=\frac12bh$\par\GeometryDiagram{.75}{area-triangle}}{\noindent\textbf{梯形：} $A=\frac12h(b_1+b_2)$\par\GeometryDiagram{.72}{area-trapezoid}}
+
+\noindent\textbf{筝形：} $A=\frac12ab$，其中 $a$、$b$ 为两条对角线的长度。
+
+\noindent\textbf{圆：} $A=\pi r^2$，其中 $r$ 为半径。
+
+还应熟悉求三角形面积的\textbf{海伦公式}。已知三边长 $a$、$b$、$c$ 和半周长 $s$（周长的一半），则：
+\[A=\sqrt{s(s-a)(s-b)(s-c)}.\]
+
+还有几十种面积公式涉及三角函数或更复杂的运算。我的记性很差，不过我发现，通常掌握以上公式就够了。
+
+如果你的记性比我好，可以试着记住由边长求正六边形和正八边形面积的公式。
+\GeometryDiagram{.50}{area-polygons}
+
+% 原书印刷第 205 页，PDF 第 219 页。
+\noindent\textbf{正六边形：} $A=\dfrac{3s^2\sqrt3}{2}$。
+\GeometryDiagram{.21}{area-hexagon}
+\noindent\textbf{正八边形：} $A=2s^2\sqrt2+2s^2$。
+\GeometryDiagram{.21}{area-octagon}
+
+如果还没推导过，可以结合上面的图，用特殊直角三角形的知识自己推导一遍。
+
+许多有趣的面积题涉及重叠区域面积的加减，或勾股定理的各种应用，有的题会同时用到两者。
+
+\noindent\textbf{例题：}下图两个阴影区域都是\textbf{月牙形}。$ABC$、$AXB$、$BYC$ 都是半圆，$AB=8\,\mathrm{cm}$，$BC=12\,\mathrm{cm}$。求阴影月牙形的面积之和。
+\GeometryDiagram{.43}{hippocrates-lunes}
+
+\noindent\textbf{分析：}我发现，画出下面这样的图很有帮助：
+\GeometryLunesAreas{减去}
+
+注意，两个阴影月牙形的面积之和（$48\,\mathrm{cm}^2$）等于三角形的面积。对任意直角三角形，按这种方式构成的两个阴影月牙形都具有这个性质。约 2500 年前，希波克拉底就证明了它！试着想一想其中与勾股定理的联系（参见 5.3 节中的半圆面积例题）。
+
+% 原书印刷第 206 页，PDF 第 220 页。
+\CompetitionTopic{面积：逆推法}
+要从一个图形求出其他未知量，面积常常能帮上忙。
+
+\noindent\textbf{例题：}一个直角三角形的三边长分别为 5、12、13。求斜边上的高。
+
+\noindent\textbf{分析：}求直角三角形的面积，最简单的方法通常是用两条直角边分别作底和高，也可以用斜边作底、用斜边上的高作高。所以 5 与 12 的乘积一定等于 13 与所求高的乘积：
+\[13a=5\cdot12,\qquad a=\frac{60}{13}.\]
+\GeometryDiagram{.36}{area-hypotenuse}
+
+\noindent\textbf{例题：}一个三角形的面积为 $30\,\mathrm{cm}^2$，周长为 $30\,\mathrm{cm}$。求它的内切圆面积。
+
+\noindent\textbf{分析：}可以利用三角形内切圆半径与三角形面积的关系。
+\GeometryDiagram{.41}{area-inradius}
+
+三角形 $AXB$、$AXC$、$BXC$ 分别以 $AB$、$AC$、$BC$ 为底时，高都等于内切圆的半径 $r$。这三个小三角形的面积之和就是大三角形的面积：
+\[\tfrac12(AB+AC+BC)r=30,\qquad\text{所以 }\tfrac12(30)r=30.\]
+
+解得 $r=2\,\mathrm{cm}$，所以圆的面积为 $4\pi\,\mathrm{cm}^2$。
+
+% 原书印刷第 207 页，PDF 第 221 页。
+\CompetitionPractice{练习：面积}
+\CompetitionFigureProblem{5.090}{大正方形的边长为 $8\,\mathrm{cm}$。求小正方形的面积。}{\GeometryImage{area-090}}
+\CompetitionProblem{5.190}{三角形 $ABC$ 的顶点为 $A(-7,2)$、$B(-1,10)$、$C(14,2)$。求它的面积。}
+\CompetitionFigureProblem{5.290}{如图，分别以四分之一圆的两条边界半径为直径作两个重叠的半圆。求各阴影区域的总面积。}{\GeometryImage{area-290}}
+\CompetitionErratum{译者注：原书只说半圆的圆心在半径上。图中两条半径分别是两个半圆的直径。}
+\CompetitionProblem{5.390}{一个六边形的边长为 $4\,\mathrm{cm}$，既有内切圆，又有外接圆。求两个圆之间的区域（圆环）的面积。}
+\CompetitionProblem{5.490}{正八边形 $ABCDEFGH$ 的边长为 $2\,\mathrm{cm}$。求正方形 $ACEG$ 的面积。}
+\CompetitionFigureProblem{5.590}{线段 $AB$ 与 $BC$ 的长度之比为 $1:3$。图中阴影部分与非阴影部分的面积之比是多少？}{\GeometryImage{area-590}}
+\CompetitionProblem{5.690}{一个菱形的边长为 $17\,\mathrm{cm}$，较短的对角线长 $16\,\mathrm{cm}$。求它的面积。}
+\CompetitionFigureProblem{5.790}{两个圆的圆心相距 $1\,\mathrm{cm}$。求阴影区域的面积。}{\GeometryImage{area-790}}
+\CompetitionProblem{5.890}{三边长均为整数厘米且周长为 $15\,\mathrm{cm}$ 的三角形，面积最小是多少？答案四舍五入到百分位。}
+\CompetitionProblem{5.990}{一个菱形的两条对角线分别长 $6\,\mathrm{cm}$ 和 $8\,\mathrm{cm}$。求它的一条边所对应的高。}

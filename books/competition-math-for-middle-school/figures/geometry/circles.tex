@@ -1,0 +1,322 @@
+% Section 5.2. Source PDF pages 199–206.
+\newcommand\GeometryCirclePoints[2]{%
+  \draw (0,0) circle[radius=#1 cm];
+  \foreach \vertex/\angle in {#2}{\coordinate (\vertex) at (\angle:#1);}
+}
+\DeclareGeometryDiagram{central-inscribed}{%
+  \GeometryCirclePoints{1.42}{A/180,C/90,D/308}
+  \draw[<-] (-2.84,0)--(0,0) node[above left] {$B$};
+  \draw[->] (0,0)--(0,2.02);
+  \draw (A)--(D)--(C);
+  \node[above left] at (A) {$A$};
+  \node[above right] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+}
+\DeclareGeometryDiagram{tangent-radius}{%
+  \draw (0,0) circle[radius=1.31cm];
+  \draw[<->] (-1.8,1.31)--(1.8,1.31);
+  \draw[->] (0,0)--(0,1.89);
+  \coordinate (T) at (0,1.31);
+  \coordinate (C) at (0,0);
+  \coordinate (P) at (1,1.31);
+  \GeometryRightAngle{P}{T}{C}
+}
+\DeclareGeometryDiagram{chord-radius}{%
+  \GeometryCirclePoints{1.35}{A/153,B/27}
+  \coordinate (C) at (0,0);
+  \coordinate (O) at (0,{1.35*sin(27)});
+  \draw (A)--(B) (C)--(0,1.35);
+  \GeometryRightAngle{A}{O}{C}
+  \GeometryTick{A}{O}\GeometryTick{B}{O}
+}
+\DeclareGeometryDiagram{inscribed-angle}{%
+  \GeometryCirclePoints{1.40}{A/188,B/63,C/6}
+  \draw (B)--(A)--(C);
+  \node[right] at ($(A)+(.51,.27)$) {$x^\circ$};
+  \node[above right] at (34:1.39) {$2x^\circ$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{inscribed-proof}{%
+  \GeometryCirclePoints{1.45}{X/193,Z/13,W/78}
+  \coordinate (Y) at (0,0);
+  \draw (X)--(W)--(Y) (X)--(Z);
+  \node[left] at (X) {$X$};
+  \node[right] at (Z) {$Z$};
+  \node[above] at (W) {$W$};
+  \node[below] at (Y) {$Y$};
+  \node at (-.88,-.06) {$a$};
+  \node at (-.22,.23) {$b$};
+  \node at (.44,.33) {$c$};
+  \node[above right] at (49:1.45) {$d$};
+  \node at (.09,.96) {$e$};
+}
+
+\newcommand\GeometryTangentChord{%
+  \GeometryCirclePoints{1.35}{T/126,E/-32}
+  \draw[<->] ($(T)+(216:.95)$)--($(T)+(36:.90)$);
+  \draw (T)--(E);
+  \node[right] at ($(T)+(.19,.01)$) {$a$};
+  \node[above right] at (49:1.35) {$b$};
+}
+\DeclareGeometryDiagram{circle-example-1}{%
+  \GeometryTangentChord
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-proof-1}{%
+  \GeometryTangentChord
+  \coordinate (D) at (-54:1.35);
+  \coordinate (P) at ($(T)+(36:.90)$);
+  \draw[geometry hidden] (T)--(D);
+  \GeometryRightAngle{P}{T}{D}
+  \node at (-.06,.55) {$x$};
+  \node[below right] at (D) {$y$};
+}
+
+\newcommand\GeometryCircleSecantAngle{%
+  \GeometryCirclePoints{1.38}{A/51,C/-28}
+  \coordinate (O) at (0,0);
+  \coordinate (X) at (-3.60,-.60);
+  \coordinate (P) at ($(X)!(O)!(A)$);
+  \coordinate (Q) at ($(X)!(O)!(C)$);
+  \coordinate (B) at ($(A)!2!(P)$);
+  \coordinate (D) at ($(C)!2!(Q)$);
+  \draw (A)--(X)--(C);
+  \node at ($(X)+(.48,.08)$) {$a$};
+  \node[left] at (180:1.38) {$b$};
+  \node[right] at (15:1.38) {$c$};
+  \GeometryDot{O}
+}
+\DeclareGeometryDiagram{circle-example-2}{\GeometryCircleSecantAngle}
+\DeclareGeometryDiagram{circle-proof-2}{%
+  \GeometryCircleSecantAngle
+  \draw[geometry hidden] (B)--(C);
+  \node[below right] at ($(B)+(.19,.02)$) {$x$};
+  \node[above left] at ($(C)+(-.24,.02)$) {$y$};
+}
+\DeclareGeometryDiagram{circle-example-3}{%
+  \GeometryCirclePoints{1.39}{T/118,A/205,B/-23}
+  \coordinate (P) at ($(T)+(28:1.2)$);
+  \coordinate (X) at (intersection of B--A and T--P);
+  \draw[->] (X)--(P);
+  \draw (X)--(B);
+  \node at ($(X)+(.42,.08)$) {$a$};
+  \node[left] at (173:1.39) {$b$};
+  \node[right] at (14:1.39) {$c$};
+  \GeometryDot{0,0}
+}
+\newcommand\GeometryCircleCrossedChords{%
+  \GeometryCirclePoints{1.38}{W/125,X/43,Y/-23,Z/213}
+  \coordinate (V) at (intersection of W--Y and Z--X);
+  \draw (W)--(Y) (Z)--(X);
+  \node[left] at (178:1.38) {$a$};
+  \node[right] at (10:1.38) {$b$};
+  \node[left,xshift=-1.8mm] at (V) {$c$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-example-4}{\GeometryCircleCrossedChords}
+\DeclareGeometryDiagram{circle-proof-4}{%
+  \GeometryCircleCrossedChords
+  \draw[geometry hidden] (Z)--(Y);
+  \node[above left] at (W) {$W$};
+  \node[above right] at (X) {$X$};
+  \node[below right] at (Y) {$Y$};
+  \node[below left] at (Z) {$Z$};
+  \node[above,yshift=1.6mm] at (V) {$V$};
+  \node at (-.66,-.49) {$b/2$};
+  \node at (.69,-.48) {$a/2$};
+}
+\newcommand\GeometryCircleParallelChords{%
+  \begin{scope}[rotate=11]
+    \GeometryCirclePoints{1.37}{A/149,B/31,C/329,D/211}
+    \draw[<->,geometry parallel] ($(A)!-.4!(B)$)--($(A)!1.4!(B)$);
+    \draw[<->,geometry parallel] ($(D)!-.4!(C)$)--($(D)!1.4!(C)$);
+    \node[left] at (180:1.37) {$a$};
+    \node[right] at (0:1.37) {$b$};
+    \GeometryDot{0,0}
+  \end{scope}
+}
+\DeclareGeometryDiagram{circle-example-5}{\GeometryCircleParallelChords}
+\DeclareGeometryDiagram{circle-proof-5}{%
+  \GeometryCircleParallelChords
+  \draw[geometry hidden] (D)--(B);
+  \node[below left,xshift=-2.5mm] at (B) {$a/2$};
+  \node[above right,xshift=2.5mm] at (D) {$b/2$};
+}
+\newcommand\GeometryCircleQuadrilateral{%
+  \GeometryCirclePoints{1.4}{W/126,X/326,Y/289,Z/206}
+  \draw (W)--(X)--(Y)--(Z)--cycle;
+  \node at (-.64,.52) {$a$};
+  \node at (.52,-1.00) {$b$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-example-6}{\GeometryCircleQuadrilateral}
+\DeclareGeometryDiagram{circle-proof-6}{%
+  \GeometryCircleQuadrilateral
+  \node[above left] at (W) {$W$};
+  \node[right] at (X) {$X$};
+  \node[below] at (Y) {$Y$};
+  \node[left] at (Z) {$Z$};
+}
+
+\DeclareGeometryDiagram{circle-030}{%
+  \GeometryCirclePoints{1.19}{T/90,A/230}
+  \coordinate (P) at ($(T)+({2*1.19*sin(70)},0)$);
+  \draw[<-] (-1.23,1.19)--(P);
+  \draw (T)--(A)--(P);
+  \GeometryTick{T}{A}\GeometryTick{T}{P}
+  \node[below left,xshift=-3mm] at (P) {$35^\circ$};
+  \node[below right] at (302:1.17) {$x$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-130}{%
+  \GeometryCirclePoints{1.21}{A/180,B/20,C/280}
+  \coordinate (P) at ($(A)!1.6!(B)$);
+  \draw (A)--(C)--(P)--cycle;
+  \node[above] at (92:1.21) {$160^\circ$};
+  \node[below left,xshift=-2mm] at (P) {$35^\circ$};
+  \node[above,yshift=1mm] at (C) {$95^\circ$};
+  \node[below left] at (229:1.21) {$x$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-230}{%
+  \GeometryCirclePoints{1.20}{A/120,B/40,C/350,D/220}
+  \coordinate (P) at (intersection of A--B and D--C);
+  \draw (A)--(P)--(D);
+  \node[above right] at (72:1.2) {$80^\circ$};
+  \node[left] at (171:1.2) {$100^\circ$};
+  \node[below] at (287:1.2) {$150^\circ$};
+  \node[left,xshift=-4.5mm] at (P) {$x$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-330}{%
+  \GeometryCirclePoints{1.19}{A/122,B/18,C/240,D/179}
+  \coordinate (X) at (intersection of A--C and D--B);
+  \draw (C)--(A)--(B)--(D);
+  \node[above left] at (150:1.19) {$30^\circ$};
+  \node[below right] at (A) {$80^\circ$};
+  \node[below right] at (X) {$x$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-430}{%
+  \GeometryCirclePoints{1.24}{A/94,B/189,C/231,D/326}
+  \draw (A)--(B)--(C)--(D)--cycle;
+  \node[above left] at (145:1.24) {$95^\circ$};
+  \node[below left] at (212:1.24) {$40^\circ$};
+  \node[right] at (B) {$x$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-530}{%
+  \GeometryCirclePoints{1.23}{A/143,B/285,C/41}
+  \coordinate (P) at ($(A)!1.59!(C)$);
+  \draw (A)--(P)--(B)--cycle;
+  \node[below right] at (A) {$70^\circ$};
+  \node[above] at (B) {$70^\circ$};
+  \node[left] at ($(P)!.53!(B)$) {$x$};
+  \node[below left] at (226:1.23) {$120^\circ$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{circle-630}{%
+  \GeometryCirclePoints{1.26}{A/100,B/-10,C/240}
+  \coordinate (O) at (0,0);
+  \draw (A)--(B)--(C)--(O)--cycle;
+  \node[above left] at (169:1.26) {$140^\circ$};
+  \node[below right,xshift=2mm,yshift=-.8mm] at (A) {$x$};
+  \GeometryTick{A}{B}\GeometryTick{C}{B}
+}
+\DeclareGeometryDiagram{circle-730}{%
+  \GeometryCirclePoints{1.04}{A/105,B/-62}
+  \coordinate (Q) at ($(A)!1.42!(B)$);
+  \coordinate (P) at ($(A)+(1.66,-.15)$);
+  \coordinate (R) at ($(A)!.60!(P)$);
+  \coordinate (S) at ($(R)+(Q)-(A)$);
+  \draw[geometry parallel] (A)--(Q);
+  \draw[<->,geometry parallel] ($(R)!-.24!(S)$)--($(R)!1.06!(S)$);
+  \draw (A)--(P)--(Q);
+  \node[below right] at (A) {$63^\circ$};
+  \node[below left] at (P) {$x$};
+}
+\DeclareGeometryDiagram{circle-830}{%
+  \GeometryCirclePoints{1.20}{A/70,B/-70}
+  \coordinate (O) at (0,0);
+  \coordinate (X) at ({1.2/cos(70)},0);
+  \draw (A)--(O)--(B) (A)--(B);
+  \draw[<-] ($(A)!-.70!(X)$)--(X);
+  \draw[<-] ($(B)!-.70!(X)$)--(X);
+  \node[right] at ($(O)+(.19,0)$) {$x$};
+  \node[left,xshift=-2mm] at (X) {$40^\circ$};
+}
+\DeclareGeometryDiagram{circle-930}{%
+  \GeometryCirclePoints{1.23}{A/133,B/91,C/38,D/341,E/203}
+  \draw (A)--(B)--(C)--(D)--(E)--cycle (A)--(D);
+  \node[below] at (B) {$125^\circ$};
+  \node[above right] at (E) {$80^\circ$};
+  \node[right] at (9:1.23) {$x$};
+  \GeometryDot{0,0}
+}
+
+\newcommand\GeometryThreeArcs{%
+  \coordinate (A) at (-1.08,.65);
+  \coordinate (B) at (1.08,.65);
+  \coordinate (C) at (0,{.65-1.08*sqrt(3)});
+  \draw ($(A)+(0:1.08)$) arc[start angle=0,end angle=300,radius=1.08cm];
+  \draw ($(B)+(240:1.08)$) arc[start angle=240,end angle=540,radius=1.08cm];
+  \draw ($(C)+(120:1.08)$) arc[start angle=120,end angle=420,radius=1.08cm];
+}
+\DeclareGeometryDiagram{three-arcs}{%
+  \GeometryThreeArcs
+  \draw[geometry hidden] ($(A)+(300:1.08)$) arc[start angle=300,end angle=360,radius=1.08cm];
+  \draw[geometry hidden] ($(B)+(180:1.08)$) arc[start angle=180,end angle=240,radius=1.08cm];
+  \draw[geometry hidden] ($(C)+(60:1.08)$) arc[start angle=60,end angle=120,radius=1.08cm];
+}
+\DeclareGeometryDiagram{three-arcs-proof}{%
+  \GeometryThreeArcs
+  \draw[geometry hidden] (A)--(B)--(C)--cycle;
+}
+\DeclareGeometryDiagram{pentagon-arc}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (216:1.15);
+  \coordinate (E) at (324:1.15);
+  \coordinate (C) at ($(B)+(288:1.15)$);
+  \coordinate (D) at ($(E)+(252:1.15)$);
+  \draw (E)--(D)--(C)--(B) arc[start angle=216,end angle=-36,radius=1.15cm];
+  \draw[geometry hidden] (B)--(A)--(E) (B) arc[start angle=216,end angle=324,radius=1.15cm];
+}
+\DeclareGeometryDiagram{perimeter-040}{%
+  \draw (1.75,0) arc[start angle=0,end angle=180,radius=1.75cm]
+        --(-1.05,0) arc[start angle=180,end angle=0,radius=1.05cm]--cycle;
+}
+\DeclareGeometryDiagram{perimeter-140}{%
+  \draw[geometry hidden] (-.71,-.71) rectangle (.71,.71);
+  \foreach \x/\y/\start in {-.71/.71/0,.71/.71/270,.71/-.71/180,-.71/-.71/90}{%
+    \draw ($(\x,\y)+(\start:.71)$) arc[start angle=\start,end angle={\start+270},radius=.71cm];
+  }
+}
+\DeclareGeometryDiagram{perimeter-240}{%
+  \coordinate (A) at (-.58,0);
+  \coordinate (B) at (.58,0);
+  \draw ($(A)+(60:1.16)$) arc[start angle=60,end angle=300,radius=1.16cm]
+        ($(B)+(240:1.16)$) arc[start angle=240,end angle=480,radius=1.16cm];
+  \draw[geometry hidden] ($(A)+(-60:1.16)$) arc[start angle=-60,end angle=60,radius=1.16cm]
+        ($(B)+(120:1.16)$) arc[start angle=120,end angle=240,radius=1.16cm];
+  \GeometryDot{A}\GeometryDot{B}
+  \node[left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+}
+\DeclareGeometryDiagram{perimeter-340}{%
+  \draw[geometry hidden] (0:1.02)--(60:1.02)--(120:1.02)--(180:1.02)--(240:1.02)--(300:1.02)--cycle;
+  \draw (120:1.02)--(0,{sqrt(3)*1.02})--(60:1.02)
+        (0:1.02)--({1.53},{-.51*sqrt(3)})--(300:1.02)
+        (240:1.02)--({-1.53},{-.51*sqrt(3)})--(180:1.02);
+  \foreach \a in {0,120,240}{\draw (\a:1.02) arc[start angle=\a,end angle={\a+60},radius=1.02cm];}
+}
+\DeclareGeometryDiagram{perimeter-440}{%
+  \coordinate (P) at ({-sqrt(3)/2},0);
+  \coordinate (A) at (150:1);
+  \coordinate (B) at (210:1);
+  \draw (30:1)--(90:1)--(A)--(B)--(270:1)--(330:1)--cycle;
+  \draw (P)--($(P)+(212:1.5)$);
+  \GeometryDot{P}
+  \draw[geometry hidden] ($(P)+(90:1.5)$) arc[start angle=90,end angle=270,radius=1.5cm]
+        ($(A)+(90:1)$) arc[start angle=90,end angle=30,radius=1cm]
+        ($(B)+(270:1)$) arc[start angle=270,end angle=330,radius=1cm];
+}

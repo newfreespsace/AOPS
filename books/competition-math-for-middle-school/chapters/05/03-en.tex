@@ -1,0 +1,200 @@
+\CompetitionAnchor{5.3}
+% Source printed page 193, PDF page 207.
+Perhaps the most useful (and most often used) tool in Geometry is the \textbf{Pythagorean theorem}. An entire book could be filled with problems involving the Pythagorean theorem (many have). The sum of the squares of the legs of a right triangle is equal to the square of the hypotenuse, or, as you probably know it:
+\[a^2+b^2=c^2.\]
+
+There are hundreds of proofs of the Pythagorean theorem which I encourage you to research on your own. Below is one that you may be able to discover on your own:
+\CompetitionFigureProblem{5.540}{Use the diagram to the right to write a proof of the Pythagorean theorem.\par\textbf{Hint:} Find the area of the figure in two different ways.}{\GeometryImage{pythagorean-proof}}
+
+The \textbf{converse of the Pythagorean theorem} is also true. If the three sides of a triangle satisfy $a^2+b^2=c^2$, then the triangle is a right triangle. A set of three positive integers which satisfy the Pythagorean theorem is called a \textbf{Pythagorean triple}.
+
+Knowing the most common \textbf{Pythagorean triples} is very helpful in recognizing and solving problems (see the appendix in the original book, PDF page 378). It is possible to generate a complete list of Pythagorean triples.
+
+Choose any two positive integers $a$ and $b$ ($a>b$) and plug them into the following diagram to find the sides of the right triangle. Use some algebra to figure out why this always works before looking ahead.
+\GeometryDiagram{.27}{triple-generator}
+
+% Source printed page 194, PDF page 208.
+\CompetitionTopic{Pythagorean Triples}
+\GeometryDiagram{.27}{triple-generator-repeat}
+\begin{align*}
+(2ab)^2+(a^2-b^2)^2&=(a^2+b^2)^2,\\
+4a^2b^2+a^4-2a^2b^2+b^4&=a^4+2a^2b^2+b^4,\\
+a^4+2a^2b^2+b^4&=a^4+2a^2b^2+b^4.
+\end{align*}
+The sum of the squares of the legs in the diagram above will always equal the square of the hypotenuse, no matter what numbers are selected for $a$ and $b$ under the stated conditions.
+\CompetitionErratum{Editor's note: The displayed construction produces right triangles from the given inputs. To obtain all positive integer triples, include positive integer multiples of the primitive triples it produces.}
+
+There are some patterns which make many of the Pythagorean triples easy to remember.
+
+Of course, the easiest triples to remember are multiples of the common ones like 3-4-5, 6-8-10, and 15-20-25.
+
+\noindent\textbf{When the short leg is an odd integer:}
+\[3\text{-}4\text{-}5,\quad5\text{-}12\text{-}13,\quad7\text{-}24\text{-}25,\quad9\text{-}40\text{-}41,\quad11\text{-}60\text{-}61,\ \ldots\]
+
+Let's use 5-12-13 as our example. The difference between consecutive squares ($12^2$ and $13^2$) is the same as the sum of the numbers being squared. Consider this: to get from $12^2$ to $13^2$, you need to add a 12 and a 13 (see diagram), therefore $13^2-12^2=13+12=5^2$.
+\GeometryDiagram{.29}{difference-of-squares}
+\begin{align*}5+4&=3^2, &\text{so }5^2-4^2&=3^2,\\13+12&=5^2, &13^2-12^2&=5^2,\\25+24&=7^2, &25^2-24^2&=7^2,\\41+40&=9^2, &41^2-40^2&=9^2,\\61+60&=11^2, &61^2-60^2&=11^2,\quad\text{etc.}\end{align*}
+
+\noindent\textbf{8-15-17 (and 12-35-37):} Notice the difference between the long sides is two this time. The difference of the squares of two numbers whose difference is two is twice their sum.
+\begin{align*}2(17+15)&=8^2,&\text{so }17^2-15^2&=8^2,\\2(37+35)&=12^2,&\text{so }37^2-35^2&=12^2.\end{align*}
+
+\noindent\textbf{20-21-29:} Remember this one, it is an oddball that comes up in a lot of problems.
+
+% Source printed page 195, PDF page 209.
+\noindent\textbf{Example:} On a map, Salem is 28 miles due south of Springfield and 45 miles due west of Richmond. How many miles is Richmond from Springfield?
+
+\noindent\textbf{Reasoning:} Sketching a quick diagram we find that this is a simple Pythagorean theorem problem: $28^2+45^2=c^2$, so $c=53$.
+\GeometryMap{Springfield}{Salem}{Richmond}
+
+\noindent\textbf{Example:} Chord $AB$ is $18\,\mathrm{cm}$ long and tangent to the smaller of two concentric circles. What is the area between the two circles?
+
+\noindent\textbf{Reasoning:} With concentric circles, designate $r$ for the smaller radius and $R$ for the larger radius. We are trying to find $\pi(R^2-r^2)$.
+\GeometryDiagram{.31}{concentric-ring}
+
+If $AB$ is $18\,\mathrm{cm}$, $AX=9\,\mathrm{cm}$. $AC=R$ and $XC=r$. By the Pythagorean theorem, $9^2+r^2=R^2$, so $81=R^2-r^2$, making $\pi(R^2-r^2)$ equal to $81\pi\,\mathrm{cm}^2$.
+\CompetitionErratum{Editor's note: The original solution calls $AB$ 18 inches. The problem gives 18 centimeters, which is the unit used here.}
+
+\noindent\textbf{Example:} Semicircles have their diameters on the sides of right triangle $ABC$. The area of the small semicircle is $5\pi\,\mathrm{cm}^2$, and the medium semicircle has an area of $7\pi\,\mathrm{cm}^2$. What is the area of the large semicircle?
+\GeometryDiagram{.25}{semicircle-areas}
+\noindent\textbf{Reasoning:} We could find the lengths of the sides of the triangle by finding the radii of the semicircles, use the Pythagorean theorem to find the missing side length, then use it to find the area of the largest semicircle. We could also recognize that by the Pythagorean theorem, the sum of the areas of two smaller circles (of radius $a$ and $b$) is equal to the area of the larger circle (of radius $c$): $\pi a^2+\pi b^2=\pi c^2$. The same equality holds for the semicircles, giving $12\pi\,\mathrm{cm}^2$.
+\CompetitionErratum{Editor's note: The original moves directly from the full-circle identity to the semicircle area. All three full-circle areas are halved in applying the identity.}
+
+% Source printed page 196, PDF page 210.
+\CompetitionPractice{Practice: The Pythagorean theorem}
+\CompetitionProblem{5.050}{Parker rides his bicycle 5 miles south, then 5 miles west, then 7 more miles south. How far is he from where he started?}
+\CompetitionFigureProblem{5.150}{Express the distance between opposite corners of a cube of edge length $2\,\mathrm{cm}$ in simplest radical form.}{\GeometryImage{pyth-150}}
+\CompetitionProblem{5.250}{An ant is crawling along the outside of the box below. What is the shortest distance he can walk from $A$ to $B$ along the path shown?}
+\GeometryDiagram{.45}{pyth-250}
+\CompetitionProblem{5.350}{There is a shorter path from $A$ to $B$ in the diagram above. What is the shortest distance along the outside of the box from $A$ to $B$? Express your answer as a decimal rounded to the nearest tenth.}
+\CompetitionProblem{5.450}{A 50-foot ladder rests against a wall so that the top of the ladder is 48 feet from the ground. As you start to climb the ladder it slips. If the top of the ladder drops 8 feet, how many feet does the bottom of the ladder slide from its original position?}
+\CompetitionProblem{5.550}{Write an expression to represent the distance between opposite corners of a right rectangular prism whose edge lengths are $a$, $b$, and $c$.}
+\CompetitionFigureProblem{5.650}{A cylinder with a $4\,\mathrm{cm}$ diameter is $4\,\mathrm{cm}$ tall. What is the length of the shortest path from the base to a point at the top of the cylinder on the opposite side? Express your answer in centimeters as a decimal rounded to the tenth.}{\GeometryImage{pyth-650}}
+
+% Source printed page 197, PDF page 211.
+\CompetitionTopic{Special Right Triangles}
+There are two right triangles which occur quite frequently. Knowing the relationship between their sides is key to solving many competition problems which involve the Pythagorean theorem.
+
+\noindent\textbf{Example:} What is the diagonal measure of a square whose sides measure $3\,\mathrm{cm}$?
+
+\noindent\textbf{Reasoning:} Drawing the diagonal of a square divides it into two congruent right triangles, each of which has angles measuring 45, 45, and 90 degrees.
+\GeometryDiagram{.23}{square-diagonal}
+
+Using the Pythagorean theorem, we discover that the diagonal length of a $3\,\mathrm{cm}$ square is $3\sqrt2\,\mathrm{cm}$.
+
+For a square of side length 7, the diagonal measure would be $7\sqrt2$.
+
+A square of side length $x$ has diagonal measure $x\sqrt2$.
+
+\noindent\textbf{Example:} What is the altitude of an equilateral triangle whose sides measure $4\,\mathrm{cm}$?
+
+\noindent\textbf{Reasoning:} Drawing the altitude of an equilateral triangle divides it into two congruent right triangles, each of which has angles measuring 30, 60, and 90 degrees.
+\GeometryDiagram{.24}{equilateral-altitude}
+
+Using the Pythagorean theorem, we discover that the altitude of a $4\,\mathrm{cm}$ equilateral triangle is $2\sqrt3\,\mathrm{cm}$.
+
+The altitude of a $14\,\mathrm{cm}$ equilateral triangle is $7\sqrt3\,\mathrm{cm}$.
+
+The altitude of an equilateral triangle of side length $x$ is $\dfrac{x\sqrt3}{2}$.
+
+% Source printed page 198, PDF page 212.
+\CompetitionTopic{Special Right Triangles}
+\noindent\textbf{The 45-45-90 right triangle:} (One-half of a square).
+
+Given leg length $a$, the hypotenuse is $a\sqrt2$.
+
+Given the hypotenuse length $a$, divide by $\sqrt2$ to find the length of the legs: $\dfrac a{\sqrt2}=\dfrac{a\sqrt2}{2}$.
+\GeometryDiagram{.56}{right-45}
+
+\noindent\textbf{The 30-60-90 right triangle:} (One-half of an equilateral triangle).
+
+The hypotenuse of a 30-60-90 right triangle is twice the length of the short leg. The long leg of a 30-60-90 right triangle is equal to the product of the short leg and $\sqrt3$. If you remember the first case, you should be able to apply it to get the other two cases below:
+\GeometryDiagram{.61}{right-30}
+
+% Source printed page 199, PDF page 213.
+\noindent\textbf{Example:} What is the area of a regular hexagon whose sides measure $2\,\mathrm{cm}$?
+
+\noindent\textbf{Reasoning:} A hexagon can be formed by joining six equilateral triangles. Each triangle has sides equal in length to the sides of the hexagon ($2\,\mathrm{cm}$) and an altitude of $\sqrt3\,\mathrm{cm}$. Each triangle therefore has an area of $\sqrt3\,\mathrm{cm}^2$, making the area of the hexagon $6\sqrt3\,\mathrm{cm}^2$.
+\GeometryDiagram{.25}{hexagon-triangles}
+
+\noindent\textbf{Example:} What is the height of the stack of three congruent circles of radius $12\,\mathrm{cm}$?
+\GeometryDiagram{.22}{stacked-circles}
+
+\noindent\textbf{Reasoning:} Connect the centers of the circles to form an equilateral triangle. The triangle has an altitude of $12\sqrt3\,\mathrm{cm}$. We need to add the radius ($12\,\mathrm{cm}$) twice to get the height of the stack: $(12\sqrt3+24)\,\mathrm{cm}$.
+\GeometryDiagram{.22}{stacked-circles-proof}
+
+\noindent\textbf{Example:} What is the radius of the inscribed circle in an equilateral triangle of edge length $6\,\mathrm{cm}$?
+
+\noindent\textbf{Reasoning:} If we draw all three altitudes of an equilateral triangle, the triangle is divided into six congruent 30-60-90 triangles. The altitude is $3\sqrt3\,\mathrm{cm}$. Notice the relationship between $a$ and $b$ in the diagram: $b=2a$. This makes $a$ equal to one-third of the altitude, or $\sqrt3\,\mathrm{cm}$.
+\GeometryDiagram{.34}{incircle-equilateral}
+
+You can only use these relationships for the specific triangles. Do not try to apply the properties of a 30-60-90 triangle to a triangle that you are not sure is a 30-60-90 triangle.
+
+% Source printed page 200, PDF page 214.
+\CompetitionPractice{Practice: Special Right Triangles}
+Irrational answers should be left in radical form.
+
+\CompetitionProblem{5.060}{Riding your bicycle, you roll over a piece of gum which sticks to the bottom of your 24-inch diameter tire. You roll forward and the tire makes a $120^\circ$ rotation. How high above the ground is the gum on the tire?}
+\CompetitionFigureProblem{5.160}{Equilateral triangle $XYZ$ is inscribed in equilateral triangle $ABC$ as shown. What is the ratio of the area of triangle $XYZ$ to the area of triangle $ABC$?}{\GeometryImage{pyth-160}}
+\CompetitionFigureProblem{5.260}{The vertices of a cube of side length $2\,\mathrm{cm}$ are connected to form a triangle as shown. What is the area of the triangle?}{\GeometryImage{pyth-260}}
+\CompetitionFigureProblem{5.360}{What is the height of a STOP sign (regular octagon) whose sides are one foot long?}{\GeometryImage{pyth-360}}
+\CompetitionProblem{5.460}{Find the length $AC$ in regular hexagon $ABCDEF$ if the perimeter of the hexagon is $24\,\mathrm{cm}$.}
+\CompetitionProblem{5.560}{The midpoints of a hexagon are connected to form a smaller hexagon. What is the ratio of the perimeter of the small hexagon to the perimeter of the large hexagon?}
+\CompetitionErratum{Editor's note: The original solution treats the larger hexagon as regular, giving $\sqrt3/2$. The ratio need not have that value for a general hexagon.}
+\CompetitionFigureProblem{5.660}{What is the area of the smaller of the two concentric circles if the side length of the equilateral triangle is $8\,\mathrm{cm}$?}{\GeometryImage{pyth-660}}
+\CompetitionProblem{5.760}{An isosceles right triangle has hypotenuse length $x$. What is the area of the triangle in terms of $x$?}
+
+% Source printed page 201, PDF page 215.
+\CompetitionTopic{The Distance Formula}
+The distance between points on the plane can be found using the Pythagorean theorem.
+
+\noindent\textbf{Example:} Find the distance between $(5,-4)$ and $(-3,2)$ on the coordinate plane.
+
+\noindent\textbf{Reasoning:} If we connect the points on the plane, we can create a right triangle in which the distance between the points is the hypotenuse.
+\GeometryDistancePlot
+
+To find the width of the triangle, we subtract the $x$-coordinates. To find the height of the right triangle, we subtract the $y$-coordinates.
+
+This gives us a distance $d=\sqrt{(2+4)^2+(-3-5)^2}=10$ units.
+
+The distance $d$ between any two points on the coordinate plane $(x_1,y_1)$ and $(x_2,y_2)$ is given by the formula:
+\[d^2=(x_2-x_1)^2+(y_2-y_1)^2.\]
+Or:
+\[d=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}.\]
+
+This is the same as finding the hypotenuse of a right triangle whose width is $|x_2-x_1|$, and whose height is $|y_2-y_1|$.
+\CompetitionErratum{Editor's note: The original describes these lengths using signed differences. A length is the absolute value of the difference. The squared distance formula is unaffected.}
+
+\CompetitionPractice{Check for Understanding}
+Find the distance between each pair of points below. Leave your answer in simplest radical form.
+\CompetitionTwoProblems{\CompetitionProblem{5.860}{$(-1,4)$ and $(2,-5)$}}{\CompetitionProblem{5.960}{$(-7,-1)$ and $(2,-10)$}}
+
+% Source printed page 202, PDF page 216.
+\CompetitionTopic{Algebra and the Pythagorean Theorem}
+There are many geometry problems which require defining variables and using algebra.
+
+\noindent\textbf{Example:} In rectangle $ABDE$, $AB=12$ and $BD=16$. Find the side length of rhombus $ACDF$.
+\GeometryDiagram{.34}{pyth-rhombus}
+
+\noindent\textbf{Reasoning:} Label the length of side $AC=x$. This makes $CD=x$ as well and $BC=16-x$. This gives us all three sides of right triangle $ABC$. Use the Pythagorean theorem to solve for $x$:
+\GeometryDiagram{.17}{pyth-x-triangle}
+\begin{align*}
+(16-x)^2+12^2&=x^2,\\
+256-32x+x^2+144&=x^2,\\
+400&=32x,\\
+x&=12.5.
+\end{align*}
+
+\CompetitionPractice{Practice: Algebra Problems}
+\CompetitionFigureProblem{5.070}{Square $ABCD$ has side length $12\,\mathrm{cm}$. What is the length of congruent segments $BX$, $CX$, and $EX$?}{\GeometryImage{pyth-070}}
+\CompetitionFigureProblem{5.170}{Congruent squares of side length 16 are inscribed in a circle as shown. Find the area of the circle in terms of pi.}{\GeometryImage{pyth-170}}
+\CompetitionFigureProblem{5.270}{Segment $AB$ is trisected at its points of intersection with concentric circles of radius $7\,\mathrm{cm}$ and $9\,\mathrm{cm}$. Find the length of segment $AB$.}{\GeometryImage{pyth-270}}
+
+% Source printed page 203, PDF page 217.
+\CompetitionReview{Review: The Pythagorean Theorem}
+\CompetitionFigureProblem{5.080}{The radius of the large semicircle is $2\,\mathrm{cm}$. What is the radius of the small semicircle?}{\GeometryImage{pyth-080}}
+\CompetitionProblem{5.180}{Square $ABCD$ has vertices $A(1,-2)$ and $C(4,5)$. What is the area of the square?}
+\CompetitionFigureProblem{5.280}{Circle $C$ passes through points $X$, $Y$, and $Z$ on congruent squares. Find the area of each of the three squares if the radius of the circle is $15\,\mathrm{cm}$.}{\GeometryImage{pyth-280}}
+\CompetitionFigureProblem{5.380}{A metal band is wrapped tightly around pipes of radius $3\,\mathrm{cm}$ and $9\,\mathrm{cm}$. What is the length of the band? Express your answer in simplest radical form.}{\GeometryImage{pyth-380}}
+\CompetitionErratum{Editor's note: The original solution leaves $\pi$ in the exact answer alongside the simplified radical.}
+\CompetitionFigureProblem{5.480}{The top right corner of a standard $8.5$ by 11 sheet of paper is folded down and left to align with the left edge, and the bottom right corner is folded up and left so that the fold lines look like the diagram below. What is the area of triangle $ABC$ formed by the right edge and the fold lines?}{\GeometryImage{pyth-480}}
+\CompetitionProblem{5.580}{Regular hexagon $ABCDEF$ has sides measuring $6\,\mathrm{cm}$. What is the area of triangle $ACE$?}

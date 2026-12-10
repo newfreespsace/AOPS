@@ -1,0 +1,350 @@
+% Section 5.6. Source PDF pages 229–239.
+\newcommand\GeometrySimilarPentagon{%
+  \draw (0,0)--(.8,0)--(.58,.37)--(.91,.32)--(1.11,-.52)--cycle;
+}
+\DeclareGeometryDiagram{similar-pentagons}{%
+  \begin{scope}[scale=.72]\GeometrySimilarPentagon\end{scope}
+  \begin{scope}[xshift=1.42cm,scale=1.1]\GeometrySimilarPentagon\end{scope}
+  \begin{scope}[shift={(3.65,.15)},rotate=-88,scale=1.25]\GeometrySimilarPentagon\end{scope}
+  \begin{scope}[shift={(5.75,.15)},rotate=-95,xscale=-1.25,yscale=1.25]\GeometrySimilarPentagon\end{scope}
+  \begin{scope}[shift={(7.4,-.45)},rotate=73,scale=.86]\GeometrySimilarPentagon\end{scope}
+}
+\DeclareGeometryDiagram{similar-trapezoid}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (-.7,1.9);
+  \coordinate (C) at (4.2,1.9);
+  \coordinate (D) at (2.76,0);
+  \draw (A) node[below] {$A$} -- node[left] {$6\,\mathrm{cm}$}
+        (B) node[above left] {$B$} -- (C) node[above right] {$C$}
+        -- (D) node[below] {$D$} -- node[below] {$9\,\mathrm{cm}$} cycle;
+  \draw (B)--node[above right,pos=.55] {$12\,\mathrm{cm}$} (D);
+}
+\newcommand\GeometryAltitudeTriangle[6]{%
+  \coordinate (A) at (0,0);
+  \coordinate (D) at (#5,0);
+  \coordinate (C) at ({#5+#6},0);
+  \coordinate (B) at (#5,{sqrt(#5*#6)});
+  \draw (A) node[left] {$A$} -- node[above left] {#1} (B) node[above] {$B$}
+        -- (C) node[right] {$C$} -- (D) node[below=2mm] {$D$} -- cycle;
+  \draw[#4] (B)--node[right] {#2} (D);
+  \path (A)--node[below] {#3} (D);
+  \GeometryRightAngle{A}{B}{C}
+  \GeometryRightAngle{A}{D}{B}
+}
+\DeclareGeometryDiagram{similar-right-one}{%
+  \GeometryAltitudeTriangle{}{}{$6\,\mathrm{cm}$}{geometry hidden}{1.2}{2}
+  \path (D)--node[below] {$10\,\mathrm{cm}$} (C);
+}
+\DeclareGeometryDiagram{similar-right-two}{%
+  \GeometryAltitudeTriangle{$4\,\mathrm{cm}$}{$x$}{$a$}{solid}{.83}{2.49}
+  \path (D)--node[below] {$6\,\mathrm{cm}$} (C);
+}
+
+% Intersecting chords. X is the midpoint of AC. The construction
+% gives AX = CX = sqrt(3), BX = 1 and DX = 3 in drawing units.
+\newcommand\GeometryIntersectingChords{%
+  \pgfmathsetmacro\circleOffset{1/sin(112)}
+  \pgfmathsetmacro\circleRadius{sqrt(3+\circleOffset^2)}
+  \coordinate (X) at (0,0);
+  \coordinate (A) at ({-sqrt(3)},0);
+  \coordinate (C) at ({sqrt(3)},0);
+  \coordinate (B) at (112:1);
+  \coordinate (D) at (-68:3);
+  \draw (0,-\circleOffset) circle[radius=\circleRadius cm];
+  \draw (A)--(C) (B)--(D);
+  \draw[geometry hidden] (A)--(B) (C)--(D);
+}
+\DeclareGeometryDiagram{intersecting-chords}{%
+  \begin{scope}[rotate=18,scale=.92]
+    \GeometryIntersectingChords
+    \node[left] at (A) {$A$};
+    \node[above left] at (B) {$B$};
+    \node[above right] at (C) {$C$};
+    \node[below right] at (D) {$D$};
+    \node[below] at (X) {$X$};
+  \end{scope}
+}
+\DeclareGeometryDiagram{bisected-chord}{\csuse{competition-geometry-intersecting-chords}}
+\DeclareGeometryDiagram{bisected-chord-proof}{%
+  \begin{scope}[rotate=18,scale=.92]
+    \GeometryIntersectingChords
+    \path (A)--node[below] {$x$} (X)--node[above] {$x$} (C);
+    \path (B)--node[above right] {$2$} (X)--node[below left] {$6$} (D);
+  \end{scope}
+}
+\DeclareGeometryDiagram{chord-power}{%
+  \begin{scope}[rotate=18,scale=.83]
+    \GeometryIntersectingChords
+    \path (A)--node[below] {$c$} (X)--node[above] {$d$} (C);
+    \path (B)--node[above right] {$a$} (X)--node[below left] {$b$} (D);
+    \node[below right] at (D) {$D$};
+  \end{scope}
+}
+\newcommand\GeometryTwoSecants{%
+  \draw (0,0) circle[radius=1.42cm];
+  \coordinate (A) at (48:1.42);
+  \coordinate (B) at (175:1.42);
+  \coordinate (D) at (223:1.42);
+  \coordinate (C) at (292:1.42);
+  \coordinate (X) at (intersection of B--A and D--C);
+  \draw (A)--(X)--(C);
+}
+\DeclareGeometryDiagram{secants-similar}{%
+  \GeometryTwoSecants
+  \draw (B)--(C) (D)--(A);
+  \node[above right] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[left] at (X) {$X$};
+}
+\DeclareGeometryDiagram{secants-example}{\csuse{competition-geometry-secants-similar}}
+\DeclareGeometryDiagram{secants-example-proof}{%
+  \coordinate (X) at (0,0);
+  \coordinate (B) at (1,.51);
+  \coordinate (D) at (1.23,-.26);
+  \coordinate (A) at (3,1.53);
+  \coordinate (C) at (2.45,-.52);
+  \draw (X)--node[above] {$4$} (B)--node[above] {$2x$} (A)--(D)--node[below] {$5$} (X);
+  \draw (B)--(C)--node[below] {$x$} (D);
+  \begin{scope}[yshift=-2.55cm]
+    \draw (0,0)--node[above] {$4+2x$} (3,1.53)--(1.23,-.26)--node[below] {$5$} cycle;
+  \end{scope}
+  \begin{scope}[yshift=-3.92cm]
+    \draw (0,0)--node[above] {$4$} (1,.51)--(2.45,-.52)--node[below] {$5+x$} cycle;
+  \end{scope}
+}
+\DeclareGeometryDiagram{secant-power}{%
+  \GeometryTwoSecants
+  \path (X)--node[above] {$a$} (B)--node[above] {$b$} (A);
+  \path (X)--node[below] {$c$} (D)--node[below] {$d$} (C);
+}
+
+\DeclareGeometryDiagram{transversal-triangles-one}{%
+  \coordinate (A) at (-.98,1.05);
+  \coordinate (B) at (-1.1,.05);
+  \coordinate (D) at (-1.24,-1.11);
+  \coordinate (E) at (1.15,-.68);
+  \coordinate (P) at ($(E)+(B)-(D)$);
+  \coordinate (C) at (intersection of A--E and B--P);
+  \draw[<->] ($(A)!-.65!(E)$)--($(A)!1.23!(E)$);
+  \draw[<->] ($(A)!-.38!(D)$)--($(A)!1.25!(D)$);
+  \draw[<->,geometry parallel] ($(B)!-.8!(C)$)--($(B)!2.34!(C)$);
+  \draw[<->,geometry parallel] ($(D)!-.26!(E)$)--($(D)!1.18!(E)$);
+  \node[right] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+  \node[below] at (E) {$E$};
+}
+\DeclareGeometryDiagram{transversal-triangles-two}{%
+  \coordinate (A) at (-1.03,.64);
+  \coordinate (B) at (.36,.93);
+  \coordinate (D) at (-.24,-.86);
+  \coordinate (C) at (1.1,-.58);
+  \coordinate (X) at (intersection of A--C and B--D);
+  \draw[<->] ($(A)!-.32!(C)$)--($(A)!1.25!(C)$);
+  \draw[<->] ($(B)!-.28!(D)$)--($(B)!1.30!(D)$);
+  \draw[<->,geometry parallel] ($(A)!-.53!(B)$)--($(A)!1.69!(B)$);
+  \draw[<->,geometry parallel] ($(D)!-1!(C)$)--($(D)!1.42!(C)$);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[above] at (X) {$X$};
+}
+\DeclareGeometryDiagram{similar-021}{%
+  \coordinate (A) at (-1.1,-.62);
+  \coordinate (B) at (-.37,-.76);
+  \coordinate (C) at (.43,.82);
+  \coordinate (D) at (1.02,.71);
+  \coordinate (X) at (intersection of A--D and B--C);
+  \draw[<->] ($(B)!-.3!(C)$)--($(B)!1.38!(C)$);
+  \draw[<->] ($(A)!-.28!(D)$)--($(A)!1.30!(D)$);
+  \draw[<->,geometry parallel] ($(A)!-.64!(B)$)--($(A)!2.50!(B)$);
+  \draw[<->,geometry parallel] ($(C)!-2.55!(D)$)--($(C)!1.68!(D)$);
+  \path (A)--node[above left] {$8$} (X)--node[below right] {$x$} (D);
+  \path (B)--node[right] {$7$} (X) (A)--node[below] {$5$} (B)
+        (C)--node[above] {$3$} (D);
+}
+\DeclareGeometryDiagram{similar-121}{%
+  \begin{scope}[scale=.82]
+    \GeometryTwoSecants
+    \path (X)--node[above left] {$8$} (B)--node[above left] {$10$} (A);
+    \path (X)--node[below] {$9$} (D)--node[above] {$x$} (C);
+  \end{scope}
+}
+\DeclareGeometryDiagram{similar-221}{%
+  \draw (0,0) circle[radius=1.23cm];
+  \coordinate (A) at (145:1.23);
+  \coordinate (B) at (43:1.23);
+  \coordinate (C) at (-31:1.23);
+  \coordinate (D) at (226:1.23);
+  \coordinate (X) at (intersection of A--C and B--D);
+  \draw (A)--node[above] {$8$} (X)--node[below] {$6$} (C);
+  \draw (D)--node[above left] {$9$} (X)--node[above left] {$x$} (B);
+}
+\DeclareGeometryDiagram{similar-321}{%
+  \coordinate (A) at (-.6,1.13);
+  \coordinate (B) at (-.85,.23);
+  \coordinate (C) at (-1.04,-.46);
+  \coordinate (E) at (1.08,-.06);
+  \coordinate (P) at ($(E)+(B)-(C)$);
+  \coordinate (D) at (intersection of A--E and B--P);
+  \draw[<->] ($(A)!-.22!(C)$)--($(A)!1.4!(C)$);
+  \draw[<->] ($(A)!-.45!(E)$)--($(A)!1.18!(E)$);
+  \draw[<->,geometry parallel] ($(B)+(-.74,-.14)$)--($(D)+(.64,.12)$);
+  \draw[<->,geometry parallel] ($(C)+(-.56,-.11)$)--($(E)+(.50,.095)$);
+  \path (A)--node[left] {$4$} (B)--node[left] {$3$} (C);
+  \path (A)--node[above right] {$x$} (D)--node[above right] {$4$} (E);
+}
+\DeclareGeometryDiagram{similar-031}{%
+  % The vertical through a point one foot in from the arch's foot.
+  \draw (1.86,0) arc[start angle=0,end angle=180,radius=1.86cm];
+  \draw (-2.02,0)--(2.02,0);
+  \draw (-1.717,0)--(-1.717,{sqrt(1.86^2-1.717^2)}) node[midway,right] {$5\,\mathrm{ft}$};
+}
+\DeclareGeometryDiagram{similar-131}{%
+  \draw (0,0) circle[radius=1.15cm];
+  \draw (-.69,-.92) rectangle (1.15,.92);
+}
+\DeclareGeometryDiagram{similar-231}{%
+  \draw (0,0) circle[radius=1.21cm];
+  \draw (-1.21,0)--(1.21,0);
+  \draw (110:1.21) node[above left] {$B$}--(-87:1.21) node[below] {$A$};
+  \GeometryDot{0,0}
+  \node[above] at (0,0) {$C$};
+  \node[below left] at (-.39,0) {$X$};
+}
+\DeclareGeometryDiagram{similar-331}{%
+  \coordinate (A) at (-.75,1.34);
+  \coordinate (B) at (.75,1.34);
+  \coordinate (C) at (1.35,0);
+  \coordinate (D) at (-1.35,0);
+  \draw (A) node[above left] {$A$}--(B) node[above right] {$B$}
+        --(C) node[right] {$C$}--(D) node[left] {$D$}--cycle;
+  \draw (A)--(C) (B)--(D);
+  \node[below] at (intersection of A--C and B--D) {$X$};
+}
+\DeclareGeometryDiagram{similar-431}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (0,2.05);
+  \coordinate (C) at ($(A)+(126.87:.638)$);
+  \coordinate (D) at ($(B)+(-53.13:1.002)$);
+  \draw (A) circle[radius=.638cm] (B) circle[radius=1.002cm];
+  \draw (A)--(B) (C)--(D);
+  \node[below right] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+  \node[left] at (C) {$C$};
+  \node[right] at (D) {$D$};
+}
+\DeclareGeometryDiagram{similar-531}{%
+  \coordinate (C) at (0,0);
+  \coordinate (A) at (208.07:1.38);
+  \coordinate (B) at (-28.07:1.38);
+  \coordinate (F) at (118.07:1.38);
+  \coordinate (G) at (-61.93:1.38);
+  \draw (C) circle[radius=1.38cm];
+  \draw (A) node[left] {$A$}--(B) node[right] {$B$};
+  \draw (A)--node[above left] {$15$} (C)--(28.07:1.38);
+  \coordinate (X) at (intersection of F--G and A--B);
+  \draw (F)--(G);
+  \path (C)--node[right] {$8$} (X);
+  \GeometryRightAngle{A}{C}{G}
+  \node[above right] at (C) {$C$};
+}
+\DeclareGeometryDiagram{ratios-extra}{%
+  \coordinate (A) at (-1.55,0);
+  \coordinate (B) at (-.58,1.71);
+  \coordinate (C) at (1.68,-.23);
+  \coordinate (D) at ($(B)!.52!(A)$);
+  \coordinate (E) at ($(B)!.52!(C)$);
+  \draw (A) node[below left] {$A$}--(B) node[above] {$B$}--(C) node[below right] {$C$};
+  \draw[geometry parallel] (A)--(C);
+  \draw[<->,geometry parallel] ($(D)!-.28!(E)$)--($(D)!1.38!(E)$);
+  \node[above left] at (D) {$D$};
+  \node[above right] at (E) {$E$};
+}
+\newcommand\GeometryBisectorTriangle{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.02,1.83);
+  \coordinate (C) at (3.8,0);
+  \pgfmathsetmacro\step{veclen(1.02,1.83)/(veclen(1.02,1.83)+3.8)}
+  \coordinate (D) at ($(B)!\step!(C)$);
+  \draw (A) node[below] {$A$}--(B) node[above] {$B$}--(C) node[right] {$C$}--cycle;
+  \draw (A)--(D) node[above right] {$D$};
+  \pgfmathsetmacro\halfAngle{atan2(1.83,1.02)/2}
+  \draw (.43,0) arc[start angle=0,end angle=\halfAngle,radius=.43cm];
+  \draw (\halfAngle:.43) arc[start angle=\halfAngle,end angle=2*\halfAngle,radius=.43cm];
+  \foreach \arcCenter in {{\halfAngle/2},{1.5*\halfAngle}}
+    \draw (\arcCenter:.38)--(\arcCenter:.48);
+}
+\DeclareGeometryDiagram{bisector-theorem}{\GeometryBisectorTriangle}
+\DeclareGeometryDiagram{bisector-proof}{%
+  \GeometryBisectorTriangle
+  \coordinate (X) at ({-veclen(1.02,1.83)},0);
+  \draw[geometry hidden,geometry parallel] (X) node[left] {$X$}--(B);
+  \draw[geometry hidden] (X)--(A);
+  \draw[geometry parallel] (A)--(D);
+}
+\DeclareGeometryDiagram{bisector-rectangle}{%
+  \coordinate (A) at (0,1.42);
+  \coordinate (B) at (4.26,1.42);
+  \coordinate (C) at (4.26,0);
+  \coordinate (D) at (0,0);
+  \coordinate (E) at (1.42,1.42);
+  \coordinate (X) at (intersection of A--C and D--E);
+  \draw (A) node[left] {$A$}--(E) node[above] {$E$}--(B) node[right] {$B$}
+        --(C) node[right] {$C$}--(D) node[left] {$D$}--cycle;
+  \draw (D)--(E) (A)--(C);
+  \node[below] at (X) {$X$};
+  \path (A)--node[above] {$4\,\mathrm{cm}$} (E)--node[above] {$8\,\mathrm{cm}$} (B)
+        (D)--node[left] {$4\,\mathrm{cm}$} (A);
+}
+\DeclareGeometryDiagram{bisector-241}{%
+  \coordinate (C) at (0,2.53);
+  \coordinate (D) at (0,0);
+  \coordinate (B) at (1.2,0);
+  \pgfmathsetmacro\bisectorAngle{(180+atan2(2.53,-1.2))/2}
+  \coordinate (P) at ($(B)+(\bisectorAngle:2.3)$);
+  \coordinate (A) at ($(B)!(C)!(P)$);
+  \coordinate (X) at (intersection of A--B and C--D);
+  \draw (C) node[above] {$C$}--node[above right,sloped] {$35\,\mathrm{cm}$}
+        (B) node[right] {$B$}--node[below] {$15\,\mathrm{cm}$} (D) node[below] {$D$}--cycle;
+  \draw (C)--(A) node[left] {$A$}--(B);
+  \node[below left] at (X) {$X$};
+  \GeometryRightAngle{C}{A}{B}
+  \GeometryRightAngle{C}{D}{B}
+  \draw ($(B)+(180:.32)$) arc[start angle=180,end angle=\bisectorAngle,radius=.32cm];
+  \draw ($(B)+(\bisectorAngle:.32)$) arc[start angle=\bisectorAngle,end angle={2*\bisectorAngle-180},radius=.32cm];
+}
+\DeclareGeometryDiagram{scale-squares}{%
+  \draw (0,.65) rectangle (.65,1.30);
+  \draw (1.18,0) rectangle (2.48,1.30);
+  \draw (1.83,0)--(1.83,.13) (1.83,1.17)--(1.83,1.30)
+        (1.18,.65)--(1.31,.65) (2.35,.65)--(2.48,.65)
+        (1.73,.65)--(1.93,.65) (1.83,.55)--(1.83,.75);
+}
+\DeclareGeometryDiagram{scale-051}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (0,2.1);
+  \coordinate (C) at (2.8,0);
+  \coordinate (P) at (.6,.8);
+  \coordinate (H) at (intersection of A--P and B--C);
+  \draw (A)--node[left] {$15$} (B)--(C)--node[below] {$20$} cycle;
+  \draw (A)--(H);
+  \GeometryRightAngle{B}{A}{C}
+  \GeometryRightAngle{A}{H}{C}
+  \draw[geometry shading] (.42,1.26) circle[radius=.42cm];
+  \draw[geometry shading] (1.12,.56) circle[radius=.56cm];
+}
+\DeclareGeometryDiagram{scale-651}{%
+  \draw (-1.76,-.12)--(1.76,-.12);
+  \draw[fill=white] (0,.57) circle[radius=.69cm];
+  \draw[fill=white] (0,1.47) circle[radius=.52cm];
+  \draw[fill=white] (0,2.08) circle[radius=.345cm];
+  \draw (-.48,1.55)--(-1.06,1.82)--(-1.11,2.02) (-1.06,1.82)--(-1.24,1.86)
+        (.48,1.55)--(1.11,1.76)--(1.21,1.91) (1.11,1.76)--(1.31,1.73);
+  \foreach \x/\y in {-.09/2.15,.09/2.15,0/1.67,0/1.46,0/1.25}{\GeometryDot{\x,\y}}
+  \draw (-.09,2.02) to[bend right=26] (.09,2.02);
+}

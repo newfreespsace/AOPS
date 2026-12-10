@@ -1,0 +1,150 @@
+\CompetitionAnchor{5.1}
+% Source printed page 176, PDF page 190.
+\CompetitionTopic{Lines and Angles}
+When two lines intersect, four angles are formed.
+
+Angles 1 and 2 form a \textbf{linear pair}. A linear pair is \textbf{supplementary}, meaning the sum of the angle measures is 180 degrees. Angles 1 and 4 are called \textbf{vertical angles}. Vertical angles are congruent.
+\GeometryDiagram{.26}{intersecting-lines}
+\CompetitionErratum{Editor's note: The original calls the two angles “linear angles.” The term for the pair is “linear pair.”}
+
+\textbf{Parallel Lines} are in the same plane but never intersect. When a line intersects a pair of parallel lines, it is called a \textbf{transversal}. When the parallel lines below are crossed by a transversal, three types of angles are created:
+\GeometryDiagram{.38}{transversal}
+
+Angles 1 and 5 are \textbf{Corresponding Angles (CA)}. Other pairs of corresponding angles: 2 \& 6, 3 \& 7, 4 \& 8.
+
+Angles 5 and 4 are \textbf{Alternate Interior Angles (AIA)}. Interior because they are between the parallel lines, and alternate because they are on opposite sides of the transversal. Angles 3 and 6 are also alternate interior angles.
+
+Angles 1 and 8 are \textbf{Alternate Exterior Angles (AEA)}. Exterior because they are outside the parallel lines, and alternate because they are on opposite sides of the transversal. Angles 2 and 7 are also alternate exterior angles.
+
+All three types of angles above form congruent pairs. Using corresponding angles and vertical angles helps us determine:
+\[\angle1\cong\angle4\cong\angle5\cong\angle8,\qquad\text{and}\qquad\angle2\cong\angle3\cong\angle6\cong\angle7.\]
+
+% Source printed page 177, PDF page 191.
+\CompetitionTopic{Triangles}
+Triangles are classified by their sides and their angles.
+
+A triangle with three congruent sides is called \textbf{equilateral}. A triangle with two or more congruent sides is called \textbf{isosceles}. A triangle with no congruent sides is called \textbf{scalene}.
+
+A triangle in which all of the angles are less than $90^\circ$ is called \textbf{acute}. A triangle in which one angle is $90^\circ$ is called a \textbf{right triangle}. A triangle in which one angle measure is greater than $90^\circ$ is called \textbf{obtuse}.
+
+In an equilateral triangle, all of the angle measures are congruent ($60^\circ$). An isosceles triangle has two congruent base angles which are opposite the congruent sides.
+
+In any triangle, the largest angle will always be opposite the longest side, and the smallest angle will be opposite the shortest side. The marks below are used to indicate congruent sides and a right angle.
+\GeometryTriangleTypes{scalene}{right}{isosceles}{obtuse}{acute}{equilateral}
+
+\CompetitionTopic{Triangle Angle Sum}
+We can use what we know about parallel lines to prove that the sum of the angles in a triangle is 180 degrees.
+
+If we construct a line through a vertex of any triangle, parallel to the opposite base, it becomes clear that the sum of the interior angles in a triangle must equal 180 degrees. Because $\angle1\cong\angle5$ and $\angle3\cong\angle4$ (by AIA), we have:
+\[\angle5+\angle2+\angle4=\angle1+\angle2+\angle3=180^\circ.\]
+\GeometryDiagram{.43}{triangle-angle-sum}
+
+% Source printed page 178, PDF page 192.
+\CompetitionTopic{The Triangle Inequality}
+There is a property of triangles which seems almost too obvious to mention, but many competition problems have stumped even the smartest students who overlooked the following:
+
+The sum of the lengths of any two sides of a triangle must be greater than the length of the third side:
+\[a+b>c.\]
+\GeometryDiagram{.56}{triangle-inequality}
+
+Consequently, the difference between the lengths of any two sides of a triangle must be less than the length of the third side: $a>c-b$.
+
+This seems trivial until you are stumped by a problem which requires the use of this property.
+
+\noindent\textbf{Example:} What is the area of a triangle of integral side lengths and perimeter of $8\,\mathrm{cm}$?
+
+\noindent\textbf{Reasoning:} At first, it seems that we have not been given enough information to solve the problem. Consider the combinations of three integers that add up to 8: $1+1+6$, $1+2+5$, $1+3+4$, $2+2+4$, and $2+3+3$. Only one of these sets of integers can be the lengths of the sides of a triangle: 2, 3, and 3.
+\GeometryDiagram{.14}{triangle-perimeter-eight}
+
+The area of a triangle is equal to half its base times its height. The altitude of an isosceles triangle meets the base at a right angle, so we can use the Pythagorean theorem to find the height: $3^2-1^2=h^2$, so $h=\sqrt8=2\sqrt2$ and the area is $1\cdot2\sqrt2=2\sqrt2\,\mathrm{cm}^2$.
+
+% Source printed page 179, PDF page 193.
+\CompetitionTopic{Triangle Exterior Angles}
+There is a nice property of the exterior angles in a triangle that can create some shortcuts.
+\GeometryDiagram{.44}{triangle-exterior}
+
+The measure of an exterior angle is equal to the sum of the measures of its \textbf{remote interior angles}. This is just a fancy way of saying that $a=c+d$ in the diagram.
+
+Notice that $a+b=b+c+d=180^\circ$. Therefore, $a=c+d$.
+
+\noindent\textbf{Example:} Determine the measure of each labeled angle $a$ through $e$. The extra arrows are there to represent lines that are parallel.
+\GeometryDiagram{.76}{angles-a-through-e}
+
+\noindent\textbf{Reasoning:} Angle $a$ and the angle labeled $118^\circ$ are corresponding angles, so the measure of angle $a$ is $118^\circ$. Angle $a$ and $b$ form a linear pair and are supplementary, so the measure of angle $b$ is $62^\circ$. The $118^\circ$ angle is an exterior angle of the large triangle, so $118^\circ$ is equal to $54^\circ$ plus angle $c$. This makes the measure of angle $c$ $64^\circ$. Angles $c$ and $d$ are corresponding, making angle $d=64^\circ$. Finally, angle $a$ corresponds to the angle formed by $d+e$, which means that $e=a-d=54^\circ$.
+
+There are many other ways to find each of these angles. If you found each angle in a different way, great!
+
+% Source printed page 180, PDF page 194.
+\CompetitionTopic{Polygons}
+A polygon is a closed plane figure bounded by line segments. \textbf{Diagonals} in a polygon connect non-adjacent pairs of vertices.
+
+Polygons may be \textbf{convex} or \textbf{concave}. In a convex polygon, all of the diagonals are contained entirely within the polygon. If a simple polygon is not convex, it is concave. An \textbf{equilateral} polygon has all sides of equal length. An \textbf{equiangular} polygon has (you guessed it) all angles of equal measure. A \textbf{regular} polygon is equilateral and equiangular.
+\GeometryPentagons{regular pentagon}{convex pentagon}{concave pentagon}
+
+\CompetitionTopic{Polygon Angle Sum}
+We have shown that the sum of the angle measures in a triangle is $180^\circ$. We can use this to find a way to determine the sum of the angle measures in any polygon:
+
+If a simple polygon has $n$ sides, we can always divide it into $(n-2)$ triangles by drawing $(n-3)$ diagonals. The example below shows a concave heptagon being divided into 5 triangles.
+\GeometryDiagram{.23}{heptagon-triangulation}
+\CompetitionErratum{Editor's note: The original polygon definition omits the line segments. The triangulation and the convex–concave classification concern simple polygons, whose sides do not cross.}
+
+The sum of the angle measures in each triangle is 180 degrees, so the sum of the angles in a polygon with $n$ sides is $180(n-2)$ degrees.
+
+Perhaps even more useful is the sum of the exterior angles in a polygon. In any simple polygon, the signed exterior angles, taken at one vertex at a time while going around the polygon with its interior on the left, sum to $360^\circ$.
+\GeometryDiagram{.23}{polygon-exterior}
+\CompetitionErratum{Editor's note: The original says the exterior angles of “any polygon” add to $360^\circ$. For a concave polygon, the turn at a reflex vertex must be counted with its sign.}
+
+% Source printed page 181, PDF page 195.
+\CompetitionPractice{Practice: Triangles and Polygons}
+\CompetitionProblem{5.100}{In isosceles triangle $ABC$, the measure of angle $A$ is 96 degrees. What is the measure of angle $B$?}
+\CompetitionProblem{5.200}{The angle measures of a scalene triangle are $x$, $2x$, and $2x+15$ degrees. What is the measure of the smallest angle?}
+\CompetitionProblem{5.300}{What is the interior angle measure of a regular 15-gon?}
+\CompetitionProblem{5.400}{In regular decagon $ABCDEFGHIJ$, what is the measure of angle $ACB$?}
+\CompetitionProblem{5.500}{Four angles in a quadrilateral form an arithmetic sequence whose common difference is 28. What is the measure of the largest angle? (See p.~\CompetitionPage{1.9}.)}
+\CompetitionProblem{5.600}{A regular polygon has interior angles measuring $179^\circ$ and a side length of $2\,\mathrm{cm}$. Find its perimeter.}
+\CompetitionProblem{5.700}{A polygon has 11 sides and 10 congruent $150^\circ$ interior angles. What is the measure of its largest exterior angle?}
+\CompetitionProblem{5.800}{A star is a decagon with five acute interior angles. What is the greatest number of acute interior angles in any decagon?}
+\GeometryDiagram{.17}{decagon-star}
+\CompetitionProblem{5.900}{Parallelogram $ABCD$ has side lengths $9\,\mathrm{cm}$ and $13\,\mathrm{cm}$. Find the shortest integral length of diagonal $AC$.}
+\CompetitionProblem{5.010}{What is the maximum number of diagonals in a concave nonagon (9 sides) which can be drawn entirely outside of the interior of the polygon?}
+\CompetitionProblem{5.110}{How many scalene triangles of integral side length have a perimeter less than or equal to 12 units?}
+
+% Source printed page 182, PDF page 196.
+\CompetitionTopic{Trapezoids and Parallelograms}
+There are some useful properties of quadrilaterals which we will use to solve a variety of problems. I encourage you to take the time to investigate the proofs of the properties below on your own.
+
+\textbf{Trapezoids} have exactly one pair of parallel sides, called their \textbf{bases}. A \textbf{midsegment} of a trapezoid connects the midpoints of the non-parallel sides. The midsegment will always be parallel to the bases, and its length is the average of the bases (in a triangle, a midsegment is half the length of the parallel base). An \textbf{isosceles trapezoid} has congruent non-parallel sides and congruent angles at each base.
+\GeometryTrapezoids{isosceles trapezoid}
+
+\textbf{Parallelograms} have two pairs of parallel sides. The parallel sides are congruent. Diagonals of a parallelogram bisect each other. If a parallelogram is equilateral, it is called a \textbf{rhombus}. The diagonals of a rhombus have the additional property that they are perpendicular to each other. If a parallelogram is equiangular it is called a \textbf{rectangle}. The diagonals of a rectangle have the additional property that they are congruent. A regular quadrilateral is a \textbf{square}.
+
+Properties of the diagonals of parallelograms:
+\GeometryParallelograms{parallelogram}{rhombus}{rectangle}
+
+% Source printed page 183, PDF page 197.
+\CompetitionTopic{Kites}
+A \textbf{kite} is a quadrilateral with two distinct pairs of congruent sides which are adjacent. The angles where congruent sides meet are called \textbf{vertex angles}. The angles where non-congruent sides meet are called \textbf{non-vertex angles}. Non-vertex angles are congruent. The diagonals of a kite are perpendicular. The diagonal connecting the vertex angles bisects the other diagonal as well as both vertex angles.
+
+Diagonal properties of a kite:
+\GeometryDiagram{.37}{kite-diagonals}
+
+\noindent\textbf{Example:} In parallelogram $ABCD$, diagonals $AC$ and $BD$ intersect at $E$. If $AE=2x+9$ and $CE=5x$, what is the length of diagonal $AC$?
+
+\noindent\textbf{Reasoning:} The diagonals of a parallelogram bisect each other, so the lengths of $AE$ and $CE$ must be equal. Solving $2x+9=5x$, we get $x=3$, so $AE=CE=15$ and $AC=30$.
+
+\noindent\textbf{Example:} The midsegment of an isosceles trapezoid is $4\,\mathrm{cm}$ longer than the shorter of the two bases. The long base is three times the length of the short base. Find the length of the trapezoid's midsegment.
+
+\noindent\textbf{Reasoning:} If we call the short base $x$, the midsegment $x+4$, and the long base $3x$, then the average of the bases ($2x$) is equal to the length of the midsegment ($x+4$): $2x=x+4$ gives us $x=4$ and the midsegment is therefore $8\,\mathrm{cm}$ long.
+
+% Source printed page 184, PDF page 198.
+\CompetitionPractice{Practice: Geometry Basics}
+\CompetitionProblem{5.020}{In regular octagon $ABCDEFGH$, what is the measure of angle $ACH$?}
+\CompetitionProblem{5.120}{In parallelogram $ABCD$, diagonal $AC$ is twice the length of diagonal $BD$. The perimeter of triangle $ABC$ is $21\,\mathrm{cm}$ and the perimeter of triangle $BCD$ is $17\,\mathrm{cm}$, what is the perimeter of parallelogram $ABCD$?}
+\CompetitionProblem{5.220}{The sides of a regular polygon are $2\,\mathrm{cm}$ long and the interior angles of the polygon measure 171 degrees. What is the perimeter of the polygon?}
+\CompetitionProblem{5.320}{The midpoints of quadrilateral $ABCD$ are connected to form quadrilateral $WXYZ$. If diagonals $AC=10\,\mathrm{cm}$ and $BD=8\,\mathrm{cm}$, what is the perimeter of quadrilateral $WXYZ$?}
+\CompetitionProblem{5.420}{What is the smallest angle which can be created by connecting three vertices of a regular 36-gon?}
+\CompetitionProblem{5.520}{How many regular polygons have interior angles of integral measure?}
+\CompetitionProblem{5.620}{In the section of regular polygon below, the measure of angle $ACB$ is 5 degrees. What is the perimeter of the polygon?}
+\GeometryDiagram{.78}{regular-polygon-five-degrees}
+\CompetitionProblem{5.720}{The midpoints of quadrilateral $WXYZ$ are connected to form rhombus $PQRS$. If the perimeter of $PQRS$ is $18\,\mathrm{cm}$, what is the length of diagonal $WY$?}
+\CompetitionProblem{5.820}{The long diagonal of a rhombus is 3 times the length of the short diagonal. The perimeter of the rhombus is $40\,\mathrm{cm}$, what is its area? (See section 5.3.)}

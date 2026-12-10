@@ -1,0 +1,289 @@
+% Section 5.5. Source PDF pages 222–228.
+% The prism and regular solid coordinates below are orthographic
+% projections. Dashed edges belong to the back of each solid.
+
+\DeclareGeometryDiagram{solid-cylinder}{%
+  \draw (0,1.72) ellipse[x radius=.98cm,y radius=.27cm];
+  \draw (-.98,1.72)--(-.98,0) arc[start angle=180,end angle=360,x radius=.98cm,y radius=.27cm]--(.98,1.72);
+  \draw[geometry hidden] (-.98,0) arc[start angle=180,end angle=0,x radius=.98cm,y radius=.27cm];
+}
+\DeclareGeometryDiagram{solid-cone}{%
+  \draw (-1.04,0)--(0,1.72)--(1.04,0)
+        arc[start angle=0,end angle=-180,x radius=1.04cm,y radius=.29cm];
+  \draw[geometry hidden] (-1.04,0) arc[start angle=180,end angle=0,x radius=1.04cm,y radius=.29cm];
+}
+\DeclareGeometryDiagram{cone-sector}{%
+  \coordinate (V) at (-2.12,.50);
+  \coordinate (O) at (-2.12,-1.19);
+  \coordinate (P) at ($(O)+(238:1.03cm and .30cm)$);
+  \draw ($(O)+(-1.03,0)$)--(V) node[above] {$A$}
+        --node[right] {$s$} ($(O)+(1.03,0)$)
+        arc[start angle=0,end angle=-180,x radius=1.03cm,y radius=.30cm];
+  \draw[geometry hidden] ($(O)+(-1.03,0)$)
+        arc[start angle=180,end angle=0,x radius=1.03cm,y radius=.30cm];
+  \draw (V)--(P) node[below] {$B$};
+  \draw (O)--node[below] {$r$} ($(O)+(1.03,0)$);
+
+  \coordinate (A) at (.89,.69);
+  \coordinate (B) at ($(A)+(160:1.74)$);
+  \draw[geometry hidden] ($(A)+(20:1.74)$)
+        arc[start angle=20,end angle=-200,radius=1.74cm];
+  \draw (A) node[below] {$A$}--node[above] {$s$} (B) node[left] {$B$}
+        arc[start angle=160,end angle=20,radius=1.74cm]--cycle;
+  \draw ($(A)+(131:1.74)$)--($(A)+(131:2.02)$) node[above left] {$2\pi r$};
+  \draw ($(A)+(-73:1.74)$)--($(A)+(-73:2.04)$) node[below right] {$2\pi s$};
+}
+\DeclareGeometryDiagram{solid-101}{%
+  \path[geometry shading] (-.92,1.29)--(-.92,0)
+    arc[start angle=180,end angle=360,x radius=.92cm,y radius=.255cm]--(.92,1.29)--cycle;
+  \draw[fill=black!43] (0,1.29) ellipse[x radius=.92cm,y radius=.255cm];
+  \draw (0,2.04) ellipse[x radius=.92cm,y radius=.255cm];
+  \draw (-.92,2.04)--(-.92,0)
+        arc[start angle=180,end angle=360,x radius=.92cm,y radius=.255cm]--(.92,2.04);
+  \draw[fill=white] (.28,.34) circle[radius=.34cm];
+  \draw[geometry hidden] (-.62,.15)--(-.36,.19);
+}
+\DeclareGeometryDiagram{solid-501}{%
+  \draw (-1.58,0) arc[start angle=180,end angle=0,radius=1.58cm]
+        arc[start angle=0,end angle=-180,x radius=1.58cm,y radius=.29cm];
+  \begin{scope}[even odd rule]
+    \clip (-1.65,-.35) rectangle (1.65,1.65)
+      (-.38,-.10)--(.73,-.10)--(.73,1.01)--(.43,1.29)--(-.72,1.29)--(-.72,.23)--cycle;
+    \draw[geometry hidden] (-1.58,0) arc[start angle=180,end angle=0,x radius=1.58cm,y radius=.29cm];
+  \end{scope}
+  \draw (-.38,-.10) rectangle (.73,1.01);
+  \draw (-.38,-.10)--(-.72,.23)--(-.72,1.29)--(.43,1.29)--(.73,1.01)
+        (-.38,1.01)--(-.72,1.29);
+  \draw[geometry hidden] (-.72,.23)--(.43,.23)--(.73,-.10)
+        (.43,.23)--(.43,1.29);
+}
+\DeclareGeometryDiagram{solid-601}{%
+  \coordinate (A) at (-1.39,.06);
+  \coordinate (B) at (-.88,1.09);
+  \coordinate (C) at (.055,1.43);
+  \coordinate (D) at (1.00,1.2);
+  \coordinate (E) at (1.43,.40);
+  \coordinate (F) at (1.44,-.67);
+  \coordinate (G) at (.72,-1.36);
+  \coordinate (H) at (.10,-1.45);
+  \coordinate (I) at (-.37,-1.40);
+  \coordinate (J) at (-1.00,-1.02);
+  \coordinate (P) at (-.80,.65);
+  \coordinate (Q) at (.43,.54);
+  \coordinate (R) at (.91,-.65);
+  \coordinate (S) at (-.38,-.57);
+  \draw (A)--(B)--(C)--(D)--(E)--(F)--(G)--(H)--(I)--(J)--cycle;
+  \draw (B)--(P)--(C)--(Q)--(E)--(R)--(H)--(S)--(J)--(H)
+        (A)--(P)--(Q)--(R)--(S)--(P) (S)--(Q) (R)--(F);
+}
+\DeclareGeometryDiagram{solid-011}{%
+  \begin{scope}
+    \clip (0,-1.02)--(2.67,-1.02)
+       arc[start angle=-90,end angle=90,x radius=.28cm,y radius=1.02cm]
+       --(0,1.02)
+       arc[start angle=90,end angle=270,x radius=.28cm,y radius=1.02cm]--cycle;
+    \fill[geometry shading] (-.35,-1.10) rectangle (3.1,.43);
+  \end{scope}
+  \draw (0,0) ellipse[x radius=.28cm,y radius=1.02cm];
+  \draw (0,1.02)--(2.67,1.02)
+        arc[start angle=90,end angle=-90,x radius=.28cm,y radius=1.02cm]--(0,-1.02);
+  \draw ({-.28*sqrt(1-(.43/1.02)^2)},.43)--({2.67+.28*sqrt(1-(.43/1.02)^2)},.43);
+}
+\DeclareGeometryDiagram{solid-511}{%
+  \coordinate (A) at (-.84,1.16);
+  \coordinate (B) at (-.15,1.35);
+  \coordinate (C) at (.63,1.09);
+  \coordinate (D) at (1.02,.48);
+  \coordinate (E) at (.84,-.14);
+  \coordinate (F) at (.01,-.40);
+  \coordinate (G) at (-.83,-.13);
+  \coordinate (H) at (-1.14,.59);
+  \coordinate (I) at (-1.35,.64);
+  \coordinate (J) at (1.14,-.27);
+  \coordinate (K) at (-.58,-.93);
+  \coordinate (L) at (-.64,-1.26);
+  \draw (I)--(A)--(B)--(C)--(D)--(J)--(.93,-.73)--(.42,-1.11)
+        --(-.22,-1.30)--(L)--(-.89,-1.06)--(-1.23,-.49)--(-1.35,.10)--cycle;
+  \draw (A)--(H)--(G)--(F)--(E)--(D);
+  \draw[geometry shading] (I)--(A)--(H)--cycle (D)--(E)--(J)--cycle (G)--(F)--(K)--cycle;
+  \draw (K)--(L);
+}
+\DeclareGeometryDiagram{solid-611}{%
+  \coordinate (A) at (-1.40,1.11);
+  \coordinate (B) at (-.71,.98);
+  \coordinate (C) at (.26,1.75);
+  \coordinate (D) at (-.35,1.86);
+  \coordinate (E) at (-.05,-.88);
+  \coordinate (F) at (.65,-.99);
+  \coordinate (G) at (1.66,-.32);
+  \coordinate (H) at (.93,-.22);
+  \coordinate (J) at ($(A)!.68!(E)$);
+  \coordinate (K) at ($(B)!.68!(F)$);
+  \draw[fill=black!28] (J)--(K)--(G)--(H)--cycle;
+  \draw[fill=black!18] (J)--(K)--(F)--(E)--cycle (K)--(G)--(F)--cycle;
+  \draw (A)--(B)--(C)--(D)--cycle (A)--(E)--(F)--(G)--(C) (B)--(F);
+  \draw[geometry hidden] (D)--(H)--(G) (H)--(E);
+  \draw[geometry hidden] (F)--(2.23,-.99);
+  \draw ($(F)+(.51,0)$) arc[start angle=0,end angle=33.6,radius=.51cm];
+  \node at (1.48,-.81) {$30^\circ$};
+  \path (A)--node[above,sloped] {$6\,\mathrm{in}$} (D)
+        --node[above] {$6\,\mathrm{in}$} (C)
+        --node[above,sloped] {$14\,\mathrm{in}$} (G);
+}
+
+\DeclareGeometryDiagram{platonic-tetrahedron}{%
+  \coordinate (v0) at (1.213,0.230);
+  \coordinate (v1) at (-1.097,0.312);
+  \coordinate (v2) at (-0.117,-0.542);
+  \coordinate (v3) at (0.000,1.730);
+  \draw[geometry hidden] (v0)--(v1);
+  \draw (v0)--(v2) (v0)--(v3) (v1)--(v2) (v1)--(v3) (v2)--(v3);
+}
+
+\DeclareGeometryDiagram{platonic-cube}{%
+  \coordinate (v0) at (-1.103,-0.837);
+  \coordinate (v1) at (-1.103,0.647);
+  \coordinate (v2) at (-0.255,-0.329);
+  \coordinate (v3) at (-0.255,1.155);
+  \coordinate (v4) at (0.255,-1.155);
+  \coordinate (v5) at (0.255,0.329);
+  \coordinate (v6) at (1.103,-0.647);
+  \coordinate (v7) at (1.103,0.837);
+  \draw[geometry hidden] (v0)--(v2) (v2)--(v3) (v2)--(v6);
+  \draw (v0)--(v1) (v0)--(v4) (v1)--(v3) (v1)--(v5) (v3)--(v7);
+  \draw (v4)--(v5) (v4)--(v6) (v5)--(v7) (v6)--(v7);
+}
+
+\DeclareGeometryDiagram{platonic-octahedron}{%
+  \coordinate (v0) at (-1.072,0.176);
+  \coordinate (v1) at (1.072,-0.176);
+  \coordinate (v2) at (-0.570,-0.331);
+  \coordinate (v3) at (0.570,0.331);
+  \coordinate (v4) at (0.000,-1.155);
+  \coordinate (v5) at (0.000,1.155);
+  \draw[geometry hidden] (v0)--(v3) (v1)--(v3) (v3)--(v4) (v3)--(v5);
+  \draw (v0)--(v2) (v0)--(v4) (v0)--(v5) (v1)--(v2) (v1)--(v4);
+  \draw (v1)--(v5) (v2)--(v4) (v2)--(v5);
+}
+
+\DeclareGeometryDiagram{platonic-dodecahedron}{%
+  \coordinate (v0) at (-0.884,-0.759);
+  \coordinate (v1) at (-0.884,0.491);
+  \coordinate (v2) at (-0.357,-0.294);
+  \coordinate (v3) at (-0.357,0.956);
+  \coordinate (v4) at (0.357,-0.956);
+  \coordinate (v5) at (0.357,0.294);
+  \coordinate (v6) at (0.884,-0.491);
+  \coordinate (v7) at (0.884,0.759);
+  \coordinate (v8) at (-0.163,-1.155);
+  \coordinate (v9) at (-0.810,-0.315);
+  \coordinate (v10) at (-1.004,-0.227);
+  \coordinate (v11) at (-0.163,0.868);
+  \coordinate (v12) at (0.043,0.437);
+  \coordinate (v13) at (1.004,-0.546);
+  \coordinate (v14) at (0.163,-0.868);
+  \coordinate (v15) at (-0.043,-0.437);
+  \coordinate (v16) at (-1.004,0.546);
+  \coordinate (v17) at (0.163,1.155);
+  \coordinate (v18) at (0.810,0.315);
+  \coordinate (v19) at (1.004,0.227);
+  \draw[geometry hidden] (v2)--(v10) (v2)--(v12) (v2)--(v14) (v3)--(v12) (v6)--(v13);
+  \draw[geometry hidden] (v6)--(v14) (v6)--(v18) (v7)--(v18) (v8)--(v14) (v12)--(v18);
+  \draw (v0)--(v8) (v0)--(v9) (v0)--(v10) (v1)--(v9) (v1)--(v11);
+  \draw (v1)--(v16) (v3)--(v16) (v3)--(v17) (v4)--(v8) (v4)--(v13);
+  \draw (v4)--(v15) (v5)--(v11) (v5)--(v15) (v5)--(v19) (v7)--(v17);
+  \draw (v7)--(v19) (v9)--(v15) (v10)--(v16) (v11)--(v17) (v13)--(v19);
+}
+
+\DeclareGeometryDiagram{platonic-icosahedron}{%
+  \coordinate (v0) at (-0.235,-1.155);
+  \coordinate (v1) at (-0.964,-0.242);
+  \coordinate (v2) at (-0.943,-0.460);
+  \coordinate (v3) at (-0.235,0.756);
+  \coordinate (v4) at (-0.202,0.403);
+  \coordinate (v5) at (0.943,-0.721);
+  \coordinate (v6) at (0.235,-0.756);
+  \coordinate (v7) at (0.202,-0.403);
+  \coordinate (v8) at (-0.943,0.721);
+  \coordinate (v9) at (0.235,1.155);
+  \coordinate (v10) at (0.964,0.242);
+  \coordinate (v11) at (0.943,0.460);
+  \draw[geometry hidden] (v0)--(v6) (v2)--(v4) (v2)--(v6) (v2)--(v8) (v4)--(v6);
+  \draw[geometry hidden] (v4)--(v8) (v4)--(v9) (v4)--(v10) (v5)--(v6) (v6)--(v10);
+  \draw[geometry hidden] (v9)--(v10);
+  \draw (v0)--(v1) (v0)--(v2) (v0)--(v5) (v0)--(v7) (v1)--(v2);
+  \draw (v1)--(v3) (v1)--(v7) (v1)--(v8) (v3)--(v7) (v3)--(v8);
+  \draw (v3)--(v9) (v3)--(v11) (v5)--(v7) (v5)--(v10) (v5)--(v11);
+  \draw (v7)--(v11) (v8)--(v9) (v9)--(v11) (v10)--(v11);
+}
+
+\DeclareGeometryDiagram{prism-triangle}{%
+  \coordinate (v0) at (0.993,0.268);
+  \coordinate (v1) at (-0.935,0.322);
+  \coordinate (v2) at (-0.058,-0.590);
+  \coordinate (v3) at (0.993,1.667);
+  \coordinate (v4) at (-0.935,1.720);
+  \coordinate (v5) at (-0.058,0.809);
+  \draw[geometry hidden] (v0)--(v1);
+  \draw (v0)--(v2) (v0)--(v3) (v1)--(v2) (v1)--(v4) (v2)--(v5);
+  \draw (v3)--(v4) (v3)--(v5) (v4)--(v5);
+}
+
+\DeclareGeometryDiagram{prism-pentagon}{%
+  \coordinate (v0) at (0.999,-0.122);
+  \coordinate (v1) at (0.618,0.318);
+  \coordinate (v2) at (-0.618,0.318);
+  \coordinate (v3) at (-0.999,-0.122);
+  \coordinate (v4) at (-0.000,-0.394);
+  \coordinate (v5) at (0.999,1.476);
+  \coordinate (v6) at (0.618,1.916);
+  \coordinate (v7) at (-0.618,1.916);
+  \coordinate (v8) at (-0.999,1.476);
+  \coordinate (v9) at (-0.000,1.204);
+  \draw[geometry hidden] (v0)--(v1) (v1)--(v2) (v1)--(v6) (v2)--(v3) (v2)--(v7);
+  \draw (v0)--(v4) (v0)--(v5) (v3)--(v4) (v3)--(v8) (v4)--(v9);
+  \draw (v5)--(v6) (v5)--(v9) (v6)--(v7) (v7)--(v8) (v8)--(v9);
+}
+
+\DeclareGeometryDiagram{prism-heptagon}{%
+  \coordinate (v0) at (0.844,-0.221);
+  \coordinate (v1) at (0.989,0.109);
+  \coordinate (v2) at (0.388,0.358);
+  \coordinate (v3) at (-0.504,0.337);
+  \coordinate (v4) at (-1.017,0.062);
+  \coordinate (v5) at (-0.764,-0.259);
+  \coordinate (v6) at (0.064,-0.385);
+  \coordinate (v7) at (0.844,1.346);
+  \coordinate (v8) at (0.989,1.676);
+  \coordinate (v9) at (0.388,1.925);
+  \coordinate (v10) at (-0.504,1.904);
+  \coordinate (v11) at (-1.017,1.629);
+  \coordinate (v12) at (-0.764,1.308);
+  \coordinate (v13) at (0.064,1.182);
+  \draw[geometry hidden] (v1)--(v2) (v2)--(v3) (v2)--(v9) (v3)--(v4) (v3)--(v10);
+  \draw (v0)--(v1) (v0)--(v6) (v0)--(v7) (v1)--(v8) (v4)--(v5);
+  \draw (v4)--(v11) (v5)--(v6) (v5)--(v12) (v6)--(v13) (v7)--(v8);
+  \draw (v7)--(v13) (v8)--(v9) (v9)--(v10) (v10)--(v11) (v11)--(v12);
+  \draw (v12)--(v13);
+}
+
+\DeclareGeometryDiagram{pyramid-triangle}{%
+  \coordinate (v0) at (1.047,0.191);
+  \coordinate (v1) at (-0.946,0.259);
+  \coordinate (v2) at (-0.101,-0.450);
+  \coordinate (v3) at (0.000,1.860);
+  \draw[geometry hidden] (v0)--(v1);
+  \draw (v0)--(v2) (v0)--(v3) (v1)--(v2) (v1)--(v3) (v2)--(v3);
+}
+
+\DeclareGeometryDiagram{pyramid-pentagon}{%
+  \coordinate (v0) at (0.953,-0.261);
+  \coordinate (v1) at (0.930,0.274);
+  \coordinate (v2) at (-0.379,0.430);
+  \coordinate (v3) at (-1.164,-0.008);
+  \coordinate (v4) at (-0.340,-0.435);
+  \coordinate (v5) at (0.000,1.875);
+  \draw[geometry hidden] (v1)--(v2) (v2)--(v3) (v2)--(v5);
+  \draw (v0)--(v1) (v0)--(v4) (v0)--(v5) (v1)--(v5) (v3)--(v4);
+  \draw (v3)--(v5) (v4)--(v5);
+}

@@ -1,0 +1,101 @@
+% Chapter review. Source PDF pages 240–241.
+\DeclareGeometryDiagram{review-161}{%
+  \coordinate (D) at (0,0);
+  \coordinate (C) at (1.40,0);
+  \coordinate (B) at (1.76,0);
+  \coordinate (A) at ({.20*sqrt(17^2-7^2)},1.40);
+  \draw (D) node[left] {$D$}--node[above] {$17$} (A) node[right] {$A$}
+        --(B) node[below=3mm] {$B$}--node[below] {$1$} (C) node[below=3mm] {$C$}
+        --node[below] {$7$} cycle;
+  \draw (C)--node[above left] {$x$} (A);
+}
+\DeclareGeometryDiagram{review-261}{%
+  \pgfmathsetmacro\r{1.26/sqrt(3)}
+  \coordinate (C) at (0,0);
+  \coordinate (A) at (120:1.26);
+  \coordinate (B) at (60:1.26);
+  \coordinate (D) at (240:1.26);
+  \coordinate (E) at (300:1.26);
+  \foreach \y in {\r,-\r}{%
+    \begin{scope}
+      \clip (0,\y) circle[radius=\r cm];
+      \path[geometry shading,even odd rule] (0,\y) circle[radius=\r cm]
+        (C) circle[radius=1.26cm];
+    \end{scope}
+    \draw (0,\y) circle[radius=\r cm];
+  }
+  \draw (C) circle[radius=1.26cm];
+  \draw (A) node[above left] {$A$}--(B) node[above right] {$B$}
+        --(D) node[below left] {$D$}--(E) node[below right] {$E$}--cycle;
+  \node[above] at (C) {$C$};
+}
+\DeclareGeometryDiagram{review-361}{%
+  \pgfmathsetmacro\depth{2.50*pow(.5,1/3)}
+  \pgfmathsetmacro\surface{.97*pow(.5,1/3)}
+  \path[geometry shading] (-\surface,\depth)--(0,0)--(\surface,\depth)
+    arc[start angle=0,end angle=-180,x radius=\surface cm,y radius=.154cm]--cycle;
+  \draw[fill=black!40] (0,\depth) ellipse[x radius=\surface cm,y radius=.154cm];
+  \draw (0,2.50) ellipse[x radius=.97cm,y radius=.194cm];
+  \draw (-.97,2.50)--(0,0)--(.97,2.50);
+}
+\DeclareGeometryDiagram{review-761}{%
+  \coordinate (C) at (0,0);
+  \coordinate (B) at (1.15,0);
+  \coordinate (F) at (2.875,0);
+  \coordinate (E) at (1.15,2.30);
+  \coordinate (D) at ($(C)!(F)!(E)$);
+  \coordinate (A) at (intersection of F--D and E--B);
+  \draw (C) node[left] {$C$}--(E) node[above] {$E$}
+        --node[above,sloped] {$10\,\mathrm{cm}$} (F) node[right] {$F$}
+        --node[below] {$6\,\mathrm{cm}$} (B) node[below=1.6mm] {$B$}
+        --node[below] {$4\,\mathrm{cm}$} cycle;
+  \draw (E)--(B) (F)--(D) node[left] {$D$};
+  \node[below left] at (A) {$A$};
+  \GeometryRightAngle{C}{D}{F}\GeometryRightAngle{F}{B}{E}
+}
+\DeclareGeometryDiagram{review-371}{%
+  \coordinate (B) at (0,0);
+  \coordinate (A) at (0,2.016);
+  \coordinate (X) at (1.152,0);
+  \coordinate (C) at (1.512,0);
+  \coordinate (Y) at ($(C)!{3/35}!(A)$);
+  \draw (.576,1.008) circle[radius={veclen(.576,1.008)}];
+  \draw (B) node[below left] {$B$}--(A) node[above left] {$A$}
+        --(C) node[right] {$C$}--cycle;
+  \node[below right] at (X) {$X$};
+  \node[above right] at (Y) {$Y$};
+  \GeometryRightAngle{A}{B}{C}
+}
+\DeclareGeometryDiagram{review-471}{%
+  \pgfmathsetmacro\r{1.27*(sqrt(3)-1)}
+  \draw (0,0) rectangle (2.54,2.54);
+  \draw[geometry shading] (0,2.54)
+    arc[start angle=180,end angle=360,radius=\r cm]--cycle
+    (2.54,2.54) arc[start angle=90,end angle=270,radius=\r cm]--cycle
+    (2.54,0) arc[start angle=0,end angle=180,radius=\r cm]--cycle
+    (0,0) arc[start angle=-90,end angle=90,radius=\r cm]--cycle;
+}
+\DeclareGeometryDiagram{review-571}{%
+  \begin{scope}[scale=.058]
+    \coordinate (E) at (0,0);
+    \coordinate (F) at (-20,0);
+    \coordinate (C) at (-10,{-10*sqrt(3)});
+    \coordinate (D) at (-4,{-4*sqrt(3)});
+    \coordinate (A) at (-1,{-19*sqrt(3)});
+    \coordinate (B) at (-25,{-25*sqrt(3)});
+    \pgfmathsetmacro\r{38/sqrt(3)}
+    \draw (-20,-\r) circle[radius=\r cm];
+    \draw (F) node[above] {$F$}--(E) node[above] {$E$}
+          --(B) node[below] {$B$}--(A) node[right] {$A$}--cycle;
+    \node[right] at (D) {$D$};
+    \node[left] at (C) {$C$};
+  \end{scope}
+}
+\DeclareGeometryDiagram{review-671}{%
+  \coordinate (C) at (0,0);
+  \coordinate (D) at (1.56,0);
+  \coordinate (B) at (60:1.56);
+  \coordinate (A) at ($(B)+(1.56,0)$);
+  \draw (C) node[left] {$C$}--(B) node[above left] {$B$}
+        --(A) node[above right] {$A$}--(D) node[below right] {$D$}--cycle;
+}

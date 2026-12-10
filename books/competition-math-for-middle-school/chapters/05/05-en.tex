@@ -1,0 +1,115 @@
+\CompetitionAnchor{5.5}
+% Source printed page 208, PDF page 222.
+A \textbf{polyhedron} is a geometric shape made up of polygon \textbf{faces} which meet at straight-line \textbf{edges} that come together at \textbf{vertices}.
+
+Like polygons, polyhedra are named with prefixes to indicate the number of faces, for example, an octahedron has 8 faces and a hexahedron has 6 faces. One exception in the English names is the tetrahedron, which has four faces.
+
+A convex regular polyhedron has congruent regular polygon faces, with the same arrangement of faces at every vertex. There are five convex regular polyhedra called \textbf{Platonic solids}:
+\GeometryCaptionedRow{platonic-tetrahedron}{Tetrahedron}{platonic-cube}{Cube}{platonic-octahedron}{Octahedron}
+\GeometryCaptionedPair{platonic-dodecahedron}{Dodecahedron}{platonic-icosahedron}{Icosahedron}
+\CompetitionErratum{Editor's note: The original gives congruent regular faces alone as the condition for a regular polyhedron. For example, two regular tetrahedra joined face-to-face have congruent equilateral faces but different vertex arrangements.}
+
+There is a relationship between the number of faces, vertices, and edges of a convex polyhedron. See if you can discover this relationship by looking at the table below which lists the faces, vertices, and edges for each of the Platonic solids:
+\begin{center}
+\begin{tabular}{lrrr}
+\textbf{Polyhedron} & \textbf{Faces} & \textbf{Vertices} & \textbf{Edges}\\ \hline
+Tetrahedron & 4 & 4 & 6\\
+Cube & 6 & 8 & 12\\
+Octahedron & 8 & 6 & 12\\
+Dodecahedron & 12 & 20 & 30\\
+Icosahedron & 20 & 12 & 30
+\end{tabular}
+\end{center}
+
+% Source printed page 209, PDF page 223.
+\CompetitionTopic{Faces, Vertices, and Edges}
+The number of edges on a convex polyhedron is always two less than the sum of its faces and vertices:
+\[f+v=e+2\qquad\text{or}\qquad f+v-e=2.\]
+\CompetitionErratum{Editor's note: The original says “any polyhedron.” The Euler characteristic is 2 for convex polyhedra, and also for polyhedra whose surfaces are topologically spheres. It can differ for polyhedra with holes.}
+
+You do not need to remember the formula above if you can remember that there is a relationship, and that a formula exists. If I am concerned that I have the formula mixed up, I consider a simple polyhedron like a cube. I know there are 6 faces, 8 vertices, and 12 edges on a cube and I can use this information to figure out the formula above if I have forgotten.
+
+This is a strategy I often use and recommend instead of trying to commit dozens of formulas to memory.
+
+Aside from the Platonic solids, one particular polyhedron comes up frequently enough that it should be mentioned: the \textbf{truncated icosahedron}, more commonly recognized as a soccer ball.
+
+\noindent\textbf{Example:} A soccer ball is made by stitching together 20 regular hexagons and 12 regular pentagons, each with a side length of one inch. What is the combined length of the seams required to stitch together a soccer ball?
+
+\noindent\textbf{Reasoning:} We are looking for the number of edges. There are 20 hexagons for a total of 120 edges, and 12 pentagons with 60 edges, but each edge is shared by two faces: $(120+60)/2=90$ edges, or 90 inches of seams.
+
+The reasoning above also allows us to find the number of vertices using $f+v-e=2$. This gives us $32+v-90=2$, so there are a total of 60 vertices.
+
+% Source printed page 210, PDF page 224.
+\CompetitionTopic{Prisms and Cylinders}
+A \textbf{prism} is a polyhedron with two congruent polygons (called the \textbf{bases}) connected by parallelograms (called the lateral faces). We will deal primarily with \textbf{right prisms}, in which the lateral faces are rectangles (in an oblique prism, not all lateral faces are rectangles). Prisms are named based on their bases, for example:
+\GeometryCaptionedRow{prism-triangle}{Triangular Prism}{prism-pentagon}{Pentagonal Prism}{prism-heptagon}{Heptagonal Prism}
+\CompetitionErratum{Editor's note: The original calls all the lateral faces of an oblique prism non-rectangular. An oblique prism can have some rectangular lateral faces.}
+
+A \textbf{cylinder} is similar to a prism with a circular base. The line which connects the centers of the circular bases is called the \textbf{axis}. If the axis is perpendicular to the bases, the cylinder is called a \textbf{right cylinder} (otherwise, it is called oblique).
+\GeometryCaptioned{solid-cylinder}{Right Cylinder}
+
+The volume of a prism or cylinder (right or oblique) can be found by multiplying the area of its base times its height.
+
+The surface area of a prism is the sum of the areas of its faces. The surface area of a cylinder is the sum of the areas of its bases and its lateral surface. In a right cylinder the lateral surface unfolds into a rectangle. The width of this rectangle is equal to the circumference of the circle. The height is the same as that of the cylinder. Try to write the formula for the surface area of a cylinder before reading ahead.
+
+% Source printed page 211, PDF page 225.
+The formula for the surface area of a right cylinder:
+\[A=2\pi r^2+2\pi rh.\]
+
+Once again, do not memorize the formula above. If you understand its derivation it is much more useful.
+
+\CompetitionTopic{Pyramids and Cones}
+A \textbf{pyramid} is a polyhedron with a polygonal base whose other faces are all triangles which meet at a point called the \textbf{apex}. Like a prism, a pyramid is named by the shape of its base.
+
+A \textbf{cone} is similar to a pyramid whose base is a circle.
+\GeometryCaptionedRow{pyramid-triangle}{Triangular Pyramid}{pyramid-pentagon}{Pentagonal Pyramid}{solid-cone}{Cone}
+
+The volume of a pyramid or cone is one-third the area of its base times its height.
+
+The surface area of a pyramid is the sum of the areas of its faces. The surface area of a cone is the sum of the area of its circular base and the lateral surface area. The lateral surface of a right cone, when unrolled, is a sector of a circle of radius $s$ (the slant height of the cone).
+\GeometryDiagram{.58}{cone-sector}
+
+The sector is a fraction of the whole circle: $(2\pi r)/(2\pi s)=r/s$. The area of the whole circle is $\pi s^2$, so the lateral surface area (sector) is:
+\[\frac rs(\pi s^2)=\pi rs.\]
+\CompetitionErratum{Editor's note: The original refers to cylinders and cones generally in the surface-area derivations. The rectangular and sector developments shown here are for right cylinders and right cones.}
+
+% Source printed page 212, PDF page 226.
+\CompetitionTopic{Spheres}
+A \textbf{sphere} is the set of all points in three-dimensional space that are equidistant from a given center.
+
+You will need to remember the formulas for volume and surface area of a sphere (I encourage you to look up the derivations of these formulas).
+\[\textbf{Volume:}\quad V=\frac43\pi r^3\qquad\textbf{Surface Area:}\quad A=4\pi r^2.\]
+
+\noindent\textbf{Example:} A hemisphere has a surface area (including its base) of $36\pi\,\mathrm{cm}^2$. What is its volume?
+
+\noindent\textbf{Reasoning:} First, we must recognize that the surface area of a hemisphere is equal to half the surface of a sphere of equal radius plus the area of the circular base: $2\pi r^2+\pi r^2=3\pi r^2$, which equals $36\pi\,\mathrm{cm}^2$. Solving for $r$ we get:
+\[3\pi r^2=36\pi,\qquad r=2\sqrt3.\]
+Substituting $r=2\sqrt3$ into the formula for the volume of a hemisphere (half the volume of a sphere):
+\[V=\frac23\pi(2\sqrt3)^3=16\pi\sqrt3\,\mathrm{cm}^3.\]
+
+\noindent\textbf{Example:} Find the height of a cylinder whose volume and radius are equal to that of a sphere of radius $6\,\mathrm{cm}$.
+
+\noindent\textbf{Reasoning:} We could find the volume of the sphere and solve an equation to find the height of the cylinder, but it is easier to use both equations at once, cancelling out common factors:
+\[\pi(6)^2h=\tfrac43\pi(6)^3,\qquad\text{so }h=\tfrac43(6)=8\,\mathrm{cm}.\]
+
+% Source printed page 213, PDF page 227.
+\CompetitionPractice{Practice: Three-Dimensional Geometry}
+\CompetitionProblem{5.001}{A semicircle with diameter $AD=12\,\mathrm{cm}$ is rolled to form a cone by connecting $A$ to $D$. What is the volume of the cone?}
+\CompetitionFigureProblem{5.101}{A cannonball with a 4-inch radius sinks to the bottom of a barrel full of water, raising the water level by $1/3$ of an inch. What is the radius of the cylindrical barrel?}{\GeometryImage{solid-101}}
+\CompetitionErratum{Editor's note: The original says the barrel is “full of water.” The solution equates the ball's volume with the rise in water level, which assumes room for the water to rise without spilling.}
+\CompetitionProblem{5.201}{The number of square centimeters in the surface area of a hemisphere (including the base) is equal to the number of cubic centimeters in its volume. What is its radius?}
+\CompetitionProblem{5.301}{Two cylinders are partially filled with water, each to a depth of 24 feet. The smaller cylinder has a radius of 3 feet and the larger has a radius of 4 feet. Water is emptied from the larger cylinder into the smaller cylinder until each holds an equal volume of water. What is the difference between the depths of the two cylinders in feet and inches?}
+\CompetitionProblem{5.401}{A cone and a hemisphere of equal surface area each have a 3-inch radius. What is the height of the cone?}
+\CompetitionErratum{Editor's note: The solution includes the base of each solid in its surface area. It prints the height in centimeters, but the problem uses inches.}
+\CompetitionFigureProblem{5.501}{A cube is inscribed within a hemisphere. The cube has 2-inch edges. What is the surface area of the hemisphere?}{\GeometryImage{solid-501}}
+\CompetitionFigureProblem{5.601}{A snub cube has 6 square faces and 32 triangular faces. What is the total number of vertices and edges on a snub cube?}{\GeometryImage{solid-601}}
+
+% Source printed page 214, PDF page 228.
+\CompetitionPractice{Practice: Three-Dimensional Geometry}
+\CompetitionFigureProblem{5.011}{A cylinder with a 6-inch radius is laid on its side and filled to a depth of 9 inches. The cylinder is 24 inches long. What is the volume of water contained in the cylinder?}{\GeometryImage{solid-011}}
+\CompetitionProblem{5.111}{The radius of a cylinder is increased by $40\%$, but the height is cut in half. What is the percent change in the volume of the cylinder?}
+\CompetitionProblem{5.211}{A decagonal trapezohedron has 20 faces, each of which is a kite. How many vertices are there on a decagonal trapezohedron?}
+\CompetitionProblem{5.311}{A cylinder is inscribed within a sphere. The cylinder has a 6-inch diameter and is 8 inches tall. What is the volume of the sphere?}
+\CompetitionProblem{5.411}{A cube has a sphere inscribed within and a sphere circumscribed about it. What is the ratio of the surface area of the inscribed sphere to the surface area of the circumscribed sphere?}
+\CompetitionFigureProblem{5.511}{A wooden cube with $18\,\mathrm{cm}$ edges has each of the eight corners sliced off so that the resulting faces are equilateral triangles whose edges are $6\,\mathrm{cm}$ long. What volume has been removed from the cube? Express your answer in simplest radical form.}{\GeometryImage{solid-511}}
+\CompetitionFigureProblem{5.611}{How many cubic inches of water are in the rectangular prism, which is tilted at a 30-degree angle?}{\GeometryImage{solid-611}}

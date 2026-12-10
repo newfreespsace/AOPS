@@ -1,0 +1,213 @@
+% Chapter 5 figures shared by the Chinese and English editions.
+\usetikzlibrary{calc,decorations.markings}
+\tikzset{
+  geometry labels/.style={every node/.style={font=\small,inner sep=1.6pt}},
+  geometry parallel/.style={
+    postaction={decorate},
+    decoration={markings,mark=at position .55 with {\arrow{>}}}
+  },
+  geometry shading/.style={fill=black!23},
+  geometry hidden/.style={densely dashed},
+}
+
+\newcommand\DeclareGeometryDiagram[2]{\csdef{competition-geometry-#1}{#2}}
+\newcommand\GeometryGraphic[3]{%
+  \ifcsname competition-geometry-#3\endcsname
+    \adjustbox{max totalsize={#1}{#2}}{%
+      \begin{tikzpicture}[competition geometry,geometry labels]
+        \csuse{competition-geometry-#3}%
+      \end{tikzpicture}}%
+  \else
+    \PackageError{competition geometry}{Undefined diagram '#3'}{Define the diagram in figures/geometry.}%
+  \fi
+}
+
+% A and B are points on the two sides meeting at the vertex V.
+\newcommand\GeometryRightAngle[3]{%
+  \draw ($(#2)!3.6pt!(#1)$)--($($(#2)!3.6pt!(#1)$)+($(#2)!3.6pt!(#3)$)-(#2)$)
+        --($(#2)!3.6pt!(#3)$);
+}
+\newcommand\GeometryTick[2]{%
+  \coordinate (geometry-tick) at ($(#1)!.5!(#2)$);
+  \draw ($(geometry-tick)!2pt!90:(#2)$)--($(geometry-tick)!2pt!-90:(#2)$);
+}
+\newcommand\GeometryDot[1]{\fill (#1) circle[radius=1pt];}
+
+\newcommand\GeometryImage[1]{%
+  \GeometryGraphic{.92\linewidth}{31mm}{#1}%
+}
+\newcommand\GeometryDiagram[2]{%
+  \par\nobreak\smallskip
+  {\centering\GeometryGraphic{#1\linewidth}{58mm}{#2}\par}%
+}
+\newcommand\GeometryLabeledDiagram[2]{%
+  \noindent\textbf{#1}\par\nobreak
+  {\centering\GeometryGraphic{.86\linewidth}{32mm}{#2}\par}%
+}
+\newcommand\GeometryCaptionedCell[2]{%
+  \begin{minipage}[t]{.31\linewidth}
+    \centering
+    \GeometryGraphic{.85\linewidth}{24mm}{#1}\par
+    \small #2
+  \end{minipage}%
+}
+\newcommand\GeometryCaptionedRow[6]{%
+  \par\nobreak\smallskip\noindent
+  \GeometryCaptionedCell{#1}{#2}\hfill
+  \GeometryCaptionedCell{#3}{#4}\hfill
+  \GeometryCaptionedCell{#5}{#6}\par
+}
+\newcommand\GeometryCaptionedPair[4]{%
+  \par\nobreak\smallskip
+  {\centering\GeometryCaptionedCell{#1}{#2}\qquad\GeometryCaptionedCell{#3}{#4}\par}%
+}
+\newcommand\GeometryCaptioned[2]{%
+  \par\nobreak\smallskip
+  {\centering\GeometryCaptionedCell{#1}{#2}\par}%
+}
+\newcommand\GeometryLunesAreas[1]{%
+  \par\nobreak\smallskip
+  {\centering
+   \raisebox{-.5\height}{\GeometryGraphic{.29\linewidth}{30mm}{lunes-sum-left}}%
+   \quad #1\quad
+   \raisebox{-.5\height}{\GeometryGraphic{.26\linewidth}{30mm}{lunes-sum-right}}\par}%
+}
+\tikzset{competition geometry/.style={algebra plot,line join=round,line cap=round},
+  competition diagram text/.style={font=\small,align=center,inner sep=2pt}}
+
+% Source printed page 177, PDF page 191.
+\newcommand\GeometryTriangleTypes[6]{%
+  \par\nobreak\smallskip
+  {\centering
+  \begin{tikzpicture}[x=1cm,y=1cm,competition geometry]
+    \draw (0,0)--(2.45,0)--(0,1.42)--cycle;
+    \draw (0,.17)--(.17,.17)--(.17,0);
+    \node[competition diagram text] at (.63,.36) {#1\\#2};
+
+    \draw (2.95,0)--(5.58,0)--(4.265,1.18)--cycle;
+    \draw (3.56,.64)--(3.71,.48) (4.82,.48)--(4.97,.64);
+    \node[competition diagram text] at (4.265,.36) {#3\\#4};
+
+    \draw (6.02,0)--(8.04,0)--(7.03,1.75)--cycle;
+    \draw (6.44,.91)--(6.60,.82) (7.46,.82)--(7.62,.91) (7.03,-.09)--(7.03,.09);
+    \node[competition diagram text] at (7.03,.43) {#5\\#6};
+  \end{tikzpicture}\par}%
+}
+
+% Source printed page 180, PDF page 194.
+\newcommand\GeometryPentagons[3]{%
+  \par\nobreak\smallskip
+  {\centering
+  \begin{tikzpicture}[competition geometry]
+    \draw (90:1.34)--(162:1.34)--(234:1.34)--(306:1.34)--(18:1.34)--cycle;
+    \node[competition diagram text,text width=21mm] {#1};
+    \begin{scope}[xshift=3.2cm]
+      \draw (0,1.47)--(-1.1,.36)--(-.67,-1.02)--(.69,-1.04)--(1.09,.35)--cycle;
+      \node[competition diagram text,text width=21mm] {#2};
+    \end{scope}
+    \begin{scope}[xshift=6.4cm]
+      \draw (-1.19,1.28)--(-.78,-1.01)--(.73,-1.01)--(1.16,1.36)--(0,.22)--cycle;
+      \node[competition diagram text,text width=21mm] at (0,-.27) {#3};
+    \end{scope}
+  \end{tikzpicture}\par}%
+}
+
+% Source printed page 182, PDF page 196.
+\newcommand\GeometryTrapezoids[1]{%
+  \par\nobreak\smallskip
+  {\centering
+  \begin{tikzpicture}[competition geometry]
+    \draw (0,0)--(4.30,0)--(2.97,1.50)--(.80,1.50)--cycle;
+    \draw (.40,.75)--(3.635,.75) node[midway,above] {$\frac{x+y}{2}$};
+    \node[above] at (1.885,1.50) {$y$};
+    \node[below] at (2.15,0) {$x$};
+    \foreach \x/\y in {.19/.35,.61/1.15,3.29/1.15,4.00/.35}
+      \draw (\x-.07,\y+.06)--(\x+.07,\y-.06);
+    \begin{scope}[xshift=4.95cm]
+      \draw (0,0)--(3.03,0)--(2.56,1.50)--(.47,1.50)--cycle;
+      \draw (.15,.76)--(.33,.71) (2.70,.71)--(2.88,.76);
+      \node[competition diagram text,text width=22mm] at (1.515,.73) {#1};
+    \end{scope}
+  \end{tikzpicture}\par}%
+}
+\newcommand\GeometryParallelograms[3]{%
+  \par\nobreak\smallskip
+  {\centering
+  \begin{tikzpicture}[competition geometry]
+    \draw (0,1.8)--(1.5,1.8)--(2.62,0)--(1.12,0)--cycle;
+    \draw (0,1.8)--(2.62,0) (1.5,1.8)--(1.12,0);
+    \draw (.59,1.27)--(.73,1.47) (1.90,.37)--(2.04,.57)
+          (1.32,1.36)--(1.49,1.32) (1.14,.47)--(1.31,.43);
+    \node[competition diagram text,above] at (1.31,1.83) {#1};
+    \begin{scope}[xshift=3.03cm]
+      \draw (-.08,1.8)--(1.95,1.8)--(2.91,0)--(.88,0)--cycle;
+      \draw (-.08,1.8)--(2.91,0) (1.95,1.8)--(.88,0);
+      \draw (1.416,.9)--(1.28,.98)--(1.36,1.11)--(1.50,1.03);
+      \draw (.59,1.24)--(.70,1.42) (2.11,.33)--(2.22,.51);
+      \draw (1.07,.48)--(1.24,.37) (1.13,.57)--(1.30,.46)
+            (1.60,1.38)--(1.77,1.27) (1.66,1.47)--(1.83,1.36);
+      \node[competition diagram text,above] at (1.41,1.83) {#2};
+    \end{scope}
+    \begin{scope}[xshift=6.50cm]
+      \draw (0,0) rectangle (1.35,1.80);
+      \draw (0,0)--(1.35,1.80) (0,1.80)--(1.35,0);
+      \node[competition diagram text,above] at (.675,1.83) {#3};
+    \end{scope}
+  \end{tikzpicture}\par}%
+}
+
+% Source printed page 185, PDF page 199.
+\newcommand\GeometryCircleVocabulary[3]{%
+  \par\nobreak\smallskip
+  {\centering
+  \begin{tikzpicture}[competition geometry,scale=1.15]
+    \draw (0,0) circle (1);
+    \coordinate (A) at (195:1);
+    \coordinate (B) at (55:1);
+    \coordinate (C) at ($(B)+(-35:2.8)$);
+    \draw (A) node[left] {$A$} -- (B) node[above] {$B$}
+      node[midway,above,sloped,competition diagram text] {#1};
+    \draw[<->] ($(A)!-.43!(C)$)--($(C)!-.22!(A)$);
+    \path (A)--(C) node[pos=.47,below,sloped,competition diagram text] {#2};
+    \draw[<->] ($(B)!.33!180:(C)$)--($(B)!1.18!(C)$);
+    \path (B)--(C) node[pos=.45,above,sloped,competition diagram text] {#3};
+    \node[below,inner sep=3pt] at (C) {$C$};
+  \end{tikzpicture}\par}%
+}
+
+% Source printed page 195, PDF page 209.
+\newcommand\GeometryMap[3]{%
+  \par\nobreak\smallskip
+  {\centering
+  \begin{tikzpicture}[competition geometry]
+    \draw (0,0) node[below left,competition diagram text] {#2}
+      --(0,1.85) node[above left,competition diagram text] {#1}
+      --(2.97,0) node[below right,competition diagram text] {#3}--cycle;
+    \draw (0,.17)--(.17,.17)--(.17,0);
+  \end{tikzpicture}\par}%
+}
+
+% Source printed page 201, PDF page 215.
+\newcommand\GeometryDistancePlot{%
+  \par\nobreak\smallskip
+  {\centering
+  \begin{tikzpicture}[x=4.7mm,y=4.7mm,
+      every node/.style={font=\scriptsize,inner sep=1pt}]
+    \AlgebraFunctionGrid{-5}{6}{-5}{4}
+    \draw[algebra axis] (-5,0)--(6,0) (0,-5)--(0,4);
+    \foreach \x in {-4,-3,-2,-1,1,2,3,4,5}
+      \node[below,fill=white] at (\x,0) {$\x$};
+    \foreach \y in {-4,-3,-2,-1,1,2,3}
+      \node[left,fill=white] at (0,\y) {$\y$};
+    \draw[algebra plot] (-3,2)--(5,-4);
+    \draw[algebra plot,densely dashed] (-3,2)--(-3,-4)--(5,-4);
+  \end{tikzpicture}\par}%
+}
+
+\input{figures/geometry/basics}
+\input{figures/geometry/circles}
+\input{figures/geometry/pythagoras}
+\input{figures/geometry/area}
+\input{figures/geometry/solids}
+\input{figures/geometry/similarity}
+\input{figures/geometry/review}

@@ -1,0 +1,134 @@
+\CompetitionAnchor{5.2}
+% Source printed page 185, PDF page 199.
+We begin with some vocabulary. Aside from the more commonly known parts of a circle (radius, circumference, and diameter), you should also know the terms \textbf{chord}, \textbf{secant}, and \textbf{tangent}. As with many terms in geometry, these are easiest to define with a diagram:
+\GeometryCircleVocabulary{chord}{secant}{tangent}
+
+$\overline{AB}$ is a \textbf{chord}. The endpoints of a chord lie on the circle. A diameter is a chord which passes through the center of a circle.
+
+$\overleftrightarrow{AC}$ is a \textbf{secant}. A secant is a line which passes through the circle.
+
+$\overleftrightarrow{BC}$ is a \textbf{tangent}. A tangent is a line which intersects a circle at exactly one point. Note that \emph{tangent} can also be used as an adjective, describing two figures which touch at one point.
+
+An \textbf{arc} is a portion of a circle's circumference. Arcs are measured in degrees and the measure of an arc is the same as the corresponding central angle (arc $AC$ in the diagram below has the same degree measure as central angle $ABC$).
+\GeometryDiagram{.42}{central-inscribed}
+
+An \textbf{inscribed angle} is an angle whose vertex lies on the circle and whose sides contain chords from that vertex. In the above diagram, angle $ADC$ is an inscribed angle.
+\CompetitionErratum{Editor's note: The original says the angle has “its vertex and endpoints” on the circle. An angle has two rays, and it is the chord endpoints that lie on the circle.}
+
+% Source printed page 186, PDF page 200.
+A tangent will be perpendicular to the radius drawn to the point of tangency. Conversely, a line drawn through the point of tangency perpendicular to a tangent will pass through the center of the circle.
+\GeometryDiagram{.34}{tangent-radius}
+
+If a radius bisects a chord other than a diameter, the chord and radius are perpendicular. The converse is also true. If a chord and radius intersect perpendicularly, then the radius bisects the chord.
+\GeometryDiagram{.29}{chord-radius}
+\CompetitionErratum{Editor's note: The original leaves the diameter case unrestricted. Any radius bisects a diameter at the center, even if it is not perpendicular to it. The converse concerns a radius that intersects the chord.}
+
+\textbf{The measure of an inscribed angle is equal to half the measure of the intercepted arc.} This is extremely useful, and we will prove the easiest case below.
+\GeometryDiagram{.32}{inscribed-angle}
+
+\noindent\textbf{Proof} (when $XZ$ is a diameter): In the diagram shown, central angle measure $c$ is equal to the arc measure $d$. It is also apparent that $c$ is an exterior angle measure for triangle $WXY$, which means $c=a+e$. Triangle $WXY$ is isosceles (two sides are radii), so angle measures $a$ and $e$ are equal. Substituting, we get $c=2a$, $d=2a$, or:
+\[a=\frac12d.\]
+\GeometryDiagram{.34}{inscribed-proof}
+
+Note that an \textbf{angle inscribed in a semicircle will always be a right angle}.
+
+Finally, \textbf{arcs intercepted by congruent chords are congruent}.
+
+% Source printed page 187, PDF page 201.
+\CompetitionTopic{More Useful Properties}
+Try to determine a relationship between the variables in the diagrams below.
+
+\noindent\textbf{Example 1: Chord/Tangent.} What is the relationship between angle measure $a$ and arc measure $b$?
+\GeometryDiagram{.31}{circle-example-1}
+
+\noindent\textbf{Example 2: Secants.} What is the relationship between angle measure $a$ and arc measures $b$ and $c$?
+\GeometryDiagram{.49}{circle-example-2}
+
+\noindent\textbf{Example 3: Secant/Tangent.} Does the same relationship apply if one of the secants is a tangent?
+\GeometryDiagram{.49}{circle-example-3}
+
+\noindent\textbf{Reasoning:} The reasoning for these is easier to demonstrate with diagrams.
+
+\noindent\textbf{Example 1: Chord/Tangent.} $y=180-b$, $a=90-x$, and $x=\dfrac y2$.
+\GeometryDiagram{.32}{circle-proof-1}
+This makes $x=\dfrac{180-b}{2}=90-\dfrac12b$.
+
+Therefore $a=90-\left(90-\dfrac12b\right)=\dfrac12b$.
+
+This gives us: $a=\dfrac12b$.
+
+% Source printed page 188, PDF page 202.
+\noindent\textbf{Example 2: Secants.} $x=\dfrac c2$ and $y=\dfrac b2$. Because $x=a+y$, $\dfrac c2=a+\dfrac b2$.
+\GeometryDiagram{.49}{circle-proof-2}
+Therefore:
+\[a=\frac c2-\frac b2=\frac{c-b}{2}=\frac12(c-b).\]
+
+If you can remember how you got the formula above, you do not need to memorize it.
+
+Example 3 works very similarly to example 2, combining what we learned from example 1. The formula remains the same even if both secants are tangents. I will leave the proof for you to discover.
+
+\noindent\textbf{Example 4: Intersecting Chords.} What is the relationship between the vertical angles formed by intersecting chords and the measures of the intercepted arcs?
+\GeometryDiagram{.32}{circle-example-4}
+
+\noindent\textbf{Example 5: Parallel Lines.} What is the relationship between the measures of arcs intercepted by parallel lines?
+\GeometryDiagram{.42}{circle-example-5}
+
+\noindent\textbf{Example 6: Cyclic Quadrilaterals.} A quadrilateral that can be inscribed in a circle is called a \textbf{cyclic quadrilateral}. What is the relationship between the measures of opposite angles in a cyclic quadrilateral?
+\GeometryDiagram{.31}{circle-example-6}
+
+% Source printed page 189, PDF page 203.
+\noindent\textbf{Example 4: Intersecting Chords.} When chords intersect inside a circle, the measure of either angle in a vertical pair will be the average of the two intercepted arcs. In the diagram, $c$ is the average of $a$ and $b$.
+\GeometryDiagram{.32}{circle-proof-4}
+\noindent\textbf{Proof:} Angle $WYZ$ is $a/2$, and angle $XZY$ is $b/2$ (inscribed angles). Triangle $VZY$ has exterior angle measure $c$ and remote interior angles $a/2$ and $b/2$. Therefore:
+\[c=\frac a2+\frac b2=\frac{a+b}{2}.\]
+\CompetitionErratum{Editor's note: The original lists the remote angles as $b/2$ and $c/2$. They are $a/2$ and $b/2$, as the diagram and the displayed sum show.}
+
+\noindent\textbf{Example 5: Parallel Lines.} When parallel lines intersect a circle, the two arcs between the lines are congruent. In the diagram, $a=b$.
+
+\noindent\textbf{Proof:} Add a transversal to create congruent alternate interior angles:
+\GeometryDiagram{.43}{circle-proof-5}
+\[\frac a2=\frac b2,\qquad\text{therefore }a=b.\]
+
+\noindent\textbf{Example 6: Cyclic Quadrilaterals.} Opposite angles in a cyclic quadrilateral are supplementary: $a+b=180$.
+
+\noindent\textbf{Proof:} Angle measure $a$ is half the measure of arc $XYZ$ and angle measure $b$ is half the measure of arc $XWZ$. Added together they are half the degree measure of the entire circle:
+\[a+b=\tfrac12\overset{\frown}{XYZ}+\tfrac12\overset{\frown}{XWZ}=\tfrac12(360)=180.\]
+\GeometryDiagram{.31}{circle-proof-6}
+
+% Source printed page 190, PDF page 204.
+\CompetitionPractice{Practice: Circle Properties}
+Find each arc or angle measure $x$ in the diagrams below. Diagrams are not to scale.
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.030}{circle-030}}{\GeometryLabeledDiagram{5.130}{circle-130}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.230}{circle-230}}{\GeometryLabeledDiagram{5.330}{circle-330}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.430}{circle-430}}{\GeometryLabeledDiagram{5.530}{circle-530}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.630}{circle-630}}{\GeometryLabeledDiagram{5.730}{circle-730}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.830}{circle-830}}{\GeometryLabeledDiagram{5.930}{circle-930}}
+
+% Source printed page 191, PDF page 205.
+\CompetitionTopic{Circumference and Arc Length}
+\textbf{Pi} ($\pi$) is the ratio of a circle's circumference ($C$) to its diameter ($d$), which gives us the formula for the circumference of a circle in terms of the diameter or radius ($r$):
+\[\frac Cd=\pi,\qquad\text{so } C=\pi d\quad\text{or}\quad C=2\pi r.\]
+
+The length of an arc is generally found using its degree measure. For example, an arc with a measure of $36^\circ$ will be one tenth the circumference of the circle. Many problems involving arc measure involve multiples of $60^\circ$ or $90^\circ$.
+
+\noindent\textbf{Example:} What is the perimeter of the figure to the right which consists of three congruent tangent circles of radius $6\,\mathrm{cm}$?
+\GeometryDiagram{.34}{three-arcs}
+
+\noindent\textbf{Reasoning:} If we connect the centers of all three circles, we create an equilateral triangle. Each circle is missing $60^\circ$ from its circumference, leaving five-sixths of three circles around the perimeter:
+\[3\cdot\frac56\cdot12\pi=30\pi\,\mathrm{cm}.\]
+\GeometryDiagram{.34}{three-arcs-proof}
+
+\noindent\textbf{Example:} A regular pentagon of side length $5\,\mathrm{cm}$ has a circle with a $5\,\mathrm{cm}$ radius centered on one vertex. Find the perimeter of the figure.
+\GeometryDiagram{.23}{pentagon-arc}
+
+\noindent\textbf{Reasoning:} The interior angle of a pentagon is $108^\circ$, or $3/10$ of the circle, leaving $7/10$ of the circle's circumference: $10\pi(7/10)=7\pi$. Add this to the three $5\,\mathrm{cm}$ sides of the pentagon to get $(15+7\pi)\,\mathrm{cm}$.
+
+% Source printed page 192, PDF page 206.
+\CompetitionPractice{Practice: Circumference and Arc Length}
+Assume figures are as they appear in the diagrams. Find the perimeter of each figure.
+
+\CompetitionFigureProblem{5.040}{Concentric semicircles of radius $6\,\mathrm{cm}$ and $10\,\mathrm{cm}$.}{\GeometryImage{perimeter-040}}
+\CompetitionFigureProblem{5.140}{The square has a perimeter of $16\,\mathrm{cm}$ and vertices at the centers of congruent circles.}{\GeometryImage{perimeter-140}}
+\CompetitionFigureProblem{5.240}{Congruent circles $A$ and $B$ share $3\,\mathrm{cm}$ radius $AB$.}{\GeometryImage{perimeter-240}}
+\CompetitionFigureProblem{5.340}{The dashed regular hexagon has side length $3\,\mathrm{cm}$.}{\GeometryImage{perimeter-340}}
+\CompetitionFigureProblem{5.440}{A dog is tethered by a 9-foot leash to the center of the side of a shed which is shaped like a regular hexagon with 6-foot sides. What is the length of the dashed path that the dog can patrol at the end of its leash?}{\GeometryImage{perimeter-440}}

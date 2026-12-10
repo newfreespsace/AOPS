@@ -1,0 +1,183 @@
+\CompetitionAnchor{5.6}
+% Source printed page 215, PDF page 229.
+Two polygons are described as \textbf{similar} if all corresponding angles are congruent, and all corresponding sides are proportional. In simplest terms, similar polygons are the same shape but not necessarily the same size. Polygons may be enlarged, rotated, or even reflected and remain similar to the original. For example, the five pentagons below are all similar to one another.
+\GeometryDiagram{.84}{similar-pentagons}
+
+Similarity is indicated by the symbol $\sim$, as in $ABC\sim DEF$. Most similarity problems involve triangles. Any two triangles which share the same angle measures are similar.
+
+\noindent\textbf{Example:} The trapezoid below was created by joining two similar triangles. What is the perimeter of the quadrilateral?
+\GeometryDiagram{.49}{similar-trapezoid}
+
+\noindent\textbf{Reasoning:} Corresponding sides are proportional:
+\[\frac{AB}{CD}=\frac{AD}{BD}=\frac{BD}{BC},\qquad\frac6{CD}=\frac9{12}=\frac{12}{BC}.\]
+Solving the proportions gives us $CD=8$ and $BC=16$, so the perimeter of the trapezoid is $39\,\mathrm{cm}$.
+
+The ratio of the lengths of corresponding sides of similar figures is called the \textbf{scale factor}. In the problem above, the ratio of the sides of triangle $ABD$ to the sides of triangle $CDB$ is $3/4$. The lengths of the sides of triangle $CDB$ could be multiplied by the scale factor of $3/4$ to get the lengths of triangle $ABD$ (and the sides of triangle $ABD$ could be multiplied by $4/3$ to get the lengths of the sides of triangle $CDB$).
+
+% Source printed page 216, PDF page 230.
+\CompetitionTopic{Similarity and Right Triangles}
+The altitude to the hypotenuse of a right triangle divides it into two smaller right triangles which are similar to the original. Given any two of the five segment lengths in the right triangles below, all of the remaining lengths can be found using a combination of similarity and the Pythagorean theorem.
+
+\noindent\textbf{Example:} The altitude to the hypotenuse of a right triangle divides the hypotenuse into segments of length $6\,\mathrm{cm}$ and $10\,\mathrm{cm}$. Find the area of the right triangle.
+\GeometryDiagram{.39}{similar-right-one}
+
+\noindent\textbf{Reasoning:} Triangles $ADB$ and $BDC$ are similar, which means:
+\[\frac6{BD}=\frac{BD}{10},\qquad\text{so }BD=\sqrt{60}.\]
+The area of the triangle is $\dfrac{16\sqrt{60}}2=16\sqrt{15}\,\mathrm{cm}^2$.
+
+\noindent\textbf{Example:} Solve for $x$ in the diagram below.
+\GeometryDiagram{.38}{similar-right-two}
+
+\noindent\textbf{Reasoning:} Begin by solving for $a$:
+\[\frac4{a+6}=\frac a4,\qquad\text{so }a^2+6a=16.\]
+
+Moving the 16 gives us $a^2+6a-16=0$, and factoring yields $(a+8)(a-2)=0$, so $a=2$ or $a=-8$.
+
+Of course, $a=-8$ does not make sense, so $a=2$. Applying the Pythagorean theorem, we get $2^2+x^2=4^2$ which gives us $x=\sqrt{12}=2\sqrt3$.
+
+This is a very useful tool for solving problems which involve right triangles. Make sure you can see how to find all five lengths ($AB$, $AD$, $BC$, $BD$, and $CD$ in the diagrams above) given any two. The most difficult scenarios have been covered in the examples.
+
+% Source printed page 217, PDF page 231.
+\CompetitionTopic{Similarity and Circles}
+The intersection of two chords in a circle creates a pair of similar triangles.
+
+In the diagram below, triangles $ABX$ and $DCX$ are similar.
+\GeometryDiagram{.32}{intersecting-chords}
+
+\noindent\textbf{Proof:} Angles $ABD$ and $DCA$ intercept the same arc and are therefore congruent. $BAC$ and $CDB$ are congruent for the same reason. Angles $AXB$ and $DXC$ are vertical angles.
+
+This property is key to solving many problems involving chords and circles.
+
+\noindent\textbf{Example:} Chord $BD$ bisects chord $AC$ at $X$. If $BX=2\,\mathrm{cm}$ and $DX=6\,\mathrm{cm}$, what is the length of chord $AC$?
+\GeometryDiagram{.32}{bisected-chord}
+
+\noindent\textbf{Reasoning:} Using similarity, $\dfrac2x=\dfrac x6$, so $x=\sqrt{12}=2\sqrt3$ and the length of chord $AC$ is $4\sqrt3\,\mathrm{cm}$.
+\GeometryDiagram{.32}{bisected-chord-proof}
+
+This suggests a generalization which can sometimes shorten the process. Again, do not memorize this property until you fully understand the concept above:
+
+When chords intersect inside a circle: $ab=cd$.
+\GeometryDiagram{.32}{chord-power}
+
+Secants which intersect outside of a circle create similar triangles as well which we will explore next.
+
+% Source printed page 218, PDF page 232.
+\CompetitionTopic{Similarity and Circles}
+See if you can find a pair of similar triangles in the diagram which both include angle $X$:
+\GeometryDiagram{.44}{secants-similar}
+
+Triangles $AXD$ and $CXB$ are similar. Angles $A$ and $C$ intercept the same arc, and $X$ is the same angle.
+
+\noindent\textbf{Example:} $AB$ is twice the length of $CD$. If $XB=4$ and $XD=5$, what is the length of $XA$?
+\GeometryDiagram{.44}{secants-example}
+
+\noindent\textbf{Reasoning:} Sometimes it helps to pull the similar triangles from the diagram.
+\GeometryDiagram{.37}{secants-example-proof}
+\[\frac54=\frac{4+2x}{5+x},\qquad\text{so }5(5+x)=4(4+2x).\]
+Solving for $x$ we get $x=3$, which makes $XA=10$.
+
+This suggests another generalization. When secants intersect as shown:
+\[a(a+b)=c(c+d).\]
+\GeometryDiagram{.40}{secant-power}
+
+For more, including relationships involving a tangent intersecting a secant, research the \textbf{power of a point theorem}.
+
+% Source printed page 219, PDF page 233.
+\CompetitionTopic{Similarity and Parallel Lines}
+When two transversals cross the same pair of parallel lines, the transversals and parallel lines form a pair of similar triangles. These triangles are easy to confuse with those formed by the intersection of chords on a circle, so be careful!
+
+\CompetitionTwoProblems{\GeometryDiagram{.88}{transversal-triangles-one}Triangles $ABC$ and $ADE$ are similar. Angles $ABC$ and $ADE$ are corresponding, and the triangles share angle $A$. \[\frac{AB}{AD}=\frac{AC}{AE}=\frac{BC}{DE}.\]}{\GeometryDiagram{.88}{transversal-triangles-two}Triangles $AXB$ and $CXD$ are similar. Angles $ABX$ and $CDX$ are alternate interior angles, as are $BAX$ and $DCX$. \[\frac{AX}{CX}=\frac{BX}{DX}=\frac{AB}{CD}.\]}
+\CompetitionErratum{Editor's note: The original gives $CDX$ as the alternate interior angle for both $ABX$ and $BAX$. The latter pairs with $DCX$.}
+
+\CompetitionPractice{Check for Understanding}
+Find the missing length $x$ in each diagram below. Express your answers as common fractions in simplest form.
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.021}{similar-021}}{\GeometryLabeledDiagram{5.121}{similar-121}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.221}{similar-221}}{\GeometryLabeledDiagram{5.321}{similar-321}}
+
+% Source printed page 220, PDF page 234.
+\CompetitionPractice{Practice: Similarity}
+\CompetitionFigureProblem{5.031}{You are estimating the height of a semicircular arch. Exactly 1 foot from the base of the arch, the arch is 5 feet tall. What is the height of the arch at the center?}{\GeometryImage{similar-031}}
+\CompetitionFigureProblem{5.131}{A square with $4\,\mathrm{cm}$ sides is drawn so that its right edge is tangent to a circle, and the circle passes through two of its vertices. What is the diameter of the circle?}{\GeometryImage{similar-131}}
+\CompetitionFigureProblem{5.231}{Chord $AB$ on circle $C$ of radius 3 intersects a diameter at $X$. If $AX=3$ and $BX=2$, find the length of $CX$. Express your answer in simplest radical form.}{\GeometryImage{similar-231}}
+\CompetitionFigureProblem{5.331}{Trapezoid $ABCD$ has base lengths $AB=30\,\mathrm{cm}$ and $CD=54\,\mathrm{cm}$, with congruent $56\,\mathrm{cm}$ diagonals. Find the area of triangle $ABX$. Express your answer in simplest radical form.}{\GeometryImage{similar-331}}
+\CompetitionFigureProblem{5.431}{Circle $A$ has a radius of 28 inches, and circle $B$ has a 44-inch radius. The distance between their centers is 90 inches. What is the length of segment $CD$, which is tangent to both circles?}{\GeometryImage{similar-431}}
+\CompetitionFigureProblem{5.531}{Express the length of chord $AB$ in circle $C$ as a common fraction in simplest form.}{\GeometryImage{similar-531}}
+
+% Source printed page 221, PDF page 235.
+\CompetitionTopic{More Proportional Relationships in Similar Triangles}
+We have only mentioned the basic proportional relationships of corresponding sides in similar triangles. Several other proportional relationships can be used. (See also p.~\CompetitionPage{r3}.)
+\GeometryDiagram{.36}{ratios-extra}
+\[\frac{BD}{BE}=\frac{BA}{BC}\quad\text{(corresponding sides within each triangle),}\]
+\[\frac{BD}{BE}=\frac{DA}{EC}\quad\text{(differences of side lengths proportional to the sides).}\]
+
+\CompetitionTopic{Angle Bisector Theorem}
+A triangle's angle bisector need not bisect the opposite side, but there is a very useful relationship between each angle bisector in a triangle and the side it intersects.
+\CompetitionErratum{Editor's note: The original states that angle bisectors “do not bisect” the opposite sides. The bisector does bisect the opposite side when the adjacent sides are equal.}
+
+The angle bisector of an angle in a triangle divides the opposite side into two segments whose lengths are in the same ratio as the sides adjacent to the angle:
+\[\frac{AB}{AC}=\frac{BD}{CD}.\]
+\GeometryDiagram{.44}{bisector-theorem}
+
+\noindent\textbf{Proof:} Add line $XB$ parallel to the angle bisector. Angle $ABX$ and $BAD$ are alternate interior angles, while $DAC$ and $BXA$ are corresponding. Triangle $ABX$ is therefore isosceles with $AB=AX$. Triangles $DAC$ and $BXC$ are similar triangles in which:
+\GeometryDiagram{.65}{bisector-proof}
+\[\frac{AC}{CD}=\frac{XA}{BD}.\quad\text{By substitution,}\quad\frac{AC}{CD}=\frac{AB}{BD},\quad\text{or}\quad\frac{AB}{AC}=\frac{BD}{CD}.\]
+
+% Source printed page 222, PDF page 236.
+\noindent\textbf{Example:} Find the length of $AX$ in rectangle $ABCD$ below.
+\GeometryDiagram{.46}{bisector-rectangle}
+
+\noindent\textbf{Reasoning:} Using the Pythagorean theorem we find that $AC=4\sqrt{10}$. Recognizing that $ADE$ is an isosceles right triangle, we can see that angle $ADE=45^\circ$, so angle $EDC$ is also $45^\circ$. $DX$ therefore bisects angle $ADC$. By the angle bisector theorem:
+\[\frac{AD}{DC}=\frac{AX}{XC},\qquad\frac{AX}{XC}=\frac13.\]
+This is easy enough to solve in our heads since $AC=4\sqrt{10}$:
+\[\frac{AX}{XC}=\frac{\sqrt{10}}{3\sqrt{10}},\qquad\text{giving }AX=\sqrt{10}.\]
+
+\CompetitionPractice{Practice: Angle Bisector Theorem}
+\CompetitionProblem{5.141}{What is the length of the angle bisector to the short leg of a 9-12-15 right triangle? Express your answer in simplest radical form.}
+\CompetitionFigureProblem{5.241}{Find the length of $AB$ in the figure. Express your answer in simplest radical form.}{\GeometryImage{bisector-241}}
+\CompetitionProblem{5.341}{The legs of a right triangle are in the ratio $1:2$. The angle bisector to the short leg divides it into two segments, one of which is $1\,\mathrm{cm}$ longer than the other. Express the perimeter of the triangle in simplest radical form.}
+
+% Source printed page 223, PDF page 237.
+\CompetitionTopic{Similarity: Scale Factor and Area}
+All squares are similar to one another. Consider what happens to the area of a square when the side lengths are doubled. The perimeter is doubled as well, but what happens to the area? It is obviously not just doubled, but quadrupled.
+\GeometryDiagram{.23}{scale-squares}
+
+Consider what happens when the sides of a square are tripled, or increased by 50\%. By what factor is the square's area increased? Working with just a few examples suggests that when the side lengths are increased by a scale factor $s$, the area is increased by a factor $s^2$.
+
+Would the same relationship hold true for any shape?
+
+\noindent\textbf{Example:} A triangle has an area of $30\,\mathrm{cm}^2$. What would be the area of a similar triangle whose sides are three times the length of the original?
+
+\noindent\textbf{Reasoning:} First, take any triangle whose area is $30\,\mathrm{cm}^2$. We will use a 5-12-13 right triangle, but any triangle of that area will work. Triple the lengths of the sides to make a 15-36-39 right triangle. Its area is $(15\cdot36)/2=270\,\mathrm{cm}^2$, nine times the area of the original. Applying the rule: increasing the side lengths by a scale factor of 3 increases the area by a scale factor of $3^2=9$, making it 9 times as large. $9(30)=270\,\mathrm{cm}^2$.
+
+\textbf{This property is true for any two similar polygons:} When the side lengths of any polygon are increased by a scale factor $s$, the area is increased by a factor $s^2$.
+
+\noindent\textbf{Example:} The area of a regular pentagon with $5\,\mathrm{cm}$ sides is about $43\,\mathrm{cm}^2$. What would be the approximate area of a pentagon whose sides are $7\,\mathrm{cm}$ long? Round your answer to the tenth.
+\CompetitionErratum{Editor's note: The worked reasoning treats the second pentagon as regular. Equal side lengths alone do not determine a pentagon's area.}
+
+% Source printed page 224, PDF page 238.
+\noindent\textbf{Reasoning:} Under that interpretation, a pentagon with $7\,\mathrm{cm}$ sides will have $(7/5)^2$ times the area of a pentagon with $5\,\mathrm{cm}$ sides, so we multiply:
+\[43\left(\frac75\right)^2=43\cdot\frac{49}{25}\approx84.3\,\mathrm{cm}^2.\]
+
+\CompetitionTopic{Similarity: Volume}
+Consider a unit cube. What happens to its volume when we double its height? What if we double its height and width? What if we double all three dimensions of the cube? Try tripling the dimensions.
+
+You should see that doubling one dimension only doubles the volume, doubling two dimensions increases the volume by a factor of $2\cdot2=2^2=4$, and doubling all three dimensions increases the volume by a factor of $2\cdot2\cdot2=2^3=8$.
+
+When all of the edge lengths/dimensions of a three-dimensional solid are increased by a scale factor $s$, the surface area is increased by a scale factor of $s^2$, and the volume is increased by a scale factor of $s^3$.
+
+\noindent\textbf{Example:} Three similar cones stand outside the local art museum. The cones are 36, 40, and 44 inches tall and made from solid marble. What is the difference in weight between the medium cone and the largest cone if the smallest cone weighs 1,458 pounds?
+
+\noindent\textbf{Reasoning:} The weight of each cone is proportional to its volume (each is solid marble). Because three dimensions of each cone are increased, to find the weight of the larger cones, we multiply by the cubes of the scale factors:
+\[\text{Medium: }1{,}458\left(\frac{10}{9}\right)^3=2{,}000,\quad\text{Large: }1{,}458\left(\frac{11}{9}\right)^3=2{,}662.\]
+The difference in these weights is 662 pounds.
+
+% Source printed page 225, PDF page 239.
+\CompetitionPractice{Practice: Similarity, Area and Volume}
+\CompetitionFigureProblem{5.051}{What is the ratio of the area of the small inscribed circle to that of the large inscribed circle?}{\GeometryImage{scale-051}}
+\CompetitionProblem{5.151}{The area of a triangle with side lengths 13, 20, and 21 is 126 units$^2$. What would be the area of a triangle with side lengths of 130, 200, and 210?}
+\CompetitionProblem{5.251}{A small statue is an exact replica of the statues at Easter Island and is just 2 feet tall. The real statues are 14 feet tall and weigh $27{,}440$ pounds. If the stone replica is made of the same stone as the real statues, how many pounds does it weigh?}
+\CompetitionProblem{5.351}{The surface area of a solid clay hemisphere is $10\,\mathrm{cm}^2$. A larger solid clay hemisphere has a surface area of $40\,\mathrm{cm}^2$. If the larger hemisphere weighs 2 pounds, how many pounds does the smaller one weigh?}
+\CompetitionProblem{5.451}{Similar pyramids have altitudes of $3\,\mathrm{cm}$ and $4\,\mathrm{cm}$. The volume of the smaller pyramid is $30\,\mathrm{cm}^3$. What is the volume of the larger pyramid?}
+\CompetitionProblem{5.551}{A cube has a volume of $3\,\mathrm{cm}^3$. The cube is enlarged until its surface area is 100 times the surface area of the original cube. What is the volume of the enlarged cube?}
+\CompetitionFigureProblem{5.651}{Kaitlyn is making a snowman with three large balls of snow. She rolls three snowballs so that the top has a 2-foot diameter, the middle has a 3-foot diameter, and the bottom has a 4-foot diameter. If the weight of the top ball is 80 pounds, what is the weight of the entire snowman?}{\GeometryImage{scale-651}}
+\CompetitionErratum{Editor's note: The solution treats the three snowballs as having equal density, so their weights are proportional to their volumes.}

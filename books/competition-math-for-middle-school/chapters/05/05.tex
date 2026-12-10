@@ -1,0 +1,115 @@
+\CompetitionAnchor{5.5}
+% 原书印刷第 208 页，PDF 第 222 页。
+\textbf{多面体}是由多边形的\textbf{面}围成的几何体。相邻的面交于直线段，称为\textbf{棱}，棱相交处称为\textbf{顶点}。
+
+和多边形的英文名称一样，多面体的英文名称也常以表示面数的前缀开头。例如，八面体有 8 个面，六面体有 6 个面。四面体（\emph{tetrahedron}）有四个面，其英文前缀采用另一种形式。
+
+凸正多面体的面是全等的正多边形，每个顶点处各面的排列也相同。凸正多面体共有五种，称为\textbf{柏拉图立体}：
+\GeometryCaptionedRow{platonic-tetrahedron}{正四面体}{platonic-cube}{正六面体}{platonic-octahedron}{正八面体}
+\GeometryCaptionedPair{platonic-dodecahedron}{正十二面体}{platonic-icosahedron}{正二十面体}
+\CompetitionErratum{译者注：原书仅以各面是全等的正多边形作为正多面体的条件。例如，将两个正四面体沿一个面拼合，所得各面都是全等的等边三角形，但顶点处各面的排列不同。}
+
+凸多面体的面数、顶点数和棱数之间存在一定的关系。下表列出了五种柏拉图立体的这些数目，试着从中找出这个关系：
+\begin{center}
+\begin{tabular}{lrrr}
+\textbf{多面体} & \textbf{面数} & \textbf{顶点数} & \textbf{棱数}\\ \hline
+正四面体 & 4 & 4 & 6\\
+正六面体 & 6 & 8 & 12\\
+正八面体 & 8 & 6 & 12\\
+正十二面体 & 12 & 20 & 30\\
+正二十面体 & 20 & 12 & 30
+\end{tabular}
+\end{center}
+
+% 原书印刷第 209 页，PDF 第 223 页。
+\CompetitionTopic{面、顶点与棱}
+凸多面体的棱数总比面数与顶点数之和少 2：
+\[f+v=e+2\qquad\text{或}\qquad f+v-e=2.\]
+\CompetitionErratum{译者注：原书称该关系适用于「任意多面体」。凸多面体及表面与球面拓扑等价的多面体，其欧拉示性数为 2。带孔的多面体则可能有不同的欧拉示性数。}
+
+只要记得这些数目之间有一定的关系，就不必死记上面的公式。拿不准公式时，我会想一个简单的多面体，比如正方体。已知正方体有 6 个面、8 个顶点和 12 条棱，即使忘了公式，也能用这些数把它找回来。
+
+我常用这个办法，也建议你试一试，可以省去硬背几十个公式的功夫。
+
+除了柏拉图立体，还有一种多面体经常出现，值得一提，那就是\textbf{截角二十面体}，也就是大家熟悉的足球的形状。
+
+\noindent\textbf{例题：}一个足球由 20 个正六边形和 12 个正五边形缝成，每块的边长都是 1 英寸。缝制这个足球的所有接缝总长是多少？
+
+\noindent\textbf{分析：}我们要求的是棱数。20 个六边形共有 120 条边，12 个五边形共有 60 条边，但每条棱由两个面共有，所以共有 $(120+60)/2=90$ 条棱，接缝总长为 90 英寸。
+
+利用上面的结果，还可以根据 $f+v-e=2$ 求顶点数。由 $32+v-90=2$ 得到共有 60 个顶点。
+
+% 原书印刷第 210 页，PDF 第 224 页。
+\CompetitionTopic{棱柱与圆柱}
+\textbf{棱柱}是以两个全等多边形为\textbf{底面}、以平行四边形为\textbf{侧面}的多面体。我们主要讨论\textbf{直棱柱}，它的侧面都是矩形。斜棱柱的侧面不全是矩形。棱柱按底面的形状命名，例如：
+\GeometryCaptionedRow{prism-triangle}{三棱柱}{prism-pentagon}{五棱柱}{prism-heptagon}{七棱柱}
+\CompetitionErratum{译者注：原书称斜棱柱的侧面均为非矩形的平行四边形。斜棱柱可以有部分侧面为矩形。}
+
+\textbf{圆柱}可以类比为底面是圆的棱柱。连接两个圆形底面圆心的直线称为\textbf{轴}。轴垂直于底面的圆柱叫作\textbf{直圆柱}，否则叫作\textbf{斜圆柱}。
+\GeometryCaptioned{solid-cylinder}{直圆柱}
+
+棱柱或圆柱的体积等于底面积乘高，直的和斜的都适用。
+
+棱柱的表面积等于各个面的面积之和。圆柱的表面积等于两个底面积与侧面积之和。直圆柱的侧面展开后是一个矩形，矩形的宽等于底面圆的周长，高等于圆柱的高。往下读之前，试着写出直圆柱的表面积公式。
+
+% 原书印刷第 211 页，PDF 第 225 页。
+直圆柱的表面积公式为：
+\[A=2\pi r^2+2\pi rh.\]
+
+再提醒一次，理解公式是怎样推导出来的，比硬背更有用。
+
+\CompetitionTopic{棱锥与圆锥}
+\textbf{棱锥}是以多边形为底面、其余各面为三角形的多面体。这些三角形有一个公共顶点，称为棱锥的\textbf{顶点}。和棱柱一样，棱锥也按底面的形状命名。
+
+\textbf{圆锥}可以类比为底面是圆的棱锥。
+\GeometryCaptionedRow{pyramid-triangle}{三棱锥}{pyramid-pentagon}{五棱锥}{solid-cone}{圆锥}
+
+棱锥或圆锥的体积等于底面积乘高的三分之一。
+
+棱锥的表面积等于各个面的面积之和。圆锥的表面积等于圆形底面积与侧面积之和。直圆锥的侧面展开后是一个扇形，扇形的半径 $s$ 等于圆锥的母线长。
+\GeometryDiagram{.58}{cone-sector}
+
+扇形占整个圆的比例为 $(2\pi r)/(2\pi s)=r/s$。整个圆的面积为 $\pi s^2$，因此圆锥的侧面积（即扇形面积）为：
+\[\frac rs(\pi s^2)=\pi rs.\]
+\CompetitionErratum{译者注：原书在推导中泛称圆柱和圆锥。此处矩形和扇形展开图分别适用于直圆柱和直圆锥。}
+
+% 原书印刷第 212 页，PDF 第 226 页。
+\CompetitionTopic{球}
+\textbf{球面}是三维空间中到给定球心距离相等的所有点的集合。
+
+你需要记住球的体积公式和表面积公式，也可以查阅这些公式的推导过程。
+\[\textbf{体积：}\quad V=\frac43\pi r^3\qquad\textbf{表面积：}\quad A=4\pi r^2.\]
+
+\noindent\textbf{例题：}一个半球的表面积（含底面）为 $36\pi\,\mathrm{cm}^2$。求它的体积。
+
+\noindent\textbf{分析：}半球的表面积等于同半径球的表面积的一半，再加上圆形底面的面积，即 $2\pi r^2+\pi r^2=3\pi r^2$，已知它等于 $36\pi\,\mathrm{cm}^2$。因此：
+\[3\pi r^2=36\pi,\qquad r=2\sqrt3.\]
+将 $r=2\sqrt3$ 代入半球的体积公式（球的体积的一半），得：
+\[V=\frac23\pi(2\sqrt3)^3=16\pi\sqrt3\,\mathrm{cm}^3.\]
+
+\noindent\textbf{例题：}一个圆柱的体积和半径与一个半径为 $6\,\mathrm{cm}$ 的球分别相等。求圆柱的高。
+
+\noindent\textbf{分析：}可以先求球的体积，再列方程求圆柱的高。把两个体积公式直接相等，约去公共因子，更简便：
+\[\pi(6)^2h=\tfrac43\pi(6)^3,\qquad\text{所以 }h=\tfrac43(6)=8\,\mathrm{cm}.\]
+
+% 原书印刷第 213 页，PDF 第 227 页。
+\CompetitionPractice{练习：立体几何}
+\CompetitionProblem{5.001}{将直径 $AD=12\,\mathrm{cm}$ 的半圆卷起，使 $A$ 与 $D$ 重合，形成圆锥。求圆锥的体积。}
+\CompetitionFigureProblem{5.101}{一个半径为 4 英寸的球形炮弹沉到装满水的桶底，使水面升高 $1/3$ 英寸。求圆柱形桶的半径。}{\GeometryImage{solid-101}}
+\CompetitionErratum{译者注：原书称桶「装满水」。书末解答用炮弹体积等于水面升高部分的体积，采用的是水面仍有上升空间、没有水溢出的理解。}
+\CompetitionProblem{5.201}{一个半球的表面积（含底面），以平方厘米为单位的数值，等于其体积以立方厘米为单位的数值。求半径。}
+\CompetitionProblem{5.301}{两个圆柱形容器内都有深 24 英尺的水。小容器的半径为 3 英尺，大容器的半径为 4 英尺。把大容器的水倒进小容器一部分，直到两容器内水的体积相等。两容器的水深相差多少？用英尺和英寸表示。}
+\CompetitionProblem{5.401}{一个圆锥和一个半球的表面积相等，半径都为 3 英寸。求圆锥的高。}
+\CompetitionErratum{译者注：书末解答将两个立体的底面都计入表面积。书末把高的单位写成厘米，题面所用单位为英寸。}
+\CompetitionFigureProblem{5.501}{如图，一个棱长为 2 英寸的正方体内接于半球。求半球的表面积。}{\GeometryImage{solid-501}}
+\CompetitionFigureProblem{5.601}{一个扭棱立方体有 6 个正方形面、32 个三角形面。它的顶点数与棱数之和是多少？}{\GeometryImage{solid-601}}
+
+% 原书印刷第 214 页，PDF 第 228 页。
+\CompetitionPractice{练习：立体几何}
+\CompetitionFigureProblem{5.011}{一个半径为 6 英寸的圆柱形容器横放，水深为 9 英寸。圆柱长 24 英寸，求水的体积。}{\GeometryImage{solid-011}}
+\CompetitionProblem{5.111}{一个圆柱的半径增加 $40\%$，高减为原来的一半。圆柱的体积变化了百分之几？}
+\CompetitionProblem{5.211}{十方偏方面体有 20 个面，每个面都是筝形。它有多少个顶点？}
+\CompetitionProblem{5.311}{一个圆柱内接于球，圆柱的直径为 6 英寸，高为 8 英寸。求球的体积。}
+\CompetitionProblem{5.411}{一个正方体有一个内切球和一个外接球。求内切球与外接球的表面积之比。}
+\CompetitionFigureProblem{5.511}{一个棱长为 $18\,\mathrm{cm}$ 的正方体木块被切去八个角，每个新切面都是边长为 $6\,\mathrm{cm}$ 的等边三角形。被切掉的木块总体积是多少？答案用最简根式表示。}{\GeometryImage{solid-511}}
+\CompetitionFigureProblem{5.611}{如图，将一个长方体容器倾斜 $30^\circ$。容器内的水有多少立方英寸？}{\GeometryImage{solid-611}}

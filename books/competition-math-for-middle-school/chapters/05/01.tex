@@ -1,0 +1,150 @@
+\CompetitionAnchor{5.1}
+% 原书印刷第 176 页，PDF 第 190 页。
+\CompetitionTopic{直线与角}
+两条直线相交，形成四个角。
+
+$\angle1$ 与 $\angle2$ 互为\textbf{邻补角}。邻补角\textbf{互补}，也就是说，它们的度数之和为 $180^\circ$。$\angle1$ 与 $\angle4$ 互为\textbf{对顶角}。对顶角相等。
+\GeometryDiagram{.26}{intersecting-lines}
+\CompetitionErratum{译者注：原书把这两个角称为 “linear angles”。这里采用通行术语「邻补角」。}
+
+\textbf{平行线}在同一平面内，且永不相交。一条直线与两条平行线都相交时，这条直线称为\textbf{截线}。下面的两条平行线被一条截线所截，形成三类角：
+\GeometryDiagram{.38}{transversal}
+
+$\angle1$ 和 $\angle5$ 是\textbf{同位角（CA）}。其他各对同位角是 $\angle2$ 和 $\angle6$、$\angle3$ 和 $\angle7$、$\angle4$ 和 $\angle8$。
+
+$\angle5$ 和 $\angle4$ 是\textbf{内错角（AIA）}。「内」是因为这两个角在平行线之间，「错」是因为它们在截线的两侧。$\angle3$ 和 $\angle6$ 也是内错角。
+
+$\angle1$ 和 $\angle8$ 是\textbf{外错角（AEA）}。「外」是因为这两个角在平行线外侧，「错」是因为它们在截线的两侧。$\angle2$ 和 $\angle7$ 也是外错角。
+
+上面三类角的每一对都相等。利用同位角和对顶角，可以得出：
+\[\angle1=\angle4=\angle5=\angle8,\qquad\angle2=\angle3=\angle6=\angle7.\]
+
+% 原书印刷第 177 页，PDF 第 191 页。
+\CompetitionTopic{三角形}
+可以按边或按角给三角形分类。
+
+三条边都相等的三角形称为\textbf{等边三角形}。至少有两条边相等的三角形称为\textbf{等腰三角形}。三条边互不相等的三角形称为\textbf{不等边三角形}。
+
+三个角都小于 $90^\circ$ 的三角形称为\textbf{锐角三角形}。有一个角等于 $90^\circ$ 的三角形称为\textbf{直角三角形}。有一个角大于 $90^\circ$ 的三角形称为\textbf{钝角三角形}。
+
+等边三角形的三个角相等，都是 $60^\circ$。等腰三角形的两个底角相等，它们分别是两腰所对的角。
+
+在任意三角形中，最大角对着最长边，最小角对着最短边。下图用相同的刻痕标记等边，用小方角标记直角。
+\GeometryTriangleTypes{不等边}{直角}{等腰}{钝角}{锐角}{等边}
+
+\CompetitionTopic{三角形内角和}
+利用平行线的性质，可以证明三角形的内角和为 $180^\circ$。
+
+过任意三角形的一个顶点作对边的平行线，就能看出三角形的内角和必为 $180^\circ$。由于 $\angle1=\angle5$ 且 $\angle3=\angle4$（内错角相等），所以：
+\[\angle5+\angle2+\angle4=\angle1+\angle2+\angle3=180^\circ.\]
+\GeometryDiagram{.43}{triangle-angle-sum}
+
+% 原书印刷第 178 页，PDF 第 192 页。
+\CompetitionTopic{三角形不等式}
+三角形有一条性质，乍看显而易见，似乎不值一提。然而，即使很聪明的学生，在竞赛中也常因为忽略了下面这一点而被难住：
+
+三角形任意两边的长度之和都大于第三边的长度：
+\[a+b>c.\]
+\GeometryDiagram{.56}{triangle-inequality}
+
+因此，三角形任意两边的长度之差都小于第三边的长度。例如 $a>c-b$。
+
+这个性质看起来微不足道，直到你被一道非用它不可的题目难住。
+
+\noindent\textbf{例题：}一个三角形的三边长均为整数厘米，周长为 $8\,\mathrm{cm}$。它的面积是多少？
+
+\noindent\textbf{分析：}乍看之下，已知条件似乎不足。考察三个正整数之和为 8 的各种组合：$1+1+6$、$1+2+5$、$1+3+4$、$2+2+4$ 和 $2+3+3$。其中只有一组能作为三角形的边长，即 2、3、3。
+\GeometryDiagram{.14}{triangle-perimeter-eight}
+
+三角形的面积等于底乘高的一半。等腰三角形底边上的高与底边垂直，因此可以用勾股定理求高：$3^2-1^2=h^2$，所以 $h=\sqrt8=2\sqrt2$，面积为 $1\cdot2\sqrt2=2\sqrt2\,\mathrm{cm}^2$。
+
+% 原书印刷第 179 页，PDF 第 193 页。
+\CompetitionTopic{三角形的外角}
+三角形的外角有一条很实用的性质，可以简化计算。
+\GeometryDiagram{.44}{triangle-exterior}
+
+三角形的一个外角等于与它\textbf{不相邻的两个内角}之和。换句话说，图中 $a=c+d$。
+
+注意 $a+b=b+c+d=180^\circ$，所以 $a=c+d$。
+
+\noindent\textbf{例题：}求标为 $a$ 至 $e$ 的各角的度数。同样的箭头标记表示两条直线平行。
+\GeometryDiagram{.76}{angles-a-through-e}
+
+\noindent\textbf{分析：}角 $a$ 与标为 $118^\circ$ 的角是同位角，所以 $a=118^\circ$。角 $a$ 与角 $b$ 互为邻补角，所以 $b=62^\circ$。$118^\circ$ 是大三角形的一个外角，所以 $118^\circ$ 等于 $54^\circ$ 加上角 $c$，由此得 $c=64^\circ$。角 $c$ 与角 $d$ 是同位角，所以 $d=64^\circ$。最后，角 $a$ 与由 $d+e$ 形成的角是同位角，所以 $e=a-d=54^\circ$。
+
+每个角还可以用许多别的方法求出来。如果你用了不同的求法，那很好！
+
+% 原书印刷第 180 页，PDF 第 194 页。
+\CompetitionTopic{多边形}
+多边形是由线段围成的封闭平面图形。多边形的\textbf{对角线}连接两个不相邻的顶点。
+
+多边形可以是\textbf{凸多边形}或\textbf{凹多边形}。凸多边形的所有对角线都完全位于多边形内。简单多边形如果不是凸的，就是凹的。\textbf{等边多边形}的各边长相等。你大概已经猜到了，\textbf{等角多边形}的各角度数相等。\textbf{正多边形}既等边又等角。
+\GeometryPentagons{正五边形}{凸五边形}{凹五边形}
+
+\CompetitionTopic{多边形的内角和}
+我们已经证明三角形的内角和为 $180^\circ$。利用这一点，可以求出多边形的内角和：
+
+简单 $n$ 边形总可以用 $n-3$ 条对角线分成 $n-2$ 个三角形。下图把一个凹七边形分成了 5 个三角形。
+\GeometryDiagram{.23}{heptagon-triangulation}
+\CompetitionErratum{译者注：原书定义漏写了围成多边形的线段。上述三角剖分和凸凹分类适用于边不相交于非相邻位置的简单多边形。}
+
+每个三角形的内角和为 $180^\circ$，所以 $n$ 边形的内角和为 $180(n-2)$ 度。
+
+多边形的外角和也许更有用。沿任意简单多边形的边界行进，让内部始终在左侧，每经过一个顶点记录一次带正负号的转角，所得外角和恒为 $360^\circ$。
+\GeometryDiagram{.23}{polygon-exterior}
+\CompetitionErratum{译者注：原书称「任意多边形」的外角和均为 $360^\circ$。对于凹多边形，必须计入凹顶点处的负转角。}
+
+% 原书印刷第 181 页，PDF 第 195 页。
+\CompetitionPractice{练习：三角形与多边形}
+\CompetitionProblem{5.100}{在等腰三角形 $ABC$ 中，$\angle A=96^\circ$。求 $\angle B$ 的度数。}
+\CompetitionProblem{5.200}{一个不等边三角形的三个内角分别为 $x$ 度、$2x$ 度和 $2x+15$ 度。求最小角的度数。}
+\CompetitionProblem{5.300}{正十五边形的一个内角是多少度？}
+\CompetitionProblem{5.400}{在正十边形 $ABCDEFGHIJ$ 中，$\angle ACB$ 是多少度？}
+\CompetitionProblem{5.500}{一个四边形的四个角构成公差为 $28^\circ$ 的等差数列。求最大角的度数。（见第 \CompetitionPage{1.9} 页。）}
+\CompetitionProblem{5.600}{一个正多边形的内角为 $179^\circ$，边长为 $2\,\mathrm{cm}$。求其周长。}
+\CompetitionProblem{5.700}{一个十一边形有十个相等的 $150^\circ$ 内角。它的最大外角是多少度？}
+\CompetitionProblem{5.800}{图中的五角星是一个有五个锐内角的十边形。一个十边形最多能有几个锐内角？}
+\GeometryDiagram{.17}{decagon-star}
+\CompetitionProblem{5.900}{平行四边形 $ABCD$ 的两条邻边长为 $9\,\mathrm{cm}$ 和 $13\,\mathrm{cm}$。求对角线 $AC$ 的最小整厘米长度。}
+\CompetitionProblem{5.010}{一个凹九边形最多有多少条对角线完全不经过多边形的内部？}
+\CompetitionProblem{5.110}{三边长均为整数、周长不超过 12 个单位的不等边三角形有多少个？}
+
+% 原书印刷第 182 页，PDF 第 196 页。
+\CompetitionTopic{梯形与平行四边形}
+四边形的一些性质可以用来解答各式各样的题目。希望你花些时间，自行探究下面这些性质的证明。
+
+\textbf{梯形}恰有一组对边平行，这两条边称为\textbf{底}。连接梯形两腰中点的线段称为梯形的\textbf{中位线}。中位线平行于两底，长度等于两底长的平均值（三角形的中位线长等于与它平行的底边长的一半）。\textbf{等腰梯形}的两腰相等，同一底边上的两个角也相等。
+\GeometryTrapezoids{等腰梯形}
+
+\textbf{平行四边形}的两组对边分别平行且分别相等。平行四边形的两条对角线互相平分。四边相等的平行四边形称为\textbf{菱形}。菱形的两条对角线还互相垂直。四个角相等的平行四边形称为\textbf{矩形}。矩形的两条对角线还相等。正四边形就是\textbf{正方形}。
+
+各类平行四边形的对角线性质如下图所示。
+\GeometryParallelograms{平行四边形}{菱形}{矩形}
+
+% 原书印刷第 183 页，PDF 第 197 页。
+\CompetitionTopic{筝形}
+\textbf{筝形}是有两组相等邻边、且两组长度不同的四边形。相等的两边所夹的角称为\textbf{顶角}，不相等的两边所夹的角称为\textbf{非顶角}。两个非顶角相等。筝形的两条对角线互相垂直。连接两个顶角顶点的对角线平分另一条对角线，也平分两个顶角。
+
+筝形的对角线性质如下图所示。
+\GeometryDiagram{.37}{kite-diagonals}
+
+\noindent\textbf{例题：}平行四边形 $ABCD$ 的对角线 $AC$、$BD$ 交于 $E$。若 $AE=2x+9$，$CE=5x$，求对角线 $AC$ 的长度。
+
+\noindent\textbf{分析：}平行四边形的对角线互相平分，所以 $AE=CE$。解 $2x+9=5x$，得 $x=3$，所以 $AE=CE=15$，$AC=30$。
+
+\noindent\textbf{例题：}等腰梯形的中位线比短底长 $4\,\mathrm{cm}$，长底是短底的 3 倍。求中位线的长度。
+
+\noindent\textbf{分析：}设短底、中位线、长底分别长 $x$、$x+4$、$3x$ 厘米。两底长的平均值 $2x$ 等于中位线长 $x+4$。由 $2x=x+4$ 得 $x=4$，所以中位线长 $8\,\mathrm{cm}$。
+
+% 原书印刷第 184 页，PDF 第 198 页。
+\CompetitionPractice{练习：几何基础}
+\CompetitionProblem{5.020}{在正八边形 $ABCDEFGH$ 中，求 $\angle ACH$ 的度数。}
+\CompetitionProblem{5.120}{在平行四边形 $ABCD$ 中，对角线 $AC$ 的长度是对角线 $BD$ 的两倍。三角形 $ABC$ 的周长为 $21\,\mathrm{cm}$，三角形 $BCD$ 的周长为 $17\,\mathrm{cm}$。平行四边形 $ABCD$ 的周长是多少？}
+\CompetitionProblem{5.220}{一个正多边形的边长为 $2\,\mathrm{cm}$，内角为 $171^\circ$。求其周长。}
+\CompetitionProblem{5.320}{顺次连接四边形 $ABCD$ 各边的中点，得到四边形 $WXYZ$。若对角线 $AC=10\,\mathrm{cm}$、$BD=8\,\mathrm{cm}$，求四边形 $WXYZ$ 的周长。}
+\CompetitionProblem{5.420}{连接正三十六边形的三个顶点，可以形成的最小角是多少度？}
+\CompetitionProblem{5.520}{有多少种正多边形的内角度数是整数？}
+\CompetitionProblem{5.620}{下图是一个正多边形的一部分。若 $\angle ACB=5^\circ$，求此多边形的周长。}
+\GeometryDiagram{.78}{regular-polygon-five-degrees}
+\CompetitionProblem{5.720}{顺次连接四边形 $WXYZ$ 各边的中点，得到菱形 $PQRS$。若 $PQRS$ 的周长为 $18\,\mathrm{cm}$，求对角线 $WY$ 的长度。}
+\CompetitionProblem{5.820}{一个菱形的长对角线是短对角线的 3 倍，周长为 $40\,\mathrm{cm}$。求其面积。（见 5.3 节。）}

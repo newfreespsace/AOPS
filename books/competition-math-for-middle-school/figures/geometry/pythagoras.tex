@@ -1,0 +1,267 @@
+% Section 5.3. Source PDF pages 207–217.
+\DeclareGeometryDiagram{pythagorean-proof}{%
+  \draw (0,0) rectangle (2.54,2.54);
+  \coordinate (A) at (0,1.89);
+  \coordinate (B) at (1.89,2.54);
+  \coordinate (C) at (2.54,.65);
+  \coordinate (D) at (.65,0);
+  \draw (A)--node[below] {$c$} (B)--node[left] {$c$} (C)
+        --node[above] {$c$} (D)--node[right] {$c$} cycle;
+  \path (0,0)--node[below] {$a$} (D)--node[below] {$b$} (2.54,0)
+        --node[right] {$a$} (C)--node[right] {$b$} (2.54,2.54)
+        --node[above] {$a$} (B)--node[above] {$b$} (0,2.54)
+        --node[left] {$a$} (A)--node[left] {$b$} (0,0);
+}
+\DeclareGeometryDiagram{triple-generator}{%
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0,1.48);
+  \coordinate (B) at (2,0);
+  \draw (O)--node[left] {$2ab$} (A)--node[above right,sloped] {$a^2+b^2$}
+        (B)--node[below] {$a^2-b^2$} cycle;
+  \GeometryRightAngle{A}{O}{B}
+}
+\DeclareGeometryDiagram{triple-generator-repeat}{\csuse{competition-geometry-triple-generator}}
+\DeclareGeometryDiagram{difference-of-squares}{%
+  \draw (0,0) rectangle (2.13,2.13);
+  \draw (1.82,0)--(1.82,2.13) (0,1.82)--(1.82,1.82);
+  \node at (.9,.88) {$12^2$};
+  \node at (.91,1.975) {$12$};
+  \node[right] at (2.13,1.06) {$13$};
+}
+\DeclareGeometryDiagram{concentric-ring}{%
+  \path[geometry shading,even odd rule] (0,0) circle[radius=1.42cm]
+        (0,0) circle[radius=.94cm];
+  \draw (0,0) circle[radius=1.42cm] circle[radius=.94cm];
+  \coordinate (A) at ({-sqrt(1.42^2-.94^2)},.94);
+  \coordinate (B) at ({sqrt(1.42^2-.94^2)},.94);
+  \coordinate (X) at (0,.94);
+  \coordinate (C) at (0,0);
+  \draw (A) node[above left] {$A$}--(B) node[above right] {$B$};
+  \draw (A)--(C) node[below right] {$C$}--(X) node[above] {$X$};
+}
+\DeclareGeometryDiagram{semicircle-areas}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (0,1.19);
+  \coordinate (C) at (1.81,0);
+  \pgfmathsetmacro\slopeAngle{atan2(-1.19,1.81)}
+  \pgfmathsetmacro\halfHypotenuse{veclen(1.81,1.19)/2}
+  \draw[geometry shading] (A) arc[start angle=-90,end angle=-270,radius=.595cm]--cycle;
+  \draw[geometry shading] (C) arc[start angle=0,end angle=-180,radius=.905cm]--cycle;
+  \draw[geometry shading] (B) arc[start angle={\slopeAngle+180},end angle=\slopeAngle,radius=\halfHypotenuse cm]--cycle;
+}
+
+% Common oblique projection used for the two cube exercises.
+\newcommand\GeometryObliqueCube{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.62,0);
+  \coordinate (C) at (1.62,1.62);
+  \coordinate (D) at (0,1.62);
+  \coordinate (E) at (-.56,.45);
+  \coordinate (F) at (1.06,.45);
+  \coordinate (G) at (1.06,2.07);
+  \coordinate (H) at (-.56,2.07);
+  \draw (A)--(B)--(C)--(D)--cycle (A)--(E)--(H)--(G)--(C) (D)--(H);
+}
+\DeclareGeometryDiagram{pyth-150}{%
+  \GeometryObliqueCube
+  \draw[geometry hidden] (G)--(A);
+}
+\DeclareGeometryDiagram{pyth-250}{%
+  \coordinate (A) at (-.57,2.11);
+  \coordinate (B) at (4.6,0);
+  \coordinate (L) at (-.57,.46);
+  \coordinate (F) at (0,1.65);
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (0,1.12);
+  \draw (O)--(B) node[right] {$B$}--(4.6,1.65)--(F)--cycle;
+  \draw (O)--node[below left,sloped] {$10\,\mathrm{cm}$} (L)
+        --node[left] {$9\,\mathrm{cm}$} (A) node[above] {$A$}
+        --(4.03,2.11)--(4.6,1.65) (A)--(F);
+  \draw[geometry hidden] (A)--(P)--(B);
+  \path (O)--node[below] {$30\,\mathrm{cm}$} (B);
+}
+\DeclareGeometryDiagram{pyth-650}{%
+  \draw (0,1.58) ellipse[x radius=.81cm,y radius=.26cm];
+  \draw (-.81,1.58)--(-.81,0) arc[start angle=180,end angle=360,x radius=.81cm,y radius=.26cm]
+        --(.81,1.58);
+  \draw[geometry hidden] (-.81,0) .. controls (-.18,.26) and (.55,.7) .. (.81,1.58);
+}
+\DeclareGeometryDiagram{square-diagonal}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.76,0);
+  \coordinate (C) at (1.76,1.76);
+  \coordinate (D) at (0,1.76);
+  \draw (A)--node[below] {$3$} (B)--node[right] {$3$} (C)--(D)--cycle;
+  \draw[geometry hidden] (A)--node[above left] {$3\sqrt2$} (C);
+  \GeometryRightAngle{A}{D}{C}\GeometryRightAngle{A}{B}{C}
+}
+\DeclareGeometryDiagram{equilateral-altitude}{%
+  \coordinate (A) at (-1.07,0);
+  \coordinate (B) at (0,{1.07*sqrt(3)});
+  \coordinate (C) at (1.07,0);
+  \coordinate (D) at (0,0);
+  \draw (A)--node[left] {$4$} (B)--(C)--(D)--node[below] {$2$} cycle;
+  \draw[geometry hidden] (B)--node[right,pos=.70] {$2\sqrt3$} (D);
+  \GeometryRightAngle{A}{D}{B}\GeometryRightAngle{C}{D}{B}
+}
+\newcommand\GeometryRightTriangle[5]{%
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0,#1);
+  \coordinate (B) at (#2,0);
+  \draw (O)--node[left] {#3} (A)--node[above,sloped] {#4}
+        (B)--node[below] {#5} cycle;
+  \GeometryRightAngle{A}{O}{B}
+}
+\DeclareGeometryDiagram{right-45}{%
+  \GeometryRightTriangle{1.74}{1.74}{$a$}{$a\sqrt2$}{$a$}
+  \begin{scope}[xshift=3.52cm]
+    \GeometryRightTriangle{1.74}{1.74}{$\dfrac{a\sqrt2}{2}$}{$a$}{$\dfrac{a\sqrt2}{2}$}
+  \end{scope}
+}
+\newcommand\GeometryThirtyTriangle[3]{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.94,0);
+  \coordinate (C) at (1.94,1.12);
+  \draw (A)--node[below] {#1} (B)--node[right] {#2} (C)
+        --node[above,sloped] {#3} cycle;
+  \GeometryRightAngle{A}{B}{C}
+}
+\DeclareGeometryDiagram{right-30}{%
+  \GeometryThirtyTriangle{$a\sqrt3$}{$a$}{$2a$}
+  \begin{scope}[xshift=3.25cm]
+    \GeometryThirtyTriangle{$\dfrac{a\sqrt3}{2}$}{$\dfrac a2$}{$a$}
+  \end{scope}
+  \begin{scope}[shift={(1.06,-2.38)}]
+    \GeometryThirtyTriangle{$a$}{$\dfrac{a}{\sqrt3}=\dfrac{a\sqrt3}{3}$}
+       {$\dfrac{2a\sqrt3}{3}$}
+  \end{scope}
+}
+\DeclareGeometryDiagram{hexagon-triangles}{%
+  \draw (0:1.35) \foreach \a in {60,120,180,240,300}{--(\a:1.35)} --cycle;
+  \foreach \a in {0,60,120}{\draw (\a:1.35)--({\a+180}:1.35);}
+}
+\newcommand\GeometryStackedCircles{%
+  \coordinate (A) at (-.52,.52);
+  \coordinate (B) at (.52,.52);
+  \coordinate (C) at (0,{.52+.52*sqrt(3)});
+  \draw (A) circle[radius=.52cm] (B) circle[radius=.52cm] (C) circle[radius=.52cm];
+  \draw (-1.27,0)--(1.27,0);
+}
+\DeclareGeometryDiagram{stacked-circles}{\GeometryStackedCircles}
+\DeclareGeometryDiagram{stacked-circles-proof}{%
+  \GeometryStackedCircles
+  \draw (A)--(B)--(C)--cycle (0,0)--(0,{1.04+.52*sqrt(3)});
+}
+\DeclareGeometryDiagram{incircle-equilateral}{%
+  \coordinate (A) at (-1.62,0);
+  \coordinate (B) at (0,{1.62*sqrt(3)});
+  \coordinate (C) at (1.62,0);
+  \coordinate (D) at (0,0);
+  \coordinate (O) at (0,{1.62/sqrt(3)});
+  \draw (A)--(B)--(C)--cycle (O) circle[radius={1.62/sqrt(3)}];
+  \draw (A)--($(B)!.5!(C)$) (C)--($(A)!.5!(B)$)
+        (B)--node[right,pos=.36] {$b$} (O)--node[right] {$a$} (D);
+}
+\DeclareGeometryDiagram{pyth-160}{%
+  \coordinate (A) at (0,0);
+  \coordinate (C) at (2.74,0);
+  \coordinate (B) at (1.37,{1.37*sqrt(3)});
+  \coordinate (X) at ($(A)!.33333!(C)$);
+  \coordinate (Y) at ($(A)!.66667!(B)$);
+  \coordinate (Z) at ($(B)!.66667!(C)$);
+  \draw (A) node[left] {$A$}--(B) node[above] {$B$}--(C) node[right] {$C$}--cycle;
+  \draw (X) node[below] {$X$}--(Y) node[above left] {$Y$}--(Z) node[above right] {$Z$}--cycle;
+  \GeometryRightAngle{A}{X}{Y}
+  \GeometryRightAngle{B}{Y}{Z}
+  \GeometryRightAngle{C}{Z}{X}
+}
+\DeclareGeometryDiagram{pyth-260}{%
+  \GeometryObliqueCube
+  \draw[geometry hidden] (H)--(C)--(A)--cycle;
+}
+\DeclareGeometryDiagram{pyth-360}{%
+  \draw (22.5:1.22) \foreach \i in {1,...,7}{--({22.5+45*\i}:1.22)} --cycle;
+  \node[font=\sffamily\bfseries] at (0,0) {STOP};
+}
+\DeclareGeometryDiagram{pyth-660}{%
+  \pgfmathsetmacro\outerRadius{1.42*sqrt(3)/2}
+  \coordinate (O) at (0,\outerRadius);
+  \draw (-1.42,0)--(0,{2*\outerRadius})--(1.42,0)--cycle;
+  \draw (O) circle[radius=\outerRadius cm] circle[radius=.615cm];
+  \GeometryDot{O}
+}
+\DeclareGeometryDiagram{pyth-rhombus}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (0,2.14);
+  \coordinate (C) at (.625,2.14);
+  \coordinate (D) at (2.854,2.14);
+  \coordinate (E) at (2.854,0);
+  \coordinate (F) at (2.229,0);
+  \draw (A) node[below left] {$A$}--(B) node[above left] {$B$}--(C) node[above] {$C$}
+        --(D) node[above right] {$D$}--(E) node[below right] {$E$}
+        --(F) node[below] {$F$}--cycle (A)--(C) (D)--(F);
+}
+\DeclareGeometryDiagram{pyth-x-triangle}{%
+  \draw (0,0) node[below] {$A$}--node[left] {$12$}
+        (0,1.93) node[left] {$B$}--node[above,yshift=.8mm] {$16-x$}
+        (.563,1.93) node[right] {$C$}--node[right] {$x$} cycle;
+}
+\DeclareGeometryDiagram{pyth-070}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (2.13,0);
+  \coordinate (C) at (2.13,2.13);
+  \coordinate (D) at (0,2.13);
+  \coordinate (E) at (1.065,0);
+  \coordinate (X) at (1.065,1.33);
+  \draw (A) node[below left] {$A$}--(D) node[above left] {$B$}
+        --(C) node[above right] {$C$}--(B) node[below right] {$D$}--cycle;
+  \draw (D)--(X) node[below right] {$X$}--(C) (X)--(E) node[below] {$E$};
+  \GeometryRightAngle{A}{E}{X}
+}
+\DeclareGeometryDiagram{pyth-170}{%
+  \pgfmathsetmacro\r{.073*sqrt(425)}
+  \draw (0,.511) circle[radius=\r cm];
+  \draw (-1.168,.292) rectangle (0,1.46)
+        (0,.292) rectangle (1.168,1.46)
+        (-.584,.292) rectangle (.584,-.876);
+  \GeometryDot{0,.511}
+}
+\DeclareGeometryDiagram{pyth-270}{%
+  \pgfmathsetmacro\h{.15*sqrt((9*7^2-9^2)/8)}
+  \pgfmathsetmacro\x{sqrt(1.35^2-\h^2)}
+  \draw (0,0) circle[radius=1.35cm] circle[radius=1.05cm];
+  \draw (-\x,\h) node[above left] {$A$}--(\x,\h) node[above right] {$B$};
+  \GeometryDot{0,0}
+}
+\DeclareGeometryDiagram{pyth-080}{%
+  \draw (1.5,0) arc[start angle=0,end angle=180,radius=1.5cm];
+  \draw (-1.63,0)--(1.63,0);
+  \draw (0,.75) circle[radius=.75cm];
+  \draw (-.5,0) arc[start angle=0,end angle=180,radius=.5cm];
+  \draw[geometry hidden] (0,0)--(0,1.5);
+}
+\DeclareGeometryDiagram{pyth-280}{%
+  \draw (-1.08,0) rectangle (0,1.08) (0,0) rectangle (1.08,1.08)
+        (-.54,0) rectangle (.54,-1.08);
+  \draw (0,.405) circle[radius=.675cm];
+  \node[above] at (0,1.08) {$Y$};
+  \node[below left] at (-.54,0) {$X$};
+  \node[below right] at (.54,0) {$Z$};
+  \node[right] at (0,.405) {$C$};
+}
+\DeclareGeometryDiagram{pyth-380}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.60,0);
+  \draw (A) circle[radius=.40cm] (B) circle[radius=1.20cm];
+  \foreach \a in {120,240}{\draw ($(A)+(\a:.40)$)--($(B)+(\a:1.20)$);}
+}
+\DeclareGeometryDiagram{pyth-480}{%
+  \coordinate (B) at (2.0,2.0);
+  \coordinate (C) at (2.0,{2.0*11/8.5-2.0});
+  \coordinate (U) at (0,{2.0*11/8.5});
+  \coordinate (L) at (0,0);
+  \coordinate (A) at (intersection of U--C and L--B);
+  \draw (L) rectangle (2,{2.0*11/8.5});
+  \draw[geometry hidden] (U)--(C) node[right] {$C$} (L)--(B) node[right] {$B$};
+  \node[left,xshift=-1.5mm] at (A) {$A$};
+}

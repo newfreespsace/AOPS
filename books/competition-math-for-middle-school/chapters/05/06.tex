@@ -1,0 +1,183 @@
+\CompetitionAnchor{5.6}
+% 原书印刷第 215 页，PDF 第 229 页。
+如果两个多边形的对应角分别相等、对应边成比例，就称这两个多边形\textbf{相似}。简单说，相似多边形的形状相同，大小可以不同。将多边形放大、旋转，甚至作轴对称变换，所得图形仍与原图形相似。例如，下图五个五边形两两相似。
+\GeometryDiagram{.84}{similar-pentagons}
+
+相似用符号 $\sim$ 表示，例如 $ABC\sim DEF$。大多数相似问题涉及三角形。只要对应角分别相等，两个三角形就相似。
+
+\noindent\textbf{例题：}下图的梯形由两个相似三角形拼成。求该梯形的周长。
+\GeometryDiagram{.49}{similar-trapezoid}
+
+\noindent\textbf{分析：}对应边成比例，所以：
+\[\frac{AB}{CD}=\frac{AD}{BD}=\frac{BD}{BC},\qquad\frac6{CD}=\frac9{12}=\frac{12}{BC}.\]
+解比例式得 $CD=8$，$BC=16$，所以梯形的周长为 $39\,\mathrm{cm}$。
+
+两个相似图形的对应边长之比称为\textbf{相似比}。上题中，三角形 $ABD$ 与三角形 $CDB$ 的对应边长之比为 $3/4$。将三角形 $CDB$ 的各边长乘 $3/4$，就得到三角形 $ABD$ 的各边长。反过来，将三角形 $ABD$ 的各边长乘 $4/3$，便得到三角形 $CDB$ 的各边长。
+
+% 原书印刷第 216 页，PDF 第 230 页。
+\CompetitionTopic{相似与直角三角形}
+直角三角形斜边上的高把它分成两个较小的直角三角形，这两个小三角形都与原三角形相似。已知下图五条线段中任意两条的长度，就可以结合相似与勾股定理求出其余各条线段的长度。
+
+\noindent\textbf{例题：}一个直角三角形斜边上的高把斜边分成长度为 $6\,\mathrm{cm}$ 和 $10\,\mathrm{cm}$ 的两段。求这个直角三角形的面积。
+\GeometryDiagram{.39}{similar-right-one}
+
+\noindent\textbf{分析：}三角形 $ADB$ 与三角形 $BDC$ 相似，所以：
+\[\frac6{BD}=\frac{BD}{10},\qquad\text{得 }BD=\sqrt{60}.\]
+三角形的面积为 $\dfrac{16\sqrt{60}}2=16\sqrt{15}\,\mathrm{cm}^2$。
+
+\noindent\textbf{例题：}求下图中的 $x$。
+\GeometryDiagram{.38}{similar-right-two}
+
+\noindent\textbf{分析：}先求 $a$：
+\[\frac4{a+6}=\frac a4,\qquad\text{所以 }a^2+6a=16.\]
+
+将 16 移到等式左边，得到 $a^2+6a-16=0$。因式分解得 $(a+8)(a-2)=0$，所以 $a=2$ 或 $a=-8$。
+
+长度必须为正，所以 $a=2$。由勾股定理，$2^2+x^2=4^2$，解得 $x=\sqrt{12}=2\sqrt3$。
+
+这是解直角三角形问题的一个实用工具。上面两幅图中的五条线段是 $AB$、$AD$、$BC$、$BD$、$CD$。要弄清楚，如何由任意两条的长度求出全部五条的长度。最难的情形已经在例题中演示过了。
+
+% 原书印刷第 217 页，PDF 第 231 页。
+\CompetitionTopic{相似与圆}
+圆内的两条弦相交，可以得到一对相似三角形。
+
+下图中，三角形 $ABX$ 与三角形 $DCX$ 相似。
+\GeometryDiagram{.32}{intersecting-chords}
+
+\noindent\textbf{证明：} $\angle ABD$ 和 $\angle DCA$ 所对的是同一条弧，所以两角相等。同理，$\angle BAC=\angle CDB$。$\angle AXB$ 和 $\angle DXC$ 是对顶角。
+
+这条性质是解答许多圆与弦问题的关键。
+
+\noindent\textbf{例题：}弦 $BD$ 交弦 $AC$ 于 $X$，并将 $AC$ 平分。若 $BX=2\,\mathrm{cm}$，$DX=6\,\mathrm{cm}$，求弦 $AC$ 的长度。
+\GeometryDiagram{.32}{bisected-chord}
+
+\noindent\textbf{分析：}利用相似得到 $\dfrac2x=\dfrac x6$，所以 $x=\sqrt{12}=2\sqrt3$，弦 $AC$ 长 $4\sqrt3\,\mathrm{cm}$。
+\GeometryDiagram{.32}{bisected-chord-proof}
+
+这启发我们归纳出一个一般结论，有时可以简化解题过程。还是那句话，先理解前面的道理，再记这条性质。
+
+当两弦在圆内相交时，按图中标记有 $ab=cd$。
+\GeometryDiagram{.32}{chord-power}
+
+在圆外相交的两条割线也能构成相似三角形，接下来就来看看这种情形。
+
+% 原书印刷第 218 页，PDF 第 232 页。
+\CompetitionTopic{相似与圆}
+你能在图中找到一对都含有角 $X$ 的相似三角形吗？
+\GeometryDiagram{.44}{secants-similar}
+
+三角形 $AXD$ 与三角形 $CXB$ 相似。角 $A$ 与角 $C$ 所对的是同一条弧，两个三角形又有公共角 $X$。
+
+\noindent\textbf{例题：} $AB$ 的长度是 $CD$ 的两倍。若 $XB=4$，$XD=5$，求 $XA$ 的长度。
+\GeometryDiagram{.44}{secants-example}
+
+\noindent\textbf{分析：}有时把相似三角形从原图中单独画出来会更清楚。
+\GeometryDiagram{.37}{secants-example-proof}
+\[\frac54=\frac{4+2x}{5+x},\qquad\text{所以 }5(5+x)=4(4+2x).\]
+解得 $x=3$，于是 $XA=10$。
+
+由此可以得到另一个一般结论：当两条割线如图相交时，
+\[a(a+b)=c(c+d).\]
+\GeometryDiagram{.40}{secant-power}
+
+如果想了解更多内容，包括切线与割线相交时的关系，可以查阅\textbf{圆幂定理}。
+
+% 原书印刷第 219 页，PDF 第 233 页。
+\CompetitionTopic{相似与平行线}
+两条截线截同一对平行线时，截线与平行线可以构成一对相似三角形。它们很容易与圆内两弦相交所得的三角形混淆，要留心辨别。
+
+\CompetitionTwoProblems{\GeometryDiagram{.88}{transversal-triangles-one}三角形 $ABC$ 与 $ADE$ 相似。$\angle ABC$ 与 $\angle ADE$ 是同位角，两个三角形又有公共角 $A$。\[\frac{AB}{AD}=\frac{AC}{AE}=\frac{BC}{DE}.\]}{\GeometryDiagram{.88}{transversal-triangles-two}三角形 $AXB$ 与 $CXD$ 相似。$\angle ABX$ 与 $\angle CDX$ 是内错角，$\angle BAX$ 与 $\angle DCX$ 也是内错角。\[\frac{AX}{CX}=\frac{BX}{DX}=\frac{AB}{CD}.\]}
+\CompetitionErratum{译者注：原书将 $\angle ABX$、$\angle BAX$ 对应的内错角都写成了 $\angle CDX$。后者应与 $\angle DCX$ 配对。}
+
+\CompetitionPractice{理解检查}
+求下列各图中的未知线段长 $x$，答案用最简分数表示。
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.021}{similar-021}}{\GeometryLabeledDiagram{5.121}{similar-121}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.221}{similar-221}}{\GeometryLabeledDiagram{5.321}{similar-321}}
+
+% 原书印刷第 220 页，PDF 第 234 页。
+\CompetitionPractice{练习：相似}
+\CompetitionFigureProblem{5.031}{你要估测一座半圆拱的高度。如图，从拱脚沿底边量入恰好 1 英尺时，拱的高度为 5 英尺。拱在正中的高度是多少？}{\GeometryImage{similar-031}}
+\CompetitionFigureProblem{5.131}{如图，一个边长为 $4\,\mathrm{cm}$ 的正方形的右边与圆相切，圆还经过正方形的两个顶点。求圆的直径。}{\GeometryImage{similar-131}}
+\CompetitionFigureProblem{5.231}{在半径为 3 的圆 $C$ 中，弦 $AB$ 与一条直径交于 $X$。若 $AX=3$，$BX=2$，求 $CX$ 的长度，并用最简根式表示。}{\GeometryImage{similar-231}}
+\CompetitionFigureProblem{5.331}{梯形 $ABCD$ 的两底长为 $AB=30\,\mathrm{cm}$、$CD=54\,\mathrm{cm}$，两条对角线均长 $56\,\mathrm{cm}$。求三角形 $ABX$ 的面积，并用最简根式表示。}{\GeometryImage{similar-331}}
+\CompetitionFigureProblem{5.431}{圆 $A$ 的半径为 28 英寸，圆 $B$ 的半径为 44 英寸，两圆心相距 90 英寸。线段 $CD$ 与两个圆都相切，求 $CD$ 的长。}{\GeometryImage{similar-431}}
+\CompetitionFigureProblem{5.531}{求圆 $C$ 中弦 $AB$ 的长度，并用最简分数表示。}{\GeometryImage{similar-531}}
+
+% 原书印刷第 221 页，PDF 第 235 页。
+\CompetitionTopic{相似三角形中的其他比例关系}
+前面只提到相似三角形对应边成比例这一基本关系。还有几种比例关系也可以用到。（另见第 \CompetitionPage{r3} 页。）
+\GeometryDiagram{.36}{ratios-extra}
+\[\frac{BD}{BE}=\frac{BA}{BC}\quad\text{（比较各三角形中对应的两边），}\]
+\[\frac{BD}{BE}=\frac{DA}{EC}\quad\text{（对应边长的差也成相同的比例）。}\]
+
+\CompetitionTopic{角平分线定理}
+三角形的角平分线未必平分对边，不过角平分线与它所交的对边之间有一条很实用的关系。
+\CompetitionErratum{译者注：原书称角平分线「不平分」对边。实际上，当这个角的两邻边相等时，角平分线也平分对边。}
+
+三角形的一个内角的平分线把对边分成两段，这两段的长度之比等于这个角的两条邻边的长度之比：
+\[\frac{AB}{AC}=\frac{BD}{CD}.\]
+\GeometryDiagram{.44}{bisector-theorem}
+
+\noindent\textbf{证明：}作直线 $XB$ 平行于角平分线。$\angle ABX$ 与 $\angle BAD$ 是内错角，$\angle DAC$ 与 $\angle BXA$ 是同位角。所以三角形 $ABX$ 是等腰三角形，$AB=AX$。三角形 $DAC$ 与 $BXC$ 相似，得到：
+\GeometryDiagram{.65}{bisector-proof}
+\[\frac{AC}{CD}=\frac{XA}{BD}.\quad\text{代入得}\quad\frac{AC}{CD}=\frac{AB}{BD},\quad\text{即}\quad\frac{AB}{AC}=\frac{BD}{CD}.\]
+
+% 原书印刷第 222 页，PDF 第 236 页。
+\noindent\textbf{例题：}在下图的矩形 $ABCD$ 中，求 $AX$ 的长度。
+\GeometryDiagram{.46}{bisector-rectangle}
+
+\noindent\textbf{分析：}由勾股定理，$AC=4\sqrt{10}$。三角形 $ADE$ 是等腰直角三角形，所以 $\angle ADE=45^\circ$，从而 $\angle EDC$ 也是 $45^\circ$。因此 $DX$ 平分 $\angle ADC$。由角平分线定理：
+\[\frac{AD}{DC}=\frac{AX}{XC},\qquad\frac{AX}{XC}=\frac13.\]
+已知 $AC=4\sqrt{10}$，现在可以心算：
+\[\frac{AX}{XC}=\frac{\sqrt{10}}{3\sqrt{10}},\qquad\text{故 }AX=\sqrt{10}.\]
+
+\CompetitionPractice{练习：角平分线定理}
+\CompetitionProblem{5.141}{一个直角三角形的三边长为 9、12、15。求短直角边所对的内角的平分线段长，并用最简根式表示。}
+\CompetitionFigureProblem{5.241}{求图中 $AB$ 的长度，并用最简根式表示。}{\GeometryImage{bisector-241}}
+\CompetitionProblem{5.341}{一个直角三角形的两条直角边的长度之比为 $1:2$。短直角边所对的内角的平分线将短直角边分成两段，其中一段比另一段长 $1\,\mathrm{cm}$。求三角形的周长，并用最简根式表示。}
+
+% 原书印刷第 223 页，PDF 第 237 页。
+\CompetitionTopic{相似：相似比与面积}
+任意两个正方形都相似。想一想，正方形的边长变为原来的两倍时，面积会怎样变化？周长也变为原来的两倍，而面积显然变为原来的四倍。
+\GeometryDiagram{.23}{scale-squares}
+
+再想一想，若正方形的边长变为原来的三倍，或增加 $50\%$，面积会变为原来的多少倍？试算几个例子就能发现，边长变为原来的 $s$ 倍时，面积变为原来的 $s^2$ 倍。
+
+这个关系对任意形状都成立吗？
+
+\noindent\textbf{例题：}一个三角形的面积是 $30\,\mathrm{cm}^2$。另一个三角形与它相似，对应边长是原来的三倍。另一个三角形的面积是多少？
+
+\noindent\textbf{分析：}先取一个面积为 $30\,\mathrm{cm}^2$ 的三角形。这里以边长为 5、12、13 的直角三角形为例，换成任意同面积的三角形也可以。将各边长变为原来的三倍，得到边长为 15、36、39 的直角三角形。它的面积为 $(15\cdot36)/2=270\,\mathrm{cm}^2$，是原来的九倍。按上述规律，相似比为 3，则面积比为 $3^2=9$，所以新三角形的面积为 $9(30)=270\,\mathrm{cm}^2$。
+
+\textbf{任意两个相似多边形都有这一性质：}将多边形按比例 $s$ 缩放，面积变为原来的 $s^2$ 倍。
+
+\noindent\textbf{例题：}边长为 $5\,\mathrm{cm}$ 的正五边形面积约为 $43\,\mathrm{cm}^2$。边长为 $7\,\mathrm{cm}$ 的五边形面积约为多少？答案四舍五入到十分位。
+\CompetitionErratum{译者注：原书解答按第二个五边形也是正五边形计算。仅知五条边等长，不能确定五边形的面积。}
+
+% 原书印刷第 224 页，PDF 第 238 页。
+\noindent\textbf{分析：}按上述理解，边长为 $7\,\mathrm{cm}$ 的五边形的面积是边长为 $5\,\mathrm{cm}$ 的五边形的 $(7/5)^2$ 倍，所以：
+\[43\left(\frac75\right)^2=43\cdot\frac{49}{25}\approx84.3\,\mathrm{cm}^2.\]
+
+\CompetitionTopic{相似：体积}
+考虑一个单位正方体。把它的高变为原来的两倍，体积会怎样变化？若高和宽都变为原来的两倍呢？若三个方向的长度都变为原来的两倍呢？再试试把各个方向的长度变为原来的三倍。
+
+可以看出，仅将一个方向的长度变为原来的两倍，体积也变为原来的两倍。两个方向的长度各变为原来的两倍，体积变为原来的 $2\cdot2=2^2=4$ 倍。三个方向的长度各变为原来的两倍，体积变为原来的 $2\cdot2\cdot2=2^3=8$ 倍。
+
+将一个立体的所有线性尺寸同时变为原来的 $s$ 倍时，表面积变为原来的 $s^2$ 倍，体积变为原来的 $s^3$ 倍。
+
+\noindent\textbf{例题：}当地美术馆外有三个相似的实心大理石圆锥，高分别为 36、40、44 英寸。若最小的圆锥重 1458 磅，中等圆锥与最大圆锥的重量相差多少？
+
+\noindent\textbf{分析：}三个圆锥都是实心大理石制成的，所以各圆锥的重量与其体积成正比。由于三个方向的尺寸都按同一比例放大，求较大两个圆锥的重量时，应乘以相似比的立方：
+\[\text{中等： }1{,}458\left(\frac{10}{9}\right)^3=2{,}000,\quad\text{最大： }1{,}458\left(\frac{11}{9}\right)^3=2{,}662.\]
+两个圆锥的重量相差 662 磅。
+
+% 原书印刷第 225 页，PDF 第 239 页。
+\CompetitionPractice{练习：相似、面积与体积}
+\CompetitionFigureProblem{5.051}{如图，小内切圆与大内切圆的面积之比是多少？}{\GeometryImage{scale-051}}
+\CompetitionProblem{5.151}{一个三角形的三边长为 13、20、21，面积为 126 平方单位。三边长为 130、200、210 的三角形面积是多少？}
+\CompetitionProblem{5.251}{一尊复活节岛石像的等比例复制品仅高 2 英尺。原石像高 14 英尺，重 $27{,}440$ 磅。若复制品用与原石像相同的石材制成，它重多少磅？}
+\CompetitionProblem{5.351}{一个实心黏土半球的表面积为 $10\,\mathrm{cm}^2$，另一个较大的实心黏土半球的表面积为 $40\,\mathrm{cm}^2$。若大半球重 2 磅，小半球重多少磅？}
+\CompetitionProblem{5.451}{两个相似棱锥的高分别为 $3\,\mathrm{cm}$ 和 $4\,\mathrm{cm}$。小棱锥的体积为 $30\,\mathrm{cm}^3$，求大棱锥的体积。}
+\CompetitionProblem{5.551}{一个正方体的体积为 $3\,\mathrm{cm}^3$。将它按比例放大，直到表面积变为原来的 100 倍。放大后正方体的体积是多少？}
+\CompetitionFigureProblem{5.651}{凯特琳用三个大雪球堆雪人。上、中、下三个雪球的直径分别为 2、3、4 英尺。若最上面的雪球重 80 磅，整个雪人重多少磅？}{\GeometryImage{scale-651}}
+\CompetitionErratum{译者注：书末解答认为三个雪球的密度相同，因此重量与体积成正比。}

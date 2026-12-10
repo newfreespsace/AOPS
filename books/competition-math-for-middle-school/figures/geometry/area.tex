@@ -1,0 +1,140 @@
+% Section 5.4. Source PDF pages 218–221.
+\DeclareGeometryDiagram{area-triangle}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.28,1.86);
+  \coordinate (C) at (3.47,0);
+  \coordinate (D) at (1.28,0);
+  \draw (A)--(B)--(C)--node[below] {$b$} cycle;
+  \draw[geometry hidden] (D)--node[right] {$h$} (B);
+  \GeometryRightAngle{A}{D}{B}
+}
+\DeclareGeometryDiagram{area-trapezoid}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (.65,1.74);
+  \coordinate (C) at (2.12,1.74);
+  \coordinate (D) at (3.18,0);
+  \coordinate (F) at (.65,0);
+  \draw (A)--(B)--node[above] {$b_1$} (C)--(D)--node[below] {$b_2$} cycle;
+  \draw[geometry hidden] (F)--node[right] {$h$} (B);
+}
+\newcommand\GeometryRegularPolygon[3]{%
+  \draw (#1:#2) \foreach \i in {1,...,\numexpr#3-1\relax}{--({#1+360*\i/#3}:#2)} --cycle;
+}
+\DeclareGeometryDiagram{area-polygons}{%
+  \GeometryRegularPolygon{0}{.92}{6}
+  \node[below] at (0,-.797) {$s$};
+  \begin{scope}[xshift=3.12cm]
+    \GeometryRegularPolygon{22.5}{.93}{8}
+    \node[below] at (0,-.859) {$s$};
+  \end{scope}
+}
+\DeclareGeometryDiagram{area-hexagon}{%
+  \GeometryRegularPolygon{0}{1.26}{6}
+  \foreach \a in {0,60,120}{\draw (\a:1.26)--({\a+180}:1.26);}
+  \draw[geometry hidden] (0,0)--(0,{-.63*sqrt(3)});
+  \node[below] at (0,{-.63*sqrt(3)}) {$s$};
+}
+\DeclareGeometryDiagram{area-octagon}{%
+  \draw[geometry hidden] (-1.14,-1.14) rectangle (1.14,1.14);
+  \GeometryRegularPolygon{22.5}{1.234}{8}
+  \node[below] at (0,-1.14) {$s$};
+}
+\newcommand\GeometryLuneTriangle{%
+  \pgfmathsetmacro\base{sqrt(.8^2+1.2^2)}
+  \pgfmathsetmacro\slopeAngle{atan2(1.2,.8)}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (\slopeAngle:1.6);
+  \coordinate (C) at ({2*\base},0);
+}
+\DeclareGeometryDiagram{hippocrates-lunes}{%
+  \GeometryLuneTriangle
+  \path[geometry shading] (A) arc[start angle={\slopeAngle+180},end angle=\slopeAngle,radius=.8cm]
+        arc[start angle={\slopeAngle+90},end angle={\slopeAngle-90},radius=1.2cm]
+        arc[start angle=0,end angle=180,radius=\base cm]--cycle;
+  \draw (A) arc[start angle={\slopeAngle+180},end angle=\slopeAngle,radius=.8cm]
+        arc[start angle={\slopeAngle+90},end angle={\slopeAngle-90},radius=1.2cm];
+  \draw (C) arc[start angle=0,end angle=180,radius=\base cm];
+  \draw (A) node[below] {$A$}--(B) node[above] {$B$}--(C) node[below] {$C$}--cycle;
+  \GeometryRightAngle{A}{B}{C}
+  \node[above left] at ($(A)!.5!(B)+(146.31:.8)$) {$X$};
+  \node[above right] at ($(B)!.5!(C)+(56.31:1.2)$) {$Y$};
+}
+\DeclareGeometryDiagram{lunes-sum-left}{%
+  \GeometryLuneTriangle
+  \draw[geometry shading] (A) arc[start angle={\slopeAngle+180},end angle=\slopeAngle,radius=.8cm]
+        arc[start angle={\slopeAngle+90},end angle={\slopeAngle-90},radius=1.2cm]--cycle;
+  \draw (A)--(B)--(C);
+  \node[below] at (\base,0) {$8\pi+48+18\pi$};
+}
+\DeclareGeometryDiagram{lunes-sum-right}{%
+  \draw (2.66,0) arc[start angle=0,end angle=180,radius=1.33cm]--cycle;
+  \node[below] at (1.33,0) {$26\pi$};
+}
+\DeclareGeometryDiagram{area-hypotenuse}{%
+  \coordinate (A) at (0,0);
+  \coordinate (C) at (3.38,0);
+  \coordinate (B) at ({.26*144/13},{.26*60/13});
+  \coordinate (D) at ({.26*144/13},0);
+  \draw (A)--node[above] {$12$} (B)--node[right] {$5$} (C)--node[below] {$13$} cycle;
+  \draw[geometry hidden] (B)--node[left] {$a$} (D);
+  \GeometryRightAngle{A}{B}{C}
+}
+\DeclareGeometryDiagram{area-inradius}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (2.65,2.24);
+  \coordinate (C) at (3.43,0);
+  \pgfmathsetmacro\sideA{veclen(3.43-2.65,2.24)}
+  \pgfmathsetmacro\sideC{veclen(2.65,2.24)}
+  \pgfmathsetmacro\inradius{3.43*2.24/(\sideA+3.43+\sideC)}
+  \pgfmathsetmacro\incenterX{(3.43*2.65+\sideC*3.43)/(\sideA+3.43+\sideC)}
+  \coordinate (X) at (\incenterX,\inradius);
+  \coordinate (D) at (\incenterX,0);
+  \draw (A) node[left] {$A$}--(B) node[above] {$B$}--(C) node[right] {$C$}--cycle;
+  \draw (X) circle[radius=\inradius cm] (X)--node[right] {$r$} (D);
+  \draw[geometry hidden] (A)--(X)--(B) (X)--(C);
+  \node[above left] at (X) {$X$};
+  \GeometryRightAngle{A}{D}{X}
+}
+\DeclareGeometryDiagram{area-090}{%
+  \draw (-1.16,-1.16) rectangle (1.16,1.16) (0,0) circle[radius=1.16cm];
+  \draw[geometry shading] (30:1.16)--(120:1.16)--(210:1.16)--(300:1.16)--cycle;
+}
+\DeclareGeometryDiagram{area-290}{%
+  \path[geometry shading,even odd rule]
+    (0,0)--(2.24,0) arc[start angle=0,end angle=90,radius=2.24cm]--cycle
+    (2.24,0) arc[start angle=0,end angle=180,radius=1.12cm]--cycle
+    (0,0) arc[start angle=-90,end angle=90,radius=1.12cm]--cycle;
+  \draw (0,2.24)--(0,0)--node[below] {$20\,\mathrm{ft}$}
+        (2.24,0) arc[start angle=0,end angle=90,radius=2.24cm];
+  \draw (2.24,0) arc[start angle=0,end angle=180,radius=1.12cm]
+        (0,0) arc[start angle=-90,end angle=90,radius=1.12cm];
+}
+\DeclareGeometryDiagram{area-590}{%
+  \coordinate (A) at (-1.24,0);
+  \coordinate (B) at (-.62,0);
+  \coordinate (C) at (1.24,0);
+  \draw[geometry shading] (A) arc[start angle=180,end angle=0,radius=1.24cm]
+        arc[start angle=0,end angle=180,radius=.93cm] arc[start angle=0,end angle=-180,radius=.31cm]--cycle;
+  \draw (C) arc[start angle=0,end angle=-180,radius=1.24cm];
+  \draw[geometry hidden] (A)--(C);
+  \node[left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[right] at (C) {$C$};
+}
+\DeclareGeometryDiagram{area-790}{%
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (.92,0);
+  \begin{scope}
+    \clip (B) circle[radius=.92cm];
+    \path[geometry shading,even odd rule] (B) circle[radius=.92cm]
+        (A) circle[radius=1.31cm];
+  \end{scope}
+  \draw (A) circle[radius=1.31cm] (B) circle[radius=.92cm];
+  \pgfmathsetmacro\x{1.31^2/(2*.92)}
+  \pgfmathsetmacro\y{sqrt(1.31^2-\x^2)}
+  \coordinate (H) at (\x,0);
+  \coordinate (T) at (\x,\y);
+  \draw (A)--(H) (T)--(\x,-\y);
+  \GeometryDot{A}
+  \GeometryRightAngle{A}{H}{T}
+}

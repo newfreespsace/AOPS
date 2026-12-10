@@ -1,0 +1,71 @@
+\CompetitionAnchor{5.4}
+% Source printed page 204, PDF page 218.
+You should know most of these area formulas already. Just in case, here are the most important ones:
+
+\noindent\textbf{Any parallelogram:} $A=bh$.
+
+\CompetitionTwoProblems{\noindent\textbf{Triangle:} $A=\frac12bh$\par\GeometryDiagram{.75}{area-triangle}}{\noindent\textbf{Trapezoid:} $A=\frac12h(b_1+b_2)$\par\GeometryDiagram{.72}{area-trapezoid}}
+
+\noindent\textbf{Kite:} $A=\frac12ab$, where $a$ and $b$ are the diagonal lengths.
+
+\noindent\textbf{Circle:} $A=\pi r^2$, where $r$ is the radius.
+
+You should also be familiar with \textbf{Heron's formula} for the area of a triangle, given side lengths $a$, $b$, and $c$ along with the semiperimeter $s$ (half the perimeter):
+\[A=\sqrt{s(s-a)(s-b)(s-c)}.\]
+
+There are dozens of other area formulas which involve trigonometry or more complex operations. I have a terrible memory and have found that just knowing the formulas above is usually sufficient.
+
+If your memory is better than mine, you may try memorizing the formulas for the area of a regular hexagon or octagon, given the length of the sides.
+\GeometryDiagram{.50}{area-polygons}
+
+% Source printed page 205, PDF page 219.
+\noindent\textbf{Regular Hexagon:} $A=\dfrac{3s^2\sqrt3}{2}$.
+\GeometryDiagram{.21}{area-hexagon}
+\noindent\textbf{Regular Octagon:} $A=2s^2\sqrt2+2s^2$.
+\GeometryDiagram{.21}{area-octagon}
+
+Use your knowledge of special right triangles and the diagrams above to discover the derivation of these formulas on your own (if you have not already).
+
+Many interesting area problems involve addition and subtraction of overlapping regions and/or various applications of the Pythagorean theorem.
+
+\noindent\textbf{Example:} The shaded areas below are called \textbf{lunes}. $ABC$, $AXB$, and $BYC$ are all semicircles. $AB=8\,\mathrm{cm}$, $BC=12\,\mathrm{cm}$. Find the combined area of the shaded lunes.
+\GeometryDiagram{.43}{hippocrates-lunes}
+
+\noindent\textbf{Reasoning:} It is useful for me to create a diagram like the following:
+\GeometryLunesAreas{minus}
+
+Notice that the combined area of the lunes ($48\,\mathrm{cm}^2$) is equal to the area of the triangle. This is always true for the lunes constructed in this way on a right triangle, and was proven by Hippocrates about 2,500 years ago! See if you can figure out how this is related to the Pythagorean theorem (see the related example in section 5.3).
+
+% Source printed page 206, PDF page 220.
+\CompetitionTopic{Area: Working backwards}
+Finding the area of a figure can often be useful when you are looking for additional information about a figure.
+
+\noindent\textbf{Example:} Find the length of the altitude to the hypotenuse of a 5-12-13 right triangle.
+
+\noindent\textbf{Reasoning:} The area of a right triangle is usually easiest to find using the legs as the triangle's base and height, but the hypotenuse and the altitude to the hypotenuse can also be used as the triangle's base and height. Therefore, the product of 5 and 12 must equal the product of 13 and the altitude:
+\[13a=5\cdot12,\qquad a=\frac{60}{13}.\]
+\GeometryDiagram{.36}{area-hypotenuse}
+
+\noindent\textbf{Example:} What is the area of the circle inscribed within a triangle of area $30\,\mathrm{cm}^2$ and perimeter $30\,\mathrm{cm}$?
+
+\noindent\textbf{Reasoning:} For this problem it is useful to recognize the relationship between the inradius of any triangle and its area.
+\GeometryDiagram{.41}{area-inradius}
+
+The three triangles $AXB$, $AXC$, and $BXC$ share the same altitude, which is the radius $r$ of the inscribed circle. The sum of the areas of these three triangles is obviously the same as the area of the larger triangle:
+\[\tfrac12(AB+AC+BC)r=30,\qquad\text{so }\tfrac12(30)r=30.\]
+
+Solving for $r$, we find that the radius is $2\,\mathrm{cm}$, and the area of the circle is therefore $4\pi\,\mathrm{cm}^2$.
+
+% Source printed page 207, PDF page 221.
+\CompetitionPractice{Practice: Area}
+\CompetitionFigureProblem{5.090}{The large square has a side length of $8\,\mathrm{cm}$. What is the area of the smaller square?}{\GeometryImage{area-090}}
+\CompetitionProblem{5.190}{Triangle $ABC$ has its vertices at $A(-7,2)$, $B(-1,10)$ and $C(14,2)$. Find its area.}
+\CompetitionFigureProblem{5.290}{Find the combined area of the shaded regions in the quarter-circle, which has overlapping semicircles with diameters along the two bounding radii.}{\GeometryImage{area-290}}
+\CompetitionErratum{Editor's note: The original describes the semicircles as “centered on each radius.” The diagram shows each radius serving as a semicircle's diameter.}
+\CompetitionProblem{5.390}{A hexagon of side length $4\,\mathrm{cm}$ has both an inscribed and a circumscribed circle. What is the area of the region (called an annulus) between the two circles?}
+\CompetitionProblem{5.490}{Regular octagon $ABCDEFGH$ has a side length of $2\,\mathrm{cm}$. Find the area of square $ACEG$.}
+\CompetitionFigureProblem{5.590}{The ratio of $AB$ to $BC$ is $1:3$. What is the ratio of the shaded area to the unshaded area in the figure?}{\GeometryImage{area-590}}
+\CompetitionProblem{5.690}{What is the area of a rhombus of side length $17\,\mathrm{cm}$ which has a short diagonal of length $16\,\mathrm{cm}$?}
+\CompetitionFigureProblem{5.790}{The distance between the centers of the circles is $1\,\mathrm{cm}$. Find the area of the shaded region.}{\GeometryImage{area-790}}
+\CompetitionProblem{5.890}{What is the smallest possible area for a triangle of integral side lengths whose perimeter is $15\,\mathrm{cm}$? Round your decimal answer to the hundredth.}
+\CompetitionProblem{5.990}{Find the altitude to the side of a rhombus with diagonals measuring $6\,\mathrm{cm}$ and $8\,\mathrm{cm}$.}

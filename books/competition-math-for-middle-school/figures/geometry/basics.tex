@@ -1,0 +1,117 @@
+% Section 5.1. Source PDF pages 190–198.
+\DeclareGeometryDiagram{intersecting-lines}{%
+  \draw[<->] (-1.62,0)--(1.62,0);
+  \draw[<->] (-.75,.97)--(.75,-.97);
+  \node at (-.48,.27) {$1$};
+  \node at (.37,.29) {$2$};
+  \node at (-.38,-.29) {$3$};
+  \node at (.48,-.27) {$4$};
+}
+\DeclareGeometryDiagram{transversal}{%
+  \foreach \y in {0,1}{\draw[<->] (-1.9,\y)--(1.9,\y);}
+  \draw[<->] (-1.15,1.65)--(1.10,-.74);
+  \foreach \x/\y/\n in {-.99/1.20/1,-.16/1.24/2,-.62/.76/3,.22/.80/4,-.19/.20/5,.58/.24/6,.21/-.24/7,.96/-.20/8}
+    \node at (\x,\y) {$\n$};
+}
+\DeclareGeometryDiagram{triangle-angle-sum}{%
+  \coordinate (A) at (-1.65,0);
+  \coordinate (B) at (.36,1.18);
+  \coordinate (C) at (1.23,0);
+  \draw[<->,geometry parallel] (-2.55,0)--(2.35,0);
+  \draw[<->,geometry parallel] (-1.15,1.18)--(1.95,1.18);
+  \draw (A)--(B)--(C);
+  \foreach \x/\y/\n in {-.17/.98/1,.39/.89/2,.78/.96/3,.83/.18/4,-.98/.18/5}
+    \node at (\x,\y) {$\n$};
+}
+\DeclareGeometryDiagram{triangle-inequality}{%
+  \draw (0,0)--node[above] {$b$} (3.5,1.02)--node[above] {$a$}
+        (5.21,0)--node[below] {$c$} cycle;
+}
+\DeclareGeometryDiagram{triangle-perimeter-eight}{%
+  \draw (-.65,0)--node[left] {$3$} (0,{.65*sqrt(8)})--node[right] {$3$}
+        (.65,0)--node[below] {$1$} (0,0)--node[below] {$1$} cycle;
+  \draw[geometry hidden] (0,0)--(0,{.65*sqrt(8)});
+}
+\DeclareGeometryDiagram{triangle-exterior}{%
+  \draw (0,0)--(2.67,1.78)--(3.46,0);
+  \draw[->] (0,0)--(4.72,0);
+  \foreach \x/\y/\a in {.75/.2/c,3.16/.2/b,3.76/.2/a,2.56/1.41/d}
+    \node at (\x,\y) {$\a$};
+}
+\DeclareGeometryDiagram{angles-a-through-e}{%
+  \begin{scope}[rotate=11]
+    \coordinate (B) at (0,0);
+    \coordinate (C) at ({1.12/tan(64)},1.12);
+    \coordinate (T) at (244:2.9);
+    \coordinate (P) at ($(T)+(118:5.4)$);
+    \coordinate (Q) at (118:2.35);
+    \coordinate (U) at (-4.90,1.12);
+    \coordinate (D) at (intersection of B--Q and U--C);
+    \coordinate (H) at (intersection of T--P and U--C);
+    \draw[<-,geometry parallel] (U)--(C);
+    \draw[<->,geometry parallel] (-3.7,0)--(2.25,0);
+    \draw (T)--(C);
+    \draw[<->] ($(B)!-.92!(Q)$)--(Q);
+    \draw[->] ($(T)!.28!(P)$)--(P);
+    \draw[geometry hidden] (T)--($(T)!.28!(P)$);
+    \node[below left] at (H) {$118^\circ$};
+    \node[below left] at (D) {$a$};
+    \node[below right,xshift=1.2mm] at (D) {$b$};
+    \node[below left] at (C) {$c$};
+    \node[below left] at (B) {$d$};
+    \node[below right] at ($(B)+(0,-.30)$) {$e$};
+    \node[above] at ($(T)+(0,.27)$) {$54^\circ$};
+  \end{scope}
+}
+\DeclareGeometryDiagram{heptagon-triangulation}{%
+  \coordinate (A) at (-1.01,.03);
+  \coordinate (B) at (-.47,.80);
+  \coordinate (C) at (.8,.61);
+  \coordinate (D) at (.36,-.04);
+  \coordinate (E) at (1.01,-.39);
+  \coordinate (F) at (.42,-.84);
+  \coordinate (G) at (-.65,-.58);
+  \draw (A)--(B)--(C)--(D)--(E)--(F)--(G)--cycle;
+  \draw[geometry hidden] (D)--(A) (D)--(B) (D)--(F) (D)--(G);
+}
+\DeclareGeometryDiagram{polygon-exterior}{%
+  \coordinate (A) at (150:1.10);
+  \coordinate (B) at (76:1.05);
+  \coordinate (C) at (19:1.07);
+  \coordinate (D) at (-47:1.04);
+  \coordinate (E) at (-112:1.08);
+  \draw (A)--(B)--(C)--(D)--(E)--cycle;
+  \foreach \p/\q/\r in {A/B/C,B/C/D,C/D/E,D/E/A,E/A/B}{%
+    \coordinate (extension) at ($(\p)!1.48!(\q)$);
+    \draw[->] (\q)--(extension);
+    \draw ($(\q)!.23cm!(extension)$)
+      to[bend right=20] ($(\q)!.23cm!(\r)$);
+  }
+}
+\DeclareGeometryDiagram{decagon-star}{%
+  \draw (90:1.15)
+    \foreach \a in {18,-54,-126,-198,-270}{--({\a+36}:.45)--(\a:1.15)}
+    -- cycle;
+}
+\DeclareGeometryDiagram{kite-diagonals}{%
+  \coordinate (A) at (-1.02,0);
+  \coordinate (B) at (0,1.25);
+  \coordinate (C) at (2.68,0);
+  \coordinate (D) at (0,-1.25);
+  \coordinate (O) at (0,0);
+  \draw (A)--(B)--(C)--(D)--cycle (A)--(C) (B)--(D);
+  \GeometryRightAngle{A}{O}{B}
+  \GeometryRightAngle{C}{O}{D}
+  \GeometryTick{B}{O}
+  \GeometryTick{D}{O}
+  \foreach \a in {0,-51}{\draw ($(A)+(\a:.36)$) arc[start angle=\a,end angle={\a+51},radius=.36cm];}
+  \foreach \a in {155,180}{\draw ($(C)+(\a:.49)$) arc[start angle=\a,end angle={\a+25},radius=.49cm];}
+  \foreach \a in {0,-51}{\draw ($(A)+(\a:.29)$) arc[start angle=\a,end angle={\a+51},radius=.29cm];}
+}
+\DeclareGeometryDiagram{regular-polygon-five-degrees}{%
+  \coordinate (A) at (-1.53,-.135);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (1.53,-.135);
+  \draw (-3.01,-.53)--(A) node[above] {$A$}--node[above] {$5\,\mathrm{cm}$}
+        (B) node[above] {$B$}--(C) node[above] {$C$}--(3.01,-.53);
+}

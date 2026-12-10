@@ -1,0 +1,134 @@
+\CompetitionAnchor{5.2}
+% 原书印刷第 185 页，PDF 第 199 页。
+我们从几个术语讲起。除了较熟悉的半径、圆周和直径，还应了解\textbf{弦}、\textbf{割线}和\textbf{切线}。和许多几何术语一样，结合图形来定义最容易理解。
+\GeometryCircleVocabulary{弦}{割线}{切线}
+
+$\overline{AB}$ 是一条\textbf{弦}。弦的两个端点都在圆上。直径是经过圆心的弦。
+
+直线 $AC$ 是一条\textbf{割线}。割线穿过圆，与圆有两个交点。
+
+直线 $BC$ 是一条\textbf{切线}。切线与圆恰好有一个公共点。英文中的 \emph{tangent} 也可作形容词，表示两个图形在一点相切。
+
+\textbf{弧}是圆周的一部分。弧用度数来度量，其度数等于对应的圆心角的度数。如下图中，弧 $AC$ 的度数等于圆心角 $\angle ABC$ 的度数。
+\GeometryDiagram{.42}{central-inscribed}
+
+\textbf{圆周角}的顶点在圆上，它的两边各经过一条从该顶点引出的弦。上图中的 $\angle ADC$ 是一个圆周角。
+\CompetitionErratum{译者注：原书说角的「顶点与端点」在圆上。这里明确指弦的端点，因为角的两边是射线。}
+
+% 原书印刷第 186 页，PDF 第 200 页。
+切线垂直于过切点的半径。反过来，过切点且垂直于切线的直线必经过圆心。
+\GeometryDiagram{.34}{tangent-radius}
+
+一条半径若平分一条不是直径的弦，那么这条半径垂直于弦。逆命题也成立：如果半径与弦垂直相交，那么这条半径平分弦。
+\GeometryDiagram{.29}{chord-radius}
+\CompetitionErratum{译者注：原书第一句未排除直径。任意半径都在圆心平分直径，未必垂直于直径。逆命题讨论半径与弦相交的情形。}
+
+\textbf{圆周角的度数等于它所对弧的度数的一半。}这条性质十分有用。下面证明最简单的一种情形。
+\GeometryDiagram{.32}{inscribed-angle}
+
+\noindent\textbf{证明}（$XZ$ 为直径时）：图中圆心角的度数 $c$ 等于所对弧的度数 $d$。又因为 $c$ 是三角形 $WXY$ 的一个外角的度数，所以 $c=a+e$。三角形 $WXY$ 的两条边是半径，因此它是等腰三角形，$a=e$。代入得 $c=2a$，$d=2a$，即：
+\[a=\frac12d.\]
+\GeometryDiagram{.34}{inscribed-proof}
+
+注意，\textbf{半圆所对的圆周角一定是直角}。
+
+最后，\textbf{等弦所对的对应弧相等}。
+
+% 原书印刷第 187 页，PDF 第 201 页。
+\CompetitionTopic{几条实用的性质}
+试着找出下列各图中各个变量之间的关系。
+
+\noindent\textbf{例 1：弦与切线。}角的度数 $a$ 与弧的度数 $b$ 有什么关系？
+\GeometryDiagram{.31}{circle-example-1}
+
+\noindent\textbf{例 2：两条割线。}角的度数 $a$ 与两条弧的度数 $b$、$c$ 有什么关系？
+\GeometryDiagram{.49}{circle-example-2}
+
+\noindent\textbf{例 3：割线与切线。}如果将一条割线换成切线，同样的关系还成立吗？
+\GeometryDiagram{.49}{circle-example-3}
+
+\noindent\textbf{分析：}结合图形更容易说明其中的道理。
+
+\noindent\textbf{例 1：弦与切线。} $y=180-b$，$a=90-x$，且 $x=\dfrac y2$。
+\GeometryDiagram{.32}{circle-proof-1}
+因此 $x=\dfrac{180-b}{2}=90-\dfrac12b$。
+
+所以 $a=90-\left(90-\dfrac12b\right)=\dfrac12b$。
+
+由此得到 $a=\dfrac12b$。
+
+% 原书印刷第 188 页，PDF 第 202 页。
+\noindent\textbf{例 2：两条割线。} $x=\dfrac c2$，$y=\dfrac b2$。由 $x=a+y$ 得 $\dfrac c2=a+\dfrac b2$。
+\GeometryDiagram{.49}{circle-proof-2}
+因此：
+\[a=\frac c2-\frac b2=\frac{c-b}{2}=\frac12(c-b).\]
+
+如果你记得上面公式是怎样推出来的，就不用死记这个公式。
+
+例 3 与例 2 的解法很相近，只需结合例 1 的结果。即使两条割线都换成切线，公式依然成立。证明留给你自己探索。
+
+\noindent\textbf{例 4：两弦相交。}两条弦所成的一对对顶角，与这对角所对的两条弧的度数有什么关系？
+\GeometryDiagram{.32}{circle-example-4}
+
+\noindent\textbf{例 5：平行线。}两条平行线在圆的两侧所截的弧，其度数有什么关系？
+\GeometryDiagram{.42}{circle-example-5}
+
+\noindent\textbf{例 6：圆内接四边形。}四个顶点可以落在同一个圆上的四边形叫作\textbf{圆内接四边形}。圆内接四边形的两个对角有什么关系？
+\GeometryDiagram{.31}{circle-example-6}
+
+% 原书印刷第 189 页，PDF 第 203 页。
+\noindent\textbf{例 4：两弦相交。}两弦在圆内相交时，一对对顶角中每个角的度数等于这对角所对两弧度数的平均值。图中的 $c$ 等于 $a$ 与 $b$ 的平均值。
+\GeometryDiagram{.32}{circle-proof-4}
+\noindent\textbf{证明：}由圆周角定理得 $\angle WYZ=a/2$，$\angle XZY=b/2$。角 $c$ 是三角形 $VZY$ 的一个外角，两个不相邻的内角分别为 $a/2$ 和 $b/2$。所以：
+\[c=\frac a2+\frac b2=\frac{a+b}{2}.\]
+\CompetitionErratum{译者注：原书把两个不相邻的内角写成 $b/2$ 和 $c/2$。由图及相加式知，应为 $a/2$ 和 $b/2$。}
+
+\noindent\textbf{例 5：平行线。}当两条平行线与圆相交时，夹在两条直线之间的两条弧相等。图中 $a=b$。
+
+\noindent\textbf{证明：}作一条截线，得到一对相等的内错角：
+\GeometryDiagram{.43}{circle-proof-5}
+\[\frac a2=\frac b2,\qquad\text{所以 }a=b.\]
+
+\noindent\textbf{例 6：圆内接四边形。}圆内接四边形的对角互补，即 $a+b=180$。
+
+\noindent\textbf{证明：}角 $a$ 的度数等于弧 $XYZ$ 度数的一半，角 $b$ 的度数等于弧 $XWZ$ 度数的一半。两者相加，等于整个圆的度数的一半：
+\[a+b=\tfrac12\overset{\frown}{XYZ}+\tfrac12\overset{\frown}{XWZ}=\tfrac12(360)=180.\]
+\GeometryDiagram{.31}{circle-proof-6}
+
+% 原书印刷第 190 页，PDF 第 204 页。
+\CompetitionPractice{练习：圆的性质}
+求下列各图中弧或角的度数 $x$。各图未按比例绘制。
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.030}{circle-030}}{\GeometryLabeledDiagram{5.130}{circle-130}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.230}{circle-230}}{\GeometryLabeledDiagram{5.330}{circle-330}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.430}{circle-430}}{\GeometryLabeledDiagram{5.530}{circle-530}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.630}{circle-630}}{\GeometryLabeledDiagram{5.730}{circle-730}}
+\CompetitionTwoProblems{\GeometryLabeledDiagram{5.830}{circle-830}}{\GeometryLabeledDiagram{5.930}{circle-930}}
+
+% 原书印刷第 191 页，PDF 第 205 页。
+\CompetitionTopic{圆周长与弧长}
+\textbf{圆周率} $\pi$ 是圆的周长 $C$ 与直径 $d$ 的比。由此可以用直径或半径 $r$ 表示圆周长：
+\[\frac Cd=\pi,\qquad\text{所以 } C=\pi d\quad\text{或}\quad C=2\pi r.\]
+
+求弧长通常要用到弧的度数。例如，一条 $36^\circ$ 的弧长等于圆周长的十分之一。许多弧长题中，弧的度数是 $60^\circ$ 或 $90^\circ$ 的倍数。
+
+\noindent\textbf{例题：}图中的三个等圆两两相切，半径均为 $6\,\mathrm{cm}$。求图形的周长。
+\GeometryDiagram{.34}{three-arcs}
+
+\noindent\textbf{分析：}连接三个圆心，得到一个等边三角形。每个圆有一段 $60^\circ$ 的弧不在外周上，留下各圆周长的六分之五：
+\[3\cdot\frac56\cdot12\pi=30\pi\,\mathrm{cm}.\]
+\GeometryDiagram{.34}{three-arcs-proof}
+
+\noindent\textbf{例题：}一个正五边形的边长为 $5\,\mathrm{cm}$。以其中一个顶点为圆心作半径为 $5\,\mathrm{cm}$ 的圆。求图示图形的周长。
+\GeometryDiagram{.23}{pentagon-arc}
+
+\noindent\textbf{分析：}正五边形的内角是 $108^\circ$，占周角的十分之三，外面的弧长为圆周长的十分之七，即 $10\pi(7/10)=7\pi$。再加上正五边形剩余的三条各长 $5\,\mathrm{cm}$ 的边，得到 $(15+7\pi)\,\mathrm{cm}$。
+
+% 原书印刷第 192 页，PDF 第 206 页。
+\CompetitionPractice{练习：圆周长与弧长}
+按图示理解各图形，求各图形的周长。
+
+\CompetitionFigureProblem{5.040}{两个同心半圆的半径分别为 $6\,\mathrm{cm}$ 和 $10\,\mathrm{cm}$。}{\GeometryImage{perimeter-040}}
+\CompetitionFigureProblem{5.140}{正方形的周长为 $16\,\mathrm{cm}$，顶点分别是各等圆的圆心。}{\GeometryImage{perimeter-140}}
+\CompetitionFigureProblem{5.240}{等圆 $A$ 和 $B$ 有一条公共半径 $AB$，长 $3\,\mathrm{cm}$。}{\GeometryImage{perimeter-240}}
+\CompetitionFigureProblem{5.340}{虚线所示正六边形的边长为 $3\,\mathrm{cm}$。}{\GeometryImage{perimeter-340}}
+\CompetitionFigureProblem{5.440}{一间棚屋的平面为正六边形，边长为 6 英尺。一条 9 英尺长的狗绳拴在棚屋一边的中点。在绳子拉直时，狗沿图中虚线所走的路线有多长？}{\GeometryImage{perimeter-440}}
