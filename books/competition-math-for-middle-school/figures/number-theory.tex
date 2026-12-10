@@ -1,7 +1,10 @@
 \newcommand\CompetitionSieve{%
   \par\begin{center}
   \begin{tikzpicture}[x=.88cm,y=1.2cm]
-    \draw (0,0) grid (10,10);
+    \draw (0,0) rectangle (10,10);
+    \foreach \gridline in {1,...,9}{%
+      \draw (\gridline,0) -- (\gridline,10) (0,\gridline) -- (10,\gridline);%
+    }%
     \foreach \column in {0,...,9}{%
       \foreach \digit in {1,...,10}{%
         \pgfmathtruncatemacro{\entry}{10*\column+\digit}
